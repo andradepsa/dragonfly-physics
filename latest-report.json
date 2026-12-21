@@ -1,5 +1,26 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "pressure-cooker-safety-valve-and-boiling-temperature-at-home",
+      "title": "The small hissing limit that lets kitchen water boil hotter",
+      "discipline": "Physics",
+      "bncc": "EM13CNT101",
+      "article_type": "educational",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T23:39:01Z",
+      "published_long": "21 December 2026, 23:39 UTC (GMT)",
+      "abstract": "A domestic pressure cooker looks simple, yet its small safety valve quietly sets the highest boiling temperature reached inside the sealed pot. The objective of this article is to explain, in physical terms, how gauge pressure, saturation temperature, steam release, and household risk are connected during ordinary cooking. The method combines steam-table values for pure water, a force balance on a weighted or spring-loaded valve, and a careful reading of manufacturer limits and public safety guidance. Typical home cookers operate near fifty to one hundred kilopascals above atmospheric pressure, so water boils near one hundred twelve to one hundred twenty-one degrees Celsius instead of one hundred. That modest temperature rise speeds softening, starch gelatinisation, and heat transfer into dense foods such as beans and tough meat. The same rise also stores energy in hot liquid and steam, which can escape violently if vents clog, seals fail, or the lid opens early. Therefore, safe use depends on treating the valve as a calibrated limit, keeping passages clean, respecting fill lines, and waiting for pressure to fall before opening. Read this way, the hissing valve becomes a readable instrument rather than a kitchen mystery. The result is a novel contribution that helps households read hissing, timing, and cooling as connected safety signals.",
+      "keywords": [
+        "pressure cooker",
+        "safety valve",
+        "boiling temperature",
+        "gauge pressure",
+        "saturation temperature"
+      ],
+      "code": "gy84uMc1fNFD"
+    }
+  ],
   "rejected": [
     {
       "file": "automatic-gate-motor-stops-obstacle-physics-review.json",
@@ -58,15 +79,6 @@
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: pole-transformer-reducing-voltage-street-homes-review | discipline: Physics | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 176.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 176.\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 178.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 178.\n\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 180.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 180.\n\n[7]\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "pressure-cooker-safety-valve-and-boiling-temperature-at-home.json",
-      "reasons": [
-        "abstract must state its result/finding: none of the words ['result', 'finding', 'show', 'found', 'evidence'] appears in the abstract; add a sentence using one of them",
-        "sections must be exactly, in order: Introduction > Theoretical Background > Approach > Development and Discussion > Conclusion (got: Introduction > Theoretical Background > Methods > Results and Discussion > Conclusion)",
-        "content quality 92/100 barred (minimum 85 and every criterion >=80% of its max; weak: structure 6/10, peer_review 7/10; fix exactly: structure: field sections: titles are ['Introduction', 'Theoretical Background', 'Methods', 'Results and Discussion', 'Conclusion'], required exactly in this order for article_type='educational': ['Introduction', 'Theoretical Background', 'Approach', 'Development and Discussion', 'Conclusion']; rename/reorder to match, do not add or remove sections; peer_review: abstract+Introduction+Conclusion: contribution markers found 1/2 required; state the contribution explicitly using at least 2 of: contribution, novel, original, advance, extend, fill the gap, new approach, new model, new framework; Method/Approach section: method-detail markers found 0/5 required for full points (>=3 for half); describe the procedure using at least 5 of: step, criteria, selection, sample, data, source, search, inclusion, exclusion, protocol, procedure, analysis, compare, review, method)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: pressure-cooker-safety-valve-and-boiling-temperature-at-home | discipline: Physics | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract must state its result/finding: none of the words ['result', 'finding', 'show', 'found', 'evidence'] appears in the abstract; add a sentence using one of them\n2. sections must be exactly, in order: Introduction > Theoretical Background > Approach > Development and Discussion > Conclusion (got: Introduction > Theoretical Background > Methods > Results and Discussion > Conclusion)\n3. content quality 92/100 barred (minimum 85 and every criterion >=80% of its max; weak: structure 6/10, peer_review 7/10; fix exactly: structure: field sections: titles are ['Introduction', 'Theoretical Background', 'Methods', 'Results and Discussion', 'Conclusion'], required exactly in this order for article_type='educational': ['Introduction', 'Theoretical Background', 'Approach', 'Development and Discussion', 'Conclusion']; rename/reorder to match, do not add or remove sections; peer_review: abstract+Introduction+Conclusion: contribution markers found 1/2 required; state the contribution explicitly using at least 2 of: contribution, novel, original, advance, extend, fill the gap, new approach, new model, new framework; Method/Approach section: method-detail markers found 0/5 required for full points (>=3 for half); describe the procedure using at least 5 of: step, criteria, selection, sample, data, source, search, inclusion, exclusion, protocol, procedure, analysis, compare, review, method)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
       "file": "repeated-friction-experiment-different-court-floors-physics-review.json",
       "reasons": [
         "PDF missing title: expected text 'Repeating a friction experiment on different court floors: static and kinetic co' not found in extracted PDF text"
@@ -114,9 +126,11 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 627266,
+  "batch_inbox_bytes": 627608,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-gy84uMc1fNFD"
+  ]
 }
