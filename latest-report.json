@@ -1,33 +1,27 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "oscillators-from-harmonic-motion-to-nonlinear-and-quantum-dynamics",
-      "title": "Oscillators: From Harmonic Motion to Nonlinear and Quantum Dynamics",
-      "discipline": "Physics",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-20T22:59:00Z",
-      "published_long": "20 December 2026, 22:59 UTC (GMT)",
-      "abstract": "The objective of this review is to trace the oscillator from harmonic motion to nonlinear and quantum dynamics. Oscillators are among the most universal structures in physics, from pendulums and crystal lattices to lasers and superconducting quantum circuits. This review presents a unified account of oscillator physics, beginning with the ideal harmonic oscillator and its exact solutions, then introducing damping, driving, and resonance as the mechanisms that govern real oscillatory systems. The linear framework is extended to coupled oscillators, normal modes, lattices, and phonons, which provide the conceptual bridge between discrete mechanics and continuum wave physics. The central portion of the article treats anharmonic and nonlinear oscillators, including the Duffing oscillator, the van der Pol oscillator, limit cycles, self-sustained oscillation, synchronization, chaos, and the bifurcations that connect them. The final sections discuss quantum oscillators, including quantization of the harmonic oscillator, zero-point motion, coherent and squeezed states, cavity quantum electrodynamics, and the role of oscillator platforms ranging from optomechanics to superconducting circuits in modern technology and quantum information science. Throughout, connections are drawn among mechanical, electrical, optical, and atomic implementations, showing that a small set of equations underlies an extraordinary diversity of natural and engineered oscillatory phenomena, and that the oscillator remains both a foundational theoretical model and a practical workhorse of experimental physics. In conclusion, one mathematical structure organizes timing, sensing and quantum technology.",
-      "keywords": [
-        "harmonic oscillator",
-        "resonance",
-        "nonlinear dynamics",
-        "coupled oscillators",
-        "quantum oscillator",
-        "synchronization"
+      "file": "automatic-gate-motor-obstacle-detection-and-safety.json",
+      "reasons": [
+        "paper page off-pattern: missing class=\"trophy\""
       ],
-      "code": "d1gVWBYsrXr0",
-      "republished": true
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: automatic-gate-motor-obstacle-detection-and-safety | discipline: Physics | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. paper page off-pattern: missing class=\"trophy\"\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "swollen-smartphone-battery-safety-and-continued-use-risks.json",
+      "reasons": [
+        "paper page off-pattern: missing class=\"trophy\""
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: swollen-smartphone-battery-safety-and-continued-use-risks | discipline: Physics | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. paper page off-pattern: missing class=\"trophy\"\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 45338,
+  "batch_inbox_bytes": 81399,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
-  "showcase_error": ""
+  "showcase_error": "",
+  "code_error": "",
+  "code_check": []
 }
