@@ -1,20 +1,35 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "solar-box-cooker-with-aluminum-foil-cooking-rice.json",
-      "reasons": [
-        "PDF must be 10-15 pages: 9"
+      "slug": "solar-box-cooker-with-aluminum-foil-cooking-rice",
+      "title": "Solar box cooker with aluminum foil reflectors cooking rice in a backyard: an energy-balance estimate",
+      "discipline": "Physics",
+      "bncc": "EM13CNT102",
+      "article_type": "educational",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:55:00Z",
+      "published_long": "21 December 2026, 15:55 UTC (GMT)",
+      "abstract": "The objective of this educational article is to estimate, from first principles, whether a simple solar box cooker with an aluminum foil reflector can cook a family portion of rice in a sunny backyard, and how long that should take. The problem is that solar cookers are often described either with exaggerated promises or with vague doubts, while the decisive quantities (collected power, heat losses and the energy needed by rice and water) are rarely shown together. The approach is a transparent energy-balance model of a box cooker with a 0.30 square metre glazed aperture and a foil-covered reflector flap of the same area, cooking 0.40 kilograms of dry rice with 0.80 kilograms of water in a lidded aluminium pot. The results show that under 900 watts per square metre of solar irradiance the cooker absorbs about 260 watts, of which roughly 66 watts come from the foil reflector, while heating and cooking the rice requires about 416 kilojoules of useful energy. The estimated cooking time is about 41 minutes in calm conditions and about 56 minutes in wind, rising to well over an hour at 600 watts per square metre and becoming unreliable at 400 watts per square metre. The conclusion is that the device is physically sound for midday rice cooking in strong sun, provided the pot passes quickly through the food-safety danger zone, reaches a full simmer and is not left lukewarm under cloud.",
+      "keywords": [
+        "solar box cooker",
+        "aluminum foil reflector",
+        "cooking rice",
+        "energy balance",
+        "food safety"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: solar-box-cooker-with-aluminum-foil-cooking-rice | discipline: Physics | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
+      "code": "7HK1hwbKddqn"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 39368,
+  "batch_inbox_bytes": 43866,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-7HK1hwbKddqn"
+  ]
 }
