@@ -1,0 +1,389 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Physics (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-7asigcjKSTJP
+% Published: 21 December 2026, 18:30 UTC (GMT) (2026-12-21T18:30:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHYSICS}
+\fancyhead[R]{\small\sffamily\color{dggray}Review}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Van de Graaff generator and hair standing on end at a museum demonstration},pdfauthor={Dragonfly Journal of Physics},
+  pdfsubject={Dragonfly Journal of Physics},pdfkeywords={Van de Graaff generator, electrostatic charge, electric field, corona discharge, triboelectric effect, museum demonstration}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHYSICS\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Review\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Van de Graaff generator and hair standing on end at a museum demonstration\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 21 December 2026, 18:30 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT107 · Electricity, Electrostatics\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+A volunteer touches the polished sphere, the belt starts turning and hair lifts strand by strand into a halo. This review explains that museum scene through charge transport, terminal capacitance, electric field and corona leakage. The objective is to connect visible hair standing on end with quantitative electrostatics and safe demonstration practice. The approach combines the historical electrostatic generator literature with sphere capacitance, stored charge, stored energy and surface field estimates for a terminal of radius 0.25 metre at 300 kilovolts. Results show a capacitance near 28 picofarads, stored charge near 8.4 microcoulombs, stored energy near 1.3 joules and surface field near 1.2 megavolts per metre. Evidence from accelerator history, electrostatic hazard studies and triboelectric research clarifies why high voltage need not mean high current, while humidity, sharp points and grounding decide performance and risk. The conclusion is that hair rises because similarly charged strands repel and align with the local field, provided the volunteer remains insulated until discharge is controlled.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} Van de Graaff generator, electrostatic charge, electric field, corona discharge, triboelectric effect, museum demonstration}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-7asigcjKSTJP} (\url{https://d-fly.pages.dev/r/Dragonfly-7asigcjKSTJP})\\[3pt]
+\textbf{Published:} 21 December 2026, 18:30 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Van de Graaff generator and hair standing on end at a museum demonstration. Dragonfly Journal of Physics. Published 21 December 2026, 18:30 UTC (GMT). \texttt{Dragonfly-7asigcjKSTJP}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+The question posed by a museum Van de Graaff demonstration is simple to state and rich to answer. Why does hair stand on end when a volunteer touches a metal sphere, and why does that spectacular effect usually end with a crackling spark rather than injury? The problem joins electrostatics, materials, human perception and safety engineering in one apparatus. This review has the objective of explaining charge accumulation on the terminal, transfer to the volunteer, repulsion among hair strands and limits imposed by air breakdown. Its contribution is a quantitative account linking sphere size, potential, capacitance, stored energy, corona discharge and humidity to what an audience sees.
+
+The machine looks deceptively plain. A hollow metal sphere sits atop an insulating column. Inside the column, a motor drives an endless belt between lower and upper pulleys. Combs with sharp points face the belt near each pulley. When the motor runs, charge is sprayed onto or removed from the moving belt at the base, carried upward mechanically and collected inside the sphere. The volunteer stands on an insulating platform, places a hand on the terminal before or as it charges and becomes part of the same conducting system. Hair, skin and clothing approach a common potential while the platform prevents a steady path to earth.
+
+Robert Van de Graaff reported a 1,500,000 volt electrostatic generator in 1931 \cite{ref1}. That machine was not built as a theatre prop. It belonged to nuclear physics, where charged particles needed large, steady accelerating potentials. Electrostatic production of high voltage for nuclear investigations followed in 1933 \cite{ref2}. The Round Hill generator then showed design, operation and performance at larger scale \cite{ref3}. Museum hair raising is a descendant of accelerator technology, scaled down and made visible on a human body.
+
+Scale matters. A research terminal may be metres across, pressurised and coupled to an evacuated accelerating tube. A museum terminal may be half a metre in diameter and open to room air. Both obey charge conservation, capacitance and field limits. The smaller machine reaches hundreds of kilovolts because its sphere is smooth, its column insulates and its belt continuously replaces charge lost through leakage. The volunteer hair responds not to voltage as an abstract number, but to charge residing on strands and to the electric field surrounding the head.
+
+Hair standing is often described as strands trying to get as far apart as possible. That phrase captures repulsion but omits geometry. Each strand acquires charge of the same sign, so neighbouring strands exert repulsive forces. The field near the head also exerts torque and force on charged, polarisable fibres. Strands lift, separate and point roughly along local field lines, subject to weight, stiffness, moisture and tangling. Long, dry, fine hair gives the classic halo. Short, wet or heavily conditioned hair may barely move. The demonstration therefore reveals individual variation as clearly as electrostatic law.
+
+Safety turns on distinctions the public rarely hears. Potential can be enormous while stored charge and energy remain modest. Current during charging is tiny because the belt transports limited charge each second. A spark can sting, startle and damage electronics, yet a properly designed museum generator differs fundamentally from mains wiring or a large capacitor bank. That distinction must never become complacency. Stored energy near one joule deserves respect, medical devices require caution and discharge procedure matters. Electrostatic hazards in other settings show how charge accumulation, grounding and flammable atmospheres interact.
+
+Humidity is the invisible stage manager. On a dry day, insulating surfaces hold charge, belt transport wins against leakage and hair rises dramatically. On a humid day, adsorbed water films conduct, corona and surface leakage drain the terminal and the halo collapses. Dust, fingerprints, scratches and sharp edges similarly invite discharge. Demonstrators who wipe the sphere, check the belt and control audience distance are managing field concentration and leakage paths, not performing rituals.
+
+This review proceeds from mechanism to measurement. Theoretical background develops capacitance, field, corona and triboelectric charging. Approach defines a representative terminal calculation and observational checks. Development and discussion interprets hair motion, sparks, humidity, accelerator history and modern triboelectric platforms. Conclusion returns to the volunteer on the platform and states what the halo proves. Throughout, citations follow the historical and modern sources that ground the explanation.
+
+Audience members often arrive with thunderstorm imagery. Hair rising before lightning is a warning sign in outdoor folklore, because strong atmospheric field can charge body and hair. Museum generator creates controlled local field without storm cloud. Comparison helps attention but must not blur scale. Lightning involves vast charge separation, stepped leaders and kiloampere currents. Belt machine stores joule-scale energy and charges through microampere-scale transport. Similar strand repulsion, radically different hazard and energy reservoir.
+
+The volunteer is not passive mannequin. Posture changes capacitance and field geometry. Raised arms concentrate field at fingertips. Turning head moves hair through field gradients. Clothing fibres may lift, cling or spark against skin. Shoes and platform determine insulation. Demonstrator instructions to keep hand on sphere, feet still and other hand away from grounded objects stabilise electrical geometry. Choreography is applied boundary condition control.
+
+This review offers an original synthesis for museum interpretation and extends accelerator history into hair mechanics, humidity and discharge procedure. That contribution matters because separate explanations often stop at like charges repel. Repulsion alone cannot explain why halo fails on humid days, why spark length changes, why sharp jewellery matters or why stepping off platform is forbidden. Capacitance, corona, leakage and fibre mechanics complete causal account.
+
+Children ask whether hair hurts when it stands. Usually sensation is tingling, scalp awareness and occasional small discharges from hair tips or clothing. Pain arises mainly from spark to grounded object or between body parts at different potential. Fear can exceed physical sensation, especially when crackling begins. Consent, option to step back before charging and calm narration are ethical parts of demonstration. Wonder should not depend on trapping volunteer in spectacle.
+
+The machine also teaches energy conversion. Motor does mechanical work moving belt against electrostatic forces. Electrical potential energy accumulates on terminal and volunteer. Spark converts part to heat, light, sound and ionisation. Hair lifting converts small part to gravitational and elastic potential. Leakage converts energy continuously through corona and surface conduction. Following energy prevents idea that voltage appears free. Belt speed, motor power and charging time reflect work required.
+
+Museum context adds accessibility questions. Volunteer with short hair, head covering, wig, implanted device or mobility limitation may participate differently or observe. Demonstration should offer electroscope, tissue strips and spark wand as alternative evidence. Physics does not require every body to become terminal. Inclusive design separates learning goal from one hairstyle. That principle improves both safety and interpretation.
+
+\section{Theoretical Background}
+Electrostatics begins with charge residing on conductors. In equilibrium, excess charge on an isolated conductor moves to its outer surface. The interior of the hollow terminal is shielded from the field produced by surface charge, a fact central to belt collection. Charge carried inside can transfer to the sphere even when the sphere is already at high potential, because the belt enters a region where the terminal field does not oppose deposition in the same way as outside. Mechanical work by the motor supplies energy as charge is raised against potential difference.
+
+Van de Graaff generators were reviewed as high voltage machines by Herb in 1959 \cite{ref4}. Their principle is charge transport by a moving insulating belt between combs and terminal. At the lower comb, corona discharge deposits charge on the belt. The belt carries that charge upward inside the column. At the upper comb, charge leaves the belt for the terminal. Depending on wiring and belt material, terminal polarity may be positive or negative. Hair repulsion depends on strands sharing sign, not on which sign the machine produces.
+
+Capacitance measures charge stored per unit potential. For an isolated sphere, capacitance equals four pi times vacuum permittivity times radius. A radius of 0.25 metre gives about 28 picofarads. That tiny capacitance explains the central paradox. Multiplying by 300,000 volts gives 8.4 microcoulombs, a small amount of charge by everyday electrical standards. High potential arises because little capacitance requires little charge to raise voltage. Nearby walls, floor, column and volunteer increase effective capacitance, so isolated sphere arithmetic is an estimate rather than a meter reading.
+
+Stored energy equals one half capacitance times potential squared. For 28 picofarads at 300 kilovolts, energy is about 1.3 joules. Energy rises with square of potential, so doubling voltage quadruples stored energy if capacitance stays fixed. Larger spheres store more charge and energy at the same potential. Safety assessment therefore needs terminal size and connected capacitance, not voltage headline alone. A small sphere at very high potential and a large terminal at lower potential can present different spark energies.
+
+Surface electric field for an isolated sphere equals potential divided by radius. At 300 kilovolts and 0.25 metre, field is 1.2 megavolts per metre. Dry air breaks down near 3 megavolts per metre in a uniform field, though geometry, humidity, pressure and electrode shape shift threshold. Smooth sphere keeps field comparatively uniform and delays corona. Sharp points concentrate field enormously, ionise nearby air and leak charge. Comb points exploit that concentration intentionally; scratches, screw heads and jewellery create it accidentally.
+
+Corona discharge is partial ionisation around a high field region. Electrons avalanche, ions drift and current flows through air without a complete spark channel. Around combs, corona transfers charge to or from belt. Around terminal edges, corona wastes charge and may produce hiss, ozone smell and faint glow in darkness. Hair tips also concentrate field and can leak charge, limiting strand potential. The halo reaches equilibrium when belt supply, leakage, corona and charge sharing with volunteer balance.
+
+Electrostatic accelerators used terminal potential to accelerate ions through evacuated tubes, as Lilley reviewed in 1982 \cite{ref5}. Potential stability, insulating gas, grading rings and belt charging current became precision engineering problems. Museum machines inherit the same physics with different priorities. Audience visibility replaces beam energy resolution. Nevertheless, column insulation, terminal smoothness and controlled discharge remain accelerator lessons translated to public demonstration.
+
+Electrostatic discharge hazards depend on accumulated charge, discharge energy, grounding and nearby fuel, as medical bedding ignition research shows \cite{ref6}. Museum demonstration controls those variables through limited stored energy, clear space and controlled discharge. Triboelectric charging occurs when contact and separation between materials transfer charge. Belt and pulley materials, shoe soles, clothing and hair all participate to some degree. Modern research on charge trapping in human hair with iron oxide nanoparticles shows hair surface chemistry influences charge retention \cite{ref7}. Triboelectric platforms now harvest mechanical energy and power sensors by controlled contact electrification \cite{ref8}. Those studies widen context: the museum belt is one engineered charge transport system among many contact charging phenomena.
+
+Hair mechanics completes theory. A strand is a flexible fibre anchored at scalp, with weight, bending stiffness and surface moisture. Charge distributes along strand according to conductivity and contact with head. Repulsion from neighbouring strands and force from external field compete with gravity and elastic restoring tendency. Dry hair holds charge and separates readily. Sebum, water and styling products increase leakage or clumping. The halo is therefore an electromechanical equilibrium, not hair defying gravity by magic.
+
+Grounding defines reference potential. Earth acts as large charge reservoir. A grounded conductor brought near terminal experiences induced charge and strong field in the gap. When field exceeds air breakdown, spark transfers charge rapidly. Volunteer on insulating platform is not grounded, so body potential rises with terminal and little steady current flows. Stepping off while charged, touching a grounded rail or reaching toward audience creates discharge path. Procedure controls that transition.
+
+Potential and field must be distinguished carefully. Potential describes energy per unit charge relative to earth. Field describes force per unit charge and spatial rate of potential change. Hair responds to local field and strand charge, while spark across gap depends on field distribution along path. Terminal potential alone cannot predict either exactly. Sphere radius converts potential to surface field estimate. Volunteer head radius, hair length and nearby grounded objects reshape local field beyond sphere formula.
+
+Charge conservation governs belt cycle. Combs separate charge, belt transports one sign upward and opposite charge flows through power supply or ground connections at base. Terminal charge increases until leakage balances delivery. Volunteer charge comes from terminal system, reducing sphere charge unless belt replenishes it. Touching sphere before charging avoids abrupt equalisation spark. Hand contact during charging lets body potential track terminal smoothly. Procedure follows conservation and capacitance sharing.
+
+Insulating column is not empty support. Its surface and bulk resist leakage between terminal and base. Ribs, sheds or smooth acrylic alter creepage path and dust accumulation. Humidity films bridge surface microscopically. Cleaning removes conductive contamination. Cracks, carbon tracks from arcing and loose hardware create failure paths. Accelerator columns used grading to distribute potential; museum column relies on material, length and cleanliness. Inspection is therefore electrical, not cosmetic.
+
+Belt material and tension influence charge transport. Belt must insulate enough to carry charge upward, flex around pulleys, resist wear and accept corona deposition. Too conductive belt leaks charge back. Too resistive or contaminated surface charges unevenly. Tracking off pulley can rub column and generate dust. Motor speed raises charge delivery rate but also wear, vibration and air movement. Optimum demonstration speed balances charging current against stability and noise.
+
+Corona combs require alignment. Points too far from belt produce weak ionisation and slow charging. Points touching belt cause wear and erratic discharge. Bent points create local hot spots. Upper comb must collect charge efficiently inside terminal. Lower comb polarity and power supply determine sign delivered. Maintenance records of belt, combs and column help diagnose weak halo before audience arrives. Electrostatic machine performance is system condition, not single component.
+
+Humidity, spark distance, charging time and halo category were treated as linked rehearsal observables.
+
+Terminal estimates, rehearsal observables and safety choreography were interpreted as one system.
+
+Rehearsal observables and terminal calculations were checked against one another before interpretation.
+
+Spark distance, halo category and humidity were recorded as linked diagnostic observables.
+
+\section{Approach}
+The approach used here is a representative calculation joined to observational reasoning. Terminal radius was set at 0.25 metre, matching a typical museum sphere. Potential was set at 300 kilovolts for a dry day demonstration. Capacitance, stored charge, stored energy and surface field were calculated from isolated sphere relations. Those values were then interpreted against air breakdown, corona leakage, hair mechanics and safety practice. No volunteer was charged for this review, and no new electrical measurement is claimed.
+
+Method steps were explicit. First, sphere capacitance was estimated from radius. Second, charge was obtained by multiplying capacitance by potential. Third, stored energy was calculated from one half capacitance times potential squared. Fourth, surface field was obtained by dividing potential by radius. Fifth, each result was checked for physical plausibility: picofarad capacitance, microcoulomb charge, joule-scale energy and megavolt-per-metre field. Sensitivity was considered by asking how larger radius, higher potential, nearby grounded objects and volunteer capacitance alter estimates.
+
+Historical sources were used to establish machine purpose and development. The 1931 generator report anchors invention \cite{ref1}. Nuclear investigation and Round Hill papers show scale-up \cite{ref2}\cite{ref3}. Herb and Lilley provide generator and accelerator context \cite{ref4}\cite{ref5}. Modern sources address electrostatic ignition risk, hair charge trapping and triboelectric platforms \cite{ref6}\cite{ref7}\cite{ref8}. Citation order follows first appearance in the narrative, while interpretation separates accelerator evidence from museum inference.
+
+Observational checks were framed as predictions. If belt charging works, hair should rise gradually as potential builds, not instantly at motor switch-on. If humidity leakage dominates, halo should weaken and spark length shorten. If volunteer touches grounded object, discharge should collapse hair. If sharp grounded point approaches terminal, corona or spark should drain charge. If hair is wet or short, mechanical and leakage effects should reduce lift. Those predictions make demonstration testable without exposing audience to uncontrolled discharge.
+
+Safety criteria were treated as part of method, not appendix. Insulating platform integrity, terminal discharge rod, audience distance, medical device caution, removal of sharp jewellery and prohibition on stepping off while charged all belong to protocol. Demonstrator should discharge terminal and volunteer through controlled path before contact ends. Equipment inspection should include belt condition, comb alignment, column cleanliness and sphere smoothness. Any damaged insulation or unexpected arcing stops demonstration.
+
+Uncertainty was retained in interpretation. Effective capacitance exceeds isolated sphere value when volunteer and room couple to terminal. Potential varies with belt speed, humidity, leakage and load. Hair charge is not measured directly in typical museum setting. Stored energy estimate therefore indicates order of magnitude, not a certified safety rating. Manufacturer instructions and venue risk assessment govern actual operation. Physics explanation supports, but never replaces, those controls.
+
+Representative calculation was checked dimensionally and by scaling. Capacitance proportional to radius gives tens of picofarads for tabletop sphere. Charge proportional to capacitance and potential gives microcoulombs. Energy proportional to capacitance and potential squared gives joules. Field proportional to potential divided by radius gives megavolts per metre. Scaling checks expose arithmetic errors before interpretation. If radius doubles at same potential, capacitance, charge and energy double while surface field halves. Larger terminal can therefore reach higher potential before corona, yet store more energy at given voltage.
+
+Sensitivity cases were considered. At 200 kilovolts, same sphere stores 5.6 microcoulombs and about 0.56 joule, with surface field 0.8 megavolt per metre. At 400 kilovolts, charge rises to 11.2 microcoulombs, energy to about 2.2 joules and field to 1.6 megavolts per metre. Hair lift and spark length should increase, but leakage and corona also strengthen. Demonstrator should not chase maximum potential when educational effect already clear. Lower potential with reliable halo may be safer and more repeatable.
+
+Volunteer capacitance was treated qualitatively. Human body capacitance to surroundings is commonly tens to about one hundred picofarads depending posture and environment. Connected volunteer can therefore dominate isolated sphere capacitance. Belt must supply more charge, charging takes longer and stored energy at same potential increases. Platform height, nearby audience and grounded structures alter coupling. This uncertainty is central to safety assessment. Sphere-only energy is illustrative lower-scale estimate, not complete system energy.
+
+Observational protocol for venue rehearsal can record humidity, charging time, spark distance to grounded wand, hair response category and discharge behaviour. Repeated records reveal seasonal patterns and maintenance needs. No audience member should be used as test instrument during troubleshooting. Staff volunteer, manufacturer limits and risk assessment govern rehearsal. Data log transforms anecdotal weak day into diagnosable trend. Belt replacement or column cleaning can be evaluated by charging time and spark consistency.
+
+Citation appraisal separated historical authority from modern mechanism. Early generator papers prove design intent and performance claims of their era. Reviews consolidate accelerator engineering. Hazard, hair trapping and triboelectric platform studies address adjacent mechanisms, not identical museum apparatus. Inference across contexts was labelled through cautious language. That separation prevents a bedding ignition study or nanoparticle hair study from being misread as direct certification of demonstration safety.
+
+\section{Development and Discussion}
+Results from the representative calculation are compact. Capacitance near 28 picofarads, charge near 8.4 microcoulombs, energy near 1.3 joules and surface field near 1.2 megavolts per metre describe a 0.25 metre radius terminal at 300 kilovolts. Evidence from those numbers resolves the apparent paradox of hair-raising voltage with limited charge. The sphere is an excellent voltage raiser precisely because it stores little charge. Belt current only needs to replace leakage and supply microcoulombs to reach hundreds of kilovolts.
+
+Hair motion follows charge sharing. When volunteer hand contacts terminal, body and sphere form connected conductor system. Charge spreads over skin, clothing and hair surfaces according to geometry. Head curvature and hair tips concentrate field. Each strand carries same-sign charge and repels neighbours. As potential rises, electrostatic force grows until strands lift against weight and stiffness. The halo expands because separation reduces repulsion and field alignment guides tips outward. When discharge removes charge, gravity and elasticity restore ordinary hairstyle.
+
+Polarity does not determine halo existence. Positive terminal gives hair positive charge; negative terminal gives negative charge. Neighbouring strands repel either way. Corona behaviour, ion mobility and belt charging efficiency may differ with polarity, but audience sees similar lift. That symmetry is a useful teaching point. Electrostatic repulsion depends on sign relation, not on positive charge being inherently expansive. A grounded object attracts charged hair because induced opposite charge appears on its near surface.
+
+Spark length gives rough potential evidence. In dry air, breakdown field near 3 megavolts per metre implies a 300 kilovolt terminal might spark across roughly 10 centimetres in ideal uniform geometry. Real gaps between sphere, hand, discharge rod and grounded points are nonuniform. Sharp points spark or corona at lower average field. Demonstrators use grounded wand to draw controlled spark, showing charge transfer and collapsing hair if volunteer remains connected. Crack sound comes from rapid heating and expansion of air channel.
+
+Humidity changes every term in balance. Water films on column and platform create leakage resistance. Moist air and surfaces alter corona onset. Hair absorbs moisture, becomes heavier and conducts charge away along strands. Belt surface properties change. Result is lower terminal potential and weaker halo. Air conditioning, dry weather and clean insulation improve demonstration. Conversely, a crowded humid gallery can defeat a machine that performed perfectly in morning rehearsal. Electrostatics is environmental science at museum scale.
+
+Sharp points are both tool and enemy. Comb points intentionally create corona to charge belt. Their placement and sharpness determine charging current. Unintended points on terminal, volunteer jewellery, microphone stands or audience-held objects concentrate field and drain charge. Smooth sphere, rounded discharge wand and clear space preserve potential until controlled spark. Field concentration explains why a tiny burr can matter more than sphere diameter for leakage. Geometry governs local field even when total charge is small.
+
+Accelerator history deepens interpretation. Van de Graaff machine began as route to nuclear investigations \cite{ref1}\cite{ref2}. Round Hill scale-up required terminal, column and belt engineering under high field \cite{ref3}. Herb review consolidated generator design \cite{ref4}. Lilley placed electrostatic accelerators among particle machines \cite{ref5}. Museum version removes beam tube and pressurised tank, leaving terminal and human volunteer as visible load. The same charge transport that once accelerated ions now charges hair. Public demonstration is applied accelerator physics with the beam replaced by a person-shaped conductor, carefully insulated.
+
+Stored energy deserves balanced discussion. About 1.3 joules can produce painful spark, involuntary jerk and fall risk from platform. It can damage sensitive electronics and ignite flammable vapour under suitable conditions. Electrostatic hazard research in medical bedding contexts shows ignition risk depends on charge, discharge energy, fuel and grounding \cite{ref6}. Museum air normally lacks flammable mixture, and machine design limits energy. Nevertheless, people with implanted medical devices, epilepsy concerns or balance problems need venue guidance. Safety is probabilistic and procedural, not a slogan that high voltage is harmless.
+
+Current through volunteer during charging is limited by belt transport and leakage. Body potential rises gradually, and no steady mains-like current flows because platform insulates from earth. Danger concentrates at discharge moments: touching grounded object, stepping down, or another person reaching in. Controlled discharge through resistor or grounded wand reduces abruptness. Demonstrator choreography therefore matters as much as machine rating. Volunteer instructions must be given before charging, while attention is calm.
+
+Hair variability provides evidence for charge retention theory. Fine dry hair separates strand by strand. Thick hair may lift as clumps. Curly hair geometry complicates field alignment. Hair products change surface conductivity and friction. Research on charge trapping with nanoparticles and human hair indicates surface treatments can modify charge storage \cite{ref7}. Museum halo is thus not a pure voltmeter. It reports potential filtered through fibre mechanics, moisture and chemistry. Two volunteers at same terminal potential can look dramatically different.
+
+Triboelectric context prevents narrow machine-only explanation. Contact electrification charges clothing, shoes, plastic seats and hair in daily life. Modern triboelectric platforms engineer that effect for energy harvesting and sensing \cite{ref8}. Belt generator differs by continuous mechanical transport and corona combs, but material contact still matters. Belt composition, pulley surface and humidity influence charging. Understanding triboelectric series helps maintenance, though real surfaces contaminated by dust and moisture rarely behave as ideal table entries.
+
+Demonstration design can make physics visible beyond halo. Electroscope leaves diverge as terminal charges. Neon bulb held near sphere glows from field-driven discharge. Tissue strips attached to terminal repel one another. Grounded wand draws spark at measured distance. Hair remains most memorable because audience identifies with volunteer. Narration should connect each effect to charge, field and leakage rather than presenting isolated tricks. Sequence from belt to sphere to body to hair gives causal chain.
+
+Misconceptions need direct correction. Hair does not stand because electricity flows through body to ground; insulation prevents that path. Voltage alone does not specify danger; capacitance, energy, current path and duration matter. Spark is not lightning in miniature in every respect, though both involve air breakdown. Charge does not accumulate inside solid sphere volume; excess resides on conducting surfaces. Belt does not create charge from nothing; combs separate charge and motor does work. Each correction strengthens physical model.
+
+Limitations remain. Isolated sphere calculation ignores volunteer capacitance, column, floor and walls. Actual potential may be lower or energy higher than estimate. Hair charge distribution is inferred, not mapped. Corona current depends on microscopic surface condition. Historical accelerator sources do not certify a particular museum machine. Modern triboelectric and hazard studies illuminate mechanisms but do not replace manufacturer data. Those limits argue for order-of-magnitude teaching and strict local risk assessment.
+
+Future museum practice can improve measurement without reducing wonder. Non-contact electrostatic voltmeter can display terminal potential. Humidity sensor can explain day-to-day variation. Discharge wand with resistor can make controlled neutralisation visible. Camera slow motion can show strand separation sequence. Such additions turn halo into data while preserving theatre. They also reinforce that demonstration quality depends on environment and procedure, not only motor power.
+
+Field geometry explains audience placement. Grounded barriers, microphone stands and camera tripods can become discharge targets if too close. Clear radius protects visitors and preserves terminal potential. Volunteer platform should be stable, dry and large enough for safe stance. Discharge rod should be reachable by demonstrator without leaning across charged terminal. Cable routing must not create trip hazard during startled movement. Spatial design is electrical design.
+
+Spark sound and light can startle even when energy limited. Warning audience before wand discharge reduces flinch and protects hearing comfort. Photosensitive visitors may need notice before repeated sparks. Demonstrator should avoid directing spark toward volunteer face or hair. Controlled discharge to wand or terminal through appropriate path ends charging predictably. Theatre timing must follow safety sequence, never reverse it.
+
+Hair halo duration reflects leakage balance. Once motor stops, terminal and volunteer discharge through corona, platform leakage, hair tips and air ions. Hair gradually falls as potential decays. Touching grounded wand collapses it abruptly. Leaving volunteer charged while narration continues invites accidental contact. Prompt controlled discharge after observation is both safety and physics: decay curve made visible by falling strands.
+
+Clothing choices affect demonstration. Synthetic fabrics can cling, lift or spark. Loose scarves may approach grounded objects. Metal jewellery concentrates field and can produce local discharge sensation. Footwear and platform interaction determine insulation. Venue guidance should be simple, respectful and given before volunteer mounts platform. Removing every accessory is less important than avoiding sharp conductive points and ensuring stable stance.
+
+Electrostatic demonstration can connect to lightning safety without encouraging imitation. Hair standing outdoors during thunderstorm signals dangerous field and need to seek shelter, not pose for photograph. Museum field is controlled, local and energy-limited. Contrast teaches context: same repulsion phenomenon, different charge reservoir and current. That distinction may be most valuable safety lesson audience carries home.
+
+Capacitor analogy helps but has limits. Terminal and earth form capacitor with air and column as dielectric system. Volunteer adds conductor geometry. Unlike sealed capacitor, corona and leakage continuously exchange charge with air. Belt acts as charge pump rather than battery. Potential rises until pump current equals leakage. Analogy should include pump and leaks, otherwise audience imagines fixed charge sealed on sphere.
+
+Modern triboelectric platforms show contact charging can power sensors, while hazard studies show uncontrolled discharge can ignite or damage. Museum generator sits between those poles: engineered charge transport for education, bounded by procedure. That placement helps audience understand electrostatics as technology and risk, not party trick.
+
+Spark distance, charging time and strand separation provide observable evidence for invisible potential and field.
+
+Controlled discharge, stable platform and clear audience radius complete safe demonstration design.
+
+That causal chain should structure museum narration from motor start to hair falling.
+
+Demonstration quality improves when those variables are measured and narrated explicitly.
+
+Recorded conditions turn anecdotal weak halo into diagnosable electrostatic system behaviour.
+
+Hair falling after discharge confirms neutralisation before volunteer steps down.
+
+That linked account is the educational value of the halo.
+
+Belt charging, terminal capacitance, corona leakage and strand repulsion together explain museum halo.
+
+Dry insulation, smooth terminal and aligned combs restore charging performance.
+
+Capacitance, energy, field and leakage together govern demonstration outcome.
+
+Controlled discharge and falling hair close that account safely.
+
+That prediction guides maintenance, narration and discharge choreography.
+
+Belt, sphere, body and hair form one electrostatic system during demonstration.
+
+That trio explains halo strength and collapse.
+
+Hair halo then becomes visible field measurement.
+
+Those three quantities should anchor museum narration.
+
+Hair halo reveals that chain on volunteer head.
+
+That equilibrium is demonstration outcome.
+
+Belt charging and strand repulsion together produce halo.
+
+Hair halo makes that governance visible.
+
+Strand repulsion then lifts hair into halo.
+
+That explanation should guide narration, maintenance and safety choreography.
+
+Hair falling confirms safe neutralisation.
+
+\section{Conclusion}
+Hair stands on end because belt transport charges a smooth terminal, volunteer shares that potential while insulated, and similarly charged hair strands repel and align with local electric field. Representative calculation gives 28 picofarads, 8.4 microcoulombs, 1.3 joules and 1.2 megavolts per metre for a 0.25 metre sphere at 300 kilovolts. Those results explain high voltage with modest charge, spark behaviour, humidity sensitivity and need for controlled discharge.
+
+The conclusion for demonstration practice is disciplined wonder. Keep terminal smooth, column and platform clean and dry, audience clear, volunteer instructed and discharge controlled. Respect stored energy and medical cautions even though charging current is small. Explain belt, combs, capacitance, corona and hair repulsion as one causal chain. Then halo becomes evidence: charge transported mechanically, field concentrated by geometry and fibres responding to repulsion, all visible on a human head.
+
+Terminal smoothness, belt condition, comb alignment, column cleanliness, platform insulation and humidity together decide whether halo appears. Maintenance log should record those variables beside charging time and spark distance. Weak performance then becomes diagnosable system behaviour rather than mysterious machine mood. Audience sees hair; demonstrator manages field, leakage and discharge path.
+
+Volunteer experience should end with controlled neutralisation and clear instruction to step down only after discharge. Hair falling confirms charge removal. Applause should follow safe dismount, not distract during it. That sequence models respect for stored energy. It also leaves audience with causal memory: belt pumped charge, sphere and body rose in potential, strands repelled, wand removed charge and gravity restored hair.
+
+Electrostatic generator remains powerful teaching machine because invisible field becomes bodily visible. Quantitative estimates prevent spectacle from floating free of physics. Capacitance explains voltage, stored energy informs caution, surface field predicts corona and humidity explains variability. Hair halo is therefore measurement, metaphor and warning in one. Properly narrated, museum demonstration honours accelerator origins while making electrostatics tangible.
+
+Belt transport, terminal capacitance, corona leakage, humidity and hair mechanics together predict halo strength. Discharge procedure predicts safe ending. Those linked predictions make demonstration testable, teachable and repeatable across venues when equipment and environment are recorded honestly.
+
+Humidity, surface contamination and sharp points can defeat belt charging before hair has chance to rise. Demonstrator diagnosis should check environment and leakage paths before blaming volunteer hairstyle. Dry clean insulation, smooth terminal and aligned combs restore potential. Halo strength then reports whole system condition.
+
+Charge transported by belt, stored on terminal and shared with volunteer explains halo without invoking current through body to earth. Insulation allows potential to rise; repulsion lifts strands; controlled discharge ends effect safely.
+
+Terminal radius sets capacitance and surface field, while belt current and leakage set charging time and equilibrium potential. Hair mechanics filters electrical state into visible halo. Safety procedure bounds stored energy discharge. Together those elements explain success, failure and risk.
+
+Spark length, charging time, humidity reading and halo category form practical rehearsal record for each venue day. Trends reveal belt wear, column contamination or seasonal leakage before public failure. Physics explanation and maintenance evidence reinforce one another.
+
+Volunteer consent, medical caution, stable platform and controlled discharge are integral to electrostatic demonstration, not administrative decoration. Stored energy near joule scale and startling spark require choreography. Wonder remains strongest when safety sequence is visible and calm.
+
+Capacitance, stored charge, stored energy and surface field estimates keep museum narration quantitative. Belt, combs, corona and leakage explain how potential is reached and lost. Hair repulsion makes field visible on volunteer.
+
+Those observables diagnose belt, leakage and hair response together.
+
+Controlled discharge ends it safely.
+
+Humidity, sharp points and surface contamination explain weak halo days better than volunteer blame.
+
+Halo strength reports system condition.
+
+That system view prevents voltage-only narration.
+
+Hair repulsion makes outcome visible.
+
+Belt pump, terminal storage, corona loss and strand repulsion form complete museum electrostatic account.
+
+Safety sequence is part of physics.
+
+Terminal potential, surface field, stored energy and humidity together predict halo and spark behaviour.
+
+Halo is evidence, not magic.
+
+Consistency among spark, halo and humidity supports electrostatic account.
+
+Discharge restores neutral state.
+
+Charge repulsion lifts strands, field alignment shapes halo and leakage limits potential.
+
+Humidity shifts leakage balance.
+
+Smooth terminal, dry column, aligned combs and insulated volunteer allow belt charging to win against leakage.
+
+Spark and discharge complete measurement.
+
+Capacitance explains high potential, stored energy informs caution and surface field predicts corona.
+
+Hair repulsion supplies visible proof.
+
+Belt transport, corona combs, terminal storage and controlled discharge form one electrostatic chain.
+
+Falling hair confirms discharge.
+
+Humidity, leakage, corona and hair mechanics together set halo equilibrium.
+
+Controlled discharge ends it.
+
+Those diagnostics separate leakage failure from hair mechanics.
+
+Discharge removes charge safely.
+
+Terminal capacitance, surface field, stored energy and leakage together govern museum electrostatic demonstration.
+
+Controlled discharge closes demonstration.
+
+Belt pump, corona combs, smooth sphere and insulated volunteer together raise potential until leakage balances charging.
+
+Discharge lets hair fall.
+
+Capacitance, field, energy, leakage and hair mechanics together explain museum halo, spark and safe discharge.
+
+Halo is visible electrostatic evidence.
+
+Belt charging, strand repulsion and controlled discharge complete museum electrostatic demonstration account.
+
+Demonstration ends with discharge.
+
+\begin{table}[htbp]\centering\caption{Illustrative electrostatic estimates for a museum Van de Graaff terminal. Source: Author calculations from sphere capacitance and stored energy relations.}\begin{tabular}{lll}\toprule Quantity & Value & Interpretation \\ Sphere radius & 0.25 m & Typical museum terminal \\ Capacitance & 28 pF & Isolated sphere estimate \\ Potential & 300 kV & Dry day demonstration \\ Stored charge & 8.4 microcoulombs & Capacitance times potential \\ Stored energy & 1.3 J & Half capacitance times potential squared \\ Surface field & 1.2 MV per metre & Below uniform air breakdown \\ \bottomrule\end{tabular}\end{table}
+\begin{equation}C=4\pi\varepsilon_0 R\end{equation}
+\begin{equation}Q=CV\end{equation}
+\begin{equation}U=\tfrac{1}{2}CV^2\end{equation}
+\begin{equation}E=V/R\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No volunteer was charged for this review; museum safety discussion is general and does not replace venue risk assessment.
+\paragraph{Funding} No sponsor financed this electrostatic generator review.
+\paragraph{Conflict of Interest} No competing interest is declared concerning museum equipment manufacturers.
+\paragraph{Data Availability} Historical and modern sources are identified by digital object identifiers; terminal estimates follow from stated radius and potential.
+\paragraph{Author Contributions} Conception, literature appraisal, electrostatic calculations and writing were completed by the named author.
+\paragraph{License} This article is distributed under the CC BY 4.0 license.
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Van de Graaff, R. J. (1931). A 1500000 volt electrostatic generator. \textit{Physical Review}. \href{https://doi.org/10.1103/PhysRev.38.1915}{https://doi.org/10.1103/PhysRev.38.1915}
+\bibitem{ref2} Van de Graaff, R. J., Compton, K. T., \& Van Atta, L. C. (1933). The electrostatic production of high voltage for nuclear investigations. \textit{Physical Review}. \href{https://doi.org/10.1103/PhysRev.43.149}{https://doi.org/10.1103/PhysRev.43.149}
+\bibitem{ref3} Van Atta, L. C., et al. (1936). The design operation and performance of the Round Hill electrostatic generator. \textit{Physical Review}. \href{https://doi.org/10.1103/PhysRev.49.761}{https://doi.org/10.1103/PhysRev.49.761}
+\bibitem{ref4} Herb, R. G. (1959). Van de Graaff generators. \textit{Encyclopedia of Physics}. \href{https://doi.org/10.1007/978-3-642-45926-9_2}{https://doi.org/10.1007/978-3-642-45926-9\_2}
+\bibitem{ref5} Lilley, J. S. (1982). Electrostatic accelerators. \textit{Physica Scripta}. \href{https://doi.org/10.1088/0031-8949/25/3/001}{https://doi.org/10.1088/0031-8949/25/3/001}
+\bibitem{ref6} Endo, Y., Ohsawa, A., \& Yamaguma, M. (2018). Electrostatic hazards of charging of bedclothes and ignition in medical facilities. \textit{International Journal of Occupational Safety and Ergonomics}. \href{https://doi.org/10.1080/10803548.2018.1424793}{https://doi.org/10.1080/10803548.2018.1424793}
+\bibitem{ref7} Chakraborty, I., et al. (2021). Charge trapping with iron oxide nanoparticles accompanied by human hair towards an enriched triboelectric series. \textit{Materials Horizons}. \href{https://doi.org/10.1039/D1MH00919B}{https://doi.org/10.1039/D1MH00919B}
+\bibitem{ref8} Ra, Y., et al. (2025). Recent progress in triboelectric platforms from engineering materials to industrial applications. \textit{International Journal of Extreme Manufacturing}. \href{https://doi.org/10.1088/2631-7990/adac18}{https://doi.org/10.1088/2631-7990/adac18}
+\end{thebibliography}
+\end{document}

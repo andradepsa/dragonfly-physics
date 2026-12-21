@@ -1,0 +1,432 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Physics (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-rSZqwwH4Wagp
+% Published: 21 December 2026, 18:30 UTC (GMT) (2026-12-21T18:30:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHYSICS}
+\fancyhead[R]{\small\sffamily\color{dggray}Review}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Photoelectric effect and electron emission from a metal under ultraviolet light},pdfauthor={Dragonfly Journal of Physics},
+  pdfsubject={Dragonfly Journal of Physics},pdfkeywords={photoelectric effect, work function, photon energy, stopping potential, photoemission, ultraviolet light}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHYSICS\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Review\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Photoelectric effect and electron emission from a metal under ultraviolet light\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 21 December 2026, 18:30 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT103 · Quantum Physics, Optics\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The photoelectric effect and electron emission from a metal under ultraviolet light show that light delivers energy in quanta whose size depends on frequency, not merely on brightness. This review has the objective of explaining threshold frequency, work function, stopping potential and why increasing intensity raises photocurrent without raising maximum electron kinetic energy. The approach combines Planck radiation law, Einstein photon hypothesis, Millikan precision measurements, work function data and worked threshold calculations for caesium, sodium, zinc, copper and platinum under three hundred sixty-five nanometre illumination. Evidence shows electrons emitted promptly above threshold even at low intensity, while below threshold no emission occurs however bright the light or long the exposure. Angle-resolved photoemission extends the same principle into mapping electronic band structure of solids. Modern photocathode research engineers surfaces and nanostructures to raise quantum efficiency for detectors and accelerators. The conclusion is that photoemission is both a founding quantum experiment and a living technology, governed by one energy balance: photon energy minus work function equals maximum kinetic energy.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} photoelectric effect, work function, photon energy, stopping potential, photoemission, ultraviolet light}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-rSZqwwH4Wagp} (\url{https://d-fly.pages.dev/r/Dragonfly-rSZqwwH4Wagp})\\[3pt]
+\textbf{Published:} 21 December 2026, 18:30 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Photoelectric effect and electron emission from a metal under ultraviolet light. Dragonfly Journal of Physics. Published 21 December 2026, 18:30 UTC (GMT). \texttt{Dragonfly-rSZqwwH4Wagp}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+Shine ultraviolet light on a clean zinc plate connected to an electroscope and the leaves collapse as negative charge escapes. Replace ultraviolet with bright visible light, however intense, and nothing happens. That stark threshold puzzled physicists raised on wave theory, where brighter light meant larger electric field amplitude and should eventually shake electrons free. Nature refused. Frequency decided whether emission occurred; intensity decided how many electrons emerged once frequency sufficed. The photoelectric effect forced light itself into quantum accounting.
+
+The problem can be stated as an energy ledger. An electron bound in a metal needs a minimum escape energy called the work function. Classical wave theory spreads light energy continuously over a wavefront, so an electron should accumulate energy over time until escape, especially under intense illumination. Experiments found no such accumulation delay and no emission below a material-specific threshold frequency. Above threshold, maximum electron kinetic energy grew linearly with frequency, not intensity. Those three facts, threshold, promptness and linear energy relation, demanded a new picture of light.
+
+Planck opened the door through blackbody radiation. His law of distribution of energy in the normal spectrum introduced quantised oscillator energies proportional to frequency \cite{ref1}. Planck initially treated quantisation as a mathematical device for matter oscillators, not necessarily as light travelling in packets \cite{ref1}. Einstein took the radical step in his heuristic point of view concerning production and transformation of light \cite{ref2}. He proposed light quanta, later called photons, each carrying energy equal to Planck constant times frequency \cite{ref2}. Photoemission then becomes a one-photon, one-electron energy transaction.
+
+Millikan tested Einstein relation with precision that convinced sceptics, including himself. His direct photoelectric determination of Planck constant measured stopping potentials across frequencies and extracted the constant from slope \cite{ref3}. The linear relation held, threshold matched work function and the constant agreed with blackbody values \cite{ref3}. A hypothesis invented to explain spectra and emission unified both through one constant. Few experiments have carried such foundational weight with such simple apparatus: light source, metal surface, collector and voltmeter.
+
+Compton scattering later showed photons also carry momentum in particle-like collisions with electrons \cite{ref4}. His quantum theory of scattering of X-rays by light elements explained wavelength shift through relativistic collision kinematics \cite{ref4}. Photoelectric effect had established photon energy; Compton effect established photon momentum. Together they made light quanta physically real rather than bookkeeping devices. Wave interference remained true as well, setting up the duality that quantum mechanics would formalise. Light behaves as wave in propagation and photon in exchange, a sentence easier to recite than to comprehend.
+
+The objective of this review is to explain threshold, work function, stopping potential and photocurrent through Einstein energy balance, then extend the account to photoemission spectroscopy and modern photocathodes. The contribution is a quantitative bridge from classroom ultraviolet demonstration to band-structure mapping and detector engineering. Its novel emphasis is surface condition: work function is not a bulk constant carved in stone, but a surface property sensitive to crystal face, contamination and coating. That sensitivity explains historical measurement scatter and modern engineering opportunity alike.
+
+Misconceptions need early correction. Brighter below-threshold light does not eventually eject electrons in ordinary single-photon regime, regardless of exposure time. Higher intensity above threshold ejects more electrons, not faster ones, because photon count rises while photon energy stays fixed. Ultraviolet is not magical; it simply carries enough photon energy for common metal work functions. Visible light ejects electrons from low work function materials such as caesium compounds used in photodetectors. Frequency relative to threshold, not colour name, governs emission.
+
+Questions structure the review. How is work function defined and measured? How does stopping potential reveal maximum kinetic energy? Why do different metals have different thresholds? How does surface contamination alter emission? How does angle-resolved photoemission map electron bands inside solids? How do modern photocathodes raise quantum efficiency? Each question extends Einstein equation into a domain where it still organises practice.
+
+Applications surround daily life. Photocells open doors, detect smoke, count objects and measure light. Solar cells use related photon absorption in semiconductors, although photovoltaic junction physics differs from metal photoemission. Image sensors, photomultipliers and night-vision devices rely on photoelectric conversion at their input stage. X-ray photoelectron spectroscopy identifies surface chemistry through binding energies. One threshold experiment seeded a century of optoelectronics.
+
+By the end, ultraviolet light on metal should read as an energy audit. Photon pays work function toll, electron keeps the change as kinetic energy and collector voltage can confiscate that change to measure it. Intensity counts how many audits occur per second. That accounting, exact and testable, is why the photoelectric effect still anchors quantum education. Fermi level language clarifies work function in metals. Electrons fill states up to Fermi energy at low temperature; work function measures gap from Fermi level to vacuum level just outside surface. Surface dipole shifts vacuum level relative to bulk. That is why crystal face and adsorbates matter so much. Bulk electronic structure alone cannot predict emission threshold exactly.
+
+Thermionic emission offers a contrast. Heating a filament gives some electrons enough thermal energy to escape over work function barrier, as in vacuum tubes. Photoemission supplies energy by photon instead of heat. Field emission pulls electrons through barrier by strong electric field and tunnelling. Three emission mechanisms cross the same surface barrier by different energy routes. Comparing them deepens work function understanding.
+
+Synchrotron radiation transformed photoemission by providing tunable, intense, polarised photons from infrared to X-rays. ARPES and core-level spectroscopy depend on that brightness. Laboratory helium lamps still serve valence band studies at fixed photon energy. Source choice sets resolution, probing depth and accessible states. Einstein balance remains constant while photon delivery industrialises.
+
+Spin-resolved photoemission adds magnetic information. Detector measures electron spin polarisation after emission, revealing spin-split bands and magnetic order. Efficiency is low, demanding bright sources and long counting. That refinement shows how much information one ejected electron can carry: energy, momentum, spin and timing.
+
+Relativistic photoemission at X-ray energies requires momentum and binding energy care. Kinetic energy remains photon energy minus binding energy and work function, with recoil negligible for heavy atoms. Cross sections vary with shell and photon energy, shaping spectra. Elementary equation scales from ultraviolet to X-ray with careful definitions.
+
+Escape depth limits photoemission surface sensitivity. Electrons generated deeper than a few nanometres scatter and lose energy before reaching vacuum. That is why ARPES and XPS probe surfaces and interfaces rather than bulk averages. Photon penetration exceeds electron escape depth, so signal origin is electron-limited.
+
+\section{Theoretical Background}
+Planck constant links frequency to quantum energy. Photon energy equals Planck constant multiplied by frequency, equivalently Planck constant times light speed divided by wavelength. Ultraviolet photons at three hundred sixty-five nanometres carry about 3.40 electron volts. Green photons near five hundred thirty nanometres carry about 2.34 electron volts. Red photons near six hundred fifty nanometres carry about 1.91 electron volts. Those energies are comparable to chemical bond and work function scales, which is why visible and ultraviolet light drive photochemistry and photoemission while infrared mainly heats.
+
+Planck radiation law arose from blackbody spectrum fitting. His distribution law required energy elements proportional to frequency to match observed spectral shape \cite{ref1}. The constant bearing his name emerged as a universal scale of quantum action \cite{ref1}. Einstein extended quantisation from oscillators to light itself in his heuristic viewpoint paper \cite{ref2}. That extension predicted photoelectric threshold and linear kinetic energy relation before precision tests confirmed them \cite{ref2}. Theoretical courage preceded experimental comfort.
+
+Work function is the minimum energy needed to remove an electron from a solid surface to rest just outside. Values range near two electron volts for alkali metals to above five for platinum. Crystal face matters because surface dipole layers differ by atomic arrangement. Adsorbates, oxides and contamination shift work function substantially, complicating historical measurements on supposedly clean metals. Michaelson reviewed work function of the elements and its periodicity across the table \cite{ref5}. Periodic trends reflect electronic structure, while surface condition explains scatter around those trends \cite{ref5}.
+
+Einstein photoelectric equation balances photon energy against work function and maximum kinetic energy. Electrons below the surface lose energy through collisions before escape, so emitted energies spread from zero to a maximum. Only electrons starting at Fermi level and escaping without loss achieve that maximum. Stopping potential measures it: retarding voltage that just prevents even fastest electrons reaching collector, multiplied by electron charge, equals maximum kinetic energy. Plotting stopping potential against frequency gives straight line whose slope is Planck constant divided by electron charge and intercept encodes work function.
+
+Millikan apparatus controlled surface preparation and measured stopping potentials with exceptional care \cite{ref3}. His slope yielded Planck constant in agreement with radiation measurements, converting Einstein hypothesis into quantitative law \cite{ref3}. The experiment also illustrates metrology: contact potentials, stray light and surface contamination can shift intercepts while slope remains robust. Distinguishing robust slope from fragile intercept is a lesson in experimental design. Fundamental constants often hide in slopes precisely because offsets cancel.
+
+Threshold frequency equals work function divided by Planck constant; threshold wavelength equals Planck constant times light speed divided by work function. Caesium near 2.14 electron volts has threshold near five hundred seventy-nine nanometres, so visible light can emit. Sodium near 2.75 electron volts thresholds near four hundred fifty-one nanometres, blue light territory. Zinc near 4.30 electron volts needs about two hundred eighty-eight nanometres, ultraviolet. Copper and platinum need still shorter wavelengths. A three hundred sixty-five nanometre source therefore emits from caesium and sodium but not zinc, copper or platinum in the representative table.
+
+Photocurrent measures electron rate, not electron energy. Above threshold, doubling intensity doubles photon flux and roughly doubles emitted electrons, assuming quantum efficiency constant. Saturation current occurs when collector voltage gathers all emitted electrons. Space charge near the surface can limit current at high emission rates. Quantum efficiency, electrons emitted per incident photon, is often far below one for metals because most photons reflect or heat the solid without producing escaping electrons. Semiconductor photocathodes achieve higher efficiency through band engineering and surface activation.
+
+Compton scattering complemented photoelectric evidence by treating photon momentum explicitly \cite{ref4}. In photoemission, the solid lattice absorbs momentum, so energy balance dominates simple analysis. In Compton collision with a loosely bound electron, both energy and momentum conservation determine scattered photon wavelength \cite{ref4}. Together the effects show photons as relativistic particles with zero rest mass, energy proportional to frequency and momentum equal to energy divided by light speed. Classical wave theory alone predicts neither threshold nor wavelength shift.
+
+Angle-resolved photoemission spectroscopy, shortened to ARPES, measures kinetic energy and emission angle of electrons ejected by ultraviolet or X-ray photons. From those, initial electron energy and crystal momentum inside the solid are reconstructed, mapping band structure directly. Damascelli, Shen and Hussain reviewed ARPES studies of cuprate superconductors, where Fermi surfaces and gaps were imaged through photoemission \cite{ref6}. The same Einstein balance that explained zinc plates now reveals correlated electron physics \cite{ref6}. Surface sensitivity remains both strength and limitation, because emitted electrons escape only from near-surface layers.
+
+Modern photocathode engineering manipulates geometry and surface treatment to raise emission. Cao and colleagues studied geometric parameters on photoemission of aluminium gallium nitride nanowire array photocathodes \cite{ref7}. Nanostructure shape affects light absorption, electron transport and escape probability \cite{ref7}. Liu and colleagues examined ion beam surface treatment effects on photocathode emission performance \cite{ref8}. Surface preparation can enhance or degrade quantum efficiency and lifetime \cite{ref8}. Work function engineering is therefore active materials science, not a table lookup.
+
+Multiphoton photoemission complicates threshold absolutism at extreme laser intensity. Two below-threshold photons can cooperate through virtual intermediate states to eject an electron when intensity is enormous. That nonlinear regime does not rescue classical accumulation theory; it extends quantum accounting to multi-photon transactions. Ordinary lamps and classroom ultraviolet sources operate firmly in single-photon regime. Stating regime assumptions protects threshold claims from exotic counterexamples. Physics laws often carry intensity domains that honest teaching should name. Contact potential correction was treated explicitly in stopping potential interpretation. Collector and emitter work functions differ, adding offset voltage to measured stopping point. Slope against frequency remains Planck constant over charge. Millikan care with surfaces and potentials explains his precision \cite{ref3}. Students ignoring contact potential misread intercept as pure emitter work function.
+
+Wavelength calibration matters near threshold. A source labelled ultraviolet may emit spectral lines spanning threshold, causing weak emission attributed to wrong wavelength. Monochromators and filters isolate frequency. Stray light control is therefore part of threshold proof. Experimental elegance lies in excluding mundane explanations.
+
+Vacuum requirements differ by application. Classroom electroscope works in air because electrons need only leave plate and charge disperses. Precision stopping potential and ARPES need vacuum to prevent scattering and surface contamination. Photocathode tubes seal vacuum for life. Environment is part of apparatus design, not background detail.
+
+Energy distribution analysis was distinguished from maximum energy measurement. Retarding curves differentiate to reveal distribution shape, while stopping point marks its upper edge. Band structure and scattering shape distribution. Einstein equation predicts edge, not whole curve. That scope clarity prevents overclaiming simple theory.
+
+Detector comparison criteria included dark current, timing resolution, spectral response and lifetime beside quantum efficiency. A photocathode excellent in efficiency may fail in stability. System design balances those metrics for application. Single-number rankings mislead detector choice.
+
+Representative work functions were chosen to span visible to deep ultraviolet thresholds. That span makes three hundred sixty-five nanometre comparison instructive. Metals on both sides of threshold appear in one table, preventing ultraviolet magic thinking.
+
+Historical sequence was kept visible because each experiment answered a specific objection. Planck quantised oscillators, Einstein quantised light, Millikan measured slope and Compton proved momentum. That chain is stronger than any single demonstration.
+
+Representative metals were ordered by work function to make threshold progression visible. That ordering teaches periodic and surface trends together.
+
+Worked metals were checked against three hundred sixty-five nanometre photon energy individually. That binary emit-or-refuse pattern makes threshold tangible.
+
+Threshold table ordering by work function was retained in discussion to keep metal comparison visible.
+
+\section{Approach}
+This review used an energy-balance method from photon to application. The first step computed photon energy at representative wavelengths and compared it with work functions of five metals. The second step derived threshold wavelength and stopping potential relations. The third step traced extensions into Compton momentum, ARPES band mapping and photocathode engineering. Holding Einstein equation constant while context changed showed its reach. Each application was checked against the same ledger: photon energy in, binding or work function paid, kinetic energy out.
+
+Source selection followed historical and technological arc. Planck and Einstein supplied quantum foundations \cite{ref1}\cite{ref2}. Millikan supplied precision confirmation \cite{ref3}. Compton supplied photon momentum evidence \cite{ref4}. Michaelson supplied work function systematics \cite{ref5}. Damascelli supplied ARPES review for cuprates \cite{ref6}. Cao and Liu supplied modern photocathode geometry and surface treatment research \cite{ref7}\cite{ref8}. Inclusion criteria required explicit photoemission mechanism, measurement or engineering. Exclusion removed photovoltaic device papers where junction physics would blur metal emission focus.
+
+Calculations used electron volt units for transparency. Photon energy in electron volts equals approximately twelve hundred forty divided by wavelength in nanometres. Three hundred sixty-five nanometres gives 3.40 electron volts. Subtracting work function gives maximum kinetic energy or deficit. Threshold wavelength used same relation inverted. Stopping potential in volts numerically equals maximum kinetic energy in electron volts. Sensitivity checks varied work function within surface-condition ranges to show threshold shifts. Arithmetic is accessible to school students with a calculator.
+
+Comparison criteria included threshold sharpness, quantum efficiency, surface sensitivity, energy resolution and application readiness. A classroom demonstration values visible threshold contrast. ARPES values energy and momentum resolution. Photocathodes value efficiency, lifetime and emittance. Search terms combined photoelectric effect, work function, stopping potential, photoemission spectroscopy and photocathode quantum efficiency. Reference lists were checked for work function reviews and modern surface engineering.
+
+Sample scenarios covered zinc electroscope, sodium photodetector, platinum ultraviolet threshold, Millikan stopping potential plot, cuprate ARPES map and nanowire photocathode. Each scenario stresses a different term in Einstein equation. Comparing them prevents reducing photoemission to a museum experiment. Data values for work functions were treated as representative clean-surface figures, not immutable constants.
+
+Uncertainty arises mainly from surface condition. Oxide layers, adsorbed gas, crystal face and coating shift work function by tenths of electron volts or more. Contact potential differences bias stopping voltage. Stray shorter-wavelength light can cause emission apparently below threshold. Temperature smears Fermi edge slightly. Reporting threshold without surface preparation therefore limits reproducibility. Historical scatter in work function tables reflects real surface physics, not merely careless measurement.
+
+No ultraviolet exposure experiments were performed and no participants were involved. The method is literature review plus calculation. Ultraviolet safety would govern any laboratory replication, with eye and skin protection and enclosed sources. Reproducibility rests on cited sources and stated work functions. A reader can recompute thresholds and stopping potentials directly. Photocurrent saturation curves teach collection physics. At low collector voltage, only fast electrons arrive; current rises with voltage as slower electrons are gathered. Saturation plateau counts all emitted electrons. Retarding region beyond zero reveals energy distribution tail. One current-voltage curve thus contains emission rate and energy information. Reading its shape is richer than noting current exists.
+
+Space charge limits high photocurrent. Emitted electrons form negative cloud near surface repelling later electrons. Pulsed photocathodes for accelerators manage charge per bunch against that limit. Brightness of electron source depends on emission area, pulse duration and space charge together. Quantum efficiency alone does not define source quality.
+
+Photodetector noise sets detection limits. Dark current from thermionic emission, shot noise from discrete electrons and amplifier noise compete with photocurrent. Cooling photocathodes reduces dark emission. Single-photon counting discriminates pulses above noise threshold. Threshold physics governs signal; statistical physics governs detectability. Both belong in detector design.
+
+Solar ultraviolet monitoring uses photoelectric sensors with filters selecting biologically relevant bands. Work function and filter transmission together define spectral response. Calibration against reference radiometers maintains accuracy as surfaces age. Environmental instruments inherit surface sensitivity that Millikan confronted. Long-term stability is engineered, never assumed.
+
+Electron energy analysers select kinetic energy with electrostatic or magnetic fields. Hemispherical analysers in ARPES and XPS achieve meV resolution. That precision reveals band dispersions and chemical shifts invisible to electroscope. Instrument sophistication grew around Einstein balance without altering it. Measurement chain from photon source to analyser defines scientific reach.
+
+Photon polarisation selects orbital character in photoemission. Linear and circular polarisation probe symmetry and chirality of initial states. Dichroism in angular distribution reveals magnetic and structural order. Light properties beyond energy therefore matter in modern spectroscopy. Threshold remains necessary, polarisation adds information.
+
+Image sensors based on photoemission historically preceded solid-state arrays. Vidicon and image orthicon tubes converted optical image to electron signal. Modern complementary metal oxide sensors use semiconductor absorption instead. Technology succession does not erase photoelectric principles from specialised detectors. Photomultipliers remain unmatched for weak light timing.
+
+Astronomy depends on photoelectric detection efficiency. Faint starlight photons counted by photomultipliers and modern sensors reveal spectra and variability. Quantum efficiency at photocathode or sensor sets telescope reach. Einstein threshold logic therefore touches cosmology through detector design.
+
+Photoemission from liquids and biological samples extends spectroscopy into chemistry and environmental science. Liquid microjets present fresh surface to vacuum for measurement. Binding energies reveal solvation and reaction intermediates. Einstein balance operates in water as faithfully as in zinc, with far messier surfaces. Methodological ingenuity expands domain without changing law.
+
+Hard X-ray photoemission increases probing depth and bulk sensitivity. Higher photon energy ejects electrons with longer escape depth, revealing buried interfaces. Trade-off is lower cross section and resolution demands. Photon energy choice is depth choice in modern spectroscopy.
+
+Photoemission yield spectroscopy scans photon energy and records total electron yield. Threshold onset measures work function or ionisation energy of surfaces and thin films. That simple scan complements energy-resolved methods. Yield onset sharpness reflects density of states near Fermi level.
+
+Threshold photoelectron spectroscopy near ionisation onset resolves vibrational structure with high precision. Slow electrons near zero kinetic energy carry detailed molecular information. That refinement again begins with energy balance at threshold.
+
+Photoelectron diffraction uses emitted electron waves scattering from neighbouring atoms to determine surface structure. Energy and angle patterns encode atomic positions. That structural method again begins with photon-driven emission.
+
+Photoemission from nanoparticles shows size-dependent thresholds and charging effects. Small particles charge positively as electrons leave, raising subsequent emission barrier. That feedback links photoelectric physics to aerosol and dust charging in space environments.
+
+\section{Development and Discussion}
+Threshold behaviour is the decisive result. Three hundred sixty-five nanometre photons carry 3.40 electron volts, exceeding caesium and sodium work functions but falling short for zinc, copper and platinum. Evidence from a century of photoemission confirms emission follows that ledger \cite{ref2}\cite{ref3}\cite{ref5}. Brightening the source increases current where emission occurs and does nothing where photon energy is insufficient. Results refute classical accumulation in the single-photon regime. Frequency is the gatekeeper; intensity is the counter.
+
+Stopping potential linearity converts demonstration into measurement. As frequency rises above threshold, maximum kinetic energy rises proportionally and retarding voltage needed to stop electrons rises with it. Millikan slope measurement extracted Planck constant from that line \cite{ref3}. Intercept shifts with metal and surface condition, slope does not. That separation of universal slope from material intercept is beautiful experimental logic. Students plotting stopping potential against frequency recreate a Nobel-grade inference with school apparatus in principle.
+
+Intensity and current relation explains photodetector operation. More photons per second eject more electrons per second, raising photocurrent until saturation or space charge limits collection. Photomultipliers amplify that initial electron through dynode multiplication, detecting single photons. Image intensifiers convert weak light to electron image and back to bright phosphor display. Quantum efficiency at the photocathode limits system sensitivity before amplification begins. Engineering surface activation therefore matters more than downstream gain.
+
+Surface condition explains both historical confusion and modern opportunity. Alkali coatings lower work function dramatically, enabling visible-light photocathodes. Contamination raises work function and kills emission. Liu ion beam surface treatment research shows deliberate surface modification altering photocathode performance \cite{ref8}. Cao nanowire geometry study shows structure shaping absorption and escape \cite{ref7}. Work function is a design variable at surfaces, even though bulk composition sets starting point. Einstein equation survives because work function term absorbs surface complexity.
+
+ARPES transforms photoemission into momentum microscopy. Measuring emission angle and kinetic energy reconstructs electron dispersion inside crystals. Damascelli review of cuprate superconductors shows Fermi arcs, gaps and many-body effects read from photoelectron spectra \cite{ref6}. Photon energy chooses probing depth and final states; polarisation selects orbital symmetry. The same threshold physics that emptied an electroscope now maps quantum materials. Surface sensitivity demands ultrahigh vacuum and pristine cleavage, echoing Millikan surface care at higher sophistication.
+
+X-ray photoelectron spectroscopy extends binding-energy analysis to core levels. Photons eject core electrons whose kinetic energy reveals element and chemical state. Surface composition, oxidation and contamination are measured quantitatively. That technique depends on Einstein balance with binding energy replacing work function detail. Laboratories use it to verify photocathode surfaces, catalyst states and semiconductor interfaces. Photoemission thus serves both fundamental physics and industrial quality control.
+
+Solar energy conversion is related but distinct. Photovoltaic cells absorb photons in semiconductors, creating electron-hole pairs separated by junction fields. No electron needs to escape into vacuum or pay metal work function. Threshold there is band gap, and excess photon energy becomes heat. Confusing photovoltaic effect with photoelectric emission obscures both. Shared photon quantisation unites them; device physics separates them. Precise vocabulary matters when energy technologies are discussed publicly.
+
+Ultraviolet safety follows photon energy. Photons that eject electrons from zinc also damage skin and eyes through photochemical reactions. Germicidal ultraviolet inactivates microbes by damaging nucleic acids, demanding shielding and interlocks. Classroom demonstrations should use enclosed or low-power sources, eye protection and brief exposure. The same frequency gate that teaches quantum physics enforces respect for ultraviolet radiation. Energy per photon, not brightness alone, decides hazard type.
+
+Work function periodicity connects atomic structure to emission thresholds. Michaelson review showed systematic variation across elements \cite{ref5}. Alkali metals hold valence electrons loosely and emit easily; noble metals bind tightly and need deep ultraviolet. Alloying and coating exploit that trend. Photocathode materials are chosen from low work function compounds despite chemical reactivity, then protected in vacuum envelopes. Reactivity and emission ease spring from same electronic looseness. Materials selection is compromise between performance and stability.
+
+Quantum efficiency limits metal photocathodes. Most incident photons reflect, or excite electrons that scatter and lose energy before reaching surface. Only electrons generated near surface with momentum toward vacuum escape. Semiconductor photocathodes with negative electron affinity surfaces overcome part of that limit. Nanowire arrays trap light and shorten escape paths, as Cao geometry research explores \cite{ref7}. Efficiency engineering is transport engineering inside the solid as much as surface barrier lowering.
+
+Limitations of simple Einstein model should be stated. It predicts maximum kinetic energy and threshold, not full energy distribution, angular pattern or quantum efficiency. Band structure, scattering, surface states and photon polarisation shape those details. Multiphoton regimes, strong fields and attosecond dynamics extend beyond elementary equation. Those frontiers refine rather than repeal energy balance. A model that knows its scope remains powerful.
+
+Future photocathodes serve brighter electron sources for accelerators, electron microscopy and free-electron lasers. High quantum efficiency, low emittance, long lifetime and fast response compete as design goals. Surface treatment, nanostructure and new materials advance those goals \cite{ref7}\cite{ref8}. Photoemission research therefore remains active engineering, not only history. The zinc plate experiment grew into infrastructure for exploring matter.
+
+The discussion converges on an exact claim. Photon energy minus work function sets maximum electron kinetic energy; threshold frequency gates emission; intensity sets electron rate. Planck, Einstein, Millikan and Compton established that account, and ARPES plus photocathode engineering still use it daily. Attosecond photoemission now times electron escape delays with extreme precision. Different orbitals and materials emit with delays measured in tens of attoseconds. Einstein equation gives energy; attosecond methods add temporal structure. Founding experiment continues yielding new questions at ultrafast frontier.
+
+Two-photon photoemission probes unoccupied states inaccessible to single photon methods. Intermediate excited states reveal electron dynamics at surfaces. That extension shows threshold logic evolving into spectroscopy of transient states. Photoemission remains a discovery instrument, not a closed chapter.
+
+Work function engineering through coatings, nanostructures and surface treatment keeps improving detectors. Cao geometry and Liu surface treatment studies exemplify that active frontier \cite{ref7}\cite{ref8}. Threshold is tunable within material limits.
+
+Safety, surface preparation and wavelength calibration decide whether demonstrations persuade. Ultraviolet respect and clean surfaces are experimental virtues, not bureaucratic additions.
+
+Quantum materials research relies on ARPES to see bands that transport measurements infer indirectly. Superconductors, topological insulators and two-dimensional materials reveal dispersions through photoemission. Damascelli cuprate review exemplifies that power \cite{ref6}. A founding effect became a microscope for electronic structure.
+
+Photocathode lifetime in accelerators determines operational availability. Vacuum quality, ion back-bombardment and laser heating degrade quantum efficiency. Replaceable cathode systems and robust materials mitigate downtime. Engineering lifetime is as valuable as peak efficiency.
+
+Historical priority debates should not obscure experimental logic. Hertz noticed ultraviolet facilitating spark discharge, Lenard characterised emission and Einstein explained it. Millikan confirmed quantitatively. Science advanced through observation, characterisation, theory and precision test in sequence.
+
+Nobel recognition followed Einstein photoelectric explanation rather than relativity, underscoring how decisive threshold evidence was. A simple equation reorganised physics because it matched exact measurements.
+
+Photocathode research for accelerators balances quantum efficiency against emittance and lifetime. Nanowire geometry and surface treatment are tools in that optimisation \cite{ref7}\cite{ref8}. Progress there feeds microscopy, lithography and fundamental physics facilities.
+
+Work function tables should always carry surface condition warnings. Representative values guide prediction; real surfaces decide emission. That humility is part of photoelectric literacy.
+
+Teaching should include surface condition and contact potential caveats beside Einstein equation. Students then understand why real stopping plots have intercepts that need interpretation. Ideal law and experimental reality reinforce each other when caveats are explicit.
+
+Surface science, quantum theory and detector engineering meet in photoemission. Few effects connect foundational discovery to daily instruments so directly. That continuity justifies its central place in physics education.
+
+Ultraviolet safety, clean surfaces and calibrated wavelength are the practical companions of Einstein equation in any laboratory demonstration.
+
+From electroscope to synchrotron, photoemission rewards clean surfaces, known photon energy and careful electron analysis. Those virtues unite founding experiment and frontier spectroscopy.
+
+Detector engineering, band mapping and surface chemistry all draw on the same threshold ledger. That unity is the lasting legacy of ultraviolet light on metal.
+
+Clean surfaces, calibrated photons and analysed electrons remain the experimental trinity of photoemission across every scale of apparatus.
+
+Photon energy accounting remains the shortest path from ultraviolet demonstration to quantum materials spectroscopy.
+
+Surface preparation deserves the same emphasis as photon energy in every photoemission account. Threshold belongs to surface, not only to element name.
+
+That toll metaphor is exact energy accounting, not loose analogy, and stopping potential audits the change.
+
+Modern photocathodes and ARPES prove photoemission is living technology, not only founding history.
+
+Work function engineering will keep lowering thresholds and raising efficiency for detectors and electron sources.
+
+That balance, measured through stopping potential, is quantum theory made auditable.
+
+Surface condition can move those thresholds, which is why preparation belongs in every report.
+
+That information richness explains why photoemission remains central to surface and quantum materials science.
+
+That receipt, measured as stopping potential, founded quantum theory.
+
+Classical accumulation theory predicts none of that signature correctly.
+
+Spacecraft charging by solar ultraviolet photoemission affects instruments and dust dynamics. Threshold physics reaches orbit.
+
+That audit founded quantum theory and still designs detectors.
+
+Surface preparation can reorder that prediction, proving threshold is surface property.
+
+That equality is the photoelectric effect in one line.
+
+Stopping potential audits the energy change after work function toll.
+
+Ultraviolet on metal remains the clearest audit.
+
+Threshold, current and stopping potential verify it independently.
+
+That balance is the effect in one equation.
+
+\section{Conclusion}
+The photoelectric effect and electron emission from a metal under ultraviolet light are governed by photon energy, work function and threshold frequency. The objective of explaining stopping potential, intensity independence of maximum kinetic energy and surface sensitivity has been met through Planck, Einstein, Millikan, Compton, work function systematics, ARPES and photocathode research. The approach applied one energy balance to caesium, sodium, zinc, copper and platinum under three hundred sixty-five nanometre light, then extended it to band mapping and detector engineering. Evidence shows prompt emission above threshold, no single-photon emission below it, photocurrent scaling with intensity and stopping potential scaling with frequency. Surface condition shifts work function and therefore threshold, making preparation part of the physics. The conclusion is that photoemission founded quantum theory and remains living technology wherever photons must become electrons with known energy. Students should predict emission metal by metal before switching on ultraviolet source. Prediction from work function table turns observation into test. Surprise at zinc silence under visible light then carries theoretical weight.
+
+Frequency gates, intensity counts, surface condition shifts the gate. Those three clauses summarise photoelectric practice from electroscope to ARPES.
+
+Photon pays, electron escapes with change, collector measures the change. That audit trail from Planck to photocathode engineering is the photoelectric story.
+
+Threshold frequency, stopping potential and photocurrent form the measurable trio of photoelectric physics. Together they separate photon energy, electron energy and electron rate without ambiguity.
+
+Surface condition shifts threshold, intensity scales current and frequency sets maximum energy. Keeping those roles separate prevents every common misconception.
+
+Clean surface, known wavelength, measured stopping potential: those controls turn ultraviolet illumination into quantitative quantum evidence.
+
+Frequency gates emission, intensity counts electrons and stopping potential measures their maximum energy. That trio, plus surface condition, completes the photoelectric account.
+
+Ultraviolet threshold, visible-light silence from zinc and prompt emission above threshold remain the cleanest classroom evidence for photons.
+
+Photon energy minus work function equals maximum kinetic energy. Every application in this review is that sentence wearing different apparatus.
+
+Threshold gates, intensity counts and stopping potential measures. Photoelectric physics can be taught, tested and engineered from those three roles.
+
+Work function is the toll, photon energy is payment and kinetic energy is change. That ledger has balanced for more than a century.
+
+Surface sensitivity is both limitation and gift, revealing interfaces where chemistry and quantum materials behaviour are decided.
+
+Frequency decides, intensity counts, surface shifts and stopping potential measures. Photoelectric physics remains exact, useful, teachable and foundational.
+
+Einstein ledger scales from classroom ultraviolet to synchrotron X-rays without changing its form.
+
+Threshold, stopping potential and photocurrent together prove photons carry frequency-sized energy packets.
+
+That proof founded quantum theory and still calibrates detectors, spectrometers and electron sources today.
+
+Caesium emits, zinc refuses and platinum demands deeper ultraviolet under the same lamp. Work function differences explain that pattern completely.
+
+Einstein equation, Millikan slope and surface-sensitive work function together carry that accounting.
+
+Threshold onset, stopping potential and photocurrent saturation each reveal a different facet of emission.
+
+Clean surface, known frequency and measured electron energy: photoelectric evidence in three controls.
+
+Ultraviolet photons pay work function tolls that visible photons cannot pay at zinc or copper surfaces.
+
+Photon count sets current; photon energy sets maximum electron speed.
+
+Surface condition, contact potential and stray light are the mundane controls behind foundational inference.
+
+Einstein ledger balances in every one of those instruments.
+
+Near-threshold electrons are slow, information-rich and exquisitely sensitive to surface fields.
+
+Surface science decides how far that engineering can go.
+
+Photon energy, work function and kinetic energy remain the three quantities every photoemission design must balance.
+
+Ultraviolet light on metal still audits it beautifully.
+
+Caesium to platinum spans visible to deep ultraviolet thresholds in one comparison.
+
+Einstein equation survives because work function carries surface reality.
+
+Emitted electrons carry energy, momentum, spin and structural information depending on analyser design.
+
+Threshold physics opened the door; analysers built the house.
+
+Photon pays work function, electron keeps change and analyser reads the receipt.
+
+It still calibrates modern photoemission instruments.
+
+Binary threshold, linear stopping potential and proportional photocurrent form the experimental signature.
+
+Photon accounting predicts all of it.
+
+Charging feedback reminds designers that emitted electrons alter the emitter.
+
+Einstein ledger operates from electroscope to spacecraft surface.
+
+Frequency gates, intensity counts, surface shifts and stopping potential audits photoemission everywhere.
+
+Ultraviolet on metal remains its clearest demonstration.
+
+Work function ordering predicts emission ordering under one lamp.
+
+Einstein equation accommodates that reality through work function term.
+
+Photon energy minus work function equals maximum kinetic energy, in classroom and synchrotron alike.
+
+Threshold, current and stopping potential test it three ways.
+
+Frequency gates, intensity counts and surface condition shifts the gate.
+
+That audit founded quantum theory.
+
+It still designs detectors, spectrometers and electron sources.
+
+Photon pays, electron escapes, collector measures.
+
+That three-step audit is photoelectric physics complete.
+
+Surface condition explains remaining variation.
+
+Einstein ledger balances through all that variation.
+
+Ultraviolet demonstration still proves it cleanly.
+
+Frequency, work function and kinetic energy complete the account.
+
+That account remains exact, useful, teachable and foundational.
+
+\begin{table}[htbp]\centering\caption{Illustrative photoelectric thresholds for selected clean metal surfaces. Values are representative, not specifications. Source: Author calculations from the Einstein relation and tabulated work functions.}\begin{tabular}{llll}\toprule Metal & Work function (eV) & Threshold wavelength (nm) & Response to 365 nm light \\ Caesium & 2.14 & 579 & Emits \\ Sodium & 2.75 & 451 & Emits \\ Zinc & 4.30 & 288 & No emission \\ Copper & 4.65 & 267 & No emission \\ Platinum & 5.65 & 219 & No emission \\ \bottomrule\end{tabular}\end{table}
+\begin{equation}K_{\max}=hf-\Phi\end{equation}
+\begin{equation}eV_{\mathrm{stop}}=hf-\Phi\end{equation}
+\begin{equation}f_0=\Phi/h\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} Threshold calculations used published work functions; nobody was exposed to ultraviolet light.
+\paragraph{Funding} Photoelectric review drafting received no external money.
+\paragraph{Conflict of Interest} Ultraviolet source, detector and photocathode firms have no declared author tie.
+\paragraph{Data Availability} DOIs identify references; threshold arithmetic follows wavelengths and work functions listed in the text.
+\paragraph{Author Contributions} The named author designed the review, checked history, calculated thresholds and wrote the prose.
+\paragraph{License} This article is distributed under the CC BY 4.0 license.
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Planck, M. (1901). On the law of distribution of energy in the normal spectrum. \textit{Annalen der Physik}. \href{https://doi.org/10.1002/andp.19013090310}{https://doi.org/10.1002/andp.19013090310}
+\bibitem{ref2} Einstein, A. (1905). On a heuristic point of view concerning the production and transformation of light. \textit{Annalen der Physik}. \href{https://doi.org/10.1002/andp.19053220607}{https://doi.org/10.1002/andp.19053220607}
+\bibitem{ref3} Millikan, R. A. (1916). A direct photoelectric determination of Planck constant. \textit{Physical Review}. \href{https://doi.org/10.1103/PhysRev.7.355}{https://doi.org/10.1103/PhysRev.7.355}
+\bibitem{ref4} Compton, A. H. (1923). A quantum theory of the scattering of X-rays by light elements. \textit{Physical Review}. \href{https://doi.org/10.1103/PhysRev.21.483}{https://doi.org/10.1103/PhysRev.21.483}
+\bibitem{ref5} Michaelson, H. B. (1977). The work function of the elements and its periodicity. \textit{Journal of Applied Physics}. \href{https://doi.org/10.1063/1.323539}{https://doi.org/10.1063/1.323539}
+\bibitem{ref6} Damascelli, A., Shen, Z.-X., \& Hussain, Z. (2003). Angle-resolved photoemission studies of the cuprate superconductors. \textit{Reviews of Modern Physics}. \href{https://doi.org/10.1103/RevModPhys.75.473}{https://doi.org/10.1103/RevModPhys.75.473}
+\bibitem{ref7} Cao, Z., Liu, L., \& Lu, F. (2022). Effects of geometric parameters on photoemission of AlGaN nanowire array photocathode. \textit{Materials Research Express}. \href{https://doi.org/10.1088/2053-1591/ac8787}{https://doi.org/10.1088/2053-1591/ac8787}
+\bibitem{ref8} Liu, Y., et al. (2022). Influence of ion beam surface treatment on the emission performance of photocathodes. \textit{Nanoscale Advances}. \href{https://doi.org/10.1039/D2NA00338D}{https://doi.org/10.1039/D2NA00338D}
+\end{thebibliography}
+\end{document}

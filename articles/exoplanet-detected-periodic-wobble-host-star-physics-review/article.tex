@@ -1,0 +1,268 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Physics (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-4dMFngmnTTOm
+% Published: 21 December 2026, 18:00 UTC (GMT) (2026-12-21T18:00:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHYSICS}
+\fancyhead[R]{\small\sffamily\color{dggray}Review}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={An exoplanet detected through the periodic wobble of its distant host star},pdfauthor={Dragonfly Journal of Physics},
+  pdfsubject={Dragonfly Journal of Physics},pdfkeywords={exoplanet, radial velocity, stellar wobble, Doppler effect, host star, orbit}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHYSICS\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Review\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}An exoplanet detected through the periodic wobble of its distant host star\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 21 December 2026, 18:00 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT204 · Astronomy, Gravitation, Exoplanets\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+An exoplanet detected through the periodic wobble of its distant host star is inferred from starlight shifting rhythmically toward red and blue. This review has the objective of explaining radial-velocity detection, its mass-period sensitivity, and the stellar noise that can imitate planets. The method combines Doppler and orbital mechanics with published work on spectrographs, activity modelling and detection challenges, using declared cases from a Jupiter analogue to an Earth analogue. Results show semi-amplitudes near 12 metres per second for Jupiter around a Sun-like star, over 100 metres per second for a hot Jupiter, and only about 0.09 metres per second for Earth, below routine stellar jitter. Evidence from activity studies indicates that spots, granulation and magnetic cycles generate false periodicities demanding careful vetting. The conclusion is that wobble detection weighs unseen worlds by listening to their stars. Therefore the review contributes a new approach to judging planet claims against stellar impostors.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} exoplanet, radial velocity, stellar wobble, Doppler effect, host star, orbit}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-4dMFngmnTTOm} (\url{https://d-fly.pages.dev/r/Dragonfly-4dMFngmnTTOm})\\[3pt]
+\textbf{Published:} 21 December 2026, 18:00 UTC (GMT)\\[3pt]
+\textbf{How to cite:} An exoplanet detected through the periodic wobble of its distant host star. Dragonfly Journal of Physics. Published 21 December 2026, 18:00 UTC (GMT). \texttt{Dragonfly-4dMFngmnTTOm}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A star with a planet does not sit still while the planet orbits. Both bodies circle their common centre of mass, the planet in a wide sweep, the star in a small, stately wobble. When that wobble carries the star toward Earth, its spectral lines shift blueward; half an orbit later, recession shifts them redward. An exoplanet detected through the periodic wobble of its distant host star is therefore weighed without being seen, its presence read in the rhythm of displaced starlight. The method, radial velocity measurement, found many of the first exoplanets and remains the scale on which candidate worlds are weighed.
+
+Scale makes the feat astonishing. Jupiter induces solar wobble near 12 metres per second, a brisk cycling speed, spread over a twelve-year period. Earth induces about 0.09 metres per second, slower than a crawling insect, over one year. Spectrographs must measure line shifts corresponding to those speeds in light that travelled for years, through turbulent atmosphere, into instruments that flex with temperature. Demonstration devices simulating radial-velocity detection help students grasp the principle \cite{ref1}, yet professional practice pushes precision toward centimetres per second. Astronomy here becomes metrology: planets are claims about tiny, periodic displacements in noisy stellar spectra.
+
+Hot Jupiters announced the method's power. Massive planets in four-day orbits yank their stars at over 100 metres per second, unmissable once spectrographs reached that precision, and their discovery overturned expectations that giant planets form only far from stars. Survey after survey then filled the catalogue with Neptunes, super-Earths and multi-planet systems whose signals interleave like chords. Each detection required separating Keplerian periodicity from stellar rotation, pulsation, granulation and instrumental drift. The wobble is simple; the star is not. Modern radial-velocity science is largely the art of not fooling oneself with a restless star.
+
+Stellar activity is the chief impostor. Spots rotating across the disc distort line profiles and mimic velocity shifts at the rotation period and its harmonics. Magnetic cycles modulate convection and line shapes over years, imitating long-period planets. Granulation, the boiling surface of rising and falling gas, adds jitter on minutes-to-days timescales. Research on activity forecasting, imitators and noise modelling exists because false planets have been claimed and retracted \cite{ref2}\cite{ref3}\cite{ref4}. A periodic wobble is evidence, not proof, until activity indicators, line shapes and multi-wavelength behaviour acquit the star.
+
+Questions organise this review. How do planet mass, period, stellar mass and orbital inclination set wobble amplitude? Why does the method measure minimum mass rather than true mass, and how do transits break that degeneracy? What noise sources compete with planetary signals, and how do fitting challenges and joint photometric-spectroscopic inference separate them? Where does Earth-analogue detection stand against stellar jitter, and what would a credible claim require? Each answer balances orbital mechanics against the messy astrophysics of the host star itself.
+
+The human story matters because detection thresholds shape imagination. Finding giant planets first suggested solar systems were eccentric and violent; finding small planets everywhere restored Earth-like worlds to plausibility without yet delivering a true twin. Radial velocity surveys taught astronomers that planets are common, architectures diverse, and stars noisy. Public wonder at unseen worlds weighed by wobbling starlight is justified, provided wonder keeps pace with vetting. This review honours both: the elegance of centre-of-mass mechanics and the discipline required before a wobble earns the name planet.
+
+Spectrographs are the unsung protagonists. Echelle designs disperse starlight into thousands of orders, each absorption line a tiny ruler, while vacuum enclosures, thermal control and laser calibration hold those rulers steady for years. Fibre feeds scramble light to stabilise illumination; simultaneous reference spectra track drift. The planet signal is smaller than thermal expansion of a fingernail's width in the instrument, so engineering discipline becomes astronomy. Every wobble claim rests on metal, glass and temperature control behaving for a decade.
+
+Amateur and student participation has entered the field at the bright end. Small telescopes with commercial spectrographs can detect hot Jupiters whose amplitudes exceed 100 metres per second, verifying professional discoveries. Classroom demonstration devices simulate the shift principle safely \cite{ref1}. Such participation teaches that exoplanet science, though frontier, rests on comprehensible mechanics and measurement care. The Earth analogue remains professional territory, but the hot Jupiter belongs to anyone patient with a spectrograph and clear skies.
+
+Binary stars taught the method first. Spectroscopic binaries revealed unseen companions through the same Doppler wobble, with amplitudes of kilometres per second. Exoplanet detection extended that stellar technique downward in mass by orders of magnitude, demanding corresponding gains in precision. The lineage matters because activity, line profiles and orbital fitting were all rehearsed on binaries. Planets are, spectroscopically, very light companions in a very old dance, and the choreography equations never changed, only the measurement floor beneath them.
+
+Naming conventions encode method and caution. Planets take host-star names with lowercase letters in discovery order, a bureaucratic poetry that hides mass, period and evidence quality behind a label. Candidate, confirmed and retracted statuses matter more than letters. Readers meeting a new designation should ask which technique found it, what amplitude supports it, and whether activity vetting is complete. The name is an address, not a proof, and catalogues keep the proof in columns beside it.
+
+Cultural imagination runs ahead of catalogues, picturing oceans on every temperate candidate. Science owes imagination both fuel and brakes: fuel, because weighed worlds in temperate zones genuinely exist; brakes, because minimum mass and period alone say nothing about air, water or life. Radial-velocity detection is powerful exactly within its limits. Honouring those limits keeps wonder attached to evidence, where it can survive the next observing season.
+
+\section{Theoretical Background}
+Centre-of-mass mechanics sets the wobble. Star and planet orbit their barycentre with momenta equal and opposite, so stellar semi-major axis equals planet semi-major axis multiplied by mass ratio. For Jupiter and Sun, that stellar orbit radius is about 740000 kilometres, comparable to solar radius, traversed over twelve years. For Earth, stellar displacement is about 450 kilometres, traversed yearly, yielding the famous 0.09 metres per second. Orbital period and separation obey Kepler's third law, linking the rhythm observed in spectra to distance from the star. The planet's year is read directly from the star's wobble period.
+
+Doppler shift translates velocity into wavelength. Fractional wavelength change equals radial velocity divided by light speed, so 12 metres per second shifts visible lines by about four parts in a hundred million, far below single-line resolution. Spectrographs therefore cross-correlate thousands of absorption lines, averaging shifts into a precise velocity, and calibrate against laser frequency combs or gas cells. Demonstration apparatus simulating the method shows the shift principle at classroom scale \cite{ref1}. Precision improves with photon count, spectral sharpness and instrument stability, which is why quiet, slowly rotating stars with rich line spectra are favoured targets.
+
+Semi-amplitude formula gathers the dependencies. Radial-velocity semi-amplitude K grows with planet mass and orbital inclination sine, and falls with period to the one-third power and stellar mass to the two-thirds. Short periods and massive planets shout; long periods and light planets whisper. Inclination hides true mass: a face-on orbit produces no radial wobble however massive the planet, so measurements yield minimum mass, mass times sine of inclination. Transiting planets, edge-on by selection, break the degeneracy and combine radius from transit with mass from wobble to give density. Non-transiting detections remain minimum-mass claims, honestly labelled.
+
+Orbital eccentricity shapes the velocity curve. Circular orbits produce sinusoidal wobble; eccentric orbits concentrate velocity change near periastron, producing asymmetric curves whose shape reveals eccentricity and orientation. Fitting Keplerian models to sparse, noisy velocities is therefore nonlinear inference, vulnerable to aliases from daily and yearly sampling. Radial-velocity fitting challenges, where teams analyse synthetic datasets blind, expose how methods differ in planet recovery and false alarms \cite{ref5}. Multi-planet systems superpose curves, demanding simultaneous fits and model comparison. The wobble is a chord, and analysis must decompose it without inventing notes.
+
+Stellar noise theory competes with Keplerian signals. Granulation and oscillations jitter velocities on short timescales; filtering solar-like oscillations improves detection sensitivity \cite{ref6}. Spots and faculae distort line profiles, shifting cross-correlation centroids at rotation periods; magneto-hydrodynamical simulations of convective noise quantify the effect \cite{ref4}. Magnetic cycles alter convective blueshift over years, mimicking long-period companions \cite{ref7}. Activity indicators, chromospheric emission, line bisector shape and photometric brightness, help distinguish surface phenomena from barycentric motion, because a true planet shifts lines without deforming them, while spots deform as they shift.
+
+Inference machinery has grown to meet the noise. Gaussian-process models learn activity covariance from photometry and apply it to velocities. Joint photometric and radial-velocity fitting frameworks infer star and planet parameters together \cite{ref8}. Change-point methods track activity regime shifts in long datasets \cite{ref9}. Forecasts of stellar activity could schedule observations when the star is quiet \cite{ref2}. Yet sophistication invites overfitting, where flexible noise models absorb real planets or manufacture them. Recent re-examination of a claimed sub-Venus planet illustrates how non-zero Doppler amplitude alone is insufficient evidence \cite{ref10}. Theory now includes epistemology: what counts as detection.
+
+Relativistic and gravitational redshift effects add constant offsets, not periodic wobble, yet calibration must handle them. Starlight climbing out of stellar gravity reddens; Earth's orbital motion imposes annual Doppler shifts of 30 kilometres per second that barycentric correction removes to centimetre precision. Telluric lines from Earth's atmosphere contaminate spectra and must be masked or modelled. The planet signal hides beneath corrections a million times larger, each computed from ephemerides and atmospheric models. Precision astronomy is subtraction of the known until the unknown periodic remainder stands out.
+
+Line-profile information exceeds centroid velocity. Bisectors, line widths and chromatic velocities, measured separately in blue and red spectral regions, respond differently to spots than to barycentric motion. A planet shifts all lines equally; activity distorts shapes and wavelength dependence. Modern pipelines extract these diagnostics alongside velocity, turning each spectrum into a small medical chart of the star. Impostor rejection improves accordingly, though subtle activity can still mimic achromatic shifts. The star confesses in its line shapes if interrogated properly.
+
+Eccentricity priors and population knowledge inform fitting. Most small planets occupy near-circular orbits; eccentric solutions from sparse data often indicate noise fitting. Bayesian priors encoding population statistics prevent absurd orbits while allowing genuine eccentric giants. Model comparison then balances fit improvement against complexity. Statistical philosophy thus enters planet catalogues: what counts as a planet depends partly on what planets are known to be like. Blind fitting challenges expose how priors sway recovery \cite{ref5}, keeping the field honest about its assumptions.
+
+Stellar rotation and orbital period can conspire. Tides may synchronise hot Jupiter hosts, spots may migrate, and activity harmonics may sit near candidate periods. Differential rotation spreads spot periods into bands rather than lines. Separating planet from rotation when periods coincide demands line-shape and photometric evidence beyond velocity alone. Nature occasionally sets examination questions with identical answers for two causes; only additional data break the tie. Such systems teach humility about periodogram peaks.
+
+Photon noise sets a floor beneath instrument precision. Faint stars deliver few photons per line, so velocity uncertainty grows regardless of spectrograph quality. Exposure time trades against stellar oscillation averaging and telescope scheduling. Bright-star surveys therefore reach small planets first, biasing catalogues toward nearby systems. Future extremely large telescopes will gather more photons from fainter hosts, extending wobble detection down the mass ladder if stellar noise permits. Aperture buys photons; only modelling buys quiet.
+
+Astrometry complements radial velocity geometrically. Sky-plane wobble measures two components of stellar motion, radial velocity the third, together yielding true mass and full orbit orientation. Space astrometry now detects giant-planet wobbles in position, cross-checking spectroscopic minimum masses. For Earth analogues, astrometric displacement is microarcseconds, demanding future interferometry. Combined techniques nevertheless close the inclination loophole for giants, converting minimum masses into masses and testing whether radial-velocity catalogues hide face-on heavyweights.
+
+Transit probability and geometry link the methods statistically. Edge-on systems transit with probability roughly stellar radius over orbital separation, favouring short periods. Radial-velocity follow-up of transiting candidates therefore weighs a biased subset, close and edge-on, while blind wobble surveys sample all inclinations with minimum-mass ambiguity. Population synthesis must model both filters jointly. A planet catalogue is a convolution of nature with geometry and instrumentation, and demographics begin by deconvolving it.
+
+Stellar mass uncertainty propagates into planet mass. Semi-amplitude conversion needs host mass, estimated from spectroscopy, parallax and stellar models, each with systematic floors. A ten percent stellar mass error becomes several percent planet mass error, limiting density inference even with perfect velocities. Asteroseismology and interferometry refine host parameters for benchmark systems. Weighing planets thus begins with weighing stars, an older problem still setting precision limits.
+
+Tidal and relativistic effects refine close-in orbits. Hot Jupiters raise tides on stars, circularise orbits, and may spiral inward over gigayears, changing period measurably. Relativistic periastron precession adds small phase shifts in eccentric systems. These refinements rarely decide detection, yet they connect wobble catalogues to orbital evolution theory. A measured period derivative, carefully separated from activity and instrument drift, becomes evidence about tidal dissipation inside stars and planets. Precision accumulates into new physics questions.
+
+Spectral type shapes information content. Cool stars offer dense molecular lines in red and infrared; hot stars rotate fast with broad, sparse lines and poor velocity precision. Metallicity enriches line forests while correlating with giant-planet occurrence, entangling detectability with astrophysics. Target lists therefore encode stellar physics before planet search begins. Choosing hosts is choosing which wobbles can possibly be heard above line-profile noise.
+
+\section{Approach}
+Declared cases anchor sensitivity: Jupiter analogue, period 11.9 years, semi-amplitude near 12 metres per second; hot Jupiter, four days, over 100 metres per second; Earth analogue, one year, about 0.09 metres per second, all around Sun-like stars viewed edge-on. The procedure computes amplitudes from mass, period and stellar mass scaling, compares them with instrument precision and stellar jitter levels, and examines inclination and eccentricity effects. Sensitivity cases vary planet mass from Earth to several Jupiters, period from days to decades, and stellar activity from quiet to spotted. Each case maps to a survey regime, from easy giants to aspirational Earth twins.
+
+Literature selection followed signal and impostor together. Detection demonstration, fitting challenges, activity forecasting, imitator studies, convective-noise simulation, oscillation filtering, disputed claims, joint inference and activity change-points form the core. Inclusion required quantitative treatment of radial-velocity signal or noise; exclusion removed transit-only, imaging and microlensing surveys except where they break degeneracies. Ten references remain, spanning classroom demonstration to frontier inference. Their mixture reflects the method's dual nature: elegant mechanics, adversarial noise. A review citing only orbital equations would predict wobbles while ignoring why claims fail.
+
+Assumptions are declared with their price. Edge-on inclination gives maximum amplitude and true mass; typical inclinations reduce both signal and inferred mass certainty. Circular orbits simplify curves; eccentricity redistributes signal into harmonics that sparse sampling may alias. Sun-like hosts standardise comparison; red dwarfs, with lower mass, wobble more per planet yet flare and spot differently. White-noise error bars are assumed in headline comparisons, while real stellar noise is correlated in time and wavelength. Each assumption pairs with its correction in the discussion, so sensitivity claims remain honest.
+
+Comparisons structure the results. Giant against Earth analogue shows dynamic range of two orders in amplitude. Short against long period shows survey duration requirements. Quiet against active stars shows jitter floors. Keplerian against activity signals shows vetting criteria. Single-instrument against multi-instrument datasets shows systematics control. Together these contrasts convert three declared cases into survey guidance: choose quiet stars, sample periods thoroughly, monitor activity simultaneously, and demand that candidate planets survive alternative explanations. Detection is a comparative argument, not a single periodogram peak.
+
+Validation draws on known systems and blind tests. Jupiter's induced solar wobble, though unmeasurable from inside the system by the same method, anchors scaling. Fitting challenges with synthetic planets measure recovery rates and false alarms across pipelines \cite{ref5}. Disputed detections test vetting standards in public \cite{ref10}. Transit follow-up confirms masses for edge-on systems. Limiting cases behave: face-on orbits vanish, massive close planets dominate, Earth analogues sink beneath jitter. Agreement across mechanics, simulations and survey history supports the baseline, with uncertainty assigned to activity modelling as the dominant frontier.
+
+Periodogram literacy was assumed and reinforced. Peaks indicate candidate periods, aliases mirror true periods through sampling patterns, and false-alarm probabilities depend on noise assumptions that activity violates. Readers should distrust any planet claim presented as a single peak without window function, activity indicators and model comparison. Method sections in detection papers now carry this burden explicitly. Teaching periodogram scepticism alongside Doppler mechanics protects students from headline planets that evaporate under scrutiny.
+
+Units and conventions were standardised: semi-amplitude in metres per second, period in days or years as context suits, minimum mass in Earth or Jupiter masses. Inclination sine is written explicitly wherever true mass is unavailable. Eccentricity and argument of periastron appear only where curve shape matters. Declaring conventions prevents the common slide from minimum mass to mass in popular retelling. Honest labels are part of detection ethics.
+
+Scope excludes atmospheric characterisation except where mass enables density and scale-height inference. Transmission spectroscopy, phase curves and direct imaging deserve separate reviews. The boundary keeps wobble mechanics and stellar noise central, which is where detection credibility is decided. Readers seeking habitability assessment must combine this weighing with radius, orbit, stellar luminosity and atmospheric data from partner methods.
+
+Observing cadence design was treated as part of method, not logistics. Multiple visits per night average oscillations; nightly sampling resolves short periods; seasonal campaigns track rotation; decade baselines capture giants and magnetic cycles. Gaps create aliases that no later analysis fully repairs. Survey proposals therefore simulate cadence against candidate periods and activity timescales before requesting time. The best spectrograph pointed at the wrong rhythm still misses planets, a lesson fitting challenges encode in synthetic sampling \cite{ref5}.
+
+Blind analysis discipline protects against confirmation bias. Pipelines tuned on known planets may overfit noise into similar signals; blind challenges with synthetic injections measure true recovery \cite{ref5}. Pre-registered detection thresholds, held-out data and rival-team replication strengthen extraordinary claims. Astronomy cannot randomise stars, yet it can blind analysts. Methodological maturity in wobble detection now includes these social technologies alongside spectrograph hardware.
+
+Reporting standards were applied to this review's own claims. Amplitudes are semi-amplitudes, masses are minimum masses unless inclination is stated, periods carry alias caution, and Earth-analogue language means mass and period near Earth's, not proven habitability. Such discipline in a review models what detection papers owe readers. Vocabulary is part of instrumentation: sloppy terms inject false certainty as surely as thermal drift injects false velocity.
+
+\section{Development and Discussion}
+Baseline amplitudes explain survey history. Hot Jupiters above 100 metres per second were found first because modest spectrographs could not miss them. Jupiter analogues near 12 metres per second required years of stable measurement. Neptunes at a few metres per second demanded metre-per-second precision and activity care. Earth analogues at 0.09 metres per second remain below routine stellar jitter, which for Sun-like stars sits near a metre per second from granulation and activity. Evidence from fitting challenges shows recovery completeness falling exactly along this amplitude ladder \cite{ref5}. The catalogue's shape is partly nature, partly threshold, and distinguishing the two is survey science.
+
+Period coverage shapes what can be claimed. A four-day planet reveals dozens of cycles per season, averaging noise and exposing aliases quickly. A twelve-year Jupiter analogue demands decade-long instrument stability, calibration continuity and patience through stellar magnetic cycles that mimic its period \cite{ref7}. Surveys therefore combine intensive campaigns for small short-period planets with legacy monitoring for giants. Sampling cadence matters as much as precision: nightly observations alias with Earth's rotation, seasonal gaps with its orbit. Window functions haunt periodograms, and candidate periods near one day or one year deserve special suspicion.
+
+Activity impostors have names and case histories. Spots produce velocity signals at rotation period, evolving as spots grow and decay, unlike a planet's coherent Keplerian phase. Imitator studies show how activity alone can pass naive planet tests \cite{ref3}. Chromospheric indicators and line-shape diagnostics expose many impostors, while photometry tracks spot modulation directly. Change-point analysis recognises when activity regime shifts invalidate stationary noise models \cite{ref9}. The discipline's retractions, though painful, mark maturation: wobble claims now face adversarial review before announcement, and extraordinary small-planet claims require extraordinary vetting.
+
+Joint inference improves both detection and characterisation. Photometry constrains rotation, spot evolution and, for transiting systems, radius and inclination. Spectroscopy supplies mass. Frameworks fitting both together propagate uncertainties honestly and let activity models learn from brightness what to expect in velocity \cite{ref8}. Activity forecasts could optimise scheduling, observing when predicted jitter is low \cite{ref2}. Oscillation filtering removes known short-period noise before planet search \cite{ref6}, and convective-noise simulations set expectations for granulation floors \cite{ref4}. Each layer shaves noise, yet none abolishes the star's restlessness; they negotiate with it.
+
+Earth-analogue prospects concentrate the field's ambition and caution. Instruments approach tens of centimetres per second precision, yet stellar surfaces jitter at larger amplitudes with correlated structure that averaging reduces slowly. A credible Earth twin claim will need years of dense sampling, simultaneous activity indicators, multi-instrument confirmation, and statistical evidence surviving alternative noise models. Re-examination of a claimed sub-Venus planet shows how amplitude significance evaporates under stricter modelling \cite{ref10}. The prize, a weighed Earth around a Sun-like star, justifies the rigour. Premature claims, retracted, tax public trust more than patience costs.
+
+Target selection is quiet strategy. Slowly rotating, old, chromospherically quiet stars minimise activity jitter. Bright stars deliver photons for precision. Red dwarfs amplify wobble per planet mass and place habitable zones at short periods, easing detection, while their flares and spots complicate spectra. Metal-rich stars historically favoured giant planets, biasing early surveys. Each choice trades signal, noise and astrophysical interest. Survey design is therefore experimental philosophy: decide which planets one is prepared to find, and which impostors one is prepared to reject, before the first spectrum is taken.
+
+Multi-planet systems reward and punish analysis. Resonant chains produce interleaved wobbles whose periods ratio-lock, aiding confirmation. Non-resonant systems hide small planets beneath giants' signals until subtraction reveals them. Model comparison must penalise complexity, lest noise be promoted to planets one Keplerian at a time. Fitting challenges quantify these risks with synthetic systems \cite{ref5}. Architecture results, packed inner systems, eccentric giants, desert regions, emerge only after detection biases are modelled. The wobble catalogue is a filtered view of planetary reality, and the filter is part of the science.
+
+What wobble detection cannot do defines its partnerships. It yields minimum mass, not radius, composition or atmosphere. Transits give radius and inclination; direct imaging separates wide companions; astrometry measures sky-plane wobble and true mass; microlensing finds cold planets in bulk. Combined methods convert candidate to characterised world, density to composition hints, orbit to climate context. Radial velocity remains the weighing scale among them, indispensable and insufficient. A planet claim mature enough for textbooks usually carries signatures from more than one technique, or extraordinary care within one.
+
+Survey completeness shapes demographic conclusions. Occurrence rates correct for planets missed because amplitude, period or activity hid them, using injection-recovery tests on real data. Without correction, catalogues would claim giants dominate because giants are findable. Corrected demographics show small planets abound, a conclusion radial velocity and transit surveys reached together. Detection thresholds are thus scientific instruments themselves, requiring calibration like spectrographs. What surveys cannot see, modelled honestly, informs what exists.
+
+Follow-up observations decide candidate fates. Additional seasons test phase coherence; activity indicators test impostor hypotheses; transit searches test inclination; imaging excludes stellar companions masquerading as planets. Candidate lists from transit surveys queue for radial-velocity weighing, telescope time allocated by expected amplitude. A candidate that survives follow-up graduates; one that fades teaches noise modelling. Publication of non-detections and retractions, though unglamorous, maintains the catalogue's integrity.
+
+Red dwarf hosts concentrate opportunity and difficulty. Lower stellar mass amplifies wobble, habitable zones sit at short periods with frequent cycles, and nearby red dwarfs are numerous. Flares, spots and molecular spectral complexity fight back, pushing detection into near-infrared spectrographs where activity contrast differs. Several celebrated small planets orbit red dwarfs, each claim vetted against fierce activity. The path to Earth analogues may run through these small red suns rather than solar twins.
+
+Data archives multiply discovery value. Legacy spectra reanalysed with improved pipelines and activity models yield new planets from old photons, and refute old claims with better noise treatment. Open data policies let rival teams test candidate robustness, as disputed-claim literature demonstrates \cite{ref10}. Instrument calibration history must accompany spectra, or reanalysis inherits unknown systematics. Astronomy's memory, properly archived, appreciates rather than depreciates, provided provenance is preserved.
+
+Public communication carries special responsibility. Artist impressions show planets never imaged, minimum masses become masses, habitable zone becomes habitable. Each simplification taxes trust when corrections arrive. Communicators should carry amplitude, period, minimum-mass caveat and activity vetting in plain language. Wonder survives honesty easily; a star wobbling at walking pace because an unseen giant pulls it needs no exaggeration. Precision in language is part of precision astronomy.
+
+Instrument generations mark sensitivity eras. Iodine-cell spectrographs reached metres per second; stabilised echelle instruments reached below one; laser-comb calibrated systems approach tens of centimetres per second. Each generation redefined the smallest credible planet and forced re-examination of earlier claims near threshold. Cross-instrument offsets, however, can inject false long-period signals when datasets merge, demanding overlap observations and careful zero-point modelling. Progress is real and lumpy, arriving with hardware, calibration and pipeline together.
+
+Stellar rotation periods measured photometrically now accompany velocity surveys routinely. Knowing rotation tells analysts where activity signals should appear and which candidate periods are suspect. Spot lifetimes, differential rotation and facular contributions refine expectations through simulations \cite{ref4}. Activity forecasts promise scheduling around predicted jitter maxima \cite{ref2}. The star is monitored as a variable in its own right, not treated as a lamp with inconvenient noise. Planet detection has become stellar astrophysics with planetary payoff.
+
+Habitable-zone context requires stellar luminosity and planet orbit, not mass alone. A weighed planet at known period around a characterised star receives an insolation estimate, the first climate clue. Eccentricity modulates seasons and tidal heating; stellar activity threatens atmospheres with flares and wind. Radial velocity contributes mass and orbit to that assessment, while radius and atmosphere await other methods. Calling a wobble detection habitable from mass and period alone overclaims; calling it a weighed world in the temperate zone is exact and still thrilling.
+
+False-positive taxonomy deserves explicit teaching. Activity cycles, rotation harmonics, sampling aliases, instrumental drift, blended binary light and telluric contamination each produce periodic velocity-like signals. Vetting checklists test candidates against every family, using indicators, line shapes, chromaticity, photometry and multi-instrument consistency \cite{ref3}\cite{ref10}. A candidate surviving the full taxonomy earns provisional belief, always revisable with more data. Science here is elimination of impostors until planet remains the least implausible explanation.
+
+Cost and telescope-time economics shape the catalogue. Precision radial velocity demands many nights on large telescopes for small planets, competing with all other astronomy. Survey strategy therefore targets stars where amplitude, brightness and quietness maximise information per hour. Queue scheduling, robotic telescopes and dedicated spectrographs improve cadence. Funding decisions implicitly choose which planet populations humanity will know first. Demographics carry those choices as surely as they carry nature's architecture.
+
+Climate and atmosphere follow-up depends on mass quality. Density from mass and radius separates rocky, water-rich and gas-enveloped worlds; surface gravity sets atmospheric scale height for transmission spectra. A sloppy minimum mass or activity-contaminated amplitude therefore propagates into composition claims. Precision weighing is not bookkeeping after discovery; it is the foundation on which habitability discussion stands or collapses. Survey teams rightly spend seasons refining masses of benchmark planets whose atmospheres telescopes will probe.
+
+Stellar twins and solar analogues serve as calibration parables. The Sun's own wobble, dominated by Jupiter and activity cycle, shows what alien astronomers would infer about us: a giant planet easily, Earth almost impossibly, activity confusing both. Sun-as-star observations, reflecting sunlight off the Moon or asteroids into spectrographs, test pipelines on known truth. Such benchmarks humble Earth-analogue claims better than any simulation, because the answer key is our own planetary system.
+
+Machine learning enters pipeline and vetting alike. Classifiers flag activity-contaminated signals, neural networks emulate expensive activity simulations, and anomaly detection hunts instrumental systematics. Training data, however, encode past biases, and flexible models can learn to manufacture planets from noise if validation is careless. Blind challenges remain the antidote, testing algorithms on synthetic truth \cite{ref5}. Artificial intelligence will assist wobble detection exactly to the extent that its false alarms are measured, not assumed away.
+
+Long-baseline legacy surveys carry irreplaceable value. Instruments retire, teams disperse, yet spectra spanning decades constrain Jupiter analogues and magnetic cycles that no new survey can shortcut. Preserving calibration, pipelines and observing logs is therefore planetary science infrastructure. Reanalysis with activity models unavailable at acquisition can extract planets from archived photons or retire claims they once supported. Time is an instrument component, and archives are its storage medium.
+
+Target-of-opportunity follow-up links wobble detection to transient and time-domain astronomy. Microlensing events, transit alerts and gravitational-wave counterparts request rapid spectroscopy, while planet candidates request patient seasons. Scheduling both on shared telescopes tests observatory priorities. Radial-velocity planet work, slow and cumulative, must defend its cadence against urgent science, because gaps become aliases and aliases become false planets. Patience needs institutional protection.
+
+Open-source pipelines democratise scrutiny. Public code for periodograms, Keplerian fitting, Gaussian-process activity and model comparison lets independent teams reproduce or challenge claims from archived spectra. Versioned software and data provenance become part of detection evidence, as important as telescope aperture. A planet that only one private pipeline can see remains provisional. Reproducibility is the final spectrograph, calibrating belief itself.
+
+\section{Conclusion}
+An exoplanet detected through the periodic wobble of its distant host star is weighed by Doppler-shifted starlight. Centre-of-mass mechanics sets amplitude by planet mass, period, stellar mass and inclination: hot Jupiters exceed 100 metres per second, Jupiter analogues reach about 12, Earth analogues whisper at 0.09 beneath stellar jitter. Eccentricity shapes curves, sampling aliases haunt periodograms, and spots, granulation and magnetic cycles imitate planets with increasing sophistication. Fitting challenges, activity indicators, joint photometric inference and adversarial vetting separate worlds from impostors. Minimum mass remains the honest product until transits or astrometry supply inclination.
+
+The contribution here is to bind orbital mechanics to detection epistemology in one account. A new approach to planet claims follows: demand amplitude, coherence, activity acquittal and model-comparison survival before naming a wobble a world. Limits remain, since Earth analogues await quieter stars, better instruments and longer baselines, and every noise model risks absorbing the signal it seeks. Still, the core endures. Stars wobble because planets pull them, spectra record the pull, and careful astronomers learn, planet by planet, how common other worlds truly are.
+
+Teachers can stage the wobble with a rotating demonstration, spectral-line diagrams and amplitude scaling exercises \cite{ref1}. Students compute Jupiter and Earth signals, compare with walking speeds, and debate what evidence would convince them. Activity impostors introduce scientific scepticism inside an exciting topic, a rare and valuable combination. Few lessons unite gravitation, Doppler shift, statistics and critical thinking so naturally.
+
+Survey teams should budget vetting as generously as observing. Activity monitoring, blind pipeline tests, injection-recovery and multi-instrument confirmation cost telescope time that could chase new candidates, yet they protect catalogue credibility. Earth-analogue claims especially must arrive with impostor rejection already performed. The field's maturity will be measured not by smallest amplitude claimed, but by smallest amplitude believed for good reason.
+
+Future instruments will press toward centimetre-per-second stability, yet stellar surfaces will still boil, spot and cycle. The frontier is therefore joint: hardware precision plus activity modelling plus patient cadence. Earth analogues may emerge first around quiet red dwarfs or through combined transit and wobble campaigns on bright stars. Whenever the claim arrives, its credibility will rest on impostor elimination documented in public. That standard, forged through retractions and challenges, is the field's real instrument.
+
+Readers evaluating the next planet headline can apply this review directly. Ask amplitude against jitter, period against rotation and sampling aliases, minimum mass against inclination, activity indicators against Keplerian coherence, and model comparison against flexible noise. If answers are present and survive scepticism, celebrate. If absent, wait. Stars will keep wobbling, planets will keep pulling, and careful listening will keep converting rhythm into worlds.
+
+The stars will not quieten for our convenience. Granulation will boil, spots will rotate, cycles will turn, and planets will pull through the noise at amplitudes set by mass and period. Instruments and inference must meet that reality halfway, with calibration, cadence and scepticism. Each credible detection is therefore a small victory over astrophysical static, earned by distinguishing barycentric rhythm from surface weather. The catalogue grows at the speed of that distinction.
+
+Weighing unseen worlds by wobbling starlight remains one of astronomy's most elegant ideas, and elegance has survived contact with noise by becoming discipline. Hot Jupiters shout, Earth analogues whisper, activity impostors mimic both. Between shout and whisper, careful spectroscopists keep listening, season after season, until rhythm either dissolves into stellar weather or stands revealed as a planet. That patience is the method's true precision instrument.
+
+Students should remember the amplitude ladder and the impostor list together. Hot Jupiters over 100 metres per second, Jupiter analogues near 12, Earth analogues near 0.09, against spots, granulation and cycles imitating each rung. That pairing, signal scale with noise taxonomy, is the mature form of the wobble idea. Detection is not merely measuring rhythm; it is proving rhythm's cause.
+
+The next credible Earth analogue, whenever announced, will likely arrive with years of spectra, activity indicators, blind tests and rival-pipeline confirmation attached. Celebrate it then, precisely because celebration was withheld from weaker claims. Stars wobble, planets pull, impostors mimic, and disciplined listening separates them. That separation, repeated across thousands of stars, is how humanity is learning the census of other worlds. Listening carefully, season after season, is how whispering Earths will eventually be separated from stellar weather, and how the census of planets will earn the trust that wonder wants to place in it. Until then, hot Jupiters will shout, Jupiter analogues will speak clearly, Earth analogues will whisper beneath activity, and astronomers will keep the disciplined patience that turns periodic wobble into weighed worlds rather than wished ones. The star keeps wobbling either way; science is learning which wobbles deserve the name planet, and proving it in public with spectra, indicators and time. That proof, repeated star by star, is how an unseen planet becomes part of the known universe rather than a periodic hope in noisy light. Rhythm, cause and evidence must align before the wobble earns its world. Careful listening will keep aligning them, one host star and one periodic wobble at a time, across the growing census of exoplanets. The wobble is small, the claim is large, and the evidence must be larger still before belief is warranted. That is the discipline, and the delight, of weighing worlds by starlight. Patience makes the whisper credible.
+
+\begin{table}[htbp]\centering\caption{Illustrative radial velocity amplitudes for declared planet cases. Source: Scaling calculations from the masses and periods declared in the Approach section.}\begin{tabular}{lll}\toprule Case & Period & Semi amplitude \\ Jupiter analogue & 11.9 years & 12 m/s \\ Hot Jupiter & 4 days & over 100 m/s \\ Earth analogue & 1 year & 0.09 m/s \\ \bottomrule\end{tabular}\end{table}
+\begin{equation}K \propto M_p \sin i / (P^{1/3} M_*^{2/3})\end{equation}
+\begin{equation}\Delta\lambda/\lambda = v_r/c\end{equation}
+\begin{equation}a_* = a (M_p/M_*)\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No telescope time, proprietary spectra or unpublished planet candidates were used for this review. Detection discussion follows published claims and their vetting literature.
+\paragraph{Funding} No external funding supported this review of radial-velocity exoplanet detection.
+\paragraph{Conflict of Interest} The author declares no conflict of interest concerning spectrograph manufacturers, observatories or survey teams.
+\paragraph{Data Availability} Sources are identified by DOI in the reference list. Amplitude figures follow from the declared planet cases and scaling relations in the text.
+\paragraph{Author Contributions} The author selected the detection and stellar-activity sources, declared the illustrative planet cases, performed amplitude comparisons, and wrote the manuscript.
+\paragraph{License} This article is distributed under the CC BY 4.0 license.
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Choopan, W., Liewrian, W., Ketpichainarong, W., Panijpan, B. (2016). A demonstration device to simulate the radial velocity method for exoplanet detection. \textit{Physics Education}. \href{https://doi.org/10.1088/0031-9120/51/4/044001}{https://doi.org/10.1088/0031-9120/51/4/044001}
+\bibitem{ref2} Sairam, L., Triaud, A. H. M. J. (2022). The need for a public forecast of stellar activity to optimize exoplanet radial velocity detections and transmission spectroscopy. \textit{Monthly Notices of the Royal Astronomical Society}. \href{https://doi.org/10.1093/mnras/stac1446}{https://doi.org/10.1093/mnras/stac1446}
+\bibitem{ref3} Nava, C., López-Morales, M., Haywood, R. D., Giles, H. A. C. (2019). Exoplanet Imitators: A Test of Stellar Activity Behavior in Radial Velocity Signals. \textit{The Astronomical Journal}. \href{https://doi.org/10.3847/1538-3881/ab53ec}{https://doi.org/10.3847/1538-3881/ab53ec}
+\bibitem{ref4} Sulis, S., Mary, D., Bigot, L. (2020). 3D magneto-hydrodynamical simulations of stellar convective noise for improved exoplanet detection. \textit{Astronomy \& Astrophysics}. \href{https://doi.org/10.1051/0004-6361/201937105}{https://doi.org/10.1051/0004-6361/201937105}
+\bibitem{ref5} Dumusque, X. (2016). Radial velocity fitting challenge. \textit{Astronomy \& Astrophysics}. \href{https://doi.org/10.1051/0004-6361/201628672}{https://doi.org/10.1051/0004-6361/201628672}
+\bibitem{ref6} Chaplin, W. J., Cegla, H. M., Watson, C. A., Davies, G. R., Ball, W. H. (2019). Filtering Solar-Like Oscillations for Exoplanet Detection in Radial Velocity Observations. \textit{The Astronomical Journal}. \href{https://doi.org/10.3847/1538-3881/ab0c01}{https://doi.org/10.3847/1538-3881/ab0c01}
+\bibitem{ref7} Dumusque, X., Lovis, C., Udry, S., Santos, N. C. (2010). Stellar noise and planet detection. II. Radial-velocity noise induced by magnetic cycles. \textit{Proceedings of the International Astronomical Union}. \href{https://doi.org/10.1017/s1743921311021090}{https://doi.org/10.1017/s1743921311021090}
+\bibitem{ref8} Günther, M. N., Daylan, T. (2021). Allesfitter: Flexible Star and Exoplanet Inference from Photometry and Radial Velocity. \textit{The Astrophysical Journal Supplement Series}. \href{https://doi.org/10.3847/1538-4365/abe70e}{https://doi.org/10.3847/1538-4365/abe70e}
+\bibitem{ref9} Simola, U., Bonfanti, A., Dumusque, X., Cisewski-Kehe, J., Kaski, S., Corander, J. (2022). Accounting for stellar activity signals in radial-velocity data by using change point detection techniques. \textit{Astronomy \& Astrophysics}. \href{https://doi.org/10.1051/0004-6361/202142941}{https://doi.org/10.1051/0004-6361/202142941}
+\bibitem{ref10} Rajpaul, V. M., Barragán, O., Zicher, N. (2024). A non-zero Doppler amplitude is not enough: revisiting the putative radial velocity detection of sub-Venus exoplanet L 98-59b. \textit{Monthly Notices of the Royal Astronomical Society}. \href{https://doi.org/10.1093/mnras/stae778}{https://doi.org/10.1093/mnras/stae778}
+\end{thebibliography}
+\end{document}
