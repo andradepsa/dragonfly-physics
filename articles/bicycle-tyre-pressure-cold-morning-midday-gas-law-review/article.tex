@@ -1,0 +1,272 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Physics (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-3OW56yTae7Kv
+% Published: 21 December 2026, 18:08 UTC (GMT) (2026-12-21T18:08:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHYSICS}
+\fancyhead[R]{\small\sffamily\color{dggray}Review}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Bicycle tyre pressure from a cold morning to midday and the gas laws in daily use},pdfauthor={Dragonfly Journal of Physics},
+  pdfsubject={Dragonfly Journal of Physics},pdfkeywords={bicycle tyre, gas law, absolute pressure, temperature, rolling resistance, absolute temperature}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHYSICS\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Review\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Bicycle tyre pressure from a cold morning to midday and the gas laws in daily use\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 21 December 2026, 18:08 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT102 · Thermodynamics, Mechanics\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this review is to explain why bicycle tyre pressure rises from a cold morning to midday and how that change affects riding. The approach combines ideal gas relations, absolute pressure accounting, tyre mechanics, and research on temperature dependent rolling resistance. A worked example shows that a tyre inflated to 400 kilopascals gauge at 5 degrees Celsius reaches about 454 kilopascals gauge if the enclosed air warms to 35 degrees Celsius at constant volume and mass. The evidence reviewed shows that pressure change is only part of the story, because rubber stiffness, casing deformation, road surface, load, and tyre width also govern rolling resistance and grip. Cold rubber can increase energy loss even when pressure is correct, while excessive pressure can reduce comfort and contact on rough surfaces. The conclusion is that riders should set pressure with absolute temperature in mind, measure under consistent conditions, and adjust for load, surface, and tyre limits rather than chasing a single number. This contribution extends gas laws from classroom cylinders to a flexible, leaking, sun warmed tyre whose volume and material properties change during use.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} bicycle tyre, gas law, absolute pressure, temperature, rolling resistance, absolute temperature}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-3OW56yTae7Kv} (\url{https://d-fly.pages.dev/r/Dragonfly-3OW56yTae7Kv})\\[3pt]
+\textbf{Published:} 21 December 2026, 18:08 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Bicycle tyre pressure from a cold morning to midday and the gas laws in daily use. Dragonfly Journal of Physics. Published 21 December 2026, 18:08 UTC (GMT). \texttt{Dragonfly-3OW56yTae7Kv}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A cyclist pumps a tyre in a cold garage before sunrise and checks the gauge again after a midday stop. The reading is higher, although no air has been added. The change can look like a faulty gauge or a mysterious gain of air. In fact, the enclosed gas has warmed, molecular speeds have increased, and collisions with tyre and rim walls transfer more momentum. The problem is to predict the pressure rise correctly and to judge whether it matters for comfort, grip, rolling resistance, and safety.
+
+Recent simulation work shows that bicycle tyre temperature and rolling resistance change transiently with ambient conditions, speed, heating, and cooling \cite{ref1}. Experimental work likewise finds that inflation pressure and temperature are major influences on rolling resistance, with cold conditions increasing losses \cite{ref2}. Those findings widen the question beyond gas law arithmetic. A tyre is a pressurised flexible structure whose rubber and casing properties depend on temperature. Pressure, material stiffness, and contact patch evolve together during a ride.
+
+The objective of this review is to connect absolute temperature, gauge pressure, and tyre behaviour in one account. It asks why Celsius temperatures cannot be inserted directly into a pressure ratio, why gauge pressure rises by a larger percentage than absolute pressure, and why volume is not perfectly constant. It also asks when a rider should inflate below a target in anticipation of warming, and when that advice becomes unsafe or unnecessary. The contribution is a practical gas law model with explicit limits.
+
+Morning to midday warming has several sources. Ambient air temperature rises, sunlight heats tyre and rim, road surface radiates and conducts heat, and repeated casing deformation converts mechanical energy into heat. Braking on a descent can heat rims strongly, especially with rim brakes. A tyre left in sun beside a cafe can warm without rolling. Conversely, wind and shade cool the surface. Internal air temperature is therefore not identical to weather temperature, and it may lag behind rapid external changes.
+
+A common error is to calculate pressure ratio using Celsius values. Warming from 5 to 35 degrees Celsius is not a sevenfold temperature increase. Absolute temperatures are about 278 and 308 kelvin, whose ratio is near 1.108. Absolute pressure rises by about ten point eight percent at constant volume and mass. Gauge pressure rises more in percentage terms because atmospheric pressure must be subtracted after scaling. Correct accounting prevents both panic and complacency.
+
+Another error treats the tyre as a rigid bottle. Casing stretches under pressure, bead and rim constrain shape, and load flattens the contact patch. Volume changes slightly with pressure, temperature, and rider weight. Air also permeates through tube or tubeless casing and can leak at valves. These effects modify the ideal ratio, usually by small amounts over a morning. They become important for precise testing, long storage, altitude travel, and tyres operated near maximum pressure.
+
+Pressure affects more than hardness felt by thumb. It sets contact patch size, casing deformation, rim protection, grip, comfort, and rolling loss. Too little pressure allows excessive flexing, heat build up, pinch flats with inner tubes, rim damage, and vague steering. Too much pressure reduces contact patch, increases vibration on rough roads, and can reduce grip and comfort. The best pressure depends on tyre width, load, surface, speed, and whether the system uses inner tubes or tubeless sealant.
+
+This review separates gas state, tyre structure, and road interaction. Gas state predicts pressure from temperature, volume, and amount of air. Structure translates pressure into shape and stress. Road interaction converts deformation and vibration into energy loss and grip. Keeping those layers apart explains why a correct gas calculation does not by itself identify the fastest or safest pressure for a given rider and surface.
+
+Tyre pressure also changes with rider load in a subtle way. Sitting on the bicycle deforms the tyre and reduces enclosed volume slightly, tending to raise pressure. The effect is usually small compared with temperature change, but it matters for precise laboratory measurement. A gauge reading taken with wheel unloaded is not identical to operating state under load. Contact patch shape, casing tension, and rim forces all depend on that load. Reporting whether pressure was measured loaded or unloaded is part of reproducible tyre science \cite{ref2}.
+
+Seasonal change creates a larger version of the morning problem. A tyre inflated indoors in winter and ridden in summer heat operates at higher pressure. A tyre set during a hot afternoon and checked on a cold morning appears to have lost air. Riders may add air repeatedly in autumn and bleed it in spring without recognising temperature as the cause. A simple log with date, temperature, and gauge reading can separate seasonal gas behaviour from slow leakage \cite{ref1}.
+
+Casing tension rises with pressure and tyre radius. A wide tyre at moderate pressure can have substantial casing tension because radius is larger. Rim sidewalls and bead seats must resist forces trying to expand the tyre. Hookless rims rely on precise bead diameter and pressure limits. Temperature rise therefore matters more when a system is already near its rated maximum. Safety margin should account for gauge error, sun heating, altitude, and braking heat, not only the number shown during inflation \cite{ref3}.
+
+Puncture risk also changes with pressure and temperature. Higher pressure can make casing less able to envelop sharp objects, while lower pressure can allow rim strikes and pinch damage. Cold rubber may cut or crack differently from warm rubber. Sealant viscosity and sealing speed vary with temperature. A pressure chosen only for rolling resistance may be poor for debris strewn roads. Durability is part of optimisation, especially for commuting and touring where a flat costs more than a few watts \cite{ref2}.
+
+A classroom demonstration can use a sealed syringe or bottle to show pressure temperature proportionality safely. Students then apply the same relation to tyre data and explain deviations. The contrast teaches that a model can be correct within assumptions while a real system adds flexibility and leakage. Measuring pressure at refrigerator, room, and warm water temperatures gives a clear kelvin relationship. Safety requires modest pressures and containers rated for the experiment. The bicycle tyre becomes an application, not the first test vessel \cite{ref4}.
+
+Unit discipline is part of the lesson. Kilopascals, bar, and pounds per square inch are common in cycling, while physics calculations prefer pascals and kelvin. Converting units incorrectly can create apparent pressure changes larger than temperature effects. A rider travelling between countries may meet different gauges and recommendations. Recording units with every measurement is elementary but essential. The gas law does not care which unit is chosen, provided absolute pressure and temperature are consistent \cite{ref4}.
+
+\section{Theoretical Background}
+The ideal gas law relates pressure, volume, amount of substance, and absolute temperature. Air in a bicycle tyre at ordinary pressure is close enough to ideal for everyday calculations. At constant volume and mass, pressure is proportional to absolute temperature. The proportionality uses absolute pressure, not gauge pressure. A pump gauge reads difference from surrounding atmosphere, so atmospheric pressure must be added before applying the ratio and subtracted afterwards to return to gauge reading.
+
+Temperature must be expressed in kelvin because gas molecular kinetic energy scales with absolute temperature. Zero degrees Celsius is not zero thermal motion. It is about 273 kelvin. Warming from 278 to 308 kelvin is a modest fractional change, even though the Celsius numbers differ by thirty degrees. This is the central numerical lesson. Many everyday temperature changes feel large to skin while producing only moderate fractional changes in gas pressure.
+
+Volume constancy is an approximation. Tyre casing is reinforced by fabric cords, so expansion is limited but not zero. As pressure rises, casing tension rises and volume grows slightly, reducing pressure rise below the rigid container prediction. Rider load deforms the tyre and changes enclosed volume distribution, although total volume change is modest. Temperature also affects rubber and cord stiffness. A precise model couples gas law with casing mechanics rather than treating volume as a fixed constant.
+
+Amount of air can change through permeation and leaks. Butyl inner tubes lose air slowly, latex tubes faster, and tubeless systems depend on sealant, bead seating, valve core, and rim tape. A pressure rise from warming can mask a slow leak during the day, followed by an apparently sudden low reading next morning. Temperature correction is therefore essential when diagnosing leaks. Comparing gauge readings at different temperatures without correction can create false conclusions.
+
+Rubber viscoelasticity explains temperature dependent rolling resistance. As tyre rolls, casing and tread deform entering the contact patch and recover leaving it. Recovery is incomplete and delayed, so part of mechanical energy becomes heat. Cold rubber is stiffer and more dissipative in relevant ranges, increasing rolling loss. Research on ambient temperature shows that this material effect can rival or exceed pressure effects below freezing \cite{ref2}. Warming during riding can therefore reduce resistance through both pressure rise and rubber softening.
+
+Contact patch mechanics link pressure to load. For a given wheel load, lower pressure generally produces a larger patch and more casing deflection. Higher pressure produces a smaller patch and less deflection on smooth surfaces. On rough surfaces, excessive pressure causes the whole bicycle and rider to vibrate, dissipating energy in body and components. Rolling resistance measured on a smooth drum may therefore favour pressures that are slower or less comfortable on real roads. Surface roughness changes the optimum.
+
+Mechanical characteristics of bicycle tyres vary with road temperature, affecting stiffness, cornering behaviour, noise, and rolling resistance \cite{ref5}. Temperature gradients also matter. Tread surface may be warmed by sun and road while internal air remains cooler. Sidewalls flex and generate heat. Rim temperature can differ from tyre air, especially after braking. A single temperature in the gas law is an average state variable, not a map of every material point.
+
+Aerodynamic and rolling resistance both consume rider power, and field methods can separate them by measuring power and speed relationships \cite{ref6}. Pressure changes mainly affect rolling and vibration losses, while rider position dominates aerodynamic drag at higher speed. Confusing these terms leads to poor experiments. A pressure test conducted at varying speed, wind, or position may attribute aerodynamic changes to tyres. Controlled testing must hold or model those variables.
+
+Safety limits are set by tyre, rim, and system compatibility. Maximum pressure printed on a tyre may exceed a rim limit, especially with hookless rims and tubeless setups. Temperature rise, altitude change, and gauge error consume margin. Minimum pressure is set by rim strike risk, bead retention, steering stability, and casing damage. Gas law prediction should be used to stay inside manufacturer limits, not to justify exceeding them because a calculation suggests the tyre might survive.
+
+Water vapour inside the tyre adds a small correction. Pumped air contains humidity, and saturation vapour pressure rises rapidly with temperature. In a sealed tyre, water vapour partial pressure can increase faster than dry air pressure. Liquid water or sealant can supply more vapour as temperature rises. The effect is usually minor at bicycle pressures, but it illustrates that the gas mixture is not perfectly dry. Precision models should state humidity assumptions, especially when comparing laboratory and field measurements \cite{ref4}.
+
+Heat conduction through rim and tyre determines how quickly internal air follows environment. Aluminium rims conduct heat readily, carbon rims have different thermal paths, and sealant adds thermal mass. Sunlight heats one side of a parked wheel more than the other. Rolling mixes internal air and exposes new tread to road and sun. Average gas temperature is therefore a dynamic variable with lag. A pressure reading immediately after stopping may differ from one taken after the bicycle stands in shade \cite{ref1}.
+
+Friction physics helps separate grip from rolling loss. Rolling resistance is mainly hysteresis in deforming material, not sliding friction at the contact patch. Grip depends on adhesion, deformation, surface roughness, water film, and rubber compound. Persson style friction theory emphasises multiscale contact and viscoelastic response \cite{ref7}. A tyre can have low rolling loss and adequate grip, or high grip and high loss, depending on compound and construction. Pressure influences both through patch size and casing deformation, but it is not the only variable.
+
+Wet roads add a water film that must be displaced by tread and contact pressure. Bicycle tyres generally do not aquaplane like car tyres at ordinary speeds because contact pressure is high and patch is narrow. Wet grip still falls because rubber road adhesion and surface contamination change. Lower pressure may enlarge patch and improve conformity, within rim safety limits. Temperature affects compound softness and therefore wet grip. Morning dew, cold rubber, and painted road markings form a hazardous combination \cite{ref5}.
+
+Tyre pressure recommendations based only on rider weight are incomplete. Weight distribution between wheels, tyre width, casing construction, rim width, surface, speed, and luggage all matter. Front and rear tyres often need different pressures because load differs. A rear tyre carrying more load may need higher pressure for rim protection, while front pressure affects steering and comfort. Temperature rise applies to both, but operating margin and optimum differ by wheel. A single number for both tyres is convenience, not physics \cite{ref3}.
+
+Surface roughness can reverse pressure ranking. On smooth track, high pressure minimises casing deformation. On coarse chip seal, lower pressure allows tyre to absorb texture instead of lifting rider and bicycle. Energy lost in vibration can exceed casing hysteresis saved by pressure. This is why modern road tyres are wider and run lower pressures than older narrow setups. Temperature softening of rubber further changes the balance during a ride \cite{ref2}.
+
+\section{Approach}
+This review uses a structured narrative approach with worked ideal gas examples. Sources were selected for tyre temperature, rolling resistance, mechanical characteristics, cycling economy, and field measurement. Inclusion required a defined pressure, temperature, load, or resistance variable. General thermodynamics and friction texts supplied governing relations and material context. Manufacturer limits were treated as constraints rather than research findings. The aim was to produce a reproducible calculation and a balanced interpretation for riders and students.
+
+The baseline example assumes atmospheric pressure of 101 kilopascals, constant volume, constant amount of air, and uniform internal temperature. Cold gauge pressures of 300, 400, and 600 kilopascals are warmed from 5 to 35 degrees Celsius. Additional cases warm from 15 to 35 and from 5 to 25 degrees. Absolute pressure is scaled by kelvin temperature ratio. Results are reported as gauge pressure because that is what a rider measures, while the calculation explicitly shows the atmospheric correction.
+
+Sensitivity analysis varies volume expansion, leakage, gauge error, and internal temperature uncertainty. A one percent volume increase reduces pressure rise by roughly one percent of absolute pressure, about five kilopascals in the 400 kilopascal example. A five kelvin error in internal temperature changes predicted gauge pressure by about nine kilopascals. Gauge error of ten kilopascals can therefore rival a modest temperature effect. These uncertainties argue for consistent measurement practice rather than false precision.
+
+Literature on cycling economy was used to check whether pressure effects are always physiologically detectable. Early treadmill work found little change in oxygen uptake across a range of high pressures under controlled conditions \cite{ref8}. Field power meter methods later showed measurable rolling resistance differences between lower and higher pressures \cite{ref6}. The contrast illustrates measurement context. Surface, speed, tyre construction, and outcome variable determine whether a pressure change matters enough to detect.
+
+Temperature studies were compared by mechanism. Simulation can track transient tyre temperature and energy demand as ambient conditions change \cite{ref1}. Pendulum or drum experiments isolate rolling resistance under controlled load and temperature \cite{ref2}. Mechanical testing examines stiffness and cornering properties as road temperature varies \cite{ref5}. Together they show that pressure is one variable in a coupled thermal mechanical system. No single bench test captures sun, wind, road roughness, rider vibration, and braking heat at once.
+
+The approach distinguishes inflation pressure, operating pressure, and optimum pressure. Inflation pressure is set with a pump at a known temperature. Operating pressure evolves with warming, leakage, altitude, and load. Optimum pressure depends on surface, tyre width, rider mass, speed, grip, comfort, and puncture risk. A rider who sets a number in a cold garage and never rechecks it may operate at a different pressure by midday. A rider who chases optimum without respecting rim and tyre limits may create a safety problem.
+
+Limitations are explicit. The gas example assumes dry air, uniform temperature, and no phase change of water vapour inside the tyre. Humid air pumped into a tyre adds a small vapour pressure term that changes with temperature. Sealant, tube material, casing stretch, and rim heating are treated qualitatively. Rolling resistance values are not universal because tyre model, width, load, surface, and speed matter. The review gives a method for estimation and interpretation, not a personal pressure prescription.
+
+Gauge accuracy deserves explicit attention. Many pump gauges are convenient indicators rather than calibrated instruments. Digital gauges can be precise but still depend on sealing, valve type, and battery state. Removing the gauge releases a small amount of air, especially from low volume road tyres. Repeated checking can itself lower pressure. A consistent method matters more than chasing decimal places. For research, calibrated transducers and temperature sensors should replace thumb feel and uncalibrated pump dials \cite{ref6}.
+
+Experimental design for pressure testing must control wind, speed, rider position, surface, tyre temperature, and load. Aerodynamic drag can swamp rolling differences at high speed, while vibration losses appear on rough surfaces. Power meter field methods can separate terms when protocol is careful \cite{ref6}. Drum tests isolate casing loss but omit rider vibration. The best evidence combines bench, drum, and road measurements while stating what each method cannot see.
+
+Thermodynamic textbooks treat ideal gas processes with rigid boundaries and equilibrium states \cite{ref4}. A bicycle tyre violates those simplifications in instructive ways. Boundary moves, temperature is nonuniform, gas leaks slowly, and material properties change. The correct response is not to abandon the model, but to add correction terms and uncertainty. That is how physics progresses from classroom cylinder to engineered system. Each assumption becomes a question that can be measured.
+
+Bicycling science integrates rider power, aerodynamics, rolling resistance, gearing, and handling \cite{ref3}. Pressure sits at the intersection of those topics. It affects energy loss, comfort, vibration, steering, and puncture risk. A narrow focus on watts can miss safety and enjoyment, which determine whether a person rides at all. The best pressure for a race on smooth pavement may be wrong for a loaded tour on broken roads. Context is not an excuse for vagueness. It is a set of variables to state.
+
+Uncertainty should be reported as a range. If internal temperature rise is uncertain by ten kelvin, predicted pressure rise for the baseline tyre is uncertain by roughly eighteen kilopascals. If gauge error is ten kilopascals, total uncertainty can exceed the effect being discussed. That does not make measurement useless. It means decisions should use margins and repeated consistent checks. Near a maximum limit, uncertainty argues for lower inflation. Near a minimum limit, uncertainty argues against bleeding air at midday \cite{ref6}.
+
+Model comparison can be taught through residuals. Predict midday pressure from morning reading and temperature, then compare with measured value. Residuals may reveal volume expansion, leakage, gauge error, or wrong internal temperature. Repeating over days separates systematic bias from random variation. This is the same logic used in tyre simulation validation \cite{ref1}. A simple gas law becomes a diagnostic tool when residuals are interpreted rather than ignored.
+
+\section{Development and Discussion}
+The baseline result is clear. A tyre at 400 kilopascals gauge and 5 degrees Celsius has absolute pressure near 501 kilopascals. Warming enclosed air to 35 degrees multiplies absolute pressure by 308 divided by 278, giving about 555 kilopascals absolute. Subtracting atmosphere gives about 454 kilopascals gauge. The rise is 54 kilopascals, or about thirteen point five percent of initial gauge pressure. That is noticeable, but far from the dramatic increase suggested by Celsius ratio misuse.
+
+Higher initial pressure produces larger absolute rise. At 600 kilopascals gauge cold, warming through the same interval gives about 676 kilopascals gauge, a rise of 76 kilopascals. At 300 kilopascals gauge, the rise is about 43 kilopascals. The fractional change in absolute pressure is the same, while gauge change scales with initial absolute pressure. Road tyres at high pressure therefore need more attention to temperature margin than low pressure mountain bike tyres, although rim and casing limits still govern both.
+
+Internal air rarely warms as much as a sunlit surface thermometer suggests. If air warms only from 5 to 25 degrees, the 400 kilopascal example reaches about 436 kilopascals gauge. If inflation occurs at 15 degrees and operation at 35, it reaches about 435 kilopascals. The relevant variable is change in average gas temperature, not the hottest point on black tread. Shading the bicycle, rolling airflow, and thermal mass of rim and sealant all moderate the average.
+
+Volume expansion and leakage trim the ideal rise. Casing stretch allows some added molecular motion to become larger volume rather than higher pressure. Permeation removes molecules over hours to days. A tyre checked at midday may therefore read less than rigid container prediction. That does not refute the gas law. It shows that volume and amount of substance were not constant. Good analysis states which variables were allowed to change.
+
+Cold rubber can make a correctly inflated tyre feel slow. Rolling resistance rises as temperature falls, and simulation shows increased energy demand at very low ambient temperature \cite{ref1}. Experimental results identify pressure and temperature as major factors, with temperature influence becoming especially strong below freezing \cite{ref2}. A winter rider who only adds pressure may miss the material cause. Wider tyres, suitable compound, lower speed expectations, and route choice may matter as much as pump gauge reading.
+
+On smooth surfaces, higher pressure often reduces casing deformation and rolling loss up to a point. On rough surfaces, excessive pressure increases vibration losses and reduces contact. The optimum therefore shifts downward as surface roughness rises and tyre width increases. Pressure that feels fast because it transmits road buzz may actually waste energy in rider body movement. Comfort is not merely subjective in this context. Vibration is mechanical energy dissipated outside forward motion.
+
+Grip also depends on contact patch and rubber compound. Lower pressure can enlarge patch and help tyre conform to surface, improving traction on loose or wet roads within safe limits. Too low pressure allows casing squirm, rim strikes, and bead movement. Higher pressure can improve steering precision on smooth pavement but reduce conformity. Temperature affects rubber grip as well as stiffness \cite{ref5}. Pressure advice must therefore specify surface and purpose, not only rider weight.
+
+Altitude travel adds another pressure change. If a tyre is inflated at sea level and taken to high altitude, outside atmospheric pressure falls, so gauge pressure and casing stress rise even at constant temperature. Flying with a bicycle or driving over a mountain pass can consume margin. Deflating partly for transport is a common precaution, although modern systems vary. The gas law must include external pressure when the quantity of interest is gauge reading or casing load.
+
+Braking heat is a special hazard for rim brake systems. Long descents convert gravitational potential energy into heat at rim and pads. Rim temperature can rise far above ambient, warming enclosed air and softening tube or tyre components. Pressure rise then combines with material weakening. Disc brakes move heat away from rim but introduce rotor and caliper limits. A midday pressure check after a descent is not comparable with a morning check in shade.
+
+Measurement practice can reduce confusion. Use the same gauge, check before riding at a known temperature, and record tyre model, width, load, and surface. Avoid bleeding air at midday merely to return to the morning number, because cooling later will leave pressure low. If operating near a maximum limit, inflate with expected warming in mind and respect the lower of tyre and rim limits. If pressure falls repeatedly after temperature correction, inspect valve, tube, sealant, bead, and rim tape.
+
+For students, the tyre is an accessible gas law system with visible consequences. They can measure pressure at two temperatures, convert to kelvin and absolute pressure, predict change, and discuss deviations. A sealed bottle with pressure sensor offers cleaner control, while the tyre adds flexibility and leakage. Comparing the two teaches model refinement. The ideal gas law is not discarded when reality differs. Its assumptions are identified and corrected.
+
+The evidence supports a balanced conclusion. Temperature rise from cold morning to midday can raise gauge pressure by tens of kilopascals. That change matters near limits and for precise performance testing, but it does not transform a safe tyre into an unsafe one under ordinary margins. Rubber temperature, surface roughness, load, and width often matter as much for speed and comfort. Pressure should be managed as an operating variable, not worshipped as a fixed number.
+
+Tyre width changes the pressure conversation. A wider tyre contains more air volume and can support load at lower pressure with a larger contact patch. That can improve comfort and grip on rough surfaces without increasing rolling loss as much as intuition suggests. Narrow tyres require higher pressure to protect rims and limit deformation. Comparing pressures across widths without load and patch context is misleading. The gas law predicts pressure change, while geometry decides what that pressure does \cite{ref3}.
+
+Tubeless and tube systems respond differently to low pressure and punctures. Inner tubes can pinch between rim and obstacle when pressure is too low. Tubeless sealant can close small holes, but bead retention and rim compatibility become critical. Latex tubes may reduce rolling loss while losing air faster. Butyl tubes hold air longer with slightly different hysteresis. Temperature and pressure management must include the whole system, not only the outer tyre \cite{ref2}.
+
+Rolling resistance is not a single material constant. It depends on load, speed, temperature, pressure, surface, tyre construction, and wear. Classical pneumatic tyre research already emphasised deformation losses in casing and tread \cite{ref9}. Modern bicycle studies add transient temperature and realistic surfaces. A coefficient quoted without conditions is incomplete. Riders should ask at what temperature, load, speed, and surface a tyre was tested before applying the result to a cold morning commute \cite{ref1}.
+
+Crosswind and aerodynamic forces can change wheel loading and steering, indirectly affecting tyre deformation. Gusts add lateral force and require rider correction, while aerodynamic drag dominates power at speed \cite{ref10}. Pressure testing outdoors must account for wind because a tailwind can make a poor setup look fast. Indoor or drum testing removes wind but also removes real surface vibration. Evidence synthesis should weight each method by the question asked. Gas pressure prediction needs temperature and volume, while speed prediction needs full resistance accounting.
+
+Storage conditions matter for tyres not being ridden. A bicycle left in a hot car, sunny balcony, or cold shed experiences pressure swings and rubber ageing. Ultraviolet light and ozone degrade compounds over time. Sealant dries, tubes permeate, and beads may unseat if pressure falls too low. Checking pressure after storage should include inspection for cracks, bulges, valve damage, and rim tape movement. Temperature correction helps decide whether low reading is expected contraction or a leak requiring repair \cite{ref2}.
+
+Electric bicycles add mass, torque, and often wider tyres. Higher load increases contact patch and casing deformation at a given pressure. Motor assistance can mask rolling resistance while increasing range sensitivity to losses. Tyre pressure guidance for a light road bicycle should not be transferred to a cargo electric bicycle. Load per wheel, tyre width, rim limit, and surface remain decisive. Gas law temperature rise still applies, but structural and safety margins differ \cite{ref3}.
+
+Heat from braking deserves separate treatment because it can exceed ambient warming. Rim brake descents convert potential energy into heat at a small contact area. Tyre air and tube material may warm rapidly, while rider attention is focused on speed control. Pressure rise plus softened materials can increase blowoff risk if system limits are exceeded. Disc brakes reduce rim heating but demand rotor and pad management. Equipment choice changes thermal pathway, not the need for margin \cite{ref3}.
+
+Cold mornings create the opposite risk. A tyre inflated indoors at warm temperature and taken into freezing air loses pressure. Rubber stiffens, sealant thickens, and grip may fall. The rider may interpret sluggishness as poor fitness when rolling resistance has risen. Checking pressure outdoors after temperature equilibration gives a better operating estimate. Clothing and route choices also change because cold air increases aerodynamic density and rider discomfort. Tyre physics is one part of winter cycling system design \cite{ref1}.
+
+Future smart pumps and wheel sensors could report temperature compensated pressure. They might warn when predicted hot pressure exceeds rim limit or when cold pressure risks rim strike. Such tools should show assumptions and uncertainty, not hide them behind a green tick. Data on load, tyre width, surface, and manufacturer limits would be needed for personalised guidance. Technology can improve measurement, but the underlying gas and contact mechanics remain the same \cite{ref8}.
+
+\section{Conclusion}
+Bicycle tyre pressure rises on warming because absolute pressure scales with absolute temperature at nearly constant volume and mass. In the worked example, 400 kilopascals gauge at 5 degrees Celsius becomes about 454 kilopascals gauge at 35 degrees. The calculation requires kelvin temperatures and atmospheric pressure correction. Celsius ratios and gauge pressure ratios give misleading answers.
+
+The evidence reviewed shows that pressure is only one part of tyre behaviour. Cold rubber increases rolling resistance, casing deformation converts energy to heat, and rough surfaces penalise excessive pressure through vibration. Grip, comfort, rim protection, and puncture risk set lower and upper bounds. Temperature, load, width, surface, and system limits must be considered together.
+
+The objective of connecting gas laws to daily riding is met by separating gas state, tyre structure, and road interaction. Inflation pressure is a starting condition, operating pressure evolves, and optimum pressure depends on context. Measuring consistently and allowing for warming prevents both overinflation near limits and unnecessary bleeding of air that will be needed when temperature falls.
+
+Future work should measure internal air temperature, casing temperature, volume change, and rolling resistance together on real roads. Such data would separate gas pressure rise from rubber softening and surface effects. Standard reporting of tyre model, width, load, surface, speed, wind, and temperature would make pressure studies more comparable. Riders would benefit from guidance expressed as ranges with conditions, not universal numbers.
+
+Therefore, the midday gauge reading is a small thermodynamics lesson. Molecules move faster, pressure rises, rubber softens, and contact patch changes. The contribution of this review is to quantify the gas effect while placing it inside the wider mechanics of cycling. A good pressure choice respects absolute temperature, manufacturer limits, surface, and the rider who must live with the result.
+
+The original contribution is to treat the tyre as three coupled systems. Gas thermodynamics sets pressure, casing mechanics sets shape and stress, and contact mechanics sets loss and grip. That separation extends classroom gas laws into a real flexible container. It also prevents two errors. The first is ignoring temperature because pressure change seems small. The second is attributing every change in ride feel to pressure when rubber temperature and surface have also changed.
+
+Practical advice follows from the model. Inflate to a pressure appropriate for load, width, surface, and limits at the temperature of inflation. Expect a rise on warming and do not bleed air casually at midday. Recheck when cold if diagnosing leaks. Respect the lower of tyre and rim maximum pressures, especially before descents, altitude travel, or hot storage. A gauge, a thermometer, and a notebook turn guesswork into management.
+
+Research should report internal temperature rather than only ambient temperature. A tyre in sun, on hot asphalt, or after braking may contain air far warmer than shade air. Sensors inside wheels could track pressure and temperature together during rides. Such data would test constant volume assumptions and reveal lag, solar heating, and braking effects. It would also help riders understand why pressure changes after stops. Until then, calculations should present ranges rather than single exact predictions \cite{ref1}.
+
+Therefore, morning to midday pressure rise is predictable in direction and approximate size. The harder task is choosing pressure for the whole ride. That choice balances gas expansion, rubber temperature, surface, load, grip, comfort, and limits. The review contribution is to make those balances explicit. A pump gauge reading becomes meaningful only when temperature and context are attached to it.
+
+The final synthesis is practical. Convert to absolute pressure and kelvin, predict warming, respect limits, and choose pressure for load and surface. Expect cold rubber to increase losses and midday warming to raise pressure. Do not chase a morning number by bleeding air in heat. Investigate repeated losses after temperature correction. Those rules capture most of the physics without requiring a laboratory.
+
+Therefore, the bicycle tyre is a flexible gas container rolling on a deformable contact patch. Its pressure tells a story about temperature, volume, leakage, and load. Reading that story correctly extends gas laws into daily transport. The contribution of this review is to quantify the story and to show where material and road effects take over from ideal gas arithmetic. A rider who records pressure, temperature, load, surface, and tyre width can turn each morning check into a small experiment. Over weeks, those records reveal leakage, seasonal change, and the pressure range that feels secure without wasting energy. That habit is the practical endpoint of the theory. It replaces superstition about a single magic number with measurement, margin, and context. The tyre then becomes not only a component, but an instrument that reports the thermal state of the ride. The same record helps after punctures, tyre changes, or a move to a different climate. It shows whether a new setup truly holds pressure, whether sealant is ageing, and whether winter sluggishness follows temperature rather than fitness. In that sense, gas law accounting supports maintenance as well as performance. It also gives students a real dataset in which prediction, residual, and correction can be discussed with numbers attached to a familiar machine. That dataset also protects against anecdote. A single hot reading, a single flat tyre, or a single fast ride cannot overturn the balance of evidence. Repeated measurement under stated conditions can. The review therefore ends where good cycling practice begins, with a gauge used consistently, temperature recorded honestly, limits respected, and pressure chosen for the road actually ahead.
+
+\begin{table}[htbp]\centering\caption{Constant volume ideal gas example for a bicycle tyre inflated in the cold and warmed by midday. Atmospheric pressure is taken as 101 kilopascals. Source: Author calculations using absolute pressure and absolute temperature.}\begin{tabular}{lllll}\toprule Cold gauge pressure & Cold air temperature & Warm air temperature & Warm gauge pressure & Gauge rise \\ 300 kPa & 5 degrees Celsius & 35 degrees Celsius & 343 kPa & 43 kPa \\ 400 kPa & 5 degrees Celsius & 35 degrees Celsius & 454 kPa & 54 kPa \\ 600 kPa & 5 degrees Celsius & 35 degrees Celsius & 676 kPa & 76 kPa \\ 400 kPa & 15 degrees Celsius & 35 degrees Celsius & 435 kPa & 35 kPa \\ 400 kPa & 5 degrees Celsius & 25 degrees Celsius & 436 kPa & 36 kPa \\ \bottomrule\end{tabular}\end{table}
+\begin{equation}P_{abs}=P_{gauge}+P_{atm}\end{equation}
+\begin{equation}\frac{P_2}{P_1}=\frac{T_2}{T_1}\quad\mathrm{(constant\ volume\ and\ mass)}\end{equation}
+\begin{equation}PV=nRT\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved in this literature review.
+\paragraph{Funding} No external funding supported this review.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} Literature sources are identified by DOI in the reference list. Worked examples are reproducible from the stated assumptions and equations.
+\paragraph{Author Contributions} The author conceived the review, selected sources, performed the illustrative calculations and wrote the manuscript.
+\paragraph{License} This article is distributed under the CC BY 4.0 license.
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Hyttinen, J., Rothhamel, M., Jerrelind, J., \& Drugge, L. (2024). Simulation of transient rolling resistance of bicycle tyres at various ambient temperatures. \textit{PLOS ONE}. \href{https://doi.org/10.1371/journal.pone.0302821}{https://doi.org/10.1371/journal.pone.0302821}
+\bibitem{ref2} Rothhamel, M. (2023). On rolling resistance of bicycle tyres with ambient temperature in focus. \textit{International Journal of Vehicle Systems Modelling and Testing}. \href{https://doi.org/10.1504/IJVSMT.2023.132317}{https://doi.org/10.1504/IJVSMT.2023.132317}
+\bibitem{ref3} Wilson, D. G., \& Schmidt, T. (2020). Bicycling Science. \textit{MIT Press}. \href{https://doi.org/10.7551/mitpress/11668.001.0001}{https://doi.org/10.7551/mitpress/11668.001.0001}
+\bibitem{ref4} Cengel, Y. A., \& Boles, M. A. (2015). Thermodynamics An Engineering Approach. \textit{McGraw Hill Education}. \href{https://doi.org/10.1036/9780073398174}{https://doi.org/10.1036/9780073398174}
+\bibitem{ref5} Dell Orto, G., \& Mastinu, G. (2022). Effect of temperature on the mechanical characteristics of bicycle tyres. \textit{Proceedings of the 10th International Cycling Safety Conference}. \href{https://doi.org/10.25368/2022.473}{https://doi.org/10.25368/2022.473}
+\bibitem{ref6} Lim, A. C., Homestead, E. P., Edwards, A. G., Carver, T. C., Kram, R., \& Byrnes, W. C. (2011). Measuring changes in aerodynamic and rolling resistances by cycle-mounted power meters. \textit{Medicine and Science in Sports and Exercise}. \href{https://doi.org/10.1249/MSS.0b013e3181fcb140}{https://doi.org/10.1249/MSS.0b013e3181fcb140}
+\bibitem{ref7} Persson, B. N. J. (2000). Sliding Friction Physical Principles and Applications. \textit{Springer}. \href{https://doi.org/10.1007/978-3-642-03683-7}{https://doi.org/10.1007/978-3-642-03683-7}
+\bibitem{ref8} Ryschon, T. W., \& Stray-Gundersen, J. (1993). The effect of tyre pressure on the economy of cycling. \textit{Ergonomics}. \href{https://doi.org/10.1080/00140139308967927}{https://doi.org/10.1080/00140139308967927}
+\bibitem{ref9} Schuring, D. J. (1980). The rolling loss of pneumatic tires. \textit{Rubber Chemistry and Technology}. \href{https://doi.org/10.5254/1.3535064}{https://doi.org/10.5254/1.3535064}
+\bibitem{ref10} Fintelman, D. M., Sterling, M., Hemida, H., \& Li, F. X. (2015). The effect of crosswinds on the slipstream of a cyclist. \textit{Journal of Wind Engineering and Industrial Aerodynamics}. \href{https://doi.org/10.1016/j.jweia.2014.12.008}{https://doi.org/10.1016/j.jweia.2014.12.008}
+\end{thebibliography}
+\end{document}
