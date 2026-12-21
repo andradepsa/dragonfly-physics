@@ -1,0 +1,242 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Physics (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-6LDJilcyWMEC
+% Published: 21 December 2026, 14:00 UTC (GMT) (2026-12-21T14:00:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHYSICS}
+\fancyhead[R]{\small\sffamily\color{dggray}Review}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={A smart meter recording overnight consumption at a reduced tariff: timing, load and bills in review},pdfauthor={Dragonfly Journal of Physics},
+  pdfsubject={Dragonfly Journal of Physics},pdfkeywords={smart meter, time-of-use tariff, overnight consumption, household load, electricity bill}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHYSICS\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Review\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}A smart meter recording overnight consumption at a reduced tariff: timing, load and bills in review\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 21 December 2026, 14:00 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT106 · BNCC EM13CNT106, OECD PISA explaining phenomena, UNESCO SDG 7, ISCED 3, TIMSS science\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this review is to explain how a smart meter recording overnight consumption at a reduced tariff changes household timing, load and bills. The method combines published pricing studies, load-profile reasoning and worked household arithmetic with explicit assumptions. The result is a distinction between shifting energy, saving energy and saving money. Overnight discounts reward flexible loads such as water heating, laundry, dishwashing and vehicle charging. They do little for fixed evening cooking, lighting and entertainment. Worked examples show how kilowatt-hours, kilowatts and tariff windows interact on a monthly bill. Evidence from pricing reviews, Danish smart-meter data and household clustering studies is compared. The conclusion is practical. Families should identify shiftable loads, automate timers, and watch total consumption rather than celebrating cheap hours alone. Therefore, a reduced overnight tariff helps most when flexible demand, clear price signals and feedback coincide. This contribution gives students and households a reproducible calculation chain for judging tariff offers without confusing a lower unit price with a lower total bill.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} smart meter, time-of-use tariff, overnight consumption, household load, electricity bill}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-6LDJilcyWMEC} (\url{https://d-fly.pages.dev/r/Dragonfly-6LDJilcyWMEC})\\[3pt]
+\textbf{Published:} 21 December 2026, 14:00 UTC (GMT)\\[3pt]
+\textbf{How to cite:} A smart meter recording overnight consumption at a reduced tariff: timing, load and bills in review. Dragonfly Journal of Physics. Published 21 December 2026, 14:00 UTC (GMT). \texttt{Dragonfly-6LDJilcyWMEC}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+The meter on the wall now remembers the hour. It records when the shower heated, when the washing machine ran, and when the house slept. A reduced overnight tariff turns that memory into money. Consumption after midnight may cost half the evening price. The problem is deciding what that discount really changes. Does the household use less energy? Does it merely use energy later? Does the bill fall, or do new habits eat the saving? Pricing reviews show that households respond, but modestly and unevenly \cite{ref1}. Smart-meter data reveal how strongly routines shape that response \cite{ref2}.
+
+Electricity systems care about timing for physical reasons. Generators, transformers and cables must meet the highest simultaneous demand. Evening peaks drive investment in capacity that sits idle at night. Overnight valleys waste available infrastructure. Time-varying prices try to move flexible demand into those valleys. They also signal when renewable generation is abundant or scarce. Household response therefore has system value beyond one bill. Reviews of time-varying prices stress automation as a response amplifier \cite{ref1}. Clustering studies show distinct daily load shapes across homes \cite{ref3}.
+
+The household view is simpler and more personal. A family asks whether running appliances overnight saves money. It also asks about noise, safety, damp laundry and sleep. A dishwasher timer is easy to accept. A washing machine spinning at 3 a.m. may not be. Water heating can shift silently with a timer or controller. Vehicle charging can shift almost invisibly. Cooking dinner cannot move to midnight without changing life itself. Experimental evidence shows information and automation raise response sharply \cite{ref4}. Appliance scheduling studies formalise those comfort constraints \cite{ref5}.
+
+Smart meters make this negotiation visible. Interval data show load curves at fifteen-minute or hourly resolution. Families can see the overnight baseline from refrigerators and standby devices. They can see spikes from heaters, pumps and chargers. Utilities can bill different windows accurately. Researchers can test whether price changes moved demand. Behavioural reference groups help interpret one home against similar homes \cite{ref6}. Super-resolution methods even estimate finer patterns from coarse meter data \cite{ref7}. Visibility, however, is not the same as understanding. Units and tariff rules still confuse many readers.
+
+This review explains the physics and arithmetic behind overnight tariffs. It separates power, energy, price and bill. It builds worked examples for common household loads. It compares shifting, saving and spending more cheaply. The contribution is a transparent household calculation chain. It is original in framing the meter as a clock, a scale and a price signal together. It also states limits clearly. Tariffs differ by country, distributor and contract. Taxes, fixed charges and demand charges can dominate outcomes. Examples here are illustrative, not financial advice for a named household.
+
+Three questions organise the argument. First, which loads can move to overnight hours without harming comfort? Second, how much money does shifting save under stated prices? Third, when does a cheap tariff increase total consumption or peak problems elsewhere? Each question receives numbers and caveats. Peak-valley period design research shows window choice itself matters \cite{ref8}. Household data studies warn against assuming one average family \cite{ref2}\cite{ref3}. The aim is judgement, not tariff marketing.
+
+For science education, the smart meter is a rich object. It joins energy conversion, power, time, graphs and household behaviour. Students can read a load curve like a diary of the home. They can estimate appliance energy from nameplate power and duration. They can test whether a timer truly saves money. They can also discuss fairness for families unable to shift. Night-shift workers, carers and people in small flats face different constraints. Physics education should include those constraints beside the equations. A tariff is a social instrument built on physical quantities.
+
+The overnight window also raises a subtle point. Cheap hours are not automatically clean hours. Generation mix varies by country, season and weather. Windy nights may offer abundant low-carbon electricity. Dry seasons may rely on thermal plants overnight. Price signals partly reflect scarcity, not carbon alone. Households should not claim emissions savings without grid data. System operators increasingly align prices with renewable surplus. Until then, bill saving and carbon saving remain separate claims. Keeping them separate is part of honest analysis.
+
+What follows develops the argument in stages. Theory defines load, energy, elasticity and tariff windows. The approach states selection criteria and worked assumptions. Discussion tests shifting against saving, comfort and equity. Conclusion returns to the family beside the meter. The meter remembers the hour. The household must decide what that memory is worth. Good arithmetic makes the decision visible before the bill arrives.
+
+A historical contrast sharpens the point. Older meters recorded only total consumption between readings. The bill treated every kilowatt-hour alike. Families had little reason to care about timing. Utilities still faced evening peaks and overnight valleys. They managed that mismatch with power stations and networks. Smart meters move part of that management into the home. Price windows invite households to help balance the system. The invitation can be fair or unfair. It depends on flexibility, information and protection. Understanding the invitation requires physics first. Power, energy and time must be separated cleanly. Only then can prices be judged sensibly.
+
+Consider a street at seven in the evening. Ovens glow, showers run, heaters cycle and vehicles plug in after work. The local transformer carries its heaviest load of the day. Six hours later the same street sleeps. Refrigerators hum, routers blink and little else draws power. The wires, transformer and generators remain available. Their capacity is simply unused. Overnight tariffs try to move suitable work into that quiet capacity. They pay households, through lower prices, to help balance the system. The offer sounds simple. Its value depends on which appliances can wait, which routines can bend, and which charges hide elsewhere in the contract. A family with an electric vehicle sees one opportunity. A family in a small flat sees another. Both deserve arithmetic matched to their own load profile. Generic advertising percentages cannot supply that match. Interval meter data can. That is why the smart meter matters beyond billing accuracy. It turns an abstract tariff into a household-specific calculation.
+
+Public debate often treats cheap night electricity as obviously good. The physics is more conditional. Moving demand can defer network upgrades and absorb surplus generation. It can also synchronise timers, disturb sleep and reward already-flexible households. It can lower bills while raising total energy use. Each effect is measurable. Each deserves a place in the evaluation. This review keeps benefits and costs in the same frame. It refuses to call every shifted kilowatt-hour a saved kilowatt-hour. It also refuses to dismiss shifting as mere accounting. Timing has real system value. The task is pricing that value fairly and explaining it clearly.
+
+One more distinction prevents confusion. A smart meter measures and records. A tariff prices by time. A controller or timer acts on that price. Families need all three working together. Measurement without a price signal only informs. A price signal without automation exhausts attention. Automation without feedback can drift into expensive hours. The system succeeds as a chain, not as a gadget.
+
+\section{Theoretical Background}
+Power measures the rate of energy use. It is expressed in watts or kilowatts. Energy measures accumulated use over time. Household bills charge mainly for kilowatt-hours. A 2-kilowatt heater running for thirty minutes uses one kilowatt-hour. A 100-watt lamp running for ten hours uses the same energy. Their effects on peak demand differ greatly. Tariffs may price energy by time window, charge for maximum demand, or both. Pricing reviews distinguish these instruments carefully \cite{ref1}. Danish smart-meter analysis links consumption to household characteristics \cite{ref2}.
+
+A load profile plots power against time. Its area equals energy consumed. Peaks show simultaneous appliance use. Valleys show baseline demand from refrigeration, standby and circulation pumps. Overnight valleys often sit near one hundred to three hundred watts. A single water heater can raise that valley by kilowatts. Shifting such a load fills the valley without raising the evening peak. Clustering methods group households by profile shape \cite{ref3}. Those groups respond differently to the same tariff. One price signal therefore produces many behaviours.
+
+Price elasticity summarises response. It compares percentage demand change with percentage price change. Short-run household elasticities are usually small in magnitude. Attention limits and adjustment costs explain part of that smallness. Automation reduces both barriers. Smart thermostats, timers and chargers respond without nightly decisions. Experimental work found much larger peak reductions with automation \cite{ref4}. Appliance scheduling models encode deadlines and comfort windows \cite{ref5}. Elasticity is thus a property of technology and routine, not price alone.
+
+Tariff windows simplify continuous scarcity into blocks. A typical design labels peak, intermediate and off-peak periods. Overnight hours usually receive the lowest price. Window boundaries should follow system load patterns. Poorly chosen boundaries create new spikes at the cheap-hour start. Timers all switching at midnight can manufacture a secondary peak. Randomised delays and staggered windows prevent that synchronisation. Peak-valley partition research optimises boundaries from daily load curves \cite{ref8}. Household feedback should show boundary effects clearly. Behavioural comparisons help families see unusual spikes \cite{ref6}.
+
+Baseline consumption limits possible savings. Refrigerators cycle through the night regardless of tariff. Routers, clocks and standby supplies draw small continuous power. Medical equipment may run continuously for good reason. These loads already enjoy the overnight price without behaviour change. Utilities call part of this a windfall for existing patterns. Flexible loads create the additional response. Water heating, laundry, dishwashing, pool pumps and vehicle charging dominate flexibility. Space heating can shift with thermal storage in buildings. Cooling can pre-cool before expensive hours. Each option has comfort and efficiency side effects.
+
+Efficiency interacts with shifting in non-obvious ways. Running a dishwasher overnight does not change its energy much. Heating water earlier increases storage losses slightly. Pre-cooling a house may increase total cooling energy. Charging a vehicle overnight changes losses little. Laundry left damp until morning may need rewashing. A shifted load can therefore save money while using similar energy. It can even use slightly more energy at lower system cost. That outcome may still benefit the grid. It should not be advertised as energy conservation. Reviews keep demand shifting and demand reduction distinct \cite{ref1}\cite{ref4}.
+
+Meter data quality shapes every conclusion. Interval length determines which spikes remain visible. Clock errors misalign consumption with tariff windows. Missing intervals require estimation rules. Super-resolution methods reconstruct finer detail statistically \cite{ref7}. Such reconstruction helps research but cannot create true measurements. Billing requires certified accuracy and transparent correction rules. Households deserve access to their own interval data. Without access, tariff choice becomes guesswork. With access, families can simulate bills before switching. Data access is therefore part of tariff fairness.
+
+Distributional effects complete the theory. Flexible households gain most from time-varying prices. Families with inflexible work, care duties or medical needs gain less. Renters may lack control over appliances and timers. Low-income households may already use little peak energy. A tariff that rewards shifting can still raise their bills. Policy design may need protections, opt-in choice or bill guarantees. Household characteristic studies document these differences \cite{ref2}. Reference-group feedback can avoid shaming unlike households \cite{ref6}. Physics defines the quantities. Policy decides who bears the costs.
+
+Demand charges add a further twist. Some contracts bill the highest power drawn in a window. One kettle, heater and charger together can set that maximum. Shifting energy overnight may not reduce the charge. Staggering appliances may matter more than timing alone. Households must read the whole tariff, not only unit prices. Utilities should present worked bills for typical profiles. A cheap overnight rate beside a harsh demand charge can mislead. Transparency requires simulating the same load curve under both tariffs. Meter data make that simulation possible before switching. That possibility should become a consumer right.
+
+Thermal storage links electricity timing to building physics. A water tank stores energy as hot water for morning showers. Building fabric stores heat or coolth for later hours. A vehicle battery stores charge for tomorrow's journey. Each store has capacity, loss rate and comfort limits. Larger stores shift more energy with less inconvenience. Poor insulation leaks the advantage away. Control systems decide when to charge each store. Price windows give those controllers a simple target. Weather forecasts and departure times refine the decision. The household becomes a small energy system with several reservoirs. Managing reservoirs is familiar physics. Levels, flows, losses and deadlines govern every choice. Tariff design succeeds when it respects those constraints. It fails when it assumes infinite flexibility.
+
+Network physics adds a local constraint. National demand valleys do not guarantee street-level spare capacity. One transformer may serve many vehicles charging at midnight. Voltage can sag and equipment can overheat locally. Smart charging spreads load across hours and phases. Distribution operators need visibility from meter data. Households need protection from charges caused by neighbours' synchronisation. Coordinated control solves both problems better than fixed timers. Research on tariff windows and scheduling points toward coordination \cite{ref5}\cite{ref8}. The overnight valley is a shared resource. Like any shared resource, it needs traffic management.
+
+Seasonality reshapes every profile. Winter heating, summer cooling and daylight changes move peaks. Holiday periods flatten weekday patterns. Tariff windows fixed for one season may misfit another. Seasonal windows or dynamic prices adapt better. Households should simulate across the whole year. A tariff that wins in summer may lose in winter. Annual arithmetic prevents seasonal cherry-picking.
+
+\section{Approach}
+The method is a structured review plus household worked examples. Sources were selected for pricing evidence, meter data or scheduling method. Reviews supplied elasticity and automation context \cite{ref1}\cite{ref4}. National meter datasets supplied household heterogeneity \cite{ref2}\cite{ref3}. Scheduling and tariff-design studies supplied window logic \cite{ref5}\cite{ref8}. Feedback and data-resolution studies supplied measurement cautions \cite{ref6}\cite{ref7}. Inclusion required stated prices, loads or response measures. Exclusion removed tariff advertising without data. Each example states power, duration, frequency and price. Readers can replace every input with local values.
+
+The first example shifts laundry and dishwashing. Suppose each cycle uses 1 kilowatt-hour. Suppose the family runs twenty cycles of each monthly. Total shiftable energy is 40 kilowatt-hours per month. Take peak price as 0.30 currency units per kilowatt-hour. Take overnight price as 0.15 units. Shifting saves 0.15 units on each shifted kilowatt-hour. Monthly saving equals 6 currency units. Annual saving equals 72 units before fixed charges. The energy total stays near 40 kilowatt-hours monthly. Money falls because timing changes, not because work disappears. Automation makes this shift reliable \cite{ref4}\cite{ref5}.
+
+The second example shifts electric water heating. A 2-kilowatt element runs two hours daily. Daily energy equals 4 kilowatt-hours. Monthly energy equals about 120 kilowatt-hours. Shifting all heating overnight saves 18 units monthly at the same prices. Storage losses may add several percent to energy use. Even with 5 percent extra energy, the bill still falls. Comfort depends on tank size and morning demand. A timer with a morning top-up window solves many cases. Household profile studies show water heating as a major flexible block \cite{ref2}\cite{ref3}. Window design should avoid every tank starting together \cite{ref8}.
+
+The third example adds vehicle charging. A car needs 10 kilowatt-hours per night. Monthly charging energy equals about 300 kilowatt-hours. Overnight pricing saves 45 units monthly against peak pricing. The charger may draw 7 kilowatts while running. That power exceeds many household peaks. Smart charging can spread energy across the whole valley. It can also pause during local network stress. Scheduling research treats vehicles and appliances jointly \cite{ref5}. Meter feedback verifies whether charging truly stayed overnight \cite{ref6}\cite{ref7}. Without control, midnight synchronisation becomes a real risk \cite{ref8}.
+
+The fourth example tests the opposite case. A small flat uses 150 kilowatt-hours monthly. Most use is cooking, lighting, refrigeration and electronics. Only 15 kilowatt-hours can shift overnight. Saving equals 2.25 units monthly at the stated prices. A higher fixed charge could erase that gain. A demand charge could punish one simultaneous appliance spike. This household may rationally refuse the tariff. Pricing reviews predict such heterogeneity \cite{ref1}. Danish data link response capacity to household characteristics \cite{ref2}. Fair policy must not label this family wasteful. Its load is simply inflexible.
+
+Sensitivity analysis varies three inputs. Price spread varies from 0.05 to 0.25 units. Shiftable energy varies from 15 to 300 kilowatt-hours monthly. Extra energy from storage losses varies from zero to 10 percent. Saving equals shifted energy times price spread, minus extra energy cost. The formula is simple enough for a school spreadsheet. Students can graph saving against shiftable energy. They can mark the fixed-charge break-even line. They can compare families with different routines. Clustering evidence warns against one national average \cite{ref3}. Reference groups make comparisons fairer \cite{ref6}.
+
+Quality criteria were fixed before calculation. Units must distinguish kilowatts from kilowatt-hours. Monthly and annual values must reconcile. Fixed charges must not hide inside unit prices. Comfort and safety constraints must accompany scheduling claims. Carbon claims require generation-mix evidence. Equity effects must appear beside average savings. These rules prevent tariff arithmetic from becoming sales copy. They also make disagreement productive. A critic can change one assumption and recompute. That reproducibility is the standard households deserve before switching contracts.
+
+A bill simulation protocol follows from the examples. Take twelve months of interval data when available. Apply current prices to every interval. Apply proposed windows to the same intervals. Add fixed charges, taxes and demand charges. Compare totals before assuming any behaviour change. Then model realistic shifting of named appliances. Compare again with automation and comfort constraints. The two comparisons separate windfall from response. Families can see what they gain by existing habits. They can also see what extra effort buys. That separation prevents disappointment after switching.
+
+A fifth example examines standby and baseline loads. Suppose overnight baseline averages 150 watts for eight hours. Nightly baseline energy equals 1.2 kilowatt-hours. Monthly baseline energy equals about 36 kilowatt-hours. That energy already receives the overnight price. It produces a windfall saving without behaviour change. Comparing tariffs must count it honestly. It must not credit the household with shifting it. Baseline reduction is a separate conservation opportunity. Efficient refrigerators and standby control cut every hour's cost. They also cut total energy, unlike pure shifting. Meter data reveal baseline clearly on quiet nights. Families can hunt wasteful always-on devices from that trace. The cheapest kilowatt-hour remains the one never used. Tariff optimisation should follow efficiency, not replace it.
+
+Uncertainty analysis completes the method. Appliance energy varies with programme and load size. Weather changes heating and cooling demand. Guests, holidays and illness disrupt routines. Price windows and fixed charges change between contracts. A single month rarely represents the year. Twelve months of interval data give a fairer simulation. Sensitivity ranges should accompany every saving claim. A saving of six units plus or minus three is honest. A saving quoted to the cent is theatre. Households can still decide with ranges. They compare the range with effort and discomfort. That comparison is rational, not imprecise.
+
+Reporting follows the same discipline. Every saving states its period, price spread and shifted energy. Every comfort constraint names the appliance involved. Every system claim names the network level considered. National, feeder and household effects stay separate. That separation keeps the analysis honest at each scale.
+
+A classroom version of the simulation needs no real meter. Students invent a family with named appliances and routines. They assign power, duration and flexibility to each load. They price the same week under flat and overnight tariffs. They then redesign the schedule within comfort limits. The exercise exposes hidden assumptions quickly. It also shows why two families reach opposite decisions. Both can be correct for their own load profiles. That lesson generalises far beyond electricity pricing.
+
+\section{Development and Discussion}
+The main finding is that flexibility, not enthusiasm, determines savings. Households with water heating, vehicles or schedulable appliances gain most. Households dominated by evening cooking and lighting gain little. Price spread multiplies whatever flexibility exists. Automation converts intention into repeated action. Feedback keeps the new routine visible. Evidence from pricing experiments supports that chain \cite{ref1}\cite{ref4}. Meter datasets show why averages conceal winners and losers \cite{ref2}\cite{ref3}. A tariff offer should therefore begin with a load audit. Generic promises of percentage savings deserve scepticism.
+
+Shifting is not saving energy. The dishwasher still heats water and pumps spray arms. The washing machine still turns the drum and heats wash water. The vehicle still needs charge for tomorrow's travel. Timing changes system cost and household price. Total kilowatt-hours may stay constant or rise slightly. That distinction matters for climate claims. If overnight generation is cleaner, shifting helps emissions. If overnight generation is dirtier, shifting may hurt. Price alone cannot prove the carbon direction. Households need time-specific grid intensity data. Utilities should publish it beside tariff windows. Scheduling studies increasingly include carbon objectives \cite{ref5}. Tariff-window research can align price and emissions signals \cite{ref8}.
+
+Automation deserves emphasis. Manual nightly decisions decay within weeks. Timers, smart plugs and appliance delay functions persist. Vehicle chargers can target departure time and price window. Water-heater controllers can learn morning demand. Thermostats can pre-heat or pre-cool within comfort bands. Experimental evidence shows automation multiplying price response \cite{ref4}. Reviews identify attention as a central barrier \cite{ref1}. Automation also creates synchronisation risk at window boundaries. Random delays of a few minutes spread starting times. Network operators should require or encourage that feature. A cheap hour should not begin with a manufactured spike \cite{ref8}.
+
+Feedback closes the loop. Interval data show whether loads truly moved. Families can spot a heater running through peak hours. They can see standby baseline and overnight spikes. Comparisons with similar households add context. Behavioural reference groups were designed for that purpose \cite{ref6}. Super-resolution tools can sharpen coarse data for analysis \cite{ref7}. Feedback must remain readable, however. A graph with clear windows beats a spreadsheet of intervals. Monthly bill simulation beats retrospective surprise. The meter becomes a teacher only when data return to the household. Utilities holding data hostage weaken tariff legitimacy.
+
+Comfort and safety constrain scheduling. Laundry noise disturbs light sleepers and neighbours. Damp clothes left overnight develop odours. Dishwashers are quieter and tolerate delay well. Water heaters need legionella-safe temperature management. Vehicle charging needs cable and circuit safety checks. Space heating shifts must protect vulnerable occupants. Appliance scheduling models include deadlines for such reasons \cite{ref5}. Household studies remind designers that routines are not defects \cite{ref2}. A tariff that punishes care work or medical needs is badly designed. Flexibility should be invited, not coerced through hardship.
+
+Equity analysis follows directly. Owners with garages can shift vehicle charging easily. Renters in flats may lack parking, timers and appliance control. Shift workers may cook and wash at unusual hours already. Families with infants face unpredictable laundry and heating. Low-income households may have old, inefficient appliances. Their absolute savings potential can look small. Yet each currency unit matters more to them. Policy options include protected tariffs, automation subsidies and bill guarantees. Pricing reviews discuss distributional safeguards \cite{ref1}. Household characteristic data help target support \cite{ref2}. Reference-group feedback avoids unfair comparisons \cite{ref6}.
+
+System benefits are real but conditional. Moving demand from peak to valley defers network reinforcement. It can absorb overnight wind generation. It can reduce expensive peaking plant use. It can also create local transformer overloads if synchronised. Distribution networks care about streets, not national averages. Smart charging and staggered timers manage that local risk. Tariff-window optimisation should use local load curves \cite{ref8}. Meter data at fine resolution reveal emerging spikes \cite{ref7}. Planning must follow the same data households see. Otherwise savings at home become costs on the feeder.
+
+For teaching, overnight tariffs join several concepts. Students calculate energy from power and time. They read load profiles and estimate areas. They compare tariff windows on a monthly bill. They discuss elasticity, automation and fairness. They can audit a real anonymised load curve. They can propose a schedule respecting family constraints. Clustering studies show why one schedule cannot fit all \cite{ref3}. Experimental studies show why timers beat intentions \cite{ref4}. The lesson is physical, mathematical and civic at once. Few household objects teach so much per kilowatt-hour.
+
+Limitations remain explicit. Prices here are illustrative round numbers. Real tariffs include taxes, fixed charges and sometimes demand charges. Appliance energy varies with programme, load and inlet temperature. Behaviour decays without automation and feedback. Generation mix and carbon intensity vary by hour and season. Network constraints vary by street and transformer. Future tariffs may price every half hour dynamically. That complexity raises the value of automation and clear defaults. It also raises consumer-protection duties. Research should report savings distributions, not only means \cite{ref1}\cite{ref2}. It should track persistence over years, not only trial months \cite{ref4}.
+
+The practical advice is therefore ordered. First, list loads that can move without harming life. Second, estimate their monthly kilowatt-hours honestly. Third, multiply by the real price spread. Fourth, subtract extra fixed or demand charges. Fifth, automate the shift and verify with meter data. Sixth, watch total consumption for rebound. Families following those steps can judge any overnight offer. The meter records the hour. Arithmetic decides whether the hour pays.
+
+Rebound deserves a final warning. Cheap overnight energy can invite longer showers and hotter rooms. Vehicle charging can enable more driving. Efficient timing can coexist with rising total demand. Bills may still fall while system energy grows. Climate accounting must track both effects. Feedback displays should show total kilowatt-hours beside cost. A green tick for cheap timing is not enough. Households deserve both numbers every month. Policy should reward flexibility without encouraging waste. That balance is achievable with clear displays and honest tariffs.
+
+Consumer protection deserves a central place. Tariff complexity can hide poor value behind one cheap window. Sales material may quote the overnight rate prominently. Peak rates, fixed charges and demand charges may sit in small print. Households need standardised bill simulations using their own data. Regulators can require that simulation before switching. Cooling-off periods help when simulations prove wrong. Vulnerable customers need stronger safeguards. Medical equipment and essential heating must never become penalty loads. Automation subsidies can spread flexibility beyond wealthy owners. Without such measures, time-varying pricing can widen inequality. With them, it can share system savings more broadly. Evidence on household heterogeneity supports targeted design \cite{ref1}\cite{ref2}. Feedback comparisons should use similar homes, not affluent exemplars \cite{ref6}.
+
+Dynamic pricing raises the stakes further. Prices may change every half hour with system conditions. Automation becomes almost essential for response. Manual households risk expensive surprises. Clear price caps and alerts become consumer necessities. Algorithms must respect comfort and departure deadlines. Data privacy also grows in importance. Interval traces reveal occupancy, sleep and appliance habits. Households should control access to those traces. Aggregated research use needs consent and anonymisation. Meter data are intimate domestic records. Treating them casually would undermine trust in smart metering itself. Governance must match the sensitivity of the data.
+
+The educational value remains high despite these cautions. Students can simulate tariffs on anonymised load curves. They can debate fairness with numbers on the table. They can design timers that avoid synchronisation spikes. They can separate shifting, saving and rebound. Few topics join circuits, energy, graphs, behaviour and policy so directly. The overnight meter is therefore a classroom object as much as a billing device. It teaches that physical quantities live inside social choices. Good science education should show both sides of that sentence.
+
+Trust is the final system component. Households must believe meter readings and bill simulations. Utilities must believe flexibility will appear when priced. Regulators must verify both claims with data. Transparent methods serve all three parties. Overnight tariffs then become shared infrastructure management. Without trust, they remain a billing puzzle. Physics supplies the quantities. Institutions must supply the credibility.
+
+Manufacturers can help by designing delay functions well. Quiet overnight modes, random start delays and clear energy displays matter. Appliances should report cycle energy honestly. Chargers should accept price windows and departure times. Water heaters should learn demand without wasting heat. Good design turns tariff response into a default. Poor design leaves families fighting menus at midnight. Standards can require these features cheaply at production scale. Flexibility then arrives with the appliance, not as an expensive add-on.
+
+\section{Conclusion}
+This review set out to show how overnight recording at a cheaper rate alters when homes draw power and what they pay. Published pricing evidence, load-profile logic and transparent household sums formed the approach. Three outcomes must be separated: moving use in time, reducing total use, and paying a smaller bill. Cheap night hours favour loads that can wait, including heated water, washed clothes, clean dishes and charged vehicles. Fixed evening cooking, lighting and entertainment gain almost nothing from the discount. Kilowatt-hours, kilowatts and tariff windows must stay distinct in every calculation. Pricing reviews, Danish meter records and clustered household profiles all point the same way. Automation and feedback turn a price signal into a durable routine. Comfort, safety and equity constrain which loads should move.
+
+The conclusion is practical. Families should identify shiftable loads before accepting an overnight tariff. They should estimate monthly shiftable kilowatt-hours and multiply by the real price spread. They should subtract fixed charges, demand charges and storage losses. Timers and smart controls should carry the routine after motivation fades. Meter data should verify that consumption truly moved overnight. Total consumption should stay under watch, because cheap hours can invite extra use. Hence the discount pays best where flexible demand meets clear prices and visible feedback. Students and households gain a calculation chain they can rerun with local numbers. A cheaper unit rate must never be mistaken for a cheaper month overall. The meter remembers the hour, and arithmetic decides what that memory is worth.
+
+One sentence can guide tariff choice. Shift only loads that life allows, automate them, and verify the bill with meter data. Families unable to shift deserve protection, not blame. Utilities seeking flexible demand should fund timers and clear feedback. Students can test every claim with power, time and price arithmetic. That shared arithmetic is the contribution of this review.
+
+A final image fixes the argument. The evening street strains its transformer while the night street idles. Between those extremes sit flexible loads waiting for a signal. Water can heat later. Dishes can wash later. Vehicles can charge across the valley. Cooking, care and medical needs cannot simply move. A fair overnight tariff rewards the movable loads without punishing the rest. Automation and feedback make the reward repeatable. Honest arithmetic keeps the promise grounded. Households that audit their loads, simulate their bills and verify with meter data can choose confidently. That confidence, built from physics and evidence, is the proper product of a smart meter.
+
+The overnight discount is neither magic nor trickery by itself. It is a price attached to time, acting on loads that differ in flexibility. Water heating, laundry, dishwashing and vehicle charging can answer that price. Cooking, lighting, care and medical needs often cannot. Automation, feedback and fair protection decide who benefits. Meter data and household arithmetic decide whether the benefit is real. Families who separate shifting from saving, and unit price from total bill, can judge any offer placed before them. That judgement is the lasting value of the smart meter beyond its recording function.
+
+Cheap hours reward patience, storage and automation. They cannot repeal comfort, safety or fairness. The meter records timing with precision. Households, utilities and regulators must supply the judgement. With that judgement, overnight consumption becomes a resource rather than a puzzle.
+
+The final test is simple to state. Simulate the bill, automate the movable loads, protect essential use, and verify the result in meter data. A tariff passing that test deserves the household's trust. A tariff failing it deserves refusal, however cheap its midnight hour appears in advertising.
+
+\begin{table}[htbp]\centering\caption{Worked monthly savings from shifting household loads to a reduced overnight tariff. Source: Calculation developed in this review from stated appliance energy, price spread and shiftable load assumptions.}\begin{tabular}{lllll}\toprule Shifted load & Monthly energy & Price spread & Monthly saving & Main constraint \\ Laundry and dishwasher & 40 kWh & 0.15 units/kWh & 6 units & Noise and damp clothes \\ Electric water heating & 120 kWh & 0.15 units/kWh & 18 units & Tank size and storage loss \\ Vehicle charging & 300 kWh & 0.15 units/kWh & 45 units & Charger power and departure time \\ Small inflexible flat & 15 kWh & 0.15 units/kWh & 2.25 units & Fixed charges may erase gain \\ \bottomrule\end{tabular}\end{table}
+\begin{equation}Energy (kWh) = Power (kW) x Time (h)\end{equation}
+\begin{equation}Monthly saving = Shifted energy x Price spread - Extra charges\end{equation}
+\begin{equation}Elasticity = Percentage demand change / Percentage price change\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved. Household examples are illustrative and do not describe an identifiable family.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All cited sources are identifiable through their digital object identifiers. Worked bill calculations can be reproduced from the stated loads and prices.
+\paragraph{Author Contributions} The author conceived the review, selected the sources, performed the illustrative analysis and wrote the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Harding, Matthew; Sexton, Steven (2017). Household Response to Time-Varying Electricity Prices. \textit{Annual Review of Resource Economics}. \href{https://doi.org/10.1146/annurev-resource-100516-053437}{https://doi.org/10.1146/annurev-resource-100516-053437}
+\bibitem{ref2} Andersen, F. M.; Gunkel, P. A.; Jacobsen, H. K.; Kitzing, L. (2021). Residential electricity consumption and household characteristics: An econometric analysis of Danish smart-meter data. \textit{Energy Economics}. \href{https://doi.org/10.1016/j.eneco.2021.105341}{https://doi.org/10.1016/j.eneco.2021.105341}
+\bibitem{ref3} Kim, Hyojeoung; Park, Sujin; Kim, Sahm (2023). Time-series clustering and forecasting household electricity demand using smart meter data. \textit{Energy Reports}. \href{https://doi.org/10.1016/j.egyr.2023.03.042}{https://doi.org/10.1016/j.egyr.2023.03.042}
+\bibitem{ref4} Harding, Matthew; Lamarche, Carlos (2016). Empowering Consumers Through Data and Smart Technology: Experimental Evidence on the Consequences of Time-of-Use Electricity Pricing Policies. \textit{Journal of Policy Analysis and Management}. \href{https://doi.org/10.1002/pam.21928}{https://doi.org/10.1002/pam.21928}
+\bibitem{ref5} Kwon, Yeongenn; Kim, Taeyoung; Baek, Keon; Kim, Jinho (2020). Multi-Objective Optimization of Home Appliances and Electric Vehicle Considering Customer's Benefits and Offsite Shared Photovoltaic Curtailment. \textit{Energies}. \href{https://doi.org/10.3390/en13112852}{https://doi.org/10.3390/en13112852}
+\bibitem{ref6} Song, Kwonsik; Anderson, Kyle; Lee, SangHyun; Raimi, Kaitlin T. (2020). Non-Invasive Behavioral Reference Group Categorization Considering Temporal Granularity and Aggregation Level of Energy Use Data. \textit{Energies}. \href{https://doi.org/10.3390/en13143678}{https://doi.org/10.3390/en13143678}
+\bibitem{ref7} Iversen, Malin; Khan, Mehak; Miraki, Amir; Arghandeh, Reza (2023). Advancements in super-resolution methods for smart meter data. \textit{Frontiers in Energy Research}. \href{https://doi.org/10.3389/fenrg.2023.1288683}{https://doi.org/10.3389/fenrg.2023.1288683}
+\bibitem{ref8} Wang, Peng; Ma, Yiwei; Ling, Zhiqi; Luo, Genhong (2023). Peak-valley period partition and abnormal time correction for time-of-use tariffs under daily load curves based on improved fuzzy c-means. \textit{IET Generation, Transmission and Distribution}. \href{https://doi.org/10.1049/gtd2.13052}{https://doi.org/10.1049/gtd2.13052}
+\end{thebibliography}
+\end{document}

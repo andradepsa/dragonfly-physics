@@ -1,0 +1,250 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Physics (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-Rf7DoGuQQY0Z
+% Published: 21 December 2026, 14:00 UTC (GMT) (2026-12-21T14:00:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHYSICS}
+\fancyhead[R]{\small\sffamily\color{dggray}Review}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={A blender motor smelling of burning when the blade stalls: current, heat and protection in review},pdfauthor={Dragonfly Journal of Physics},
+  pdfsubject={Dragonfly Journal of Physics},pdfkeywords={blender motor, stalled rotor, universal motor, winding temperature, thermal protection}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHYSICS\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Review\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}A blender motor smelling of burning when the blade stalls: current, heat and protection in review\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 21 December 2026, 14:00 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT107 · BNCC EM13CNT107, OECD PISA explaining phenomena, UNESCO SDG 12, ISCED 3, TIMSS science\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this review is to explain why a blender motor smells of burning when the blade stalls against frozen fruit, ice or a spoon. The method combines electric-machine theory, thermal modelling literature and worked current and heating estimates with explicit assumptions. The result is a clear energy account. A spinning motor converts much electrical input into mechanical work and generates back electromotive force. A stalled motor loses that protection, draws locked-rotor current, and turns nearly all input into heat in windings, brushes and nearby insulation. Worked examples show how current, resistance, thermal capacity and cooling airflow decide how quickly temperature rises. Evidence from winding thermal models, stall detection research and machine temperature estimation is compared. The conclusion is practical. Users should stop immediately, unplug, free the blade safely, and respect duty-cycle limits. Therefore, the burning smell is an early thermal warning, not a harmless kitchen odour. This contribution connects a familiar appliance failure to measurable electrical and thermal quantities that students can estimate safely without reproducing the fault.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} blender motor, stalled rotor, universal motor, winding temperature, thermal protection}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-Rf7DoGuQQY0Z} (\url{https://d-fly.pages.dev/r/Dragonfly-Rf7DoGuQQY0Z})\\[3pt]
+\textbf{Published:} 21 December 2026, 14:00 UTC (GMT)\\[3pt]
+\textbf{How to cite:} A blender motor smelling of burning when the blade stalls: current, heat and protection in review. Dragonfly Journal of Physics. Published 21 December 2026, 14:00 UTC (GMT). \texttt{Dragonfly-Rf7DoGuQQY0Z}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+The blender roars, shudders, then stops turning. A sharp smell rises from the base. Frozen strawberries have jammed the blade solid. The problem is familiar, but its physics is rich. Why does a stalled motor heat so quickly? Why does the smell appear before visible smoke? Why can a few seconds matter more than minutes of normal blending? Electric-machine thermal models answer with current, resistance and heat flow \cite{ref1}. Winding transient studies show how fast hotspots develop under overload \cite{ref2}. A kitchen fault becomes a lesson in energy conversion.
+
+A blender usually uses a universal motor. It runs on alternating current, spins very fast, and delivers high power in a small frame. Series field windings and a brushed armature produce strong starting torque. Speed control may chop the supply waveform electronically. Under normal load, the rotor spins thousands of revolutions per minute. The blade throws food outward and draws fresh material inward. Mechanical work leaves through the shaft. Heat still forms in copper, iron, brushes and bearings. A fan on the shaft moves cooling air through the housing. Normal operation balances heat production with that airflow \cite{ref3}. Stall destroys both sides of the balance at once.
+
+When the blade locks, rotation stops. Back electromotive force collapses toward zero. Supply voltage then drives current through winding resistance and inductance alone. Current can rise several times above normal running value. Copper heating grows with current squared. Tripling current multiplies resistive heating ninefold. Simultaneously, the shaft fan stops moving air. Heat production surges while cooling collapses. Insulation, varnish, brush material and plastic parts warm rapidly. Their volatile compounds create the burning smell. Thermal identification studies show why winding temperature, not housing temperature, decides damage \cite{ref4}. The outside may feel merely warm while copper inside is far hotter.
+
+Protection should interrupt this sequence. Thermal cutouts open when a bimetal element reaches its trip temperature. Current fuses melt under sustained overload. Electronic controllers may detect stall from current or speed signals. Stall detection research for motor drives formalises those signatures \cite{ref5}. Cheap appliances may rely on one thermal protector alone. Its placement decides how faithfully it tracks winding heat. A protector mounted far from the hotspot reacts late. Repeated stalls age insulation even without immediate failure. Each event can shorten motor life invisibly.
+
+This review explains the stalled-blender fault from first principles. It separates electrical input, mechanical output and heat. It estimates current rise and temperature rise with stated assumptions. It compares thermal models from larger machines with appliance reality. The contribution is a transparent fault analysis for a familiar device. It is original in treating smell as data: a chemical signal of thermal stress. It also gives safe user guidance. Nobody should reproduce a locked-rotor test on a kitchen appliance. Estimates and literature suffice for learning. Live fault experiments belong in protected laboratories.
+
+Three questions organise the argument. First, why does current surge when rotation stops? Second, how fast do windings heat without fan cooling? Third, which protections detect stall soon enough? Thermal characterisation studies supply measurement context \cite{ref6}. Dynamic lumped-parameter models track maximum winding temperature during transients \cite{ref7}. Simplified temperature estimation methods show what controllers can infer online \cite{ref8}. Together they frame the blender as a small, fast thermal system.
+
+For science education, the example is excellent. Students meet motors as energy converters, not magic spinners. Back electromotive force becomes visible through its absence. Joule heating gains a smell, a sound and a timescale. Duty cycle stops being fine print in a manual. It becomes a thermal budget written in minutes and rests. The same reasoning applies to drills, vacuum cleaners, pumps and fans. Any stalled motor faces the same current and cooling crisis. Learning to read that crisis prevents damage and fire risk. It also teaches respect for protective devices that usually stay invisible.
+
+Safety boundaries belong at the start. A burning smell means stop and unplug. Liquid near a damaged appliance adds shock risk. A jammed blade remains sharp after power removal. Forcing the jar or reaching inside invites injury. The correct response is patient and boring: disconnect, wait, empty safely, inspect. Physics explains why haste is dangerous here. Stored heat, sharp edges and mains electricity form a poor combination. No smoothie justifies testing that combination.
+
+The smell itself carries information. Hot dust smells different from overheated varnish. Melting plastic adds a sweeter, sharper note. Carbon brushes contribute their own odour under heavy sparking. Experienced repairers read those signals cautiously. Smell cannot measure winding temperature precisely. It can, however, trigger the correct first action. Stop the machine before debating the diagnosis. That sequence protects both appliance and kitchen. Curiosity about the fault comes after disconnection. Physics then explains what the nose detected. The order matters for safety education. Observation, shutdown, then analysis is the right protocol.
+
+Manufacturers know this fault well. Manuals warn against overfilling, dry running and forcing frozen blocks. Those warnings are thermal engineering translated into kitchen language. Each warning protects current, speed or cooling. Reading them through physics makes them memorable. A duty-cycle limit is a heat budget. A liquid-first instruction is circulation management. A pulse instruction is torque and temperature control. The manual becomes a compact applied-physics text.
+
+A spoon left in the jar creates a harsher version. Metal strikes the blade and may lock it instantly. The motor receives the same electrical shock as with frozen fruit. Mechanical damage adds bent blades and cracked jars. Users sometimes restart repeatedly, hoping to clear the obstruction. Each restart reapplies locked-rotor current. Heat accumulates across attempts with little cooling between. Protectors may trip only after several pulses. The correct response remains disconnection and careful emptying. No restart clears metal safely. Physics and prudence agree completely here.
+
+Children and guests add another risk factor. They may not know duty limits or stall signs. They may hold the switch while the motor hums without turning. A humming, non-rotating motor is already in danger. Sound itself becomes a diagnostic signal. Normal blending roars with changing pitch. Stall produces a strained hum and vibration. Teaching household members that difference prevents damage. Appliance literacy is safety equipment. It costs nothing and travels between kitchens.
+
+The event also illustrates feedback. Normal rotation creates induced voltage that restrains current. That restraint is negative feedback protecting the motor. Stall removes the feedback signal entirely. Current runs to its impedance limit. Many engineered systems share this pattern. Loss of feedback converts regulation into runaway. Recognising feedback loss is a transferable skill. It applies to motors, heaters, amplifiers and ecosystems. The blender makes it audible and smellable within seconds.
+
+The argument also respects ordinary kitchen reality. People blend quickly, children help, guests improvise and manuals disappear. Safety must survive those conditions. Clear alarms, robust protection and forgiving design matter because perfect technique is rare. Physics should serve real kitchens, not ideal ones. That realism guides every recommendation in this review from first smell to final inspection.
+
+\section{Theoretical Background}
+A universal motor connects field and armature in series. The same current magnetises the field and drives the armature. Torque grows strongly with current, giving excellent starting performance. Reversing supply polarity reverses both field and armature current. Torque direction therefore stays unchanged on alternating current. That property suits compact high-speed appliances. Brushes and a commutator switch armature coils as the rotor turns. Sparking and brush friction add local heat. Carbon dust accumulates inside the housing over years. Thermal models must include several heat sources, not copper alone \cite{ref1}\cite{ref3}.
+
+Rotation generates back electromotive force. Conductors moving through the magnetic field induce a voltage opposing supply. At normal speed, that induced voltage nearly balances the mains. Only the difference drives running current through resistance. Load slows the rotor slightly, reducing back electromotive force. Current rises, torque rises, and speed recovers partly. This self-regulation stabilises normal operation. Stall removes induced voltage almost entirely. Current then approaches locked-rotor value set by impedance. Stall detection exploits that abrupt current signature \cite{ref5}. Speed sensing detects the same event from motion loss.
+
+Joule heating follows current squared times resistance. Copper resistance itself rises with temperature. Hot windings therefore heat even faster at fixed current. Supply voltage and impedance limit the actual current path. Inductance matters during alternating cycles and switching transients. For a thermal estimate, root-mean-square current suffices. Suppose running current is 3 amperes and stall current is 9 amperes. Resistive heating rises ninefold before resistance change. Mechanical output falls to zero simultaneously. Nearly all electrical input becomes internal heat. That double change explains the speed of the crisis. Winding transient models capture such overload heating explicitly \cite{ref2}.
+
+Heat capacity decides the initial temperature slope. Copper windings have modest mass in a small appliance. Their temperature can climb tens of degrees in seconds under stall. Iron laminations absorb heat more slowly through conduction. Housing plastic responds later still. A lumped thermal network represents these parts as nodes. Thermal resistances connect nodes to each other and to air. Capacitances store heat at each node. Analytical thermal models predict winding temperature from losses \cite{ref1}. Dynamic lumped models track maximum temperature during changing load \cite{ref7}. Node choice decides whether hotspots appear or vanish in averaging.
+
+Cooling depends on airflow and surface area. A shaft-mounted fan forces air across windings and laminations. Vent slots admit and exhaust that air. Blocked vents raise temperature even during normal blending. At stall, fan airflow falls to natural convection only. Heat removal drops while heat production peaks. Opening the housing after unplugging helps cooling but exposes hazards. Users should simply wait with the appliance disconnected. Thermal characterisation studies measure how cooling paths shape temperature \cite{ref6}. Inverse identification infers thermal parameters from measured responses \cite{ref4}. Both approaches warn against judging by touch alone.
+
+Insulation classes define temperature endurance. Enamel, varnish, slot liners and lead insulation age faster when hot. Chemical ageing roughly accelerates exponentially with temperature. A brief excursion may only release odorous volatiles. Repeated excursions embrittle insulation and invite short circuits. Brush holders and plastic supports soften at lower temperatures. Bearings lose lubricant quality under heat. The burning smell therefore signals material stress, not yet necessarily fire. It deserves immediate respect. Simplified online estimation aims to warn before insulation limits \cite{ref8}. Appliance protectors perform a cruder version of that duty.
+
+Duty cycle expresses the thermal budget. Manufacturers may specify one minute on, several minutes off. Thick mixtures demand high torque at reduced speed. Current rises while fan cooling falls with speed. That combination heats faster than light blending. Ice crushing uses short pulses for the same reason. Liquid helps circulation and reduces blade load. Overfilled jars prevent circulation and invite stall. The manual's limits encode thermal experience. Ignoring them converts cooking into an overload experiment. Winding models show why rest periods matter as much as run periods \cite{ref2}\cite{ref7}.
+
+Protection devices close the loop. Bimetal thermal cutouts bend with temperature and open contacts. Some reset automatically after cooling; others need manual reset. Thermal fuses open permanently and require replacement. Current sensing can trip faster than temperature sensing. Speed sensing detects stall before much heat accumulates. Robust stall detection combines signatures to avoid false trips \cite{ref5}. Cost decides which protections a blender receives. Placement and calibration decide whether they work in time. A protector is a thermal model made of metal. Its designer chose what temperature, where, for how long.
+
+Brushes deserve separate attention. They carry full armature current through sliding contact. Contact resistance creates local heating at the commutator. Sparking erodes carbon and copper surfaces. At stall, one commutator segment may carry current continuously. Local heating concentrates instead of rotating through segments. That concentration can damage one coil preferentially. Rotation normally distributes electrical and thermal stress. Stall localises both. The fault is therefore uneven as well as intense. Hotspot thinking matters more than average temperature. Thermal networks with maximum-temperature tracking address exactly that issue \cite{ref7}.
+
+Speed controllers complicate current waveforms. Triac control chops each alternating cycle. Root-mean-square current still determines most heating. Low speed settings reduce fan airflow strongly. Thick mixtures at low speed can therefore overheat quietly. High speed with liquid circulation may run cooler. Counterintuitive results follow from competing effects. Measurement, not intuition, settles each case. Thermal estimation methods exist for that reason \cite{ref8}.
+
+Magnetic saturation shapes torque and current. Iron cores cannot magnetise without limit. At high current, flux gains flatten while copper loss keeps rising. Efficiency collapses under extreme overload. Extra current then buys heat more than torque. That is why forcing a jam rarely frees it. Torque may rise, but thermal cost rises faster. A short pulse might break a food bridge. Sustained forcing cooks insulation instead. Distinguishing pulse from persistence is essential technique. Manufacturers' pulse buttons exist for that distinction.
+
+Bearings and shaft seals also suffer. Heat thins lubricant and expands metal parts. Food liquid can enter damaged seals. Corrosion then raises friction during later use. Higher friction raises current during normal blending. The motor enters a decline spiral. Early stall events therefore echo into later performance. Inspection should include shaft play, noise and leakage. A motor can survive electrically yet fail mechanically. Whole-appliance assessment beats winding-only thinking.
+
+Thermal time constants organise the response. Copper nodes respond in seconds. Iron responds in minutes. Housing responds slower still. Protectors must match the fastest endangered node. Averaging across the whole appliance hides the race. Lumped models keep nodes separate for that reason \cite{ref1}\cite{ref7}. Education should stress timescales beside magnitudes. A large temperature reached slowly differs from the same temperature reached instantly. Materials, protectors and users react on different clocks. Safety depends on aligning those clocks correctly.
+
+\section{Approach}
+The method is a structured review plus worked fault estimates. Sources were selected for winding thermal modelling, stall detection or temperature estimation. Analytical and lumped models supplied heat-flow structure \cite{ref1}\cite{ref3}\cite{ref7}. Transient winding studies supplied overload timescales \cite{ref2}. Inverse identification supplied parameter-estimation caution \cite{ref4}. Stall detection research supplied protection signatures \cite{ref5}. Thermal characterisation and online estimation supplied measurement context \cite{ref6}\cite{ref8}. Inclusion required stated losses, temperatures or detection logic. Exclusion removed repair anecdotes without measurements. Each estimate states voltage, current, resistance and thermal capacity. No live stall test is proposed or needed.
+
+The first estimate compares running and stalled current. Take a 600-watt blender on a 220-volt supply. Running current is roughly 3 amperes after power factor allowances. Suppose locked-rotor current reaches 9 amperes. Suppose effective winding resistance totals 4 ohms. Running copper loss is about 36 watts. Stalled copper loss reaches about 324 watts. Iron, brush and friction losses add further heat. Mechanical output meanwhile falls from hundreds of watts to zero. Input power may exceed 1,500 watts briefly. Nearly all becomes heat inside a small housing. Stall detection literature treats that current jump as the primary signature \cite{ref5}. Thermal models convert it into temperature trajectories \cite{ref1}\cite{ref2}.
+
+The second estimate follows temperature rise. Suppose copper and nearby insulation have effective heat capacity near 60 joules per kelvin. A net heating rate of 300 watts raises that node 5 kelvin per second. Ten seconds add roughly 50 kelvin before conduction spreads heat. Thirty seconds approach insulation danger for many materials. Real conduction into iron slows the winding node. Real resistance rise accelerates heating at similar current. Airflow loss removes the normal cooling term. The estimate is therefore an order-of-magnitude clock, not a prediction for a named model. Dynamic lumped models refine that clock with several nodes \cite{ref7}. Inverse methods fit node parameters to measured machines \cite{ref4}.
+
+The third estimate examines normal thick blending. Suppose speed halves under a heavy mixture. Fan airflow falls roughly with speed. Back electromotive force also falls. Current may rise from 3 to 5 amperes. Copper loss rises from 36 to about 100 watts. Cooling capacity drops at the same time. Temperature climbs steadily even without full stall. Pulsing with rests lets conduction and airflow catch up. Adding liquid restores circulation and raises speed. Both actions protect the motor thermally. Winding transient studies show why intermittent duty needs explicit limits \cite{ref2}. Simplified estimators can warn controllers during such overload \cite{ref8}.
+
+Sensitivity analysis varies the decisive inputs. Stall current varies from two to five times running current. Copper loss then varies fourfold to twenty-fivefold. Effective heat capacity varies with motor size and node definition. Protector placement varies from winding-adjacent to housing-mounted. Ambient temperature and blocked vents shift starting conditions. The output is a time-to-danger range, not a single second count. Comparison with thermal characterisation data checks plausibility \cite{ref6}. Larger machines heat slower because mass grows faster than loss density. Small appliance motors have little thermal margin. That scaling explains kitchen urgency.
+
+Quality criteria were fixed before calculation. Energy must balance among input, output and heat. Current ratios must square correctly in Joule heating. Temperature slopes must respect heat capacity units. Safety guidance must not invite fault reproduction. Protection claims must state sensing variable and placement. Limitations must accompany every numerical example. These rules keep a familiar anecdote scientifically honest. A critic can change one assumption and recompute. That reproducibility matters more than false precision about one blender model.
+
+A comparison with larger motors clarifies scaling. Industrial machines carry kilograms of copper and iron. Their thermal time constants stretch to minutes or hours. Protection relays still trip quickly on locked rotor. Small appliance motors carry grams, not kilograms. Their fault clock runs in seconds. Miniaturisation removes thermal forgiveness. Designers compensate with protectors and duty limits. Users compensate with technique and attention. The worked estimates scale accordingly. They should not be transferred to industrial motors without new parameters.
+
+Uncertainty ranges should be reported with the estimates. Stall current might be six amperes in one model, twelve in another. Heat capacity varies with frame size and materials. Protector trip time varies with placement and ageing. The conclusion survives that uncertainty. Heating multiplies and cooling collapses in every variant. Only the seconds count changes. Robust conclusions across parameter ranges deserve confidence. Precise seconds for an unnamed blender would not.
+
+A fourth estimate examines protector timing. Suppose a bimetal protector trips at a housing temperature reached after twenty seconds. Winding temperature may already exceed safe limits by then. Suppose current sensing trips after half a second. Winding rise stays near a few kelvin. The difference is not marginal. Sensing variable choice decides survival. Thermal protectors remain valuable backup devices. Fast electronic stall detection is superior primary protection. Design standards should reflect that hierarchy. Cost arguments weaken as controllers become cheaper.
+
+Comparison across appliance types checks generality. Drills stall against screws and masonry. Vacuum cleaners stall when airflow blocks and motors overspeed instead. Pumps stall against closed valves with different cooling. Fans stall with seized bearings and low power. Each case mixes current, speed and cooling differently. The blender case is severe because power density is high. Its motor is small, fast and fan-cooled by its own shaft. Losing rotation removes protection on both sides. That severity makes it an ideal teaching example.
+
+Data from failed appliances could refine estimates. Repair shops see melted holders, open protectors and burnt windings. Aggregated failure records would show common sequences. Manufacturers hold warranty data rarely published. Independent teardown studies could fill the gap. Ethical reporting would anonymise brands or test fairly. Better data would calibrate stall current and trip times. Until then, ranges and conservative guidance remain appropriate. Absence of public data is itself a finding.
+
+A final methodological note concerns smell as evidence. Odour is subjective and ventilation-dependent. It cannot replace temperature measurement in research. It remains valuable as a household alarm because humans detect it early. Studies could correlate odour onset with winding temperature across materials. Such work would need controlled laboratory faults. Until then, smell should trigger shutdown, not quantitative claims. Qualitative alarms and quantitative models complement each other. Each covers the other's weakness in appliance safety.
+
+\section{Development and Discussion}
+The central finding is a double failure at stall. Heat production multiplies while cooling collapses. Either change alone would stress the motor. Together they create a seconds-scale emergency. Back electromotive force is the invisible guardian during normal running. Its disappearance explains the current surge. Fan stoppage explains the missing escape route for heat. Smell arrives when insulation and nearby materials release volatiles. That chemical signal may precede smoke by a useful margin. Users who stop at smell often save the appliance. Users who push through invite insulation damage or fire. Thermal models make that margin quantitative \cite{ref1}\cite{ref2}.
+
+Current magnitude alone does not tell the whole story. A brief starting surge resembles stall current electrically. Normal starting lasts fractions of a second as speed builds. Protection must ignore that brief surge. Sustained high current with no rotation signals true stall. Speed sensing separates the cases cleanly. Current-plus-time logic also works with careful thresholds. Stall detection research balances sensitivity against false trips \cite{ref5}. Blenders face legitimate thick loads near stall conditions. Designers must avoid nuisance shutdowns during ice crushing. That tension explains imperfect appliance protection. Physics sets the signatures; product design sets the compromise.
+
+Thermal protectors react to temperature, not intention. A bimetal element near the winding tracks danger closely. One mounted on the housing lags behind copper temperature. By the time housing plastic feels hot, windings may be far hotter. Automatic reset can restart a still-jammed motor unexpectedly. Manual reset forces user inspection, a safer pattern. Thermal fuses sacrifice themselves to prevent worse failure. Replacing them without fixing the jam repeats the fault. Online temperature estimation could improve protection in premium appliances \cite{ref8}. Cost and reliability decide adoption. Even simple protectors beat none by a wide margin.
+
+Repeated near-stall operation ages the motor quietly. Thick nut butters and frozen mixtures demand sustained torque. Speed falls, current rises and fan cooling weakens. Each session may end without smell or shutdown. Insulation still accumulates thermal ageing. Brushes wear faster under high current and sparking. Bearings suffer heat-thinned lubricant. Eventually a modest load triggers failure. Users blame the final smoothie, not the preceding year. Duty-cycle limits exist to prevent that invisible accumulation. Winding transient models quantify ageing-relevant temperature histories \cite{ref2}. Dynamic models track peaks that average temperature hides \cite{ref7}.
+
+User technique is thermal management. Liquid first helps ingredients circulate. Frozen pieces should be small and added gradually. Pulsing breaks bridges over the blade. A tamper designed for the jar keeps mixture moving safely. Overfilling prevents the vortex from forming. Running empty at high speed wastes brush life. Scraping with utensils while plugged in risks both blade contact and stall. Manufacturers' instructions encode these thermal lessons. Following them is applied physics, not mere obedience. Thermal characterisation of machines shows load profile dominating temperature \cite{ref6}. Kitchen load profile is chosen by the cook.
+
+Design improvements are straightforward to list. Current sensing with stall logic can trip in under a second. Speed feedback from a Hall sensor adds certainty. Winding-adjacent thermal cutouts reduce detection lag. Better vent placement resists blockage by counters and cloths. Higher insulation class buys temperature margin. Larger thermal mass slows the fault clock. Clear duty-cycle labelling teaches limits before failure. Replaceable thermal fuses need service access and warnings. Each improvement costs money and space. Safety regulation sets the minimum acceptable compromise. Stall detection research shows technical feasibility beyond premium products \cite{ref5}. Estimation methods lower sensor requirements further \cite{ref8}.
+
+Repair decisions need similar clarity. A blender that smelled once and now runs normally may have survived. It should be inspected for melted plastic, damaged cord and abnormal sparking. Repeated tripping signals unresolved overload or motor damage. Bypassing a thermal protector is never acceptable. That device is the last witness to winding temperature. Removing it converts a protected fault into an unprotected one. Professional repair or replacement follows repeated events. The cost of a blender is small beside kitchen fire risk. Thermal models cannot certify a damaged individual appliance. Only inspection and testing can do that.
+
+For teaching, the stalled blender joins several concepts. Circuits explain current surge without back electromotive force. Energy conversion explains where input power goes. Heat capacity explains the fault timescale. Conduction and convection explain cooling paths. Materials science explains smell and insulation ageing. Control engineering explains stall detection. Students can estimate every step without touching a faulty appliance. Literature models supply the structure \cite{ref1}\cite{ref3}\cite{ref4}. Worked numbers supply intuition. Safety discussion supplies judgement. Few kitchen events teach so much physics so quickly.
+
+Limitations remain explicit. Blender designs vary widely in motor size and protection. Universal motors differ from brushless designs in newer appliances. Speed controllers alter current waveforms and stall behaviour. Thermal node values here are illustrative, not measured from one model. Smell thresholds vary with materials and ventilation. Fire risk depends on surroundings, duration and fault progression. Future appliance standards could require faster stall detection. Research could publish anonymised failure statistics by protection type. Such data would sharpen design rules. Until then, conservative user response remains the reliable protection. Stop, unplug, wait and inspect.
+
+The result is therefore both explanation and instruction. Stall removes back electromotive force and fan cooling together. Current and Joule heating surge in a small thermal mass. Insulation announces distress through smell before flames. Protection must detect current, speed or temperature quickly enough. Users must respect that announcement immediately. A jammed blade is a thermal emergency in miniature. Treating it that way saves motors, kitchens and possibly lives.
+
+Brushless blenders change details, not the core lesson. Electronic commutation can limit current precisely. Controllers can detect zero speed instantly. They can shut down before serious heating. Poorly designed controllers may still drive a jammed rotor hard. Sensors and firmware quality decide the outcome. The energy account remains identical. Input without mechanical output becomes heat somewhere. Semiconductors then share the thermal stress with windings. Protection must cover electronics as well as copper. New technology moves the hotspot; it does not abolish heat.
+
+Fire risk should be stated without exaggeration. Most stalled blenders trip protection or are switched off. Fire requires sustained heating, damaged insulation or nearby combustibles. Curtains, paper and wooden cabinets raise consequences. Unattended operation removes the human smell detector. That combination deserves strong warning. Attended use, working protection and prompt shutdown keep risk low. Risk communication should rank those factors clearly. Fear without ranking helps nobody. Neither does casual dismissal of a burning smell.
+
+Standards and labelling could improve outcomes. Duty cycle should appear on the appliance, not only in manuals. Stall warnings should use plain language and symbols. Protector reset behaviour should be obvious to users. Replacement thermal fuses should require qualified service. Retailers should not sell bypass parts as casual spares. Regulators can test locked-rotor endurance directly. Such tests already exist in appliance safety frameworks. Public reporting of results would help buyers compare. Safety then becomes a visible product feature. Manufacturers compete on durability instead of wattage alone.
+
+Wattage marketing deserves criticism. Higher input power does not guarantee better blending. Blade geometry, jar shape and circulation matter greatly. A powerful motor in a poor jar stalls more dramatically. Consumers chasing watts may buy thermal risk. Efficiency and torque delivery deserve equal billing. Reviewers should test thick mixtures and duty limits. They should report protector behaviour honestly. Kitchen performance is a system property. Physics education can teach buyers to ask better questions. The best blender is the one that circulates food without cooking itself.
+
+Environmental cost follows premature failure. A burnt blender becomes electronic waste. Motors contain copper, steel, plastic and electronics. Repair extends service life and saves materials. Protection that prevents one stall failure pays environmentally. Durable design beats disposable power. Right-to-repair access matters for protectors and brushes. Sealed appliances frustrate simple service. Sustainability and safety align here. Both favour robust motors, honest duty limits and repairable construction.
+
+Retail advice can reinforce safe technique at purchase. Staff can explain duty cycle, jar capacity and pulse use. Packaging can show thick-mixture limits clearly. Online listings can state protector type and reset behaviour. Buyers then compare durability, not only wattage and price. That transparency rewards responsible design. It also reduces returns from preventable motor failure. Commerce, safety and physics point in the same direction here.
+
+\section{Conclusion}
+This review set out to explain the burning smell from a blender whose blade has jammed. Machine theory, thermal modelling literature and transparent heating sums formed the approach. The picture that emerges is an energy account with a missing exit. While spinning, the motor turns much input into mechanical work. Induced voltage restrains current, and the shaft fan removes heat. Locked against frozen food or a utensil, rotation and induced voltage vanish together. Locked-rotor current then drives Joule heating in windings and brushes. Cooling airflow collapses at the same moment. Temperature in a small copper mass can climb within seconds. Insulation and nearby polymers announce that climb through odour.
+
+Winding thermal models, stall detection studies and temperature estimation research support this account. They also show why housing touch underestimates copper temperature. Protection works best when it senses current, speed or winding-adjacent temperature quickly. Duty-cycle limits protect against slower overload during thick blending. User technique matters as much as device design. Liquid, small frozen pieces, pulsing and sensible fill levels keep circulation alive. Repeated near-stall sessions age insulation even without dramatic smell. A single smell event deserves inspection, not denial. Repeated tripping deserves repair or replacement. Bypassing a thermal protector removes the final safeguard and must never happen.
+
+The practical rule is short. Stop immediately, unplug, wait for cooling, and free the blade only when safe. Respect rest periods during heavy mixtures. Treat odour as a thermal warning with chemical evidence. Students can estimate current surge, heating rate and cooling loss without reproducing the fault. That safe calculation connects kitchen experience to circuits, heat transfer and materials. The stalled blender thus teaches a general motor lesson. Rotation protects a motor electrically and thermally. Losing rotation removes both protections at once. Recognising that double loss is the lasting contribution of this review.
+
+Remember the sequence when the blade jams. Rotation stops, induced voltage falls, current surges, fan cooling ends, and insulation begins to smell. Each step follows from the previous one. Interrupting the sequence early is simple and effective. That is the practical physics of the burning blender.
+
+The blender on the counter is an energy converter with a thermal budget. Respecting that budget keeps smoothies routine and motors alive. Ignoring it turns breakfast into a fault experiment. Physics sides with breakfast.
+
+Household rules can fit on the refrigerator door. Liquid first, frozen pieces small, pulse to break bridges, stop at smell or hum without rotation, unplug before clearing, and rest the motor during heavy work. Those rules encode current, cooling and heat capacity without equations. Families following them protect both breakfast and appliance.
+
+Smell, hum and stopped rotation form a clear alarm trio. Any one deserves shutdown; together they demand it. The physics behind them is now explicit. Current surges, heat multiplies, cooling vanishes and insulation protests. Listening to that protest is the whole lesson.
+
+The next jammed blade will announce itself through sound, vibration and smell. The informed response is immediate shutdown and patient clearing. That response protects insulation, kitchen and user together. It also honours the physics inside the small motor. Rotation is protection; stall is exposure. Remembering that sentence may save the next blender.
+
+A familiar kitchen smell thus carries a complete physics story. Circuits, magnetism, heat transfer, materials and control meet inside one small housing. Reading that story correctly turns alarm into understanding. Acting on it promptly turns understanding into safety. Both outcomes justify the attention given to a stalled blade. Respect the alarm, protect the motor, and let breakfast proceed safely. That simple discipline preserves appliances, kitchens and confidence at the counter every morning. without drama or delay.
+
+\begin{table}[htbp]\centering\caption{Worked electrical and thermal estimates for a blender motor under running, heavy and stalled conditions. Source: Calculation developed in this review from stated current, resistance and heat-capacity assumptions.}\begin{tabular}{lllll}\toprule Condition & Current & Copper loss & Mechanical output & Thermal state \\ Normal blending & 3 A & 36 W & Hundreds of watts & Fan cooling balances heat \\ Thick mixture, slow speed & 5 A & 100 W & Reduced & Temperature climbs steadily \\ Stalled blade & 9 A & 324 W & Zero & Rapid winding heating, no fan \\ Stalled for 10 seconds & 9 A & 324 W & Zero & About 50 K local rise estimate \\ \bottomrule\end{tabular}\end{table}
+\begin{equation}Joule heating P = I^2 R\end{equation}
+\begin{equation}Supply voltage = Back EMF + I R\end{equation}
+\begin{equation}Temperature slope = Net heating power / Heat capacity\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved. No live appliance fault test was performed; examples are illustrative estimates.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All cited sources are identifiable through their digital object identifiers. Heating estimates can be reproduced from the stated currents, resistance and heat capacity.
+\paragraph{Author Contributions} The author conceived the review, selected the sources, performed the illustrative analysis and wrote the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Sciascera, Claudio; Giangrande, Paolo; Papini, Luca; Gerada, Chris; Galea, Michael (2017). Analytical thermal model for fast stator winding temperature prediction. \textit{IEEE Transactions on Industrial Electronics}. \href{https://doi.org/10.1109/TIE.2017.2682010}{https://doi.org/10.1109/TIE.2017.2682010}
+\bibitem{ref2} Boglietti, Aldo; Cossale, Marco; Vaschetto, Silvio; Dutra, D. (2018). Winding Thermal Model for Short-Time Transient: Experimental Validation in Operative Conditions. \textit{IEEE Transactions on Industry Applications}. \href{https://doi.org/10.1109/TIA.2017.2777920}{https://doi.org/10.1109/TIA.2017.2777920}
+\bibitem{ref3} Boglietti, Aldo; Carpaneto, Enrico; Cossale, Marco; Vaschetto, Silvio (2016). Stator-Winding Thermal Models for Short-Time Thermal Transients: Definition and Validation. \textit{IEEE Transactions on Industrial Electronics}. \href{https://doi.org/10.1109/TIE.2015.2511170}{https://doi.org/10.1109/TIE.2015.2511170}
+\bibitem{ref4} Nguyen Phuc, Pieter; Vansompel, Hendrik; Bozalakov, Dimitar; Stockman, Kurt; Crevecoeur, Guillaume (2020). Inverse thermal identification of a thermally instrumented induction machine using a lumped-parameter thermal model. \textit{Energies}. \href{https://doi.org/10.3390/en13010037}{https://doi.org/10.3390/en13010037}
+\bibitem{ref5} Gaan, Dhruti Ranjan; Venkateswaran, Adithya; Kumar, Manoj; Dinakaran, E. (2023). Robust Over-current Protection and Stall detection techniques for Stepper Motor Drive. \textit{2023 IEEE International Conference on Power Electronics, Smart Grid, and Renewable Energy}. \href{https://doi.org/10.1109/pesgre58662.2023.10404331}{https://doi.org/10.1109/pesgre58662.2023.10404331}
+\bibitem{ref6} Chang, Shyy Woei; Wu, Pey-Shey; Hong, Yu-Siang; Hsu, Yung-Chih (2023). Thermal characterization of an interior permanent magnet electric motor. \textit{Results in Engineering}. \href{https://doi.org/10.1016/j.rineng.2023.101540}{https://doi.org/10.1016/j.rineng.2023.101540}
+\bibitem{ref7} Liang, D.; Zhu, Z. Q.; Xiao, T. (2025). Dynamic Lumped-Parameter Thermal Modeling for Tracking Maximum Winding Temperature in Electrical Machines. \textit{IEEE Transactions on Transportation Electrification}. \href{https://doi.org/10.1109/tte.2025.3546868}{https://doi.org/10.1109/tte.2025.3546868}
+\bibitem{ref8} Zhu, Y.; Xiao, M.; Lu, K.; Wu, Z.; Tao, B. (2019). A Simplified Thermal Model and Online Temperature Estimation Method of Permanent Magnet Synchronous Motors. \textit{Applied Sciences}. \href{https://doi.org/10.3390/app9153158}{https://doi.org/10.3390/app9153158}
+\end{thebibliography}
+\end{document}
