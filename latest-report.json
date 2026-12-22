@@ -1,64 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "microwave-oven-turntable-and-uneven-food-heating-at-home",
-      "title": "Why the centre stays cold: standing waves, turntables and uneven microwave heating at home",
-      "discipline": "Physics",
-      "bncc": "EM13CNT103",
-      "article_type": "educational",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T15:20:00Z",
-      "published_long": "22 December 2026, 15:20 UTC (GMT)",
-      "abstract": "A plate of leftovers can emerge from a domestic microwave oven steaming at the rim while its centre remains disappointingly cold. The objective of this article is to explain that familiar failure through the physics of standing waves, dielectric absorption and turntable motion. The method combines a critical review of microwave heating research with simple wavelength, penetration and rotation estimates for a typical 2.45 gigahertz oven. The central result is that uneven heating is not an accident of one bad appliance but a predictable outcome of cavity modes, limited penetration depth, food geometry and incomplete spatial averaging. A turntable improves uniformity because each portion of food samples different field strengths over time, yet rotation around one axis cannot erase radial contrasts or shielded interiors. Therefore, practical guidance should pair rotation with stirring, rearrangement, standing time and temperature checks in several places. The contribution is an accessible, original synthesis that connects kitchen experience to electromagnetic theory without treating the oven as a black box. It also separates three often confused causes: where the field is strong, where microwaves can reach, and how heat later moves by conduction. That distinction helps students, teachers and home cooks choose remedies that match the actual mechanism instead of relying on longer cooking alone.",
-      "keywords": [
-        "microwave oven",
-        "turntable",
-        "standing waves",
-        "dielectric heating",
-        "uneven heating"
-      ],
-      "code": "qPYO8mKrecLN"
-    },
-    {
-      "slug": "stars-twinkling-atmospheric-turbulence-night-sky",
-      "title": "Why stars twinkle in turbulent air while planets shine steadily",
-      "discipline": "Physics",
-      "bncc": "EM13CNT103",
-      "article_type": "educational",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T15:20:00Z",
-      "published_long": "22 December 2026, 15:20 UTC (GMT)",
-      "abstract": "Stars appear to flicker because their light crosses moving air whose refractive index varies from place to place. The objective of this article is to explain, with measurable quantities, why that flicker is strong for stars yet weak for planets. The method combines the Kolmogorov description of optical turbulence, the Fried parameter, angular-size averaging, and published site-testing results. We compare a stellar point source with planetary discs of several arcseconds under seeing between 0.5 and 2 arcseconds. The result is that turbulent cells bend, delay, and focus different parts of one stellar wavefront in changing ways. A planet sends light from many separated directions, so independent fluctuations partly cancel in the total brightness. Therefore twinkling is mainly an atmospheric signal, not rapid change inside the star itself. High sites, larger apertures, and adaptive optics reduce the effect by shortening the turbulent path or correcting phase errors. The contribution is an original classroom-ready account linking everyday naked-eye observation to professional astronomical seeing. It also shows how students can test the explanation by comparing stars and planets at different altitudes. Readers will find numerical scales for seeing, aperture averaging, coherence time, and planetary angular diameter throughout the discussion that follows in this educational synthesis.",
-      "keywords": [
-        "atmospheric scintillation",
-        "astronomical seeing",
-        "Fried parameter",
-        "angular size",
-        "adaptive optics"
-      ],
-      "code": "X3IXoOJCKGcZ"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "ice-floating-lake-freezing-surface-fish-winter.json",
-      "reasons": [
-        "title too similar to published 'lake-freezing-surface-ice-protecting-fish-below-review' (title word overlap 50%/32%, must be under 50%; shared words: ['a', 'and', 'ice', 'lake', 'surface', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ice-floating-lake-freezing-surface-fish-winter | discipline: Physics | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'lake-freezing-surface-ice-protecting-fish-below-review' (title word overlap 50%/32%, must be under 50%; shared words: ['a', 'and', 'ice', 'lake', 'surface', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 138030,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-qPYO8mKrecLN",
-    "Dragonfly-X3IXoOJCKGcZ"
-  ]
+  "code_check": []
 }
