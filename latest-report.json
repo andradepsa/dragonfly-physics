@@ -1,64 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "hot-air-balloon-burner-buoyancy-rise-and-descent",
-      "title": "Why a hot-air balloon rises when its burner fires and sinks as the envelope cools",
-      "discipline": "Physics",
-      "bncc": "EM13CNT101",
-      "article_type": "educational",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T15:20:00Z",
-      "published_long": "22 December 2026, 15:20 UTC (GMT)",
-      "abstract": "Objective: to account quantitatively for ascent after burner ignition and descent during envelope cooling in a recreational balloon. Method: the analysis applies hydrostatic buoyancy together with density variation at nearly constant pressure, using a representative 2,800-cubic-metre envelope and contrasting internal and ambient temperatures across inflation, cruise, venting, and touchdown. Result: findings show that heating enclosed air toward 100 degrees Celsius lightens each cubic metre by roughly a quarter kilogram relative to mild surroundings; aggregated over the huge envelope, that small contrast carries fabric, basket, fuel, burner, and occupants. Conversely, radiative and convective cooling, deliberate venting, warmer ambient layers, or thinner air aloft erode lift and initiate sinking, with noticeable lag after each burner pulse. Conclusion: vertical control is chiefly thermal housekeeping, not thrust: pilots anticipate inertia, fire briefly and early, read dawn winds, and plan descent well before obstacles. The worked lift budget turns an apparently effortless spectacle into a classroom model connecting gas behaviour, energy transfer, meteorology, and operational safety.",
-      "keywords": [
-        "hot-air balloon",
-        "buoyancy",
-        "Archimedes principle",
-        "air density",
-        "ideal gas"
-      ],
-      "code": "A1ODjEwSQwhB"
-    },
-    {
-      "slug": "magnetic-knife-strip-holding-blade-friction-kitchen-wall",
-      "title": "How a magnetic knife strip holds a steel blade on the kitchen wall",
-      "discipline": "Physics",
-      "bncc": "EM13CNT101",
-      "article_type": "educational",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T15:20:00Z",
-      "published_long": "22 December 2026, 15:20 UTC (GMT)",
-      "abstract": "A magnetic knife strip looks deceptively simple. A steel blade placed against a wall bar stays there, apparently glued by an invisible hand. The objective of this article is to explain that everyday holding action with measurable physics. The method combines a review of permanent-magnet and friction sources with an order-of-magnitude analysis of one representative kitchen knife. The analysis separates the horizontal magnetic attraction from the vertical friction force that actually resists gravity. Results show that a modest contact field near 0.25 tesla over an effective area of eight square centimetres can produce roughly twenty newtons of normal force. With a dry static friction coefficient near 0.25, the available friction reaches about five newtons. That value comfortably exceeds the weight of a typical 0.18 kilogram knife, about 1.8 newtons. The same calculation also shows why failure can be sudden. A small air gap, a film of oil, a weakly magnetic blade, or contact only near one pole can cut the safety margin below one. The conclusion is that a knife strip is not held up by magnetism pulling upward. Magnetism presses the blade into the bar, and static friction does the vertical work. Therefore good placement, clean dry contact, and a generous margin matter more than headline pull ratings.",
-      "keywords": [
-        "magnetic knife strip",
-        "static friction",
-        "neodymium magnet",
-        "magnetic pressure",
-        "kitchen safety"
-      ],
-      "code": "2Phxekn9jKmV"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "small-wind-turbine-charging-house-batteries-on-a-windy-farm.json",
-      "reasons": [
-        "title too similar to published 'small-wind-turbine-farm-battery-charging-review' (title word overlap 90%/53%, must be under 50%; shared words: ['a', 'batteries', 'charging', 'farm', 'on', 'small', 'turbine', 'wind', 'windy']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: small-wind-turbine-charging-house-batteries-on-a-windy-farm | discipline: Physics | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'small-wind-turbine-farm-battery-charging-review' (title word overlap 90%/53%, must be under 50%; shared words: ['a', 'batteries', 'charging', 'farm', 'on', 'small', 'turbine', 'wind', 'windy']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 131408,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-A1ODjEwSQwhB",
-    "Dragonfly-2Phxekn9jKmV"
-  ]
+  "code_check": []
 }
