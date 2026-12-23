@@ -1,20 +1,36 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "chladni-plate-sand-nodal-lines-vibrating-plate-eigenmodes.json",
-      "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\nLaTeX Warning: Citation `ref12' on page 7 undefined on input line 134.\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 134.\n\n\nLaTeX Warning: Citation `ref12' on page 7 undefined on input line 134.\n\n[7]\n\nLaTeX Warning: Citation `ref11' on page 8 undefined on input line 136.\n\n\nLaTeX Warning: Citation `ref11' on page 8 undefined on input line 136.\n\n\nLaTeX Warning: Citation `ref10' on page 8 undefined on input line 138.\n\n\nLaTeX Warning: Cit; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      "slug": "chladni-plate-sand-nodal-lines-vibrating-plate-eigenmodes",
+      "title": "Sand that draws a sound: Chladni nodal lines, vibrating-plate eigenmodes and the limits of a beautiful pattern",
+      "discipline": "Physics",
+      "bncc": "EM13CNT101",
+      "article_type": "educational",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T14:17:00Z",
+      "published_long": "23 December 2026, 14:17 UTC (GMT)",
+      "abstract": "Sprinkle fine sand on a metal plate, draw a violin bow across its edge, and the grains flee the moving regions and settle in sharp geometric lines. Those Chladni figures, published by Ernst Florens Friedrich Chladni in 1787, are often presented as pictures of sound, but their real value is more precise: they make the nodal lines of a vibrating elastic plate visible. This article explains why sand collects where the transverse displacement is smallest, why a plate is not a stretched membrane, and how the Kirchhoff-Love biharmonic equation, free-edge boundary conditions, degeneracy and damping shape the observed pattern. It distinguishes an ideal eigenmode from the resonant mode actually excited by a bow, a finger, a central screw or an electronic shaker, and it uses frequency scaling and worked estimates for brass and steel plates to show how thickness, size and material move the resonances. Historical work by Kirchhoff, Ritz, Mary Waller and Thomas Rossing is connected to modern reconstructions by Tuan and co-workers and to modal-analysis uses of Chladni figures. The objective is to give students a physically honest reading of the demonstration. The sand is a tracer with its own granular dynamics. The pattern is evidence about a mode, not a photograph of a wave. Therefore, the contribution of this article is an original synthesis linking historical figures, plate theory, driven-mode reconstruction and present-day modal analysis.",
+      "keywords": [
+        "Chladni plate",
+        "nodal lines",
+        "vibrating plate",
+        "eigenmodes",
+        "Kirchhoff plate theory",
+        "resonance"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chladni-plate-sand-nodal-lines-vibrating-plate-eigenmodes | discipline: Physics | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\nLaTeX Warning: Citation `ref12' on page 7 undefined on input line 134.\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 134.\n\n\nLaTeX Warning: Citation `ref12' on page 7 undefined on input line 134.\n\n[7]\n\nLaTeX Warning: Citation `ref11' on page 8 undefined on input line 136.\n\n\nLaTeX Warning: Citation `ref11' on page 8 undefined on input line 136.\n\n\nLaTeX Warning: Citation `ref10' on page 8 undefined on input line 138.\n\n\nLaTeX Warning: Cit; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+      "code": "dKmFF1PS9TYK"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49209,
+  "batch_inbox_bytes": 49206,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-dKmFF1PS9TYK"
+  ]
 }
