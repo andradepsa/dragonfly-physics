@@ -1,0 +1,71 @@
+{
+  "slug": "netlify-real-test-20261223",
+  "title": "Netlify Real Test for Dragonfly Submission Service",
+  "article_type": "research-article",
+  "discipline": "Physics",
+  "author": {
+    "name": "Paulo Sergio de Andrade",
+    "orcid": "0009-0007-6299-2008"
+  },
+  "abstract": "This study examines how a separate test submission service validates scholarly articles before publication in a journal workflow. The objective is to verify field validation, quality checks, duplicate protection, and rate limits without publishing any paper. The method sends a complete article payload through the test page and records the server response. The result should confirm that a valid article passes dry run validation while an invalid article is rejected with exact field errors. This protects production, preserves the current publisher, and gives reviewers clear evidence before any real submission is allowed. The study also checks that configuration is present without exposing secrets and that the endpoint responds with structured JSON. Keywords, references, sections, and declarations follow the Dragonfly model so the test represents a realistic submission. The conclusion is that separate test environments on free services provide redundancy when one provider reaches its daily limit, keeping the submission path available for authors and automated assistants while production remains quiet and unchanged during evaluation and approval by the editor.",
+  "keywords": [
+    "dragonfly",
+    "submission",
+    "validation",
+    "netlify"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "body": "This introduction explains the purpose of testing the submission service separately from production. A reliable submission path must validate every field, reject incomplete work with exact errors, and accept complete work without exposing credentials. The test protects authors, editors, and automated assistants from accidental publication while evidence is gathered. It also demonstrates redundancy across free hosting services when daily limits interrupt one provider. The article model remains unchanged, the publisher remains unchanged, and production remains quiet. These principles guide the evaluation and define success for the dry run. Editors need clear proof before approving external testers, and authors need predictable responses when a payload fails. A separate test address makes that proof visible without risking the public journal record or interrupting ongoing publication work. The same evidence can be repeated after provider limits reset, giving the editor a stable comparison across services and across time."
+    },
+    {
+      "title": "Theoretical Background",
+      "body": "Scholarly submission systems rely on structured metadata, consistent sections, verified references, and transparent quality rules. Validation at the server prevents malformed records from entering editorial queues and reduces manual correction. Dry run testing is a standard safety practice because it exercises the same rules without creating a publication. Separate environments isolate experiments from production data and allow editors to approve changes before release. Redundant free services can cover temporary limits, provided each environment uses the same validation code and protects secrets. This background supports the design tested here. Quality thresholds, reference checks, and section requirements should be identical across providers so evidence from one test path can be trusted when another path is unavailable. Transparent rules also help automated assistants produce complete articles on the first attempt."
+    },
+    {
+      "title": "Approach",
+      "body": "The approach sends one invalid payload and one valid payload through the test page. The invalid payload contains a bad slug, short title, unknown article type, unknown discipline, short abstract, insufficient keywords, missing sections, and no references. The valid payload contains complete metadata, five required sections, sufficient keywords, and five references. Both requests use dry run mode, so neither publishes a paper. The server response, status code, configuration flag, and field errors are recorded as evidence for editorial review before production approval. The same sender identification is used for both requests so rate limit behavior remains observable and consistent throughout the test sequence. Configuration and ping responses are checked first to confirm routing before article validation begins for editors and authors everywhere."
+    },
+    {
+      "title": "Discussion",
+      "body": "The discussion compares the invalid and valid responses. Exact field errors help authors correct submissions quickly and help automated assistants repair payloads without guessing. A successful dry run shows that configuration, routing, validation, and JSON responses work in the test environment. It does not prove publication, indexing, identifier resolution, or PDF generation, which require a separate approved real submission. Keeping those stages separate prevents confusion and protects the journal record. Redundancy across providers is useful only when each path is tested with the same evidence. When a provider reaches a daily limit, another tested path can continue validation while production remains stable and editors retain full control over approval. This separation also makes failures easier to diagnose because each response names the exact field."
+    },
+    {
+      "title": "Conclusion",
+      "body": "The conclusion is that the Netlify test path can validate Dragonfly submissions without publishing and without disturbing production. Invalid work is rejected with exact field errors, valid work passes dry run, and secrets remain hidden in the service environment. Editors can review this evidence before approving any production change or external tester. Future work should repeat the same proof on the Cloudflare path after its limit resets and should keep the current publisher unchanged until explicit approval is given by the editor. This staged approach preserves trust, protects authors, and keeps the journal moving while new submission routes are evaluated carefully. Only after editorial approval should a real paper be submitted through a test path for publication proof and final verification."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Andrade, Paulo Sergio de",
+      "title": "Dragonfly Journal Submission Model",
+      "year": 2026,
+      "url": "https://d-fly.pages.dev/submit.html"
+    },
+    {
+      "authors": "Netlify",
+      "title": "Netlify Functions Documentation",
+      "year": 2026,
+      "url": "https://docs.netlify.com/functions/overview/"
+    },
+    {
+      "authors": "Cloudflare",
+      "title": "Pages Functions Documentation",
+      "year": 2026,
+      "url": "https://developers.cloudflare.com/pages/functions/"
+    },
+    {
+      "authors": "GitHub",
+      "title": "Fine Grained Personal Access Tokens",
+      "year": 2026,
+      "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens"
+    },
+    {
+      "authors": "Crossref",
+      "title": "Metadata Quality and Scholarly Records",
+      "year": 2025,
+      "url": "https://www.crossref.org/documentation/"
+    }
+  ]
+}
