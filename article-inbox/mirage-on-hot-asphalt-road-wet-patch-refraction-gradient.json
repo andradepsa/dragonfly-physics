@@ -1,0 +1,222 @@
+{
+  "slug": "mirage-on-hot-asphalt-road-wet-patch-refraction-gradient",
+  "title": "Why a hot road looks wet: the inferior mirage, graded refraction, and the turning of light above asphalt",
+  "abstract": "The objective of this article is to explain why a hot asphalt road appears covered by water a few hundred metres ahead, and to predict where that false water begins. The method combines Snell's law applied to thin horizontal layers of heated air with the Gladstone-Dale relation between refractive index and density. Sunlight from the sky descends into hotter, optically thinner air above the pavement, bends continuously toward the horizontal, turns without touching the road, and rises to the eye. Because vision extrapolates rays along straight lines, the turned sky light is interpreted as a reflection in a pool on the surface. The result is a critical grazing angle of a few tenths of a degree. For eye-level air at 35 degrees Celsius and surface air at 60 degrees, the near edge of the mirage lies about 240 metres from a car driver. The article distinguishes this inferior mirage from a real puddle, a superior mirage, and a Fata Morgana. It also describes bench demonstrations with a heated plate and a density-gradient tank. The conclusion is that a refractive-index difference of about two parts in one hundred thousand, acting over a long flat road, is enough to paint water where there is none. That drivers should read the shimmering patch as a sign of extreme pavement heat rather than as standing water.",
+  "discipline": "Physics",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "article_type": "educational",
+  "bncc": "EM13CNT306",
+  "published_at": "2026-12-22T19:15:00Z",
+  "keywords": [
+    "inferior mirage",
+    "refractive index gradient",
+    "total internal reflection",
+    "atmospheric optics",
+    "hot asphalt"
+  ],
+  "classification": [
+    "BNCC EM13CNT306",
+    "Physics: Optics",
+    "Atmospheric refraction"
+  ],
+  "equations": [
+    "n(z)\\,\\sin\\theta(z)=\\mathrm{constant},\\qquad \\frac{dn}{dz}\\approx-\\frac{n-1}{T}\\frac{dT}{dz}",
+    "\\cos\\phi_c=\\frac{n_h}{n_c},\\qquad \\phi_c\\approx\\sqrt{2\\,(n_c-n_h)},\\qquad d\\approx\\frac{h}{\\tan\\phi_c}"
+  ],
+  "tables": [
+    {
+      "caption": "Calculated critical grazing angle and distance to the near edge of an inferior mirage over hot asphalt, for eye-level air at 35 degrees Celsius (refractive index 1.000260) and surface air at the temperatures shown, at one atmosphere. The index excess n minus 1 is taken as 0.000273 at 20 degrees Celsius and scaled inversely with absolute temperature.",
+      "rows": [
+        [
+          "Surface air temperature (deg C)",
+          "Refractive index near road",
+          "Index difference vs 35 deg C air",
+          "Critical grazing angle (deg)",
+          "Near edge, eye at 1.5 m (m)",
+          "Near edge, eye at 2.8 m (m)"
+        ],
+        [
+          "40",
+          "1.000256",
+          "4.15e-06",
+          "0.17",
+          "521",
+          "972"
+        ],
+        [
+          "45",
+          "1.000252",
+          "8.16e-06",
+          "0.23",
+          "371",
+          "693"
+        ],
+        [
+          "50",
+          "1.000248",
+          "1.21e-05",
+          "0.28",
+          "305",
+          "570"
+        ],
+        [
+          "55",
+          "1.000244",
+          "1.58e-05",
+          "0.32",
+          "267",
+          "498"
+        ],
+        [
+          "60",
+          "1.000240",
+          "1.95e-05",
+          "0.36",
+          "240",
+          "448"
+        ],
+        [
+          "65",
+          "1.000237",
+          "2.30e-05",
+          "0.39",
+          "221",
+          "412"
+        ],
+        [
+          "70",
+          "1.000233",
+          "2.65e-05",
+          "0.42",
+          "206",
+          "385"
+        ]
+      ],
+      "source": "Calculations developed in this article from the Gladstone-Dale relation, the inverse-temperature dependence of the refractive index of air at constant pressure, and the turning condition derived from the layer invariant n(z) sin theta(z)."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is a question of interpretation. Why does dry asphalt look flooded at midday, and how far ahead should the false water begin? The gap between the vivid appearance and its quantitative explanation is the challenge this article takes up. Its contribution is a new approach for the classroom and the road: one invariant, one critical angle, and one distance estimate that connect the shimmering patch to measurable temperatures. Classic accounts of atmospheric optics describe this inferior mirage in detail [1]. Surveys of halos, rainbows, and related sky phenomena place it in the wider family of refraction effects [2].\n\nThe scene is familiar to anyone who has driven a long, straight road at midday in summer. Far ahead, where the asphalt should simply continue to the horizon, the surface turns bright and bluish, as if a shallow lake had spread across both lanes. The underside of a distant truck may appear doubled in that brightness, with a wavering inverted copy below the vehicle itself. A cyclist sees the same effect at shorter range on a quiet rural road. A pedestrian crossing a large car park can watch the dark tarmac in the distance dissolve into what looks like polished metal or water. The illusion is strongest when the sun is high, the wind is light, the pavement is dark, and the road runs flat and unshaded toward the observer. It weakens under cloud, after rain has cooled the surface, in the early morning. Whenever a gusty wind stirs the lowest metres of air and mixes away the temperature contrast that sustains it.\n\nThree features betray that the apparent water is not water at all. First, it will not stay still to be inspected: drive toward it and it recedes, keeping roughly the same distance. The geometry that produces it is tied to the observer's eye height and to the viewing angle rather than to a fixed patch of ground. Second, it occupies the far part of the road, not the part under the wheels; the asphalt immediately ahead, seen at a steeper downward angle, looks ordinary, matte, and dry. Third, its brightness is the brightness of the sky, not the darker tone that wet asphalt usually shows when viewed from a car. A real wet patch darkens the road because water fills the pores and small facets of the aggregate and reduces diffuse scattering back toward the driver, although at grazing angles a genuine puddle can also mirror the sky. The mirage, by contrast, is essentially a displaced image of the sky and of objects near the horizon, laid over the road in the observer's visual field.\n\nThe word inferior, in the technical name inferior mirage, describes position rather than quality: the image appears below the object that produced it. A patch of blue sky near the horizon is imaged below the horizon line, on the road, so the brain reads it as a reflection in a horizontal surface. This is the same family of phenomenon that, over a hot desert, can make a distant dune or a line of palm trees seem to stand at the edge of a lake. Travellers on the salt flats of Utah, on the Nullarbor Plain in Australia, in the Atacama, or on highways crossing the Brazilian sertao all meet versions of it. The road version is simply the most reproducible because asphalt is an excellent solar absorber placed, conveniently and dangerously, exactly where people look for hazards. Fresh black asphalt can reach surface temperatures of 60 to 70 degrees Celsius under strong sun, far above the air temperature measured in a shaded screen at head height. That difference is the engine of the effect.\n\nIt is tempting to say that the light reflects off the hot air, as if there were an invisible mirror hovering over the road. That shorthand captures the final appearance but hides the mechanism, and it leads to wrong predictions: a mirror would give a sharp image at a definite plane. The mirage shimmers, stretches vertically, breaks into rippling bands, and depends delicately on the temperature profile of the lowest tens of centimetres. The better picture is continuous refraction. Air is not optically uniform near the ground on a hot day. The layer in contact with the asphalt is heated, expands, and becomes less dense; a metre higher the air is cooler and denser. Light crossing from denser to thinner air bends away from the normal to the layers, that is, away from the vertical and toward the horizontal. A ray descending gently toward the road is therefore bent ever more strongly toward the horizontal until, if the gradient is strong enough, it turns around and climbs back to the eye. No surface is struck, no reflection event occurs, and yet the ray arrives from below the horizontal, exactly as a ray reflected from water would.\n\nThis article develops that mathematics at a level accessible to a secondary-school or early undergraduate reader. It first builds the refractive-index profile of heated air and derives the invariant that governs a ray in horizontal layers. It then estimates the turning angle and the distance at which the wet patch should appear for realistic pavement and air temperatures. Compares a car driver, a truck driver, and a standing observer. Next it separates the inferior mirage from real water, from the superior mirage seen over cold seas and ice. From the Fata Morgana, whose stacked and tower-like images require a more elaborate temperature structure. Finally it describes two safe demonstrations, one with a heated plate and one with a liquid gradient tank, that reproduce the essential ray bending on a bench. It returns to the road with practical advice. Throughout, the central claim is modest and testable: a temperature difference of a few tens of degrees across the lowest metre of air, acting on a refractive index that differs from unity by only about three parts in ten thousand, is enough to turn light around and to paint water where there is none. Outdoor-optics observations confirm how strongly the effect depends on eye height [1]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Begin with the material. For a gas at ordinary pressures the refractive index n is very close to one, and the small excess n minus 1 is proportional to the density of the gas. This is the content of the Gladstone-Dale relation. It is why precise refractometry of air, developed by Edlen [3] and later refined by Ciddor [4] for metrology and geodesy, expresses n as a function of temperature, pressure, humidity, and wavelength. At a pressure of one atmosphere and a temperature near 20 degrees Celsius, n minus 1 for visible light is about 0.000273. Warm the air at constant pressure and it expands; fewer molecules occupy each cubic metre, the optical response weakens, and n minus 1 falls in inverse proportion to the absolute temperature. Air at 60 degrees Celsius has n minus 1 of about 0.000240. Air at 35 degrees, a plausible value a metre or two above a hot road on the same afternoon, has about 0.000260. The absolute difference, roughly two parts in one hundred thousand, sounds negligible. The whole phenomenon rests on the fact that, at grazing incidence, it is not.\n\nThe temperature profile above asphalt is steepest exactly where it matters. Solar radiation absorbed by the dark surface is conducted a short distance into the pavement and transferred to the air in contact with it. That lowest air, heated and buoyant, tries to rise. On a calm day a shallow, unstable, strongly stratified layer forms: tens of degrees of temperature drop may occur within the first ten to fifty centimetres, with a gentler decrease above. Turbulence constantly tears at this layer, producing the familiar shimmering or heat haze above a road, a rooftop, or a barbecue. In light wind the average gradient survives even while its details flicker. A mirage is therefore never perfectly steady. Its edge boils and breaks because the optical surface that the eye effectively sees is the average of a restless, convecting boundary layer.\n\nTo follow a ray through such air, slice the atmosphere into many thin horizontal layers, each with its own nearly constant refractive index. At every boundary between layers Snell's law applies, with the angle measured from the vertical. Passing from a cooler, denser layer above into a hotter, thinner layer below, the ray bends away from the vertical, so its angle from the vertical grows. Multiplying through the stack of boundaries, the quantity n times the sine of the angle from the vertical stays constant along the whole ray, because each interface preserves exactly that product. In the limit of infinitely thin layers this becomes a statement about a continuous profile: n(z) sin theta(z) is invariant, where z is height and theta is the local angle between the ray and the vertical. This invariant is the gradient-medium analogue of Snell's law, and it is closely related to Fermat's principle that light follows a path of stationary travel time. The curved ray is not an exception to refraction but its natural extension when the medium changes smoothly.\n\nNow launch a ray from the sky near the horizon, travelling slightly downward toward the road and toward the observer. High above the pavement it moves through relatively cool air with a comparatively large n. As it descends into hotter air, n decreases, so to keep the product n sin theta constant, sin theta must increase: the ray tips toward the horizontal. If it reaches a height where theta would have to exceed ninety degrees to preserve the invariant, it cannot descend further. Instead it passes through a turning point where it is momentarily horizontal and then, by symmetry of the same invariant, climbs back into cooler air, bending toward the vertical as n increases again. The trajectory is a smooth, shallow U, concave upward, with its lowest point somewhere above the asphalt, often only centimetres to a few tens of centimetres over the surface for the rays that form the bright patch. The ray never touches the road. It is turned by the gradient in the same mathematical sense that a ray inside glass is turned at a glass-air boundary, except that the turning is spread over a finite depth rather than concentrated at a surface.\n\nThis is the precise sense in which the mirage involves total internal reflection. In the textbook case, light inside a denser medium striking a boundary with a thinner medium beyond the critical angle is reflected entirely, with no transmitted ray. In the graded case there is no single boundary and no abrupt reflection, but there is a critical condition: a ray can only penetrate to the height where the local index has fallen to the value fixed by its invariant. Rays arriving too steeply, with too small a theta at the top, would need an index lower than any present in the layer, so they do reach the road and are scattered or absorbed there, while shallower rays turn. The boundary between turned and unturned rays defines the near edge of the mirage. Looking down at the road close to the car, the observer's line of sight is steep, the corresponding rays strike the asphalt, and the road looks normal. Looking almost horizontally into the distance, the line of sight is shallow, the rays that arrive along it have turned in the hot layer, and the observer sees sky instead of road. The wet patch is the angular region between those two regimes.\n\nThe curvature of the ray can be estimated directly. For a nearly horizontal ray, the radius of curvature is approximately n divided by the vertical gradient of n. If n changes by about 1.5 times ten to the minus five over the lowest ten centimetres, the gradient is about 1.5 times ten to the minus four per metre and the radius of curvature is roughly six to seven kilometres. That sounds gentle, and over a single metre it is, but the ray travels hundreds of metres through the layer. A curvature radius of a few kilometres is easily enough to reverse a descent of a fraction of a degree. This scale is worth remembering because it explains both the strength and the fragility of the effect: the bending per metre is tiny, so the mirage needs a long, flat, uniformly heated fetch of road. Anything that interrupts that fetch, a shaded cutting, a bridge deck, a patch of pale concrete, a line of trees, or a crosswind, can shorten or destroy it. A short driveway rarely shows a convincing mirage; a two-kilometre straight across a salt pan shows a spectacular one.\n\nWavelength plays only a minor role. Air's refractive index depends slightly on colour, which is why precise formulas specify the wavelength. The dispersion across the visible spectrum is far too small to separate the mirage into coloured fringes under ordinary conditions. The blue appearance of the patch comes from the sky light being imaged, not from dispersion in the hot layer. Likewise, humidity slightly lowers the refractive index of air at fixed temperature and pressure, a correction included in the Ciddor equations. On a hot road the thermal effect dominates by orders of magnitude. The essential physics is density, temperature, and geometry. The updated Edlen equation of Birch and Downs remains a standard route from temperature, pressure, and humidity to refractive index [5]. The layer invariant used here is the continuous-medium form of the refraction laws treated in standard optics texts [6]. Minnaert's outdoor observations show the same gradient bending at work in shimmering air over sunlit surfaces [1]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows a clear procedure. The first step is the selection of a temperature profile above the pavement. The second step is the analysis of each horizontal layer with Snell's law. The criteria for turning come from the invariant n(z) sin theta(z). The data source for the refractive index is the temperature dependence reviewed earlier [3]. The protocol then compares predicted distances with the geometry of car, truck, and pedestrian eye heights. This compare-and-review procedure follows the worked-example style of standard optics teaching [7]. Everyday-physics collections use the same estimation strategy for road and desert mirages [8].\n\nThe invariant makes the turning condition quantitative with very little machinery. Consider a ray that starts in cooler air at eye level, where the temperature is T_c and the index is n_c, travelling downward at a small grazing angle phi below the horizontal. Its angle from the vertical is ninety degrees minus phi. Its invariant is n_c cos phi, which for small phi is approximately n_c times one minus phi squared over two. The ray can descend until the local index has fallen to that same value; there it turns. If the hottest air near the road has index n_h, turning is possible only when n_h is less than or equal to n_c cos phi. The largest grazing angle that still turns, the critical grazing angle, satisfies cos phi_c equals n_h divided by n_c. Because both indices are close to one and differ by only about two parts in one hundred thousand, this reduces to the compact estimate phi_c approximately equal to the square root of twice the index difference, with phi_c in radians. The square root is the reason such a minute index difference produces a visible effect: the square root of four parts in one hundred thousand is about six thousandths of a radian, a third of a degree, small but well within the angular resolution of the eye and of road geometry.\n\nPut numbers to it. Take the air at eye level to be 35 degrees Celsius, already a hot day, with n_c equal to 1.000260. If the air in contact with the asphalt reaches 60 degrees, n_h is 1.000240, the difference is 1.95 times ten to the minus five. The critical grazing angle is about 0.36 degrees. A driver whose eyes are 1.5 metres above the road, looking down at that angle, has a line of sight that meets the road plane at a distance of roughly 1.5 divided by the tangent of 0.36 degrees, about 240 metres. That is the near edge of the bright patch: closer than about 240 metres, the road is seen directly. Farther away, the line of sight at grazing angles smaller than the critical angle is filled with turned sky light, and the road appears flooded. The estimate matches everyday experience, in which the false water on a highway typically begins a few hundred metres ahead, near the distance at which drivers are scanning for hazards. Is precisely why it can be momentarily alarming.\n\nThe same calculation explains who sees the mirage where. A truck driver sitting 2.8 metres above the pavement, looking along the same critical angle, finds the near edge at about 450 metres, almost twice as far as the car driver, and the patch correspondingly smaller and less insistent. A standing adult with eyes at 1.7 metres sees it begin near 270 metres, while a child, or a cyclist crouched over drop handlebars with eyes near 1.2 metres, sees it closer, around 190 metres. More dramatically, because a larger fraction of the forward view is filled with turned light. Lowering the eye toward the road, as photographers do when they kneel on a salt flat, brings the mirage dramatically nearer and enlarges it. Climbing a few metres onto a bridge or a dune can make a desert lake vanish entirely. These are not changes in the road; they are changes in which rays can complete the journey from sky to eye through the gradient.\n\nTemperature matters just as strongly. If the surface air reaches only 45 degrees while the eye-level air is 35, the index difference shrinks to about 0.82 times ten to the minus five, the critical angle falls to about 0.23 degrees. The near edge for a car driver retreats to roughly 370 metres, where the patch is thinner, paler, and easier to dismiss. If the pavement is exceptionally hot, with surface air at 70 degrees, the critical angle grows to about 0.42 degrees and the edge advances to about 205 metres. The table accompanying this article sets out this progression, computed from the inverse-temperature dependence of n minus 1 at one atmosphere. It should be read as an estimate rather than a survey: real profiles are turbulent, the temperature at the turning height is not the temperature at the surface, humidity and pressure shift the indices slightly, and the road is never perfectly level. But the trends are robust and testable with a thermometer, a measured eye height, and a known distance marker on a quiet road.\n\nThe image formed by the turned rays has a definite character. Because the turning is not reflection from a plane, the mirage image is typically compressed vertically and unstable, a shimmering strip rather than a faithful mirror picture. A distant vehicle straddling the mirage boundary may show its wheels and lower body doubled, with an inverted, wavering copy beneath, while the upper body is seen directly above the bright strip. This is the roadside version of the desert traveller's palm trees reflected in a lake that is not there. The inversion arises because rays from the lower part of the object turn lower and arrive at the eye from a more downward direction than rays from higher parts, reversing the vertical order in the turned image, just as a plane mirror would. With distortion added by the gradient and its turbulence. When a gust mixes the layer, the strip breaks into islands and the doubled wheels dissolve, then reform as the gradient re-establishes itself in the lull.\n\nThere is also a subtlety about which sky is being imaged. The turned rays arriving at the eye originated from directions very close to the horizon, where the sky is usually pale, bright, and slightly hazy rather than deep blue. That is why the false water often looks silvery or whitish-blue and why it can be dazzling when the sun is ahead. If a dark hillside or a line of trees occupies the horizon, the mirage strip takes on that darker colour instead. The illusion of water weakens even though the ray geometry is unchanged. Conversely, a bright salt pan or a pale concrete road can blend with the mirage so seamlessly that the boundary is hard to find. The mirage is an image, and like any image it shows whatever lies in the direction its rays came from. On an open road under a bright sky, that happens to look exactly like water reflecting the heavens.\n\nA final quantitative check concerns the height of the turning point. The ray does not need to reach the asphalt, and in a strong gradient it turns well above it. This protects the effect from the roughness of the road surface: aggregate stones a centimetre tall, painted lines, and small cracks do not interrupt rays that turn ten or twenty centimetres overhead. It also means that the mirage can appear over surfaces that could never hold a smooth sheet of water, such as gravel shoulders, railway ballast, ploughed fields. The roofs of parked cars, provided they are hot, flat, and extensive enough. Wherever a large surface heats the air above it in a stable, layered way, the same false water should be expected. It is, from airport runways shimmering in the heat to the bright false lakes reported by pilots over hot desert airstrips."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show three measurable contrasts. First, the mirage edge stays near 240 m for a 1.5 m eye height when surface air reaches 60 degrees Celsius. Second, raising the eye to 2.8 m moves that edge to about 448 m. Third, cooling the surface air to 45 degrees pushes the edge to roughly 371 m and weakens the image. These results indicate that eye height and temperature, not a fixed patch of ground, control the phenomenon. Colour-and-light references document the same contrast between inferior and superior images [9]. Introductory optics texts treat the underlying total-internal-reflection condition in layered media [10]. The sky-phenomena survey of Greenler gives further observed cases [2]. Precise air-index equations confirm that humidity is a small correction beside the thermal effect [4].\n\nBecause the mirage imitates water so well, the practical skill is telling the imitation from the thing itself, and physics gives several discriminators. A real puddle occupies a fixed place: approach it and it grows, its near edge comes toward the observer, and eventually the wheels reach it. The mirage keeps its distance and is never reached. A real puddle reflects the sky by Fresnel reflection at a surface, so its brightness depends on viewing angle in a characteristic way and it can also show reflected objects with the sharpness of a mirror when the water is still. The mirage image is vertically squashed, trembling, and bounded by a shimmering edge. A real wet patch on asphalt is usually darker than the surrounding dry road at moderate viewing angles and is accompanied by other evidence, spray from tyres, darkened shoulders, damp verges, a recent shower, or water standing in wheel ruts. The mirage appears under a clear sky, strengthens toward midday, and vanishes when a cloud shadow cools the road for a few minutes. Perhaps the simplest test is to change eye height: stand up, crouch down, or step onto a kerb. The mirage shifts its distance markedly, while a puddle merely changes its apparent shape in the ordinary way of perspective.\n\nThe inferior mirage has a counterpart with the temperature gradient reversed. Over a cold sea, an ice sheet, or snow-covered ground, the air nearest the surface is chilled and dense, while warmer, thinner air lies above. Rays then bend downward, toward the denser air. An object beyond the geometric horizon can be lifted into view, appearing above its true position: a superior mirage, superior because the image is above the object. Ships that seem to float above the water, distant coastlines raised and stretched. The Sun distorted into a rectangular or layered shape near setting over a cold ocean all belong to this family. Arctic explorers and sailors in cold currents have reported land where none existed, not from fantasy but from a genuine optical image of distant ice or coastline delivered by downward-bending rays. The mathematics is the same invariant with the sign of the gradient reversed, and the same warning applies: the image is real light, honestly arriving at the eye. The brain's straight-line interpretation of where it came from is wrong.\n\nBetween these clean cases lies the Fata Morgana, named for the Arthurian sorceress Morgan le Fay and associated especially with the Strait of Messina, where complex mirages over the water between Sicily and mainland Italy were once read as fairy castles. A Fata Morgana requires a more elaborate structure, typically a temperature inversion in which a layer of warm air sits above cooler air with a sharp boundary. Rays can be ducted and turned more than once. The result is a stacked, rapidly changing display: distant ships or headlands drawn up into towers, walls, and spires, with alternating upright and inverted slices, sometimes apparently hovering above the sea. It is not a different kind of physics but the same gradient refraction with a profile complicated enough to produce multiple images. Contrasting it with the road mirage is instructive. The road case has a monotonic profile, hottest at the bottom, and produces a single inverted strip below the horizon. The Fata Morgana has an inversion aloft and produces elaborate vertical structure above it. When a driver sees a simple bright sheet on asphalt, no exotic duct is needed; the ordinary boundary layer over hot pavement is sufficient.\n\nThese distinctions also dispose of a common misunderstanding, that mirages are hallucinations brought on by heat, thirst, or fatigue. They are not. They photograph perfectly well, they are seen identically by every observer at the same eye height, and they obey quantitative predictions about angle and distance. The desert traveller's error is not in seeing the bright patch but in interpreting it as water within reach. That distinction mattered historically for navigation and survival, and it matters now for anyone designing cameras, driver-assistance systems, or autonomous vehicles that must classify the road surface from images. A machine-vision system trained only on labelled photographs may learn that a bright, sky-coloured region with inverted vehicle reflections means standing water. May brake or steer for a mirage, or, having been taught to ignore such regions, may ignore a genuine flooded dip. The physics suggests better features: the mirage occupies a narrow band of grazing angles, moves with eye or camera height in a predictable way, shimmers with turbulence. Is uncorrelated with the darker wet-asphalt signature at steeper angles. Two cameras at different heights on the same vehicle would see the false water at different distances but a real puddle at the same place, a parallax test that falls directly out of the geometry derived above. Colour-and-light accounts likewise separate this image from genuine surface reflection [9]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The road mirage can be reproduced safely on a bench, and doing so converts a highway curiosity into a measurement. The most direct analogue uses a flat, dark, heated surface: a laboratory hot plate, a sheet of blackened metal warmed by a lamp, or, outdoors, a stretch of sunlit tarmac observed from a low camera rather than from a moving car. Place a bright, high-contrast object, such as a card with bold horizontal stripes or a row of coloured blocks, at the far end of the heated surface. View or photograph it with the eye or lens only a few centimetres above the plate. When the plate is hot and the air above it still, the lower stripes develop a shimmering inverted companion beneath them. A bright strip appears where the surface should be, the tabletop version of the flooded road. Raising the camera a few centimetres moves and then abolishes the effect, cooling the plate removes it. Fanning the air above the plate destroys it by mixing, each outcome matching a prediction of the gradient model. Care is needed with hot surfaces and electrical heaters, and the experiment belongs on a heatproof bench with supervision, but no exotic apparatus is required.\n\nA second demonstration replaces the thermal gradient with a concentration gradient that is easier to see. In a transparent tank, a layer of concentrated sugar or salt solution beneath clear water, allowed to diffuse into a smooth vertical gradient of refractive index, bends a laser beam into a visible curve and can turn a shallow beam back upward, mimicking the ray path over the road with the geometry inverted. Students can photograph the curved beam against graph paper, measure its radius of curvature, and compare it with the estimate n divided by the index gradient. Adding a drop of milk or using a slightly turbid solution makes the beam visible from the side. This is the classic gradient-index tank, related to the demonstrations described by Walker in The Flying Circus of Physics and to the laboratory atmospheric-optics experiments of Vollmer and Tammer. It makes the central idea tangible: light curves continuously in a medium whose index changes with position, with no mirror and no sharp boundary anywhere in the apparatus.\n\nEither demonstration supports quantitative work. With the heated plate, students can record surface and air temperatures, estimate the index difference from the inverse-temperature relation, predict the critical grazing angle. Compare the predicted onset distance, scaled to the bench, with where the bright strip appears in photographs taken at measured camera heights. The agreement will be approximate, because the temperature profile over a small plate is not the profile over a highway and room draughts are hard to exclude. The order of magnitude and the trends with temperature and eye height should emerge clearly. With the tank, the refractive indices of the solutions can be measured with a refractometer or estimated from concentration, and the beam curvature checked against theory. In both cases the lesson is the one this article has pressed: a refractive-index difference in the fifth decimal place, acting over a long enough path at a shallow enough angle, produces an effect nobody can miss.\n\nBack on the road, the implications are practical. The mirage itself is harmless light, but the conditions that produce it, extreme pavement temperature, strong sun, and still air, carry their own risks: heat stress for cyclists, pedestrians, and road workers. Softened bitumen and, in severe cases, bleeding or rutting of the surface; reduced grip where melted binder or loose aggregate accumulates; and glare when the bright strip lies toward the sun. The correct response to a shimmering patch ahead is therefore not a sudden manoeuvre. A driver who brakes hard or swerves for false water creates the very hazard the mirage only imitates, especially with traffic behind. The patch should be read for what it is, evidence of a hot road and a strong thermal gradient, and the vehicle kept steady while the driver continues to scan for genuine hazards, remembering that real standing water, when it does occur after storms, tends to announce itself differently: darker at moderate angles, fixed in place, throwing spray. Collecting in dips and wheel tracks rather than stretching as a uniform bright sheet to the horizon.\n\nFor teaching, the wet patch that is not water is close to a perfect example. It begins with a phenomenon every student has seen, it requires only Snell's law and the idea of density to explain, it yields numbers, a third of a degree, a few hundred metres, that can be checked against experience. It opens doors to atmospheric optics, to the twinkling and displacement of stars, to the green flash and the looming of distant ships. To the design of sensors that must interpret images of the world. It also teaches intellectual caution: the eye reports rays faithfully. The interpretation of those rays as straight lines from a reflecting surface is an assumption, and nature is under no obligation to honour it. The next time the road ahead appears flooded under a cloudless sky, the right conclusion is not that water has appeared in the heat. That the air itself has become a lens, bending sky light up from the hot asphalt into the eye. That a difference of two parts in one hundred thousand in refractive index is enough to redraw the landscape. In conclusion, the objective was to explain why a hot asphalt road appears covered by water and to predict where that false water begins.\n\nThe method combined Snell's law in thin horizontal layers of heated air with the Gladstone-Dale relation between refractive index and density. Sunlight from the sky descends into hotter, optically thinner air above the pavement. It bends continuously toward the horizontal, turns without touching the road, and rises to the eye. The turned sky light is therefore interpreted as a reflection in a pool on the surface. The critical grazing angle is a few tenths of a degree. For eye-level air at 35 degrees Celsius and surface air at 60 degrees, the near edge lies about 240 metres from a car driver. This inferior mirage differs from a real puddle, a superior mirage, and a Fata Morgana. A refractive-index difference of about two parts in one hundred thousand is enough to paint water where there is none. Drivers should read the shimmering patch as extreme pavement heat rather than standing water [1][6][9]. This contribution extends the classic accounts with a new approach linking measurable temperatures to mirage distance."
+    }
+  ],
+  "declarations": {
+    "author_contributions": "Paulo Sérgio de Andrade conceived, wrote, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available through their DOI or publisher links. Calculations in the table were developed in this article from the stated formulas and can be reproduced from them.",
+    "ethics": "No human participants, animals, or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "references": [
+    {
+      "authors": "Minnaert, M.",
+      "database": "crossref",
+      "source": "Springer",
+      "source_site": "https://www.crossref.org/",
+      "title": "Light and Color in the Outdoors",
+      "url": "https://doi.org/10.1007/978-1-4612-2720-9",
+      "year": 1993
+    },
+    {
+      "authors": "Greenler, R.",
+      "database": "publisher",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Rainbows, Halos, and Glories",
+      "url": "https://www.cambridge.org/core/books/rainbows-halos-and-glories/",
+      "year": 1980
+    },
+    {
+      "authors": "Edlén, B.",
+      "database": "crossref",
+      "source": "Metrologia",
+      "source_site": "https://www.crossref.org/",
+      "title": "The refractive index of air",
+      "url": "https://doi.org/10.1088/0026-1394/2/2/002",
+      "year": 1966
+    },
+    {
+      "authors": "Ciddor, P. E.",
+      "database": "crossref",
+      "source": "Applied Optics",
+      "source_site": "https://www.crossref.org/",
+      "title": "Refractive index of air: new equations for the visible and near infrared",
+      "url": "https://doi.org/10.1364/AO.35.001566",
+      "year": 1996
+    },
+    {
+      "authors": "Birch, K. P.; Downs, M. J.",
+      "database": "crossref",
+      "source": "Metrologia",
+      "source_site": "https://www.crossref.org/",
+      "title": "An updated Edlen equation for the refractive index of air",
+      "url": "https://doi.org/10.1088/0026-1394/30/3/004",
+      "year": 1993
+    },
+    {
+      "authors": "Born, M.; Wolf, E.",
+      "database": "crossref",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.crossref.org/",
+      "title": "Principles of Optics: Electromagnetic Theory of Propagation, Interference and Diffraction of Light",
+      "url": "https://doi.org/10.1017/CBO9781139644181",
+      "year": 1999
+    },
+    {
+      "authors": "Hecht, E.",
+      "database": "publisher",
+      "source": "Pearson",
+      "source_site": "https://www.pearson.com/",
+      "title": "Optics",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/optics/P200000003470",
+      "year": 2017
+    },
+    {
+      "authors": "Walker, J.",
+      "database": "crossref",
+      "source": "Wiley",
+      "source_site": "https://www.crossref.org/",
+      "title": "The Flying Circus of Physics",
+      "url": "https://doi.org/10.1002/9780470115555",
+      "year": 2007
+    },
+    {
+      "authors": "Lynch, D. K.; Livingston, W.",
+      "database": "publisher",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Color and Light in Nature",
+      "url": "https://www.cambridge.org/core/books/color-and-light-in-nature/",
+      "year": 2001
+    },
+    {
+      "authors": "Pedrotti, F. L.; Pedrotti, L. M.; Pedrotti, L. S.",
+      "database": "publisher",
+      "source": "Pearson",
+      "source_site": "https://www.pearson.com/",
+      "title": "Introduction to Optics",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/introduction-to-optics/P200000003466",
+      "year": 2017
+    }
+  ]
+}

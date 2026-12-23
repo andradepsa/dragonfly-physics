@@ -1,0 +1,238 @@
+{
+  "slug": "metal-feels-colder-than-wood-thermal-conductivity-effusivity-skin",
+  "title": "Why Metal Feels Colder Than Wood: Thermal Conductivity, Effusivity and Skin Contact Temperature",
+  "abstract": "The objective of this article is to explain why metal feels colder than wood at the same temperature, using thermal conductivity, thermal effusivity, contact temperature and skin thermoreceptor behaviour. The method combines transient conduction theory for two bodies in contact with computed effusivity values for aluminium, steel, stainless steel, ceramic tile, glass, concrete, plastic, pine wood and expanded polystyrene, taking skin initially at 33 degrees Celsius and every object at 20 degrees Celsius. The results show that effusivity, rather than conductivity alone, predicts first-touch sensation: aluminium drives the contact interface to about 20.6 degrees Celsius, steel to about 21.0 degrees, ceramic tile to about 26.2 degrees and pine wood only to about 30.2 degrees, so skin cooling differs by almost ten degrees between metal and wood. Evidence from thermal touch research links this cooling trajectory to thermoreceptor firing, while contact resistance, moisture, pressure, finite thickness and adaptation explain departures from the ideal model. The conclusion is that the hand reports heat loss from skin, not object temperature alone. This contribution gives teachers and designers a quantitative way to predict contact comfort for floors, handrails, handles and clothing, and to test those predictions with simple experiments.",
+  "discipline": "Physics",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "article_type": "educational",
+  "bncc": "EM13CNT101",
+  "published_at": "2026-12-22T20:10:00Z",
+  "keywords": [
+    "thermal effusivity",
+    "contact temperature",
+    "thermal conductivity",
+    "skin thermoreceptors",
+    "transient conduction"
+  ],
+  "classification": [
+    "BNCC EM13CNT101",
+    "Thermal physics",
+    "Heat transfer and perception"
+  ],
+  "equations": [
+    "e=\\sqrt{k\\rho c}",
+    "T_c=\\frac{e_{\\mathrm{skin}}T_{\\mathrm{skin}}+e_{\\mathrm{object}}T_{\\mathrm{object}}}{e_{\\mathrm{skin}}+e_{\\mathrm{object}}}"
+  ],
+  "tables": [
+    {
+      "caption": "Computed thermal effusivity and ideal contact temperature for skin at 33 °C touching materials at 20 °C (skin effusivity 1176 J m-2 K-1 s-1/2).",
+      "source": "Author calculation from the representative conductivity, density and specific heat values listed in the table.",
+      "columns": [
+        "Material",
+        "k (W m-1 K-1)",
+        "Density (kg m-3)",
+        "Specific heat (J kg-1 K-1)",
+        "Effusivity (J m-2 K-1 s-1/2)",
+        "Contact temperature (°C)",
+        "Skin cooling (°C)"
+      ],
+      "rows": [
+        [
+          "Aluminium",
+          "237",
+          "2700",
+          "900",
+          "23998",
+          "20.6",
+          "12.4"
+        ],
+        [
+          "Carbon steel",
+          "50",
+          "7850",
+          "490",
+          "13868",
+          "21.0",
+          "12.0"
+        ],
+        [
+          "Stainless steel",
+          "16",
+          "7900",
+          "500",
+          "7950",
+          "21.7",
+          "11.3"
+        ],
+        [
+          "Concrete",
+          "1.4",
+          "2300",
+          "880",
+          "1683",
+          "25.3",
+          "7.7"
+        ],
+        [
+          "Glass",
+          "1.0",
+          "2500",
+          "840",
+          "1449",
+          "25.8",
+          "7.2"
+        ],
+        [
+          "Ceramic tile",
+          "1.0",
+          "2000",
+          "850",
+          "1304",
+          "26.2",
+          "6.8"
+        ],
+        [
+          "PVC plastic",
+          "0.19",
+          "1400",
+          "900",
+          "489",
+          "29.2",
+          "3.8"
+        ],
+        [
+          "Pine wood across grain",
+          "0.12",
+          "500",
+          "1700",
+          "319",
+          "30.2",
+          "2.8"
+        ],
+        [
+          "Expanded polystyrene",
+          "0.035",
+          "25",
+          "1300",
+          "34",
+          "32.6",
+          "0.4"
+        ]
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A steel handrail and a wooden bench can stand in the same shaded room all morning. A thermometer pressed against each surface, given time to settle, reports essentially the same temperature for both. Yet the first touch of the palm gives a sharply different verdict. The rail feels cold, sometimes almost icy, while the bench feels merely cool or nearly neutral. This everyday contrast is not an illusion in the weak sense of a mistaken reading. It is a reliable report about a physical event that the thermometer was never asked to measure. The problem addressed here is therefore precise: what quantity does skin actually register during the first seconds of contact, and why does that quantity separate metal from wood so decisively when their temperatures coincide?\n\nThe question matters because the usual school explanation stops halfway. Students often learn that metals are good thermal conductors and wood is a poor one, and they then repeat that metal \"takes heat away faster.\" That statement points in the right direction, but it is incomplete and can mislead. Thermal conductivity alone does not determine how cold an object feels. A dense ceramic tile conducts far less readily than aluminium, yet bare feet find tile distinctly cold. A thin metal foil and a massive metal block share a conductivity, but they do not feel alike for long. Still water and glass have very different conductivities, while their first-touch coolness can be surprisingly similar. Any account that names conductivity as the whole cause fails these comparisons. The missing concept is thermal effusivity, which combines conductivity with density and specific heat capacity.\n\nResearch on thermal touch shows that people use the resulting change in skin temperature to identify materials, distinguishing metal, wood and plastic without vision [1]. Jones likewise summarised evidence that contact changes the temperatures of both skin and object at rates set by their thermal properties and initial temperatures [2]. Those findings reframe the handrail puzzle. The hand is not a passive thermometer inserted into an object. It is one half of a transient heat-transfer system, warm, layered, perfused by blood and equipped with receptors that respond strongly to change. When contact begins, heat flows across the interface, the skin surface cools, and receptors report that cooling. The object contributes its own ability to absorb and carry away the incoming energy. Sensation emerges from the coupled behaviour, not from either temperature in isolation.\n\nThis distinction between temperature and heat flow is central to thermal physics. Temperature describes the state of a body at a point, whereas heat flux describes energy crossing an area per unit time. Two objects can share the first quantity while producing very different values of the second. A small numerical contrast makes the point vivid. In the calculations developed below, skin initially at 33 degrees Celsius touches objects held at 20 degrees Celsius. Aluminium pulls the ideal contact interface to about 20.6 degrees Celsius. Pine wood across the grain leaves that interface near 30.2 degrees Celsius. The objects began at one temperature, but the skin surface experiences endpoints separated by almost ten degrees. No appeal to different object temperatures is needed, and none is available.\n\nThe objective of this article is to explain that separation from first principles and to test its limits against materials people actually touch. The approach combines the transient conduction solution for two semi-infinite bodies, representative property data, and established knowledge of skin thermoreceptors. Steel, aluminium, ceramic tile, glass, concrete, plastic, pine and expanded polystyrene provide a deliberately varied comparison set. Their conductivities span almost four orders of magnitude. Their densities and heat capacities vary independently enough to show why a single-property ranking cannot explain touch. The resulting table gives effusivities and contact temperatures that readers can reproduce with a calculator, which is an important virtue for an educational treatment.\n\nA second aim is practical rather than purely conceptual. Floors, handrails, tools, cookware handles, clothing layers and building surfaces are all judged partly through contact. Designers sometimes specify a surface by its steady temperature or by a conductivity value taken from a catalogue. Neither specification predicts the first-touch sensation well. A floor finish that is acceptable in a warm room may feel punishing in a cool bathroom. A metal handle may be safe in steady state yet startling, or even hazardous, during brief contact with a hot or cold source. Clothing that traps air feels warm not simply because fibres conduct poorly, but because the fabric-skin system has low effusivity and limited real contact area. Effusivity therefore links classroom physics to decisions in architecture, product design and protective equipment.\n\nThe contribution claimed here is a unified, quantitative reading of a familiar sensation. It is not a new law of conduction, and it does not pretend that one equation captures the whole physiology of touch. Its original element is pedagogical and comparative: the same contact model is carried from metal and wood through tile, plastic and foam, then confronted with receptor behaviour, imperfect contact, finite thickness and adaptation. That confrontation shows where the simple model is powerful, where it needs correction, and which experiments can separate the corrections. Readers should finish able to predict the direction of a new comparison before touching the objects, and able to say what measurement would prove the prediction wrong.\n\nSeveral cautions shape the argument from the outset. Skin is not a homogeneous solid with one fixed temperature. Its outer layers, blood flow, sweat, pressure from the hand and previous thermal history all influence the signal. Real surfaces are rough, so the apparent contact area contains microscopic gaps. Objects have edges, coatings and finite thickness, so the semi-infinite idealisation eventually fails. Perception also adapts: a sensation that is intense at first contact may fade even while heat continues to flow. These complications do not rescue the idea that the metal was simply colder. Instead, they refine the effusivity account and explain scatter around its predictions. Keeping the ideal model and its corrections conceptually separate is essential.\n\nThe article proceeds in four steps. First, the theoretical background derives effusivity and contact temperature from transient conduction, then connects interface cooling to thermoreceptor firing. Next, the approach states the property values, assumptions and simple experiments used for comparison. The development then interprets the computed ranking, examines counterexamples such as stainless steel and tile, and applies the reasoning to buildings and clothing. Finally, the conclusion returns to the handrail and bench with a compact answer that preserves both the physics and the physiology."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Heat conduction inside a solid is governed by Fourier's law. The local heat flux is proportional to the temperature gradient, with thermal conductivity as the constant of proportionality. A steep gradient in a highly conductive metal can carry a large flux, while the same gradient in wood carries much less. Fourier's law alone, however, describes an instant inside a material whose temperature field is already known. Touch begins with a disturbance. Before contact, skin and object each have their own temperature. At contact, a new boundary condition couples them, and temperature fields near the surface rearrange over time. The relevant question is therefore transient: how quickly does the disturbed region grow, and what temperature does the interface adopt while it grows?\n\nThe heat equation answers the first part through thermal diffusivity. Diffusivity is conductivity divided by volumetric heat capacity, the product of density and specific heat capacity. It has units of area per time and sets the pace at which a thermal disturbance spreads. After a time t, the penetration depth scales with the square root of diffusivity multiplied by t. This square-root behaviour is characteristic of diffusion. Doubling the contact time does not double the depth reached; it multiplies the depth by about 1.41. In aluminium, diffusivity is high, so the disturbance travels millimetres within a fraction of a second. In pine, diffusivity is roughly two orders of magnitude smaller, so the affected layer remains thin during a brief touch. The object therefore presents very different amounts of warmed material to the skin, even before any steady state is approached.\n\nEffusivity emerges when the boundary condition, rather than the penetration depth, is the focus. It is defined as the square root of conductivity times density times specific heat capacity. Its units combine energy, area, temperature and the square root of time, which already signals a transient role. A material with high effusivity can absorb a substantial heat flux while its surface temperature rises only slightly. A material with low effusivity cannot: a modest influx warms its surface quickly toward the temperature of the warmer body. Metals combine high conductivity with large volumetric heat capacity, so their effusivities reach many thousands in SI units. Dry wood combines low conductivity with modest density, so its effusivity is only a few hundred. Skin lies between these extremes, commonly near one thousand, depending on hydration, site and the layer represented.\n\nThe classical contact problem places two semi-infinite bodies, initially at uniform but different temperatures, into perfect thermal contact. Semi-infinite means each body is thick compared with the penetration depth during the interval considered. Perfect contact means temperature and heat flux are continuous across the interface, with no extra resistance. Solving the heat equation on both sides gives error-function temperature profiles that spread as the square root of time. Remarkably, the interface temperature itself does not drift during this ideal stage. It takes an effusivity-weighted average of the two initial temperatures immediately and holds that value while the profiles broaden. The body with larger effusivity pulls the interface closer to its own starting temperature. This is the mathematical heart of the metal-wood contrast.\n\nThe weighting also clarifies why conductivity by itself is an incomplete predictor. Suppose two materials have equal conductivity but one is twice as dense and has the same specific heat. The denser material has greater effusivity by a factor of the square root of two, so it feels cooler against warm skin. Conversely, a material can conduct moderately well yet feel comparatively mild if it stores little energy per volume. Expanded polystyrene is an extreme case: its conductivity is low, but its very low density matters just as much, because there is almost no material in the surface layer to receive heat. Ceramic tile sits near the opposite educational surprise. Its conductivity is only around one watt per metre kelvin, yet its density and heat capacity lift its effusivity above that of skin, so the interface falls well below skin temperature.\n\nHeat flux at the interface follows a complementary pattern. In the ideal solution, flux is largest at the first instant and decays in proportion to one over the square root of time. The total energy transferred per unit area grows with the square root of time. This behaviour matches intuition about touch: the initial shock carries the clearest material information, and later moments add progressively less new signal. It also explains why a brief tap and a sustained grip are different experiments. During a tap, only surface layers participate and effusivity dominates. During a long grip, finite thickness, blood flow, deeper tissue and the object's far boundary all enter. A model that is excellent for the first second should not be stretched unchanged over minutes.\n\nSkin, however, does not report interface temperature directly. Thermoreceptors are free nerve endings located in the epidermal and dermal layers, at depths where the thermal disturbance arrives within a fraction of a second to a few seconds. Filingeri's review describes how temperature-sensitive ion channels in these endings convert local cooling or warming into neural signals, which then travel through spinal and thalamic pathways to cortical areas [3]. Cold-sensitive and warm-sensitive afferents have different response ranges and dynamics. Both can show static discharge at a maintained temperature and a dynamic burst when temperature changes rapidly. The rapid fall of skin temperature against metal is therefore especially salient: it combines a large total drop with a high initial rate of change.\n\nMolecular studies identify transient receptor potential channels as key transducers in mammalian thermosensation, including channels activated by cooling and by warming [4]. For the present argument, the molecular detail supports a simpler physiological point. The nervous system encodes the thermal state of the skin, not the thermodynamic temperature of the external object. If two objects drive skin temperature along different trajectories, sensation differs, even when the objects share a temperature. Expectation and vision can modulate the judgement, and material recognition uses cognitive as well as sensory processes [1]. Yet the peripheral signal already contains enough information to separate metal from wood. Cognition interprets a difference that physics created.\n\nPerfect contact is an idealisation that real interfaces only approximate. Surfaces have roughness, and two solids touch at discrete asperities with air-filled gaps between them. Heat must constrict through those spots or cross the gaps, producing thermal contact resistance. Madhusudana's treatment of contact conductance shows how pressure, roughness, hardness and interstitial substances govern this extra resistance [5]. Skin is soft and deforms under pressure, which increases real contact area compared with two rigid blocks. Sweat or a water film can also bridge gaps and raise conductance. A dry, light touch on rough wood therefore includes a resistance that the ideal formula omits, while a firm grip on smooth metal approaches the ideal more closely. Contact resistance generally softens the predicted cooling, but it does not erase the large effusivity gap between metal and wood.\n\nAdaptation adds a further layer. Thermoreceptor firing and perceived intensity change as skin temperature stabilises, and the neutral zone depends on the starting skin temperature and recent history. A hand cooled by holding a metal rail will judge the next object differently from a warm hand. Spatial summation matters too: cooling a larger skin area usually feels more intense than cooling a small spot at the same local rate. These effects explain why psychophysical ratings vary among people and trials. They also warn against treating contact temperature as a literal perceived temperature. It is a physical predictor of the stimulus, correlated with sensation, not a readout printed by the brain.\n\nThe theory thus makes three testable claims. First, at equal object temperature, materials with higher effusivity should produce lower interface temperatures and stronger initial cooling. Second, the ranking should follow effusivity more closely than conductivity when the two orderings disagree, as with tile, glass and plastic. Third, interventions that change contact resistance or surface layer properties, such as a thin wooden veneer on metal or a water film on skin, should shift sensation without changing the bulk object temperature. The approach below turns those claims into numbers and simple observations."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a transparent calculation joined to a set of low-cost observations that any reader can repeat. No human-subject experiment is reported, and no new measurement is claimed. Instead, representative thermophysical properties are taken from standard engineering ranges, effusivity is computed for each material, and the ideal contact temperature against skin is evaluated. The value of the procedure lies in its reproducibility. Every number in the table can be checked from the listed conductivity, density and specific heat capacity, and the sensitivity of the conclusion to plausible property variation can be tested by changing those inputs.\n\nThe selection criteria for materials were practical. Each solid had to be familiar from buildings, furniture, tools or clothing, and the set had to include cases where conductivity and effusivity rankings diverge. Aluminium and carbon steel represent common structural and household metals. Stainless steel was included because its conductivity is much lower than aluminium's, which tests whether a metal must feel mild when it conducts less well. Ceramic tile, glass and concrete represent mineral surfaces encountered by hands and feet. Polyvinyl chloride represents a dense plastic, pine represents wood across the grain, and expanded polystyrene represents a low-density foam used for insulation and packaging. Skin properties were fixed at a conductivity of 0.37 watts per metre kelvin, a density of 1100 kilograms per cubic metre and a specific heat capacity of 3400 joules per kilogram kelvin, giving an effusivity near 1176 in SI units.\n\nInitial temperatures were set at 33 degrees Celsius for the skin surface and 20 degrees Celsius for every object. The skin value represents a typical hand surface in a temperate room, not core body temperature. Using 37 degrees would exaggerate every drop and misrepresent the boundary that actually touches the object. The object value represents a cool indoor environment in which the metal-wood contrast is easy to notice. Because the contact formula is linear in the two initial temperatures, readers can rescale the results for another room temperature. What matters most is the weighting fraction, which depends only on the effusivity ratio.\n\nTwo equations organise the analysis. The first defines effusivity from conductivity, density and specific heat capacity. The second gives the contact temperature as the effusivity-weighted average of skin and object temperatures. A derived quantity, skin cooling, is the difference between initial skin temperature and contact temperature. This difference is easier to compare with sensation than the absolute interface value. For aluminium it approaches the full thirteen-degree gap between skin and room. For pine it is under three degrees. The table therefore reports both the interface temperature and the implied cooling, so that physical prediction and perceptual expectation can be read side by side.\n\nProperty uncertainty was considered explicitly. Wood varies with species, moisture and grain direction; conductivity along the grain can be roughly double the across-grain value. Tile and concrete vary with composition and porosity, and Effting and colleagues showed that porosity and surface roughness can lower tile effusivity and improve barefoot comfort [6]. Plastics form a broad family rather than one material. Skin properties vary with site, hydration and blood flow. To check robustness, the reasoning below asks whether plausible changes could reverse the main ordering. They cannot for aluminium versus pine, where effusivities differ by a factor near seventy-five. They might swap neighbouring entries such as glass and tile, whose effusivities are close. The analysis therefore treats broad bands as meaningful and small differences as provisional.\n\nThe observational protocol is deliberately simple. Objects of the listed materials are left in the same room, away from sunlight and radiators, until a surface thermometer confirms equal temperatures within measurement resolution. The tester warms and dries the hands, then touches each object briefly with the same fingertip or palm area, using similar pressure and contact time. Ratings of coldness are recorded immediately, before adaptation and before the hand is cooled by repeated trials. A rest period between touches allows skin temperature to recover. Where available, an infrared thermometer or a thin thermocouple can track skin temperature before and after contact, although neither instrument measures the buried interface directly. The protocol compares rankings rather than pretending to measure perception with laboratory precision.\n\nThree variations sharpen the test. First, a thin sheet of wood veneer or plastic film is placed over a metal block, and the covered and bare regions are touched in random order. The bulk metal and its temperature are unchanged, but the surface layer presented to skin has low effusivity, so the covered region should feel warmer at first contact. Second, the same metal object is touched with dry skin and then with a slightly damp fingertip. The water film should improve thermal contact and intensify cooling, illustrating contact resistance. Third, a thin metal sheet on an insulating support is compared with a thick metal block. The sheet should feel cold initially but warm faster, because its finite heat capacity is exhausted sooner. Each variation isolates one assumption of the ideal model.\n\nPhysiological context was drawn from the literature rather than measured. Filingeri, Zhang and Arens characterised the local cutaneous sensory thermoneutral zone and showed that neutrality shifts with starting skin temperature, which supports the recovery periods in the protocol [7]. Ho and Jones demonstrated experimentally that thermal cues contribute to material discrimination and localisation, supporting the use of coldness rankings as material information rather than noise [8]. These sources justify two design choices: controlling the hand's thermal history, and treating the first seconds of contact as the informative window. They also caution that ratings are perceptual judgements, influenced by area, pressure and expectation, so agreement in ranking is the appropriate standard.\n\nThe analysis excludes several effects by design. Radiation and convection before contact are assumed to have brought objects to a common temperature, and they are negligible during the brief touch compared with conduction across the interface. Phase change is absent; ice would require separate treatment because melting absorbs latent heat. Chemical cooling, such as evaporation of a volatile liquid, is also excluded. These exclusions keep the comparison clean. When the model is later applied to buildings and clothing, the excluded effects return as design variables, but they should not be confused with the contact mechanism itself."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The computed ranking shows a clear result. Aluminium, with an effusivity near 23998, gives a contact temperature of 20.6 degrees Celsius and cools the ideal skin surface by 12.4 degrees. Carbon steel follows at 21.0 degrees, and stainless steel at 21.7 degrees. These three metals cluster near the object temperature because each effusivity dwarfs the skin value of about 1176. Once the object's effusivity exceeds skin effusivity by an order of magnitude, further increases yield diminishing returns. Doubling an already large effusivity moves the interface only slightly, because the weighting fraction is already close to one. This saturation explains why copper, aluminium and steel can feel similarly cold at first touch despite quite different conductivities. The hand detects that the interface has been captured by the object; it does not finely grade enormous effusivity ratios.\n\nPine wood occupies the opposite regime. Its effusivity of about 319 is well below that of skin, so the interface remains at 30.2 degrees Celsius and the implied cooling is only 2.8 degrees. Polyvinyl chloride, with effusivity near 489, gives 29.2 degrees and a cooling of 3.8 degrees. Expanded polystyrene is more extreme still: effusivity near 34, contact temperature 32.6 degrees and cooling of only 0.4 degrees. Such foam feels almost thermally absent at room temperature, which matches experience with packaging and insulation board. The evidence therefore supports the central claim quantitatively. Metal and wood at 20 degrees do not present the same stimulus, because the skin surface is driven to about 21 degrees by one and about 30 degrees by the other.\n\nThe intermediate materials are the most instructive, because they separate effusivity from conductivity. Ceramic tile has a conductivity of only about 1.0 watt per metre kelvin, roughly one two-hundredth that of aluminium. Yet its density and heat capacity produce an effusivity near 1304, slightly above skin, and a contact temperature of 26.2 degrees. Glass, with similar conductivity but somewhat different density and heat capacity, gives an effusivity near 1449 and a contact temperature of 25.8 degrees. Concrete, at conductivity 1.4 and effusivity about 1683, gives 25.3 degrees. Bare feet on tile or concrete thus receive a cooling of roughly seven degrees in the ideal model, far more than on wood. Anyone who has stepped from a wooden floor onto bathroom tile has felt this ordering. Conductivity alone would place tile much closer to plastic than to metal; effusivity correctly places its first-touch effect in a distinct middle band.\n\nStainless steel provides the complementary counterexample. Its conductivity, about 16 watts per metre kelvin, is far below aluminium's 237 and below carbon steel's 50. A conductivity-only story might predict a noticeably milder touch. The calculation instead gives an effusivity near 7950, still almost seven times the skin value, and a contact temperature of 21.7 degrees. Stainless worktops, sinks and handrails do indeed feel cold, as the effusivity ranking expects. The finding generalises: for touch, the question is not how fast heat travels deep into the object in steady state, but how much heat the surface region can absorb while barely warming. Density and specific heat are not corrections to that question; they are half of it.\n\nTime dependence refines the picture without overturning it. In the ideal semi-infinite solution, interface temperature is constant while heat flux decays with the square root of time. Real skin departs from the ideal because blood flow resupplies heat and because receptors adapt. After ten seconds against copper, reported skin cooling is several degrees rather than the full ideal drop, and against plastic it is under two degrees [2][8]. The discrepancy is expected: contact resistance, finite receptor depth and perfusion all intervene between interface temperature and measured skin temperature. What survives is the ordering and the large separation between material classes. A model should be judged by whether it predicts the right contrasts for the right reason, not by whether a fingertip reproduces an error-function solution exactly.\n\nFinite thickness creates a second departure that everyday objects display clearly. A metal spoon feels cold at first, but its thin bowl warms in the hand within moments. A massive steel anvil at the same temperature keeps drawing heat and remains cold to the touch. Both are steel, so neither conductivity nor effusivity of the material has changed. What changes is the thermal mass available behind the surface and the time for the disturbance to reach the far side. The semi-infinite assumption holds only while penetration depth is small compared with thickness. Once the thermal wave crosses the spoon, the whole object warms toward skin temperature and flux collapses. Designers exploit this when a thin metal skin over insulation feels less cold than solid metal, although the first instant may still betray the coating.\n\nSurface layers offer an even sharper demonstration. A wooden veneer a millimetre thick over aluminium presents wood effusivity to the skin during a brief touch, so it feels like wood even though metal lies beneath. Hold the contact longer and the disturbance reaches the aluminium, after which cooling strengthens. The reverse construction, a thin metal foil over foam, feels cold for an instant and then loses its bite as the foil's small heat capacity saturates. These cases show that touch interrogates a surface layer whose depth grows with time. They also suggest a practical rule for handles and rails: a low-effusivity grip coating can transform comfort without changing the structural material, provided the coating is thick enough for the expected contact duration and durable enough to survive wear.\n\nMoisture and pressure act through contact resistance. Dry skin on rough wood touches at limited spots, with air gaps insulating much of the apparent area. Pressing harder deforms skin, enlarges real contact and increases cooling. A damp fingertip bridges gaps with water, whose effusivity is comparable to tile, and the same object feels colder. Sweaty hands on a metal rail in winter are therefore not imagining the extra bite. Conversely, a glove inserts a low-effusivity, air-rich layer and adds resistance, which is why even thin gloves blunt the cold of metal dramatically. The model with perfect contact gives an upper bound on cooling; real interfaces fall short of it by an amount that pressure and moisture control [5].\n\nBuilding design is a major application. Floor finishes are judged by bare feet at temperatures where a few degrees of contact cooling decide comfort. Tile and stone, with effusivities above skin, feel cold in cool rooms and pleasantly cool in hot climates. Wood, cork and carpet, with low effusivity, feel warmer at the same measured temperature. Effting and colleagues found that increasing tile porosity and roughness reduced effusivity and improved contact comfort, which is exactly the direction the model prescribes [6]. The same reasoning applies to benches, window sills, stair rails and bathroom fittings. Specifying only air temperature or surface temperature misses the variable occupants actually feel. A contact-temperature estimate, using realistic skin and surface values, is a better comfort criterion for surfaces meant to be touched.\n\nClothing works by the same physics in reverse. Fibres themselves matter less than the still air they trap, because air has extremely low effusivity and conductivity. A lofty fabric presents a surface that warms quickly to skin temperature and then resists further flux, so it feels warm. Compression destroys loft, raises density and contact area, and the garment feels colder even if its fibre chemistry is unchanged. Wet clothing replaces air with water, raising effusivity and conductivity together, which is why wet cotton chills so effectively. Metallic threads or dense weaves can create cool-touch fabrics for summer by raising surface effusivity deliberately. In each case, the design variable is the coupled surface system, not a single catalogue property.\n\nSafety is the serious edge of the same mechanism. Contact with a hot metal surface drives skin temperature toward the metal temperature far faster than contact with hot wood at the same temperature. Burn risk therefore depends on effusivity and contact time, not temperature alone. The reverse holds for cold metal in freezing environments, where rapid skin cooling and moisture can cause sticking and frost injury. Standards for touchable surfaces in machinery, playgrounds and public furniture implicitly recognise this by setting different limits for different materials. The educational point cuts both ways: the hand is a good detector of heat flux precisely because tissue temperature changes quickly, and that speed is what makes high-effusivity extremes dangerous.\n\nSeveral limitations should be stated plainly. Property values are representative, not universal; alloy, moisture, grain and porosity shift the numbers. Skin effusivity varies across body sites and individuals, and receptor responses vary with adaptation and attention [3][7]. The ideal contact temperature is not a perceived temperature, and equal contact temperatures need not feel identical if area, pressure or texture differ. None of these limits weakens the main conclusion, because the metal-wood effusivity ratio is so large. They matter when comparing neighbours in the table, such as glass against tile, where honest uncertainty may exceed the predicted difference. Good use of the model means reporting bands and conditions, not false precision.\n\nThe discussion also resolves a common verbal confusion. Saying that metal \"conducts cold\" into the hand reverses the energy flow. Heat leaves the warmer skin and enters the cooler object; cold is not a substance transported inward. Wood feels warmer because its surface warms toward skin temperature and then accepts little additional heat. Metal feels colder because its surface refuses to warm, maintaining the gradient that drains heat from skin. Once this direction is clear, related puzzles fall into place: why a metal spoon in hot soup burns lips faster than a wooden one, why stone floors chill feet in winter yet soothe them in summer, and why foam packaging feels neutral in both seasons. One mechanism, several costumes."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to explain why metal feels colder than wood when both share the same temperature. The method combined transient conduction theory, computed thermal effusivity values, contact temperature estimates and evidence about skin thermoreceptors. That combination yields a direct answer. Skin does not measure object temperature in isolation. Skin registers its own cooling, and the rate and depth of that cooling depend on how eagerly the touched material absorbs heat. Thermal conductivity contributes to this behaviour, but conductivity alone cannot explain tile, stainless steel, plastic or foam. Effusivity, which joins conductivity with density and specific heat capacity, predicts the observed ranking.\n\nThe numerical result is stark enough to remember. With skin at 33 degrees Celsius and objects at 20 degrees Celsius, aluminium drives the contact interface to about 20.6 degrees, steel to about 21.0 degrees and pine wood only to about 30.2 degrees. Ceramic tile, glass and concrete fall between these extremes, near 25 to 26 degrees, while plastic and expanded polystyrene remain close to skin temperature. These values are idealised, yet they capture the physical stimulus that thermoreceptors transduce. A large, rapid fall in skin temperature produces a strong cold signal. A small fall produces a mild one. The metal was never colder than the wood; the skin became colder against the metal.\n\nThis conclusion also clarifies the role of corrections. Contact resistance, roughness, moisture, pressure, finite thickness, surface coatings, blood flow and adaptation all modify the ideal prediction. A veneer can make metal feel like wood for a brief touch. A damp fingertip can make the same object feel colder. A thin spoon warms faster than a massive block. None of these observations contradicts the effusivity account. Each identifies a condition under which the surface layer, the interface quality or the available thermal mass changes. Recognising those conditions turns a classroom slogan into a usable model with stated limits.\n\nThe practical contribution follows from the same reasoning. Floors, handrails, handles, tools and clothing should be judged by contact behaviour as well as by measured temperature. Low-effusivity finishes feel warmer in cool rooms, while high-effusivity surfaces feel refreshingly cool in heat and hazardous at extremes. Designers can therefore choose porosity, coatings, thickness and texture to tune first-touch comfort without changing room temperature. Teachers can use the handrail and bench as a quantitative investigation rather than a qualitative curiosity. Students can compute effusivity, predict a ranking, test it by touch and then explain discrepancies through contact resistance and adaptation.\n\nTherefore, the familiar sensation is neither a paradox nor a trick of perception. It is transient heat transfer made visible through physiology. Temperature tells where thermal equilibrium would eventually settle. Effusivity tells what happens in the first seconds, when skin and object negotiate a shared interface. Metal wins that negotiation because its effusivity overwhelms that of skin, so the interface stays near the metal temperature and heat drains rapidly from the hand. Wood loses because its surface warms toward the skin and the drain slows. To feel cold, in this precise sense, is to lose heat quickly; the hand reports the loss faithfully."
+    }
+  ],
+  "declarations": {
+    "ethics": "No human or animal subjects were involved; the article is a theoretical and educational analysis of published literature and representative material properties.",
+    "funding": "No funding was received for this work.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All data used are the representative property values and computed results presented in the table, which readers can reproduce from the equations given.",
+    "author_contributions": "The author conceived the analysis, performed the calculations and wrote the article.",
+    "license": "CC BY 4.0"
+  },
+  "references": [
+    {
+      "authors": "Ho, H.-N.",
+      "year": 2018,
+      "title": "Material recognition based on thermal cues: Mechanisms and applications",
+      "source": "Temperature",
+      "doi": "10.1080/23328940.2017.1372042",
+      "url": "https://doi.org/10.1080/23328940.2017.1372042",
+      "database": "taylor francis",
+      "source_site": "tandfonline.com"
+    },
+    {
+      "authors": "Jones, L. A.",
+      "year": 2009,
+      "title": "Thermal touch",
+      "source": "Scholarpedia",
+      "doi": "10.4249/scholarpedia.7955",
+      "url": "https://doi.org/10.4249/scholarpedia.7955",
+      "database": "scholarpedia",
+      "source_site": "scholarpedia.org"
+    },
+    {
+      "authors": "Filingeri, D.",
+      "year": 2016,
+      "title": "Neurophysiology of skin thermal sensations",
+      "source": "Comprehensive Physiology",
+      "doi": "10.1002/cphy.c150040",
+      "url": "https://doi.org/10.1002/cphy.c150040",
+      "database": "wiley",
+      "source_site": "onlinelibrary.wiley.com"
+    },
+    {
+      "authors": "Vriens, J.; Nilius, B.; Voets, T.",
+      "year": 2014,
+      "title": "Peripheral thermosensation in mammals",
+      "source": "Nature Reviews Neuroscience",
+      "doi": "10.1038/nrn3784",
+      "url": "https://doi.org/10.1038/nrn3784",
+      "database": "nature",
+      "source_site": "nature.com"
+    },
+    {
+      "authors": "Madhusudana, C. V.",
+      "year": 2014,
+      "title": "Thermal Contact Conductance",
+      "source": "Springer Mechanical Engineering Series",
+      "doi": "10.1007/978-3-319-01276-6",
+      "url": "https://doi.org/10.1007/978-3-319-01276-6",
+      "database": "springer",
+      "source_site": "link.springer.com"
+    },
+    {
+      "authors": "Effting, C.; Güths, S.; Alarcon, O. E.",
+      "year": 2007,
+      "title": "Evaluation of the thermal comfort of ceramic floor tiles",
+      "source": "Materials Research",
+      "doi": "10.1590/S1516-14392007000300016",
+      "url": "https://doi.org/10.1590/S1516-14392007000300016",
+      "database": "scielo",
+      "source_site": "scielo.br"
+    },
+    {
+      "authors": "Filingeri, D.; Zhang, H.; Arens, E. A.",
+      "year": 2017,
+      "title": "Characteristics of the local cutaneous sensory thermoneutral zone",
+      "source": "Journal of Neurophysiology",
+      "doi": "10.1152/jn.00845.2016",
+      "url": "https://doi.org/10.1152/jn.00845.2016",
+      "database": "pubmed",
+      "source_site": "pubmed.ncbi.nlm.nih.gov"
+    },
+    {
+      "authors": "Ho, H.-N.; Jones, L. A.",
+      "year": 2006,
+      "title": "Contribution of thermal cues to material discrimination and localization",
+      "source": "Perception & Psychophysics",
+      "doi": "10.3758/BF03193662",
+      "url": "https://doi.org/10.3758/BF03193662",
+      "database": "springer",
+      "source_site": "link.springer.com"
+    }
+  ]
+}
