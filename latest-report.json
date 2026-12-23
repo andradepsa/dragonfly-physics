@@ -1,35 +1,20 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "aurora-curtains-polar-sky-solar-wind-magnetosphere-oxygen-emission",
-      "title": "Why aurora curtains glow green and red near the poles: solar wind, magnetosphere and oxygen emission",
-      "discipline": "Physics",
-      "bncc": "EM13CNT101",
-      "article_type": "educational",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T05:10:00Z",
-      "published_long": "23 December 2026, 05:10 UTC (GMT)",
-      "abstract": "The objective of this article is to explain why aurora curtains glow mainly green, sometimes red or purple, and why they favour polar skies. The method is an analytical review linking solar wind coupling, magnetosphere dynamics, particle precipitation and atomic emission, checked against altitude, wavelength and energy estimates. The results show that the display is not reflected sunlight and not a fire in the clouds. Charged particles guided by geomagnetic field lines strike rarefied air above about 90 kilometres. Excited oxygen then emits the familiar green line near 557.7 nanometres, while slower red oxygen emission survives higher up where collisions are rare. Nitrogen adds blue and purple edges lower down during energetic events. Curtain folds trace structured electric currents and field-aligned sheets rather than wind-blown vapour. Geomagnetic storms widen the auroral oval, so displays reach lower latitudes and brighten rapidly. The conclusion is that colour, height, shape and timing form one physical chain. Reading that chain lets an observer infer particle energy, atmospheric density and magnetospheric disturbance from the visible pattern alone. This original synthesis therefore contributes a compact, testable framework for students, teachers and citizen observers.",
-      "keywords": [
-        "aurora curtains",
-        "solar wind coupling",
-        "magnetosphere",
-        "oxygen emission",
-        "geomagnetic storm"
+      "file": "whispering-gallery-sound-hugging-curved-wall-grazing-reflection-dome-modes.json",
+      "reasons": [
+        "title too similar to published 'whispering-gallery-sound-travel-around-a-curved-dome-wall' (title word overlap 78%/37%, must be under 50%; shared words: ['a', 'curved', 'dome', 'gallery', 'sound', 'wall', 'whispering']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "code": "ApO3gO745JEK"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: whispering-gallery-sound-hugging-curved-wall-grazing-reflection-dome-modes | discipline: Physics | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'whispering-gallery-sound-travel-around-a-curved-dome-wall' (title word overlap 78%/37%, must be under 50%; shared words: ['a', 'curved', 'dome', 'gallery', 'sound', 'wall', 'whispering']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 44958,
+  "batch_inbox_bytes": 42550,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-ApO3gO745JEK"
-  ]
+  "code_check": []
 }
