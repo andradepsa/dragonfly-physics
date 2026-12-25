@@ -1,35 +1,58 @@
 {
   "approved": [
     {
-      "slug": "turbine-rotor-balance-vibration",
-      "title": "Rotating Machinery Alignment, Vibration Suppression in Power Plants",
+      "slug": "kite-pulling-harder-when-gusts-cross-open-field",
+      "title": "Kite pulling harder when gusts cross the open field",
       "discipline": "Physics",
-      "bncc": "",
+      "bncc": "EM13CNT301",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-20T14:40:00Z",
-      "published_long": "20 December 2026, 14:40 UTC (GMT)",
-      "abstract": "Everyday familiarity with turbine rotor balance and vibration control hides competing effects of comparable size. This article aims to show how rotation, torque, moment of inertia and angular momentum conservation governs turbine rotor balance and vibration control and where that governance breaks down. Specifically, the review examines rotating Machinery Alignment, Vibration Suppression in Power Plants. The method compares governing equations, published measurements and representative applications under explicit criteria. Results reveal a hierarchy of effects in turbine rotor balance and vibration control, dominated by centripetal acceleration under typical conditions. Limitations including that measurement of inertia needs careful geometry bound every recommendation made here. Therefore this review contributes a reusable framework for judging similar systems. Readers gain criteria for judging claims, not merely a collection of facts. Equations, benchmark quantities and applications are tabulated for quick reference. Historical development and modern measurement practice are both considered for Classical Mechanics. Uncertainty, calibration and replication receive explicit attention throughout the analysis. The discussion separates robust conclusions from condition-dependent claims about turbine rotor balance and vibration control.",
+      "published_at": "2026-12-25T23:37:00Z",
+      "published_long": "25 December 2026, 23:37 UTC (GMT)",
+      "abstract": "A kite tugs gently in steady breeze, then pulls hard and climbs when a gust crosses the field. The objective of this review is to explain kite pulling harder when gusts cross the open field through mechanism rather than folklore. The method compares established scientific sources, codes their claims against named variables and checks each prediction against ordinary observation. It separates wind speed in gusts, angle of the kite surface, line length and sag, kite area and mass so that cause is not confused with accompaniment. The results show that gusts raise aerodynamic force roughly with the square of wind speed, and line tension follows. The kite is a wing held at an angle by its bridle and line. Lift, drag, weight and tension settle into a balance that every gust disturbs. The conclusion is that managing angle and line tension keeps gust energy useful instead of destructive. This contribution offers a wind and tension audit for kites in gusty air for classrooms, households and curious observers. It links a familiar sight to measurable variables, declared uncertainty and decisions that can be improved. Safety, patience and honest recording are treated as part of the science, not as optional extras added afterwards.",
       "keywords": [
-        "rotational dynamics",
-        "angular momentum",
-        "torque",
-        "moment of inertia",
-        "gyroscope"
+        "kite aerodynamics",
+        "lift and drag",
+        "wind gusts",
+        "angle of attack",
+        "line tension",
+        "apparent wind"
       ],
-      "code": "8SoQnHg8oUDi"
+      "code": "6xC5B8zFXn3i"
+    },
+    {
+      "slug": "magnet-lifting-paper-clips-through-sheet-of-cardboard",
+      "title": "Magnet lifting paper clips through a sheet of cardboard",
+      "discipline": "Physics",
+      "bncc": "EM13CNT301",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T23:36:00Z",
+      "published_long": "25 December 2026, 23:36 UTC (GMT)",
+      "abstract": "A magnet held under cardboard lifts paper clips resting on top, apparently through solid material. The objective of this review is to explain magnet lifting paper clips through a sheet of cardboard through mechanism rather than folklore. The method compares established scientific sources, codes their claims against named variables and checks each prediction against ordinary observation. It separates distance from magnet to clip, magnet strength and size, clip material and mass, cardboard thickness so that cause is not confused with accompaniment. The results show that the magnetic field passes through cardboard almost unchanged, while force falls sharply with distance. Paper clips become temporary magnets in the field and attract each other in chains. Removing the magnet usually collapses the chain, unless the steel retains some magnetisation. The conclusion is that distance, not cardboard, is the main enemy of magnetic lifting force. This contribution offers a magnetic force audit for magnets and everyday materials for classrooms, households and curious observers. It links a familiar sight to measurable variables, declared uncertainty and decisions that can be improved. Safety, patience and honest recording are treated as part of the science, not as optional extras added afterwards.",
+      "keywords": [
+        "magnetic field",
+        "ferromagnetism",
+        "magnetic force",
+        "distance dependence",
+        "induced magnetism",
+        "paper clips"
+      ],
+      "code": "xWi3HXNjzrzp"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46055,
+  "batch_inbox_bytes": 105569,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-8SoQnHg8oUDi"
+    "Dragonfly-6xC5B8zFXn3i",
+    "Dragonfly-xWi3HXNjzrzp"
   ]
 }
