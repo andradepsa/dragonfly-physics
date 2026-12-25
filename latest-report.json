@@ -1,20 +1,35 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "ultraviolet-lamp-well-water-disinfection-dose-turbidity.json",
-      "reasons": [
-        "title too similar to published 'ultraviolet-light-disinfecting-well-water-rural-review' (title word overlap 55%/32%, must be under 50%; shared words: ['and', 'dose', 'turbidity', 'ultraviolet', 'water', 'well']); choose a genuinely different topic/title, do not rename a repeated paper"
+      "slug": "doorstop-wedge-holding-classroom-door-closer",
+      "title": "A doorstop wedge holding a classroom door against its closer",
+      "discipline": "Physics",
+      "bncc": "EM13CNT205",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T21:21:00Z",
+      "published_long": "25 December 2026, 21:21 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a doorstop wedge holding a classroom door against its closer, a daily contest between friction and a spring. The method compares wooden wedges, rubber doorstops, magnetic hold opens and adjusted closers through declared force scenarios. Results show that wedge angle and floor friction, not wedge weight, decide whether the door stays. Evidence indicates that the same wedge succeeds on rough tile and creeps on polished floors. The conclusion is that the classroom door is a forces laboratory, provided fire rules are respected. A novel contribution is a door audit measuring closing force before blaming the wedge. Therefore schools should adjust closers and use legal hold opens instead of kicked wood. The review links mechanics, accessibility and fire safety, showing how a scuffed wedge teaches equilibrium better than a diagram. Closing force, slip distance, opening width, floor damage and rule compliance are measured for each holding method.",
+      "keywords": [
+        "doorstop wedge",
+        "friction",
+        "door closer",
+        "forces",
+        "classroom physics"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ultraviolet-lamp-well-water-disinfection-dose-turbidity | discipline: Physics | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'ultraviolet-light-disinfecting-well-water-rural-review' (title word overlap 55%/32%, must be under 50%; shared words: ['and', 'dose', 'turbidity', 'ultraviolet', 'water', 'well']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "n6N6XfMIbkzu"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50921,
+  "batch_inbox_bytes": 44173,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-n6N6XfMIbkzu"
+  ]
 }
