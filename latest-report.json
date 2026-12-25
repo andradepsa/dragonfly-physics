@@ -1,35 +1,42 @@
 {
   "approved": [
     {
-      "slug": "three-body-problem-chaos",
-      "title": "The Three-Body Problem and Deterministic Chaos: Sensitive Dependence in Gravity",
+      "slug": "frequency-comb-transfer-oscillator-noise-in-astronomical-spectrograph-calibration",
+      "title": "Frequency comb transfer oscillator noise in astronomical spectrograph calibration",
       "discipline": "Physics",
-      "bncc": "",
+      "bncc": "EM13CNT303",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "This article examines the Three-Body Problem and Deterministic Chaos: Sensitive Dependence in Gravity, with attention to the non-integrability of three mutually gravitating bodies. The objective is to explain how sensitive dependence and Lyapunov exponent jointly determine the observable behaviour, and where that explanation reaches its limits. The method combines critical review of the established theory with quantitative benchmarks, including Lyapunov time of the inner Solar System at about 5 million years and figure-eight period at 6.3259 time units. Results show that sensitive dependence is exponential growth of initially tiny differences, a finding that reorganizes how Poincare section and invariant torus should be taught and applied. Evidence from integrating triples with regularized high-order schemes and from drawing Poincare sections for restricted problems is weighed against the main competing interpretations. The analysis contributes a novel synthesis linking resonance overlap to globular cluster evolution, and it identifies numerical error can masquerade as physical chaos as the outstanding obstacle. Applications extend to planetary system stability assessment and spacecraft trajectory design near moons, where the scales derived here can be used directly. The conclusion argues that progress now depends on measurements isolating Lyapunov exponent more cleanly, and it states testable expectations for that programme.",
+      "published_at": "2026-12-23T10:35:00Z",
+      "published_long": "23 December 2026, 10:35 UTC (GMT)",
+      "abstract": "The objective of this review is frequency comb transfer oscillator noise in astronomical spectrograph calibration, examined as a measurable response in astronomical spectrograph calibration units. The approach compares comb line centroid residuals with independent diagnostics, auditing fibre modal noise patterns beside every reported value of the transfer oscillator noise. Results show phase coherent comb division ranking first among candidate explanations, with fibre modal noise patterns accounting for much of the remaining scatter across the comb repetition rate. Evidence from the surveyed literature indicates a bounded working range for the transfer oscillator noise, rather than a single universal number for astronomical spectrograph calibration units. The conclusion therefore contributes falsifiable tests and design guidance for exoplanet radial velocity precision, where unreported fibre modal noise patterns remains the leading risk. Therefore models should state the comb repetition rate, report comb line centroid residuals intervals, and separate phase coherent comb division from calibration drift before claiming gains. Objective, method, result and conclusion are stated explicitly so readers can reweight the evidence toward rival interpretations.",
       "keywords": [
-        "three-body problem",
-        "chaos",
-        "Lyapunov exponent",
-        "Poincare sections",
-        "determinism"
+        "frequency combs",
+        "spectrograph calibration",
+        "radial velocity",
+        "phase noise"
       ],
-      "code": "3E8nIiaj2Kx2"
+      "code": "aEEl84pTvG2s"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "brillouin-optomechanical-phonon-lasing-in-silica-microspheres-under-blue-detuning.json",
+      "reasons": [
+        "title too similar to published 'brillouin-linewidth-narrowing-in-silica-microspheres-under-resonant-pumping' (title word overlap 56%/36%, must be under 50%; shared words: ['brillouin', 'in', 'microspheres', 'silica', 'under']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: brillouin-optomechanical-phonon-lasing-in-silica-microspheres-under-blue-detuning | discipline: Physics | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'brillouin-linewidth-narrowing-in-silica-microspheres-under-resonant-pumping' (title word overlap 56%/36%, must be under 50%; shared words: ['brillouin', 'in', 'microspheres', 'silica', 'under']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 45141,
+  "batch_inbox_bytes": 110478,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-3E8nIiaj2Kx2"
+    "Dragonfly-aEEl84pTvG2s"
   ]
 }
