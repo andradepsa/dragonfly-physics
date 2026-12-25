@@ -1,27 +1,35 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "moonrise-retardation-seasonal-variation-latitude-lunar-geometry.json",
-      "reasons": [
-        "title too similar to published 'full-moon-rising-later-each-night-lunar-orbit-review' (title word overlap 50%/21%, must be under 50%; shared words: ['and', 'lunar', 'moonrise', 'retardation']); choose a genuinely different topic/title, do not rename a repeated paper"
+      "slug": "thermal-cutout-reset-cooling-stalled-blender-motor",
+      "title": "Thermal cutout reset and cooling after a stalled blender motor",
+      "discipline": "Physics",
+      "bncc": "EM13CNT107",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:30:00Z",
+      "published_long": "25 December 2026, 20:30 UTC (GMT)",
+      "abstract": "The objective of this review is to explain why a blender that stalls, smells hot and stops may restart only after cooling, and why that reset delay is a safety feature rather than a fault to defeat. The method compares electric machine theory, thermal protection practice and heat transfer reasoning, then applies a cooling audit to a declared composite stall event. The results show that locked rotor current converts electrical energy into heat rapidly, while a bimetal or electronic cutout opens the circuit before insulation damage becomes fire risk. Reset time depends on winding temperature, housing ventilation, ambient conditions and how much hot material remains in the jar. The conclusion is that waiting, unplugging and clearing the jam are part of motor physics in the kitchen. The novel contribution of this review is a reset audit for students and household users. That audit links current, resistance, thermal mass and safe restart discipline. Current, resistance, thermal mass, ventilation, load, duty cycle and restart discipline decide whether waiting is enough. Waiting for cooling protects windings, food, hands and the next batch at the same time.",
+      "keywords": [
+        "thermal cutout",
+        "blender motor",
+        "stalled rotor",
+        "cooling reset",
+        "motor protection"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: moonrise-retardation-seasonal-variation-latitude-lunar-geometry | discipline: Physics | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'full-moon-rising-later-each-night-lunar-orbit-review' (title word overlap 50%/21%, must be under 50%; shared words: ['and', 'lunar', 'moonrise', 'retardation']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "smart-meter-clock-drift-tariff-boundary-billing-minutes.json",
-      "reasons": [
-        "title too similar to published 'smart-meter-overnight-consumption-reduced-tariff-review' (title word overlap 55%/30%, must be under 50%; shared words: ['a', 'and', 'at', 'meter', 'smart', 'tariff']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: smart-meter-clock-drift-tariff-boundary-billing-minutes | discipline: Physics | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'smart-meter-overnight-consumption-reduced-tariff-review' (title word overlap 55%/30%, must be under 50%; shared words: ['a', 'and', 'at', 'meter', 'smart', 'tariff']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "WnKW92J9IBou"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 93335,
+  "batch_inbox_bytes": 45164,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-WnKW92J9IBou"
+  ]
 }
