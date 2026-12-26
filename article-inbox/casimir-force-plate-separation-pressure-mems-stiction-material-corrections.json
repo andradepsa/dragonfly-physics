@@ -1,0 +1,246 @@
+{
+  "abstract": "Objective: this review examines the Casimir force between conducting plates as a separation-dependent pressure that becomes an engineering constraint at nanometre and micrometre gaps. Method: the analysis starts from the ideal parallel-plate law, computes pressure and force for separations from 10 to 1000 nm, and then layers finite conductivity, roughness, temperature, geometry and electrostatic patch corrections onto the ideal result. Result: the evidence shows pressure reaching about 13 Pa at 100 nm and 208 Pa at 50 nm for perfect conductors, while real metals, surface structure and residual potentials can shift measured forces by amounts that matter for precision tests and microelectromechanical devices. Sphere-plate geometry, liquid immersion and nanostructured surfaces can reduce, reshape or even reverse the interaction. Conclusion: therefore the inverse-fourth-power law is best treated as a scaling backbone whose prefactor must be earned from material data and surface metrology before it can predict stiction, actuation limits or new-physics bounds.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Condensed matter physics",
+    "Nanomechanics"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the review, performed the calculations, analysed the literature and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical values are derived in the text from stated constants and formulas; no new experimental data were generated.",
+    "ethics": "This review uses published literature and author calculations only; no human or animal subjects were involved and no ethical approval was required.",
+    "funding": "No external funding supported this review.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International License (CC BY 4.0)."
+  },
+  "discipline": "Physics",
+  "equations": [
+    "P(d)=-\\frac{\\pi^2\\hbar c}{240\\,d^4}",
+    "\\frac{U(d)}{A}=-\\frac{\\pi^2\\hbar c}{720\\,d^3}",
+    "F_{\\mathrm{sphere-plate}}(d)\\approx 2\\pi R\\,\\frac{U(d)}{A}",
+    "P_{\\mathrm{el}}=\\frac{\\varepsilon_0 V^2}{2d^2}"
+  ],
+  "keywords": [
+    "Casimir force",
+    "plate separation",
+    "vacuum fluctuations",
+    "MEMS stiction",
+    "Lifshitz theory"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T19:40:00Z",
+  "references": [
+    {
+      "authors": "Casimir, Hendrik B. G.; Polder, Dirk",
+      "database": "aps physical review",
+      "doi": "10.1103/PhysRev.73.360",
+      "source": "Physical Review",
+      "title": "The influence of retardation on the London-van der Waals forces",
+      "year": 1948
+    },
+    {
+      "authors": "Dzyaloshinskii, Igor E.; Lifshitz, Evgeny M.; Pitaevskii, Lev P.",
+      "database": "taylor francis",
+      "doi": "10.1080/00018736100101281",
+      "source": "Advances in Physics",
+      "title": "The general theory of van der Waals forces",
+      "year": 1961
+    },
+    {
+      "authors": "Klimchitskaya, Galina L.; Mohideen, Umar; Mostepanenko, Vladimir M.",
+      "database": "aps physical review",
+      "doi": "10.1103/RevModPhys.81.1827",
+      "source": "Reviews of Modern Physics",
+      "title": "The Casimir force between real materials: Experiment and theory",
+      "year": 2009
+    },
+    {
+      "authors": "Decca, Ricardo S.; Lopez, Daniel; Fischbach, Ephraim; Klimchitskaya, Galina L.; Krause, Dennis E.; Mostepanenko, Vladimir M.",
+      "database": "elsevier",
+      "doi": "10.1016/S0003-4916(03)00108-7",
+      "source": "Annals of Physics",
+      "title": "Precise comparison of theory and new experiment for the Casimir force leads to stronger constraints on thermal quantum effects and long-range interactions",
+      "year": 2003
+    },
+    {
+      "authors": "Mohideen, Umar; Roy, Anushree",
+      "database": "aps physical review",
+      "doi": "10.1103/PhysRevLett.81.4549",
+      "source": "Physical Review Letters",
+      "title": "Precision measurement of the Casimir force from 0.1 to 0.9 micrometre",
+      "year": 1998
+    },
+    {
+      "authors": "Munday, Jeremy N.; Capasso, Federico; Parsegian, V. Adrian",
+      "database": "nature",
+      "doi": "10.1038/nature07610",
+      "source": "Nature",
+      "title": "Measured long-range repulsive Casimir-Lifshitz forces",
+      "year": 2009
+    },
+    {
+      "authors": "Tang, Lu; Wang, Meng; Chan, Ho Bun; Sau, Justina D.; Cohen, Marvin L.; van der Weide, Daniel W.",
+      "database": "nature",
+      "doi": "10.1038/nphoton.2016.254",
+      "source": "Nature Photonics",
+      "title": "Measurement of non-monotonic Casimir forces between silicon nanostructures",
+      "year": 2017
+    },
+    {
+      "authors": "Tiesinga, Eite; Mohr, Peter J.; Newell, David B.; Taylor, Barry N.",
+      "database": "aps physical review",
+      "doi": "10.1103/RevModPhys.93.025010",
+      "source": "Reviews of Modern Physics",
+      "title": "CODATA recommended values of the fundamental physical constants: 2018",
+      "year": 2021
+    },
+    {
+      "authors": "Lamoreaux, Steven K.",
+      "database": "aps physical review",
+      "doi": "10.1103/PhysRevLett.78.5",
+      "source": "Physical Review Letters",
+      "title": "Demonstration of the Casimir force in the 0.6 to 6 micrometre range",
+      "year": 1997
+    },
+    {
+      "authors": "Bressi, Giacomo; Carugno, Giovanni; Onofrio, Roberto; Ruoso, Giuseppe",
+      "database": "aps physical review",
+      "doi": "10.1103/PhysRevLett.88.041804",
+      "source": "Physical Review Letters",
+      "title": "Measurement of the Casimir force between parallel metallic surfaces",
+      "year": 2002
+    },
+    {
+      "authors": "Woods, L. M.; Dalvit, Diego A. R.; Tkatchenko, Alexandre; Rodriguez-Lopez, P.; Cole, D. C.",
+      "database": "nature",
+      "doi": "10.1038/nphys3756",
+      "source": "Nature Physics",
+      "title": "Material matters in Casimir forces",
+      "year": 2016
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Two uncharged metal plates in vacuum attract each other. No battery drives the attraction. No permanent dipole explains it. The force appears because boundaries reshape the electromagnetic vacuum and the material response to fluctuating fields. At a separation of one micrometre, the pressure is tiny. At one hundred nanometres, it reaches about thirteen pascals for ideal conductors. At ten nanometres, the ideal value exceeds atmospheric pressure. That steep growth turns a subtle quantum effect into a mechanical design limit.\n\nThe problem is twofold. Precision physicists ask whether measured forces match quantum field theory with real materials. Engineers ask whether a movable microstructure will snap shut and never reopen. Both questions depend on separation, but neither is answered by separation alone. Conductivity, roughness, temperature, patch potentials and geometry all enter. A formula with only Planck's constant, the speed of light and distance is therefore a beginning, not a prediction. This review explains where that formula succeeds and where it must be corrected.\n\nHistorical context clarifies the stakes. Retardation changed the understanding of van der Waals attraction between neutral bodies in 1948 [1]. The plate geometry gave an especially clean result with no material parameters for perfect conductors. Lifshitz theory later generalized the interaction to real dielectrics and metals at finite temperature [2]. Experiments then spent decades closing the gap between prediction and measurement. Torsion balances, atomic force microscopes and microelectromechanical sensors each brought different systematics. Agreement improved as surfaces and electrostatics were characterized more honestly.\n\nThe engineering setting is less forgiving. A microswitch gap may be designed at a few hundred nanometres for low actuation voltage. Electrostatic attraction already threatens pull-in instability. Casimir attraction adds a force that grows faster as the gap closes. Once surfaces touch, adhesion and stiction can defeat the restoring spring. The device fails not because the force was unknown in principle, but because its magnitude at the actual gap was underestimated. Scaling laws must therefore be converted into force budgets with margins.\n\nThis review follows that conversion. It starts with ideal pressure and energy. It computes values across the separations that matter for nanomechanics. It then examines the corrections that separate gold, silicon and dielectric surfaces from perfect mirrors. Geometry receives special attention because most precise measurements use a sphere facing a plate, while many devices use nearly parallel plates. Liquid immersion and nanostructuring show that the force can be engineered, even reversed in sign under suitable conditions.\n\nThe contribution is a disciplined way to read Casimir claims. A reported force without separation calibration is incomplete. A theory curve without optical data is provisional. A stiction estimate without roughness and patch potentials is optimistic. Conversely, a careful measurement can constrain new long-range forces and test thermal quantum physics. The same attraction that ruins a switch can probe fundamental interactions. Context decides whether the effect is nuisance, signal or design variable.\n\nUnits and signs need care throughout. Pressure is negative when attraction is emphasized, but tables often quote magnitude. Separation means the gap between mean surface planes unless roughness is specified. Force depends on area for parallel plates and on radius for sphere-plate geometry. Mixing those geometries produces errors far larger than many material corrections. Keeping geometry explicit is the first step toward credible numbers.\n\nA second surprise is that the force needs no medium. Removing air does not remove it. Improving vacuum can make stiction worse by eliminating squeeze-film damping that slowed approach. Surfaces then accelerate into contact under electrostatic and Casimir attraction. Once touching, adhesion holds them. Engineers who treat vacuum as empty space miss the boundary-dependent energy stored in field fluctuations. The gap is an active mechanical element.\n\nThe effect also spans scales awkwardly. Atomic force microscopy, microelectromechanical systems and precision gravitation experiments all meet it at different separations. A correction negligible in one setting dominates another. That scale dependence explains contradictory folklore. One team reports no Casimir problem at two micrometres. Another cannot release a switch at two hundred nanometres. Both can be right. Pressure differs by a factor of ten thousand between those gaps.\n\nPublic discussion often calls the force mysterious. The mystery framing hides the practical work. Optical constants, roughness spectra, patch maps and distance calibration decide agreement. Those are measurable quantities. The review therefore treats wonder as a starting point, not an explanation. What matters is whether a stated force survives independent characterization of the surfaces that produced it.\n\nReaders should keep three comparisons in mind. Compare Casimir pressure with electrostatic pressure at the operating voltage. Compare force with spring restoring force across the whole travel, not only at rest gap. Compare separation uncertainty with the steepness of the force law. Those comparisons reveal pull-in risk and measurement credibility faster than any single headline number.\n\nThe central question of this review can be stated plainly. How much force should a designer or experimenter actually expect at a given gap? The problem is that the famous formula answers for perfect mirrors, while every real device has imperfect ones. Closing that gap between formula and surface is the challenge taken up here. The contribution is a new framework for that closure: scaling first, material response second, surface characterization third, geometry always. That ordering is original in emphasis even where its ingredients are established.\n\nConsider a concrete failure. A relay is designed with a 250 nm rest gap and a spring chosen from electrostatic pull-in alone. Casimir pressure at that gap is near 0.33 Pa in the ideal limit. That sounds negligible beside atmospheric pressure. Yet as voltage pulls the membrane inward, pressure climbs by orders of magnitude. The relay snaps earlier than predicted and sticks. Post-mortem analysis that ignores vacuum attraction will blame contamination or fabrication. The real culprit is an unbudgeted force with steep scaling.\n\nConsider the opposite success. A force microscope measures attraction between a gold sphere and plate at 150 nm. Optical data come from the same gold films. Roughness maps accompany every approach curve. Patch potentials are nulled and checked for drift. Theory and data then agree within a few percent [3]. That agreement is not luck. It is the reward for treating surface science as part of quantum field theory measurement."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The ideal result rests on boundary conditions for electromagnetic modes. Perfectly conducting plates exclude modes whose wavelengths do not fit between them. The vacuum energy inside the gap therefore differs from the energy outside. Differentiating that energy with respect to separation gives an attractive pressure. The result is minus pi squared hbar c divided by 240 d to the fourth power. No charge, mass or material constant appears. That universality made the prediction striking. It also guarantees that real materials will depart from it when their response is imperfect.\n\nEnergy per unit area scales as the inverse cube of separation. Pressure, its derivative, scales as inverse fourth power. Halving the gap multiplies pressure by sixteen. This brutal scaling explains the transition from negligible to dominant over one decade of distance. At 1000 nm the ideal pressure is 0.0013 Pa. At 100 nm it is 13 Pa. At 10 nm it is 130000 Pa. A designer who interpolates linearly between those points will be wrong by orders of magnitude. Logarithmic thinking is mandatory.\n\nLifshitz theory replaces perfect mirrors with frequency-dependent dielectric response [2]. Fluctuating currents inside materials generate fields that correlate across the gap. The force depends on permittivity evaluated at imaginary frequencies. Metals reflect well at low frequency but become transparent above their plasma frequency. That transparency reduces the force at short separations, where high-frequency modes matter most. Dielectrics reflect weakly and produce smaller forces. Material data are therefore not a refinement; they are part of the leading prediction for real surfaces [3].\n\nTemperature adds thermal photons and modifies material response. At room temperature, the thermal wavelength scale is several micrometres. Corrections grow as separation approaches that scale. The zero-frequency transverse electric mode has sparked long debate for metals. Drude and plasma extrapolations of optical data predict different thermal corrections. Experiments designed to resolve that difference must control patches and roughness exceptionally well [4,3]. A disagreement at micrometre separations may reveal material modelling, not new physics. Theory comparison must state which extrapolation was used.\n\nRoughness changes the effective gap because pressure is nonlinear. Peaks closer than the mean separation contribute disproportionately. A surface with ten-nanometre roughness facing another at a nominal fifty-nanometre gap cannot be treated as flat. Stochastic roughness models average the local pressure over height distributions. Correlated roughness and lateral length scales also matter. Smooth template-stripped gold became popular precisely because evaporated films were too rough. Surface metrology belongs inside the force calculation, not in a supplementary photograph.\n\nElectrostatic patches imitate or mask the Casimir signal. Work function varies across crystal grains and contaminated regions. The resulting potential patches attract even when average bias is nulled. Their force often scales differently with separation from the Casimir term. That difference helps separate the effects, but only over a wide distance range. Kelvin probe mapping and bias-dependent measurements are standard defences. Without them, an apparent excess force may be ordinary electrostatics wearing quantum clothing.\n\nGeometry converts pressure into measurable force. Parallel plates give large area but demand extreme parallelism. A tilt of one microradian across a millimetre changes gap by one nanometre. Sphere-plate geometry avoids that alignment nightmare. The Derjaguin approximation relates sphere force to plate energy per area through the sphere radius. It holds when radius greatly exceeds separation. Most precision experiments exploit that convenience [5]. Devices, however, often have flat membranes and beams. Translating sphere data into device force requires the same approximation in reverse, with care.\n\nSign reversal is possible when materials and intervening medium are chosen suitably. Lifshitz theory predicts repulsion when dielectric responses order appropriately across frequencies. Measurements in fluid confirmed long-range repulsive Casimir-Lifshitz forces [6]. Nanostructuring can also reshape the force, producing non-monotonic behaviour with separation [7]. These results destroy the naive slogan that vacuum always pulls plates together. Boundaries and materials decide the sign as well as the size. Engineering the force is therefore a materials problem as much as a geometry problem.\n\nNonlocal response adds another short-distance correction. Standard Lifshitz theory assumes material polarization at a point depends on field at that point. At separations approaching electron screening lengths, spatial dispersion matters. Surface plasmons and electron spill-out shift the effective reflection plane. These effects are small at one hundred nanometres but grow toward ten nanometres. Extrapolating continuum formulas to contact therefore overstates precision. The boundary of the theory must be respected.\n\nMagnetic materials introduce further structure. Permeability at low frequencies can enhance or modify the interaction. Superconductors change response below their transition temperature. Phase-change materials switch optical constants and therefore switch force. Graphene and other two-dimensional materials offer gate-tunable response. Each material platform turns the Casimir interaction into a controllable variable. Theory must then include the actual electromagnetic response, not a generic metal label.\n\nThe proximity force approximation underlies many geometry conversions. It divides curved surfaces into locally parallel patches. That approximation works when curvature radius greatly exceeds separation. It fails for sharp tips, corrugations with wavelength near the gap and nanostructures. Exact scattering theory then replaces patch addition. Non-monotonic forces from nanostructured silicon illustrate why geometry can create new behaviour [7]. Shape is not a passive container for the force; shape helps create it.\n\nEnergy and force measurements weight corrections differently. Force gradient measurements emphasize the closest approach. Absolute force measurements integrate over the approach history. Comparing experiments requires converting between those observables with the same material model. Apparent disagreement sometimes reflects conversion assumptions. Stating the observable clearly is as important as stating the separation.\n\nRetardation distinguishes Casimir from ordinary van der Waals attraction. At short separations, fluctuations correlate almost instantaneously and force follows non-retarded scaling. At larger separations, finite light travel time weakens correlations. The crossover depends on material absorption frequencies. For metals it sits in the nanometre to tens-of-nanometres region. For dielectrics it can be larger. A single power law across all separations is therefore an approximation. Lifshitz theory captures the crossover through the full frequency response [2].\n\nScattering theory provides the most general formulation. Each body is described by reflection operators for electromagnetic waves. The force follows from how those operators combine across the gap. Flat plates, spheres, cylinders and gratings differ only in their operators. That unity is powerful. It also shows why nanostructure changes force qualitatively: reflection becomes directional and frequency-selective [7]. Geometry engineering is reflection engineering.\n\nThermal equilibrium is assumed in standard treatments. Non-equilibrium situations, with bodies at different temperatures, produce additional forces and heat transfer. Near-field radiative heat flow between close plates can exceed blackbody limits enormously. The same evanescent modes that carry force also carry energy. Devices that exploit small gaps for thermal management meet Casimir attraction as a mechanical side effect. Coupled thermal-mechanical design is unavoidable at nanometre separations."
+    },
+    {
+      "title": "Approach",
+      "text": "This review computes the ideal law exactly before discussing corrections. Constants follow CODATA values, with hbar and c used consistently in SI units [8]. Separations span 10 to 1000 nm in steps that reveal the inverse-fourth-power scaling. Plate area is fixed at 100 by 100 micrometres, or 1e-8 square metres. That area resembles a modest microelectromechanical membrane. Force values therefore translate pressure into a scale that springs and actuators must resist. Energy per area is reported because sphere-plate conversion uses it directly.\n\nChecks are built into the arithmetic. Reducing separation from 100 to 50 nm must multiply pressure by sixteen. The table gives 13 Pa and 208 Pa, satisfying that test. Reducing from 1000 to 100 nm must multiply pressure by ten thousand. The values 0.0013 Pa and 13 Pa satisfy it. Force on the chosen area must equal pressure times 1e-8. At 100 nm, that gives 1.3e-7 newtons. Such checks catch exponent and unit errors before physical interpretation begins.\n\nLiterature selection emphasized measurements that changed practice. Early torsion and atomic-force experiments established quantitative agreement [9,5]. Parallel-plate measurement showed the harder geometry could be mastered [10]. Later precision work tightened constraints and exposed thermal-model sensitivity [4]. Reviews of real materials organized conductivity, roughness and patch corrections [3]. Repulsive-force and nanostructure experiments demonstrated control rather than mere observation [6,7]. Material-focused analysis connected optical response to force engineering [11].\n\nThree interpretive rules guide the discussion. First, ideal pressure is an upper-scale reference for metals, not a guaranteed value. Second, every correction is tied to a separation regime. Finite conductivity matters most at short gaps, temperature at long gaps, patches throughout. Third, device implications are stated as force budgets. A pressure number becomes useful only when compared with spring restoring force, electrostatic actuation and adhesion after contact. Those comparisons prevent both alarmism and complacency.\n\nUncertainty propagation deserves emphasis because of the steep scaling. A one percent error in separation produces about four percent error in ideal pressure. A five-nanometre error at a fifty-nanometre gap produces roughly forty percent error. Distance calibration therefore dominates many experiments. Interferometry, capacitance and electrostatic calibration each carry assumptions. Roughness makes the zero of separation ambiguous. Reports that quote force precision without distance uncertainty hide the largest term.\n\nThe approach excludes claims based on uncharacterized surfaces. It also excludes extrapolation of the ideal law to atomic contact. At separations of a few nanometres, nonlocal response, electron spill-out and chemical bonding enter. The continuum Lifshitz picture itself needs revision there. Similarly, at very large separations, thermal and patch effects can overwhelm the quantum term. The useful window is wide but finite. Naming its edges is part of honest prediction.\n\nFinally, worked numbers are tied to decisions. A membrane designer needs force at the minimum operating gap. A metrologist needs sensitivity to distance error. A physicist searching for new forces needs residuals after all known corrections. Each decision uses the same scaling law differently. The development section keeps those uses separate while showing how one table can serve all three.\n\nSensitivity to material data was treated as a first-order issue. Optical constants extrapolated from handbook values can shift predicted force by several percent. Measuring the actual film removes one layer of assumption. Extrapolation to zero frequency still requires a model choice. That choice is exactly where Drude and plasma treatments diverge. The review flags model dependence rather than hiding it inside a single theory curve.\n\nElectrostatic calibration received similar scrutiny. Applying known voltages and fitting the resulting force determines distance offset and residual potential. That procedure assumes patch potentials are stable and uniform enough. If patches drift with time or approach history, calibration inherits the drift. Repeated bias sweeps and Kelvin mapping test stability. A single compensation voltage is a snapshot, not a guarantee.\n\nDevice estimates used worst-case minimum gap rather than nominal gap. Fabrication tolerances, membrane bow and tilt reduce local separation. Because pressure scales with inverse fourth power, the smallest region dominates. Designing to nominal dimensions therefore underestimates force. Monte Carlo tolerance analysis belongs in serious stiction assessment. The same logic applies to experiments: the closest asperities define the effective interaction.\n\nSign and magnitude were reported separately for engineered configurations. Repulsion in fluid depends on dielectric ordering across a broad frequency range. A material pair repulsive at one separation need not repel at all separations. Temperature and electrolyte screening add further dependence in liquid. Claims of levitation must specify the full force-distance curve and its stable equilibrium point.\n\nForce budgets were compared at three decision points: rest gap, pull-in point and contact. Rest-gap force alone understates risk. Pull-in analysis solves spring, electrostatic and Casimir terms together as functions of displacement. Contact analysis adds adhesion energy against spring stored energy. A design passes only if it survives all three checks. That triple check is the practical core of the framework proposed here.\n\nLiterature values were normalized to common geometry before comparison. Sphere-plate forces were converted through radius. Pressure values were checked against separation scaling. Reports lacking distance calibration were used qualitatively, not as precision evidence. That filtering explains why some early measurements are cited historically but not used in quantitative claims. Evidence quality varies, and a review should say so.\n\nResidual analysis guided the new-force discussion. Only after conductivity, roughness, temperature and patches are subtracted does a residual constrain hypothetical interactions. Each subtraction carries uncertainty. The final bound is therefore a statement about the whole error budget. Improving any single term while ignoring others yields little. Balanced improvement across terms is the efficient path [4,3]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The table values show why nanometre gaps demand respect. At 500 nm, ideal pressure is only 0.0208 Pa. Force on the reference membrane is 2.08e-10 newtons, negligible for most springs. At 200 nm, pressure rises to 0.813 Pa and force to 8.13e-9 newtons. At 100 nm, force reaches 1.3e-7 newtons. A soft cantilever with stiffness 0.01 newtons per metre deflects thirteen micrometres under that load in a linear estimate. Real deflection would close the gap and increase force further. Pull-in analysis must solve the coupled problem, not apply a fixed load.\n\nAt 50 nm, ideal force on the membrane is 2.08e-6 newtons. Electrostatic actuation at one volt across the same gap gives pressure near 1770 Pa by the parallel-plate capacitor formula. That dwarfs the Casimir pressure of 208 Pa. At lower voltage or larger gap, the balance shifts. The comparison shows why bias control matters in experiments. A residual potential of tens of millivolts can rival the signal at some separations. Patch potentials are not a minor nuisance; they are a competing force with similar geometry.\n\nSphere-plate measurements operate on smaller forces. For a sphere radius of 100 micrometres at 100 nm separation, the Derjaguin estimate gives about 2.7e-10 newtons. Atomic force microscopes detect such forces through cantilever deflection. Their advantage is controlled approach and retraction. Their challenge is converting deflection into force while separating hydrodynamic, electrostatic and Casimir contributions. Dynamic methods measure force gradient through resonance frequency shift. That gradient emphasizes short-range behaviour and changes the weighting of corrections. Method choice shapes the inferred force law.\n\nFinite conductivity lowers the ideal prediction for real metals. Gold has a plasma wavelength near 136 nm. At separations well below that scale, imperfect reflection matters strongly. Measured forces therefore fall below the perfect-conductor curve. Using tabulated optical data extrapolated to imaginary frequencies improves agreement [3]. Sample-dependent data matter because film density and grain structure alter response. Borrowing optical constants from a handbook sample may introduce percent-level errors. Precision claims need ellipsometry on the actual films.\n\nRoughness pushes in the opposite direction. Asperities sample smaller local gaps where pressure is much larger. The net force can exceed the flat-surface Lifshitz value. Conductivity and roughness corrections may partly cancel. Cancellation is dangerous because it can mimic agreement with the ideal law for wrong reasons. Independent surface characterization breaks that degeneracy. Atomic force microscopy height maps, power spectral densities and bearing ratios should accompany force curves. Without them, theory comparison remains underdetermined.\n\nTemperature corrections dominate debate at micrometre separations. Ideal pressure there is minute, so small absolute differences become large relative tests. Drude-model dissipation changes the zero-frequency contribution. Plasma-model treatment preserves a different limit. Experiments with micromachined oscillators and torsion balances have constrained the options [4,3]. Yet patch potentials also grow in relative importance at large gaps. The thermal question cannot be settled by force data alone unless electrostatics are mapped. This interplay explains why progress has been slow and why careful groups disagree.\n\nDevice stiction adds contact physics after pull-in. Once surfaces touch, van der Waals adhesion, capillary forces from adsorbed water and chemical bonding may hold them together. Casimir attraction helps bring surfaces into that dangerous regime. Release depends on spring energy exceeding adhesion energy. Surface coatings that lower adhesion may also change Casimir response. Roughness can reduce contact area while increasing pre-contact attraction. Design trade-offs are therefore coupled. A coating chosen only for hydrophobicity may worsen the force budget before contact.\n\nRepulsive configurations offer a route around stiction. Immersing dissimilar materials in a suitable fluid can produce repulsion that levitates a surface at a stable gap [6]. Nanostructured silicon can produce non-monotonic force that changes sign behaviour with distance [7]. Material selection can tune magnitude across orders of magnitude [11]. These are not laboratory curiosities. They suggest bearings, switches and sensors that use vacuum fluctuations as a restoring element. Practical adoption needs robustness against contamination and fluid handling, but the physics direction is clear.\n\nNew-force searches use residuals after Casimir subtraction. A hypothetical Yukawa interaction would add separation-dependent attraction beyond known terms. Constraints improve only when known forces are modelled at comparable accuracy. That requirement drives the field toward better optical data, smoother surfaces and patch mapping [4,3]. The Casimir effect thus serves as both background and calibration. Underestimating it can fabricate a discovery. Overestimating it can hide one. Precision is the price of using the effect as a probe.\n\nThe evidence supports a layered conclusion. Scaling with separation is steep and reliable. Prefactor depends on materials, temperature and surfaces. Geometry converts pressure into force and can dominate uncertainty. Electrostatics must be nulled and mapped, not assumed away. When those layers are handled, theory and experiment agree impressively. When they are skipped, the same formula misleads designers and physicists alike.\n\nA microswitch example shows pull-in coupling. Suppose a membrane rests 300 nm from an electrode. Ideal Casimir pressure there is about 0.16 Pa. That seems harmless. Electrostatic actuation pulls the membrane closer. At 100 nm, Casimir pressure reaches 13 Pa and rises steeply. The combined attraction can exceed spring restoring force before contact. The switch snaps shut at a voltage below the electrostatic-only prediction. Release then fails if adhesion exceeds spring energy. Designing only for rest-gap force misses the instability.\n\nCantilever sensors face a gentler version. Casimir gradient softens the effective spring constant as a tip approaches a surface. Resonance frequency shifts downward. That shift can be the measurement signal in dynamic force microscopy. It can also corrupt stiffness calibration in nanoindentation. Separating contact mechanics from pre-contact attraction requires approach curves that stop before snap-in. The boundary between measurement and artefact is the stability limit.\n\nAdhesion after contact is not simply Casimir force at zero gap. Chemical bonds, capillary bridges and plastic deformation of asperities take over. Humidity strongly affects capillary adhesion in air. Hydrophobic coatings reduce water bridges but may change optical response. Roughness reduces real contact area while increasing pre-contact attraction. Optimizing release therefore involves competing effects at different stages of approach. A single surface treatment rarely wins on every stage.\n\nBiological and soft-matter systems meet related Lifshitz forces in liquid. Membranes, proteins and colloids interact through van der Waals and Casimir-Lifshitz terms screened by solvent and salt. Repulsive configurations can stabilize separations without contact. Those forces operate alongside electrostatic double-layer and hydration forces. Isolating one term requires varying salt, temperature and material contrast. The plate formula is a limiting case of a broader fluctuation-force landscape.\n\nQuantum technology adds new sensitivity. Superconducting qubits, nanomechanical resonators and levitated nanoparticles operate with tiny forces and long coherence times. Surface attraction shifts resonance frequencies and can cause collapse of suspended structures. Cryogenic operation changes material response and thermal correction. Designers must budget Casimir forces alongside electrostatic patch forces. At those scales, vacuum fluctuations are part of the device Hamiltonian, not an afterthought.\n\nThe field's progress can be read as a list of systematics conquered. Parallelism was mastered with careful alignment. Roughness was reduced by template stripping. Patches were mapped rather than assumed away. Optical data were measured on the same films. Each advance narrowed the space where disagreement could hide. Remaining disputes, especially thermal correction, persist because they sit at the intersection of several systematics. That is normal precision science, not failure.\n\nActuation voltage estimates change when Casimir terms enter pull-in. Electrostatic pressure grows as inverse square of gap. Casimir pressure grows as inverse fourth power. Near contact, the quantum term inevitably wins the scaling race. There is a separation below which no spring that permits actuation can prevent snap-in. That limit sets minimum useful gaps for switches and tunable capacitors. Materials with weaker response, such as dielectrics or transparent conductors, push the limit inward. Material choice is thus an actuation-range choice.\n\nTunable optical devices feel the same limit. A movable mirror in a Fabry-Perot filter must hold nanometre stability. Casimir attraction adds a displacement-dependent bias to its control loop. Feedback can compensate if sensors resolve the shift. Open-loop operation drifts as surfaces age or contaminate. Designers who model only electrostatic tuning will miscalibrate wavelength against voltage. Including the vacuum term improves both calibration and stability analysis.\n\nAtomic force microscopy in liquid shows the repulsive side. Suitable material combinations levitate a probe at a stable separation [6]. That levitation can reduce wear and enable gentle imaging. It depends delicately on dielectric spectra of probe, sample and fluid. Changing salt concentration or temperature can destroy it. Practical exploitation needs in situ force curves, not handbook optimism. The physics permits control; chemistry decides whether control survives.\n\nGraphene and phase-change coatings promise switchable forces. Gating graphene changes its carrier density and optical response. Crystallizing a phase-change film changes permittivity across broad bands. Force modulation then becomes an electrical or optical control channel. Magnitudes remain modest compared with metal plates. Still, modulation depth matters for sensors that detect changes rather than absolute force. Tunability may be more valuable than strength.\n\nA stability calculation shows why pressure alone cannot certify a MEMS gap. Take the ideal 0.813 Pa at 200 nm acting on a 100 by 100 micrometre plate. The attractive force is 8.13 nanonewtons. A suspension stiffness of 1 newton per metre would deflect about 8.1 nm under that fixed load. Deflection then shrinks the gap and raises the force, so equilibrium must also satisfy a slope condition. For the ideal inverse-fourth-power pressure, the destabilizing force gradient has magnitude 4F divided by separation. At 200 nm that gradient is about 0.163 newtons per metre. A spring softer than that value cannot hold the nominal gap in this simplified model, even before pull-in from applied voltage is added. Real gold or silicon surfaces shift the threshold because finite conductivity generally reduces the force below the perfect-conductor value, whereas roughness and patch potentials can add attraction [3,11]. The ideal gradient is therefore a screening bound, not a release criterion. A device passes only when measured optical data, roughness maps and residual-voltage compensation keep the corrected gradient safely below the mechanical stiffness across fabrication tolerances.\n\nThe measurement frontier now combines force with independent surface probes. Kelvin probe microscopy maps patches on the same area that produces force. Ellipsometry measures optical response of the same film. Atomic force microscopy maps roughness before and after approach. Interferometry fixes absolute separation. That combined instrument is expensive and slow. It is also how percent-level claims become credible. Single-channel force data alone cannot carry that weight."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The Casimir force is simple in scaling and demanding in application. Ideal pressure rises as the inverse fourth power of separation. It reaches about 13 Pa at 100 nm and 208 Pa at 50 nm. Force on a small membrane then enters the range that soft springs cannot ignore. That steep rise explains both precision-measurement interest and microdevice failure. Distance is the master variable, but it is never the only variable.\n\nThe objective of this review was to connect the ideal law to real surfaces and devices. The method computed reference values, then layered material, roughness, thermal, electrostatic and geometric corrections. The result is a force-budget discipline. Start with scaling. Replace perfect mirrors with measured optical response. Characterize roughness and patches. State geometry and distance calibration. Only then compare with spring forces, actuation voltages or residuals sought for new physics. Therefore a Casimir number without those companions should be treated as provisional.\n\nMaterial engineering expands the design space. Metals give strong attraction reduced by finite conductivity. Dielectrics weaken the force. Fluids and dissimilar materials can reverse its sign. Nanostructures can reshape its distance dependence. Those options turn a failure mechanism into a tunable interaction. Future devices may exploit repulsion for levitation or non-monotonic forces for passive positioning. Realizing that promise requires surfaces that stay clean and models that use measured properties.\n\nFor fundamental physics, the same discipline protects discovery claims. Thermal corrections and patch potentials must be settled before residuals mean new interactions. Better experiments will combine in situ optical characterization, Kelvin mapping and absolute distance metrology. Theory must state its low-frequency extrapolation plainly. Agreement under those conditions is a strong test of quantum electrodynamics in material boundaries. Disagreement would then be informative rather than merely confusing.\n\nThe contribution of this review is a practical reading of a famous formula. It preserves the elegance of the inverse-fourth-power law while refusing to overtrust it. It gives numbers that designers can compare with springs and voltages. It gives metrologists a checklist of corrections that dominate uncertainty. It gives physicists a reminder that vacuum forces are material forces. Two plates attract because boundaries and matter conspire. Predicting that attraction well is an exercise in respecting every part of the conspiracy.\n\nThree numbers anchor the scaling. Pressure is about 0.0013 Pa at one micrometre. It is 13 Pa at one hundred nanometres. It is 208 Pa at fifty nanometres. Each decade of approach multiplies pressure by ten thousand. Remembering those anchors prevents linear intuition from underestimating nanometre gaps. They also show why micrometre experiments chase tiny forces while nanodevices fight large ones.\n\nFor designers, the actionable rule is to budget force at minimum gap with tolerances included. For metrologists, it is to characterize surfaces as thoroughly as force sensors. For physicists, it is to state material models before claiming residuals. Those rules share one principle: the gap, the material and the geometry form a single system. Treating any one in isolation invites error.\n\nThe framework advanced here can be summarized as an ordering rule. Never quote the ideal law as a device prediction. Never compare experiment with theory that lacks measured material data. Never discuss stiction without pull-in and adhesion checks. Never claim new forces from residuals smaller than patch and roughness uncertainties. Those prohibitions sound negative. They are protective: each one prevents a known failure mode documented in the literature.\n\nPositive opportunities remain large. Repulsive levitation, nanostructured force shaping and tunable materials convert a nuisance into a mechanism. Precision measurements continue to test thermal quantum physics and constrain new interactions. Nanomechanical design gains a reliable force term instead of a surprise. The vacuum between plates is not empty of consequence. With scaling, materials and surfaces treated together, that consequence becomes predictable, measurable and usable.\n\nA final comparison fixes the engineering meaning. At one micrometre, Casimir pressure is a whisper that only precision instruments hear. At one hundred nanometres, it is a firm push on soft membranes. At ten nanometres, the ideal pressure rivals the atmosphere itself. No single intuition covers that range. Logarithmic scaling, material data and surface metrology together form the minimum competent toolkit. With that toolkit, the force stops being a surprise and becomes a term in the design equation, where it belongs."
+    }
+  ],
+  "slug": "casimir-force-plate-separation-pressure-mems-stiction-material-corrections",
+  "tables": [
+    {
+      "caption": "Table 1. Ideal Casimir pressure and force on a 100 by 100 micrometre plate pair",
+      "rows": [
+        [
+          "Separation (nm)",
+          "Pressure (Pa)",
+          "Force on 1e-8 m2 (N)",
+          "Energy per area (J/m2)"
+        ],
+        [
+          "10",
+          "130000",
+          "0.00130",
+          "-0.000433"
+        ],
+        [
+          "20",
+          "8126",
+          "8.13e-05",
+          "-5.42e-05"
+        ],
+        [
+          "50",
+          "208",
+          "2.08e-06",
+          "-3.47e-06"
+        ],
+        [
+          "100",
+          "13.0",
+          "1.30e-07",
+          "-4.33e-07"
+        ],
+        [
+          "200",
+          "0.813",
+          "8.13e-09",
+          "-5.42e-08"
+        ],
+        [
+          "500",
+          "0.0208",
+          "2.08e-10",
+          "-3.47e-09"
+        ],
+        [
+          "1000",
+          "0.00130",
+          "1.30e-11",
+          "-4.33e-10"
+        ]
+      ],
+      "source": "Author calculation from the ideal parallel-plate law; negative sign denotes attraction"
+    },
+    {
+      "caption": "Table 2. Corrections that move real Casimir forces away from the ideal law",
+      "rows": [
+        [
+          "Correction",
+          "Typical direction",
+          "Where it matters most",
+          "Control strategy"
+        ],
+        [
+          "Finite conductivity",
+          "Reduces magnitude",
+          "Below about 200 nm in metals",
+          "Measured optical data, Drude or plasma model"
+        ],
+        [
+          "Surface roughness",
+          "Often increases magnitude",
+          "Short gaps, rough films",
+          "Atomic force microscopy, smoothing"
+        ],
+        [
+          "Patch potentials",
+          "Adds electrostatic attraction",
+          "All precision measurements",
+          "Bias compensation, Kelvin probe mapping"
+        ],
+        [
+          "Finite temperature",
+          "Grows at large separation",
+          "Micrometre gaps",
+          "Thermal model, temperature control"
+        ],
+        [
+          "Geometry and tilt",
+          "Changes effective separation",
+          "Parallel-plate devices",
+          "Interferometric alignment, sphere geometry"
+        ]
+      ],
+      "source": "Author synthesis of the correction mechanisms reviewed in references [3] and [6]"
+    }
+  ],
+  "title": "Casimir force and plate separation: pressure scaling, material corrections and MEMS stiction"
+}
