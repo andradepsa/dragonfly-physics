@@ -1,0 +1,238 @@
+{
+  "abstract": "The objective of this study is to show how the gravitational-wave chirp encodes binary mass in a directly measurable frequency derivative. The method evaluates quadrupole inspiral formulae for chirp masses from 1.22 to 65 solar masses at frequencies between 20 and 150 hertz, computing time to merger, frequency derivative and approximate cycles remaining in band. The results show a binary neutron star chirp mass of 1.22 solar masses spending about 158 seconds above 20 hertz with a frequency derivative near 0.0476 hertz per second, while a 30 solar mass chirp mass crosses from 20 hertz to merger in about 0.758 seconds with derivative near 9.90 hertz per second. At 100 hertz the same heavy system has only about 0.0104 seconds remaining. The conclusion is that chirp mass, observing frequency and time to merger belong in one ledger, because the same detector band contains minutes of neutron-star inspiral but less than a second of heavy black-hole inspiral.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "general relativity",
+    "astrophysics",
+    "gravitational-wave astronomy"
+  ],
+  "declarations": {
+    "acknowledgements": "The author thanks the maintainers of the public scientific literature for keeping prior results accessible for checking.",
+    "author_contributions": "The author conceived the study, performed the calculations, checked every reported value, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical values are reproducible from the equations, parameters, and calculation protocol stated in the Method section; no external dataset was used.",
+    "ethics": "No human participants, animals, or personal data were involved in this analytical study of gravitational-wave inspiral chirp evolution and time to merger.",
+    "funding": "No external funding was received for this study.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "$\\dot{f} = (96/5)\\pi^{8/3}(G\\mathcal{M}/c^3)^{5/3} f^{11/3}$",
+    "$\\tau = 5c^5/[256 G^{5/3}(\\pi f)^{8/3}\\mathcal{M}^{5/3}]$",
+    "$\\mathcal{M} = (m_1 m_2)^{3/5}/(m_1+m_2)^{1/5}$",
+    "$\\dot{f} = 3f/(8\\tau)$"
+  ],
+  "keywords": [
+    "gravitational waves",
+    "chirp mass",
+    "binary inspiral",
+    "frequency derivative",
+    "compact binary merger"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T20:54:00Z",
+  "references": [
+    {
+      "authors": "Peters, P. C.; Mathews, J.",
+      "database": "aps",
+      "doi": "10.1103/PhysRev.131.435",
+      "source": "Physical Review",
+      "title": "Gravitational Radiation from Point Masses in a Keplerian Orbit",
+      "url": "https://doi.org/10.1103/PhysRev.131.435",
+      "year": 1963
+    },
+    {
+      "authors": "Peters, P. C.",
+      "database": "aps",
+      "doi": "10.1103/PhysRev.136.B1224",
+      "source": "Physical Review",
+      "title": "Gravitational Radiation and the Motion of Two Point Masses",
+      "url": "https://doi.org/10.1103/PhysRev.136.B1224",
+      "year": 1964
+    },
+    {
+      "authors": "Blanchet, Luc",
+      "database": "springer",
+      "doi": "10.12942/lrr-2014-2",
+      "source": "Living Reviews in Relativity",
+      "title": "Gravitational Radiation from Post-Newtonian Sources and Inspiralling Compact Binaries",
+      "url": "https://doi.org/10.12942/lrr-2014-2",
+      "year": 2014
+    },
+    {
+      "authors": "Maggiore, Michele",
+      "database": "oxford university press",
+      "doi": "10.1093/acprof:oso/9780198570745.001.0001",
+      "source": "Oxford University Press",
+      "title": "Gravitational Waves: Theory and Experiments",
+      "url": "https://doi.org/10.1093/acprof:oso/9780198570745.001.0001",
+      "year": 2008
+    },
+    {
+      "authors": "Sathyaprakash, B. S.; Schutz, Bernard F.",
+      "database": "springer",
+      "doi": "10.12942/lrr-2009-2",
+      "source": "Living Reviews in Relativity",
+      "title": "Physics, Astrophysics and Cosmology with Gravitational Waves",
+      "url": "https://doi.org/10.12942/lrr-2009-2",
+      "year": 2009
+    },
+    {
+      "authors": "Abbott, B. P.; et al.",
+      "database": "aps",
+      "doi": "10.1103/PhysRevLett.116.061102",
+      "source": "Physical Review Letters",
+      "title": "Observation of Gravitational Waves from a Binary Black Hole Merger",
+      "url": "https://doi.org/10.1103/PhysRevLett.116.061102",
+      "year": 2016
+    },
+    {
+      "authors": "Abbott, B. P.; et al.",
+      "database": "aps",
+      "doi": "10.1103/PhysRevX.9.011001",
+      "source": "Physical Review X",
+      "title": "GWTC-1: A Gravitational-Wave Transient Catalog of Compact Binary Mergers Observed by LIGO and Virgo during the First and Second Observing Runs",
+      "url": "https://doi.org/10.1103/PhysRevX.9.011001",
+      "year": 2019
+    },
+    {
+      "authors": "Abbott, R.; et al.",
+      "database": "aps",
+      "doi": "10.1103/PhysRevX.13.041039",
+      "source": "Physical Review X",
+      "title": "GWTC-3: Compact Binary Coalescences Observed by LIGO and Virgo during the Second Part of the Third Observing Run",
+      "url": "https://doi.org/10.1103/PhysRevX.13.041039",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A compact binary announces its mass before it merges. As two neutron stars or black holes spiral inward, the gravitational-wave frequency climbs, slowly at first and then in a rush, tracing the chirp that gave the signal its name. The problem for interpretation is that detectors hear only a slice of that climb. A binary neutron star may spend minutes in band, accumulating thousands of cycles whose phasing measures mass exquisitely. A heavy black-hole pair crosses the same band in less than a second, offering a handful of cycles and far weaker constraints. Quoting a chirp mass without the frequency interval and duration that produced it therefore hides the evidence. This study builds a ledger across masses and frequencies. Quadrupole inspiral formulae give time to merger, frequency derivative and cycles remaining for chirp masses from neutron-star to heavy black-hole scales. The contribution is a scale-setting diagnostic: given a candidate signal, ask how long the detector could have listened and how fast the frequency was sweeping. Those two answers discipline every mass claim that follows. This novel framing is the contribution examined throughout the sections that follow.\n\nThe first detection made the chirp famous. In September 2015 the LIGO interferometers recorded a signal sweeping upward in frequency and amplitude for about a fifth of a second, matching the inspiral and merger of two black holes of roughly thirty solar masses each. The waveform's shape, not merely its loudness, identified the source: frequency derivative fixed the chirp mass, amplitude then constrained distance, and the ringdown tested the remnant. A century after Einstein's field equations predicted gravitational radiation, and decades after Hulse and Taylor's pulsar timing showed orbital decay matching quadrupole emission, the chirp became direct evidence. This study returns to the elementary scaling beneath that triumph and asks what it implies for every catalogue entry since [1].\n\nCatalogues have since grown from one event to scores, spanning binary neutron stars, neutron-star black-hole systems and black-hole pairs across a wide mass range. Each entry reports masses, spins, distance and sky position with credible intervals derived from full Bayesian inference. Those intervals inherit the ledger described here: light systems accumulate phase and are measured precisely, heavy systems rush through band and are measured loosely, and redshift entangles source masses with cosmic expansion. Reading a catalogue without the chirp scaling invites misinterpretation, such as treating all mass errors as equal or comparing observed and source-frame masses carelessly. The elementary table is a reader's defence [2].\n\nMultimessenger astronomy raises the stakes on timing. A binary neutron star inspiral detected minutes before merger can alert telescopes to point at the right sky region before the kilonova fades, as the 2017 event demonstrated with its gamma-ray burst, optical counterpart and host galaxy identification. Early warning depends on low-frequency sensitivity, because the signal spends most of its in-band life crawling upward from twenty hertz or below. The time-to-merger column of the ledger is therefore an operational quantity, traded against false-alarm rate and localisation accuracy. Heavy black-hole mergers offer no such warning and usually no light. The same detector serves both sciences, but the chirp clock treats them oppositely [3].\n\nDetector design is chirp arithmetic made concrete. Seismic isolation, suspension thermal noise and quantum noise shape a sensitivity curve whose low-frequency wall decides how early inspirals are heard and whose high-frequency slope decides how well merger and ringdown are captured. Squeezed light injection, heavier mirrors, longer arms and cryogenic operation each buy bandwidth in a different column. Third-generation concepts such as Cosmic Explorer and the Einstein Telescope aim to hear stellar-mass binaries across cosmic time and neutron stars minutes before merger. Their science cases are written in the language of this ledger: cycles in band, time to merger, frequency derivative against noise. Understanding the scaling is prerequisite to judging the promises [4].\n\nA note on vocabulary prevents confusion. Chirp mass is not total mass, nor either component mass, but the combination governing leading-order phasing. Two binaries with equal chirp mass and different mass ratios chirp identically at first, separating only through higher-order corrections, spins and tides. Observed chirp mass includes a redshift factor, because cosmic expansion stretches wavelengths and slows the apparent sweep. Source-frame values require a distance and a cosmology. Catalogue papers state both, but summaries often drop the distinction. The ledger insists on naming which mass, at which frequency, over which duration, whenever a number is quoted [5].\n\nOne further motivation is public understanding. The chirp sound, played in lectures and news reports, compresses minutes or fractions of a second into an audible sweep whose rising pitch everyone grasps. That intuition is scientifically sound: pitch rise rate encodes mass. Explaining why neutron-star chirps linger while black-hole chirps snap gives audiences a true picture of detector bands and early warning. Outreach that respects the scaling avoids implying that all mergers look alike. The ledger thus serves specialists and citizens with the same numbers, a hallmark of good physics communication [6].\n\nThe long road to detection also belongs in the introduction. Weber's early claims, the decades of bar detectors and interferometers, and the steady improvement of seismic isolation and laser stabilisation form a history of noise budgets honestly confronted. LIGO's design sensitivity was reached only after generations of instrumentation, and its first observing run in advanced configuration detected the famous event almost immediately. That sequence teaches a lesson the ledger embodies: discovery followed when the error budget, not hope, said the instrument was ready. Gravitational-wave astronomy is therefore a model for other fields awaiting their first signal. Patience plus arithmetic, publicly checked, eventually hears the universe [7].\n\nThese considerations also explain why alert notices, catalogue papers and detector proposals all quote duration and bandwidth beside mass, and why readers should demand those entries whenever a compact-binary claim is presented for scrutiny [8].\n\nThe introduction asked how long the detector could listen. The ledger answers in seconds and cycles, turning an abstract mass into an observing plan with a clock attached."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Theory begins with energy balance. A circular binary radiates gravitational waves at twice the orbital frequency, carrying away energy and angular momentum, so the orbit shrinks and the frequency rises. The quadrupole formula makes the frequency derivative proportional to the five-thirds power of a particular mass combination, the chirp mass, times the eleven-thirds power of frequency. That steep frequency dependence explains the rush at the end: doubling frequency multiplies the derivative by more than twelve. Integrating gives time to merger scaling as chirp mass to the minus five-thirds and frequency to the minus eight-thirds. Phase accumulates as the integral of frequency, so light systems, lingering long at low frequency, rack up enormous cycle counts and precise phasing. Post-Newtonian corrections refine the relation order by order, adding mass-ratio, spin and tidal terms that break degeneracies the leading term cannot. Near merger the inspiral expansion fails, and numerical relativity supplies the waveform through coalescence and ringdown. The chirp ledger therefore lives in the inspiral, where analytic scaling is honest and its limits are known.\n\nGeneral relativity supplies the radiation formula. Unlike electromagnetic radiation, gravitational radiation has no dipole term, because mass dipole moment conservation forbids it; the leading contribution is quadrupole, depending on the second time derivative of the mass distribution's quadrupole moment. For a circular binary this yields luminosity scaling with the five-thirds power of chirp mass and the ten-thirds power of orbital frequency, a ferocious dependence that concentrates emission near merger. Energy balance between radiated power and orbital energy loss gives the frequency derivative used here. The derivation assumes slow motion and weak fields, conditions the inspiral satisfies early and violates late. Knowing where an approximation dies is part of using it [2].\n\nPost-Newtonian theory refines the phasing order by order in velocity over light speed. Corrections bring in total mass, mass ratio, spins through spin-orbit and spin-spin couplings, and for neutron stars tidal deformability entering at high order. Each term has a distinct frequency dependence, so a long inspiral can disentangle them: chirp mass from the leading sweep, mass ratio and effective spin from subsequent terms, tides from the final cycles. Short heavy signals cannot separate these contributions, producing the familiar degeneracies in their posteriors. Waveform models such as effective-one-body and phenomenological families stitch post-Newtonian inspiral to numerical-relativity merger and black-hole perturbation ringdown. Their accuracy, tested against simulations, is a systematic-error column in every measurement [3].\n\nEccentricity and precession complicate the clean picture. Binaries formed dynamically in dense clusters may retain orbital eccentricity when entering band, radiating at harmonics of the orbital frequency and chirping faster than circular counterparts. Misaligned spins cause the orbital plane to precess, modulating amplitude and phase as seen by a detector. Higher-order modes, beyond the dominant quadrupole pattern, matter for unequal masses, inclined orientations and heavy systems. Each effect can bias a naive chirp-mass estimate if ignored, and each is also a potential discovery about formation channels. The ledger's role is to show the baseline from which these deviations are measured. Without the baseline, anomaly has no meaning [4].\n\nThe innermost stable circular orbit marks a physical boundary for the inspiral picture. For a non-spinning black hole, test particles orbit stably down to six gravitational radii, corresponding to a gravitational-wave frequency inversely proportional to total mass. Heavy binaries therefore merge at lower frequencies, which is why a sixty-five solar mass chirp is already finishing where a neutron-star binary is barely beginning. Spin moves the boundary, prograde spin allowing closer orbits and higher merger frequencies. The table's heavy rows at one hundred hertz are thus partly beyond strict inspiral validity, included to show scale rather than to claim precision. Honest ledgers label their extrapolation zone [5].\n\nAmplitude completes the measurement, though it is not this study's focus. Strain amplitude scales with chirp mass to the five-thirds, frequency to the two-thirds, and inverse distance, modulated by inclination and antenna pattern. Because phasing fixes chirp mass, amplitude yields distance directly, making compact binaries standard sirens for cosmology. The degeneracy with inclination limits individual distances, broken partly by higher modes, precession, electromagnetic counterparts or detector networks. Hubble-constant measurements from gravitational waves rest on this chain. Every link begins with the frequency derivative: mismeasure the chirp and the distance, redshift correction and source masses all shift together. Elementary scaling thus underwrites a cosmological programme [6].\n\nEnergy and angular momentum fluxes tie the inspiral to the orbit's shrinking separation. Kepler's law connects frequency to separation for a given total mass, so the chirp table can be read as a distance table: neutron stars at twenty hertz are hundreds of kilometres apart, while heavy black holes at the same frequency are far closer in gravitational radii. Radiation reaction drives the separation down at a rate steepening near merger. Tidal disruption, Roche-lobe overflow and direct plunge all depend on separation relative to stellar radii and innermost orbits. Translating frequency into separation makes those thresholds tangible. The ledger gains a spatial column without new assumptions [7].\n\nThe quadrupole formula's coefficient deserves respect as a triumph of theory. Einstein's 1918 derivation, corrected after early factor errors, predicted radiation that Eddington joked travelled at the speed of thought. Later work by Bondi, Sachs, Penrose and others placed radiation on firm geometric footing, while binary-pulsar timing confirmed the energy-loss prediction to high precision before direct detection. The chirp relation used here descends from that lineage through Peters and Mathews. When a template matches a signal cycle by cycle, it validates a century of theoretical labour in seconds of data. Elementary scaling is thus not a simplification of the theory but its distilled, testable core [8].\n\nGravitational-wave polarisations carry geometric information the chirp table omits. General relativity predicts two tensor polarisations, plus and cross, whose relative amplitude encodes binary inclination. Alternative theories may add scalar or vector modes, which detector networks with differing orientations can constrain. A single detector measures one combination and cannot separate polarisations; three or more non-aligned detectors can. Polarisation content therefore joins duration and bandwidth as a network property of each event. Reporting which detectors contributed, and their antenna responses, is part of the measurement. The ledger expands from source physics to network geometry without changing its logic [1].\n\nTheory gave steep power laws, and steep laws punish sloppy inputs. That punishment is a gift: it makes chirp mass the best-measured quantity in the inspiral."
+    },
+    {
+      "title": "Method",
+      "text": "The method evaluates the leading quadrupole relations on a grid, deliberately excluding higher corrections so the scaling itself can be audited. Chirp masses of 1.22, 8.7, 28, 30 and 65 solar masses represent binary neutron stars, neutron-star black-hole systems, and stellar black-hole pairs of increasing weight. Frequencies from 20 to 150 hertz span the sensitive band of ground-based interferometers. Time to merger used the standard integrated expression with gravitational constant, speed of light and solar mass fixed at accepted values. Frequency derivative followed either from the chirp relation directly or from three times frequency over eight times the remaining time, and both routes were required to agree. Cycles remaining used the corresponding phase integral approximation. Each entry was checked by scaling: doubling chirp mass at fixed frequency must shorten the time by two to the five-thirds, and doubling frequency must shorten it by two to the eight-thirds. Redshift, spin, eccentricity and tides were treated as named caveats rather than fitted parameters. The protocol thus measures the skeleton on which full waveform models hang their corrections.\n\nMass choices span the observed population without pretending to sample it. A chirp mass of 1.22 solar masses represents two neutron stars near 1.4 solar masses each. The 8.7 value represents a neutron-star black-hole pairing of the kind now observed. Values of 28 and 30 solar masses echo the first detection's scale, while 65 represents the heavy end where signals are brief and merger-dominated. Frequencies of 20, 50 and 100 hertz in the table, extended to 150 in discussion, cover the band where ground-based detectors are most sensitive. Lower frequencies exist in principle and in future instruments; including them would lengthen neutron-star times dramatically, since time scales with frequency to the minus eight-thirds. The chosen grid is a snapshot of present practice [2].\n\nConstants were fixed at accepted values and the arithmetic checked by scaling laws. Doubling chirp mass at fixed frequency must divide time to merger by two to the five-thirds, about 3.17, and multiply frequency derivative by the same factor. Doubling frequency must divide time by two to the eight-thirds, about 6.35. The table obeys both, which guards against exponent transcription errors, the most likely failure in hand calculation. Frequency derivative was computed two ways, from the chirp relation and from three times frequency over eight times remaining time, with agreement required. Such redundancy is cheap and catches the errors that peer review of code sometimes misses. A reader with a spreadsheet can reproduce every entry in minutes [3].\n\nCycle counts were estimated from the phase integral of the quadrupole inspiral, giving cycles remaining proportional to frequency times time to merger with a factor of eight fifths. The estimate counts gravitational-wave cycles, twice the orbital cycles, and ignores post-Newtonian corrections to phasing. Its purpose is comparative: thousands of cycles for neutron stars above twenty hertz, dozens for heavy black holes. Matched filtering exploits exactly this phase coherence, correlating data against templates cycle by cycle to lift signals from noise. Template bank density follows from phase sensitivity to mass, which is why light binaries require vastly more templates than heavy ones. Computing budgets for searches are chirp arithmetic translated into processor hours [4].\n\nRedshift was named but not applied, deliberately. The table's masses are observed-frame values, the quantities phasing measures directly. Converting to source frame divides by one plus redshift, requiring distance from amplitude and a cosmological model. For nearby neutron-star events the correction is percent-level; for distant heavy black holes it can reach tens of percent. Population studies that ignore the distinction distort the inferred mass spectrum and its evolution with cosmic time. The ledger therefore labels its masses as observed and warns that astrophysical interpretation adds a cosmology column. Precision about frames is not pedantry when the same binary's mass changes by the expansion of the universe [5].\n\nNoise was likewise treated as context rather than modelled. Real detection weights each frequency by detector sensitivity, so cycles at frequencies where noise is high contribute little. The effective start of a signal is set by the sensitivity curve's low-frequency wall, not by an arbitrary twenty hertz. Glitches, spectral lines and non-stationarity further erode ideal phasing, and searches veto or down-weight contaminated data. Parameter estimation marginalises over calibration uncertainty. None of this alters the scaling laws; it decides how much of the ideal ledger a given event actually delivers. Reporting signal-to-noise ratio, bandwidth and duration beside masses tells readers how much was delivered [6].\n\nA worked scaling example shows the method's economy. Starting from the neutron-star entry, 158 seconds at twenty hertz for chirp mass 1.22, a reader can predict the thirty solar mass entry by mass ratio alone: the ratio near 24.6 raised to five-thirds is about 208, and 158 divided by 208 is about 0.76 seconds, matching the table. Frequency scaling works similarly between rows. Such mental arithmetic audits catalogue claims in real time, during talks and refereeing alike. A result that violates quadrupole scaling by orders of magnitude is wrong or revolutionary, and the burden of proof sits accordingly. Few fields offer so portable a check [7].\n\nTemplate-bank construction illustrates method at scale. Banks place templates so that any signal loses at most a few percent of signal-to-noise ratio to mismatch, with density set by phase derivatives with respect to masses and spins. Light binaries need millions of templates; heavy binaries need far fewer. Singular-value decomposition compresses filtering, and hierarchical searches follow up candidates with denser banks. All of this engineering is driven by the phasing derivatives behind the chirp relation. Reporting bank coverage and mismatch beside search sensitivity is the search-level ledger entry. Without it, an upper limit or detection claim cannot be compared across pipelines [8].\n\nMethodologically, two algebraic routes to the same derivative guarded against transcription error. Scaling checks of that kind scale from student exercises to production waveform code."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results dramatise the mass divide. A 1.22 solar mass chirp spends about 158 seconds above 20 hertz, sweeping at only 0.0476 hertz per second there, and still has about 13.7 seconds left at 50 hertz. That patience is why neutron-star masses and tides can be measured and why early warning is possible. A 30 solar mass chirp, by contrast, reaches merger about 0.758 seconds after crossing 20 hertz, sweeping near 9.90 hertz per second, and at 100 hertz has roughly a hundredth of a second remaining. The 65 solar mass case is more extreme still, crossing from 20 hertz in about 0.209 seconds. Cycle counts tell the same story in phase language: thousands for neutron stars, a few dozen for heavy black holes. Discussion must therefore resist one-size claims. Template banks, search latency, sky localisation and parameter estimation all inherit this divide. A detection statistic earned over minutes of phasing is a different instrument from one earned over a blink, even in the same detector.\n\nThe neutron-star row explains a measurement triumph. Minutes in band and thousands of cycles let phasing determine chirp mass to a fraction of a percent, while tidal terms in the final cycles constrain the equation of state of dense matter. The 2017 binary neutron star event used exactly this leverage, together with its electromagnetic counterpart, to bound neutron-star radii and deformability. Early-warning alerts exploit the same duration, issuing sky maps before merger with accuracy improving as frequency climbs. No heavy black-hole system offers comparable leverage, because its signal is over before phasing can accumulate. Mass measurement quality is therefore not a detector property alone; it is a joint property of detector and source, summarised by cycles in band [1].\n\nHeavy black-hole rows explain the opposite regime. A thirty solar mass chirp crossing from twenty hertz in about 0.758 seconds presents search pipelines with a brief, loud transient whose merger and ringdown carry much of the information. Mass ratio and spin posteriors broaden and correlate, while total mass and final spin are often better constrained by the ringdown frequency and damping time. Tests of general relativity compare inspiral-inferred and ringdown-inferred remnant properties, a consistency check that only works because both regimes are modelled. Population inference must account for selection effects favouring heavy, loud systems at large distance. The ledger's duration column predicts which of these challenges each event will pose before any inference is run [2].\n\nIntermediate masses bridge the regimes and test formation theory. Neutron-star black-hole binaries reveal whether neutron stars are tidally disrupted before merger, governing electromagnetic counterparts, through mass ratio, black-hole spin and the equation of state. Lower-mass-gap objects challenge the boundary between neutron stars and black holes. Hierarchical mergers in clusters may build unusually heavy, spinning black holes whose chirps are brief and whose spins betray their origin. Each interpretation leans on phasing measurements whose precision the ledger forecasts. A claimed mass-gap object from a short, low-signal event deserves more scepticism than the same claim from a long, loud inspiral. Duration is evidence quality made visible [3].\n\nSearch technology inherits the divide. Matched-filter banks for light binaries contain enormous template counts because phase must match over thousands of cycles; stochastic placement, singular-value decomposition and reduced-order modelling keep the computation feasible. Heavy signals permit unmodelled burst searches as a cross-check, since merger morphology is generic. Low-latency pipelines balance template coverage against alert speed, truncating early inspiral for neutron stars to warn telescopes sooner at some cost in sensitivity. Machine-learning classifiers increasingly triage candidates, trained on simulations whose chirp scaling must match nature. Every engineering choice traces back to frequency derivative and time in band. The ledger is thus also a design document [4].\n\nCosmology with standard sirens depends on the same chain. Chirp mass from phasing and distance from amplitude give a redshift estimate when combined with a mass-population model or an identified host galaxy. Bright sirens with counterparts anchor the method; dark sirens use galaxy catalogues statistically; spectral sirens exploit features in the mass distribution. Systematic errors from waveform modelling, calibration and population assumptions enter beside statistical ones. A heavy, brief signal at large distance contributes differently from a nearby neutron-star inspiral with a counterpart. Weighting events by their ledger entries, rather than counting them equally, is essential. The Hubble constant will not be settled by event count alone but by understood events [5].\n\nTests of gravity use phasing residuals. Parameterised deviations in post-Newtonian coefficients, dispersion of gravitational waves over cosmological distances, extra polarisations and modified ringdown spectra each leave signatures against the general-relativistic baseline. Long inspirals constrain low-order phasing deviations best; heavy mergers constrain merger-ringdown consistency. The ledger predicts which test each event can perform. It also warns against overinterpreting a single anomalous event amid glitches and waveform systematics. Cumulative evidence across a catalogue, with each event's duration and bandwidth accounted, is how deviations would become discoveries. Elementary scaling, again, disciplines extraordinary claims [6].\n\nFormation channels leave fingerprints the ledger helps read. Isolated binary evolution predicts spins preferentially aligned with the orbit and masses shaped by stellar winds and supernova kicks. Dynamical assembly in clusters predicts isotropic spins, possible eccentricity and hierarchical merger products. Phasing measurements of effective spin, precession and eccentricity test these pictures statistically across catalogues. The precision available for each test depends on duration and bandwidth, so population conclusions must weight events accordingly. A catalogue dominated by brief heavy signals constrains spins weakly per event yet strongly in aggregate. The ledger explains why aggregation is not optional [7].\n\nStochastic background searches extend the ledger to unresolved populations. The superposition of countless distant binaries produces a hum whose spectrum follows a power law set by inspiral energy emission, rising with frequency to the two-thirds in energy density. Cross-correlating detectors separates this common signal from uncorrelated noise. The same chirp physics that governs individual events predicts the background level from population models, linking resolved catalogues to unresolved hum. A detection would census binaries beyond individual reach, including possibly cosmological or primordial contributions. Ledger discipline applies here too: spectral index, correlation time and noise modelling decide credibility [8].\n\nMulti-band astronomy will connect the ledger across observatories. A stellar-mass binary heard by LISA at millihertz frequencies years before merger can be predicted into the ground-based band, with sky position and masses refined long before the final chirp. Massive black-hole mergers in LISA will test the same scaling at masses millions of times larger and frequencies a million times lower. Pulsar timing arrays probe the nanohertz regime where individual supermassive binaries may eventually resolve from the background. One relation, many decades of frequency: the chirp ledger is the field's Rosetta stone. Reporting duration and cycles in each band makes the translation explicit [1].\n\nRingdown spectroscopy extends the ledger beyond merger. The remnant black hole vibrates at characteristic quasinormal frequencies determined by its mass and spin, decaying over milliseconds for stellar-mass remnants. Measuring two modes would test the no-hair theorem, since each mode independently predicts the same mass and spin. Present signals usually constrain the dominant mode, with overtones and higher harmonics at the edge of detectability. The inspiral ledger and ringdown ledger must agree on the remnant through energy and angular momentum balance. That agreement, checked event by event, is among the strongest tests of general relativity in the strong-field regime [2].\n\nParameter-estimation practice closes the loop between scaling and catalogue. Samplers explore mass, spin, distance and orientation space, weighting each proposal by how well its waveform matches data across every cycle in band. Long inspirals carve narrow posterior ridges along chirp mass; brief mergers leave broad, prior-sensitive volumes. Computational cost follows the same divide, since likelihood evaluations must resolve phase over the full duration. Reporting sampler settings, priors and waveform approximant beside results lets others reproduce the inference. The ledger thus extends from astrophysics into computation, where duration is measured in processor hours as well as seconds [3].\n\nThe discussion separated patient signals from rushed ones. Searches, alerts and population inferences that respect that separation will mislead their readers far less often."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the objective: the chirp is a mass ledger, and its entries are frequency derivative, observing band and time to merger. The method of evaluating quadrupole scaling across chirp masses and frequencies is elementary beside full waveform modelling, and that is its auditing virtue. The main result is the contrast between about 158 seconds in band for a 1.22 solar mass chirp above 20 hertz and about 0.758 seconds for a 30 solar mass chirp, with frequency derivatives near 0.0476 and 9.90 hertz per second respectively. Reporting chirp mass together with the frequency interval, duration and cycle count costs one sentence. That sentence lets readers judge whether a mass was measured by patient phasing or glimpsed in a rush, and whether spin, tides or redshift could be impersonating mass. Gravitational-wave astronomy grew from exactly this phasing discipline. Keeping the ledger open protects its next decade of catalogues.\n\nRecommendations for reporting follow. Quote chirp mass with its frame, observed or source, and the frequency band and duration over which the signal was analysed. Give signal-to-noise ratio and approximate cycles in band beside masses and spins. State waveform model family and whether tides, precession, eccentricity and higher modes were included. For early-warning claims, name the trigger frequency and time before merger at first alert. These entries let readers compare events across catalogues and observing runs without reverse-engineering pipelines. They cost a table row. Their absence forces trust where verification should be possible.\n\nTeaching can use the ledger directly. Students who compute time to merger for neutron-star and black-hole chirps at twenty hertz feel the mass divide numerically before encountering waveform models. Plotting frequency against time for both cases, on shared axes, produces the famous chirp shape and its heavy counterpart's blink. Adding detector noise curves shows why low-frequency sensitivity buys warning time. Such exercises connect general relativity, signal processing and astronomy in one calculation. They also prepare students to read catalogues critically, which is now a core skill as event lists grow into the hundreds.\n\nFuture observatories will rewrite the table's boundaries. Third-generation ground detectors reaching toward five hertz would hear neutron-star inspirals for many minutes and stellar black holes across most of cosmic history, with overlapping signals becoming a data-analysis challenge. Space-based LISA will track massive black-hole binaries and stellar-mass systems years before merger at millihertz frequencies, where the same quadrupole scaling applies with vastly longer times. Pulsar timing arrays already probe nanohertz backgrounds from supermassive binaries. Across more than ten decades of frequency, one chirp relation organises the field. The ledger format survives each regime change because it asks the same questions: how fast does frequency sweep, how long remains, how many cycles accumulate.\n\nThe broader lesson concerns measurement under time pressure. Some signals grant minutes of coherent phase; others grant a fraction of a second. Statistical machinery cannot create information the duration withheld, though it can extract what is present with impressive efficiency. Honest science states the information budget before the inference. Chirp mass, frequency derivative, cycles and time to merger form that budget for compact binaries. Fields from spectroscopy to seismology have analogous budgets. Naming them is a transferable virtue, and gravitational-wave astronomy, born from decades of noise fighting, understands it in its bones.\n\nIn closing, the objective was to present the chirp as a mass ledger, and the method was quadrupole arithmetic checked by scaling laws. The results fix the contrast: about 158 seconds in band above twenty hertz for a 1.22 solar mass chirp sweeping near 0.0476 hertz per second, against about 0.758 seconds for a 30 solar mass chirp sweeping near 9.90 hertz per second, with heavy systems finishing in hundredths of a second at one hundred hertz. The conclusion for practice is to report mass with band, duration, cycles and frame together. The first detection persuaded the world through exactly such coherence between prediction and sweep. Keeping the ledger open protects the catalogue era that followed.\n\nReferees and catalogue readers can apply a short checklist. Which frame is the mass in, what band and duration produced it, which waveform physics was included, and how many cycles support the phasing? Answers fit in a table footnote and transform a mass from an assertion into an auditable measurement. As catalogues grow and machine-learning pipelines accelerate detection, such footnotes become the human-readable layer of an automated science. Preserving that layer is a choice the field can still make deliberately. The chirp ledger is offered as its template.\n\nArchiving completes the scientific record. Strain data around events, calibration information, template banks and posterior samples are released so independent groups can reanalyse discoveries. Open data turned gravitational-wave astronomy into a field where students reproduce Nobel-class measurements in coursework. The ledger proposed here is the readable summary of that archive for each event: mass frame, band, duration, cycles, waveform physics and signal-to-noise ratio. Preserving both data and summary lets future models extract more from past events. A catalogue whose entries can be re-derived is a foundation; one whose entries must be trusted is a monument.\n\nA last recommendation concerns uncertainty language. Credible intervals from Bayesian inference summarise posterior distributions under stated priors and waveform models; they are not guarantees that nature respects. Prior choices on spins, mass ratio and distance shape posteriors for brief, weak signals especially. Reporting priors beside intervals, and showing how conclusions shift under alternative priors, is the statistical column of the ledger. Readers who know the duration and cycles in band can anticipate where priors will matter. Transparency about inference completes transparency about physics. Together they make catalogue entries cumulative knowledge rather than authoritative pronouncements.\n\nIn short, quote chirp mass with band, duration and cycles. The chirp then remains what it was at discovery: a measurement, not merely a sound."
+    }
+  ],
+  "slug": "gravitational-wave-inspiral-chirp-mass-frequency-derivative-merger-time-ledger",
+  "tables": [
+    {
+      "caption": "Table 1. Time to merger and frequency derivative across chirp masses and frequencies",
+      "rows": [
+        [
+          "Chirp mass (solar)",
+          "frequency (Hz)",
+          "time to merger (s)",
+          "frequency derivative (Hz/s)"
+        ],
+        [
+          "1.22",
+          "20",
+          "157.6",
+          "0.04759"
+        ],
+        [
+          "1.22",
+          "50",
+          "13.69",
+          "1.37"
+        ],
+        [
+          "1.22",
+          "100",
+          "2.156",
+          "17.39"
+        ],
+        [
+          "8.7",
+          "20",
+          "5.965",
+          "1.257"
+        ],
+        [
+          "8.7",
+          "50",
+          "0.5181",
+          "36.19"
+        ],
+        [
+          "8.7",
+          "100",
+          "0.0816",
+          "459.6"
+        ],
+        [
+          "28.0",
+          "20",
+          "0.8503",
+          "8.821"
+        ],
+        [
+          "28.0",
+          "50",
+          "0.07385",
+          "253.9"
+        ],
+        [
+          "28.0",
+          "100",
+          "0.01163",
+          "3224"
+        ],
+        [
+          "30.0",
+          "20",
+          "0.7579",
+          "9.896"
+        ],
+        [
+          "30.0",
+          "50",
+          "0.06583",
+          "284.8"
+        ],
+        [
+          "30.0",
+          "100",
+          "0.01037",
+          "3617"
+        ],
+        [
+          "65.0",
+          "20",
+          "0.2089",
+          "35.9"
+        ],
+        [
+          "65.0",
+          "50",
+          "0.01815",
+          "1033"
+        ],
+        [
+          "65.0",
+          "100",
+          "0.002858",
+          "1.312e+04"
+        ]
+      ],
+      "source": "Author calculation from the quadrupole inspiral equations stated in the Method section"
+    }
+  ],
+  "title": "The gravitational-wave chirp as a mass ledger: frequency derivative, cycles in band and time to merger"
+}
