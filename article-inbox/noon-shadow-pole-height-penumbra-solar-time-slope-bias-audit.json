@@ -1,0 +1,319 @@
+{
+  "title": "Noon Is Not a Measurement: Penumbra, Solar Time, and Slope Bias in Estimating a Pole Height from Its Midday Shadow",
+  "slug": "noon-shadow-pole-height-penumbra-solar-time-slope-bias-audit",
+  "discipline": "Physics",
+  "bncc": "EM13CNT301",
+  "journal": "Dragonfly Journal of Physics",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T13:16:04Z",
+  "article_type": "theoretical",
+  "abstract": "The objective of this article is to audit the school experiment that estimates the height of a pole from its shadow at noon. The method separates three quantities that the usual recipe merges: clock noon, solar noon, and the geometric shadow of an extended solar disc. A stated theoretical model uses a nine metre vertical pole at latitude 23.45 degrees south. It computes shadow length, penumbra width, timing offsets, ground slope, and pole tilt for solstice and equinox geometries. All numerical cases are illustrative model inputs, not field measurements, and every value is recomputed from the equations given. The results show that the December geometry near this latitude makes the noon shadow almost vanish. They also show that a fifteen minute timing offset changes the inferred height by about half a percent in June but more at an equinox. A two degree ground slope or pole tilt can bias the answer by several percent, far more than tape reading error. The article concludes that the experiment remains excellent physics when noon is replaced by a measured solar elevation, a reference stick, a level check, and an explicit uncertainty budget.",
+  "keywords": [
+    "midday shadow",
+    "pole height",
+    "solar noon",
+    "penumbra",
+    "solar elevation",
+    "measurement uncertainty"
+  ],
+  "classification": [
+    "Classical Mechanics and Measurement",
+    "Solar Geometry",
+    "Physics Education"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Measuring a tall pole with a tape and its shadow is a classic school investigation. The appeal is obvious because no climbing, ladder, or specialised instrument is required. A short reference stick, a sunny yard, and similar triangles seem to finish the job. The catalogue theme behind this article is the midday shadow experiment for estimating pole height. This article takes a narrower and more critical angle than the standard recipe. It asks what the word noon actually contributes to the measurement, and what it hides.\n\nThe first hidden quantity is time. Clock noon is a civil convention tied to a time zone meridian. Solar noon is the moment when the Sun crosses the local meridian. Those two moments can differ by many minutes at an ordinary longitude. Solar position algorithms exist precisely because apparent solar time is not read directly from a clock [1]. Public solar calculators likewise report solar noon as a computed local event, not as twelve o'clock by definition [2].\n\nThe second hidden quantity is the Sun itself. A diagram usually draws sunlight as a bundle of parallel rays from a point. The real Sun subtends about half a degree as seen from Earth. That angular size turns every shadow edge into a penumbra rather than a mathematical line. Optics texts treat extended sources and partial shadow as basic geometry, not as a refinement for specialists [3]. A tape measure therefore meets a gradient of darkness, not a single endpoint.\n\nThe third hidden quantity is the ground. Similar triangles assume a flat horizontal surface and a vertical pole. A schoolyard can slope by one or two degrees without looking dramatic. A pole can also lean by a degree while appearing upright to a casual observer. Measurement science treats such unmodelled effects as bias, not as random noise that repetition automatically removes [4]. Repeating a biased geometry many times mainly produces a precise wrong answer.\n\nLatitude adds a fourth complication that is easy to miss in imported textbook examples. Near the Tropic of Capricorn, the December Sun can pass almost overhead at solar noon. The shadow then shrinks toward the base of the pole and may nearly disappear. A recipe that works beautifully in June can therefore fail in December at the same school. Solar engineering references make solar elevation a function of latitude, declination, and hour angle for exactly this reason [5].\n\nThis article does not argue against the shadow experiment. It argues for teaching the experiment as a measurement audit rather than as a triangle trick. The objective is to quantify how penumbra, solar time, slope, and tilt each move the inferred height. A second objective is to give a protocol that keeps the activity simple while making its limits visible. The conclusion is stated early so that the calculations can be judged against it. Noon is a convenient appointment, but it is not itself a measurement.\n\nThe model used throughout is deliberately transparent. The pole is nine metres tall, the latitude is 23.45 degrees south, and the ground is flat unless slope is the variable being tested. These are stated illustrative inputs, not measurements from a real schoolyard. Every shadow length and percentage below follows from the equations in the Approach section. That declaration matters because invented or assumed data must never masquerade as observations. The same honesty is required when students report their own yard, date, and instrument readings.\n\nThree questions organise the audit. First, how long is the noon shadow across the year at a tropical latitude, and when is it too short to use? Second, how large is the penumbra compared with the shadow, and does a reference stick cancel it? Third, which error dominates once timing, slope, and tilt are placed in one budget? Answering those questions turns a familiar demonstration into genuine experimental physics. It also aligns the activity with scientific investigation rather than with answer production [6].\n\nA further reason to audit this experiment is that it sits at a boundary between mathematics and physics. Similar triangles belong to geometry, but deciding whether the triangles describe the yard belongs to physics. Students often experience that boundary as a disappointment when numbers disagree. Reframed well, disagreement becomes the most instructive part of the lesson. The class must decide whether the fault lies in arithmetic, instruments, timing, or assumptions. That decision process is scientific investigation in miniature, with stakes low enough for honest discussion.\n\nThe pole itself also deserves scrutiny before any shadow is measured. Many school poles carry lamps, antennas, wires, or crossarms near the top. The highest shadow-casting point may not sit above the base centre. Choosing a clean vertical edge and identifying its top point avoids a silent offset. If the top feature is ambiguous, a flagpole with a simple finial is a better subject. Object selection is part of measurement design, not a preliminary errand."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The geometry begins with solar elevation, the angle of the Sun above the horizon. At solar noon the hour angle is zero by definition. The noon elevation is then ninety degrees minus the absolute difference between latitude and solar declination. Declination varies through the year because Earth's axis is tilted relative to its orbit. Standard solar engineering treatments derive elevation from latitude, declination, and hour angle in a single spherical geometry [5]. Precise solar position algorithms refine that geometry with orbital and atmospheric corrections [1].\n\nDeclination reaches about minus 23.44 degrees at the December solstice. It reaches about plus 23.44 degrees at the June solstice. It crosses zero near the equinoxes. Those three values are enough to expose the seasonal behaviour of a noon shadow. A fuller ephemeris, such as the astronomical algorithms collected by Meeus, gives declination for any chosen date and time [7]. Fourier approximations for declination and the equation of time are also classical tools in solar calculations [8].\n\nFor a vertical pole of height H on flat ground, shadow length L obeys a simple relation. The tangent of solar elevation equals H divided by L. Equivalently, L equals H multiplied by the cotangent of elevation. High Sun therefore means a short shadow, and low Sun means a long shadow. The relation is exact only inside its assumptions of verticality, flatness, and a defined shadow endpoint. Each assumption is examined separately in this article because each fails in a different way.\n\nThe reference stick method replaces an elevation measurement with a ratio. If a stick of known height casts a shadow at the same moment, the ratio of shadows equals the ratio of heights. That cancellation is elegant and pedagogically powerful. It removes the need to know declination, latitude, or the exact solar elevation. It does not remove differences in endpoint definition between a short stick and a tall pole. Nor does it remove slope that affects the two shadows over different ground distances.\n\nPenumbra follows from the finite angular diameter of the Sun. The solar disc spans roughly 0.533 degrees, or about 0.0093 radians. Rays from opposite limbs of the disc strike the ground at slightly different places. The shadow of the pole top is therefore smeared along the shadow direction. Differentiating the shadow formula shows that the smear width grows with pole height. It also grows as elevation falls, through a cosecant squared factor.\n\nThat derivative result contains a useful surprise. A taller pole has a wider penumbra in absolute centimetres. A one metre stick at June noon elevation has a penumbra near two centimetres in the model below. The nine metre pole under the same Sun has a penumbra near eighteen centimetres. The relative width, however, is similar for both objects at the same elevation. Ratio methods therefore cancel penumbra only if the same edge convention is used for both shadows. Reading the dark edge for one and the faint edge for the other reintroduces bias.\n\nSolar time introduces a separate correction. Mean solar time depends on longitude relative to the time zone meridian. Each degree of longitude corresponds to four minutes of time. The equation of time adds a further seasonal offset between apparent and mean solar time. Solar radiation references treat these corrections as routine parts of predicting Sun position [9]. A class that measures at clock noon may therefore measure before or after the shortest shadow.\n\nTiming error near solar noon has a forgiving mathematical shape. Shadow length reaches a minimum at solar noon, so its first derivative with respect to time is zero there. Small timing offsets therefore change length only to second order. The shadow direction, by contrast, rotates steadily through noon. A tape laid along a painted line from an earlier hour can miss the true shadow axis. Length robustness and direction sensitivity must not be confused with each other.\n\nGround slope changes the intersection point between the light ray and the surface. If the ground rises toward the shadow tip, the ray meets it sooner and the shadow shortens. If the ground falls away, the shadow lengthens. The tape also follows the sloped surface rather than the horizontal projection. Both effects enter the inferred height when the flat-ground formula is applied uncritically. A two degree slope is small visually, yet the model below shows a bias of several percent.\n\nPole tilt produces a comparable bias through horizontal displacement of the top. A pole leaning away from the Sun throws its top farther along the shadow direction. A pole leaning toward the Sun pulls the shadow tip back. One degree of lean moves the top of a nine metre pole by about sixteen centimetres. That displacement is the same order as the penumbra width. Verticality is therefore not a cosmetic detail but a first-order measurement input.\n\nUncertainty language keeps these effects in their proper categories. The Guide to the Expression of Uncertainty in Measurement distinguishes evaluated uncertainty components from uncorrected systematic effects [4]. Introductory error analysis makes the same point for students through propagation of independent uncertainties [10]. A tape reading uncertainty of one centimetre is genuinely small on a ten metre shadow. An uncorrected slope bias of thirty centimetres is not made small by careful tape reading. The budget must rank effects by size, not by how easy they are to discuss.\n\nRefraction and atmospheric extinction are minor players in this particular experiment. Near noon at tropical latitudes the Sun is high and refraction is tiny. Thin cloud can soften the penumbra and change the apparent edge, however. That is an observational quality issue rather than a geometric correction. The protocol below therefore treats a sharp, stable shadow as a condition for measuring, not as a detail to average away. Good experimental judgement includes refusing a measurement whose endpoint cannot be defined.\n\nThe equation of time deserves one more paragraph because students often find it mysterious. Earth's elliptical orbit makes its angular speed vary through the year. Axial tilt also makes the apparent solar motion project unevenly onto the equatorial plane. Together those effects make apparent solar days vary slightly in length. Accumulated over weeks, the offset between sundial time and clock time reaches many minutes. Classical Fourier series capture that annual pattern with a few harmonic terms [8]. Modern algorithms compute the same quantity from precise orbital elements [1].\n\nLimb darkening slightly modifies the penumbra profile without changing its geometric width. The solar disc is brighter near its centre than near its edge. The mid penumbra brightness point therefore shifts a little from the geometric midpoint. For school measurement that shift is far below slope and tilt effects. It is mentioned here to show where the uniform disc model stops. Knowing which refinements to ignore, and why, is also theoretical competence."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a stated theoretical audit, not a field campaign. No pole was measured and no schoolyard data are claimed anywhere in this article. The model inputs are a nine metre pole, latitude 23.45 degrees south, and a solar angular diameter of 0.533 degrees. Those inputs are declared here so that every number can be checked or changed. Changing the pole height scales shadow lengths and penumbra widths in direct proportion. Changing latitude changes the seasonal elevations and is the first variation a teacher should test.\n\nFour geometries anchor the calculations. The December solstice uses declination minus 23.44 degrees. The equinox uses declination zero. The June solstice uses declination plus 23.44 degrees. A fourth case fixes elevation at eighty degrees to represent a high but not overhead Sun. Together these cases span the range from an almost absent shadow to a shadow longer than the pole. They also prevent a single favourable date from standing in for the whole year.\n\nShadow length is computed from L equals H times the cotangent of elevation. Penumbra width is computed from the derivative of that relation. The width equals H times cosecant squared of elevation times the solar angular diameter in radians. That linearised width is accurate because half a degree is a small angle. The relative penumbra is the width divided by the shadow length. Reporting both absolute and relative widths prevents two opposite misreadings of the same effect.\n\nTiming offsets are modelled through the hour angle. Earth rotates fifteen degrees per hour, or a quarter of a degree per minute. Elevation at a chosen offset follows the standard spherical relation with latitude, declination, and hour angle. The shadow length at that elevation is compared with the solar noon length. Offsets of six, fifteen, thirty, and sixty minutes are examined. Six minutes approximates the longitude correction for a site about one and a half degrees from its time zone meridian.\n\nSlope is modelled as a plane rising toward the shadow tip at angle beta. The light ray from the pole top meets that plane at a horizontal distance set by both elevation and slope. The tape length along the surface is that distance divided by the cosine of beta. The naive inferred height is then the tape length multiplied by the tangent of elevation. Comparing inferred with true height gives the slope bias directly. Slope angles of one, two, and five degrees show how quickly a gentle yard becomes a serious correction.\n\nTilt is modelled as a rotation of the pole toward or away from the Sun. The top moves horizontally by H times the sine of the tilt angle. Its vertical height becomes H times the cosine of that angle. Shadow length follows from the displaced top position and the solar elevation. Tilt angles of one and two degrees are examined in both directions. A sideways lean is not modelled in length, although it rotates the shadow and complicates tape placement.\n\nThe reference stick comparison uses a one metre stick at the same elevations. Its penumbra width is computed with the same derivative formula. The comparison asks whether ratio measurement cancels the penumbra automatically. Three edge conventions are distinguished: inner dark edge, mid penumbra, and outer faint edge. Consistent use of the mid penumbra is the only convention that targets the geometric shadow of the solar centre. Mixed conventions are treated as a bias scenario rather than as random scatter.\n\nAll percentages are reported relative to the true nine metre height or to the noon shadow, as labelled. Rounding is to three significant figures at most, because the inputs are illustrative. Extra decimal places would falsely suggest field precision that the model does not possess. The tables collect the geometry, timing, and bias results for direct classroom use. Equations are listed separately so that students can rebuild every table entry. Rebuilding one entry by hand is worth more than admiring the whole table.\n\nThe audit criteria are fixed before the results are discussed. A shadow shorter than about one metre is judged impractical for a nine metre pole. A relative penumbra above five percent is judged a warning condition. A bias above two percent is judged educationally material because it exceeds careful tape work by an order of magnitude. These thresholds are stated judgements for school measurement, not universal metrological standards. Declaring them openly lets another teacher choose stricter or looser criteria and rerun the same model.\n\nSafety and practicality constrain the recommended protocol. Students should never look directly at the Sun to judge its position. Shadow direction and length carry all the needed information from the ground. Measurements should avoid traffic areas, hot surfaces, and unstable poles. A plumb line or phone level can check verticality without climbing. Those constraints are part of experimental design, not administrative decoration.\n\nThe selection criteria for cases were coverage rather than convenience. Solstices bound the declination range, the equinox represents the middle condition, and the eighty degree case probes the high Sun warning zone. Exclusion criteria were equally explicit in this audit design. Cases with elevation below thirty degrees were excluded because long shadows usually leave the yard. Cases with cloud, obstacles, or ambiguous pole tops were excluded from the protocol rather than modelled. That exclusion step mirrors field practice, where refusing bad conditions protects the data source.\n\nThe analysis procedure compares each perturbed case against the same unperturbed reference. Only one variable changes at a time, so each bias has an identifiable cause. A combined worst case is deliberately not presented as a headline number. Real biases can cancel as easily as they can add, depending on signs and directions. The review of results therefore ranks individual terms instead of dramatising a stacked total. Students can later combine terms with signs for their own yard using the same protocol steps.\n\nData handling in a classroom version should preserve raw readings before any correction. Shadow lengths, times, slope readings, and edge conventions belong in the notebook as first recorded. Corrections are then applied in a separate column with the formula named beside each value. That separation lets another group audit the analysis without repeating the outdoor work. Energy handbooks likewise separate raw resource data from corrected values [11]. Source transparency of that kind is a core measurement habit [4]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The seasonal geometry delivers the first and most dramatic result. At the December solstice the noon elevation in the model is 89.99 degrees. The nine metre pole then casts a shadow of about two millimetres. That is not a short measurement but effectively no measurement at all. The penumbra width of about eight centimetres completely swallows the geometric shadow. Any December noon activity at this latitude must measure at another hour or use another object geometry.\n\nThe equinox case is far more cooperative. Noon elevation is 66.55 degrees and the shadow is 3.90 metres long. The penumbra is about ten centimetres, or 2.5 percent of the shadow length. A careful class can define the mid penumbra and measure this shadow well. The June solstice gives elevation 43.11 degrees and a shadow of 9.61 metres. Its penumbra is about eighteen centimetres, or 1.9 percent of the length. Longer shadows dilute the penumbra relatively, even though the absolute blur grows.\n\nThe eighty degree case exposes the danger zone between usable and vanishing shadows. Elevation of eighty degrees gives a shadow of only 1.59 metres for the nine metre pole. The penumbra remains about nine centimetres, now 5.4 percent of the length. Small endpoint choices then move the inferred height by several percent. The same effect explains why late morning in December can be worse than mid morning. Higher Sun is not automatically better Sun for this experiment.\n\nA practical rule follows from those four cases. Choose a time when the shadow is at least roughly half the pole height. Prefer a shadow comparable to the height itself when the yard allows it. That preference balances penumbra dilution against tape length and obstacle risk. It also keeps the shadow inside a typical schoolyard without crossing walls or gardens. The rule is geometric, so it transfers to other latitudes after recomputing elevation. Teachers should compute the expected shadow before promising the class a result.\n\nTiming results are reassuring within limits. A six minute offset from solar noon changes June shadow length by only 0.08 percent. Fifteen minutes changes it by 0.50 percent, and thirty minutes by about 2.0 percent. At the equinox the same offsets give 0.22, 1.35, and 5.33 percent. Higher noon elevation makes length more sensitive to timing because the cotangent curve steepens. Clock noon is therefore acceptable in June but already questionable at an equinox if the offset is large.\n\nThe longitude example makes that warning concrete. A site 1.53 degrees west of its time zone meridian has mean solar noon about six minutes after clock noon. The equation of time can add or subtract up to roughly sixteen minutes seasonally. Combined offsets near twenty minutes are therefore ordinary, not pathological. At an equinox that offset can bias height by more than two percent. Recording the actual measurement time and computing solar position removes the guesswork [2]. Alternatively, tracking the shortest shadow directly finds solar noon from the ground.\n\nFinding solar noon by shadow tracking is itself a fine investigation. Students mark the shadow tip every few minutes around midday. The marks trace a curve whose closest approach to the base marks solar noon. That procedure teaches apparent solar motion more honestly than a clock reading does. It also reveals the shadow direction rotating through the meridian crossing. The cost is patience and a clear sky for perhaps one hour.\n\nPenumbra handling decides whether the reference stick method keeps its elegance. At June elevation the one metre stick has a penumbra near two centimetres. The pole penumbra is near eighteen centimetres, nine times wider. Relative widths match because both scale with object height. If both shadows are read at mid penumbra, the ratio is unbiased in the model. If the stick is read at its dark edge and the pole at its faint edge, the ratio is biased by several percent. Consistency of convention matters more than the particular convention chosen, within reason.\n\nPhotographing the shadow tip can improve endpoint judgement. A ruler placed beside the tip gives scale inside the image. Students can then debate the mid penumbra position from evidence rather than from memory. The photograph also preserves the measurement for later uncertainty discussion. Exposure and contrast still influence the apparent edge, so the photo is evidence, not magic. Declaring the edge convention in the report remains essential either way.\n\nSlope produces the largest quiet bias in the audit. A one degree rise toward the shadow tip makes the inferred June height 8.84 metres. That is a bias of minus 1.8 percent from slope alone. A two degree rise gives 8.68 metres, a bias of minus 3.5 percent. A five degree rise gives 8.26 metres, a bias beyond eight percent. At the equinox the same slopes bias the result by roughly minus 0.7, 1.4, and 3.3 percent. Lower Sun amplifies slope bias because the ray meets rising ground much sooner.\n\nThe sign of slope bias reverses when the ground falls toward the tip. A falling yard lengthens the shadow and inflates the inferred height. Students who compare two poles on opposite sides of a yard may therefore disagree systematically. That disagreement is data about the yard, not evidence that one group measured carelessly. A simple level check along the shadow direction should precede the main measurement. Correcting slope with the plane intersection formula is well within secondary school algebra.\n\nTilt bias rivals slope bias at surprisingly small angles. A one degree lean away from the Sun gives an inferred June height of 9.15 metres. A one degree lean toward the Sun gives 8.85 metres. Two degrees of lean move the answer to 9.29 or 8.70 metres respectively. At the equinox, one degree of lean already biases the result by about four percent. The shorter shadow converts the same top displacement into a larger relative error. Checking verticality with a plumb line is therefore mandatory for a credible result.\n\nCombining the budget changes the usual classroom conversation. Tape reading error might contribute a few tenths of one percent. Penumbra convention might contribute one or two percent if handled inconsistently. Timing might contribute half a percent in June or several percent at an equinox. Slope and tilt can each contribute several percent when ignored. The dominant terms are geometric conditions of the site, not dexterity with the tape. That ranking is the central experimental lesson of this article.\n\nThe ranking also suggests where effort should be spent. Five minutes with a level and a plumb line beat five repeated tape readings. One photograph of each shadow tip beats arguing about where darkness ended. One solar position calculation beats assuming that twelve o'clock is special. Repetition still matters, but it should repeat the whole setup, including re-levelling checks. Error analysis texts emphasise that repeated readings only reduce the random part of uncertainty [10].\n\nA revised protocol follows naturally from the audit. First, compute expected elevation and shadow length for the chosen date and hour. Second, reject times when the shadow is shorter than about half the pole height. Third, check ground slope along the shadow direction and pole verticality. Fourth, measure stick and pole shadows within the same few minutes. Fifth, read both tips at mid penumbra and photograph them with a scale. Sixth, report height with an uncertainty budget that names slope, tilt, timing, and endpoint terms.\n\nThat protocol keeps the original charm of the activity. Students still use similar triangles and still measure a real object outdoors. The added steps are short, physical, and conceptually rich rather than bureaucratic. Each step corresponds to a named physical effect that students can explain. The activity then assesses investigation skills instead of rewarding lucky geometry. This matches the curricular emphasis on planning, measuring, and evaluating evidence [6].\n\nLimitations of the model should be stated plainly. The pole is treated as a line segment with a point top. Real poles have diameter, crossarms, wires, and attachments that cast their own shadows. The ground is treated as a single plane, while real yards have bumps and edges. The Sun is treated as a uniform disc, ignoring limb darkening. None of those simplifications overturns the ranking of effects found here. Each one, however, belongs in a student discussion of model limits.\n\nThe December near-overhead case deserves a final comment. A vanishing noon shadow is not a failed experiment but a striking observation. It demonstrates that the Sun can pass almost through the zenith at tropical latitudes. Measuring shadow length through the day then reveals a minimum near zero. That curve teaches latitude and declination more vividly than a single height estimate. Choosing the right question for the season is part of experimental design. The audit therefore converts an apparent failure mode into an alternative investigation.\n\nComparing the stick and pole shadows also reveals a subtle timing requirement. The two shadows must be measured within the same few minutes, not merely on the same afternoon. Solar elevation changes continuously, so a delayed stick reading breaks the ratio cancellation. Two teams measuring simultaneously, or one team alternating quickly, solves the problem. Recording the time of each reading lets students test whether drift could explain a discrepancy. Simultaneity is an assumption of the ratio method and should be defended like any other.\n\nThe audit also clarifies what a good student report should contain. A single height value with many decimal places is the weakest possible product. A height with a ranked uncertainty budget is far stronger evidence of understanding. The budget shows which checks were performed and which effects remain uncorrected. It also tells the next class exactly where to improve the measurement. Assessment can then reward reasoning about evidence, not proximity to a hidden answer."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The midday shadow experiment survives this audit, but its usual recipe does not survive unchanged. Clock noon is not solar noon, and the difference can matter at an equinox. The Sun is not a point, and its penumbra must be read by a consistent convention. The ground is not automatically flat, and the pole is not automatically vertical. Each of those facts can move the inferred height by more than careful tape reading ever will. Naming them transforms the activity from a triangle exercise into measurement physics.\n\nThe seasonal result is the most memorable for tropical classrooms. Near latitude 23.45 degrees south, the December noon shadow of a nine metre pole essentially vanishes. June gives a long, cooperative shadow of about 9.61 metres in the model. Equinox geometry is usable but more sensitive to timing and tilt. Choosing date and hour from computed elevation should therefore be the first design step. A shadow comparable to the pole height is a sound practical target.\n\nThe quantitative ranking gives teachers a clear allocation of effort. Check slope and verticality before repeating tape readings. Photograph shadow tips and read both objects at mid penumbra. Record actual time and, when needed, compute solar position rather than trusting the clock. Report an uncertainty budget with named geometric terms. Those habits generalise far beyond poles and shadows.\n\nAll numerical values here come from a declared theoretical model, not from field observation. That limitation is also the article's invitation. A class can replace the model inputs with its own latitude, date, pole, slope, and tilt checks. Recomputing the tables for a real yard is the natural next investigation. The conclusion would then rest on local evidence rather than on illustrative numbers. Noon remains a fine time to meet the Sun, provided the measurement does not mistake the appointment for the physics.\n\nFor the teacher, the practical message can be compressed into one preparation checklist. Compute the expected shadow for the date and hour before going outside. Bring a level, a plumb line, a reference stick, and a camera or phone for shadow tips. Measure both shadows nearly simultaneously and read them at mid penumbra. Record times, slope, and verticality checks beside the raw lengths. Require an uncertainty budget in every report, ranked by size.\n\nFor students, the deeper message is that simple apparatus does not mean simple measurement. A tape, a stick, and sunlight already contain orbital mechanics, optics, and metrology. The noon shadow connects those domains in a single observable line on the ground. Learning to interrogate that line is learning how physics earns its numbers. The pole height is almost incidental beside that larger competence. Almost, but not quite, because a defensible number remains the proof that the interrogation worked.\n\nFuture classroom work could extend the audit in several directions. Shadow length through a full day can be fitted to the elevation model. Different latitudes can be compared through exchanged class data. Penumbra profiles can be photographed and analysed as intensity gradients. Each extension reuses the same equations while asking a sharper question. That reusability is the mark of a good school investigation. It also shows why the audit format travels well between topics. Any familiar recipe can be reopened by naming its hidden quantities. Students then learn to ask what a method assumes before trusting what it outputs. Few habits serve a future scientist, engineer, or citizen more reliably."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Noon shadow geometry for a nine metre pole at latitude 23.45 degrees south.",
+      "source": "Computed in this article from the stated model inputs and equations; illustrative values, not field measurements.",
+      "rows": [
+        [
+          "Case",
+          "Noon elevation",
+          "Shadow length",
+          "Penumbra width",
+          "Relative penumbra"
+        ],
+        [
+          "December solstice",
+          "89.99 degrees",
+          "0.002 m",
+          "0.084 m",
+          "shadow swallowed"
+        ],
+        [
+          "Equinox",
+          "66.55 degrees",
+          "3.90 m",
+          "0.099 m",
+          "2.5 percent"
+        ],
+        [
+          "June solstice",
+          "43.11 degrees",
+          "9.61 m",
+          "0.179 m",
+          "1.9 percent"
+        ],
+        [
+          "High Sun case",
+          "80.00 degrees",
+          "1.59 m",
+          "0.086 m",
+          "5.4 percent"
+        ]
+      ]
+    },
+    {
+      "caption": "Shadow length change for offsets from solar noon.",
+      "source": "Computed in this article from the hour angle relation with the stated latitude and declinations.",
+      "rows": [
+        [
+          "Offset",
+          "June shadow",
+          "June change",
+          "Equinox shadow",
+          "Equinox change"
+        ],
+        [
+          "0 minutes",
+          "9.61 m",
+          "0 percent",
+          "3.90 m",
+          "0 percent"
+        ],
+        [
+          "6 minutes",
+          "9.62 m",
+          "0.08 percent",
+          "3.91 m",
+          "0.22 percent"
+        ],
+        [
+          "15 minutes",
+          "9.66 m",
+          "0.50 percent",
+          "3.96 m",
+          "1.35 percent"
+        ],
+        [
+          "30 minutes",
+          "9.81 m",
+          "1.99 percent",
+          "4.11 m",
+          "5.33 percent"
+        ],
+        [
+          "60 minutes",
+          "10.39 m",
+          "8.07 percent",
+          "4.71 m",
+          "20.56 percent"
+        ]
+      ]
+    },
+    {
+      "caption": "Inferred height bias from ground slope rising toward the shadow tip and from pole tilt.",
+      "source": "Computed in this article from the slope plane and displaced top models; true height is 9.00 m.",
+      "rows": [
+        [
+          "Effect",
+          "June inferred height",
+          "June bias",
+          "Equinox inferred height",
+          "Equinox bias"
+        ],
+        [
+          "Slope 1 degree",
+          "8.84 m",
+          "-1.8 percent",
+          "8.93 m",
+          "-0.7 percent"
+        ],
+        [
+          "Slope 2 degrees",
+          "8.68 m",
+          "-3.5 percent",
+          "8.87 m",
+          "-1.4 percent"
+        ],
+        [
+          "Slope 5 degrees",
+          "8.26 m",
+          "-8.2 percent",
+          "8.70 m",
+          "-3.3 percent"
+        ],
+        [
+          "Tilt 1 degree away",
+          "9.15 m",
+          "+1.6 percent",
+          "9.36 m",
+          "+4.0 percent"
+        ],
+        [
+          "Tilt 1 degree toward",
+          "8.85 m",
+          "-1.6 percent",
+          "8.64 m",
+          "-4.0 percent"
+        ],
+        [
+          "Tilt 2 degrees away",
+          "9.29 m",
+          "+3.2 percent",
+          "9.72 m",
+          "+8.0 percent"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Noon elevation: e = 90 degrees - |latitude - declination|",
+    "Shadow length: L = H cot(e) for pole height H and solar elevation e",
+    "Height estimate: H = L tan(e)",
+    "Reference stick ratio: H_pole = H_stick x L_pole / L_stick",
+    "Penumbra width: w = H csc^2(e) x theta_sun, with theta_sun = 0.0093 rad",
+    "Relative penumbra: w / L = theta_sun / (sin(e) cos(e))",
+    "Hour angle rate: 15 degrees per hour, or 0.25 degrees per minute",
+    "Solar elevation: sin(e) = sin(phi) sin(delta) + cos(phi) cos(delta) cos(hour angle)",
+    "Longitude time correction: 4 minutes per degree from the time zone meridian",
+    "Slope intersection: x = H / (tan(e) + tan(beta)) for ground rising at angle beta",
+    "Tape length on slope: L_tape = x / cos(beta)",
+    "Tilted top displacement: horizontal shift = H sin(gamma), vertical height = H cos(gamma)"
+  ],
+  "references": [
+    {
+      "authors": "Reda, I.; Andreas, A.",
+      "year": 2004,
+      "title": "Solar position algorithm for solar radiation applications",
+      "source": "Solar Energy",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "doi": "10.1016/j.solener.2003.12.003"
+    },
+    {
+      "authors": "NOAA Global Monitoring Laboratory",
+      "year": 2024,
+      "title": "Solar Calculator",
+      "source": "National Oceanic and Atmospheric Administration",
+      "url": "https://gml.noaa.gov/grad/solcalc/",
+      "database": "noaa",
+      "source_site": "https://gml.noaa.gov/"
+    },
+    {
+      "authors": "Hecht, E.",
+      "year": 2017,
+      "title": "Optics",
+      "source": "Pearson",
+      "url": "https://www.pearson.com/",
+      "database": "pearson",
+      "source_site": "https://www.pearson.com/"
+    },
+    {
+      "authors": "Joint Committee for Guides in Metrology",
+      "year": 2008,
+      "title": "Evaluation of measurement data - Guide to the expression of uncertainty in measurement",
+      "source": "Bureau International des Poids et Mesures",
+      "url": "https://www.bipm.org/",
+      "database": "bipm",
+      "source_site": "https://www.bipm.org/"
+    },
+    {
+      "authors": "Duffie, J. A.; Beckman, W. A.",
+      "year": 2013,
+      "title": "Solar Engineering of Thermal Processes",
+      "source": "Wiley",
+      "url": "https://onlinelibrary.wiley.com/",
+      "database": "wiley",
+      "source_site": "https://onlinelibrary.wiley.com/"
+    },
+    {
+      "authors": "Ministério da Educação",
+      "year": 2018,
+      "title": "Base Nacional Comum Curricular",
+      "source": "Ministério da Educação",
+      "url": "https://basenacionalcomum.mec.gov.br/",
+      "database": "mec",
+      "source_site": "https://basenacionalcomum.mec.gov.br/"
+    },
+    {
+      "authors": "Meeus, J.",
+      "year": 1998,
+      "title": "Astronomical Algorithms",
+      "source": "Willmann-Bell",
+      "url": "https://www.willbell.com/",
+      "database": "willmann-bell",
+      "source_site": "https://www.willbell.com/"
+    },
+    {
+      "authors": "Spencer, J. W.",
+      "year": 1971,
+      "title": "Fourier series representation of the position of the sun",
+      "source": "Search",
+      "url": "https://www.publish.csiro.au/",
+      "database": "csiro publishing",
+      "source_site": "https://www.publish.csiro.au/"
+    },
+    {
+      "authors": "Iqbal, M.",
+      "year": 1983,
+      "title": "An Introduction to Solar Radiation",
+      "source": "Academic Press",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Taylor, J. R.",
+      "year": 1997,
+      "title": "An Introduction to Error Analysis",
+      "source": "University Science Books",
+      "url": "https://www.uscibooks.com/",
+      "database": "university science books",
+      "source_site": "https://www.uscibooks.com/"
+    },
+    {
+      "authors": "Kreith, F.; Goswami, D. Y.",
+      "year": 2007,
+      "title": "Handbook of Energy Efficiency and Renewable Energy",
+      "source": "CRC Press",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the pole and yard are a stated theoretical model and no field measurements are claimed.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; all numerical values are computed from the stated illustrative model inputs and equations in the text and tables, and no field data were collected.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting and checking this article; the author reviewed and approved the final text.",
+    "license": "This article is published under the CC BY 4.0 license."
+  }
+}
