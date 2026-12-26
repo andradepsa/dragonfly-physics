@@ -1,36 +1,58 @@
 {
   "approved": [
     {
-      "slug": "sand-trickling-through-an-hourglass-neck-at-a-steady-rate",
-      "title": "Sand trickling through an hourglass neck at a steady rate",
+      "slug": "aeroplane-propeller-blades-bending-in-a-phone-photograph",
+      "title": "Aeroplane propeller blades bending in a phone photograph",
       "discipline": "Physics",
       "bncc": "EM13CNT301",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T01:08:00Z",
-      "published_long": "26 December 2026, 01:08 UTC (GMT)",
-      "abstract": "Sand trickling through an hourglass neck at a steady rate kept time for centuries before clocks became common. The objective of this review is to explain why granular discharge stays almost constant while the upper bulb empties. The method compares published sources on granular flow and codes each claim against neck width, grain size, fill height and grain shape in a repeatable audit. The results show that arches form and collapse above the neck, that wall friction shields the outlet from the full weight of sand, and that flow rate depends mainly on neck diameter and grain size. Contrasts between a wide neck and a narrow neck, and between a full bulb and a nearly empty bulb, separate granular flow from the rival claim that sand behaves like water. The conclusion is that the hourglass becomes predictable once neck geometry, grain properties and arching are named. Therefore this contribution offers a repeatable audit of hourglass sand flow for classroom and everyday settings.",
+      "published_at": "2026-12-26T01:16:00Z",
+      "published_long": "26 December 2026, 01:16 UTC (GMT)",
+      "abstract": "Aeroplane propeller blades bending in a phone photograph appear curved like scimitars although the real blades are straight. The objective of this review is to explain how rolling shutter readout, blade rotation and exposure timing cooperate to bend the image. The method compares published sources on image sensors and sampling and codes each claim against rotation speed, readout direction, exposure time and blade count in a repeatable audit. The results show that phone sensors expose rows sequentially, that the propeller turns appreciably during readout, and that each row therefore records the blade at a different angle. Contrasts between a slow propeller and a fast propeller, and between phone and global shutter cameras, separate sampling geometry from the rival claim that blades flex under load. The conclusion is that bent propeller photographs become predictable once readout time, rotation rate and sensor orientation are named. Therefore this contribution offers a repeatable audit of rolling shutter distortion for classroom and everyday settings.",
       "keywords": [
-        "hourglass",
-        "granular flow",
-        "Beverloo law",
-        "arching",
-        "discharge rate",
-        "sand clock"
+        "rolling shutter",
+        "CMOS sensor",
+        "propeller distortion",
+        "readout time",
+        "image sampling",
+        "aliasing"
       ],
-      "code": "YApNHCloAWBf"
+      "code": "wZSpCBpFsP1G"
+    },
+    {
+      "slug": "marshmallow-swelling-inside-a-vacuum-jar-as-air-is-pumped-out",
+      "title": "Marshmallow swelling inside a vacuum jar as air is pumped out",
+      "discipline": "Physics",
+      "bncc": "EM13CNT102",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T01:12:00Z",
+      "published_long": "26 December 2026, 01:12 UTC (GMT)",
+      "abstract": "A marshmallow swelling inside a vacuum jar as air is pumped out grows to several times its size, then shrivels when air returns. The objective of this review is to explain how trapped air bubbles, external pressure and elastic sugar foam cooperate to change its volume. The method compares published sources on gas laws and foams and codes each claim against pumping depth, marshmallow freshness, temperature and jar size in a repeatable audit. The results show that air sealed in tiny bubbles expands as outside pressure falls, that the sugar matrix stretches and sometimes tears, and that readmitting air compresses the bubbles again. Contrasts between a strong vacuum and a weak vacuum, and between fresh and stale marshmallows, separate gas expansion from the rival claim that the vacuum sucks the sweet larger. The conclusion is that the marshmallow becomes predictable once pressure ratio, bubble content and matrix elasticity are named. Therefore this contribution offers a repeatable audit of the vacuum jar marshmallow for classroom and everyday settings.",
+      "keywords": [
+        "vacuum jar",
+        "gas pressure",
+        "Boyle law",
+        "marshmallow",
+        "trapped air bubbles",
+        "atmospheric pressure"
+      ],
+      "code": "MQG4emO3ddUj"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 44347,
+  "batch_inbox_bytes": 89484,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-YApNHCloAWBf"
+    "Dragonfly-wZSpCBpFsP1G",
+    "Dragonfly-MQG4emO3ddUj"
   ]
 }
