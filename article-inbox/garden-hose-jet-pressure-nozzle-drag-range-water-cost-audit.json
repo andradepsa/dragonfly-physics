@@ -1,0 +1,300 @@
+{
+  "title": "Farther Is Not Thirstier: Nozzle Diameter, Droplet Drag, and the Water Cost of a Garden Hose Jet",
+  "slug": "garden-hose-jet-pressure-nozzle-drag-range-water-cost-audit",
+  "discipline": "Physics",
+  "bncc": "EM13CNT301",
+  "journal": "Dragonfly Journal of Physics",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T15:25:04Z",
+  "article_type": "theoretical",
+  "abstract": "The objective of this article is to audit how far a garden hose jet really travels, and what that distance costs in water. The method is a stated theoretical model, not a field campaign. It couples a supply-limited nozzle operating point to droplet trajectories with quadratic air drag. Nozzle diameter, exit speed, launch angle, droplet diameter, and wind are varied one at a time. Every number follows from declared inputs and can be recomputed from the equations given. The results show that droplet size matters as much as pressure. At 15 metres per second and 35 degrees, the vacuum range is about 22.9 metres. The same launch gives only 4.3, 6.7, and 8.4 metres for droplets of 1, 2, and 3 millimetres. The best angle also falls below 45 degrees, near 31 degrees for 2 millimetre droplets. Under a fixed supply, a 4 millimetre nozzle reaches about 7.6 metres using 13.7 litres per minute. An 8 millimetre nozzle reaches only 4.3 metres while using 25.9 litres per minute. The article concludes that farther is not necessarily thirstier. A smaller nozzle, a lower angle, and coarse droplets buy distance more cheaply than raw flow.",
+  "keywords": [
+    "garden hose jet",
+    "nozzle diameter",
+    "droplet drag",
+    "launch angle",
+    "water cost",
+    "jet breakup"
+  ],
+  "classification": [
+    "Fluid Mechanics",
+    "Physics Education",
+    "Water Use"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A garden hose invites a simple experiment. Point the nozzle upward, open the tap, and watch the arc land. School physics predicts that arc with one clean parabola. The parabola depends only on exit speed, launch angle, and gravity. It promises the longest throw near 45 degrees. Anyone who has watered a dry bed knows the promise is incomplete. The stream breaks into threads, beads, and drifting mist. The far edge of the wet patch is ragged, not a point. Wind bends the light fraction back toward the gardener. The heavy fraction lands sooner than the textbook arc suggests.\n\nLiquid jets are not solid projectiles, and the literature says so plainly [1]. A jet leaving a nozzle is a collimated stream with a free surface. That surface is unstable, so the stream necks, ligaments form, and droplets detach [1][2]. Drop size in sprays is set by a competition between inertia and surface tension [2]. Nozzle geometry and the Weber number therefore enter before gravity finishes the flight [2]. A hose jet is thus two problems joined at the breakup point. First, pressure and diameter set the exit speed and the flow rate. Second, droplet size and drag decide how much of that speed survives.\n\nThe practical question is usually asked in the wrong units. Gardeners ask how to make the jet go farther. They rarely ask how many litres each extra metre costs. A wider nozzle opening feels stronger because more water passes. More water, however, is not the same as more speed. Under a limited supply, extra flow can steal pressure from the nozzle. The jet then becomes a heavy, slow rope that falls nearby. Irrigation research makes the same distinction at field scale. Operating pressure, wind, and droplet size jointly control spray losses [3]. Application efficiency can fall even while the pump works harder [3][4].\n\nThis article states the problem as an audit with three questions. How much range does air drag remove from the vacuum parabola? Which launch angle is best once droplets, not a solid mass, are flying? When does a smaller nozzle beat a larger one on both range and water cost? The gap addressed here is the missing price tag on distance. Textbook treatments price the arc in metres only. Sprinkler studies price losses in percentages of applied water [3][4]. A household hose sits between those two literatures. Its user needs metres, litres per minute, and a rule for choosing a nozzle.\n\nThe contribution of this article is a new model audit for that middle ground. It is original in joining three ledgers that are usually kept apart. The first ledger is hydraulic, linking supply pressure, hose loss, and nozzle diameter. The second ledger is ballistic, following droplets of stated size under quadratic drag. The third ledger is economic in the plain sense, counting litres per metre reached. A novel element is the operating-point comparison at fixed supply. Nozzle diameter is not varied at fixed exit speed, which would hide the trade-off. It is varied against the same tap, the same hose, and the same total pressure.\n\nThree warnings belong at the start, because they shape every result. First, this is a theoretical audit, not a measurement campaign. No garden, tap, or commercial nozzle was tested for this article. Second, a real jet stays coherent for some distance before breakup. Treating the whole flight as separate droplets therefore understates range somewhat. Third, real sprays contain a spectrum of droplet sizes, not one diameter. The single-diameter runs below are sensitivity probes, not portraits of a spray. Those limits are declared here and revisited in the discussion. They do not erase the ordering of the choices, which is the audit target.\n\nThe headline finding can be stated before the machinery. Drag is not a small correction to the hose parabola. It removes most of the vacuum range for millimetre droplets. Angle advice changes with it, moving the optimum well below 45 degrees. Nozzle advice changes too, because flow and speed compete for one supply. The cheapest metre is bought with speed and coarse droplets. The dearest metre is bought with volume that never gains speed. The sections that follow show the arithmetic behind those claims. They also show where the arithmetic stops being trustworthy.\n\nA household example makes the stakes concrete without inventing data. Consider a bed whose far edge sits seven metres away. One nozzle setting reaches it with a modest, steady stream. Another setting soaks the near edge and falls short. Both settings draw from the same tap and hose. The difference lies in diameter, angle, and droplet survival. Guessing from the feel of the handle misleads here. A heavy stream feels powerful in the hand. Reach, however, is decided after the water leaves. The hand senses momentum flux, not ballistic survival. That sensory mismatch explains many thirsty gardens. It also explains why measurement must replace impression.\n\nThe audit also speaks to water stewardship in dry seasons. Restrictions often limit watering time, not nozzle choice. A thirsty setting then wastes its allowed minutes. A frugal setting covers more ground in the same window. Efficiency here is not an abstract virtue. It is square metres wetted per permitted minute. Physics, not exhortation, delivers that improvement. The same reasoning serves school grounds and community plots. Anywhere a hose substitutes for fixed irrigation, the trade-off applies [3][4]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Projectile motion in vacuum is the necessary starting point. A particle launched at speed v and angle theta follows a parabola. Its range grows with the square of the speed. It also depends on the sine of twice the launch angle. With a raised nozzle, the flight lasts a little longer. The best vacuum angle then sits slightly below 45 degrees. For 15 metres per second from one metre high, the range is large. At 35 degrees the vacuum calculation gives about 22.9 metres. That number is the benchmark the rest of the article audits. It is exact for a particle and wrong for a spray.\n\nAir drag changes the problem from algebra to integration. A droplet moving through air feels a force opposing its relative motion. At hose speeds that force is quadratic in relative speed. The drag coefficient of a sphere is near 0.47 over a wide range. Standard treatments of drops and particles use exactly this regime [5]. The resulting deceleration scales inversely with droplet diameter. Halving the diameter doubles the drag deceleration at the same speed. Small droplets therefore surrender their launch speed quickly. They approach a terminal falling speed set by size alone. A 1 millimetre droplet falls near 4.8 metres per second. A 3 millimetre droplet falls near 8.3 metres per second [5].\n\nJet breakup decides which droplet sizes are available to fly. Reviews of liquid jets describe surface instability, ligament formation, and pinch-off [1]. Drop and spray formation from a liquid jet follows several breakup regimes [6]. At low speed, surface tension pinches the jet into large, regular drops [6]. At higher speed, air friction tears the surface into finer fragments [6][7]. Fragmentation theory links the resulting sizes to ligament dimensions [7]. Spray drop size also responds to pressure and nozzle geometry [2]. Higher pressure usually means finer droplets, not merely faster ones [2]. That coupling is the quiet saboteur of the simple audit. Raising pressure buys speed while shrinking the projectile.\n\nDimensionless numbers keep those competing effects honest. The Weber number compares inertia with surface tension. For a 6 millimetre jet at 15 metres per second, it is near 18,750. Surface tension alone cannot hold such a jet together for long. The Reynolds number compares inertia with viscosity. The same jet gives a Reynolds number near 90,000, so flow is turbulent. Atomization references organise breakup regimes with these groups [8]. They also warn that nozzle internals shape the emerging spectrum [8]. A smooth contraction and a sharp-edged hole are different devices. Both can share one diameter and still spray differently.\n\nThe hydraulic side obeys a humbler set of rules. Bernoulli reasoning links pressure difference to exit speed. Ideal speed grows with the square root of pressure difference. A discharge coefficient below one accounts for contraction and friction. Continuity then links speed, nozzle area, and volume flow rate. Flow grows with the square of nozzle diameter at fixed speed. Fluid mechanics texts present these relations as elementary bookkeeping [9]. The bookkeeping has a sharp consequence for a fixed tap. Doubling diameter quadruples area, so flow demand quadruples at equal speed. A real supply cannot meet that demand at equal pressure. Hose friction losses grow roughly with the square of flow rate [9]. The operating point is where supply, hose, and nozzle agree.\n\nIrrigation science adds wind and evaporation to the same physics. Sprinkler droplet trajectories are modelled ballistically with air resistance [10]. Nozzle size changes both droplet size and travel distance in those models [10]. Field studies find spray losses rising with wind and vapour deficit [3]. Losses also rise when operating pressure pushes droplets finer [3]. Predictive models of application efficiency use pressure and weather together [4]. Wind drift and evaporation are counted as water that never lands usefully [4]. Early simulation work already separated droplet size, height, and wind effects [11]. Small droplets drifted most, and evaporation punished the finest fraction [11]. A garden hose is a sprinkler with one nozzle and no rotation. The same loss mechanisms apply, scaled down to one wet patch.\n\nThree theoretical expectations follow, and the audit tests each one. First, drag should cut range far below the vacuum benchmark. The cut should deepen sharply as droplet diameter shrinks. Second, the best angle should fall below the vacuum optimum. A flatter launch spends less time aloft being slowed. Third, nozzle diameter should show an interior optimum at fixed supply. Too wide a nozzle wastes pressure on volume, not speed. Too narrow a nozzle risks finer droplets, clogging, and harsh impact. The optimum is therefore a compromise, not an extreme. Theory alone does not locate that compromise numerically. The stated model in the next section does, within declared limits.\n\nDroplet deformation adds one more refinement to drag theory. Fast droplets flatten against the airflow, widening their frontal area. Flattening raises drag above the rigid-sphere value. Surface tension resists that flattening, more strongly for small droplets. The Weber number for the droplet itself gauges the contest [5][8]. At launch speeds near 15 metres per second, deformation is plausible. The fixed drag coefficient therefore remains an approximation. It is a transparent approximation, stated in the inputs. A deformation-aware coefficient would shorten ranges further. The vacuum benchmark would look even more optimistic by comparison. Ordering across droplet sizes would survive that refinement.\n\nEntrainment complicates the early flight in the opposite direction. A fast jet drags surrounding air along with it. Droplets inside that moving air feel less relative wind. Their early deceleration is gentler than isolated flight predicts [1][6]. As the jet spreads, entrained air slows and mixes. Droplets then emerge into still air at reduced speed. The net effect is partial shielding, not full protection. Models of sprinkler jets sometimes include this induced airflow [10]. Omitting it here biases range downward, as declared. Including it would need a jet-spreading model and more inputs. The audit prefers a stated bias to a hidden one.\n\nEvaporation acts quietly on the finest fraction during flight. Flight lasts roughly one to one and a half seconds here. That is brief, yet mist droplets have huge surface per volume. Hot, dry, windy air strips them fastest [3][11]. Some mist may vanish before landing at all. Ballistic range for 0.5 millimetre droplets is thus an upper bound. Their exclusion from headline claims follows from this. Coarse droplets lose negligible mass in one second. The size hierarchy in the results is safe from evaporation. If anything, evaporation deepens the penalty on fineness."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a stated theoretical model with declared inputs. It is not a field campaign and claims no observations. The method has four steps, applied in a fixed order. First, the vacuum benchmark is computed for reference launches. Second, droplet trajectories are integrated under gravity and quadratic drag. Third, nozzle operating points are solved against a fixed supply. Fourth, range is divided into flow to price each metre. Each step uses only the equations listed with the article. A reader with a spreadsheet can repeat every number.\n\nThe ballistic step treats one spherical droplet at a time. Water density is 1,000 kilograms per cubic metre. Air density is 1.2 kilograms per cubic metre. The drag coefficient is fixed at 0.47 for all runs. Droplet diameters are 0.5, 1, 2, 3, and 5 millimetres. Launch height is one metre above flat ground. Launch speeds span 10 to 21 metres per second. Launch angles span 10 to 50 degrees in the angle scan. Integration uses small time steps until the droplet reaches ground. Wind runs add a steady horizontal air velocity. Headwind and tailwind cases use 3 metres per second.\n\nThe hydraulic step models one tap, one hose, and one nozzle. Total available pressure is fixed at 300 kilopascals. Hose and fitting loss grows with the square of flow rate. The loss coefficient is chosen transparently, not fitted to a product. At 0.30 litres per second, hose loss equals 120 kilopascals. Nozzle pressure then converts to exit speed through Bernoulli reasoning. A discharge coefficient of 0.85 is applied at the nozzle. Nozzle diameters are 4, 5, 6, and 8 millimetres. For each diameter, flow is solved so losses sum to supply. That solution is the operating point for the comparison.\n\nSelection criteria for scenarios follow the audit questions. Angle scans hold speed and droplet size fixed. Droplet scans hold speed and angle fixed. Pressure scans hold nozzle diameter fixed at 6 millimetres. Operating-point runs hold supply and hose fixed instead. Wind runs hold everything fixed except air velocity. This one-factor design keeps causes separable and readable. Its known weakness is that real variables move together. Pressure changes droplet size in reality, as theory warned [2][8]. The discussion therefore adds a coupled sensitivity check. There, finer droplets are imposed on the faster nozzle by hand.\n\nData sources for parameters are standard references, cited in place. Drag behaviour follows drop and particle mechanics [5]. Breakup regimes follow jet and spray reviews [1][6][7]. Hydraulic relations follow elementary fluid mechanics [9]. Sprinkler trajectory practice follows irrigation modelling [10]. Loss context follows field studies of spray application [3][4][11]. No parameter is tuned to make a preferred nozzle win. The hose loss coefficient is the only invented input. It is declared, round, and varied in a sensitivity note. Changing it moves numbers, but not the ordering found.\n\nAnalysis compares three quantities for every scenario. The first quantity is range, in metres from the nozzle. The second quantity is flow, in litres per minute. The third quantity is water cost, in litres per minute per metre. That cost is a rate, not a total volume. It answers how thirsty each metre of reach is. A gardener watering for one minute can read it directly. Ten minutes of watering multiplies every cost by ten. Rankings stay unchanged under that multiplication. Flight time and peak height are reported as supporting evidence. They explain why angle and wind effects arise.\n\nExclusion rules are stated before results, to avoid cherry-picking. Mist below 0.5 millimetres is excluded from headline claims. Such droplets evaporate and drift beyond this ballistic model [11]. Nozzle diameters below 4 millimetres are also excluded. Clogging, jet coherence, and impact damage would dominate there. Angles above 50 degrees are excluded as impractical for watering. Wind above 5 metres per second is excluded from headline claims. At that point, waiting is usually better than modelling. These exclusions bound the audit to ordinary garden decisions. Inside those bounds, every computed scenario is reported.\n\nNumerical checks guard the integration against step-size artefacts. Halving the time step changes ranges by less than a centimetre. Setting drag to zero recovers the vacuum parabola exactly. Setting wind to zero recovers the still-air runs. Terminal velocity checks match the analytic formula for each size. These verification steps are part of the protocol. They separate coding error from physical disagreement. A model can be wrong about gardens yet right in arithmetic. The audit claims arithmetic first and applicability second. Readers can therefore trust the comparisons as computed. Whether their garden matches the inputs is a separate question.\n\nSensitivity analysis follows a declared order as well. Droplet diameter is varied first, because theory flags it strongest. Angle is varied second, because it costs nothing to change. Pressure is varied third, because it couples to droplet size. Nozzle diameter is varied last, against the fixed supply. Wind is treated as an external disturbance throughout. This ordering mirrors the decisions a gardener actually faces. It also prevents the loudest variable from hiding quieter ones. Each scan reports the full set of computed points. No scan is trimmed to flatter a conclusion."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the size of the drag penalty. At 15 metres per second and 35 degrees, vacuum range is 22.9 metres. A 5 millimetre droplet reaches 10.9 metres in the drag model. A 3 millimetre droplet reaches 8.4 metres. A 2 millimetre droplet reaches 6.7 metres. A 1 millimetre droplet reaches only 4.3 metres. A 0.5 millimetre droplet reaches just 2.6 metres. The evidence shows a hierarchy, not a correction term. Droplet diameter is a first-order variable, equal to speed. This finding matches drop mechanics, where drag scales inversely with size [5]. It also matches sprinkler modelling, where size sets travel distance [10].\n\nSpeed still helps, but with diminishing returns. For 2 millimetre droplets at 35 degrees, range grows slowly. At 10 metres per second, range is 4.9 metres. At 12 metres per second, range is 5.7 metres. At 15 metres per second, range is 6.7 metres. At 18 metres per second, range is 7.5 metres. At 21 metres per second, range is 8.2 metres. Doubling speed from 10 to 21 does not double range. It multiplies range by about 1.7 instead. Vacuum physics would multiply range by more than four. Drag taxes every extra metre per second at a rising rate. The tax is heaviest exactly where pressure is dearest.\n\nPressure therefore buys less distance than intuition expects. Doubling nozzle pressure from 100 to 200 kilopascals is instructive. Exit speed rises from 12.0 to 17.0 metres per second. That is the familiar square-root gain of about 41 percent. Range for 2 millimetre droplets rises from 5.7 to 7.3 metres. The distance gain is only about 28 percent. Flow through a 6 millimetre nozzle rises from 20.4 to 28.8 litres per minute. Water spending rises 41 percent for 28 percent more reach. Worse, higher pressure tends to make droplets finer [2]. Finer droplets would surrender part of that 28 percent again. The model holds size fixed, so it flatters pressure.\n\nThe second result concerns launch angle. The best angle depends on droplet diameter, as theory predicted. For 0.5 millimetre droplets, the optimum sits near 20 degrees. For 1 millimetre droplets, it sits near 27 degrees. For 2 millimetre droplets, it sits near 31 degrees. For 3 millimetre droplets, it sits near 34 degrees. For 5 millimetre droplets, it sits near 36 degrees. None of these optima reaches the vacuum value near 45 degrees. A steep launch buys air time, and air time is where drag collects. Flattening the jet is free range, costing no water at all. The gain is modest near the optimum but real at extremes. At 45 degrees, 2 millimetre droplets lose about 0.4 metres.\n\nAngle advice must still respect what watering is for. A very flat jet strikes soil hard and can splash mulch away. It also wets a narrow band rather than a broad patch. Droplet impact energy matters for seedlings and bare soil. Sprinkler research counts kinetic energy alongside drift losses [11]. The audit optimum is a range optimum, not a kindness optimum. A gardener may rationally trade half a metre for gentler landing. The model prices that trade instead of forbidding it. Knowing the price is the contribution, not obeying the maximum.\n\nThe third result is the operating-point comparison, the heart of the audit. Supply pressure is fixed at 300 kilopascals for every nozzle. The 4 millimetre nozzle passes 13.7 litres per minute. Its exit speed is 18.2 metres per second. Its 2 millimetre droplet range at 32 degrees is 7.6 metres. Water cost is 1.8 litres per minute per metre. The 5 millimetre nozzle passes 18.6 litres per minute. Its exit speed is 15.8 metres per second, and range is 6.9 metres. Water cost rises to 2.7 litres per minute per metre.\n\nThe wider nozzles continue the same losing pattern. The 6 millimetre nozzle passes 22.2 litres per minute. Exit speed falls to 13.1 metres per second, and range to 6.1 metres. Water cost is 3.7 litres per minute per metre. The 8 millimetre nozzle passes 25.9 litres per minute. Exit speed falls to 8.6 metres per second, and range to 4.3 metres. Water cost reaches 6.1 litres per minute per metre. The widest nozzle uses nearly twice the water of the narrowest. It delivers little more than half the range in return. Volume without speed is an expensive way to fall short.\n\nThis ordering is not a trick of one hose coefficient. A weaker hose loss would raise all speeds together. A stronger hose loss would lower all speeds together. The competition between area and pressure remains either way. Continuity forces flow demand up with diameter squared [9]. A finite supply must answer that demand with falling pressure. Only an unlimited supply could hold speed fixed across diameters. Garden taps, long hoses, and shared mains are not unlimited. The audit therefore generalises beyond its round input numbers. Exact metres will move; the direction of the trade-off will not.\n\nA coupled sensitivity check now tests the obvious objection. Perhaps the narrow nozzle makes much finer droplets. Finer droplets could erase its range advantage entirely. Suppose the 4 millimetre nozzle produces 1 millimetre droplets. Its range then falls from 7.6 to about 4.7 metres. That still beats the 8 millimetre nozzle at 4.3 metres. It does so while using about half the water. Suppose instead it produces 1.5 millimetre droplets. Range is then about 6.3 metres, still ahead of wider nozzles. Only mist-like breakup would reverse the conclusion. Jet reviews suggest coarse ligaments persist at these scales [1][7]. The advantage is robust, though its size is uncertain.\n\nWind is the fourth result, and it is not gentle. A 3 metre per second headwind cuts 2 millimetre range sharply. Range falls from 6.7 metres to about 3.5 metres. A matching tailwind stretches range to about 9.9 metres. For 1 millimetre droplets, headwind range collapses near 1.2 metres. For 3 millimetre droplets, headwind range holds near 5.3 metres. Field studies likewise find losses climbing with wind speed [3][4]. The droplet model exaggerates wind somewhat, and that is declared. A coherent jet core shields droplets during early flight. Real headwind penalties should sit below these ballistic bounds. Even halved, they would dominate small nozzle adjustments.\n\nPractical rules follow from the four results together. Aim near 30 degrees, not toward the sky. Prefer the narrower nozzle that still passes needed flow. Keep droplets coarse by avoiding needless pressure. Water with the wind, or wait for calm air. Shorten the hose run where possible, cutting friction loss. Each rule buys metres without buying litres. Together they invert the usual shopping instinct. The impressive nozzle is the thirsty one, not the far one. A modest nozzle on a short hose is the athlete here.\n\nLimits of the audit deserve the same prominence as results. The coherent core of a real jet is not modelled. Breakup length, entrainment, and droplet collisions are absent [1][6]. Droplet size is imposed, not predicted from nozzle internals [8]. Evaporation is excluded, though fine droplets lose mass aloft [11]. Ground slope, target height, and splash are excluded too. The hose loss coefficient is illustrative, not measured. Supply pressure is fixed, though mains pressure wanders by hour. None of these limits is hidden in fine print. They mark where a field test should take over. A bucket, a tape measure, and a phone camera would suffice.\n\nThat field test is easy to specify from the model. Time the filling of a known bucket for flow rate. Photograph the arc against a marked fence for range. Repeat at three angles and two nozzle settings. Record wind with a simple ribbon or handheld meter. Compare metres per litre, not metres alone. The model predicts the narrow setting wins that ratio. It also predicts the flatter angle wins on range. Either prediction can fail in a particular garden. Failure would locate which assumption broke, which is useful. An audit that cannot be checked is only an opinion.\n\nComparison with sprinkler literature strengthens confidence in ordering. Ballistic droplet models are standard for sprinkler design [10]. Pressure, wind, and size effects point the same way there [3][4]. The garden hose differs mainly in scale and patience. Its user stands at the nozzle and sees the loss directly. That visibility makes the hose a good physics classroom. Students can vary angle, diameter, and pressure within minutes. They can also confront the vacuum parabola with wet evidence. The discrepancy is large enough to survive measurement error. Few school experiments offer so honest a disagreement.\n\nFlight time explains several patterns at once. Two millimetre droplets at 15 metres per second fly about 1.35 seconds. One millimetre droplets fly about 1.21 seconds, landing sooner. Three millimetre droplets fly about 1.44 seconds, landing later. Longer flight here signals retained speed, not merely height. Peak height tells a similar story of surrendered energy. The vacuum arc would crest far above the droplet arcs. Drag spends vertical speed on the way up. Gravity and drag then share the descent. The landing angle steepens as horizontal speed decays. Wet patches therefore end with a near-vertical drizzle. Gardeners recognise that soft, falling edge immediately.\n\nThe landing spread deserves attention beyond maximum range. A real spray contains many droplet sizes at once. Coarse droplets define the far edge of the wet patch. Fine droplets define a nearer, mistier inner band. The patch is thus sorted by droplet size along its length. Water depth is rarely uniform across that sorted patch. Sprinkler design pursues uniformity with overlapping patterns [3][10]. A single hose jet cannot overlap with itself. Moving the nozzle slowly is the manual substitute. Audit range marks the far edge, not uniform coverage. Effective watering reach is somewhat shorter than ballistic reach. Honest planning should discount the last metre accordingly.\n\nHose length enters through the same operating-point logic. A longer hose raises friction loss at any flow rate. The nozzle then receives less of the supply pressure. Exit speed falls, and range follows it down. A wider hose bore cuts friction sharply for the same flow. Bore upgrades can therefore outperform nozzle upgrades. Kinks and partly closed valves act as extra fittings. Each steals pressure before water reaches the nozzle. The audit coefficient bundles all such losses into one term. Unbundling them is a plumbing exercise, not new physics. The cheapest pressure is the pressure never lost [9].\n\nSeasonal and daily pressure variation adds practical noise. Mains pressure often sags during morning demand peaks. A jet that reached the bed yesterday may fall short today. The model treats supply as fixed, so it cannot predict that sag. It can, however, rank settings under any given supply. Rankings proved stable across the sensitivity checks. A gardener should therefore choose settings by ratio, not by memory. Metres per litre travels across days better than metres alone. Rechecking flow with a bucket takes one minute. That minute protects the whole watering session from guesswork.\n\nEnergy language gives a final cross-check on the story. Kinetic energy per litre grows with speed squared. The narrow nozzle delivers faster water, hence more energy per litre. Drag dissipates that energy into air motion and heat. Fine droplets dissipate their share fastest, per unit mass. Coarse droplets carry energy farther before surrendering it. Impact at landing returns part of the remainder to soil. Excess impact compacts beds and displaces mulch. The audit optimum balances reach against that landing violence. Energy bookkeeping thus agrees with the ballistic account [9][11]. Two ledgers, one conclusion: speed with coarse droplets wins."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to price the reach of a garden hose jet. The audit joined nozzle hydraulics, droplet drag, and water cost. Its central result is that droplet size rivals exit speed. Vacuum range near 22.9 metres collapses under quadratic drag. Millimetre droplets land between about 4 and 8 metres instead. Pressure buys speed at square-root rates and range at lower rates. Doubling pressure raised flow 41 percent for 28 percent more range. Finer droplets at higher pressure would tax that gain further. Distance is therefore dearer than the parabola advertises.\n\nLaunch angle is the cheapest adjustment the gardener owns. The best angle sits near 31 degrees for 2 millimetre droplets. Finer droplets prefer flatter launches near 20 to 27 degrees. Coarser droplets tolerate steeper launches near 34 to 36 degrees. None approaches the vacuum optimum near 45 degrees. Air time is where drag collects its toll. Flattening the jet costs no water and no equipment. Gentler landing may still justify a steeper, shorter arc. The model prices that kindness instead of forbidding it.\n\nNozzle diameter decides whether water becomes speed or merely volume. At fixed supply, the 4 millimetre nozzle reached 7.6 metres. It used 13.7 litres per minute, costing 1.8 per metre. The 8 millimetre nozzle reached only 4.3 metres. It used 25.9 litres per minute, costing 6.1 per metre. Wider was thirstier and shorter at the same time. Even with finer droplets imposed, the narrow nozzle stayed ahead. Wind remained the largest single disturbance in the audit. Headwind halved droplet range, while tailwind stretched it greatly.\n\nThe contribution is a transferable way to argue about such choices. State the supply, solve the operating point, then fly the droplets. Divide flow by range before praising any nozzle. That sequence turns shopping instinct into checkable physics. It also turns a hose into a classroom instrument. Students can test angle, diameter, pressure, and wind directly. A bucket and a tape measure supply the needed evidence. The vacuum parabola then meets wet ground, honestly. Few disagreements in school physics are so visible or cheap.\n\nLimits remain, and they point to the next investigation. Jet coherence, breakup length, and droplet spectra were imposed. Evaporation, slope, splash, and wandering mains pressure were excluded. A field test with two nozzles would check the ordering. Photographs of the arc would locate breakup and landing spread. Such a test could refine droplet size for real nozzles. Until then, the practical rule stands on stated arithmetic. Aim flatter, choose narrower, keep droplets coarse, respect wind. Farther is not thirstier when speed, not volume, does the travelling.\n\nFor teaching, the hose offers a rare complete investigation. Hypothesis, variables, measurement, and model comparison fit one lesson. Students predict with the parabola, then confront the wet patch. They vary angle before touching pressure or diameter. They discover drag as a measured shortfall, not a footnote. They price each setting in litres per metre. The investigation skill named in the curriculum is exercised fully. Few apparatus lists are shorter than hose, bucket, and tape. Few results are visible from across the schoolyard. That visibility is pedagogical gold, and it costs little water.\n\nThe final word belongs to the ratio, not the spectacle. A tall, glittering arc photographs beautifully and waters poorly. A flatter, coarser stream looks modest and travels farther. It also leaves more water in the tank or mains. Choosing it is not austerity but competence. Physics rewards the gardener who counts both metres and litres. That double counting is the habit this audit recommends. It applies to hoses, sprinklers, and any jet that breaks. Wherever droplets fly, drag sets the real price of distance. Paying that price knowingly, with angle, diameter, and timing chosen well, is the whole art of watering far without watering wastefully."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Stated model inputs for the hose jet audit.",
+      "source": "Declared illustrative inputs in this article; not observations from a named garden.",
+      "rows": [
+        [
+          "Quantity",
+          "Value",
+          "Role"
+        ],
+        [
+          "Launch height",
+          "1 metre",
+          "flight time"
+        ],
+        [
+          "Supply pressure",
+          "300 kilopascals",
+          "operating point"
+        ],
+        [
+          "Hose loss at 0.30 litres per second",
+          "120 kilopascals",
+          "friction model"
+        ],
+        [
+          "Discharge coefficient",
+          "0.85",
+          "nozzle contraction"
+        ],
+        [
+          "Drag coefficient",
+          "0.47",
+          "droplet flight"
+        ],
+        [
+          "Droplet diameters",
+          "0.5 to 5 millimetres",
+          "sensitivity scan"
+        ]
+      ]
+    },
+    {
+      "caption": "Droplet range at 15 metres per second and 35 degrees.",
+      "source": "Computed from the stated drag model in this article.",
+      "rows": [
+        [
+          "Droplet diameter",
+          "Range",
+          "Best angle"
+        ],
+        [
+          "0.5 millimetres",
+          "2.6 metres",
+          "20 degrees"
+        ],
+        [
+          "1 millimetre",
+          "4.3 metres",
+          "27 degrees"
+        ],
+        [
+          "2 millimetres",
+          "6.7 metres",
+          "31 degrees"
+        ],
+        [
+          "3 millimetres",
+          "8.4 metres",
+          "34 degrees"
+        ],
+        [
+          "5 millimetres",
+          "10.9 metres",
+          "36 degrees"
+        ],
+        [
+          "Vacuum particle",
+          "22.9 metres",
+          "near 45 degrees"
+        ]
+      ]
+    },
+    {
+      "caption": "Nozzle operating points at fixed supply, 2 millimetre droplets, 32 degrees.",
+      "source": "Computed from the stated hydraulic and drag models in this article.",
+      "rows": [
+        [
+          "Nozzle diameter",
+          "Flow",
+          "Exit speed",
+          "Range",
+          "Water cost"
+        ],
+        [
+          "4 millimetres",
+          "13.7 litres per minute",
+          "18.2 metres per second",
+          "7.6 metres",
+          "1.8 litres per minute per metre"
+        ],
+        [
+          "5 millimetres",
+          "18.6 litres per minute",
+          "15.8 metres per second",
+          "6.9 metres",
+          "2.7 litres per minute per metre"
+        ],
+        [
+          "6 millimetres",
+          "22.2 litres per minute",
+          "13.1 metres per second",
+          "6.1 metres",
+          "3.7 litres per minute per metre"
+        ],
+        [
+          "8 millimetres",
+          "25.9 litres per minute",
+          "8.6 metres per second",
+          "4.3 metres",
+          "6.1 litres per minute per metre"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Vacuum range: R = (v cos theta / g) (v sin theta + sqrt((v sin theta)^2 + 2 g h))",
+    "Droplet drag acceleration: a_drag = -k |v_rel| v_rel, with k = 3 Cd rho_air / (4 rho_water d)",
+    "Terminal velocity: v_t = sqrt(4 rho_water g d / (3 Cd rho_air))",
+    "Nozzle exit speed: v = Cd_nozzle sqrt(2 delta_p / rho_water), with Cd_nozzle = 0.85",
+    "Continuity: Q = A v, with A = pi D^2 / 4 for nozzle diameter D",
+    "Operating point: supply pressure = hose loss proportional to Q^2 plus nozzle pressure",
+    "Water cost: litres per minute divided by range in metres"
+  ],
+  "references": [
+    {
+      "authors": "Eggers, J.; Villermaux, E.",
+      "year": 2008,
+      "title": "Physics of liquid jets",
+      "source": "Reports on Progress in Physics",
+      "url": "https://iopscience.iop.org/journal/0034-4885",
+      "database": "iop publishing",
+      "source_site": "https://iopscience.iop.org/",
+      "doi": "10.1088/0034-4885/71/3/036601"
+    },
+    {
+      "authors": "Kooij, S.; Sijs, R.; Denn, M. M.; Villermaux, E.; Bonn, D.",
+      "year": 2018,
+      "title": "What determines the drop size in sprays?",
+      "source": "Physical Review X",
+      "url": "https://journals.aps.org/prx/",
+      "database": "aps",
+      "source_site": "https://journals.aps.org/",
+      "doi": "10.1103/PhysRevX.8.031019"
+    },
+    {
+      "authors": "Sheikhesmaeili, O.; Montero, J.; Laserna, S.",
+      "year": 2016,
+      "title": "Analysis of water application with semi-portable big size sprinkler irrigation systems in semi-arid areas",
+      "source": "Agricultural Water Management",
+      "url": "https://www.sciencedirect.com/journal/agricultural-water-management",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "doi": "10.1016/j.agwat.2015.10.004"
+    },
+    {
+      "authors": "Araujo, E. D.; Santos, D. L.; Alvino, F. C. G.; Ferreira, L. B.; Cunha, F. F.",
+      "year": 2020,
+      "title": "Predictive models of water application and distribution efficiency in conventional sprinkling",
+      "source": "Engenharia Agricola",
+      "url": "https://www.scielo.br/j/eagri/",
+      "database": "scielo",
+      "source_site": "https://www.scielo.br/",
+      "doi": "10.1590/1809-4430-Eng.Agric.v40n1p24-33/2020"
+    },
+    {
+      "authors": "Clift, R.; Grace, J. R.; Weber, M. E.",
+      "year": 1978,
+      "title": "Bubbles, Drops, and Particles",
+      "source": "Academic Press",
+      "url": "https://www.sciencedirect.com/book/9780121769505/bubbles-drops-and-particles",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Lin, S. P.; Reitz, R. D.",
+      "year": 1998,
+      "title": "Drop and spray formation from a liquid jet",
+      "source": "Annual Review of Fluid Mechanics",
+      "url": "https://www.annualreviews.org/journal/fluid",
+      "database": "annual reviews",
+      "source_site": "https://www.annualreviews.org/",
+      "doi": "10.1146/annurev.fluid.30.1.85"
+    },
+    {
+      "authors": "Villermaux, E.",
+      "year": 2007,
+      "title": "Fragmentation",
+      "source": "Annual Review of Fluid Mechanics",
+      "url": "https://www.annualreviews.org/journal/fluid",
+      "database": "annual reviews",
+      "source_site": "https://www.annualreviews.org/",
+      "doi": "10.1146/annurev.fluid.39.050905.110214"
+    },
+    {
+      "authors": "Lefebvre, A. H.; McDonell, V. G.",
+      "year": 2017,
+      "title": "Atomization and Sprays",
+      "source": "CRC Press",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Munson, B. R.; Young, D. F.; Okiishi, T. H.; Huebsch, W. W.",
+      "year": 2013,
+      "title": "Fundamentals of Fluid Mechanics",
+      "source": "John Wiley and Sons",
+      "url": "https://www.wiley.com/",
+      "database": "wiley",
+      "source_site": "https://www.wiley.com/"
+    },
+    {
+      "authors": "Zhu, X.",
+      "year": 2023,
+      "title": "Modelling of water drop movement and distribution in no wind and windy conditions for different nozzle sizes",
+      "source": "Springer Nature Singapore",
+      "url": "https://link.springer.com/chapter/10.1007/978-981-19-8319-1_6",
+      "database": "springer",
+      "source_site": "https://link.springer.com/",
+      "doi": "10.1007/978-981-19-8319-1_6"
+    },
+    {
+      "authors": "Edling, R. J.",
+      "year": 1985,
+      "title": "Kinetic energy, evaporation and wind drift of droplets from low pressure irrigation nozzles",
+      "source": "Transactions of the ASAE",
+      "url": "https://elibrary.asabe.org/abstract.asp?aid=32475",
+      "database": "asabe",
+      "source_site": "https://elibrary.asabe.org/",
+      "doi": "10.13031/2013.32475"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the garden hose jet is a stated theoretical model and no field observations are claimed.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; all numerical values are computed from the stated illustrative model inputs and equations in the text and tables, and no field data were collected.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting and checking this article; the author reviewed and approved the final text.",
+    "license": "This article is published under the CC BY 4.0 license."
+  }
+}
