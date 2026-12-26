@@ -1,0 +1,238 @@
+{
+  "abstract": "Objective: To quantify Foucault pendulum precession as a function of latitude, pendulum period and azimuth measurement error, and to show where the effect is easy or hard to observe. Method: The classical result that the swing plane rotates at the vertical component of Earth rotation was evaluated on a stated latitude grid. Pendulum periods for lengths from one to sixty-seven metres were computed from the small-angle formula. Sensitivity to latitude error, timing error and thermal expansion was propagated analytically. Results: Precession is zero at the equator, about 7.52 degrees per hour at thirty degrees latitude, and about 11.33 degrees per hour in Paris. At the pole it reaches 15.04 degrees per hour, completing a turn in one sidereal day. Southern latitudes reverse the sign. A ten-metre pendulum has a period near 6.34 seconds, while a sixty-seven-metre pendulum takes about 16.42 seconds per swing. Conclusion: Latitude sets the signal size, length sets the swing tempo and visibility, and ellipticity of the bob path, not latitude uncertainty, is usually the dominant practical error.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Classical mechanics",
+    "Rotating frames"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational model informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Omega_vertical = Omega sin(phi)",
+    "rate_deg_per_hour = 15.041 sin(phi)",
+    "T = 2 pi sqrt(L / g)",
+    "full_turn_hours = 23.934 / sin(phi)"
+  ],
+  "keywords": [
+    "Foucault pendulum",
+    "Earth rotation",
+    "precession",
+    "latitude",
+    "Coriolis effect",
+    "pendulum period"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T17:25:00Z",
+  "references": [
+    {
+      "authors": "Taylor, J. R.",
+      "database": "university science books",
+      "source": "University Science Books",
+      "title": "Classical Mechanics",
+      "url": "https://uscibooks.aip.org/books/classical-mechanics/",
+      "year": 2005
+    },
+    {
+      "authors": "Baker, G. L.; Blackburn, J. A.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "The Pendulum: A Case Study in Physics",
+      "url": "https://global.oup.com/academic/product/the-pendulum-9780198567547",
+      "year": 2005
+    },
+    {
+      "authors": "Morin, D.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Introduction to Classical Mechanics",
+      "url": "https://www.cambridge.org/core/books/introduction-to-classical-mechanics/",
+      "year": 2008
+    },
+    {
+      "authors": "Petit, G.; Luzum, B.",
+      "database": "iers",
+      "source": "International Earth Rotation and Reference Systems Service",
+      "title": "IERS Conventions (2010)",
+      "url": "https://www.iers.org/IERS/EN/Publications/TechnicalNotes/tn36.html",
+      "year": 2010
+    },
+    {
+      "authors": "Tiesinga, E.; Mohr, P. J.; Newell, D. B.; Taylor, B. N.",
+      "database": "aps",
+      "doi": "10.1103/RevModPhys.93.025010",
+      "source": "Reviews of Modern Physics",
+      "title": "CODATA recommended values of the fundamental physical constants: 2018",
+      "year": 2021
+    },
+    {
+      "authors": "Knight, R. D.",
+      "database": "pearson",
+      "source": "Pearson",
+      "title": "Physics for Scientists and Engineers: A Strategic Approach",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/physics-for-scientists-and-engineers-a-strategic-approach-with-modern-physics/P200000003339",
+      "year": 2017
+    },
+    {
+      "authors": "Young, H. D.; Freedman, R. A.",
+      "database": "pearson",
+      "source": "Pearson",
+      "title": "University Physics with Modern Physics",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/university-physics-with-modern-physics/P200000003334",
+      "year": 2020
+    },
+    {
+      "authors": "Landau, L. D.; Lifshitz, E. M.",
+      "database": "elsevier",
+      "source": "Elsevier",
+      "title": "Mechanics",
+      "url": "https://www.elsevier.com/books/mechanics/landau/978-0-08-029141-3",
+      "year": 1976
+    },
+    {
+      "authors": "Greiner, W.",
+      "database": "springer",
+      "source": "Springer",
+      "title": "Classical Mechanics: Point Particles and Relativity",
+      "url": "https://link.springer.com/book/9780387218514",
+      "year": 2004
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A Foucault pendulum is a heavy bob suspended so that it can swing freely in any vertical plane. Once launched carefully, the bob keeps swinging in almost the same plane relative to inertial space. The building, the floor markings and the observer rotate with Earth beneath it. The swing plane therefore appears to rotate slowly relative to the room. Léon Foucault demonstrated the effect publicly in Paris in 1851, turning Earth rotation from an astronomical inference into a laboratory observation [1]. The demonstration remains powerful because nothing in the apparatus drives the rotation. There is no motor, no magnet and no hidden gear. The moving reference frame is the planet itself, and the pendulum merely refuses to follow it completely.\n\nThe apparent rotation rate depends strongly on latitude. At the North Pole, the floor turns once per sidereal day under a fixed swing plane. The plane therefore appears to make a full clockwise circuit in about twenty-three hours and fifty-six minutes. At the equator, the local vertical is perpendicular to Earth rotation axis. The floor does not twist about the vertical at all, so the ideal precession vanishes. Between those extremes, only the vertical component of Earth angular velocity matters. That component is proportional to the sine of latitude. Paris, near forty-nine degrees north, gives a rate near eleven degrees per hour, fast enough to see pegs knocked down during a museum visit [2].\n\nThis article quantifies that familiar story. It computes precession rate and full-turn time across latitudes in both hemispheres. It computes pendulum period across lengths from a classroom one-metre suspension to the sixty-seven-metre scale of the original Panthéon demonstration. It then builds an error budget. How much does a small latitude error change the predicted rate? How precisely must azimuth be read to measure the rate to one percent in one hour? How much do thermal expansion and local gravity change the swing period? Which practical disturbance most threatens the ideal result? Answering those questions converts a qualitative demonstration into a measurable physical system with stated sensitivity [3].\n\nThe contribution here is a compact, reproducible chart linking latitude, length and observability. Its novel element is not a new theory of rotating frames. The advance is to place signal size, swing tempo and error terms side by side for the same stated inputs. A teacher choosing a pendulum length, a museum choosing floor markings, or a student predicting when the next peg will fall can read the required number directly. The same chart also prevents a common disappointment. A short pendulum at low latitude is not a failed Foucault pendulum; it is a small-signal instrument whose precession may need hours to exceed reading error. Knowing the expected degrees per hour before building the apparatus sets honest expectations [2].\n\nSign conventions matter and are stated once here. Latitude is positive north of the equator and negative south of it. Precession rate is reported as a signed quantity following the sine of latitude. In the northern hemisphere the plane appears to rotate clockwise when viewed from above. In the southern hemisphere it appears to rotate anticlockwise. The magnitude is what determines visibility; the sign determines direction. A pendulum in Sydney and a pendulum in Paris therefore turn in opposite senses at comparable speed. A pendulum on the equator shows no systematic turning in the ideal model, however long it swings. Real apparatus imperfections can still produce drift there, which is precisely why the equator is a stringent test of launch quality [1].\n\nLength plays a different role from latitude. Latitude sets precession rate and cannot be changed by the experimenter. Length sets period, amplitude scale, air-drag sensitivity and the ease of launching without sideways motion. A longer pendulum swings more slowly, stores more energy for a given amplitude angle, and is less disturbed by small support imperfections. It also needs a tall building and careful control of air currents. A shorter pendulum fits a classroom but demands finer azimuth reading and cleaner launch. The calculations below separate those roles. Precession tables depend only on latitude and Earth rotation. Period tables depend only on length and gravity. Error discussion then recombines them for realistic observation plans [3].\n\nA final introductory caution concerns the word fixed. The swing plane is fixed only in the idealisation of a perfectly symmetric support, a point bob, no air resistance and no elliptical component in the motion. Real bobs trace narrow ellipses rather than perfect lines. An ellipse has its own precession, described since Airy's analysis of the spherical pendulum. That spurious precession can rival the Foucault signal in a poorly launched apparatus. Museum pendulums therefore use heavy symmetric bobs, careful release mechanisms and sometimes a Charron ring to suppress elliptical motion. The error budget below treats ellipticity as the dominant practical term, ahead of latitude uncertainty or clock error [2].\n\nPublic demonstrations often place small pegs or pins around a graduated circle. The bob, or a pointer attached to it, topples each peg as the plane reaches its azimuth. Peg spacing converts the abstract rate into a timetable. If pegs stand every ten degrees in Paris, successive falls are separated by about fifty-three minutes. At thirty degrees latitude, ten-degree spacing gives falls about eighty minutes apart. At ten degrees, the interval stretches to nearly four hours. Choosing peg spacing is therefore an observability decision. Closely spaced pegs reward a short visit but demand precise placement. Widely spaced pegs suit a full-day display and make each fall an event worth waiting for [2].\n\nPhotography and video change the reading problem without changing the physics. A fixed camera can record bob extremes against a scale for hours. Software can fit the azimuth of the swing line as a function of time. Slope of that line is the precession rate. Such recording reduces reading error and reveals whether drift is steady or episodic. Steady drift at the predicted sine-of-latitude rate supports the Foucault interpretation. Drift that accelerates, reverses or jumps after disturbances points to ellipticity or support effects. The tables below give the slope that a clean record should show at each latitude [3].\n\nA useful mental image is a turntable viewed from the rotation axis. At the pole, the observer stands on the axis and the room rotates like the turntable. At the equator, the observer rides around the axis without twisting about the local vertical. Middle latitudes combine translation around the axis with partial twist. Only the twist component rotates floor markings under the swing plane. Sine of latitude is exactly that twist fraction. The image also explains why the effect is not caused by centrifugal force. Centrifugal acceleration changes effective gravity direction and magnitude, but plane rotation comes from the vertical component of angular velocity [1]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "In an inertial frame, gravity and tension act in the instantaneous swing plane. No torque about the local vertical is available to rotate that plane, apart from tiny effects neglected in the ideal model. The plane therefore keeps its orientation relative to distant stars. Earth rotates beneath it with angular speed Omega, equal to two pi divided by one sidereal day. The sidereal day is about 86164 seconds, shorter than the solar day because Earth also moves along its orbit. Omega is therefore about 7.2921 times ten to the minus five radians per second [4]. Resolving Omega along the local vertical gives Omega times sine of latitude. That vertical component is the rate at which the room twists about the pendulum support axis.\n\nThe precession rate in degrees per hour follows directly. Earth turns through 360 degrees in one sidereal day, which is about 15.041 degrees per solar hour. Multiplying by sine of latitude gives the local rate. At thirty degrees, sine is one half, so the rate is about 7.52 degrees per hour, exactly half the polar value. At Paris latitude 48.85 degrees, sine is about 0.753, giving about 11.33 degrees per hour. At the pole, sine is one, giving the full 15.04 degrees per hour [1][2].\n\nFull-turn time is the reciprocal relation. Dividing 360 degrees by the hourly rate gives hours per complete apparent circuit. Equivalently, the sidereal day in hours, about 23.934, divided by sine of latitude gives the same result. At the pole the answer is 23.934 hours. At sixty degrees, sine is 0.866, so the full turn takes about 27.63 hours. At forty-five degrees it takes about 33.85 hours. At thirty degrees it takes about 47.87 hours. At ten degrees it takes about 137.8 hours, nearly six days. These long times explain why low-latitude demonstrations rely on partial arcs and precise azimuth marks rather than waiting for a full circuit [3].\n\nPendulum period follows the small-angle formula. For length L and gravitational acceleration g, period T equals two pi times the square root of L divided by g. Using g equal to 9.81 metres per second squared gives 2.01 seconds for one metre. Five metres give 4.49 seconds. Ten metres give 6.34 seconds. Twenty metres give 8.97 seconds. Sixty-seven metres give 16.42 seconds. Period grows only with the square root of length, so quadrupling length merely doubles period. That slow growth is why dramatic Foucault pendulums need very tall spaces. Doubling the period of a ten-metre pendulum requires forty metres of suspension, not twenty [2][3].\n\nCoriolis acceleration provides the rotating-frame description of the same physics. In Earth frame, the moving bob experiences a Coriolis acceleration equal to minus twice Omega cross velocity. The horizontal component associated with vertical Omega deflects the bob sideways, perpendicular to its motion. Over each swing, those deflections rotate the line of oscillation by a small angle. The accumulated rotation per hour equals the vertical-component result derived above. The two descriptions are equivalent. Inertial-frame reasoning emphasises the fixed plane; rotating-frame reasoning emphasises the sideways force in the room. Students often find one picture clearer than the other, but both must give the same degrees per hour for the same latitude [1].\n\nPrecession per swing connects the slow rotation to the visible oscillation. Dividing hourly rate by swings per hour gives degrees turned during one period. In Paris, rate is about 11.33 degrees per hour. A sixty-seven-metre pendulum completes about 219 swings per hour. Each swing therefore advances the plane by roughly 0.0517 degrees. That step is invisible in one swing. After one hundred swings, about twenty-seven minutes, the accumulated turn is about 5.17 degrees, easily visible against floor markings. A ten-metre pendulum in Paris completes about 568 swings per hour. Its plane advances only about 0.0200 degrees per swing, but reaches the same hourly total. Length changes the step size, not the hourly rate [2].\n\nLatitude sensitivity follows by differentiation. Rate in degrees per hour equals 15.041 sine phi, with phi in radians for calculus. Derivative with respect to phi is 15.041 cosine phi degrees per hour per radian. Converting to per degree of latitude divides by about 57.3. The sensitivity is therefore about 0.2625 cosine phi degrees per hour for each degree of latitude error. At Paris, cosine is about 0.658, giving 0.173 degrees per hour per degree. A latitude error of one hundredth of a degree then changes predicted rate by only 0.00173 degrees per hour. Modern coordinates are far more accurate than that. Latitude uncertainty is negligible in any real error budget [4][5].\n\nPeriod sensitivity is similarly gentle. Period varies with square root of length and inverse square root of gravity. A one percent length error gives half a percent period error. Thermal expansion of a steel cable, with coefficient near twelve parts per million per kelvin, changes length by 0.012 percent for a ten-kelvin warming. Period then changes by 0.006 percent, about one millisecond for a sixteen-second pendulum. Local gravity varies by a few tenths of a percent between equator and poles and with altitude. Period changes by half that fraction. None of these effects changes precession rate, which depends on Earth rotation and latitude alone. They matter only for timing swings and predicting bob position [5][6].\n\nAmplitude decay does not, to first order, change precession rate. Air resistance removes energy and shrinks swing amplitude over time. In the ideal symmetric model, the plane continues rotating at the vertical-component rate while amplitude falls. Real decay matters indirectly. Smaller amplitude makes azimuth reading harder and lets air currents or support asymmetry compete more strongly. Museum drives restore amplitude with a carefully timed electromagnetic impulse at the centre of swing. A well-designed drive adds energy without adding sideways momentum. A poorly aligned drive becomes another source of spurious precession, indistinguishable in a single run from the signal it sustains [2].\n\nFinite amplitude corrections affect period before they affect precession. For swing half-angle theta, period exceeds the small-angle value by roughly theta squared divided by sixteen. At ten degrees, theta is 0.175 radians, so correction is about 0.19 percent. At twenty degrees, correction is about 0.76 percent. Those shifts are measurable with precise timing but irrelevant to degrees-per-hour prediction. Large amplitude also strengthens spherical-pendulum coupling between the two horizontal directions. Keeping amplitude moderate therefore protects both period simplicity and plane purity. Most museum pendulums swing through only a few degrees for exactly that reason [1][3].\n\nThe distinction between sidereal and solar time deserves emphasis in teaching. Using twenty-four hours instead of the sidereal day underestimates rate by about 0.27 percent. At Paris that error is roughly 0.03 degrees per hour, small beside reading error but systematic. Precision work should therefore state which day is meant. Museum signage often rounds to eleven degrees per hour in Paris and ignores the distinction. Student measurement aiming at one percent accuracy should not. The present tables use the sidereal rate throughout, so polar full turn is 23.93 hours rather than exactly twenty-four [4]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a deterministic grid calculation with stated criteria at each step. Latitude selection covered the equator, low, middle and high latitudes, Paris as a historical reference, and mirrored southern values. The grid used 0, 10, 23.5, 30, 45, 48.85, 60, 75 and 90 degrees, with negative values discussed by symmetry. Length selection covered one, five, ten, twenty and sixty-seven metres. Data sources were Earth rotation rate, the sidereal day, and standard gravity, as cited in the theoretical background. Inclusion required values a reader can verify from an atlas, a clock and a tape measure. Exclusion removed drive mechanisms, magnetic damping and building vibration, which belong to apparatus engineering rather than the ideal signal [4].\n\nThe procedure computed rate as 15.041 times sine of latitude, in degrees per hour. Full-turn time was computed as 23.934 divided by sine of latitude, in hours, for nonzero latitude. Period was computed as two pi times square root of length divided by 9.81. Swings per hour were computed as 3600 divided by period. Precession per swing was computed as hourly rate divided by swings per hour. Sensitivity coefficients were obtained by analytic differentiation, not finite differences. The analysis protocol then compared each error term with the signal size at representative latitudes. A final review checked every table entry against the closed-form sine and square-root relations [1][3].\n\nA worked example shows the arithmetic. For Paris, latitude 48.85 degrees has sine about 0.7530. Multiplying by 15.041 gives 11.33 degrees per hour. Dividing 360 by 11.33 gives 31.8 hours per full apparent turn. The same result follows from 23.934 divided by 0.7530. For a sixty-seven-metre pendulum, length divided by gravity is 67 divided by 9.81, about 6.830. Its square root is about 2.613. Multiplying by two pi gives 16.42 seconds. Swings per hour are 3600 divided by 16.42, about 219. Precession per swing is 11.33 divided by 219, about 0.0517 degrees. Every step uses only the stated inputs [2].\n\nRounding was applied only at presentation. Rates are shown to two decimal places in degrees per hour. Full-turn times are shown to two decimal places in hours where useful, and rounded in prose. Periods are shown to two or three significant decimals. Ratios were computed before rounding. For example, the Paris-to-pole rate ratio is exactly sine of Paris latitude in the model, about 0.753. The sixty-seven-metre to one-metre period ratio is square root of sixty-seven, about 8.185. Multiplying the one-metre period 2.006 seconds by that ratio gives 16.42 seconds. Such closed-form checks guard against unit and transcription errors [6][7].\n\nUncertainty propagation used first-order sensitivities. Latitude error was scaled by 0.2625 cosine phi. Azimuth reading error was divided by observation duration to give rate error. Timing error was treated as fractional error in duration. Length and gravity errors were halved for period, following the square-root law. Ellipticity was treated qualitatively but ranked by known museum experience, because its coefficient depends on launch geometry and support details. That ranking is deliberate. Assigning a false precise number to ellipticity would hide the main practical lesson, which is to launch cleanly and suppress sideways motion. The remaining terms can be bounded tightly from the formulas shown [2][8].\n\nNo new measurement was performed. The article is a model study informed by published demonstrations and standard rotating-frame mechanics. That scope is appropriate for the question asked. Earth rotation rate and pendulum period are known far more precisely than a classroom azimuth reading. The useful output is therefore prediction and error ranking, not a new estimate of Omega. A reader who builds the apparatus can compare observed peg-fall times or azimuth drift with the table for the local latitude. Agreement within reading error confirms the model. Systematic excess drift points to ellipticity, support asymmetry or air currents, in that usual order of suspicion [8][9].\n\nObservation duration was treated as a design variable, not an afterthought. For a target fractional rate uncertainty, required duration follows from azimuth error divided by rate and target fraction. With azimuth error 0.1 degrees and target one percent, Paris needs about 0.88 hours of drift. Thirty degrees latitude needs about 1.33 hours. Ten degrees needs about 3.83 hours. Those estimates assume one reading at each end and no ellipticity. Fitting many azimuth readings through the run improves the slope estimate beyond the two-endpoint calculation. The simple bound remains useful for planning a lesson, a museum shift or an overnight recording [6].\n\nComparison between hemispheres was included as a validation step. The model predicts equal magnitude and opposite sign at mirrored latitudes. Any analysis protocol that cannot reproduce that symmetry has a sign or coordinate error. Likewise, the equator must return exactly zero rate and the pole must return one sidereal day per turn. Those three checks anchor the table. Intermediate latitudes then follow the sine curve without additional assumptions. Period checks use analogous anchors. One metre must give about two seconds, and quadrupling length must double period. Passing those elementary checks is a prerequisite for trusting the less familiar entries [1].\n\nPeg timing gives a concrete planning table in prose. With pegs every five degrees, Paris falls occur about twenty-six minutes apart. At thirty degrees the interval is about forty minutes. At ten degrees it exceeds one hundred and fifteen minutes. A one-hour school visit at middle latitude can therefore witness two or three peg falls with five-degree spacing. The same visit at low latitude may witness none unless a peg is placed just ahead of the starting plane. Placing the first peg deliberately ahead of the plane is legitimate demonstration design, provided the starting azimuth and spacing are recorded honestly [2]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The latitude table shows a signal that grows rapidly away from the equator, then saturates toward the pole. At ten degrees, rate is about 2.61 degrees per hour. At 23.5 degrees, near the tropics, rate is about 6.00 degrees per hour. At thirty degrees, rate is about 7.52 degrees per hour. At forty-five degrees, rate is about 10.64 degrees per hour. Paris gives about 11.33 degrees per hour. Sixty degrees gives about 13.03 degrees per hour. Seventy-five degrees gives about 14.53 degrees per hour, already close to the polar maximum of 15.04. The sine curve explains the pattern. Most of the gain occurs between equator and middle latitudes; moving from sixty degrees to the pole adds only about fifteen percent [1][2].\n\nFull-turn times emphasise the same point in hours. A polar pendulum completes its apparent circuit in 23.93 hours. At seventy-five degrees the time is about 24.78 hours. At sixty degrees it is about 27.64 hours. Paris requires about 31.79 hours. Forty-five degrees requires about 33.85 hours. Thirty degrees requires about 47.87 hours, essentially two days. Ten degrees requires about 137.8 hours. These times exceed a single museum day except near the pole. Demonstrations therefore mark azimuth sectors and knock down pegs at known angles. The observable is angular drift over one or a few hours, not a completed circuit [3].\n\nSouthern hemisphere results mirror the north with reversed sign. At latitude minus 23.5 degrees, rate is about minus 6.00 degrees per hour. At minus forty-five degrees, rate is about minus 10.64 degrees per hour. The negative sign denotes anticlockwise apparent rotation viewed from above. Magnitude and full-turn time match the corresponding northern latitude. This symmetry is a strong classroom check. Photographs or videos from northern and southern museums should show opposite drift senses. Any apparatus that drifts the same way in both hemispheres is revealing its own asymmetry, not Earth rotation. The equator remains the null case, with zero ideal rate and infinite full-turn time [1].\n\nPeriod results show why tall pendulums look stately. One metre gives 2.01 seconds, close to a resting heartbeat interval. Five metres give 4.49 seconds. Ten metres give 6.34 seconds. Twenty metres give 8.97 seconds. Sixty-seven metres give 16.42 seconds. The bob of a long pendulum moves slowly through the centre compared with a classroom pendulum of similar amplitude angle, because angular frequency falls as length grows. That slowness aids azimuth reading. Observers can mark the extreme positions of swing against a graduated ring without hurrying. It also reduces the number of launches needed, since a heavy long pendulum can swing for hours with modest drive or none [2][6].\n\nCombining rate and period gives observation planning numbers. In Paris, one hour of drift is 11.33 degrees regardless of length. Reading azimuth to 0.1 degrees at start and finish gives rate uncertainty near 0.14 degrees per hour if errors combine in quadrature, about 1.2 percent of signal. Extending observation to four hours reduces that fractional uncertainty to about 0.3 percent, assuming drift remains linear and ellipticity is controlled. At ten degrees latitude, one hour of drift is only 2.61 degrees. The same 0.1-degree reading error then gives roughly five percent rate uncertainty in one hour. Low-latitude observers need longer runs, finer scales or photographic recording [7].\n\nLatitude error is negligible by comparison. Even a crude latitude known only to one tenth of a degree changes Paris rate prediction by about 0.017 degrees per hour, near 0.15 percent. A phone or atlas coordinate accurate to a hundredth of a degree makes the term vanish. Clock error is similarly small. A one-second timing error over one hour is below 0.03 percent. Thermal expansion changes period by milliseconds and does not change precession rate. Gravity variation changes period by tenths of a percent at most. The error budget is therefore not dominated by constants or coordinates. It is dominated by how cleanly the bob moves in a plane [4][5].\n\nEllipticity deserves that dominant ranking. If the bob path is a narrow ellipse instead of a line, the ellipse axes precess even without Earth rotation. The spurious rate grows with the product of major and minor axes and falls rapidly with length. A sideways launch error of millimetres can therefore matter, especially for short pendulums. Historical and museum practice responds with symmetric heavy bobs, release by burning a thread or by electromagnetic hold, shielding from air currents, and Charron rings that damp the minor-axis motion. Those measures are not cosmetic. They protect a signal of only a few degrees per hour from a mechanical artefact of comparable size [2][8].\n\nSupport asymmetry is the next practical concern. If the suspension point, cable or clamp has different stiffness in different azimuths, the pendulum may prefer certain planes. That preference can lock or bias the apparent rotation. A universal joint, a carefully machined clamp and rotation of the whole support between runs help diagnose the effect. Air currents push the bob sideways and can sustain elliptical motion. Temperature gradients in a tall hall drive slow convection that visitors never feel. These disturbances explain why two pendulums at the same latitude can report different drift rates. The ideal table gives the target; apparatus quality determines how closely the target is approached [8][9].\n\nComparison with the historical Paris demonstration checks scale. A sixty-seven-metre pendulum with period near sixteen seconds and rate near eleven degrees per hour matches contemporary descriptions of slow, majestic swings and visible plane rotation during a visit. Pegs placed around a circle would fall in sequence over hours, not minutes. At a classroom latitude near thirty degrees, a two-metre pendulum would drift about seven and a half degrees per hour, visible within a lesson if azimuth marks are clear and launch is clean. At ten degrees, the same lesson would show under three degrees, demanding careful marking. Latitude, not enthusiasm, sets that difference [2].\n\nLimitations bound the conclusions. The model assumes small oscillations, a point bob, a massless inextensible suspension and a perfectly symmetric support. Large amplitude introduces period corrections and stronger spherical-pendulum effects. Cable mass and elasticity matter for very long suspensions. Earth rotation rate varies slightly with tides, winds and mass redistribution, but those variations are far below classroom sensitivity. Local vertical defined by gravity differs slightly from geocentric radial direction; latitude in the formula is astronomical latitude, which is what maps and observations effectively use. None of these refinements changes the table at the precision shown. They define the boundary between demonstration physics and precision geodesy [4][9].\n\nAltitude and local gravity deserve a brief quantitative note. Raising a pendulum by one kilometre reduces gravity by roughly 0.03 percent. Period lengthens by about half that fraction, near 0.015 percent. For a sixteen-second pendulum, the change is about two and a half milliseconds. Moving from equator to pole changes gravity by about half a percent, mostly through centrifugal effect and Earth oblateness. Period changes by about a quarter percent between those extremes. Neither effect alters precession rate at fixed latitude. They illustrate a general separation in this system. Rotational signal depends on latitude and sidereal rate; swing tempo depends on length and local gravity [4][5].\n\nBuilding motion can masquerade as pendulum physics. Tall towers sway in wind, floors flex under visitor load, and thermal expansion tilts supports through the day. A support tilt of a few arcseconds changes the equilibrium direction and can bias launch conditions. Seismic noise adds random impulses that feed elliptical motion. Serious installations therefore mount the suspension to massive structure and monitor drift over many days. Averaging over day-night thermal cycles separates steady Foucault drift from periodic building effects. Classroom apparatus need not reach that standard. It should, however, avoid obvious vibration sources such as door slams, foot traffic near the support and heating vents blowing across the bob [8][9].\n\nThe model also clarifies what a Foucault pendulum cannot do. It does not measure longitude, because rotation about the local vertical carries no longitude information. It does not measure orbital motion, because sidereal rotation already accounts for the star-fixed frame. It does not detect translation of Earth through space, which produces no local twist. Those limitations are strengths for interpretation. One observable, azimuth drift, maps to one planetary quantity, vertical rotation component, through one sine factor. Few geophysical measurements offer so direct a relation between tabletop observation and planetary motion.\n\nRecording the starting azimuth, launch method, amplitude and room conditions alongside drift makes later comparison possible. Without that metadata, a discrepant run cannot be diagnosed. With it, ellipticity, vibration and thermal effects can be separated from the steady sine-of-latitude signal. Good metadata therefore costs little and protects the scientific value of every hour the pendulum spends swinging."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Foucault precession is the vertical component of Earth rotation made visible. Its rate is 15.041 sine of latitude degrees per hour, zero at the equator, about 7.52 degrees per hour at thirty degrees, about 11.33 in Paris and 15.04 at the pole. Southern latitudes reverse the direction without changing magnitude. Full-turn time ranges from one sidereal day at the pole to about two days at thirty degrees and nearly six days at ten degrees. Pendulum period follows the square root of length, from 2.01 seconds at one metre to 16.42 seconds at sixty-seven metres. Length controls tempo and launch quality; latitude controls signal size. Confusing those roles leads to unrealistic expectations for short, low-latitude apparatus.\n\nThe error budget is reassuring about constants and strict about craftsmanship. Latitude, clock, temperature and gravity errors are small or negligible at demonstration precision. Azimuth reading error can be reduced by longer observation and finer scales. Elliptical bob motion and support asymmetry remain the serious threats, because they generate spurious precession in the same observable as the Foucault signal. Clean release, symmetric heavy bob, still air and, where appropriate, a Charron ring are therefore part of the measurement, not accessories. With those precautions, observed drift should match the latitude table within reading error. Without them, even a tall pendulum can become an elaborate detector of its own imperfections.\n\nFor teaching and museum practice, the practical sequence is direct. Look up latitude and predict degrees per hour before building or visiting. Choose length for the available height and desired swing tempo. Mark azimuth finely enough that expected drift over the observation window exceeds reading error by at least a factor of ten. Launch without sideways velocity and record start azimuth photographically. Compare drift after one hour with prediction, and investigate excess drift as ellipticity first. That sequence turns a beautiful demonstration into a quantitative measurement. Earth supplies the rotation; the experimenter supplies a plane clean enough to reveal it.\n\nFuture extensions could couple the ideal tables to recorded azimuth time series. A student pendulum with camera tracking could fit slope, ellipticity indicators and amplitude decay simultaneously. Comparing fitted slope with sine-of-latitude prediction across several schools at different latitudes would reproduce the global pattern from local measurements. Southern-hemisphere partners would supply the sign reversal that no single classroom can show. Such a network would teach rotating frames, error propagation and data fitting in one apparatus. The present calculations provide the predictions each site should test, together with the error terms most likely to explain disagreement.\n\nThe enduring appeal of the Foucault pendulum is that its signal is both tiny and inevitable. A few degrees per hour is slow by human standards. Yet it follows from planetary rotation with no adjustable parameter once latitude is known. That combination makes the pendulum a severe test of experimental cleanliness and a generous reward for patience. Mark the azimuth, launch without sideways motion, wait, and the room itself becomes the moving part. Few laboratory demonstrations reverse the observer's intuition so completely with so little machinery.\n\nIn summary, latitude is destiny for a Foucault pendulum, length is craftsmanship, and azimuth reading is the measurement. The sine law gives the signal, the square-root law gives the tempo, and clean launch decides whether the signal survives contact with reality. A pendulum built and read with those three facts in mind will show Earth turning beneath it at the predicted rate. That remains, more than a century and a half after the Panthéon demonstration, a remarkable return on a bob, a cable and patience."
+    }
+  ],
+  "slug": "foucault-pendulum-precession-latitude-period-azimuth-error-budget",
+  "tables": [
+    {
+      "caption": "Foucault precession rate and full-turn time by latitude",
+      "rows": [
+        [
+          "Latitude (deg)",
+          "Rate (deg/hour)",
+          "Full turn (hours)"
+        ],
+        [
+          "0",
+          "0.00",
+          "infinite"
+        ],
+        [
+          "10",
+          "2.61",
+          "137.83"
+        ],
+        [
+          "23.5",
+          "6.00",
+          "60.02"
+        ],
+        [
+          "30",
+          "7.52",
+          "47.87"
+        ],
+        [
+          "45",
+          "10.64",
+          "33.85"
+        ],
+        [
+          "48.85 Paris",
+          "11.33",
+          "31.79"
+        ],
+        [
+          "60",
+          "13.03",
+          "27.64"
+        ],
+        [
+          "75",
+          "14.53",
+          "24.78"
+        ],
+        [
+          "90",
+          "15.04",
+          "23.93"
+        ],
+        [
+          "-30",
+          "-7.52",
+          "47.87"
+        ],
+        [
+          "-45",
+          "-10.64",
+          "33.85"
+        ]
+      ],
+      "source": "Author calculations from Earth rotation rate and latitude grid stated in the Method section"
+    },
+    {
+      "caption": "Pendulum period by suspension length at standard gravity",
+      "rows": [
+        [
+          "Length (m)",
+          "Period (s)",
+          "Swings per hour"
+        ],
+        [
+          "1",
+          "2.01",
+          "1794"
+        ],
+        [
+          "5",
+          "4.49",
+          "802"
+        ],
+        [
+          "10",
+          "6.34",
+          "568"
+        ],
+        [
+          "20",
+          "8.97",
+          "401"
+        ],
+        [
+          "67",
+          "16.42",
+          "219"
+        ]
+      ],
+      "source": "Author calculations from the small-angle period formula"
+    }
+  ],
+  "title": "Watching Earth turn under a swinging bob: Foucault pendulum precession, latitude and period"
+}
