@@ -1,0 +1,261 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Physics (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-R8v91G04FW5r
+% Published: 26 December 2026, 17:36 UTC (GMT) (2026-12-26T17:36:27Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHYSICS}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Black Cloth, White Cloth, One Infrared Reading: A Fabric Lamp-Heating Emissivity Audit},pdfauthor={Dragonfly Journal of Physics},
+  pdfsubject={Dragonfly Journal of Physics},pdfkeywords={fabric heating, infrared thermometer, emissivity, absorptance, energy balance, physics investigation}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHYSICS\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Black Cloth, White Cloth, One Infrared Reading: A Fabric Lamp-Heating Emissivity Audit\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 26 December 2026, 17:36 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT301 · Thermodynamics, Radiation and Heat Transfer, Physics Education\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this article is to audit a classroom claim about black cloth and white cloth heated under one lamp. The claim treats a single infrared thermometer reading as direct proof of colour heating. The method is a declared composite energy-balance analysis, not a measurement of any real classroom or fabric sample. Absorbed lamp power is separated from longwave emissivity, reflected room radiation, convection, backing losses and heating time. The results show a clear physical difference and a smaller instrument difference. At a declared irradiance of 600 watts per square metre, black cotton absorbs about 552 watts per square metre. White cotton absorbs about 210 watts per square metre under the same declared conditions. With a declared total loss coefficient, the steady temperature rises are about 31 kelvin and 12 kelvin. Yet ordinary black and white cotton can both have thermal infrared emissivity near 0.90 to 0.95. An emissivity setting error therefore changes the reading by roughly one or two kelvin in the central cases. A shiny metallic print can produce a much larger under-reading, near ten kelvin in an extreme declared case. The conclusion is that colour mainly changes absorbed lamp power, while the infrared reading also depends on emissivity setting and surroundings. A defensible school investigation must state lamp spectrum, distance, backing, waiting time, thermometer setting and contact-temperature checks together.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} fabric heating, infrared thermometer, emissivity, absorptance, energy balance, physics investigation}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-R8v91G04FW5r} (\url{https://andradepsa.github.io/dragonfly-physics/articles/fabric-lamp-heating-infrared-thermometer-emissivity-colour-audit/})\\[3pt]
+\textbf{Published:} 26 December 2026, 17:36 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Black Cloth, White Cloth, One Infrared Reading: A Fabric Lamp-Heating Emissivity Audit. Dragonfly Journal of Physics. Published 26 December 2026, 17:36 UTC (GMT). \texttt{Dragonfly-R8v91G04FW5r}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A black square of cloth under a bright lamp usually feels warmer than a white square beside it. That everyday observation is real, and it invites a simple school experiment. Students place coloured fabrics under a lamp, wait a short time, and compare temperatures. An infrared thermometer then gives a quick number for each square. The number looks decisive because it appears on a digital display. The problem is that the display hides two different physical processes. One process is absorption of lamp radiation by dyes and fibres. The other process is emission and reflection of thermal infrared radiation toward the detector. This article separates those processes before judging the claim \cite{ref1}.
+
+The uncertain point is not whether dark fabric can heat more. Under many lamps, it plainly can. The question is how much of a reported difference comes from heating itself. A second part asks how much comes from the instrument and its settings. A third part asks whether a short waiting time compares equal states. These questions matter because a good investigation should identify its variables. Colour is visible, so colour easily receives all the credit or blame. Mass, thickness, weave, moisture, backing and air movement are less visible. They can still change the temperature reached after one minute \cite{ref2}.
+
+Infrared thermography is powerful precisely because it does not touch the surface. That strength also creates a known weakness. The detector receives radiation, not temperature directly. Software converts received radiation into temperature using an emissivity setting. It also uses an assumed reflected ambient temperature in better instruments. If those assumptions fit the surface, the result can be useful. If they do not fit, the display can be precise and still biased. Textbooks on thermal imaging stress this distinction repeatedly \cite{ref3}. Error analysis for infrared measurements likewise begins with emissivity and surroundings \cite{ref4}.
+
+Visible colour and thermal emissivity are often confused in everyday language. A surface that looks black absorbs much visible light. A surface that looks white reflects much visible light. Those statements concern wavelengths near half a micrometre. A warm fabric near room temperature emits mainly near ten micrometres. Cotton fibres, dyes and surface roughness behave differently across that wide spectral gap. Ordinary cloth can therefore differ strongly in visible absorptance while remaining similar in longwave emissivity. That single distinction is the centre of this audit \cite{ref1}\cite{ref2}.
+
+The contribution of this article is a transparent numerical audit for a familiar school scene. It uses declared inputs rather than pretending to report a new laboratory measurement. Every important input can be changed and the calculation repeated. The novel part is the side-by-side separation of heating power and reading error. Many classroom accounts merge those effects into one temperature difference. Here, absorbed power, steady temperature rise, transient response and apparent infrared temperature receive separate ledgers. That separation shows which conclusions are robust and which depend on setup \cite{ref3}\cite{ref4}.
+
+The scene is deliberately ordinary. Two fabric squares lie flat under one lamp in still indoor air. The room begins near twenty-five degrees Celsius. The lamp produces a declared irradiance at the fabric plane. The squares have the same nominal size and similar cotton construction. One is black and one is white, with other colours used for comparison. A handheld infrared thermometer views each square from a short distance. No student, school, product or brand is described. The values form a composite case for reasoning, not a safety recommendation \cite{ref1}.
+
+Three claims are tested in sequence. First, black cotton should reach a higher steady temperature than white cotton. Second, the infrared thermometer should report that difference fairly for ordinary matte cloth. Third, a one-minute reading should represent the final difference. The audit finds the first claim broadly sound under the declared lamp. It finds the second claim sound only within a few kelvin and only for suitable surfaces. It finds the third claim unreliable when fabric mass or backing differs. Those verdicts are developed with equations, tables and sensitivity cases \cite{ref2}\cite{ref3}.
+
+The stakes extend beyond one classroom demonstration. Clothing colour advice for hot weather often borrows this experiment as proof. Roof colour, car colour and shade cloth claims borrow it too. Those larger systems add wind, sweat, insulation and solar spectrum differences. A fabric square under a lamp cannot settle them directly. It can still teach the first energy-balance step honestly. Separating absorption from emission prevents a useful demonstration becoming a slogan. That educational value justifies the careful audit that follows \cite{ref1}\cite{ref3}.
+
+Readers should also notice what this article does not claim. It does not rank every dye, fibre or commercial fabric. It does not certify a thermometer model or a lamp product. It does not treat declared absorptance values as measured constants. Instead, it maps how conclusions move when inputs move. That map is more durable than any single temperature pair. A teacher can reuse it with local materials and local instruments. Students can then test whether their own values fall inside the predicted ranges \cite{ref4}.
+
+\section{Theoretical Background}
+Radiative heating begins with spectral absorptance, not with a colour name. Absorptance states the fraction of incident radiation absorbed at each wavelength. A lamp spectrum weights those fractions across wavelength. The effective absorptance is therefore a spectrum-weighted average. Black cotton may absorb more than ninety percent of visible lamp power. White cotton may absorb only a third, while reflecting and scattering the rest. Red, yellow and blue fabrics fall between those values for many lamp spectra. Their order can change when the lamp spectrum changes \cite{ref1}\cite{ref5}.
+
+Kirchhoff law is often quoted too loosely in school discussions. In its careful form, spectral emissivity equals spectral absorptance under matching conditions. Wavelength, direction and temperature must match for the simple equality. Visible absorptance under a lamp does not equal longwave emissivity from warm cloth. The wavelengths differ by more than an order of magnitude. The source temperatures also differ greatly. A filament near 2800 kelvin has peak emission near one micrometre. Fabric near 300 kelvin has peak emission near ten micrometres \cite{ref2}\cite{ref5}.
+
+Wien displacement law makes that spectral separation concrete. Peak wavelength falls as absolute temperature rises. Sunlight peaks near half a micrometre, in the visible band. A hot filament peaks in the near infrared, just beyond visible red. A light-emitting diode lamp emits mainly visible light, with little radiant infrared. Warm cloth emits thermal infrared far beyond the visible band. The eye judges the first bands, while the thermometer senses the last band. Colour names therefore cannot settle emissivity by themselves \cite{ref6}.
+
+Once lamp power is absorbed, the fabric must lose energy to its surroundings. Convection carries heat into air touching both faces. Thermal radiation leaves both faces toward cooler room surfaces. Conduction can move heat into a table, board or hand beneath the cloth. Evaporation can remove energy if the fabric holds moisture. At steady state, absorbed power equals the sum of those losses. Temperature rises until losses grow enough to balance absorption. A larger absorptance then gives a larger steady rise, other factors being equal \cite{ref1}\cite{ref7}.
+
+A linear loss coefficient is a useful first model for small temperature rises. It combines convection, linearized radiation and some backing conduction. Radiative loss alone contributes roughly five to six watts per square metre per kelvin. That estimate uses emissivity near 0.92 near room temperature. Natural convection from a small horizontal surface adds a comparable term. Two exposed faces lose more than one face pressed against insulation. Air currents from a fan or open window increase the loss coefficient. The same black cloth can therefore show very different rises in different rooms \cite{ref1}\cite{ref7}.
+
+The transient response adds another layer to the comparison. Fabric temperature does not jump instantly to its steady value. Areal heat capacity states how much energy raises one square metre by one kelvin. Thin cotton has a small areal heat capacity and warms quickly. Thick denim stores more energy and warms more slowly. A backing board can absorb heat and stretch the response further. Equal waiting times are fair only when time constants are similar. Otherwise, the test compares progress toward equilibrium, not equilibrium itself \cite{ref1}.
+
+An infrared thermometer measures radiance within its own spectral band. Most handheld units respond roughly between eight and fourteen micrometres. That band sits near the emission peak of room-temperature objects. The received signal includes emitted radiation from the fabric. It also includes room radiation reflected by the fabric surface. For an opaque surface, reflectivity in that band is one minus emissivity. Matte cotton with emissivity near 0.92 reflects only a small share. A shiny metallic print with lower emissivity reflects much more \cite{ref3}\cite{ref4}.
+
+The instrument then inverts a radiation law using its emissivity setting. If the setting matches the surface, apparent temperature matches true temperature. If the setting is too high, the instrument usually under-reads a warm surface. If the setting is too low, it can over-read. Reflected ambient radiation softens or shifts those errors. Better instruments let users enter reflected apparent temperature. Cheap units may fix emissivity near 0.95 and hide the assumption. Standards for infrared examination therefore demand known surface conditions \cite{ref8}.
+
+Brightness temperature is the temperature of an ideal blackbody giving the same radiance. Real surfaces generally have brightness temperature below true temperature in the thermal band. Reflected surroundings pull the brightness temperature toward room temperature. Calibration scales for infrared brightness temperature treat this carefully in precision work \cite{ref9}. A school thermometer is far less exact than a national laboratory radiometer. Still, the same physics governs its reading. Temperature measurement reviews warn against treating any sensor output as self-interpreting \cite{ref10}.
+
+Contact thermometers avoid emissivity assumptions but introduce their own errors. A taped thermocouple can shade the fabric from the lamp. Its wires can conduct heat away from the junction. Poor contact can leave an air gap under the sensor. A thin sensor under the fabric measures a different location. Those problems do not make contact checks useless. They mean agreement within a kelvin or two is already informative. Disagreement should trigger investigation, not automatic trust in either device \cite{ref10}.
+
+Fabric structure complicates any single absorptance value. Yarns scatter light between fibres before absorption occurs. A loose weave lets some lamp radiation pass through holes. Dark backing beneath white cloth can absorb transmitted light and warm the cloth. Pale backing beneath black cloth matters less, because little light passes through. Surface pile changes convection and the viewed emitting layer. Moisture darkens many fabrics and adds evaporative cooling. A colour label alone cannot capture those material differences \cite{ref5}\cite{ref7}.
+
+Angular effects add one more refinement to the radiation picture. Lamp light rarely strikes every yarn at normal incidence. Fibre cylinders present a range of local angles. Grazing incidence raises reflectance for smooth surfaces. Rough textile geometry traps some reflected light between yarns. Multiple scattering gives photons several chances to be absorbed. Effective absorptance of cloth can therefore exceed flat-film absorptance of its dye. Viewing angle likewise changes apparent emissivity for smoother coatings. Matte textiles soften both effects without removing them \cite{ref5}\cite{ref6}.
+
+Thermal conduction inside the fabric is usually fast across its thickness. A cotton layer is thin, so front and back temperatures stay close. Thick fleece or folded cloth breaks that simplification. Its lamp-facing surface can run hotter than its underside. An infrared meter sees only the outer emitting layer. A contact sensor underneath reports a cooler location. Neither reading is wrong, because they sample different places. Reporting sensor position resolves the apparent disagreement \cite{ref1}\cite{ref10}.
+
+Natural convection depends on orientation as well as temperature difference. A horizontal warm surface facing upward sheds rising air readily. The underside of that same fabric traps a warmer air layer. Vertical cloth drives a rising boundary layer along its face. Small squares also lose heat from their edges. Those edge losses grow as square size shrinks. Equal size and orientation therefore belong in the control list. The lumped loss coefficient absorbs these details into one declared range \cite{ref7}\cite{ref11}.
+
+\section{Approach}
+The method is a declared composite analysis with explicit inputs and repeatable arithmetic. No real fabric was measured for this article. No classroom observation is reported as data. The approach instead asks what physics predicts under stated conditions. That choice keeps the audit honest about evidence. It also lets readers replace each input with values from their own setup. Heat-transfer references supply the energy-balance framework \cite{ref1}\cite{ref11}. Radiation references supply absorptance, emissivity and brightness-temperature relations \cite{ref2}\cite{ref5}.
+
+Step one defines the lamp and geometry. Irradiance at the fabric plane is declared as 600 watts per square metre. That value represents a strong close lamp, not ordinary room lighting. Fabric squares measure ten centimetres by ten centimetres. Room air and surrounding surfaces begin at twenty-five degrees Celsius. The lamp spectrum is treated as visible-rich in the central case. A filament-lamp sensitivity case later allows more near-infrared power. Distance enters through irradiance, so no brand or wattage claim is needed \cite{ref11}.
+
+Step two assigns effective absorptance values for six fabrics. Black cotton receives 0.92 and dark blue denim receives 0.85. Red cotton receives 0.65 and yellow cotton receives 0.50. White cotton receives 0.35 and white polyester receives 0.30. These are declared audit inputs within plausible matte-fabric ranges. They are not presented as universal constants for those colours. Dye, weave and lamp spectrum can move each value. The sensitivity analysis therefore varies absorptance and loss coefficient together \cite{ref1}\cite{ref5}.
+
+Step three applies a steady energy balance to each fabric. Absorbed flux equals absorptance multiplied by irradiance. Temperature rise equals absorbed flux divided by total loss coefficient. The central loss coefficient is eighteen watts per square metre per kelvin. Sensitivity cases use twelve, twenty-five and thirty-five in the same units. The low case resembles still air with weak backing loss. The high case resembles moving air or strong contact with a board. This bracket matters more than false precision in one central value \cite{ref7}\cite{ref11}.
+
+Step four estimates transient response with a lumped thermal model. Areal mass ranges from 0.12 to 0.40 kilograms per square metre. Specific heat capacity is declared near 1300 joules per kilogram per kelvin for cotton. Areal heat capacity is the product of those two quantities. Time constant equals areal heat capacity divided by loss coefficient. After one time constant, the rise reaches about sixty-three percent of steady state. After three time constants, it reaches about ninety-five percent \cite{ref1}.
+
+Step five models the infrared reading separately from true temperature. True fabric temperatures span thirty-five, forty-five and fifty-five degrees Celsius. Surface emissivity values span 0.95, 0.90, 0.80 and a shiny-print value of 0.60. Instrument settings of 0.95 and 1.00 are compared. Reflected radiation comes from surroundings at twenty-five degrees Celsius. The calculation uses a broadband fourth-power approximation for transparency. Real band-limited instruments differ in detail, not in the direction of the effect \cite{ref3}\cite{ref4}.
+
+Step six compares failure modes that a single reading can hide. Cases include metallic print, dark backing under white cloth and unequal fabric thickness. Other cases include moving air, a filament lamp and a damp fabric square. Each case changes one declared factor at a time. That discipline shows whether the colour ranking survives. It also shows when the ranking survives but the size of the gap changes. A result is called robust only when its direction survives the full bracket \cite{ref2}\cite{ref10}.
+
+Selection criteria for references favoured recognised heat-transfer and thermometry sources. Textbooks establish the governing equations and material-property reasoning. Infrared imaging texts establish emissivity and reflected-radiation errors. A temperature-measurement review establishes sensor-comparison caution. No reference is used as evidence for the declared fabric values themselves. Those values remain assumptions, clearly labelled as such. This distinction prevents citation decoration from masquerading as measurement. General physics background follows standard undergraduate treatments \cite{ref12}.
+
+Analysis checks were built into the arithmetic. Absorbed flux cannot exceed incident irradiance for passive fabric. Steady rise must fall when loss coefficient rises. Apparent temperature must equal true temperature when settings match emissivity. Lower surface emissivity must pull apparent temperature toward room temperature. Longer waiting time must move temperature toward steady state. Any table entry violating those checks would signal an error. The tables were computed from the stated equations, not copied from a product claim \cite{ref11}\cite{ref12}.
+
+Reproducibility requires the declared values to travel with the results. Tables therefore repeat irradiance, loss coefficient and room temperature. Apparent-temperature entries repeat emissivity setting and surroundings. A reader who changes one input can recompute every entry. Spreadsheet arithmetic is enough for the steady and transient models. The fourth-power infrared relation needs only a calculator with powers. No proprietary software or hidden calibration file is involved. Transparency is part of the method, not an optional appendix \cite{ref3}\cite{ref11}.
+
+Exclusion rules were also fixed before interpreting outcomes. Metallic prints were excluded from the matte-cotton conclusion. Wet fabric was excluded from the dry steady-state table. Unequal backing was excluded from the central colour comparison. Those exclusions do not hide inconvenient cases. Each excluded case returns later as a named sensitivity test. That structure keeps the central claim clean and its limits visible. Good experimental reporting follows the same pattern \cite{ref8}\cite{ref10}.
+
+\section{Development and Discussion}
+The central steady-state results support the basic colour-heating claim. Black cotton absorbs 552 watts per square metre from the declared lamp. White cotton absorbs 210 watts per square metre under the same irradiance. The absorbed-power gap is therefore 342 watts per square metre. With the central loss coefficient, black cotton rises about 30.7 kelvin. White cotton rises about 11.7 kelvin. Their steady temperatures are near 55.7 and 36.7 degrees Celsius. The predicted gap is about nineteen kelvin \cite{ref1}\cite{ref11}.
+
+Intermediate colours fill the space between those extremes. Dark blue denim absorbs 510 watts per square metre and rises 28.3 kelvin. Red cotton absorbs 390 watts per square metre and rises 21.7 kelvin. Yellow cotton absorbs 300 watts per square metre and rises 16.7 kelvin. White polyester absorbs 180 watts per square metre and rises 10.0 kelvin. The ordering follows declared absorptance exactly, because other factors are held equal. Real fabrics would blur that neat ladder through mass and weave differences \cite{ref5}.
+
+Loss conditions change the size of the gap without reversing it. With a loss coefficient of twelve, black cotton rises 46.0 kelvin. White cotton rises 17.5 kelvin in that still-air case. With a coefficient of twenty-five, the rises fall to 22.1 and 8.4 kelvin. With thirty-five, they fall to 15.8 and 6.0 kelvin. Moving air therefore shrinks the reported colour effect strongly. A fan, open window or cold backing can dominate casual comparisons \cite{ref7}.
+
+This sensitivity exposes a common reporting weakness. A student may report that black cloth was nineteen degrees hotter. That statement silently assumes one lamp distance and one air condition. Another group may find a ten-degree gap with the same fabrics. Both groups can be honest while describing different thermal systems. The transferable result is the ratio and mechanism, not one universal gap. Absorptance ratio near 2.6 explains why black cotton rises much more. Loss coefficient explains why the absolute gap moves \cite{ref1}.
+
+Waiting time creates a second reporting weakness. Thin cotton with areal mass 0.15 kilograms per square metre has a time constant near eleven seconds. It reaches about ninety-five percent of steady rise in roughly thirty-three seconds. Heavier fabric at 0.40 kilograms per square metre has a time constant near twenty-nine seconds. It needs about eighty-seven seconds for the same fraction. A thirty-second test can therefore understate thick dark denim. A fair test either waits several minutes or records the full warming curve \cite{ref1}\cite{ref11}.
+
+Backing can quietly rewrite the experiment. White cloth over a black board is not only white cloth. Transmitted lamp light warms the board beneath it. The board then conducts and radiates heat back into the cloth. White cloth over foam insulation behaves differently again. Black cloth on a metal tray loses heat into the tray. Comparing fabrics on different supports compares support systems too. Identical backing is a basic control, not a refinement \cite{ref7}.
+
+Moisture adds a competing effect that colour cannot explain. Damp cotton looks darker, so it may absorb more lamp power. Evaporation simultaneously removes energy from the wet fibres. The net temperature can rise more slowly than dry white cotton. As drying proceeds, the same square can warm faster. A single early reading would miss that changing balance. Mass before and after heating would reveal water loss. Few school versions of the experiment record that variable \cite{ref11}.
+
+The infrared reading tells a different, narrower story. For matte cotton emissivity near 0.90, a meter set to 0.95 under-reads modestly. At a true fifty-five degrees, apparent temperature is about 53.6 degrees. At a true forty-five degrees, apparent temperature is about 44.0 degrees. At a true thirty-five degrees, apparent temperature is about 34.5 degrees. The bias grows as fabric temperature moves away from room temperature. It remains near one or two kelvin across the central range \cite{ref3}\cite{ref4}.
+
+A meter fixed at emissivity 1.00 under-reads a little more. True fifty-five degrees appears near 52.4 degrees for emissivity 0.90. True forty-five degrees appears near 43.2 degrees. True thirty-five degrees appears near 34.0 degrees. Those errors do not erase a nineteen-kelvin black-white gap. They do matter when students compare similar colours. A one-kelvin ranking between red and blue fabric could be instrument bias. Small differences demand better control than large ones \cite{ref4}\cite{ref10}.
+
+Crucially, black and white matte cotton can share similar longwave emissivity. Suppose both have emissivity 0.92 while visible absorptance differs greatly. The thermometer then applies nearly the same correction to both. Its reported gap stays close to the true temperature gap. Colour heating is real, and the reading is broadly fair. This finding rejects a tempting overcorrection. Not every infrared difference is an emissivity artefact. For ordinary cloth, absorptance does most of the work \cite{ref2}\cite{ref3}.
+
+The shiny-print case breaks that reassurance. A metallic design can have thermal emissivity near 0.60 in the declared extreme. At a true fifty-five degrees, a meter set to 0.95 reads about 44.9 degrees. The under-reading exceeds ten kelvin. At a true forty-five degrees, it reads about 38.1 degrees. Such a print could look cooler than plain white cotton while truly being hotter. Glitter, foil lettering and glossy coatings deserve separate treatment. Matte fabric conclusions must not be extended to them \cite{ref3}\cite{ref8}.
+
+Reflected room radiation explains part of that shiny-surface error. Low emissivity means high reflectivity for an opaque surface. The detector receives reflected radiation from walls, ceiling and operator. Those surroundings are cooler than the heated fabric. Apparent temperature is pulled toward the room value. A hot nearby lamp housing in the reflection path could pull it upward. Geometry therefore matters for glossy surfaces. Matte cotton largely avoids this hall-of-mirrors problem \cite{ref4}\cite{ref9}.
+
+Spot size creates another quiet source of error. Handheld thermometers average radiation over a circular spot. The spot grows with distance from the fabric. A small square viewed from far away shares its spot with the table. The display then mixes fabric and background radiance. Laser pointers mark the centre, not the full measurement area. Moving closer, within safe limits, reduces that mixing. Filling the field of view is standard infrared practice \cite{ref8}.
+
+Lamp spectrum can reorder intermediate colours. A visible-rich diode lamp rewards dark visible dyes. A filament lamp sends much power into the near infrared. Some dyes that look dark visibly become more transparent there. Some pale fabrics absorb more near-infrared than expected. Black carbon-based pigment usually stays absorbing across both bands. White titanium-dioxide pigment usually stays reflective across much of both. Middle colours are the least portable between lamp types. Naming the lamp type is therefore part of the result \cite{ref5}\cite{ref6}.
+
+Distance changes irradiance and can overwhelm colour. Halving lamp distance can raise irradiance severalfold for a small source. A white square moved closer can outheat a black square farther away. Unequal distance also changes viewing angle and spot size. The audit holds irradiance equal to isolate fabric properties. A classroom test must fix lamp height and square positions. Swapping positions and repeating the test checks uneven illumination. That simple reversal catches many hidden gradients \cite{ref11}\cite{ref12}.
+
+A stronger school protocol follows directly from these findings. Use equal-size squares with similar mass and weave. Place them on identical pale insulating backing. Fix lamp distance and allow several minutes for warming. Record temperature every fifteen seconds instead of once. Set emissivity near 0.95 for matte cloth and state the setting. Check one square with a thin contact sensor. Swap positions, repeat the run, and report both gaps \cite{ref8}\cite{ref10}.
+
+The evidence also sets limits on dramatic claims. Black cotton does not absorb unlimited energy from a lamp. Its absorbed flux cannot exceed incident irradiance. Its temperature stops rising when losses balance absorption. White cotton does not stay at room temperature under strong light. It absorbs a minority share and still warms noticeably. The honest contrast is large but finite. Energy conservation disciplines both exaggeration and denial \cite{ref1}\cite{ref12}.
+
+Uncertainty should be reported as a range, not hidden by decimal places. Absorptance uncertainty of 0.05 changes absorbed flux by thirty watts per square metre. That shifts steady rise by about 1.7 kelvin at the central loss coefficient. Loss-coefficient uncertainty moves the result even more. Emissivity uncertainty adds roughly one kelvin for matte cloth. A reported gap of nineteen kelvin might reasonably span fourteen to twenty-five. The direction is robust, while the exact gap is conditional \cite{ref4}\cite{ref10}.
+
+A worked classroom comparison shows how the ledgers combine. Suppose black cotton truly reaches 55.7 degrees and white cotton reaches 36.7 degrees. With emissivity 0.92 for both and a meter set to 0.95, readings stay close. The black square reads roughly one kelvin low. The white square reads well under one kelvin low. The reported gap remains near eighteen kelvin instead of nineteen. Students would correctly conclude that black cloth heated far more. They would slightly understate the true gap \cite{ref3}\cite{ref4}.
+
+Now change only the black square to a foil-printed design. Its true temperature might still approach the middle fifties. The meter could nevertheless display a value in the middle forties. White matte cotton nearby might display the middle thirties. The ranking survives, but the gap shrinks dramatically. A foil design on red fabric could even fall below white cotton on display. That reversal would be an instrument-surface artefact, not cooler cloth. Surface finish must therefore be recorded beside colour \cite{ref8}.
+
+Position swapping protects against a different artefact. Lamp beams are rarely uniform across a table. One side may receive ten or twenty percent more irradiance. That difference shifts steady rise by several kelvin for black cloth. Swapping squares and averaging both runs cancels much of the gradient. Reporting only the first run leaves the gradient inside the colour effect. Repetition with reversal is cheap and highly informative. It deserves a place in the standard school protocol \cite{ref10}\cite{ref11}.
+
+Graphing the warming curve teaches more than two final numbers. Early slope reflects absorbed power divided by areal heat capacity. Curvature reflects growing losses as temperature rises. Plateau height reflects the steady energy balance. Students can estimate time constant directly from the curve. Thick and thin fabrics then differ visibly in shape, not only endpoint. That graph also reveals lamp warm-up and accidental shading. A single reading hides every one of those diagnostics \cite{ref1}\cite{ref12}.
+
+Safety deserves a brief, explicit note in any real version. Strong lamps can make dark fabric surprisingly hot. Fifty-five degrees Celsius can discomfort skin during prolonged contact. Lamp housings and nearby paper or plastic add separate hazards. Supervision, distance and cooling time belong in the lesson plan. The declared composite case is not an instruction to maximise temperature. Moderate irradiance still shows the colour effect clearly. Good physics teaching does not need the hottest possible square \cite{ref11}.
+
+\section{Conclusion}
+The objective of this audit was to separate colour heating from infrared reading error. Black cloth and white cloth under one lamp formed the test scene. A single infrared thermometer reading was not accepted as self-explaining proof. The method used declared irradiance, absorptance, loss coefficient, emissivity setting and waiting time. That transparency is the main contribution of the analysis. It shows which parts of the classroom claim survive scrutiny. It also shows which parts depend on hidden setup choices.
+
+The results support a real and large heating difference for matte cotton. Black cotton absorbed about 552 watts per square metre in the central case. White cotton absorbed about 210 watts per square metre. Steady rises were about 30.7 kelvin and 11.7 kelvin. Moving air, backing and fabric mass changed the size of that gap. They did not reverse the ranking under equal declared conditions. Colour mainly changes absorbed lamp power, as the conclusion of the abstract stated.
+
+The infrared reading was broadly fair for ordinary black and white cotton. Both can have thermal emissivity near 0.90 to 0.95. Emissivity setting error changed central readings by roughly one or two kelvin. That bias cannot explain a nineteen-kelvin temperature gap. A shiny metallic print was the important exception. Its apparent temperature could under-read by near ten kelvin. Surroundings, spot size and reflected radiation then become decisive.
+
+A defensible investigation must therefore report more than two display numbers. Lamp spectrum, distance, backing, waiting time and thermometer setting belong in the record. Fabric mass, weave, moisture and position swapping also belong there. Contact-temperature checks help separate heating from instrument bias. With those controls, the experiment teaches energy balance and measurement physics together. Without them, it teaches only that dark cloth often feels warmer. The stronger lesson is available, and it costs no extra equipment.
+
+The audit also clarifies what evidence would strengthen the claim further. Measured spectral absorptance for each fabric would replace declared values. A calibrated contact sensor would anchor true surface temperature. Recorded warming curves would separate mass effects from steady effects. Repeated position swaps would bound lamp non-uniformity. Those additions would turn a demonstration into a genuine investigation. They would also let students quantify uncertainty instead of quoting display digits. That progression matches the scientific-investigation purpose behind the original fabric experiment.
+
+Finally, the black cloth and white cloth contrast should be stated with its conditions. Under equal strong lamp irradiance, black cotton absorbs far more power. It reaches a substantially higher steady temperature than white cotton. An infrared thermometer reports that difference fairly for matte surfaces. Emissivity setting, surroundings and shiny finishes can still bias individual readings. Waiting time, backing, moisture and moving air can resize the gap. Stated that way, the conclusion is accurate, transferable and testable. That is the standard a school physics claim should meet.
+
+In short, the objective, method, results and conclusion point the same way. Colour heating is genuine, but one infrared reading is not the whole evidence. Absorbed lamp power explains the large black-white temperature difference. Emissivity setting and surroundings explain smaller reading biases for matte cloth. Shiny finishes, backing, moisture, moving air and waiting time explain the exceptions. Reporting those conditions turns a quick display number into physics. That is the defensible statement this audit set out to produce.
+
+Teachers can keep the demonstration simple without keeping it simplistic. Two matte squares, one fixed lamp and one stated emissivity setting are enough. A warming curve, a position swap and a contact check complete the evidence. Students then see absorption, emission, reflection and uncertainty in one scene. Few inexpensive experiments connect so many core ideas so directly.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared steady-state fabric heating at irradiance 600 watts per square metre and loss coefficient 18 watts per square metre per kelvin, from room temperature 25 degrees Celsius. Source: Computed from absorbed flux equals absorptance times irradiance and temperature rise equals absorbed flux divided by loss coefficient, using declared inputs in the Approach.}\begin{tabularx}{\linewidth}{>{\hsize=0.979\hsize\raggedright\arraybackslash}X>{\hsize=0.979\hsize\raggedright\arraybackslash}X>{\hsize=0.997\hsize\raggedright\arraybackslash}X>{\hsize=0.979\hsize\raggedright\arraybackslash}X>{\hsize=1.065\hsize\raggedright\arraybackslash}X}\toprule Fabric & Absorptance & Absorbed flux (W/m2) & Rise (K) & Steady temperature (C) \\ Black cotton & 0.92 & 552 & 30.7 & 55.7 \\ Dark blue denim & 0.85 & 510 & 28.3 & 53.3 \\ Red cotton & 0.65 & 390 & 21.7 & 46.7 \\ Yellow cotton & 0.50 & 300 & 16.7 & 41.7 \\ White cotton & 0.35 & 210 & 11.7 & 36.7 \\ White polyester & 0.30 & 180 & 10.0 & 35.0 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Apparent infrared temperature in degrees Celsius by true temperature and surface emissivity, with meter emissivity setting 0.95 and surroundings at 25 degrees Celsius. Source: Computed with the broadband fourth-power radiation approximation stated in the Approach; declared composite cases, not instrument measurements.}\begin{tabularx}{\linewidth}{>{\hsize=1.014\hsize\raggedright\arraybackslash}X>{\hsize=0.996\hsize\raggedright\arraybackslash}X>{\hsize=0.996\hsize\raggedright\arraybackslash}X>{\hsize=0.996\hsize\raggedright\arraybackslash}X>{\hsize=0.996\hsize\raggedright\arraybackslash}X}\toprule True temperature (C) & Emissivity 0.95 & Emissivity 0.90 & Emissivity 0.80 & Emissivity 0.60 \\ 35 & 35.0 & 34.5 & 33.5 & 31.4 \\ 45 & 45.0 & 44.0 & 42.1 & 38.1 \\ 55 & 55.0 & 53.6 & 50.8 & 44.9 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Sensitivity of steady temperature rise in kelvin to total loss coefficient for black and white cotton at declared irradiance. Source: Computed from the steady energy balance in the Approach with absorptance 0.92 for black cotton and 0.35 for white cotton.}\begin{tabularx}{\linewidth}{>{\hsize=1.108\hsize\raggedright\arraybackslash}X>{\hsize=0.981\hsize\raggedright\arraybackslash}X>{\hsize=0.981\hsize\raggedright\arraybackslash}X>{\hsize=0.931\hsize\raggedright\arraybackslash}X}\toprule Loss coefficient (W/m2 K) & Black cotton rise (K) & White cotton rise (K) & Gap (K) \\ 12 & 46.0 & 17.5 & 28.5 \\ 18 & 30.7 & 11.7 & 19.0 \\ 25 & 22.1 & 8.4 & 13.7 \\ 35 & 15.8 & 6.0 & 9.8 \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Absorbed flux: q_abs = alpha * E, with alpha effective absorptance and E irradiance in watts per square metre\end{equation}
+\begin{equation}Steady temperature rise: delta T = q_abs / U, with U total loss coefficient in watts per square metre per kelvin\end{equation}
+\begin{equation}Transient response: delta T(t) = delta T_steady * (1 - exp(-t/tau)), with tau the thermal time constant\end{equation}
+\begin{equation}Time constant: tau = m_areal * c / U, with m_areal in kilograms per square metre and c specific heat capacity\end{equation}
+\begin{equation}Wien peak: lambda_max = 2898 / T, with lambda in micrometres and T in kelvin\end{equation}
+\begin{equation}Infrared signal balance: epsilon_set * T_app^4 + (1 - epsilon_set) * T_room^4 = epsilon * T_true^4 + (1 - epsilon) * T_room^4\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved in this article; the fabric and lamp scene is a declared composite construction, and no real classroom, product or person is described or measured.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly available; all numerical values are computed from the stated declared inputs and equations in the text and tables, and no observational data were generated.
+\paragraph{Author Contributions} The author conceived, wrote and revised the article.
+\paragraph{License} This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0).
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Bergman, T. L.; Lavine, A. S.; Incropera, F. P.; DeWitt, D. P. (2011). Fundamentals of Heat and Mass Transfer. \textit{Wiley}. \url{https://www.wiley.com/}
+\bibitem{ref2} Modest, M. F.; Mazumder, S. (2021). Radiative Heat Transfer. \textit{Academic Press}. \url{https://www.elsevier.com/}
+\bibitem{ref3} Vollmer, M.; Möllmann, K.-P. (2017). Infrared Thermal Imaging: Fundamentals, Research and Applications. \textit{Wiley-VCH}. \url{https://www.wiley.com/}
+\bibitem{ref4} Minkina, W.; Dudzik, S. (2009). Infrared Thermography: Errors and Uncertainties. \textit{Wiley}. \url{https://www.wiley.com/}
+\bibitem{ref5} Siegel, R.; Howell, J. R. (2002). Thermal Radiation Heat Transfer. \textit{Taylor and Francis}. \url{https://www.taylorfrancis.com/}
+\bibitem{ref6} Hecht, E. (2017). Optics. \textit{Pearson}. \url{https://www.semanticscholar.org/}
+\bibitem{ref7} Lienhard, J. H. IV; Lienhard, J. H. V (2019). A Heat Transfer Textbook. \textit{Phlogiston Press}. \url{https://ahtt.mit.edu/}
+\bibitem{ref8} ASTM International (2014). Standard Guide for Examining Electrical and Mechanical Equipment with Infrared Thermography. \textit{ASTM E1933}. \url{https://www.astm.org/}
+\bibitem{ref9} Monte, C.; Holland, L. (2010). Common scale for infrared brightness temperature with applications to earth observation. \textit{International Journal of Thermophysics}. \href{https://doi.org/10.1007/s10765-010-0838-2}{https://doi.org/10.1007/s10765-010-0838-2}
+\bibitem{ref10} Childs, P. R. N.; Greenwood, J. R.; Long, C. A. (2000). Review of temperature measurement. \textit{Review of Scientific Instruments}. \href{https://doi.org/10.1063/1.1285882}{https://doi.org/10.1063/1.1285882}
+\bibitem{ref11} Çengel, Y. A.; Ghajar, A. J. (2020). Heat and Mass Transfer: Fundamentals and Applications. \textit{McGraw Hill}. \url{https://www.semanticscholar.org/}
+\bibitem{ref12} Young, H. D.; Freedman, R. A. (2020). University Physics with Modern Physics. \textit{Pearson}. \url{https://www.semanticscholar.org/}
+\end{thebibliography}
+\end{document}
