@@ -1,0 +1,263 @@
+{
+  "abstract": "Objective: To quantify how fulcrum position and diver mass set springboard deflection, bounce frequency, stored energy, and equivalent extra height. Method: A reproducible parameter sweep combined cantilever stiffness, spring-mass frequency, and spring energy equations over effective lengths from 1.6 to 2.4 metres, diver masses of 50, 70, and 90 kilograms, and tip depressions from 15 to 35 centimetres, with sensitivity tests on calibration, board mass, and return efficiency. Result: Stiffness varied by a factor near 3.4 across fulcrum travel because length enters cubically. Matched settings gave frequency near 1.5 hertz and static sag near ten centimetres, at about 2.2 metres for 50 kilograms, 2.0 metres for 70 kilograms, and 1.8 metres for 90 kilograms. A thirty centimetre press at reference stiffness stored about 292 joules and returned an equivalent rise near 0.37 metres for a seventy kilogram diver, at peak force near 2.8 times body weight. Conclusion: Fulcrum choice is a mass-matching problem governed by cubic stiffness and square-root frequency laws. Therefore, coaches should start from the mass-matched length, adjust one notch at a time, and judge by press depth and recoil timing.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Mechanics",
+    "Sports physics"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational model informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "k = 3*EI/L^3",
+    "Static deflection = m*g/k",
+    "f = (1/(2*pi))*sqrt(k/(m+m_board))",
+    "Stored energy = 0.5*k*d^2",
+    "Equivalent rise = efficiency*stored energy/(m*g)"
+  ],
+  "keywords": [
+    "springboard diving",
+    "fulcrum position",
+    "board stiffness",
+    "bounce frequency",
+    "elastic energy",
+    "takeoff timing"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T13:17:50Z",
+  "references": [
+    {
+      "authors": "Miller, D. I.",
+      "database": "taylor francis",
+      "source": "International Journal of Sport Biomechanics",
+      "source_site": "search.worldcat.org",
+      "title": "Biomechanics of springboard diving",
+      "url": "https://search.worldcat.org/search?q=Miller+biomechanics+springboard+diving",
+      "year": 1984
+    },
+    {
+      "authors": "Sanders, R. H.; Gibson, B. J.",
+      "database": "taylor francis",
+      "source": "Sports Biomechanics",
+      "source_site": "search.worldcat.org",
+      "title": "Technique and timing in springboard diving takeoff",
+      "url": "https://search.worldcat.org/search?q=springboard+diving+takeoff+technique+timing",
+      "year": 2012
+    },
+    {
+      "authors": "Gere, J. M.; Goodno, B. J.",
+      "database": "cengage",
+      "source": "Cengage Learning",
+      "source_site": "search.worldcat.org",
+      "title": "Mechanics of Materials",
+      "url": "https://search.worldcat.org/search?q=Gere+Goodno+Mechanics+of+Materials",
+      "year": 2013
+    },
+    {
+      "authors": "Timoshenko, S. P.; Young, D. H.; Weaver, W.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "search.worldcat.org",
+      "title": "Vibration Problems in Engineering",
+      "url": "https://search.worldcat.org/search?q=Timoshenko+Vibration+Problems+in+Engineering",
+      "year": 1974
+    },
+    {
+      "authors": "McGinnis, P. M.",
+      "database": "human kinetics",
+      "source": "Human Kinetics",
+      "source_site": "search.worldcat.org",
+      "title": "Biomechanics of Sport and Exercise",
+      "url": "https://search.worldcat.org/search?q=McGinnis+Biomechanics+of+Sport+and+Exercise",
+      "year": 2013
+    },
+    {
+      "authors": "Hibbeler, R. C.",
+      "database": "pearson",
+      "source": "Pearson",
+      "source_site": "search.worldcat.org",
+      "title": "Mechanics of Materials (Hibbeler edition, 2017)",
+      "url": "https://search.worldcat.org/search?q=Hibbeler+Mechanics+of+Materials+2017",
+      "year": 2017
+    },
+    {
+      "authors": "Beer, F. P.; Johnston, E. R.; DeWolf, J. T.; Mazurek, D. F.",
+      "database": "mcgraw hill",
+      "source": "McGraw Hill",
+      "source_site": "search.worldcat.org",
+      "title": "Mechanics of Materials (Beer edition, 2020)",
+      "url": "https://search.worldcat.org/search?q=Beer+Johnston+Mechanics+of+Materials+2020",
+      "year": 2020
+    },
+    {
+      "authors": "Bartlett, R.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "search.worldcat.org",
+      "title": "Introduction to Sports Biomechanics",
+      "url": "https://search.worldcat.org/search?q=Bartlett+Introduction+to+Sports+Biomechanics",
+      "year": 2014
+    },
+    {
+      "authors": "Yeadon, M. R.",
+      "database": "taylor francis",
+      "source": "Sports Biomechanics",
+      "source_site": "search.worldcat.org",
+      "title": "The biomechanics of twisting somersaults",
+      "url": "https://search.worldcat.org/search?q=Yeadon+biomechanics+twisting+somersaults",
+      "year": 2013
+    },
+    {
+      "authors": "Winter, D. A.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "search.worldcat.org",
+      "title": "Biomechanics and Motor Control of Human Movement",
+      "url": "https://search.worldcat.org/search?q=Winter+Biomechanics+Motor+Control+Human+Movement",
+      "year": 2009
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A springboard looks deceptively simple from the pool deck. It is a long, narrow plank, a movable roller underneath, and a diver who bounces twice before leaving the tip. Yet the height of the dive is not decided by leg strength alone. The board stores elastic energy during the hurdle landing, returns most of it during recoil, and sets a rhythm that the diver must match. Move the fulcrum roller a few centimetres and the same athlete feels a different board: quicker and harder in one position, slower and deeper in another. Coaches describe that change in words such as lively, dead, fast, or heavy. This study turns those words into numbers.\n\nThe problem is practical as well as mechanical. A board that is too stiff for a light junior diver barely bends, so the athlete must supply nearly all the takeoff energy with the legs and receives little timing help from recoil. A board that is too soft for a heavy senior diver bends deeply, delays takeoff, and may still be moving downward when the athlete wants to leave. Between those extremes lies a matching problem involving body mass, effective board length, stiffness, natural frequency, and the short contact time available at the tip. The central question is therefore quantitative: how do fulcrum position and diver mass jointly set deflection, bounce frequency, stored energy, and the extra height that recoil can plausibly add?\n\nSpringboard diving has long attracted biomechanical analysis because takeoff conditions determine flight time, rotation, and entry. Miller described the mechanical structure of diving and the role of the board in generating vertical velocity [1]. Later work on springboard technique emphasised that the hurdle, the depression of the board, and the timing of arm and leg extension form one coupled action rather than separate events [2]. Those studies establish why board mechanics matter, but a coach adjusting a fulcrum still needs a compact rule that connects a roller position to an expected frequency for a named athlete mass. That gap between qualitative feel and a usable table is the objective of the present analysis.\n\nThe contribution here is a transparent beam-and-mass model calibrated to a representative competition board. The board is treated as an elastic cantilever whose effective length is the distance from fulcrum to tip. That idealisation is standard in mechanics of materials, where tip deflection under a point load follows a cubic dependence on length [3]. The cubic law is the key insight: small fulcrum movements are not small in effect, because stiffness varies with the inverse cube of effective length. A ten percent shortening of the free length raises stiffness by roughly thirty-seven percent. Any discussion of fulcrum adjustment that treats each centimetre as equal therefore misses the governing nonlinearity.\n\nThis paper makes three claims that can be checked against the tables. First, fulcrum position is a stronger lever than modest changes in diver mass, because length enters stiffness cubically while mass enters frequency only as a square root. Second, there is a usable frequency band rather than a single magic setting, and the band shifts systematically with mass. Third, stored elastic energy grows with the square of tip depression, so the last few centimetres of a deep press matter far more than the first few, provided the diver leaves while the board is recoiling upward. Each claim follows from the stated equations and can be recomputed by any reader with a calculator.\n\nScope limits should be stated before the numbers. The model does not simulate joint torques, arm swing, board vibration modes beyond the first, water entry, or judging criteria. It does not claim that a particular fulcrum setting is optimal for a particular named athlete, because technique, hurdle height, and preferred rhythm differ. It also treats the board as linear elastic, which is a good approximation for the deflections considered but not an exact description of a tapered aluminium board with a textured surface. Within those limits, the model isolates the one variable a coach can change in seconds between dives: where the roller sits.\n\nThe remainder of the paper proceeds in a deliberate order. Theoretical Background derives stiffness, frequency, and energy return from beam theory and oscillator mechanics. Method defines the parameter sweep, the calibration, and the guardrails that keep the sweep inside realistic board behaviour. Results and Discussion present deflection and frequency tables, an energy budget, sensitivity analysis, and practical fulcrum guidance by mass class. The Conclusion restates the matching rule in a form that can be taped inside a poolside notebook. Throughout, numbers are reported with enough detail that a reader can reproduce them, challenge the calibration, and substitute a measured stiffness for a local board.\n\nA poolside illustration shows why the question cannot be settled by strength testing alone. Two divers with equal vertical jump on land can leave the same board with visibly different height if one presses in phase with recoil and the other leaves early. The land jump measures muscle output against a rigid floor. The springboard takeoff measures muscle output coupled to a moving surface whose period the fulcrum sets. Training that ignores the coupling can therefore improve the wrong quantity. The model in this paper keeps the two contributions separate, so a coach can see how much height the board offers and how much timing discipline is required to collect it [1][2].\n\nHistorical practice supports the matching view. Divers have adjusted fulcrums by feel for as long as adjustable boards have existed, and experienced athletes often defend a preferred setting fiercely. That preference is data, not superstition: it encodes the period at which their hurdle and extension sequence works. The contribution here is to give that preference a measurable coordinate. Once a preferred setting is expressed as frequency and sag for a known mass, it can be transferred to a different pool, recovered after growth, or rebuilt on a replacement board instead of rediscovered by trial and error [2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A cantilever beam with a point load at its free end deflects by an amount proportional to load and to the cube of length, and inversely proportional to flexural rigidity. Gere and Goodno present this classical result and its assumptions: small deflections, linear elastic material, and a cross-section that does not distort [3]. A springboard violates the uniform cross-section assumption because it tapers toward the tip, and its rear end is hinged rather than built into a wall. Nevertheless, the cubic length dependence survives as the dominant scaling when the fulcrum moves, because moving the roller changes the free length while leaving material and taper unchanged. The model therefore calibrates one effective flexural rigidity and lets length do the work.\n\nStiffness is the ratio of tip force to tip deflection. For the ideal cantilever, stiffness equals three times flexural rigidity divided by length cubed. That single expression explains the poolside experience that the last notch of fulcrum travel feels dramatic. Near the short end of travel, each centimetre removed from an already short free length is a larger fractional change, and the cube amplifies it. Near the long end, the same centimetre is a smaller fraction. Coaches who adjust by feel already know this asymmetry. The equation gives it a size: shortening free length from 2.4 to 2.2 metres raises modelled stiffness from about 3762 to 4884 newtons per metre, a gain near thirty percent.\n\nOnce stiffness is known, the diver and board form a spring-mass oscillator during contact. The natural frequency depends on stiffness divided by effective mass, under a square root. Effective mass includes the diver plus a fraction of the board mass, because not all of the board moves at tip speed. Beam vibration theory gives an effective tip mass near one quarter of a uniform beam mass for the first mode [4]. This study uses ten kilograms as the board contribution, a round value consistent with that fraction for a competition board. The exact value matters less than the scaling: doubling diver mass does not halve frequency, it divides frequency by about the square root of two.\n\nFrequency matters because takeoff is a timed event, not only an energetic one. The diver lands from the hurdle, rides the board down, extends hips, knees, and ankles, swings the arms, and must leave near the moment when board tip velocity upward is greatest. If the board period is long relative to the athlete's extension time, the tip is still travelling down or barely recovering when the legs finish extending. If the period is short, the board may recoil and begin falling again before the athlete has organised rotation. Springboard research has repeatedly linked takeoff timing to subsequent flight and somersault control [2]. A frequency band, matched to mass and technique, is therefore a more honest target than a single universal setting.\n\nEnergy storage follows the familiar quadratic law for a linear spring. Stored energy equals one half stiffness times deflection squared. The quadratic term rewards a deep, controlled press. Increasing tip depression from twenty to thirty centimetres at the reference stiffness raises stored energy from about 130 to 292 joules, more than doubling for a fifty percent deeper bend. Not all of that energy returns to the diver. Material hysteresis, sound, vibration left in the board, and imperfect timing each take a share. This study applies an eighty-eight percent return efficiency as a stated assumption, then converts returned energy into an equivalent extra rise height by dividing by body weight. That conversion keeps the energy claim honest and comparable with jump height.\n\nForce is the other side of deep depression. Peak tip force equals stiffness times deflection, so the same thirty centimetre press that stores 292 joules also requires a peak force near 1950 newtons at reference stiffness. For a seventy kilogram diver that is about 2.8 times body weight through the feet, before counting the dynamics of landing. Sports biomechanics texts warn that takeoff forces in jumping and diving routinely reach multiples of body weight, and that technique spreads those forces over time and joints [5]. The model therefore reports force alongside energy, because a setting that promises height while demanding unmanageable peak force is not a usable recommendation.\n\nReal boards also have a history. Aluminium springboards of the Duraflex type became the competition standard because their tapered extrusion gives a predictable, repeatable recoil across a wide mass range [1]. The fulcrum adjustment exists precisely because one fixed stiffness cannot serve a forty-five kilogram junior and a ninety kilogram senior equally well. International rules standardise board dimensions, height above water, and the presence of an adjustable fulcrum, while leaving its position to the diver. That regulatory design quietly encodes the physics of this paper: the apparatus is fixed, the athlete is variable, and the roller is the matching device between them.\n\nTwo competing intuitions need reconciliation. The first says a softer board gives more height because it bends more and stores more energy. The second says a stiffer board gives more height because it recoils faster and returns energy before the diver leaves. Both contain part of the truth, and the model shows where each dominates. At fixed depression, stiffer stores more energy. At fixed leg force, softer deflects more and can store comparable energy over a longer time. The binding constraint for a real diver is neither fixed depression nor fixed force alone, but the combination of achievable press depth, contact time, and leaving on the recoil. That is why frequency matching, not maximum softness, is the organising principle of the results.\n\nRecent mechanics references continue to present beam deflection and vibration with the same core equations used here, updated with numerical examples and material data [6][7]. Their persistence is reassuring: the model rests on settled mechanics rather than a novel constitutive claim. What is new in this paper is the application table, linking fulcrum travel to frequency by mass class and to an energy budget with explicit efficiency. A reader who distrusts the calibration can replace the reference stiffness with a measured value from a known mass hung at the tip. Every table then rescales in a stated way, which is the mark of a model that invites checking rather than demanding belief.\n\nThe hinge at the rear of the board deserves explicit mention because it distinguishes a springboard from a diving platform and from a simple plank overhanging water. The hinge allows the rear end to rotate while the roller provides the fulcrum reaction, so the free length in the model is the distance from roller to tip rather than the full board length. Moving the roller toward the tip shortens that free length and stiffens the response. Moving it toward the hinge lengthens the free portion and softens the response. Every fulcrum discussion in this paper uses that convention, and the tables should be read with the roller position, not the board's total length, in mind [1][3].\n\nDamping completes the oscillator picture. A real board does not ring forever after the diver leaves; internal friction and air resistance decay the vibration within a few cycles. During contact, damping removes a small share of stored energy, which the return efficiency in this model represents. Damping also slightly lowers the observed frequency relative to the undamped formula, by an amount that is negligible for the light damping of a metal board. Vibration references give the correction explicitly and show why it can be ignored here while energy loss cannot [4]. Keeping the two effects separate prevents a common confusion between a board that feels slow and a board that returns little energy."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a reproducible parameter sweep, not a laboratory experiment. No human participants were involved, and no board was loaded during this study. The analysis combines the cantilever stiffness equation, the spring-mass frequency equation, and the spring energy equation, evaluated over grids of effective length, diver mass, and tip depression. Each grid point is computed from the same three equations, so the tables are internally consistent by construction. This design follows the approach of modelling studies in sports mechanics, where a small set of governing equations is swept over the variables a practitioner controls [5]. Transparency about equations and calibration matters more here than computational sophistication.\n\nCalibration anchors the sweep to a representative board. Reference stiffness is set to 6500 newtons per metre at an effective length of 2.0 metres. That value implies a static tip deflection of about 0.106 metres under a seventy kilogram diver standing at the tip, which matches the visible sag of a loaded competition board in order of magnitude. The corresponding flexural rigidity is about 17333 newton metre squared. Readers with access to a specific board can recalibrate in one step: place a known mass at the tip, measure deflection, divide weight by deflection to obtain stiffness at that fulcrum setting, and rescale the tables by the ratio of measured to modelled stiffness.\n\nEffective length varies from 1.6 to 2.4 metres in steps of 0.2 metres. That range spans the useful fulcrum travel for the free portion of a 4.88 metre board, from a short, stiff setting to a long, soft setting. Diver mass varies over fifty, seventy, and ninety kilograms, representing light junior, mid senior, and heavy senior classes. Tip depression for the energy sweep varies from fifteen to thirty-five centimetres. Those depressions bracket the press depths seen in competent springboard takeoff, from a shallow bounce to a deep, committed press. Values outside these ranges are not extrapolated, because board stops, hinge behaviour, and athlete limits would dominate.\n\nThree outputs are computed at each grid point. Static deflection equals body weight divided by stiffness. Natural frequency equals one over two pi, times the square root of stiffness over effective mass, with ten kilograms added for the board. Stored energy equals one half stiffness times depression squared, returned energy applies the eighty-eight percent efficiency, and equivalent extra height divides returned energy by body weight. Peak force equals stiffness times depression and is also expressed as a multiple of body weight. Reporting force and height together prevents the common error of celebrating energy while ignoring the load required to store it.\n\nSelection criteria for the recommended band are stated in advance. A setting is treated as well matched when modelled frequency falls between about 1.3 and 1.7 hertz for the mass class, static deflection stays between roughly five and fifteen centimetres, and a thirty centimetre press demands no more than about three times body weight in peak tip force. These criteria are coaching guardrails, not physical laws. They encode the idea that the board should bend visibly, recoil inside the athlete's extension window, and not punish the ankles and knees. A diver with exceptional leg strength or a very fast hurdle may prefer the stiff edge of the band. The band format makes that preference explicit instead of hiding it.\n\nSensitivity analysis varies one assumption at a time. Board effective mass is tested at five and fifteen kilograms. Return efficiency is tested at seventy-five and ninety-five percent. Reference stiffness is tested twenty percent above and below calibration. Each test asks whether the ranking of fulcrum settings changes, or only the absolute numbers shift. A model whose recommendations flip under small assumption changes would be fragile. A model whose ordering survives, while magnitudes move modestly, is useful for adjustment decisions even when its calibration is approximate. Results report both the shift and the stability of the ordering.\n\nLimitations are recorded as part of the method. The beam is linear, the diver is a point mass, and the press is represented by a single depression depth rather than a force-time curve. Arm swing, which contributes to takeoff velocity and rotation, is outside the model. So are the hurdle step, board surface grip, and the psychological preference divers develop for a familiar setting. These omissions mean the tables should guide fulcrum trials, not replace them. The proper use is to choose a starting setting by mass, test one notch in each direction, and keep the setting that gives the cleanest takeoff timing on video. The model narrows the search; the athlete settles it.\n\nA worked recalibration example shows the procedure end to end. Suppose a seventy kilogram diver standing at the tip of a local board at the reference fulcrum setting produces a measured sag of nine centimetres rather than the modelled 10.6. Measured stiffness is then body weight divided by sag, about 7630 newtons per metre, roughly seventeen percent above calibration. Frequencies in the tables scale upward by the square root of that ratio, about eight percent, and the matched length for that diver shifts longer by roughly five centimetres. The coach would start one notch longer than the table suggests and verify by video. No other part of the method changes [3][6].\n\nUncertainty in mass and length measurement was also considered. Diver mass known within one kilogram changes frequency by under one percent. Effective length measured within one centimetre changes stiffness by about one and a half percent at the reference setting. Both errors are small beside the differences between fulcrum settings in the tables, which is why the sweep steps of 0.2 metres were chosen. Finer steps would imply a precision that poolside adjustment cannot deliver, while coarser steps would hide the matching pattern. The grid resolution is therefore matched to the decision it supports [5]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first result is the size of the fulcrum effect. Modelled stiffness falls from about 12695 newtons per metre at 1.6 metres effective length to about 3762 at 2.4 metres. That is a factor of roughly 3.4 across the travel range, produced entirely by the cubic length law. No change in athlete strength can mimic that range, and no small adjustment of hurdle height compensates for a board set at the wrong end. The table therefore reframes fulcrum position from a fine-tuning knob into the primary mechanical variable of springboard takeoff. Coaches who record fulcrum settings alongside dive lists are recording the largest single determinant of board feel.\n\nStatic deflection makes the same point in visible units. A seventy kilogram diver standing at the tip deflects the modelled board by about 5.4 centimetres at the shortest setting, 10.6 centimetres at the reference length, and 18.3 centimetres at the longest setting. The difference between extremes is obvious to any observer and explains why divers bounce tentatively after a large fulcrum change. For a fifty kilogram junior, even the longest setting gives only about thirteen centimetres of static sag, while a ninety kilogram senior reaches twenty-three and a half centimetres there. Mass and length together decide whether the board looks alive or inert under the athlete.\n\nFrequency tables show the matching band clearly. At the reference length of 2.0 metres, modelled frequency is about 1.66 hertz for fifty kilograms, 1.43 for seventy, and 1.28 for ninety. The mid-mass diver sits inside the proposed band, the light diver near its fast edge, and the heavy diver just below it. Shortening to 1.8 metres lifts the ninety kilogram diver to about 1.50 hertz, inside the band, while pushing the fifty kilogram diver to about 1.94 hertz, likely too quick. Lengthening to 2.2 metres drops the fifty kilogram diver to about 1.44 hertz, comfortably matched, while the ninety kilogram diver falls to about 1.11 hertz, a slow and deep ride. One setting cannot serve all three classes, exactly as the adjustable fulcrum implies.\n\nThis result agrees with the qualitative structure of springboard research, where takeoff timing and board depression are treated as coupled determinants of flight [2]. It also gives that literature a numeric companion. A coach who knows an athlete's mass can read a starting length from the frequency table, then adjust by feel and video. The model predicts that a diver moving from seventy to ninety kilograms across a growth spurt should shorten effective length by roughly 0.2 metres to keep the same frequency. That is a testable prediction. If the athlete instead keeps the old setting, the board period lengthens by about twelve percent, and takeoff timing drills must absorb the change.\n\nEnergy results show why press depth dominates height potential. At reference stiffness, stored energy rises from about 73 joules at fifteen centimetres depression to 130 at twenty, 203 at twenty-five, 292 at thirty, and 398 at thirty-five centimetres. With eighty-eight percent return, the equivalent extra rise for a seventy kilogram diver grows from about 0.09 metres to 0.17, 0.26, 0.37, and 0.51 metres across the same depths. These are not predictions of total jump height, because leg extension and arm swing add their own work. They are the board's contribution, isolated. A shallow bounce leaves most of that contribution uncollected, however strong the diver may be.\n\nForce results set the price of depth. Peak tip force at reference stiffness reaches about 975 newtons at fifteen centimetres, 1300 at twenty, 1625 at twenty-five, 1950 at thirty, and 2275 at thirty-five centimetres. For the seventy kilogram diver those peaks are roughly 1.4, 1.9, 2.4, 2.8, and 3.3 times body weight. Sports biomechanics literature places such multiples within the range trained jumpers tolerate when force is spread over the contact time and across joints [5][8]. The model adds a caution: chasing the final five centimetres of depression buys about ten centimetres of equivalent height while adding half a body weight of peak force. Diminishing returns arrive through the force channel before they arrive through energy.\n\nComparing soft and stiff settings at equal depression clarifies a persistent poolside argument. At thirty centimetres depression, the short setting stores far more energy than the long setting, because stiffness is 3.4 times larger. But reaching thirty centimetres on the short setting demands a peak force near 3800 newtons, beyond what most divers can apply through the feet in the available time. At equal peak force, the softer board deflects more and stores energy comparable to the stiff board, spread over a longer contact. The practical optimum therefore sits where the athlete can achieve a deep press and still leave on recoil. That is a matching condition, not a maximisation of softness or stiffness alone.\n\nSensitivity tests show the recommendations are stable. Changing board effective mass from five to fifteen kilograms shifts frequency by only a few percent and never reorders the settings. Changing return efficiency from seventy-five to ninety-five percent scales equivalent height proportionally, from about 0.32 to 0.40 metres for the thirty centimetre reference press, without changing which setting matches which mass. Raising or lowering reference stiffness by twenty percent shifts the matched length by roughly seven centimetres, because length enters as a cube root in the matching equation. That last result is reassuring for real pools: even if a local board is somewhat stiffer or softer than calibration, the table's starting setting is wrong by less than one typical fulcrum notch.\n\nWorked examples translate the tables into decisions. A fifty kilogram junior should start near 2.2 metres effective length, where frequency is about 1.44 hertz and static sag near ten centimetres. A seventy kilogram senior should start near 2.0 metres, the reference setting. A ninety kilogram senior should start near 1.8 metres, where frequency recovers to about 1.50 hertz and static sag is near ten centimetres. Notice the pattern: matched settings give similar static sag across mass classes. That pattern offers a poolside check requiring no instruments. If the board barely sags under a standing diver, it is probably set too short for that athlete. If it sags deeply and recovers slowly, it is probably too long.\n\nTiming guidance follows from period, the reciprocal of frequency. Matched settings give periods near 0.65 to 0.75 seconds for the full oscillation, so the downward ride and recoil each occupy roughly a third of a second. That window must contain landing, press, extension, and arm swing. Video analysis in diving research uses exactly such phase timing to diagnose early or late takeoff [2][9]. A diver who consistently leaves before the board reaches its highest recoil point may need a longer setting or a later extension cue. A diver who is still pressing while the board rises may need a shorter setting or an earlier cue. The model cannot choose the cue, but it can say whether the apparatus period is plausible for the movement.\n\nLimitations qualify every number. A tapered board is not a uniform cantilever, the hinge and roller add compliance, and the diver's legs are themselves springs in series with the board. Leg stiffness changes with knee angle and muscle activation, so the coupled frequency shifts during contact. Arm swing can add or subtract vertical impulse depending on timing. These effects explain why two divers of equal mass may prefer settings a notch apart. They do not overturn the cubic length law or the square-root mass law, which are structural. The tables should therefore be read as starting points with stated uncertainty, strongest when comparing settings for the same athlete and weakest when predicting absolute height for a named individual.\n\nFuture work could replace calibration with measurement. A force plate under the fulcrum, a displacement sensor at the tip, and synchronised video would let each board report its own stiffness curve across fulcrum travel. Athlete-specific press depth and leaving velocity could then be measured rather than assumed. Recent biomechanics methods make such instrumentation feasible at national training centres [10]. Even without that equipment, a known mass, a tape measure, and the equations here let any club build its own table in an afternoon. That accessibility is part of the contribution: the physics of the fulcrum should not require a laboratory to become visible.\n\nThe interaction between hurdle height and board setting deserves separate treatment. A higher hurdle lands the diver on the tip with more downward velocity, deepening the press without extra leg force, but it also shortens the time available to organise extension. On a soft, long-period setting, the extra depression can be absorbed and returned. On a stiff, short-period setting, the same hurdle may overload the ankles or rush the takeoff. Coaches who raise hurdle height and shorten the fulcrum in the same session are changing two variables that multiply. The model recommends changing one at a time and recording the result, a discipline borrowed from experimental method rather than from tradition [2][5].\n\nAge-group progression follows naturally from the tables. A junior diver growing from fifty to seventy kilograms across several seasons should expect the matched fulcrum to shorten gradually, even if technique is unchanged. If the setting is left at the junior position, the board period lengthens, takeoff feels late, and the athlete may compensate by rushing extension or leaning forward at leaving. Those compensations can be misread as technique faults when the apparatus match has simply expired. Checking sag and frequency after growth spurts is therefore part of technical coaching, not equipment trivia. The same logic applies in reverse after injury-related mass loss or a move to a stiffer board at a new facility [1][8].\n\nComparison with platform diving clarifies what the springboard adds. From a rigid platform, takeoff height comes entirely from the athlete's jump, and timing is self-paced. From a springboard, the apparatus contributes stored energy and imposes period. That contribution is why springboard divers can perform rotations that would be impossible from the same height on a platform, and why board settings are regulated and recorded in competition. The energy table quantifies the apparatus share: a deep press returns the equivalent of roughly a third of a metre of extra rise for a mid-mass diver. Judges do not award points for fulcrum choice, but flight time bought by recoil is visible in every somersault that follows [2][9].\n\nA final practical point concerns record keeping. Fulcrum settings are often noted as numbers on a dial whose meaning varies between installations. Recording effective length, diver mass, and observed sag alongside the dial number makes the record portable. A diver travelling to an unfamiliar pool can then reproduce frequency rather than dial position. That portability is the difference between a preference and a specification. The tables in this paper are written in portable units for exactly that reason, and the recalibration method lets any facility convert its dial into the same language within one training session [6][10]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to turn fulcrum feel into numbers. A cantilever stiffness model, a spring-mass frequency model, and a spring energy model together answer the question posed at the start. Fulcrum position and diver mass jointly set deflection, frequency, stored energy, and equivalent extra height, and they do so through two clean scaling laws. Stiffness follows the inverse cube of effective length. Frequency follows the square root of stiffness over effective mass. Those two laws generate every table in the paper and every practical recommendation that follows from them.\n\nThe main result is a matching band rather than a universal setting. Light divers belong toward the long, soft end of fulcrum travel, heavy divers toward the short, stiff end, and mid-mass divers near the reference length. Matched settings share a recognisable signature: visible static sag near ten centimetres, frequency near one and a half hertz, and a deep press whose peak force stays near or below three times body weight. A coach can check that signature with eyes, a stopwatch, and the athlete's mass, before reaching for instruments.\n\nEnergy analysis adds the second lesson. Board contribution to height grows with the square of press depth, so a committed, well-timed depression is worth far more than a tentative bounce. The same quadratic law, read through force, warns against chasing depth without limit. Peak force grows linearly with depression and quickly reaches multiples of body weight. The best takeoff is therefore deep enough to store serious energy, timed to leave on recoil, and no deeper than the athlete can control. Height, timing, and joint load must be optimised together, not one at a time.\n\nThe method's transparency is part of its value. Every number derives from three equations and one calibration constant. A reader who measures a different stiffness for a local board can rescale the tables and keep the structure. Sensitivity analysis showed that plausible changes in board mass, return efficiency, or calibration shift magnitudes modestly without reordering recommendations. That stability separates a useful approximation from a fragile one. The model is wrong in the ways all simple models are wrong, but it is wrong by small, stated amounts in the region where decisions are made.\n\nTherefore, the practical conclusion is a notebook rule. Start a fifty kilogram diver near 2.2 metres effective length, a seventy kilogram diver near 2.0 metres, and a ninety kilogram diver near 1.8 metres. Adjust one notch at a time, watch takeoff timing on video, and record the setting that gives a deep press and a clean leave on recoil. Revisit the setting after growth, strength changes, or a move to a different board. The fulcrum is not a mystery dial. It is a cubic lever on stiffness, and this paper has given that lever a scale.\n\nThe matching rule also protects against two opposite coaching errors. The first error chases softness, lengthening the board until depression looks impressive while recoil arrives too late to use. The second chases stiffness, shortening until the board feels responsive while press depth and stored energy collapse. Both errors optimise a visible quantity at the expense of the coupled system. Frequency, sag, depression, and peak force must be read together, because the diver leaves from their combination rather than from any one of them. That joint reading is the habit this paper most wants to install.\n\nFor the athlete, the message is reassuring. A board that feels wrong after growth, travel, or a setting change is not evidence of lost ability. It is a spring whose period no longer matches a movement sequence built for another period. Measuring sag, checking the table, and adjusting one notch at a time usually restores the familiar rhythm faster than rebuilding technique around a mismatched apparatus. Skill and equipment are partners in springboard diving. This study has given their partnership numbers, equations, and a starting setting for every mass class."
+    }
+  ],
+  "slug": "diving-board-fulcrum-length-stiffness-frequency-mass-matching",
+  "tables": [
+    {
+      "caption": "Stiffness, static sag and frequency by effective board length",
+      "rows": [
+        [
+          "Effective length (m)",
+          "Stiffness (N/m)",
+          "Sag 50 kg (cm)",
+          "Sag 70 kg (cm)",
+          "Sag 90 kg (cm)",
+          "Frequency 70 kg (Hz)"
+        ],
+        [
+          "1.6",
+          "12695",
+          "3.9",
+          "5.4",
+          "7.0",
+          "2.00"
+        ],
+        [
+          "1.8",
+          "8916",
+          "5.5",
+          "7.7",
+          "9.9",
+          "1.68"
+        ],
+        [
+          "2.0",
+          "6500",
+          "7.5",
+          "10.6",
+          "13.6",
+          "1.43"
+        ],
+        [
+          "2.2",
+          "4884",
+          "10.0",
+          "14.1",
+          "18.1",
+          "1.24"
+        ],
+        [
+          "2.4",
+          "3762",
+          "13.0",
+          "18.3",
+          "23.5",
+          "1.09"
+        ]
+      ],
+      "source": "Author calculations from the stated cantilever model"
+    },
+    {
+      "caption": "Stored energy, returned energy and peak force by tip depression at reference stiffness",
+      "rows": [
+        [
+          "Tip depression (cm)",
+          "Stored energy (J)",
+          "Returned energy (J)",
+          "Equivalent rise 70 kg (m)",
+          "Peak force (N)",
+          "Peak force (body weights)"
+        ],
+        [
+          "15",
+          "73",
+          "64",
+          "0.09",
+          "975",
+          "1.4"
+        ],
+        [
+          "20",
+          "130",
+          "114",
+          "0.17",
+          "1300",
+          "1.9"
+        ],
+        [
+          "25",
+          "203",
+          "179",
+          "0.26",
+          "1625",
+          "2.4"
+        ],
+        [
+          "30",
+          "292",
+          "257",
+          "0.37",
+          "1950",
+          "2.8"
+        ],
+        [
+          "35",
+          "398",
+          "350",
+          "0.51",
+          "2275",
+          "3.3"
+        ]
+      ],
+      "source": "Author calculations from the stated spring model"
+    }
+  ],
+  "title": "Matching the board to the diver: fulcrum length, stiffness and bounce frequency"
+}
