@@ -1,0 +1,291 @@
+{
+  "title": "Shade on the West Wall: Tree Canopy, Solar Gain and the Fan Energy Offset",
+  "slug": "west-wall-tree-shade-solar-gain-fan-energy-offset-audit",
+  "discipline": "Physics",
+  "bncc": "EM13CNT102",
+  "journal": "Dragonfly Journal of Physics",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T17:16:55Z",
+  "article_type": "theoretical",
+  "abstract": "The objective of this article is to audit tree shade on a west wall as a passive cooling measure for a hot room. The catalogue theme is the shade of a tree over a west wall and fan use in summer. The method is a transparent sol-air temperature calculation for one invented room, with stated wall area, thermal transmittance, solar absorptance and afternoon irradiance. Shaded and unshaded cases are compared hour by hour, and sensitivity tests vary insulation, wall colour and canopy coverage. The results show a peak heat flow falling from about 620 watts to about 209 watts under full canopy shade. Over one hot afternoon the avoided heat reaches about 1.88 kilowatt-hours, while a 55 watt fan uses about 0.33 kilowatt-hours in six hours. The fan does not remove heat from the room, and it even adds its motor power as warmth. Its contribution is faster air over skin, which shade makes more effective by lowering wall and air temperature. The conclusion is that west wall shade is the larger energy effect, and the fan is a comfort multiplier rather than a substitute. Therefore planting, pruning and wall colour decisions should be judged by measured shade coverage at the hottest hours, not by the mere presence of a tree.",
+  "keywords": [
+    "tree shade",
+    "west wall",
+    "sol-air temperature",
+    "solar gain",
+    "fan energy",
+    "passive cooling"
+  ],
+  "classification": [
+    "Thermodynamics",
+    "Solar Energy",
+    "Physics Education"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A west wall collects its strongest sunlight late in the day. By then the outdoor air is already near its daily maximum. The wall therefore receives heat exactly when the room least wants it. A tree planted on that side looks like a simple answer. Its canopy intercepts the beam before the masonry can absorb it. A fan indoors looks like a second simple answer. It moves air across skin and makes the same room feel cooler. Households often treat the two measures as interchangeable. One is passive and slow, while the other is electric and immediate. The problem addressed here is that this comparison is usually made without numbers. How much heat does afternoon shade actually keep out of a room? How does that avoided heat compare with the electricity a fan consumes? And when does a fan stop compensating for a sunlit wall?\n\nThe question matters beyond one invented house. Urban tree cover measurably reduces daytime summer heat, although the effect depends on scale and surroundings [1]. European city data likewise link urban trees with lower land surface temperatures [2]. Those findings concern neighbourhoods and surfaces seen from above. They do not by themselves tell a family what happens behind one particular wall. A shaded street can still contain an overheated bedroom. Conversely, one well placed canopy can protect the single facade that drives the evening peak indoors. The gap between city scale evidence and room scale decisions is the challenge examined in this audit. The aim is to connect canopy shade, wall physics and fan energy in one auditable calculation.\n\nThe catalogue theme behind the article is the shade of a tree over a west wall and the use of a fan in summer. It belongs to the study of sustainable thermal systems. That framing is important because neither measure needs a compressor or a refrigerant. Shade prevents heat from entering, while moving air improves the body's own heat loss. Both are cheap compared with mechanical cooling. Both also have limits that slogans tend to hide. A sparse canopy may block only half the beam at the critical hour. A dark wall absorbs far more of whatever radiation still reaches it. A fan in a sealed, overheated room mostly stirs hot air. The objective is therefore not to praise trees or fans in general. It is to state the conditions under which each one earns its place.\n\nThree distinctions organise the whole analysis. The first is between heat avoided and electricity spent. Avoided heat is measured in watts crossing the wall, while fan use is measured in watts drawn from the socket. The units match, but the services differ. The second distinction is between air temperature and felt temperature. A fan changes the second much more than the first. The third distinction is between peak power and daily energy. A measure can win at four in the afternoon and still disappoint across a whole season. Keeping these distinctions separate prevents the most common exaggerations. It also reveals where a small change, such as pruning for coverage, beats a larger purchase.\n\nThe contribution of this article is a novel room scale audit that joins these pieces without pretending to be a field trial. The case is invented and declared as such. Every input is stated, so any reader can repeat the arithmetic. Sensitivity tests then show which inputs control the answer. This new approach treats the tree, the wall and the fan as one thermal system. It also gives a practical rule for judging shade claims. Coverage at the hottest hours, wall absorptance and wall transmittance must be named before any saving is believed. A claim missing those three numbers is incomplete, however green it sounds.\n\nReaders should keep the limits in view from the start. The model is one-dimensional and steady within each hour. Real walls store heat and release it later in the evening. Real canopies move, transpire and leave bright gaps. Real rooms exchange air through windows, doors and cracks. None of that makes the audit useless. It means the results are an order-of-magnitude budget with explicit assumptions. Such a budget is exactly what a household needs before planting, painting or buying. The sections that follow build the theory, state the method, test the numbers and only then draw conclusions. Citations support the physical framework and the wider evidence on trees and cooling [1][2]. The invented arithmetic itself stands or falls on the equations shown.\n\nA concrete evening scene shows why the distinction matters in practice. Dinner is cooked, the bedroom door stands open, and the west wall still feels warm to the hand. The fan turns at its middle speed and the air on skin feels acceptable. Yet the wall keeps supplying heat for hours after sunset. Occupants then blame the fan for being weak, or blame the night for being airless. The real culprit may be the charge of solar heat stored during the afternoon. Shade attacks that charge at its source, before storage begins. This is the everyday version of the energy budget computed later. It also explains why a room can feel worst at nine in the evening. The sun has gone, but its heat is still arriving through the masonry.\n\nCost sharpens the comparison further. A fan is bought once and draws little electricity each hour. A tree may cost almost nothing if planted young, but it asks for water, space and patience. Paint costs more than a seedling and less than new insulation. None of these prices decides the physics, yet households must choose under a budget. An audit in watts lets each option be priced per unit of effect. It also exposes false economy, such as a bigger fan fighting an unshaded dark wall. The cheapest watt is usually the one that never enters the room. That principle guides the ranking proposed at the end of the article."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Heat reaches a sunlit wall by radiation, then crosses it by conduction, and finally leaves its inner surface by convection and radiation. A compact way to combine the outdoor steps is the sol-air temperature. It is the fictitious outdoor temperature that would drive the same heat flow without sunshine. Standard heat transfer texts develop this idea from surface energy balances [3]. Solar engineering references use the same device for building surfaces and collectors [4]. In its simplest form, the sol-air temperature adds a solar term to the outdoor air temperature. That term is the absorbed irradiance divided by the exterior surface coefficient. Absorbed irradiance is the product of absorptance and incident solar irradiance. A dark surface therefore behaves as if the afternoon were far hotter than the thermometer says.\n\nThermal transmittance, or U-value, then converts the temperature difference into heat flow per unit area. Multiply by wall area and the result is watts entering the room. This linear relation hides thermal storage, yet it captures the ranking of design choices well. Halving the U-value halves the conducted gain for any given sol-air temperature. Halving the absorbed sunshine instead reduces only the solar part of the driving difference. The two interventions are therefore not equivalent on a hot afternoon. When outdoor air already exceeds indoor air, some inward flow remains even in perfect shade. Shade can remove the solar penalty, but it cannot repeal a hot day. Insulation, by contrast, throttles both the solar and the air temperature components.\n\nShade acts on the irradiance term before absorption occurs. Leaves intercept direct beam radiation and transmit only a fraction through gaps and foliage. The wall still receives diffuse sky radiation and radiation reflected from ground and nearby surfaces. A realistic shaded irradiance is thus far from zero. Values near one fifth of the unshaded total are plausible for a dense canopy at the right hour. Coverage matters as much as leaf density. If only half the wall lies in shadow, the sunlit half keeps its full sol-air penalty. Area weighting then governs the total, and bright patches dominate the result. This is why photographs of a tree beside a house prove very little. The shadow must fall on the wall during the hours of strongest west sun.\n\nThe wider literature supports a real cooling role for trees, with important caveats about scale. Neighbourhood canopy cover interacts with impervious surfaces to reduce daytime summer heat [1]. Land surface temperatures in European cities fall where urban trees are present [2]. Earlier work on shade trees and cool surfaces linked vegetation with lower building energy use [5]. A systematic review of urban greening found cooling effects that varied strongly with park size and design [6]. Urban climate theory explains why these effects differ between a park, a street and a single facade [7]. Evapotranspiration cools leaves and nearby air, adding a second mechanism beyond shadow. That mechanism depends on water availability, species and ventilation. A drought-stressed tree may cast shade while transpiring very little.\n\nReviews of the urban forest emphasise that ecosystem services are real but unevenly distributed [8]. Shade is the most local of those services. Its benefit lands on the surfaces inside the shadow, not on the whole district equally. This locality is an advantage for a west wall, because the target is small and known. It is also a warning against borrowing city average numbers for one room. A district cooling of one degree does not mean a bedroom cools by one degree. The bedroom responds to its own walls, roof, windows and air exchange. Conversely, a large drop in wall heat flow need not show up in a city temperature map. Each scale needs its own accounting, and this article deliberately works at room scale.\n\nThe fan belongs to a different branch of physics. It does not refrigerate air, and its motor ultimately adds heat to the room. What it changes is the convective heat transfer coefficient at the skin. Faster air thins the boundary layer and speeds evaporation of sweat. Comfort standards therefore allow higher air temperatures when air movement is present. Building services handbooks tabulate surface coefficients and comfort relations of this kind [9]. The practical consequence is a felt cooling of a few degrees at moderate air speeds. That benefit shrinks as air temperature approaches skin temperature. It also shrinks in very humid air, where evaporation is already limited. A fan is thus a physiological device, not a heat removal device.\n\nThermal mass complicates the timing of every effect described so far. Brick and concrete store afternoon heat and release it after sunset. The indoor peak therefore lags the solar peak, often into the evening. Shade reduces the charge stored in the wall, which helps both afternoon and night. A fan used only in the evening cannot undo heat already stored at four o'clock. It can only help occupants tolerate the release. This timing argument strengthens the case for preventing gain rather than compensating later. It also explains why west shade is worth more than the same shade on an east wall. Morning sun meets cooler air and a cooler building. Afternoon sun meets a building that has been warming all day.\n\nSeason and latitude set the geometry behind the shadow. In December at subtropical southern latitudes, the sun sets toward the west-southwest. A tree due west of the wall shades it through the late afternoon. In June the sunset moves toward the west-northwest, and the shadow shifts sideways. A canopy that is perfect in summer may miss part of the wall in winter. In hot climates that winter miss can be welcome, since some solar gain is then useful. Deciduous trees add another seasonal switch through leaf fall. The audit below fixes one hot-season geometry and says so plainly. Climate context for hotter summers is summarised in recent assessment reports [10]. The design lesson is to check shadow position at the hottest hours of the hottest months, not at noon in spring.\n\nThe exterior surface coefficient deserves a closer look, because it quietly controls the solar penalty. Wind raises this coefficient by stripping heat from the outer surface. A breezy afternoon therefore produces a lower sol-air temperature than a still one. The same breeze may also move branches and open gaps in the shadow. These effects partly cancel, which is why a single coefficient is acceptable here. Standard references give values near twenty watts per square metre per kelvin for typical summer exposure [3][9]. Sheltered walls behind fences or neighbouring houses sit lower. Exposed walls on open ground sit higher. The audit value is a middle choice, declared so readers can adjust it. Changing it rescales the solar term without changing the ranking of shade, colour and insulation.\n\nLong-wave radiation adds another layer that the simple model folds into its coefficients. The hot wall radiates toward the sky, the ground and nearby buildings. Leaves also radiate, at temperatures close to the air when transpiring. A shaded wall exchanges radiation with cool foliage instead of hot pavement. This exchange slightly deepens the benefit of canopy beyond blocked sunshine. At night the same canopy reduces the wall view of the cold sky. Radiative cooling then slows, as noted among the counterarguments. The net daily effect depends on sky clarity and humidity. Clear dry nights favour exposed walls, while cloudy humid nights erase the difference. A full radiative model would need view factors and surface emissivities. For a household audit, naming the effect and its sign is more honest than faking precision.\n\nHuman comfort theory completes the theoretical frame. Skin loses heat by convection, radiation and evaporation at the same time. Air movement raises the convective and evaporative terms together. Warm surrounding surfaces raise the radiative gain, which is why a hot wall feels oppressive. Shade lowers that radiant burden by cooling the wall inner surface. The fan and the tree therefore act on different terms of the same body balance. This is the physical reason their combination feels better than either alone. It also sets a ceiling on fan benefit when walls stay hot. No air speed fully compensates for radiant heat from a sun-baked surface. Comfort handbooks quantify these interactions for building design [9]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a transparent calculation for one invented room, designed so that every step can be checked. The room has a west wall four metres wide and three metres high. Its area is therefore twelve square metres, with no window in that wall. The wall is uninsulated masonry with a U-value of 2.2 watts per square metre per kelvin. Its outer plaster is mid-toned, with a solar absorptance of 0.65. The exterior surface coefficient is taken as 20 watts per square metre per kelvin. Outdoor air is 33 degrees Celsius at the afternoon peak. Indoor air is held at 29 degrees for the comparison, so both cases share the same indoor reference. These criteria define a plausible hot room rather than a measured one.\n\nThe solar input follows an invented clear-sky profile for the west facade. Irradiance rises from 250 watts per square metre at one in the afternoon. It reaches 600 watts per square metre at four, then falls toward evening. Seven hourly values represent the hot part of the day. Full canopy shade is assumed to cut the irradiance on the wall to one fifth. That residual represents diffuse sky light, ground reflection and transmission through leaves. Partial coverage cases mix shaded and sunlit fractions by area. The procedure is deliberately simple, because the goal is an auditable budget. A reader with a pyranometer could replace the profile with local data. The equations would remain unchanged.\n\nEach hour, the sol-air temperature is computed for the shaded and unshaded wall. Heat flow follows from the U-value, the area and the difference from indoor temperature. The difference between the two flows is the avoided heat for that hour. Summing the hourly differences gives the avoided energy across the afternoon. This analysis compares three quantities that are often confused. The first is peak avoided power in watts. The second is avoided thermal energy in kilowatt-hours. The third is fan electricity over the same period. A 55 watt fan running for six hours uses 0.33 kilowatt-hours. Its motor heat is counted as a small addition to the room, not ignored.\n\nSensitivity tests then vary one input at a time. The U-value takes values of 1.0, 2.2 and 3.0 to represent insulated, ordinary and poor walls. Absorptance takes 0.35, 0.65 and 0.90 for light, mid-toned and dark finishes. Canopy coverage takes one half, three quarters and the whole wall. Each test keeps the remaining inputs at their central values. This selection shows which decisions a household actually controls. Painting changes absorptance within a weekend. Planting changes coverage over years, while pruning can change it in a day. Insulation is the most expensive step and the hardest to retrofit. The ranking of these levers is as important as the central result.\n\nSeveral exclusions are declared rather than hidden. The roof, windows and other walls are outside the comparison, although they matter in a real house. Air exchange is not modelled, so the indoor temperature is a reference, not a prediction. A separate lumped estimate converts avoided power into an indicative temperature offset. It divides avoided watts by an assumed whole-room loss coefficient of 150 watts per kelvin. Evapotranspiration cooling of outdoor air is discussed but not credited in the numbers. That choice keeps the shade benefit conservative. Night-time effects, such as blocked radiative cooling, are treated qualitatively. The sample is one invented room, and no claim of statistical generality is made.\n\nQuality control in this audit means internal consistency. Table values are computed from the stated equations, not typed from intuition. Units are carried through every step, and watts are never mixed with watt-hours. Citation practice follows the same discipline. Literature supports mechanisms and context, while the invented case supplies its own numbers. The search for sources favoured recognised journals, publishers and assessment bodies. Inclusion required relevance to heat transfer, solar geometry, urban trees or comfort. Exclusion removed purely promotional claims about shade savings. The protocol can be repeated by any reader with a calculator. That replicability, not the particular house, is the point of the method.\n\nA worked example fixes the arithmetic before any table is trusted. At the peak hour, absorptance 0.65 multiplies irradiance 600 to give 390 absorbed watts per square metre. Dividing by the surface coefficient 20 adds 19.5 kelvin to the outdoor air. The sol-air temperature is thus 52.5 degrees, as reported. Subtracting the indoor reference 29 leaves a driving difference of 23.5 kelvin. Multiplying by U-value 2.2 and area 12 gives about 620 watts. The shaded case repeats the steps with irradiance 120. Absorbed radiation becomes 78 watts per square metre, adding only 3.9 kelvin. The driving difference falls to 7.9 kelvin and the flow to about 209 watts. Every table entry follows this same chain of operations [3][4].\n\nUncertainty is handled by ranges rather than by false precision. Irradiance on a real facade varies with haze, dust and passing cloud. Canopy transmission varies with species, pruning and leaf health. The U-value of old masonry varies with moisture and mortar condition. Each uncertainty moves the result, but none reverses the ordering of the main cases. Even at half the assumed irradiance, shade still removes about two hundred peak watts. Even with a sparse canopy transmitting twice as much light, the benefit stays large. The sensitivity tables are therefore the honest error bars of this study. They show the reader exactly which measurement would most reduce doubt. A single afternoon photograph of coverage would settle the largest one."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The central result is large enough to matter and small enough to believe. At four in the afternoon, the unshaded wall sees 600 watts per square metre. Its sol-air temperature reaches 52.5 degrees Celsius, far above the 33 degree air. Heat flow into the room is about 620 watts through twelve square metres. Under full canopy shade, irradiance falls to 120 watts per square metre. The sol-air temperature drops to 36.9 degrees, and heat flow falls to about 209 watts. The avoided peak power is therefore about 412 watts. That is the heat of roughly seven fan motors, kept outside instead of added inside. The finding shows why shade feels dramatic on a west wall. It removes the solar penalty that made the wall behave like a radiator.\n\nAcross the seven hot hours, the avoided energy reaches about 1.88 kilowatt-hours. The unshaded facade receives 2.74 kilowatt-hours of solar energy per square metre in that window. Shade removes four fifths of it before absorption. Only part of the absorbed energy would have crossed the wall, which the U-value accounts for. The fan comparison now becomes precise. Six hours of fan use consume 0.33 kilowatt-hours of electricity. The avoided thermal energy is about 5.7 times that amount. This ratio must not be read as an efficiency. The fan never promised to remove 1.88 kilowatt-hours of heat. It promised comfort, and it delivers comfort by a physiological route. The evidence simply shows that prevention moves more energy than the fan spends.\n\nThe indicative temperature offset tells the same story in degrees. Dividing 412 avoided watts by a room loss coefficient of 150 watts per kelvin gives about 2.7 kelvin. A shaded room can therefore sit roughly two to three degrees cooler at the peak. That estimate ignores storage, so the evening benefit may be smoother and longer. A fan at moderate speed gives a felt cooling of similar size. The two measures are thus comparable in comfort, but opposite in energy direction. Shade lowers the load, while the fan raises tolerance and adds 55 watts. Used together, they attack the problem from both sides. Used alone, the fan must fight a wall that keeps radiating stored heat. Results of this kind align with the direction of the urban tree literature [1][2][5].\n\nCoverage is the first sensitivity that can spoil the story. With only half the wall shaded, peak heat flow is about 414 watts instead of 209. Three quarters coverage gives about 312 watts. The sunlit patch dominates because its sol-air penalty is so large. A tree that shades the garden but misses the upper wall therefore disappoints. Pruning for a wider, higher shadow can beat planting a second small tree. The practical test is a photograph of the wall at four on a hot afternoon. If bright masonry fills half the frame, half the benefit is missing. This result also warns against judging shade at noon. West walls need their shadow late, when the sun is low and shadows are long.\n\nWall colour is the second lever, and it is surprisingly strong. A light finish with absorptance 0.35 cuts the avoided peak to about 222 watts. That smaller number is good news, because the unshaded wall was already absorbing less. A dark finish at 0.90 raises the avoided peak to about 570 watts. Dark walls need shade most and reward it most. Painting a west wall light is therefore a partial substitute for canopy. It is also immediate, while a tree needs years to reach full coverage. The combination of light paint and shade leaves little solar penalty to remove. Households choosing between paint and planting should compare costs per avoided watt. On that metric, paint often wins in the first summer.\n\nInsulation changes the balance in the opposite direction. With a U-value of 1.0, the avoided peak falls to about 187 watts. The wall was already throttling the solar penalty before shade arrived. With a poor wall at 3.0, avoided peak power rises to about 562 watts. Shade is thus worth most exactly where buildings are worst. That pattern matters for equity, because poor housing usually has thin walls and no air conditioning. A street tree shading such a facade delivers an outsized benefit. It also means savings quoted for insulated houses understate the value elsewhere. Any transfer of these numbers must carry the U-value with them. Without it, a saving is just a slogan.\n\nEvapotranspiration adds a benefit the tables deliberately exclude. Transpiring leaves cool the air layer near the facade, sometimes by a degree or more. Cooler outdoor air lowers the sol-air temperature further. The effect depends on soil water, species and wind, as reviews emphasise [6][8]. During drought or water restrictions, it may nearly vanish. The shadow, by contrast, persists as long as leaves remain. This separation is useful for planning in dry summers. Shade should be the promised benefit, and evaporative cooling a welcome bonus. Promising the bonus as the main effect invites disappointment. Urban climate theory makes the same distinction between radiative and evaporative pathways [7].\n\nNight and winter impose the honest counterarguments. A dense canopy can slow radiative cooling of the wall after sunset. It can also block breezes that would flush warm air from windows. In winter, afternoon shade may remove solar gain that the room would welcome. These penalties are real, but their size depends on climate. In a hot subtropical summer, the afternoon gain dominates the budget. In a cold climate with short summers, the ranking can reverse. Deciduous planting is the classic compromise, shading in summer and opening in winter. Fan use has its own counterargument in humid heat. When air approaches skin temperature and sweat cannot evaporate, moving air helps little. Health guidance then matters more than energy arithmetic [10].\n\nThe fan therefore keeps an honourable but bounded role. It is cheap, instant and effective within its physiological limits. It also lets occupants accept the warmer room that shade alone may leave behind. The audit suggests a sequence for a hot west room. First, shade the wall or lighten its colour to cut the load. Second, use the fan to stretch comfort across the remaining warmth. Third, consider insulation where the wall is poor and budget allows. Reversing the sequence wastes money on tolerance while the load stays high. The demonstration is numerical rather than rhetorical. Each step has a watt figure attached, and each figure can be challenged. That is what separates an audit from an advertisement.\n\nThe hourly pattern adds a lesson that the peak figure alone cannot teach. Avoided power grows through the early afternoon and crests at four. By seven in the evening it has fallen to about 82 watts. A household that shades only the late hours misses the largest part of the gain. West-northwest or west-southwest exposure shifts the crest by an hour or so. The practical rule is to cover the wall from two until six. Morning shade on that facade is nearly worthless for heat, whatever it does for glare. Gardeners sometimes prune for a pleasant breakfast shadow instead. The energy audit asks for shadow when the wall is being charged. Timing, not total daily shade hours, is the currency that counts.\n\nComparing paint with planting on equal terms is instructive. Light paint at absorptance 0.35 cuts the unshaded peak flow from 620 to roughly 400 watts. Full shade on the mid-toned wall reaches 209 watts, about twice as effective. Paint plus half coverage lands near the shade-only result. These combinations matter where a tree cannot grow, such as narrow side passages. They also matter for renters, who may paint but not plant. A landlord deciding for tenants faces the same arithmetic with split incentives. The tenant pays the fan electricity while the owner controls the facade. Naming avoided watts gives both sides a shared number to negotiate over. Without it, the conversation stays at the level of taste.\n\nWater use is the counterargument most often raised against shade trees in dry regions. A young tree needs irrigation through its first summers. That water has a cost, and in some places a strict limit. The audit does not hide this, but it reframes the exchange. Water spent establishing canopy buys decades of afternoon shade. Water spent on evaporative cooling buys relief only while it flows. Species choice decides much of the balance. Deep-rooted, drought-tolerant trees shade well with modest irrigation once established. Mulch and drip lines cut establishment losses sharply. The physics cannot choose a species, yet it can state what the canopy must achieve. Coverage of the west wall at the hot hours is the performance target.\n\nMaintenance decides whether the modelled canopy survives contact with reality. Unpruned branches may rub the roof, block gutters or shade solar panels. Over-pruning for tidiness can open exactly the gaps that ruin coverage. The audit suggests pruning with the shadow in mind, checked on a hot afternoon. Roots near foundations and pipes need the same foresight at planting. None of these cautions cancels the energy result. They define the gardening skill required to collect it year after year. A fan, by contrast, needs only cleaning and a working motor. Reliability is part of its appeal, and the comparison should admit it. The tree wins on energy, while the fan wins on immediacy and control.\n\nTransferring the result to other buildings requires scaling, not copying. Avoided peak power grows in proportion to shaded wall area. It also grows with absorptance and U-value, as the sensitivity table shows. A small shaded window wall gains less than a large blank facade. A top-floor room under a hot roof may need roof shade or insulation first. The method travels even when the numbers do not. Measure the area, estimate the finish, photograph the coverage, and repeat the chain. That transferability is the real product of the audit. It turns a general claim about trees into a checkable household calculation [5][8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit tree shade on a west wall against fan use in summer. The method was a transparent sol-air calculation for one invented room. Shaded and unshaded heat flows were compared across a hot afternoon. Sensitivity tests varied insulation, wall colour and canopy coverage. The results show peak heat flow falling from about 620 watts to about 209 watts under full shade. Avoided heat over the afternoon reaches about 1.88 kilowatt-hours. A 55 watt fan uses about 0.33 kilowatt-hours in six hours and adds its motor power as warmth. The fan contribution is faster air over skin, not heat removal from the room.\n\nThe conclusion is that west wall shade is the larger energy effect. The fan is a comfort multiplier rather than a substitute for shade. Coverage at the hottest hours decides whether the tree delivers its promise. Half coverage leaves about 414 watts still entering at the peak. Light wall colour and insulation each reduce the load by their own route. Dark, thin walls gain the most from canopy shade. Therefore planting, pruning and painting decisions should be judged by measured afternoon coverage. The mere presence of a tree beside the house proves nothing.\n\nThis contribution is a room scale budget that households can repeat with local numbers. It extends city scale evidence on urban trees to a single facade. The invented case is a limitation, and field measurements would strengthen every figure. Thermal storage, air exchange and evapotranspiration deserve fuller treatment. Even so, the ranking is robust across the sensitivity tests. Prevention at the wall beats compensation at the skin. Shade first, fan second, and numbers before slogans. That order is the practical message of the audit.\n\nFor a household facing one hot west room, the sequence is now concrete. Photograph the wall at the hottest hour and estimate the shaded fraction. Lighten a dark finish if painting is already planned. Plant or prune so the shadow covers the wall from two until six. Run the fan for comfort, knowing it spends little and removes nothing. Revisit insulation when renovation makes it affordable. Each step can be checked against the watt figures in the tables. Together they form a passive cooling plan with no compressor and no refrigerant. The tree supplies prevention, the wall supplies resistance, and the fan supplies tolerance. That division of labour is the final answer of the audit.\n\nFuture work should replace the invented profile with measured facade irradiance. Wall surface temperatures and indoor air temperatures would test the storage lag. Different species and pruning regimes would refine the transmission fraction. Humid and dry climates would shift the fan contribution in opposite directions. Such measurements would turn this budget into a validated design tool. Until then, the stated assumptions keep the claim honest and repeatable. Shade on the west wall remains the larger effect by a wide margin. The fan remains its useful, inexpensive partner. Numbers before slogans is the rule that survives every sensitivity test. A west wall in full afternoon sun is a heating appliance nobody switched on. Tree shade switches it off at the source, quietly and for decades. The fan then handles the warmth that remains, at trivial electric cost. Judged by avoided watts, avoided kilowatt-hours and felt comfort together, the partnership is clear. Plant for the shadow, paint for the surface, and switch on the fan last."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Invented hot-afternoon irradiance on the west wall and avoided heat flow under full canopy shade.",
+      "source": "Computed from the stated invented-case inputs and equations in this article; no field measurements are used.",
+      "rows": [
+        [
+          "Hour",
+          "Unshaded irradiance (W/m2)",
+          "Shaded irradiance (W/m2)",
+          "Avoided heat flow (W)"
+        ],
+        [
+          "13:00",
+          "250",
+          "50",
+          "171"
+        ],
+        [
+          "14:00",
+          "400",
+          "80",
+          "274"
+        ],
+        [
+          "15:00",
+          "520",
+          "104",
+          "356"
+        ],
+        [
+          "16:00",
+          "600",
+          "120",
+          "412"
+        ],
+        [
+          "17:00",
+          "520",
+          "104",
+          "356"
+        ],
+        [
+          "18:00",
+          "330",
+          "66",
+          "226"
+        ],
+        [
+          "19:00",
+          "120",
+          "24",
+          "82"
+        ]
+      ]
+    },
+    {
+      "caption": "Peak heat flow at sixteen hours by canopy coverage of the twelve square metre west wall.",
+      "source": "Computed from the stated invented-case inputs and the area-weighted irradiance equation in this article.",
+      "rows": [
+        [
+          "Canopy coverage",
+          "Effective irradiance (W/m2)",
+          "Sol-air temperature (C)",
+          "Heat flow (W)"
+        ],
+        [
+          "0%",
+          "600",
+          "52.5",
+          "620"
+        ],
+        [
+          "50%",
+          "360",
+          "44.7",
+          "414"
+        ],
+        [
+          "75%",
+          "240",
+          "40.8",
+          "312"
+        ],
+        [
+          "100%",
+          "120",
+          "36.9",
+          "209"
+        ]
+      ]
+    },
+    {
+      "caption": "Sensitivity of avoided peak power and afternoon avoided energy to wall properties.",
+      "source": "Computed from the stated invented-case inputs and equations in this article; one input varies at a time.",
+      "rows": [
+        [
+          "Case",
+          "Avoided peak power (W)",
+          "Avoided afternoon energy (kWh)"
+        ],
+        [
+          "Central wall, U 2.2, absorptance 0.65",
+          "412",
+          "1.88"
+        ],
+        [
+          "Insulated wall, U 1.0",
+          "187",
+          "0.85"
+        ],
+        [
+          "Poor wall, U 3.0",
+          "562",
+          "2.56"
+        ],
+        [
+          "Light finish, absorptance 0.35",
+          "222",
+          "1.01"
+        ],
+        [
+          "Dark finish, absorptance 0.90",
+          "570",
+          "2.60"
+        ],
+        [
+          "Fan electricity, 55 W for 6 h",
+          "55 drawn",
+          "0.33 used"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Sol-air temperature: T_sa = T_out + alpha * G / h_o",
+    "Wall heat flow: q = U * A * (T_sa - T_in)",
+    "Avoided peak power: delta_q = U * A * alpha * (G_unshaded - G_shaded) / h_o",
+    "Area-weighted irradiance: G_eff = f * G_shaded + (1 - f) * G_unshaded, with f the shaded fraction",
+    "Avoided afternoon energy: E = sum over hours of delta_q * 1 h",
+    "Fan electricity: E_fan = P_fan * t, with P_fan = 55 W and t = 6 h",
+    "Indicative indoor offset: delta_T = delta_q / H_room, with H_room = 150 W/K"
+  ],
+  "references": [
+    {
+      "authors": "Ziter, C. D.; Pedersen, E. J.; Kucharik, C. J.; Turner, M. G.",
+      "year": 2019,
+      "title": "Scale-dependent interactions between tree canopy cover and impervious surfaces reduce daytime urban heat during summer",
+      "source": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.1817561116",
+      "database": "pnas",
+      "source_site": "https://www.pnas.org/"
+    },
+    {
+      "authors": "Schwaab, J.; Meier, R.; Mussetti, G.; Seneviratne, S.; Bürgi, C.; Davin, E. L.",
+      "year": 2021,
+      "title": "The role of urban trees in reducing land surface temperatures in European cities",
+      "source": "Nature Communications",
+      "doi": "10.1038/s41467-021-26768-w",
+      "database": "nature",
+      "source_site": "https://www.nature.com/"
+    },
+    {
+      "authors": "Incropera, F. P.; DeWitt, D. P.; Bergman, T. L.; Lavine, A. S.",
+      "year": 2011,
+      "title": "Fundamentals of Heat and Mass Transfer",
+      "source": "Wiley",
+      "url": "https://www.wiley.com/",
+      "database": "wiley",
+      "source_site": "https://www.wiley.com/"
+    },
+    {
+      "authors": "Duffie, J. A.; Beckman, W. A.",
+      "year": 2013,
+      "title": "Solar Engineering of Thermal Processes",
+      "source": "Wiley",
+      "url": "https://www.wiley.com/",
+      "database": "wiley",
+      "source_site": "https://www.wiley.com/"
+    },
+    {
+      "authors": "Akbari, H.; Pomerantz, M.; Taha, H.",
+      "year": 2001,
+      "title": "Cool surfaces and shade trees to reduce energy use and improve air quality in urban areas",
+      "source": "Solar Energy",
+      "doi": "10.1016/S0378-7788(01)00089-2",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Bowler, D. E.; Buyung-Ali, L.; Knight, T. M.; Pullin, A. S.",
+      "year": 2010,
+      "title": "Urban greening to cool towns and cities: A systematic review of the empirical evidence",
+      "source": "Landscape and Urban Planning",
+      "doi": "10.1016/j.landurbplan.2010.03.006",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Oke, T. R.; Mills, G.; Christen, A.; Voogt, J. A.",
+      "year": 2017,
+      "title": "Urban Climates",
+      "source": "Cambridge University Press",
+      "url": "https://www.cambridge.org/",
+      "database": "cambridge university press",
+      "source_site": "https://www.cambridge.org/"
+    },
+    {
+      "authors": "Livesley, S. J.; McPherson, E. G.; Calfapietra, C.",
+      "year": 2016,
+      "title": "The Urban Forest and Ecosystem Services: Impacts on Urban Water, Heat, and Pollution Cycles at the Tree, Street, and City Scale",
+      "source": "Journal of Environmental Quality",
+      "doi": "10.2134/jeq2015.11.0567",
+      "database": "wiley",
+      "source_site": "https://www.wiley.com/"
+    },
+    {
+      "authors": "ASHRAE",
+      "year": 2021,
+      "title": "ASHRAE Handbook: Fundamentals",
+      "source": "ASHRAE",
+      "url": "https://www.ashrae.org/",
+      "database": "ashrae",
+      "source_site": "https://www.ashrae.org/"
+    },
+    {
+      "authors": "IPCC",
+      "year": 2021,
+      "title": "Climate Change 2021: The Physical Science Basis",
+      "source": "Cambridge University Press",
+      "url": "https://www.ipcc.ch/",
+      "database": "cambridge university press",
+      "source_site": "https://www.ipcc.ch/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the room case is invented and declared as such, and no field measurements are claimed.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; all numerical values are computed from the stated invented-case inputs and equations in the text and tables, and no observational data were generated.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting and checking this article; the author reviewed and approved the final text.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  }
+}
