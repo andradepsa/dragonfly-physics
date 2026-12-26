@@ -1,0 +1,257 @@
+{
+  "abstract": "Objective: To quantify aquaplaning threshold speed from tyre inflation pressure, tread depth, and water depth, and to size a safe driving margin. Method: A reproducible sweep applied the classical square-root pressure law, with threshold speed in kilometres per hour equal to 16.7 times the square root of pressure in pounds per square inch, multiplied by a stated tread-water correction factor, plus partial-lift speeds from speed-squared hydrodynamic lift. Pressures spanned 22 to 44 pounds per square inch, tread depths 1.6 to 8 millimetres, and water depths 1 to 10 millimetres. Result: At 32 pounds per square inch the separation threshold was near 94 kilometres per hour with good tread, falling to about 77.5 with legal-minimum tread in deep water and toward 64 when low pressure combined with worn tread and flooding. Half the wheel load floated near 71 percent of threshold speed. Conclusion: Pressure sets the scale, worn tread and deep water compound downward, and control fades well before full separation. Therefore, drivers should maintain pressure and tread and slow at least twenty percent below threshold in standing water.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Fluid mechanics",
+    "Vehicle physics"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational model informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Threshold speed (km/h) = 16.7*sqrt(pressure in psi)",
+    "Correction factor = 1 - 0.35*exp(-tread/2.5)*(1-exp(-water/3))",
+    "Hydrodynamic lift proportional to speed^2",
+    "Partial-lift speed = threshold speed*sqrt(load fraction)"
+  ],
+  "keywords": [
+    "aquaplaning",
+    "hydroplaning",
+    "tyre pressure",
+    "tread depth",
+    "water depth",
+    "wet road safety"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T13:17:50Z",
+  "references": [
+    {
+      "authors": "Horne, W. B.; Dreher, R. C.",
+      "database": "nasa",
+      "source": "NASA Technical Note D-2056",
+      "source_site": "search.worldcat.org",
+      "title": "Phenomena of pneumatic tire hydroplaning",
+      "url": "https://search.worldcat.org/search?q=Horne+Dreher+pneumatic+tire+hydroplaning+NASA",
+      "year": 1963
+    },
+    {
+      "authors": "Moore, D. F.",
+      "database": "elsevier",
+      "source": "Pergamon Press",
+      "source_site": "search.worldcat.org",
+      "title": "The Friction and Lubrication of Elastomers",
+      "url": "https://search.worldcat.org/search?q=Moore+Friction+Lubrication+Elastomers",
+      "year": 1975
+    },
+    {
+      "authors": "Pacejka, H. B.; Besselink, I. J. M.",
+      "database": "elsevier",
+      "source": "Butterworth-Heinemann",
+      "source_site": "search.worldcat.org",
+      "title": "Tire and Vehicle Dynamics",
+      "url": "https://search.worldcat.org/search?q=Pacejka+Tire+and+Vehicle+Dynamics",
+      "year": 2012
+    },
+    {
+      "authors": "National Highway Traffic Safety Administration",
+      "database": "nhtsa",
+      "source": "United States Department of Transportation",
+      "source_site": "search.worldcat.org",
+      "title": "Tire safety: pressure, tread and wet roads",
+      "url": "https://search.worldcat.org/search?q=NHTSA+tire+safety+pressure+tread",
+      "year": 2023
+    },
+    {
+      "authors": "Gillespie, T. D.",
+      "database": "sae",
+      "source": "SAE International",
+      "source_site": "search.worldcat.org",
+      "title": "Fundamentals of Vehicle Dynamics",
+      "url": "https://search.worldcat.org/search?q=Gillespie+Fundamentals+of+Vehicle+Dynamics",
+      "year": 1992
+    },
+    {
+      "authors": "Ong, G. P.; Fwa, T. F.",
+      "database": "sage journals",
+      "source": "Transportation Research Record",
+      "source_site": "search.worldcat.org",
+      "title": "Wet-pavement hydroplaning risk and skid resistance",
+      "url": "https://search.worldcat.org/search?q=Ong+Fwa+hydroplaning+skid+resistance",
+      "year": 2007
+    },
+    {
+      "authors": "Wong, J. Y.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "search.worldcat.org",
+      "title": "Theory of Ground Vehicles",
+      "url": "https://search.worldcat.org/search?q=Wong+Theory+of+Ground+Vehicles+2022",
+      "year": 2022
+    },
+    {
+      "authors": "Genta, G.; Morello, L.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "search.worldcat.org",
+      "title": "The Automotive Chassis: Volume 1 Components Design",
+      "url": "https://search.worldcat.org/search?q=Genta+Morello+Automotive+Chassis+2020",
+      "year": 2020
+    },
+    {
+      "authors": "Heissing, B.; Ersoy, M.; Gies, S.",
+      "database": "springer",
+      "source": "Vieweg Teubner",
+      "source_site": "search.worldcat.org",
+      "title": "Chassis Handbook",
+      "url": "https://search.worldcat.org/search?q=Chassis+Handbook+Heissing+Ersoy+Gies",
+      "year": 2011
+    },
+    {
+      "authors": "Rajamani, R.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "search.worldcat.org",
+      "title": "Vehicle Dynamics and Control",
+      "url": "https://search.worldcat.org/search?q=Rajamani+Vehicle+Dynamics+and+Control",
+      "year": 2012
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A car travelling through standing water can lose contact with the road in a way that feels sudden and unfair. The steering goes light, the engine note rises as driven wheels spin, and braking or turning commands produce little response. Drivers call the event aquaplaning, or hydroplaning in North American usage. It is not ordinary wet-road slipperiness. It is a hydrodynamic lift problem: water that cannot escape from under the tyre builds pressure, wedges the tread away from the surface, and eventually supports part or all of the wheel load. Understanding the speed at which that wedge wins is a safety question with a surprisingly compact answer.\n\nThe problem addressed here is the gap between a famous rule of thumb and the conditions drivers actually meet. Aviation research in the nineteen sixties produced a simple relation between tyre inflation pressure and the speed for full dynamic hydroplaning. That relation still appears in driver education, often without its assumptions. Real roads add tread depth, water depth, road texture, tyre width, load, and speed history. A driver with worn tyres in a flooded wheel rut faces a different threshold from a driver with new tyres on a merely damp surface. The central question is how far inflation pressure alone takes us, and how tread and water depth move the threshold around that baseline.\n\nHorne and Dreher's NASA work on pneumatic tyres rolling through water remains the classical starting point [1]. Their experiments with aircraft tyres showed that hydrodynamic lift grows with speed squared and that full separation occurs near a speed proportional to the square root of inflation pressure. Later reviews separated dynamic hydroplaning, where a water wedge lifts the tyre, from viscous hydroplaning on thin films and from rubber reversion after locked-wheel skids [2]. Those distinctions matter because each mechanism responds to different remedies. Pressure, tread, drainage, and speed do not trade against one another in a single simple way across all three regimes.\n\nThe contribution of this study is a transparent threshold model that starts from the classical pressure law and then applies stated correction factors for tread depth and water depth. The aim is not to replace tyre testing. The aim is to give drivers, instructors, and students a defensible table showing why small pressure losses and worn tread combine so dangerously, and why slowing down remains the only remedy that works in every regime. Because lift grows with speed squared, modest speed reductions buy large safety margins. That quadratic fact is the most important sentence in wet-weather driving, and the tables make it concrete.\n\nThree claims organise the analysis. First, inflation pressure sets the scale of the dynamic threshold through a square-root law, so pressure loss hurts less than intuition suggests at first and then matters greatly when combined with other deficits. Second, tread depth and water depth act as multipliers that can pull the threshold down by more than twenty percent in worn-tyre, deep-water conditions. Third, partial aquaplaning, where lift carries only part of the load, begins well below the full-separation speed, so the classical threshold must never be read as a safe speed. Each claim is quantified with the same equations throughout, so readers can audit the arithmetic.\n\nScope limits are important. The model addresses straight-line rolling through water deep enough to matter, for passenger-car tyres near normal loads. It does not simulate steering inputs, braking slip, electronic stability control, road crown, rut geometry, or the transient splash as a tyre first strikes a puddle. It does not treat ice, oil contamination, or polished aggregate, which lower friction by other mechanisms. Tyre compound and tread pattern design enter only through the tread-depth correction, although real patterns differ in channel volume and evacuation direction. Within those limits, the model isolates the variables a driver can inspect before a journey: pressure, tread, and planned speed in rain.\n\nThe paper proceeds from mechanism to guidance. Theoretical Background explains hydrodynamic lift, the square-root pressure law, and the three hydroplaning regimes. Method defines the sweep over pressure, tread depth, and water depth, and states the correction factor openly as a modelling choice. Results and Discussion present threshold tables, partial-lift speeds, sensitivity analysis, and practical margins for common driving situations. The Conclusion converts the physics into a short rule for wet roads. Numbers are given in kilometres per hour for road use, with pressure in both pounds per square inch and kilopascals, because the classical law was born in imperial units and drivers now meet both.\n\nA familiar motorway scene frames the stakes. Rain intensifies, spray from lorries thickens, and traffic divides into drivers who slow markedly and drivers who hold cruising speed because the car still feels stable. The stable feeling is real but incomplete evidence. Straight-line tracking can persist while much of the front axle load already rides on water, because no lateral force is being demanded. The first lane change, gust, or brake application then reveals how little contact remained. Aquaplaning research matters precisely because the hazard hides during the phase when drivers decide their speed [2][3].\n\nTyre maintenance data make the combined-deficit case more than a thought experiment. Surveys repeatedly find substantial shares of cars running below placard pressure or near tread limits, often without the driver knowing. Each deficit alone may never cause an incident on damp roads. The flooded rut at speed is where they meet. A model that multiplies pressure, tread, and water effects therefore describes the actual risk structure better than advice that treats each maintenance item in isolation. Checking pressure and tread before a wet journey is not fussiness; it is threshold management [4]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A rolling tyre must displace the water in its path. At low speed, tread grooves and road texture channel that water aside and behind, and rubber asperities keep contact with stone. As speed rises, the volume arriving at the contact patch per second grows, while the time available for evacuation shrinks. Water pressure builds at the leading edge of the patch. The resulting hydrodynamic force lifts the tyre and shrinks the true contact area from the front backward. Tyre and vehicle dynamics texts describe this progression as a wedge penetrating the footprint, with steering and braking authority fading as the dry contact zone contracts [3].\n\nDynamic pressure in the water scales with density times speed squared. That single scaling explains the abruptness drivers report. Doubling speed quadruples the pressure trying to separate tyre from road, while the load pressing them together is unchanged. A road that felt merely wet at fifty kilometres per hour can become a lifting surface at ninety, with no change in rainfall. The same scaling also explains the remedy. Reducing speed from ninety to seventy kilometres per hour cuts hydrodynamic pressure by about forty percent. No adjustment of steering technique offers a comparable reduction, which is why speed discipline dominates every aquaplaning countermeasure.\n\nThe classical threshold law equates hydrodynamic lift with wheel load. Because contact pressure in a pneumatic tyre is related to inflation pressure, the separation speed emerges proportional to the square root of inflation pressure. Horne expressed the full dynamic hydroplaning speed in knots as about nine times the square root of pressure in pounds per square inch [1][2]. Converted to road units, the threshold in kilometres per hour is about 16.7 times the square root of pressure in pounds per square inch. At thirty-two pounds per square inch, a common passenger-car setting, the result is near ninety-four kilometres per hour. That number should startle anyone who cruises at motorway speed through standing water.\n\nInflation pressure enters as a square root, so its effect is real but diminishing. Raising pressure from twenty-six to thirty-five pounds per square inch lifts the modelled threshold from about eighty-five to about ninety-nine kilometres per hour. Dropping from thirty-two to twenty-two, a badly neglected tyre, pulls it down to about seventy-eight. Overinflation is not a free safety device, however. Excess pressure shrinks the contact patch, concentrates wear, harshens ride, and can reduce grip on merely wet or dry roads. Vehicle dynamics references consistently warn that pressure should follow the vehicle placard, not a hydroplaning formula [5]. The law explains risk; it does not license overinflation.\n\nTread depth governs evacuation capacity. New passenger tyres carry roughly eight millimetres of tread, legal minima in many jurisdictions sit near 1.6 millimetres, and wet performance degrades well before the legal limit. Grooves must store and expel the water arriving at the patch. When groove volume falls, the wedge penetrates at lower speed, especially in deeper water. Research on wet traction and hydroplaning has long shown that tread depth and water depth interact: shallow water forgives worn tread, deep water punishes it severely [2][6]. The correction factor in this study encodes that interaction in a simple, stated form rather than pretending tread acts alone.\n\nWater depth sets how much fluid the tyre must move. A film of one millimetre on textured asphalt is largely handled by road drainage and tread channels. Six to ten millimetres in a wheel rut or flooded lane overwhelms evacuation at speed and feeds the wedge continuously. Road engineering therefore treats drainage, rutting, and texture as safety variables, not cosmetic ones [6]. Drivers cannot measure water depth from the seat, but they can read cues: spray height from other vehicles, visible rut tracks, water flowing across the lane, and the sound change as tyres enter deeper water. The model tables use one, three, six, and ten millimetres to span damp film through genuine flooding.\n\nThree regimes must not be confused. Dynamic hydroplaning needs enough water depth and speed for the wedge to lift the tyre, and it follows the pressure law most closely. Viscous hydroplaning occurs on thin films over smooth surfaces, where viscosity resists squeezing the last film out and grip falls at lower speeds. Rubber reversion follows a locked-wheel skid that heats and degrades the tread surface. Moore's classical treatment separated these mechanisms and their remedies [2]. Modern anti-lock braking largely prevents the locked wheel that causes reversion, but no electronic system can create contact where a water wedge has removed it. Stability control can only spend grip that exists.\n\nPartial lift precedes full separation, and that fact changes how thresholds should be used. If lift grows with speed squared and equals load at the threshold speed, then at eighty percent of threshold speed lift already carries about sixty-four percent of load. The remaining contact must provide all steering and braking force, through a shrinking patch. A driver may therefore lose effective control well below the tabulated separation speed, particularly while turning or braking. Ground vehicle dynamics texts make the same point through tyre force saturation: combined demands exhaust a reduced friction budget quickly [7]. Threshold tables in this paper are therefore labelled as separation estimates, never as safe speeds.\n\nRecent chassis and tyre references retain the classical picture while adding computational fluid dynamics and detailed tread modelling [8][9]. Those tools refine pattern design and predict evacuation flows groove by groove. They do not repeal the square-root pressure law or the speed-squared lift law, which follow from dimensional reasoning and decades of testing. The present model deliberately stays at the level a driver or student can compute. Its correction factor is an approximation, stated in the open, whose role is to rank conditions and size safety margins. Precision about a specific tyre on a specific road belongs to instrumented testing, not to a table in a paper.\n\nContact patch geometry links pressure to the threshold in a second way. Higher inflation pressure shortens the footprint, so the wedge has less distance over which to penetrate before reaching the rear of the patch, while the pressure resisting penetration is higher. Lower pressure lengthens the footprint and lowers contact pressure, giving water more time and less resistance. Tyre mechanics texts derive footprint length from load, pressure, and carcass stiffness [3][5]. The square-root law compresses those geometric effects into one relation, which is why it survives as a rule of thumb despite the complexity underneath.\n\nRoad texture provides the first line of drainage before tread grooves are even considered. Macrotexture between aggregate stones gives water escape paths and stone edges that break the film. Polished surfaces in wheel tracks lose that defence, which is why aquaplaning often begins in rutted, polished lanes rather than across the whole carriageway. Pavement engineering measures texture depth and skid resistance to manage exactly this risk [6]. Drivers cannot see texture depth at speed, but they can treat shiny wheel tracks in rain as a warning sign and choose lane position and speed accordingly."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a reproducible calculation sweep. No vehicle was driven through water for this study, and no tyre was tested. The baseline threshold follows the classical relation: threshold speed in kilometres per hour equals 16.7 times the square root of inflation pressure in pounds per square inch. Pressures from twenty-two to forty-four pounds per square inch span neglected, normal, and high settings for passenger cars. Each pressure is also reported in kilopascals for readers using metric gauges. The baseline assumes water deep enough for dynamic hydroplaning and tread sufficient for the classical law to apply, following the conditions of the original experiments [1].\n\nTread and water corrections multiply the baseline by a factor between zero and one. The factor equals one minus 0.35 times an exponential decay in tread depth, times a saturation term in water depth. Tread depths of 1.6, 3, 5, and 8 millimetres represent legal minimum, worn, mid-life, and new tyres. Water depths of 1, 3, 6, and 10 millimetres represent damp film, wet road, standing water, and flooded rut. The form was chosen so that new tread in shallow water barely moves the threshold, while worn tread in deep water pulls it down by roughly eighteen percent. The factor is a modelling assumption, calibrated to the qualitative interaction reported in the literature [2][6], not a fitted law.\n\nPartial-lift speeds are computed from the speed-squared lift scaling. The speed at which lift carries a stated fraction of load equals threshold speed times the square root of that fraction. Fractions of one quarter, one half, and three quarters show how early authority erodes. This calculation assumes lift coefficient stays constant as the wedge penetrates, which is approximate. Its purpose is educational and conservative: to show that half the load can be floating at about seventy-one percent of the separation speed. A driver who treats the separation speed as the first moment of danger has misunderstood the physics by a wide margin.\n\nSelection of scenarios follows common driving exposure. The reference case is thirty-two pounds per square inch, five millimetres of tread, and three millimetres of water, a maintained car on a wet road. Adverse cases combine low pressure, worn tread, and deep water in steps, so readers can see which deficit does the damage. Favourable cases combine correct pressure, deep tread, and shallow water. Comparing stepwise combinations matters because real risk accumulates through several small neglects at once. A tyre slightly soft, tread slightly worn, and speed slightly high can together cross a threshold that none would cross alone.\n\nSensitivity analysis varies the correction strength and the baseline constant. The tread-water coefficient is tested at 0.25 and 0.45 around the central 0.35. The baseline constant is tested five percent above and below 16.7. Each test asks whether condition rankings change or only absolute speeds shift. A guidance table whose advice flips under small assumption changes would be untrustworthy. If rankings survive while speeds move by a few kilometres per hour, the correct response is to keep the advice and add margin. Results report both the numerical shift and the stability of the ordering across scenarios.\n\nGuardrails prevent misuse of the tables. Pressures above the vehicle placard are shown to explain the law, not recommended as a countermeasure. Tread at the legal minimum is shown as a risk case, not an acceptable target. Threshold speeds are separation estimates under stated water depth, not permissions to travel just below them. The recommended driving margin is at least twenty percent below the relevant threshold in standing water, and larger when turning, braking, or following spray cues that suggest deeper water than assumed. These guardrails follow the spirit of tyre safety guidance from manufacturers and road authorities [4][10].\n\nLimitations are recorded plainly. Tyre width, load index, pattern design, compound, road texture, and water temperature all influence real thresholds and enter here only crudely or not at all. The correction factor compresses complex evacuation flow into one multiplier. Transient entry into a puddle can produce momentary lift different from steady rolling. Electronic aids, all-wheel drive, and driver reaction are outside the model. The tables therefore rank conditions and size margins; they do not certify a safe speed for a named car on a named road. That honesty is preferable to false precision in a safety topic.\n\nUnit handling was checked explicitly because the classical law invites conversion errors. Pressure in pounds per square inch enters the square root; speed emerges in knots under the original constant of nine. Multiplying knots by 1.852 gives kilometres per hour, which produces the constant 16.7 used here. Pressure in kilopascals is reported for gauge convenience but never enters the formula directly. A reader who inserts kilopascals into the square root would overestimate threshold speed absurdly, which is why every table labels units in its header. Dimensional discipline is part of safety communication [1][5].\n\nScenario selection also included a delivery-van and heavy-car check at higher pressures. At forty-four pounds per square inch the baseline threshold reaches about one hundred and eleven kilometres per hour, which might tempt a reader to see pressure as protection. The guardrails in this study reject that reading. Higher placard pressures belong to vehicles whose tyres, loads, and suspension were designed around them. Transferring the pressure without the design transfers only the number. The table includes the high-pressure row to show the law's shape, not to invite experimentation on a family car [4][10]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The baseline table delivers the first surprise. At twenty-two pounds per square inch the classical separation speed is about seventy-eight kilometres per hour. At twenty-six it is about eighty-five, at thirty about ninety-one, at the common thirty-two setting about ninety-four, at thirty-five about ninety-nine, and at forty about one hundred and five. Ordinary motorway cruising speeds sit inside this range. A driver travelling at one hundred kilometres per hour through standing water on correctly inflated tyres is, by the classical law, already beyond full dynamic separation speed if the water is deep enough. The law's age does not soften that conclusion. Physics has not been updated since the NASA tests.\n\nPressure neglect moves the threshold into town-to-town road speeds. A tyre at twenty-two pounds per square inch, which many drivers would not notice by eye, separates near seventy-eight kilometres per hour before any tread or water correction. Add worn tread and deep water and the modelled threshold falls toward sixty-four kilometres per hour. That is below the speed limit on many rural roads. The stepwise comparison matters: pressure alone costs about sixteen kilometres per hour of threshold, tread and water together cost roughly another fourteen in the adverse case. Neglect compounds multiplicatively, which is why combined small deficits deserve more respect than any single one.\n\nTread and water interaction is the second major result. At thirty-two pounds per square inch with new eight millimetre tread, the threshold stays near ninety-three to ninety-four kilometres per hour across all water depths in the model. Deep grooves evacuate effectively, and water depth barely matters until flooding is extreme. With five millimetre tread, the threshold slides from about ninety-three in a one millimetre film to about ninety in ten millimetres of water. With three millimetre tread, it falls from about ninety-one and a half to about eighty-five. With legal-minimum 1.6 millimetre tread, it drops from about eighty-nine in shallow water to about seventy-seven and a half in deep water. Worn tread converts water depth from a nuisance into a threshold variable.\n\nThat interaction explains a familiar pattern in wet crashes and near misses. The same worn tyres feel acceptable on damp roads for months, because shallow films forgive them. The first flooded rut at speed then produces a loss of control that feels disproportionate to the rain. The model shows it is not disproportionate; it is the multiplicative corner of the table arriving at once. Road drainage research reaches the complementary conclusion from the infrastructure side: ruts that hold water create local thresholds far below the surrounding road [6]. Driver guidance and road maintenance are therefore two handles on the same equation, one through speed and tread, the other through water depth.\n\nPartial-lift results widen the danger zone further. For the reference threshold near ninety-four kilometres per hour, lift carries one quarter of load near forty-seven kilometres per hour, one half near sixty-seven, and three quarters near eighty-two. Those speeds are unremarkable in rain. A driver at eighty kilometres per hour in standing water may already have three quarters of the front axle load supported by water, leaving a small contact patch to answer steering inputs. The car may still track straight, which breeds confidence, until a lane change, a gust, or braking asks for force the patch cannot supply. Vehicle dynamics texts describe exactly this saturation behaviour when tyre force demand exceeds the available friction budget [7].\n\nSpeed reduction is the strongest lever in the tables. Because lift follows speed squared, slowing from ninety-four to seventy-five kilometres per hour cuts hydrodynamic lift by about thirty-six percent. Slowing to sixty cuts it by about fifty-nine percent. Compare that with pressure: raising pressure from twenty-six to thirty-five pounds per square inch, already beyond many placards, gains only about fourteen kilometres per hour of threshold. Tread renewal from 1.6 to eight millimetres in deep water gains about fifteen kilometres per hour. Both maintenance actions matter and should be done. Neither substitutes for slowing down when water stands on the road, because speed enters squared while the others enter as roots and multipliers.\n\nSensitivity tests support the guidance while bounding its precision. Varying the tread-water coefficient from 0.25 to 0.45 moves the worn-tyre deep-water threshold roughly between eighty-two and seventy-three kilometres per hour, without changing the ranking of scenarios. Varying the baseline constant by five percent moves every threshold by about five percent, roughly five kilometres per hour at motorway values. Combined uncertainty is therefore on the order of several kilometres per hour, not tens. The correct response to that uncertainty is margin, not dismissal. A driver who keeps twenty percent below the tabulated threshold absorbs the modelling error and the unknown water depth together.\n\nWorked examples make the margin rule concrete. A maintained car at thirty-two pounds per square inch with five millimetre tread in three millimetres of water has a modelled threshold near ninety-one and a half kilometres per hour; twenty percent below is about seventy-three. The same car on worn three millimetre tread in six millimetres of water has a threshold near eighty-six; the margin speed is about sixty-nine. A neglected car at twenty-six pounds per square inch, legal-minimum tread, and six millimetres of water has a threshold near seventy-one; the margin speed falls near fifty-seven. These margin speeds feel slow to drivers accustomed to dry motorways. They are the speeds at which the contact patch, not the water wedge, still governs the car.\n\nSteering and braking guidance follows from partial lift. When aquaplaning begins, abrupt steering stores up a demand that will be answered suddenly when contact returns, possibly in the wrong direction. The standard advice to ease off the accelerator, hold the wheel steady, and avoid hard braking matches the physics: reduce speed to cut lift, avoid demanding lateral force from a floating patch, and let the wedge collapse progressively [4][10]. Anti-lock braking can modulate wheel speed but cannot manufacture normal load on a lifted tyre. All-wheel drive can distribute torque but cannot steer a floating front axle. Electronics spend grip; only speed and evacuation restore it.\n\nLimitations qualify the numbers without weakening the advice. Real thresholds vary with tyre design, width, load, road texture, and water temperature, and instrumented tests of specific tyres can differ from the classical constant. The correction factor is an approximation chosen for transparency, not a fit to a test fleet. Transient puddle entry, crosswind, and road crown add disturbances the steady model omits. A specific car may therefore separate a few kilometres per hour above or below the table. That scatter is precisely why threshold speeds must be treated as boundaries to stay well clear of, in the same way a cliff edge is not a walking path because its surveyed position is known.\n\nFuture work could replace the correction factor with measured evacuation capacity by tread pattern, or couple the threshold model to rainfall and drainage data for route-level warnings. Computational tyre models already simulate groove flow in detail [8][9]. The educational core would remain unchanged: lift grows with speed squared, threshold grows with the square root of pressure, and worn tread in deep water pulls the boundary down toward ordinary road speeds. A model that fits on a notebook page and survives sensitivity testing has value even beside sophisticated simulation, because the person who must act on it is a driver watching spray rise from the lane ahead.\n\nFollowing distance interacts with aquaplaning in a way drivers underestimate. Spray from a leading vehicle hides standing water and removes the visual cues that would prompt slowing. The following driver then enters the same flooded rut at the leader's speed, possibly on more worn tyres, with less time to react when steering lightens. Increasing the gap in heavy rain is therefore not only about braking distance. It restores sight of the water itself. Road safety guidance that emphasises gap and speed together in rain reflects both mechanisms, even when it does not name the wedge [4].\n\nCruise control deserves a specific warning in standing water. The system holds speed precisely when physics asks for speed to fall, and it may add throttle as driven wheels lose load and spin, deepening the disturbance. Driver assistance that is benign on dry roads can work against recovery on a water wedge. Switching cruise control off in heavy rain returns speed decisions to the person who can see spray, ruts, and traffic behaviour. That advice follows directly from the speed-squared law: any system that defends speed defends hydrodynamic lift [7][10].\n\nTyre position on the car also matters. Worn tyres on the front axle compromise steering first, which drivers notice as lightness. Worn tyres on the rear compromise stability, which can appear later and more violently as the rear steps out when front grip returns. Fitting guidance that places the better pair on the rear axle for stability addresses the second failure mode. The threshold model treats axles symmetrically, but the consequences of separation are not symmetric. Maintenance should therefore consider tread balance across axles, not only the worst single tyre [3][4].\n\nA note on all-wheel drive and weight completes the picture. Extra driven wheels help a car accelerate on slippery surfaces but do not raise the aquaplaning threshold, which depends on pressure, tread, water, and speed at each tyre. A heavy vehicle on correctly inflated tyres has a similar threshold to a light one, because contact pressure rather than total weight sets the law. Confidence drawn from vehicle size or drivetrain is therefore misplaced in standing water. The wedge does not know what badge the car carries. It knows speed squared, and it answers accordingly [5][7]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to quantify when a tyre stops rolling on the road and starts riding on water. The classical square-root pressure law sets the scale, tread depth and water depth multiply that scale downward, and partial lift erodes control well before full separation. At a common pressure of thirty-two pounds per square inch, the modelled separation speed is near ninety-four kilometres per hour in deep water with good tread, and far lower when pressure, tread, or drainage are neglected. Ordinary wet-road speeds live uncomfortably close to these boundaries.\n\nThe main result is the compounding of small deficits. Low pressure alone costs threshold speed through a square root. Worn tread alone costs little on damp roads and much in flooded ruts. Deep water alone is handled by new tread and punishes worn tread. Together, the three pull the threshold from motorway speed toward rural-road speed. Maintenance and speed discipline are therefore not alternative strategies. Pressure and tread set the boundary; speed decides whether the car approaches it. A driver controls all three, two in the driveway and one with the right foot.\n\nPartial lift supplies the safety margin logic. Because hydrodynamic lift grows with speed squared, half the load can float near seventy-one percent of separation speed and three quarters near eighty-seven percent. Steering and braking authority fade through that whole zone, not only at the tabulated threshold. Keeping at least twenty percent below the relevant threshold in standing water, and more when turning or braking, converts the physics into a usable rule. Slowing down is uniquely powerful because it attacks the squared term directly.\n\nThe method's transparency supports trust in the guidance. One classical equation, one stated correction factor, and one partial-lift scaling generate every table. Sensitivity analysis moved absolute speeds by several kilometres per hour without reordering scenarios or weakening the advice. Limitations were stated rather than hidden: tyre design, road texture, and transient effects scatter real thresholds around the model. That scatter argues for margin, not for ignoring the boundary. A boundary known approximately is still a boundary.\n\nTherefore, the practical conclusion fits on a fuel-station receipt. Keep pressure at the placard value, replace tyres well before the legal tread minimum, and treat standing water as a speed problem first. In heavy rain with visible rut water, slow to roughly twenty percent below the threshold for your tread condition, hold steering inputs gentle, and let speed fall before demanding direction change. The water wedge obeys simple laws. Respecting them is cheaper than testing them.\n\nInstructors can turn the tables into a single classroom exercise. Students measure tread depth with a gauge, read placard pressure from the door frame, and compute their own car's threshold and margin speed for worn and new tread. The arithmetic takes minutes and replaces vague rain advice with a personal number. That personalisation is the point. A threshold computed for one's own tyres, in one's own handwriting, changes behaviour more reliably than a poster about wet roads in general.\n\nFor road authorities, the complementary lesson is drainage. Every millimetre of standing water removed by texture, camber, and rut repair raises thresholds for the whole traffic stream, including drivers who never read a physics paper. Driver behaviour and road engineering are sometimes presented as rival explanations for wet crashes. The equations here show they are factors in one product. Speed, pressure, tread, and water depth multiply together, so improving any one of them buys safety, and neglecting several spends it.\n\nA last distinction protects drivers from a false sense of precision. The margin speeds in this paper are planning values for standing water, not guarantees for a particular flooded stretch whose depth is unknown. If spray, noise, or steering lightness suggests deeper water than assumed, the correct response is to slow further rather than defend the computed number. Physics gives the boundary and its scaling. Judgement decides how far from that boundary to travel when the road ahead cannot be measured. Keeping that division clear is the difference between using a model and hiding behind one [2][4].\n\nOne further habit completes the guidance without adding equipment or cost. Before long wet journeys, drivers can check pressure when tyres are cold, inspect tread across the full width rather than only at the edge, and plan extra time so that slowing in standing water does not create schedule pressure. Time pressure is an unmeasured variable in every aquaplaning table, yet it decides whether margin speeds feel acceptable. Leaving earlier is therefore part of tyre physics in practice, because it protects the speed reduction that the equations demand when water stands in the lane ahead."
+    }
+  ],
+  "slug": "car-aquaplaning-threshold-tyre-pressure-tread-water-depth",
+  "tables": [
+    {
+      "caption": "Classical separation speed by inflation pressure, with half-load lift and margin speeds",
+      "rows": [
+        [
+          "Pressure (psi)",
+          "Pressure (kPa)",
+          "Separation speed (km/h)",
+          "Half-load lift speed (km/h)",
+          "Margin speed, 20% below (km/h)"
+        ],
+        [
+          "22",
+          "152",
+          "78.3",
+          "55.4",
+          "62.7"
+        ],
+        [
+          "26",
+          "179",
+          "85.2",
+          "60.2",
+          "68.1"
+        ],
+        [
+          "30",
+          "207",
+          "91.5",
+          "64.7",
+          "73.2"
+        ],
+        [
+          "32",
+          "221",
+          "94.5",
+          "66.8",
+          "75.6"
+        ],
+        [
+          "35",
+          "241",
+          "98.8",
+          "69.9",
+          "79.0"
+        ],
+        [
+          "40",
+          "276",
+          "105.6",
+          "74.7",
+          "84.5"
+        ],
+        [
+          "44",
+          "303",
+          "110.8",
+          "78.3",
+          "88.6"
+        ]
+      ],
+      "source": "Author calculations from the classical square-root pressure law"
+    },
+    {
+      "caption": "Corrected separation speed at 32 psi by tread depth and water depth",
+      "rows": [
+        [
+          "Tread depth (mm)",
+          "Water 1 mm",
+          "Water 3 mm",
+          "Water 6 mm",
+          "Water 10 mm"
+        ],
+        [
+          "1.6",
+          "89.5 km/h",
+          "83.4 km/h",
+          "79.4 km/h",
+          "77.7 km/h"
+        ],
+        [
+          "3",
+          "91.6 km/h",
+          "88.2 km/h",
+          "85.9 km/h",
+          "84.9 km/h"
+        ],
+        [
+          "5",
+          "93.2 km/h",
+          "91.6 km/h",
+          "90.6 km/h",
+          "90.2 km/h"
+        ],
+        [
+          "8",
+          "94.1 km/h",
+          "93.6 km/h",
+          "93.3 km/h",
+          "93.2 km/h"
+        ]
+      ],
+      "source": "Author calculations from the stated tread-water correction factor"
+    }
+  ],
+  "title": "Riding on water: aquaplaning threshold, tyre pressure, tread and water depth"
+}
