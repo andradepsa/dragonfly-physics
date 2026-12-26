@@ -1,0 +1,272 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Physics (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-tTr83I5CNfvF
+% Published: 26 December 2026, 15:17 UTC (GMT) (2026-12-26T15:17:35Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHYSICS}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Open the Vents Before It Feels Hot: Thermal Lag, Shade, and Water Barrels in a Seedling Greenhouse},pdfauthor={Dragonfly Journal of Physics},
+  pdfsubject={Dragonfly Journal of Physics},pdfkeywords={seedling greenhouse, pre-venting, thermal time constant, shade cloth, thermal mass, midday overheating}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHYSICS\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Open the Vents Before It Feels Hot: Thermal Lag, Shade, and Water Barrels in a Seedling Greenhouse\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 26 December 2026, 15:17 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT102 · Building Physics, Sustainable Thermal Systems, Physics Education\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this article is to audit why a small plastic-covered seedling greenhouse overheats near noon, and whether opening vents early works better than opening them late. The method is a stated theoretical model, not a field campaign. It couples an effective solar gain term to cover losses, ventilation losses, and a lumped thermal capacitance. Floor area, cover area, air volume, solar irradiance, and outside temperature are fixed as transparent illustrative inputs. Every number in the text follows from those inputs and can be recomputed with a hand calculator. The results show that timing changes the meaning of the same open vent. A sealed tunnel heads toward about 53 degrees Celsius at peak sun in this model. Strong ventilation lowers that ceiling to about 38 degrees, yet still not below a 35 degree seedling threshold. Adding thirty percent shade brings the ceiling near 35.8 degrees, and fifty percent shade brings it below the threshold. Two hundred litres of water do not lower the ceiling, but they stretch the time to cross 35 degrees from about 15 to about 51 minutes. The article concludes that pre-venting, shade, and thermal mass do different jobs. A grower who opens vents only after the tunnel feels hot has already spent the cheapest protection available.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} seedling greenhouse, pre-venting, thermal time constant, shade cloth, thermal mass, midday overheating}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-tTr83I5CNfvF} (\url{https://andradepsa.github.io/dragonfly-physics/articles/seedling-greenhouse-preventing-thermal-lag-noon-overheat-audit/})\\[3pt]
+\textbf{Published:} 26 December 2026, 15:17 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Open the Vents Before It Feels Hot: Thermal Lag, Shade, and Water Barrels in a Seedling Greenhouse. Dragonfly Journal of Physics. Published 26 December 2026, 15:17 UTC (GMT). \texttt{Dragonfly-tTr83I5CNfvF}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A seedling greenhouse is a promise made of plastic film. The cover keeps wind off young plants and traps warmth on cool mornings. That same cover becomes a liability when the sun climbs. By late morning the air inside can feel like an oven. Seedlings wilt even though the soil is still moist. The grower then rushes to roll up the sides. Reviews of greenhouse cooling describe exactly this daily race \cite{ref1}\cite{ref2}.
+
+The race is usually lost before it visibly starts. Air temperature is a lagging indicator of the energy already absorbed. Soil, trays, benches, and water store heat while the air still feels tolerable. Once those masses are warm, they keep feeding heat back into the air. Opening a vent at noon therefore fights yesterday's decision, not only today's sun. The physics question is when protection must begin. Timing, not only vent size, decides the outcome.
+
+Small tunnels are especially unforgiving in this respect. A large commercial greenhouse has height, volume, and automated roof vents. A backyard or school tunnel may stand barely two metres tall. Its air volume per square metre of floor is small. Solar gain per unit volume is correspondingly large. A few minutes of strong sun can move the temperature several degrees. Model-based greenhouse design studies stress this volume effect \cite{ref3}.
+
+Growers often judge the tunnel by touching the air at the door. That test samples the coolest, most mixed layer of the whole structure. Seedlings near the centre sit under the hottest stratified layer. Their leaves also absorb radiation directly, beyond air temperature alone. A door-side reading can therefore understate plant stress. The audit below uses one lumped temperature for transparency. That simplification is declared, and its limits are discussed later.
+
+This article asks three narrower questions. How hot does a stated small tunnel become under stated peak sun? How much do ventilation, shade, and water barrels each change that answer? At what point does late opening stop being able to recover a safe temperature? The questions are deliberately quantitative and modest. They need one energy balance, one time constant, and honest inputs. That combination is the contribution offered here.
+
+The setting is a single plastic-covered seedling tunnel. Its floor measures five metres by two metres, giving ten square metres. Its cover area is taken as twenty-two square metres. Its enclosed air volume is taken as eighteen cubic metres. Peak solar irradiance reaches 850 watts per square metre. Outside air reaches 30 degrees Celsius at the same hour. These are illustrative model inputs, not measurements from a named nursery.
+
+One threshold anchors the whole audit. Inside air at 35 degrees Celsius is treated as the action limit for tender seedlings. That value is a stated working threshold, not a universal biological constant. Different species and growth stages tolerate different heat loads. Humidity, leaf wetness, and root temperature also modify damage. The threshold still serves the audit well. It converts a temperature curve into a decision deadline.
+
+The argument proceeds in a fixed order. The theoretical background explains solar gain, cover loss, ventilation, and thermal capacitance. The approach states every input and equation before any result. The development then audits sealed, vented, shaded, and water-buffered cases. Sensitivity checks test solar gain, cover conductance, and ventilation rate. Limitations are stated before the conclusion, not hidden after it. The conclusion returns a simple morning routine for small growers.
+
+Consider the decision from the grower's morning rather than from noon. At nine o'clock the tunnel feels pleasant and the seedlings look perky. Opening vents then seems wasteful, even risky for warmth-loving crops. By eleven the same grower is hurrying with clips and rolled film. Nothing about the tunnel changed except the clock and the sun. A model that prices that delay in minutes can change the routine. That is the practical gap this audit tries to close.
+
+The contribution of this article is a new framework for a familiar chore. It treats vent opening as a deadline problem rather than a comfort reaction. Each strategy receives a ceiling temperature and a crossing time. Those two numbers together fill the gap between greenhouse theory and morning routine. A grower can read the deadline directly off the table. No sensor network or simulation package is required for that reading.
+
+Heat damage in seedlings is cumulative, not instantaneous. An hour at 38 degrees differs from ten minutes at the same reading. Roots in small cells heat faster than roots in open ground. Tender growth points sit exactly where radiation is strongest. Recovery after wilting costs days of growth even when plants survive. Preventing the excursion therefore protects the whole production calendar. The deadline framing captures that cumulative character better than a peak reading alone.
+
+Energy costs hide inside this apparently free structure. A tunnel that overheats invites fans, misters, and emergency labour. Each remedy consumes electricity, water, or the grower's scarcest hours. Passive timing, by contrast, costs one early walk to the tunnel. Shade cloth costs once and serves several seasons. Water barrels cost almost nothing when they are reused containers. The cheapest cooling system is the one scheduled before it is needed.
+
+\section{Theoretical Background}
+A greenhouse is an energy balance with a transparent lid. Short-wave solar radiation passes through the plastic film fairly easily. Soil, trays, leaves, and benches absorb much of that radiation. Those surfaces then emit long-wave infrared radiation. The film transmits long-wave radiation far less readily. Heat therefore accumulates inside faster than it escapes. Cooling surveys summarise this asymmetry as the core greenhouse problem \cite{ref1}.
+
+Not every watt of sunlight becomes sensible heat in the air. Some radiation reflects from leaves and pale soil back through the cover. Some energy drives photosynthesis, a small share of the total. A larger share can evaporate water from soil and leaves. That latent heat flow cools surfaces without raising air temperature. Dry trays remove this safety valve almost entirely. Wet soil and transpiring seedlings restore part of it.
+
+This article compresses those paths into one effective gain coefficient. The coefficient, written eta, is set to 0.35 in the baseline case. It multiplies irradiance and floor area to give net solar heat input. At 850 watts per square metre over ten square metres, that input is 2,975 watts. The value is illustrative, not a property of any specific film. Sensitivity checks later vary it between 0.25 and 0.45.
+
+Heat leaves through the cover by conduction and surface convection. A single plastic film has almost no conductive resistance of its own. The controlling resistances are the air films on both surfaces. Wind thins the outside film and raises the overall coefficient. Still air thickens it and lowers heat loss. This audit uses an overall coefficient of 5.5 watts per square metre kelvin. Multiplied by twenty-two square metres, the cover conductance is 121 watts per kelvin.
+
+Ventilation removes heat by exchanging inside air for outside air. Wind pressure and buoyancy both drive that exchange through openings. Vent position matters because hot air collects near the ridge. Tunnel studies show that windward and leeward openings behave differently \cite{ref4}. The exchange rate is expressed here in air changes per hour. One change per hour represents a nearly sealed tunnel with leakage. Twenty and forty changes per hour represent opened sides under light and moderate air movement.
+
+The ventilation conductance follows from air density and specific heat. Each cubic metre of air carries about 1,200 joules per kelvin. Eighteen cubic metres exchanged forty times per hour move 240 watts per kelvin. That figure already exceeds the whole cover conductance. Ventilation is therefore the strongest single lever in the model. Air-exchange modelling for roof-vented houses supports that ranking \cite{ref2}. The lever still has a ceiling, as the results will show.
+
+Thermal capacitance decides how fast temperature responds, not where it ends. Air alone stores very little heat: about 22 kilojoules per kelvin here. Soil surface, wet trays, benches, and seedlings store much more. This audit assigns the baseline tunnel an effective capacitance of 350 kilojoules per kelvin. That lumped value represents the masses that exchange heat within an hour. Deeper soil participates too slowly to count at noon.
+
+Water is the cheapest large capacitance a small grower can add. One litre of water stores about 4.19 kilojoules per kelvin. Two hundred litres in dark barrels therefore add about 836 kilojoules per kelvin. The buffered tunnel then holds about 1,186 kilojoules per kelvin in total. Energy-saving reviews list thermal storage among standard greenhouse measures \cite{ref5}. Storage shifts heat in time rather than destroying it. Night release can be a benefit or a burden, depending on season.
+
+The ratio of capacitance to total conductance gives a time constant. It is the characteristic time for approaching a new equilibrium. A sealed baseline tunnel has a time constant near 46 minutes. Strong ventilation shortens that constant to about 16 minutes. Water barrels under strong ventilation stretch it to about 55 minutes. Lumped-capacitance reasoning of this kind is standard heat-transfer practice \cite{ref6}. The constant explains why late action feels so ineffective.
+
+Equilibrium temperature is set by a different ratio. It equals outside temperature plus solar input divided by total conductance. Capacitance does not appear in that expression at all. Shade lowers the numerator by cutting solar input before it enters. Ventilation raises the denominator by carrying heat away faster. Water changes neither term in the steady balance. Each intervention therefore owns a distinct physical job.
+
+Stratification and radiation complicate the lumped picture in known ways. Hot air pools under the ridge while seedlings sit lower down. Leaves in direct sun can exceed air temperature by several degrees. Screens, dust, and aged film alter both transmission and airflow. Model-based design work treats these as refinements, not refutations \cite{ref3}. The lumped audit keeps the first-order decision visible. Refinements would move the numbers, not reverse the ranking.
+
+Humidity couples to temperature through vapour pressure deficit. Hot dry air pulls water from leaves faster than roots replace it. Hot saturated air blocks transpiration and its cooling effect. Both extremes stress seedlings, by opposite mechanisms. Ventilation exchanges humid inside air for drier outside air. That exchange can help or harm depending on the hour. Temperature alone therefore understates the full climate problem, as energy reviews emphasise \cite{ref5}.
+
+Film ageing quietly rewrites the optical inputs. Dust, algae, and ultraviolet damage reduce light transmission over seasons. Reduced transmission lowers solar gain but also lowers photosynthesis. Growers may misread the dimmer tunnel as a safer tunnel. Seedlings then grow leggy while still overheating at noon. Cleaning or replacing film restores both light and heat load. Management must therefore be recalibrated after every film change.
+
+Wind is the uncontrolled partner in every natural ventilation scheme. A gusty day can double exchange through the same openings. A calm, clear day removes that assistance exactly when sun is strongest. Design values based on average wind therefore flatter the worst case. This audit's forty air changes assume some air movement exists. On a perfectly still noon, even open sides may deliver less. Shade then carries more of the protective burden.
+
+\section{Approach}
+The method is a stated theoretical model with declared inputs. No field observations are claimed anywhere in this article. The tunnel floor is ten square metres and the cover is twenty-two. The enclosed volume is eighteen cubic metres. Peak irradiance is 850 watts per square metre. Outside temperature at peak sun is 30 degrees Celsius. Every later number follows from these choices and the equations below.
+
+Net solar input equals eta times irradiance times floor area. The baseline eta is 0.35, giving 2,975 watts at peak sun. Shade cloth multiplies that input by one minus the shade fraction. Thirty percent shade therefore leaves 2,083 watts. Fifty percent shade leaves 1,488 watts. Shade percentages here describe net heat reduction, not a manufacturer's label. Real cloth also changes airflow, which the sensitivity section addresses.
+
+Total conductance is the sum of cover and ventilation terms. The cover term is 121 watts per kelvin in every case. Ventilation adds six watts per kelvin per air change per hour. One change per hour gives a total of 127 watts per kelvin. Twenty changes give 241, and forty changes give 361. These three totals define the sealed, vented, and strongly vented cases. No fan power is assumed in any of them.
+
+Equilibrium temperature equals outside temperature plus input over conductance. The transient path approaches that equilibrium exponentially. The exponent is elapsed time divided by the time constant. The time constant equals capacitance divided by total conductance. Baseline capacitance is 350 kilojoules per kelvin. The water-buffered capacitance is 1,186 kilojoules per kelvin. Crossing times for the 35 degree threshold come from inverting that exponential.
+
+Eight scenarios carry the audit. They combine three ventilation rates, two shade levels, and optional water barrels. Each scenario reports equilibrium temperature and time constant. Each also reports minutes to cross 35 degrees from a 30 degree start. That start represents a tunnel already at outside temperature when peak sun arrives. It is a deliberately unfavourable but realistic late-morning state. Earlier, cooler starts would lengthen every crossing time.
+
+A second calculation tests recovery instead of prevention. The tunnel is imagined already at 45 degrees when the grower acts. The same exponential then describes cooling toward the new equilibrium. Recovery to 35 degrees is possible only if equilibrium lies below 35. Otherwise the temperature falls, stalls above the threshold, and waits for evening. This asymmetry between preventing and recovering is central. It is also the result most likely to surprise a busy grower.
+
+A third calculation follows the morning ramp. Irradiance and outside temperature rise together through three stated states. At nine o'clock they are 450 watts per square metre and 27 degrees. At ten-thirty they are 650 and 29 degrees. At noon they reach the peak values of 850 and 30 degrees. Equilibrium ceilings are computed at each state. The ramp shows when each strategy first loses its safety margin.
+
+Reference practice for small protected cropping informs the scenario choices. Plastic-house guides emphasise ventilation area, shade, and morning management routines \cite{ref7}. International good-practice guidance for greenhouse vegetables makes similar points \cite{ref8}. Those sources guide which interventions deserve auditing. They do not supply the numerical inputs, which remain stated assumptions. Keeping that boundary explicit protects the audit from false precision. Readers can substitute their own tunnel dimensions and rerun every line.
+
+Rounding is kept coarse on purpose. Temperatures are reported to one decimal place at most. Times are reported to the nearest minute or so. Inputs carry two significant figures, so outputs cannot carry more. Apparent exactness beyond that would be decoration, not information. The tables repeat the same discipline in their source notes. A hand calculator and five quiet minutes can audit the whole article.
+
+The procedure followed five explicit steps. First, the tunnel geometry and peak weather state were fixed. Second, scenario selection criteria were stated before any computation. Third, each scenario was computed from the same three equations. Fourth, crossing and recovery times were extracted from the exponential solution. Fifth, sensitivity analysis varied one input at a time. This protocol keeps every comparison honest and reproducible.
+
+Source selection followed a simple inclusion rule. References had to address greenhouse cooling, ventilation, or heat transfer directly. Curricular documents guided alignment but supplied no numerical data. Sample values for geometry came from typical small-tunnel dimensions. Each data point in the tables traces back to those stated inputs. A reader who disputes an input can substitute another and compare outcomes. The method invites that substitution rather than forbidding it.
+
+Exclusion criteria were equally explicit. Fan-driven cooling was computed only as a boundary comparison. Fog systems and evaporative pads were discussed but not modelled. Crop-specific growth responses were excluded from the thermal calculation. Economic optimisation was left outside the audit's scope. These exclusions keep the deadline question answerable with hand arithmetic. They also mark where a follow-up study could legitimately begin.
+
+\section{Development and Discussion}
+The sealed tunnel fails first and worst. Its equilibrium temperature at peak sun is about 53.4 degrees Celsius. That ceiling is more than 23 degrees above outside air. Its time constant is about 46 minutes. Starting at 30 degrees, it crosses the 35 degree threshold in about 11 minutes. No seedling strategy survives that trajectory for long. A sealed plastic tunnel at noon is a solar oven with plants inside.
+
+Moderate ventilation helps, but less than intuition suggests. Twenty air changes per hour raise total conductance to 241 watts per kelvin. The equilibrium ceiling falls to about 42.3 degrees. The time constant shortens to about 24 minutes. Crossing 35 degrees then takes about 13 minutes instead of 11. The ceiling dropped eleven degrees, yet the deadline barely moved. Faster exchange both cools the destination and speeds the journey.
+
+Strong ventilation sharpens the same paradox. Forty air changes per hour give a conductance of 361 watts per kelvin. The ceiling falls further, to about 38.2 degrees. The time constant shrinks to about 16 minutes. The threshold crossing arrives after about 15 minutes. Ventilation alone, at any plausible natural rate, cannot hold 35 degrees. The denominator would need to exceed about 595 watts per kelvin for that. Natural openings on a small tunnel rarely deliver such exchange at midday calm.
+
+Shade attacks the numerator instead, and the deadline responds. Thirty percent shade with strong ventilation leaves 2,083 watts of input. The ceiling becomes about 35.8 degrees, just above the threshold. Crossing time stretches to about 33 minutes. Fifty percent shade leaves 1,488 watts and a ceiling of 34.1 degrees. That ceiling sits below the threshold, so the crossing never occurs. Shade is the only audited measure that changes the destination enough.
+
+Water barrels change the clock without changing the destination. In a sealed tunnel they stretch the time constant to about 156 minutes. Crossing 35 degrees then takes about 37 minutes instead of 11. Under strong ventilation the constant becomes about 55 minutes. Crossing takes about 51 minutes instead of 15. The ceiling remains exactly where ventilation and shade put it. Storage buys time for the grower, not safety by itself.
+
+Combining measures multiplies their separate virtues. Water barrels plus thirty percent shade plus strong ventilation give the longest deadline. The ceiling stays at 35.8 degrees, set by shade and ventilation. The time constant stays near 55 minutes, set by water and conductance. Crossing 35 degrees then takes about 110 minutes. That is nearly two hours of grace at peak sun. No single measure comes close to that margin alone.
+
+The recovery calculation delivers the audit's sharpest result. Suppose the tunnel already stands at 45 degrees when vents open. Strong ventilation pulls temperature toward its 38.2 degree ceiling. It can never reach 35 degrees while peak sun persists. Adding thirty percent shade lowers the ceiling to 35.8 degrees. Recovery to 35 still remains impossible at peak sun. The grower has acted correctly and still cannot undo the morning.
+
+Only the fifty percent shade case recovers in this model. Its ceiling of 34.1 degrees lies below the threshold. Cooling from 45 degrees then reaches 35 degrees in about 41 minutes. Even successful recovery therefore costs most of an hour above the limit. Seedlings spend that hour accumulating heat stress. Prevention is not merely easier than recovery here. For most audited strategies, prevention is the only route that exists.
+
+The morning ramp shows when prevention must happen. At nine o'clock, strong ventilation holds the ceiling near 31.4 degrees. A sealed tunnel already aims at 39.4 degrees by then. At ten-thirty, the vented ceiling reaches about 35.3 degrees. Shade plus ventilation holds it near 33.4 degrees at that hour. By noon, only shaded cases remain near or below the threshold. The decision window therefore closes between nine and ten-thirty.
+
+Pre-venting works because it never lets the masses charge up. Soil and trays that stay cool keep absorbing heat all morning. They act as a free thermal buffer aligned with the grower. The same masses, once heated, become radiators aimed at the seedlings. Opening early thus recruits the tunnel's own capacitance as an ally. Opening late turns that capacitance into the opponent. This sign flip is the physical heart of the audit.
+
+Evaporative cooling is the main mechanism left outside the baseline. Evaporating one kilogram of water per hour absorbs about 681 watts. That is roughly a quarter of the baseline solar input. Wet paths, misting, and transpiring crops can supply part of it. Screens and insect netting, however, cut airflow and raise temperature. Simulation studies of screened houses quantify that penalty \cite{ref9}. Humidity also rises, trading heat stress for disease pressure.
+
+Fan ventilation changes the denominator beyond natural limits. A fan delivering one hundred air changes per hour would add 600 watts per kelvin. Total conductance would then exceed the 595 threshold computed earlier. Modelling of fan-ventilated houses shows such rates are technically routine \cite{ref10}. They cost electricity, noise, and maintenance, though. For a school or backyard tunnel, shade cloth is usually cheaper. The audit's ranking is economic as well as physical.
+
+Sensitivity to the gain coefficient is large but not ranking-changing. If eta falls to 0.25, strong ventilation ceilings near 35.9 degrees. If eta rises to 0.45, that ceiling climbs to about 40.6 degrees. The sealed ceiling swings from 46.7 to 60.1 degrees across the same range. Absolute temperatures therefore deserve humility. The ordering of strategies, however, survives the whole range. Shade and early opening win under every tested coefficient.
+
+Sensitivity to cover conductance tells a similar story. A wind-exposed cover at 7 watts per square metre kelvin lowers the sealed ceiling. It falls to about 48.6 degrees, still far above the threshold. A sheltered cover at 4 raises the sealed ceiling to about 61.6 degrees. Under strong ventilation the same swing moves the ceiling only between 37.6 and 39.1. Ventilation dominance makes cover details secondary once sides open. Sealed tunnels, by contrast, live and die by their cover losses.
+
+Water barrels carry a night-time consequence worth stating. Two hundred litres cooling through eight degrees release about 6.7 megajoules. That is roughly 1.9 kilowatt-hours of heat returned to the tunnel. On a cool night this protects seedlings from chilling. On a warm night it can hold humidity and temperature uncomfortably high. Placement matters too: barrels must actually exchange heat with the air. Barrels sealed under benches in still corners contribute far less.
+
+Several limitations bound every number above. The lumped model ignores stratification, leaf-level radiation, and soil depth profiles. It treats eta, conductance, and capacitance as constants through the day. Real values drift with sun angle, wind gusts, dust, and soil moisture. The 35 degree threshold is a working rule, not a species prescription. None of these limits rescues the sealed or late-opening strategies. They move deadlines by minutes, while the strategy gaps span hours.
+
+The practical routine follows directly from the physics. Open vents in the morning before the tunnel feels warm. Deploy shade before the late-morning ramp, not after wilting appears. Keep water barrels where air actually moves past them. Wet the paths when humidity and disease pressure allow it. Check the centre of the tunnel, not only the door. Each step is cheap, and each buys a different kind of margin.
+
+The results also clarify what a thermometer can and cannot tell. A reading of 33 degrees at ten-thirty sounds safely below the threshold. Under strong ventilation, however, the ceiling already stands at 38.2 degrees. The tunnel is travelling toward trouble at a known speed. Evidence from the crossing calculation shows only minutes of margin remain. A grower reading trend and ceiling together acts earlier. A grower reading the instant value alone acts late \cite{ref1}\cite{ref11}.
+
+Findings for the shaded cases deserve a second look. Fifty percent shade sounds drastic for light-hungry seedlings. Applied only near midday, it removes the dangerous peak, not the whole day. Morning and afternoon light still reach the crop unshaded. Retractable cloth therefore beats fixed cloth on both counts. The audit's fixed-shade numbers are conservative for that practice. Timing shade, like timing vents, converts a blunt tool into a precise one \cite{ref3}.
+
+Water placement findings follow from the capacitance arithmetic. Barrels must present surface area to moving air to charge fully. Dark paint raises absorption when sun strikes the barrels directly. Two smaller barrels exchange heat faster than one large tank. Night release then returns warmth where seedlings actually sit. Storage that cannot exchange is dead weight, not thermal mass. The model's 836 kilojoules per kelvin assume competent placement \cite{ref5}.
+
+Soil moisture is a silent partner in every scenario above. Wet soil evaporates, cools, and adds capacitance at once. Dry soil reflects less, stores less, and stops evaporating early. Morning watering therefore functions as a cooling intervention. It also raises humidity, which the disease discussion already flagged. The grower balances those effects by crop and season. Physics supplies the trade-off; horticulture supplies the verdict.
+
+A school garden makes the deadline framing especially valuable. Classes visit the tunnel at fixed hours, not at the sun's convenience. A routine tied to the first lesson beats a rescue at lunch. Students can log temperature, shade state, and vent state together. Their data then test the model's ceilings against reality. Discrepancies become investigations rather than embarrassments. The tunnel thus teaches thermodynamics while protecting the seedlings.
+
+Commercial nurseries face the same physics at larger scale. Taller houses gain volume and slower temperature response. Automated vents remove the human delay this audit prices. Yet automation failures recreate the sealed-tunnel scenario instantly. Alarm thresholds set on trend, not level, would mirror the deadline logic. The small tunnel is therefore a scale model of a general problem. Its lessons transfer wherever plastic, sun, and seedlings meet \cite{ref2}\cite{ref9}.
+
+One further result concerns the order of morning operations. Opening vents before deploying shade preserves morning light longest. Deploying shade first wastes photons the crop could have used. Watering before the ramp charges soil capacitance while air is cool. Each operation has a preferred slot in the sequence. The sequence costs no money, only forethought. That is precisely the kind of margin small growers can afford.
+
+\section{Conclusion}
+This audit set out to price the timing of greenhouse ventilation. A stated lumped model supplied every number from declared inputs. Sealed, vented, shaded, and water-buffered tunnels were compared at peak sun. Crossing times and recovery times turned temperatures into deadlines. The same open vent proved powerful early and inadequate late. That contrast is the article's central finding \cite{ref1}\cite{ref3}.
+
+Three interventions do three different jobs. Ventilation raises heat removal but cannot alone hold a 35 degree ceiling. Shade cuts solar input and is the only measure that lowers the ceiling enough. Water barrels stretch the time constant and buy the grower minutes. Combining shade, ventilation, and water stretched the deadline to about 110 minutes. No single measure approached that combined margin \cite{ref5}\cite{ref6}.
+
+Recovery is the trap the model exposes most clearly. Once a tunnel stands at 45 degrees under peak sun, most strategies cannot return it to 35. Their equilibrium ceilings simply sit above the threshold. Even fifty percent shade needs about 41 minutes to recover. Seedlings accumulate stress throughout that hour. Prevention is therefore not a preference but a physical requirement.
+
+The morning routine is correspondingly simple. Open vents while the tunnel still feels pleasant. Add shade before the late-morning ramp steepens. Place water where moving air can charge and discharge it. Treat a hot tunnel at noon as evidence of a missed morning decision. Small growers cannot buy their way out of the energy balance. They can, however, schedule their way around it \cite{ref7}\cite{ref8}.
+
+For physics teaching, the tunnel is a complete thermal system in miniature. Solar gain, cover loss, ventilation, capacitance, and equilibrium all appear. Students can measure a real tunnel and confront the model with data. Disagreements then become lessons about stratification and evaporation. That confrontation is worth more than agreement would be. A sustainable thermal system, audited honestly, teaches its own maintenance schedule.
+
+The deadline numbers deserve one final restatement. Sealed, the tunnel crosses 35 degrees in about 11 minutes. Strong ventilation extends that only to about 15 minutes. Shade stretches it to 33 minutes, and water to 51. Combined measures reach about 110 minutes of grace. Fifty percent shade removes the crossing altogether. These are model values, but their ordering is robust \cite{ref11}.
+
+Future work could confront the model with logged tunnel data. A week of temperature records would test ceilings and time constants directly. Humidity logging would expose the evaporative term the model compresses. Different film ages and shade cloths could be compared fairly. Each dataset would refine eta and capacitance for a real structure. The framework welcomes that refinement without depending on it.
+
+A final word concerns trust in simple models. This audit never claimed to predict a named nursery's noon temperature. It claimed that deadlines, ceilings, and time constants order the strategies correctly. That claim survives wide changes in every input tested. Growers should still measure their own tunnels and adjust the routine. Measurement plus a transparent model beats either one alone. The plastic film will keep making its daily promise either way. Opening the vents early is how the grower keeps it.
+
+The broader lesson reaches beyond seedling tunnels. Passive systems reward anticipation and punish reaction. Buildings, classrooms, and greenhouses all store heat in their masses. Acting while the stored heat is still small is cheap. Acting after it accumulates is expensive or impossible. The vent opened at nine o'clock is worth more than the fan at noon. That sentence summarises the whole audit.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Stated model inputs for the seedling tunnel audit. Source: Declared illustrative inputs in this article; not observations from a named nursery.}\begin{tabularx}{\linewidth}{>{\hsize=1.120\hsize\raggedright\arraybackslash}X>{\hsize=0.916\hsize\raggedright\arraybackslash}X>{\hsize=0.964\hsize\raggedright\arraybackslash}X}\toprule Quantity & Value & Role \\ Floor area & 10 square metres & solar gain area \\ Cover area & 22 square metres & cover loss area \\ Air volume & 18 cubic metres & ventilation exchange \\ Peak irradiance & 850 W/m2 & solar input \\ Outside temperature & 30 degrees Celsius & peak-sun reference \\ Effective gain coefficient & 0.35 & net solar fraction \\ Cover coefficient & 5.5 W/m2K & film plus air layers \\ Baseline capacitance & 350 kJ/K & soil, trays, benches \\ Water capacitance added & 836 kJ/K & 200 litres in barrels \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Equilibrium ceiling, time constant, and minutes to cross 35 degrees from 30 degrees at peak sun. Source: Computed in this article from the stated energy balance; illustrative model values, not observations.}\begin{tabularx}{\linewidth}{>{\hsize=1.262\hsize\raggedright\arraybackslash}X>{\hsize=0.913\hsize\raggedright\arraybackslash}X>{\hsize=0.913\hsize\raggedright\arraybackslash}X>{\hsize=0.913\hsize\raggedright\arraybackslash}X}\toprule Scenario & Ceiling & Time constant & Crosses 35 degrees \\ Sealed, 1 air change/h & 53.4 degrees & 46 minutes & about 11 minutes \\ Vented, 20 air changes/h & 42.3 degrees & 24 minutes & about 13 minutes \\ Strongly vented, 40/h & 38.2 degrees & 16 minutes & about 15 minutes \\ Shade 30 percent, vented 40/h & 35.8 degrees & 16 minutes & about 33 minutes \\ Shade 50 percent, vented 40/h & 34.1 degrees & 16 minutes & never \\ Water barrels, sealed & 53.4 degrees & 156 minutes & about 37 minutes \\ Water barrels, vented 40/h & 38.2 degrees & 55 minutes & about 51 minutes \\ Water, shade 30 percent, vented & 35.8 degrees & 55 minutes & about 110 minutes \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Morning ramp: equilibrium ceilings as sun and outside temperature rise. Source: Computed in this article from the three stated morning states; illustrative model values.}\begin{tabularx}{\linewidth}{>{\hsize=0.980\hsize\raggedright\arraybackslash}X>{\hsize=0.980\hsize\raggedright\arraybackslash}X>{\hsize=0.980\hsize\raggedright\arraybackslash}X>{\hsize=0.980\hsize\raggedright\arraybackslash}X>{\hsize=0.980\hsize\raggedright\arraybackslash}X>{\hsize=1.100\hsize\raggedright\arraybackslash}X}\toprule Hour & Irradiance & Outside & Sealed ceiling & Vented 40/h ceiling & Shade 30 percent vented \\ 09:00 & 450 W/m2 & 27 degrees & 39.4 degrees & 31.4 degrees & 30.1 degrees \\ 10:30 & 650 W/m2 & 29 degrees & 46.9 degrees & 35.3 degrees & 33.4 degrees \\ 12:00 & 850 W/m2 & 30 degrees & 53.4 degrees & 38.2 degrees & 35.8 degrees \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Net solar input: Q = eta G A, with eta = 0.35, G = 850 W/m2, A = 10 square metres\end{equation}
+\begin{equation}Cover conductance: K_cover = U A_cover = 5.5 times 22 = 121 W/K\end{equation}
+\begin{equation}Ventilation conductance: K_vent = 6 W/K per air change per hour for 18 cubic metres\end{equation}
+\begin{equation}Equilibrium temperature: T_eq = T_out + Q / (K_cover + K_vent)\end{equation}
+\begin{equation}Time constant: tau = C / (K_cover + K_vent), with C in joules per kelvin\end{equation}
+\begin{equation}Transient path: T(t) = T_eq - (T_eq - T_0) exp(-t / tau)\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved in this article; the seedling greenhouse is a stated theoretical model and no field observations are claimed.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly available; all numerical values are computed from the stated illustrative model inputs and equations in the text and tables, and no field data were collected.
+\paragraph{Author Contributions} The author conceived, wrote and revised the article.
+\paragraph{License} This article is published under the CC BY 4.0 license.
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Sethi, V. P.; Sharma, S. K. (2007). Survey of cooling technologies for worldwide agricultural greenhouse applications. \textit{Solar Energy}. \href{https://doi.org/10.1016/j.solener.2007.03.004}{https://doi.org/10.1016/j.solener.2007.03.004}
+\bibitem{ref2} Boulard, T.; Baille, A. (1995). Modelling of air exchange rate in a greenhouse equipped with continuous roof vents. \textit{Journal of Agricultural Engineering Research}. \href{https://doi.org/10.1006/jaer.1995.1028}{https://doi.org/10.1006/jaer.1995.1028}
+\bibitem{ref3} Vanthoor, B. H. E.; Stanghellini, C.; van Henten, E. J.; de Visser, P. H. B. (2011). A methodology for model-based greenhouse design: Part 1, a greenhouse climate model for a broad range of designs and climates. \textit{Biosystems Engineering}. \href{https://doi.org/10.1016/j.biosystemseng.2011.08.001}{https://doi.org/10.1016/j.biosystemseng.2011.08.001}
+\bibitem{ref4} Bartzanas, T.; Boulard, T.; Kittas, C. (2004). Effect of vent arrangement on windward ventilation of a tunnel greenhouse. \textit{Biosystems Engineering}. \href{https://doi.org/10.1016/j.biosystemseng.2004.05.001}{https://doi.org/10.1016/j.biosystemseng.2004.05.001}
+\bibitem{ref5} Ahamed, M. S.; Guo, H.; Tanino, K. (2019). Energy saving techniques for reducing the heating cost of conventional greenhouses. \textit{Biosystems Engineering}. \href{https://doi.org/10.1016/j.biosystemseng.2018.11.009}{https://doi.org/10.1016/j.biosystemseng.2018.11.009}
+\bibitem{ref6} Incropera, F. P.; DeWitt, D. P.; Bergman, T. L.; Lavine, A. S. (2007). Fundamentals of Heat and Mass Transfer. \textit{John Wiley and Sons}. \url{https://www.wiley.com/en-us/Fundamentals+of+Heat+and+Mass+Transfer%2C+6th+Edition-p-9780471457282}
+\bibitem{ref7} Castilla, N.; Hernandez, J. (2005). The plastic greenhouse industry of Spain. \textit{Chronica Horticulturae}. \url{https://www.ishs.org/chronica-horticulturae}
+\bibitem{ref8} Food and Agriculture Organization of the United Nations (2013). Good Agricultural Practices for Greenhouse Vegetable Crops: Principles for Mediterranean Climate Areas. \textit{FAO Plant Production and Protection Paper 217}. \url{https://www.fao.org/4/i3284e/i3284e.pdf}
+\bibitem{ref9} Fatnassi, H.; Boulard, T.; Bouirden, L. (2003). Simulation of climatic conditions in full-scale greenhouse fitted with insect-proof screens. \textit{Agricultural and Forest Meteorology}. \href{https://doi.org/10.1016/S0168-1923(03)00098-6}{https://doi.org/10.1016/S0168-1923(03)00098-6}
+\bibitem{ref10} Willits, D. H. (2003). Cooling fan-ventilated greenhouses: a modelling study. \textit{Biosystems Engineering}. \href{https://doi.org/10.1016/S1537-5110(02)00283-5}{https://doi.org/10.1016/S1537-5110(02)00283-5}
+\bibitem{ref11} Shamshiri, R. R.; Kalantari, F.; Ting, K. C.; Thorp, K. R.; Hameed, I. A.; Weltzien, C.; Ahmad, D.; Shad, Z. M. (2018). Review of optimum temperature, humidity, and vapour pressure deficit for microclimate evaluation and control in greenhouse cultivation of tomato: a review. \textit{International Agrophysics}. \href{https://doi.org/10.1515/intag-2017-0005}{https://doi.org/10.1515/intag-2017-0005}
+\end{thebibliography}
+\end{document}
