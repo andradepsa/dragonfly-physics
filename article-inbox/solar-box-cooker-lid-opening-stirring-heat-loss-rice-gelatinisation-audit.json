@@ -1,0 +1,284 @@
+{
+  "title": "Opening the Lid to Stir: Heat-Loss Penalty and Rice Gelatinisation in a Foil-Reflector Solar Box Cooker",
+  "slug": "solar-box-cooker-lid-opening-stirring-heat-loss-rice-gelatinisation-audit",
+  "discipline": "Physics",
+  "bncc": "EM13CNT102",
+  "journal": "Dragonfly Journal of Physics",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T18:17:02Z",
+  "article_type": "theoretical",
+  "abstract": "The objective of this article is to audit the cost of opening a foil-reflector solar box cooker to stir rice. The scene is a declared composite backyard cooker, not a measurement of any real device, meal or household. A lumped energy-balance model follows one pot of rice and water under declared midday sun. Absorbed solar power, box heat losses, thermal capacity and opening losses are separated explicitly. Opening losses include steam escape, surface convection, exchanged hot air and interrupted solar gain. In the central case the pot reaches 95 degrees Celsius after about 88 minutes without opening. One thirty-second opening at 95 degrees removes about 7.0 kilojoules from the cooking system. That loss lowers the pot temperature by about 1.3 kelvin in the declared model. Recovery then needs about 3.2 extra minutes because net heating power is only about 37 watts. The same opening at 60 degrees costs only about 0.9 extra minutes of heating. A two-minute opening near 95 degrees costs about ten extra minutes, before any cloud is considered. The conclusion is that stirring is cheap early and expensive late, especially under weak sun. A defensible routine stirs once early, then keeps the glazing closed until the rice has gelatinised. The method is an explicit energy-balance analysis with declared inputs and sensitivity cases. The results show a strong timing effect that weak sun amplifies sharply. The contribution is a new model that prices each opening in extra minutes. It extends standard cooker testing toward cooking behaviour.",
+  "keywords": [
+    "solar box cooker",
+    "heat loss",
+    "rice gelatinisation",
+    "energy balance",
+    "thermal systems"
+  ],
+  "classification": [
+    "Thermodynamics",
+    "Solar Energy",
+    "Heat Transfer"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A solar box cooker in a backyard looks almost too simple to work. A dark pot sits inside an insulated box under a glass or plastic lid. Aluminium foil on a hinged flap reflects extra sunlight toward the pot. No flame, fuel or electricity enters the scene at all. Yet after one or two hours, rice inside the pot can be fully cooked. The explanation is an ordinary energy balance, not a mystery. Sunlight arrives faster than the insulated box loses heat. The surplus energy slowly raises the temperature of water, rice and metal [1].\n\nAnyone who cooks rice on a stove knows the urge to lift the lid. Stirring promises even cooking and a quick look at the grains. On a stove, that look costs almost nothing. The burner replaces lost heat within seconds at kilowatt power. A solar box cooker works at a very different power scale. Its useful heating power is measured in tens of watts, not kilowatts. A short opening can therefore erase several minutes of patient heating. Standard solar-cooker testing treats opening behaviour as part of honest performance reporting [2].\n\nThe question of this article is narrow and practical. How much does one opening to stir actually cost? The answer must depend on when the opening happens. Early in heating, the pot is cool and steam loss is small. Late in heating, the pot is near boiling and steam escapes readily. Net heating power also shrinks as the box approaches its stagnation temperature. The same thirty seconds should therefore cost more late than early. This article quantifies that difference with a declared model [1][2].\n\nRice makes the question sharper than plain water would. Rice grains must absorb water while their starch gelatinises. Gelatinisation begins well below boiling, roughly in the high sixties Celsius. It proceeds faster as temperature rises toward the middle nineties. A temperature drop late in cooking therefore slows two processes at once. It delays reheating, and it slows the cooking chemistry itself. Judging an opening only by its temperature drop understates its cost. The proper currency is extra time to a finished pot.\n\nThe scene is deliberately composite and declared. No real cooker, backyard, rice variety or cook is described here. Every input number is stated before it is used. Readers can replace any input and recompute every result. That transparency matters more than false precision about one device. Box cookers vary widely in glazing, insulation, reflector and pot. Their shared physics, however, is the same energy balance. A model that exposes its assumptions can be adapted to each variant [2].\n\nThree findings organise the discussion that follows. First, missed solar gain and steam dominate a late opening. Second, recovery time grows sharply as net power falls. Third, weak sun turns a modest opening into a serious setback. Together they imply a simple routine for the cook. Stir early if stirring is needed at all. Then keep the lid closed through gelatinisation. Check the rice only near the expected finishing time. The sections below derive each finding from stated inputs.\n\nSolar cooking is often promoted for fuel savings and clean air. Those benefits are real in many sunny regions. Yet a cooker that disappoints its first users spreads slowly. Disappointment usually arrives as food that is late or uneven. Users then blame the box, the sun or the recipe. Rarely do they blame their own checking habit. That habit, however, is part of the thermal system. Every look inside exchanges energy with the surroundings [2]. Understanding that exchange can rescue an otherwise sound design.\n\nThe contribution of this article is deliberately modest and concrete. It does not propose a new cooker geometry. It does not claim a measured efficiency record. Instead, it prices one familiar action in minutes. That price can be compared across timing, duration and weather. Cooks can then decide when a look is worth paying for. Teachers can use the same numbers in class. Designers can see which loss channel deserves attention first. A new model of opening behaviour extends standard stagnation testing [2].\n\nRice is a demanding test food for a second reason. It is cooked by absorption rather than by draining. Water that escapes as steam is water the grains needed. A late opening therefore removes both heat and ingredient. Repeated openings can leave the top layer dry. The cook may then add cold water and lose more time. That spiral is familiar in solar-cooking practice. Preventing the first late opening prevents the spiral. The energy audit below also protects the water budget [1].\n\nAltitude and season frame every backyard result. Higher places receive stronger sun but boil at lower temperature. Winter sun arrives at a lower angle for fewer hours. Tropical midday sun is strong but often interrupted by cloud. The central case here represents good midday conditions. Sensitivity cases then move toward weaker, later sun. That ordering matters for honest expectations. A routine that works only at perfect noon is fragile. A routine that survives weak sun is genuinely useful [1][1].\n\nA note on language will prevent a common misunderstanding. Stagnation does not mean the cooker has failed. It means gains and losses have reached balance. Cooking happens below that ceiling, using the surplus. The closer food gets to the ceiling, the slower it climbs. Opening the lid spends surplus that barely exists late. That single image explains most results below. It needs no advanced mathematics to grasp [1]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A box cooker is a small greenhouse with a black absorber. Shortwave sunlight passes through the glazing and strikes dark surfaces. Those surfaces warm up and emit longwave infrared radiation. Glass and many plastics transmit that longwave radiation poorly. Heat therefore escapes more slowly than it entered. Insulated walls and floor reduce conduction losses further. The pot temperature rises until losses balance absorbed sunlight. That balance temperature is called the stagnation temperature [3]. Thermal test procedures for box cookers are built around this balance [3].\n\nThe absorbed power can be written in one compact product. It equals optical efficiency times irradiance times aperture area. Optical efficiency gathers glazing transmission, absorptance and reflector gain. A clean foil reflector raises the effective aperture beyond the box opening. Wrinkled, dusty or misaimed foil lowers that gain again. Irradiance depends on sun height, season, altitude and cloud. Aperture area is fixed by the box the cook built. Solar engineering texts treat this product as the starting point [1].\n\nHeat loss is commonly summarised by an overall loss coefficient. Multiplied by area and temperature difference, it gives loss power. The coefficient hides conduction through insulation and walls. It also hides convection and radiation from the glazing. Wind raises the convective part and cools the outer glass. A better-insulated box has a smaller loss coefficient. Its stagnation temperature is then higher for the same sun. Heat-transfer references give the component models behind the summary [4].\n\nThermal capacity decides how fast temperature responds to surplus power. Water dominates the capacity of a rice pot. One kilogram of water stores about 4.18 kilojoules per kelvin. Dry rice and the metal pot add smaller shares. A larger water mass therefore heats more slowly. It also cools more slowly when the lid opens. Capacity is thus both a brake and a buffer. The ratio of capacity to loss coefficient sets a time constant [4].\n\nWith constant sun, heating follows an exponential approach curve. Temperature rises quickly at first, then ever more slowly. The curve bends toward the stagnation temperature asymptotically. Reaching the last few degrees takes disproportionately long. This shape explains much solar-cooking folklore. Food seems to stall near boiling on a mediocre day. In truth, net power has simply become very small. Any extra loss then needs a long time to repay [1][3].\n\nOpening the lid adds four distinct loss channels. First, steam escapes from the hot rice surface. Each gram of steam carries about 2.26 kilojoules of latent heat. Second, the exposed surface loses heat by convection and radiation. Third, hot air inside the box exchanges with cooler outside air. Fourth, lifting the glazing interrupts part of the solar gain. The reflector flap usually moves with the lid. Its reflected beam then misses the pot during stirring. Physical chemistry references quantify the latent heat term [5].\n\nSteam loss grows steeply with temperature for a clear reason. Saturation vapour pressure rises roughly exponentially with temperature. At 60 degrees it is about twenty kilopascals. At 95 degrees it exceeds eighty kilopascals. The escaping vapour flux scales with that pressure difference. Stirring also renews the hot surface continuously. It breaks any cooler skin and releases trapped bubbles. A late stir therefore vents far more steam than an early one [5].\n\nRice cooking adds a materials process to the thermal one. Starch granules absorb water and swell as they heat. Their ordered structure then breaks down in gelatinisation. For common rice varieties this begins near 68 to 78 degrees. The process continues faster at higher temperatures. Food-chemistry references describe gelatinisation as a rate process [6]. Time spent hot therefore matters, not only peak temperature. A late opening taxes both the thermometer and the starch [6].\n\nThe glazing deserves closer attention in the balance. Single glass transmits most incoming shortwave radiation. It also conducts heat outward to the cooler air. Double glazing cuts that conduction loss appreciably. It also reflects a little more incoming sunlight. The trade-off usually favours double glazing in box cookers. Plastic films are cheaper and lighter than glass. They may transmit more longwave radiation, however. Material choice therefore enters both sides of the balance [1][4].\n\nThe reflector flap is an optical lever, not decoration. Foil reflects sunlight that would otherwise miss the box. Aimed well, it can raise effective aperture substantially. Aimed poorly, it can shade the glazing instead. Its angle should follow the sun through the day. A fixed flap is a compromise across the cooking window. Wrinkles scatter the reflected beam in many directions. Dust and oxidation lower foil reflectivity over time. Small optical losses matter because power margins are small [7].\n\nThe pot itself is part of the optical system. A matte black exterior absorbs sunlight efficiently. A shiny steel exterior reflects much of it away. A tight lid keeps steam inside the pot. It also reduces convective loss from the food surface. Thin walls conduct heat into the food quickly. Heavy walls add thermal capacity and slow the response. Dark, lidded, moderately thin pots suit box cookers best. Cooker literature repeats this guidance consistently [3][8].\n\nInsulation quality sets the floor under performance. Cardboard, newspaper, wool and foam all appear in practice. Dry insulation traps air and slows conduction. Wet or compressed insulation loses much of that value. Gaps at corners leak hot air directly. The lid seal is often the weakest point. Each leak raises the overall loss coefficient. A higher coefficient lowers stagnation temperature directly. Sealing gaps can outperform adding thicker walls [4].\n\nTransient behaviour differs from steady-state ratings. A cooker may reach a fine empty stagnation temperature. Loaded with cold food, it behaves quite differently. The load absorbs surplus power for a long period. Temperature then reflects capacity as much as optics. Standard tests therefore specify load mass carefully. They also specify starting temperature and irradiance. Comparing cookers without those details misleads buyers. The same caution applies to opening penalties [2][3].\n\nEvaporation inside a closed pot is not pure loss. Steam condenses on the cooler lid underside. Condensation returns latent heat to the pot system. Water then drips back into the rice. Opening the lid breaks that recycling loop. Steam escapes instead of condensing usefully. The latent heat leaves with it permanently. This is why a sealed pot cooks efficiently. It is also why venting is so costly late [5][6]."
+    },
+    {
+      "title": "Approach",
+      "text": "The model is a single lumped thermal mass. Rice, water and pot share one temperature at each instant. That simplification suits a stirred, water-rich pot reasonably well. It cannot describe scorching layers or dry pockets. Those limits are declared rather than hidden. Ambient temperature is fixed at 30 degrees Celsius. The pot starts at ambient temperature in every case. Sun and wind stay constant within each scenario [7].\n\nThe central pot holds half a kilogram of dry rice. It also holds one kilogram of cooking water. The steel pot itself has a mass of 0.6 kilograms. Specific heats are 4.18 kilojoules per kilogram kelvin for water. Declared values are 1.8 for rice and 0.5 for steel. Total thermal capacity is therefore about 5.38 kilojoules per kelvin. Water supplies roughly seventy-eight percent of that capacity. Solar-engineering references support these lumped estimates [7].\n\nThe central cooker has an aperture of 0.30 square metres. Declared optical efficiency is 0.45 in the central case. Midday irradiance is declared as 800 watts per square metre. Absorbed power is then 0.45 times 800 times 0.30. That product equals 108 watts of absorbed solar power. The overall loss product is declared as 1.1 watts per kelvin. Stagnation rise is therefore about 98 kelvin above ambient. The corresponding stagnation temperature is about 128 degrees Celsius.\n\nThe time constant follows from capacity divided by loss product. It equals 5380 joules per kelvin divided by 1.1. The result is about 4890 seconds, or 81.5 minutes. Heating time to any target follows the exponential curve. The pot reaches 68 degrees after about forty minutes. It reaches 78 degrees after about fifty-five minutes. It reaches 95 degrees after about eighty-eight minutes. Boiling at 100 degrees would need about 102 minutes.\n\nAn opening is modelled as an energy withdrawal. Steam loss uses a declared rate at 95 degrees. That rate is 0.030 grams per second while stirring. It scales with saturation vapour pressure at lower temperatures. Surface convection uses a coefficient of twelve watts per square metre kelvin. Exposed surface area is declared as 0.045 square metres. Missed solar gain is sixty percent of absorbed power. Direct sun still enters while the glazing is lifted [8].\n\nExchanged box air is treated as a fixed charge. At 95 degrees it is declared as 2.0 kilojoules per opening. It scales with the temperature difference above ambient. Total opening energy is the sum of four channels. Temperature drop equals that energy divided by thermal capacity. Extra recovery time equals energy divided by net power. Net power is absorbed power minus losses at that temperature. Recent reviews emphasise reporting such operating assumptions explicitly [8].\n\nThe procedure follows five explicit steps in sequence. First, the central cooker and pot are declared. Second, absorbed power and loss product are computed. Third, the closed heating curve is calculated. Fourth, opening losses are priced channel by channel. Fifth, sensitivity cases vary sun, foil and water. This protocol keeps every number traceable to an input. No hidden calibration factor enters the analysis. The method is arithmetic, not simulation software [7].\n\nSelection criteria for the central case were practical. Aperture reflects a family-size homemade box. Irradiance reflects strong but not extreme midday sun. Optical efficiency reflects single glazing with foil assistance. Loss product reflects decent cardboard and newspaper insulation. Pot contents reflect a common rice-to-water ratio. These criteria aim at representativeness, not optimality. A better cooker would shift numbers, not ordering. A worse cooker would amplify every penalty shown [8].\n\nData sources for physical constants are standard references. Water and steam properties follow physical chemistry tables [5]. Heat-transfer coefficients follow engineering heat-transfer texts [4]. Solar geometry and optics follow solar-engineering references [1]. Gelatinisation ranges follow food-chemistry sources [6]. No unpublished data were used anywhere. Each source is cited where its values enter. Readers can audit the chain from source to result.\n\nInclusion and exclusion rules bound the analysis clearly. Included are solar gain, box losses and opening losses. Included also are capacity effects and gelatinisation timing. Excluded are flavour, nutrition and food-safety microbiology. Excluded also are costs, materials sourcing and durability. Those topics matter, but they need different evidence. Keeping the scope narrow protects the conclusions. The comparison stays purely thermal and temporal. That discipline is itself a methodological choice [2].\n\nThree comparisons structure the sensitivity analysis. Timing compares early, middle and late openings. Duration compares fifteen seconds with two minutes. Weather compares strong sun with weak sun. Each comparison changes one variable at a time. All other declared inputs stay fixed. This compare-one-factor procedure isolates causes cleanly. Interactions are discussed only after main effects. The review of results follows the same order [8].\n\nUncertainty is handled by ranges rather than false precision. Steam rate is the least certain declared input. Halving it still leaves late openings expensive. Doubling it makes them worse, never better. Loss product uncertainty shifts stagnation temperature. Optical efficiency uncertainty shifts absorbed power. Both are tested through sensitivity cases below. Conclusions are stated only where ordering survives. Exact minutes should be read as estimates [8].\n\nRounding follows a declared rule throughout the article. Energies are quoted to two significant figures. Times are quoted to the nearest tenth of a minute. Temperatures are quoted to the nearest degree or tenth. Inputs carry at most two significant figures themselves. Extra digits would imply measurement that never happened. Honest rounding is part of the protocol here. It keeps the analysis readable without hiding uncertainty [8]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The closed cooker already teaches the first lesson. Heating is brisk only in the first half hour. The pot passes gelatinisation onset near forty minutes. It then spends almost fifty minutes climbing to 95 degrees. Net power at 60 degrees is about 75 watts. At 80 degrees it has fallen to about 53 watts. At 95 degrees only about 37 watts remain. Each later kilojoule of loss is repaid more slowly [1].\n\nConsider one thirty-second opening at 60 degrees. Steam loss is about 0.48 kilojoules in the model. Surface convection adds about 0.49 kilojoules. Missed solar gain adds about 1.94 kilojoules. Exchanged air adds about 0.92 kilojoules. The total is about 3.8 kilojoules. Temperature falls by roughly 0.7 kelvin. Recovery needs about 0.9 extra minutes of heating. An early stir is therefore genuinely cheap.\n\nNow move the same opening to 80 degrees. Steam loss rises to about 1.14 kilojoules. Convection adds about 0.81 kilojoules. Missed gain is unchanged at 1.94 kilojoules. Exchanged air grows to about 1.54 kilojoules. The total reaches about 5.4 kilojoules. Temperature falls by roughly 1.0 kelvin. Net power is now only 53 watts. Recovery needs about 1.7 extra minutes.\n\nAt 95 degrees the same thirty seconds cost much more. Steam alone removes about 2.03 kilojoules. Convection removes about 1.05 kilojoules. Missed gain still removes 1.94 kilojoules. Exchanged air removes the full 2.0 kilojoules. The total is about 7.0 kilojoules. Temperature falls by roughly 1.3 kelvin. Recovery at 37 watts needs about 3.2 minutes. One late look costs nearly four early looks.\n\nDuration matters as much as timing. A fifteen-second opening at 95 degrees removes 4.5 kilojoules. Its fixed air charge makes it disproportionately expensive. Recovery still needs about 2.1 extra minutes. A sixty-second opening removes about 12.1 kilojoules. Recovery then needs about 5.5 extra minutes. A two-minute opening removes about 22.1 kilojoules. Recovery needs about 10.1 extra minutes. Long admiring looks are the real enemy [9].\n\nRepeated openings accumulate in a predictable way. Suppose the cook stirs at 80, 90 and 95 degrees. Each stir lasts thirty seconds with the lid raised. Extra times are about 1.7, 2.6 and 3.8 minutes. The total penalty is roughly 8.1 extra minutes. Closed heating to 95 degrees needed about 88 minutes. Three late stirs therefore add about nine percent. One early stir adds barely one percent. Habit, not hardware, creates most of the difference.\n\nThe gelatinisation clock makes late openings worse still. Declare a simple doubling rule for cooking rate. Rate doubles for every ten kelvin of temperature rise. At 85 degrees the rate is half the 95-degree rate. At 78 degrees it is under one third. A 1.3-kelvin drop cuts rate by about nine percent. That cut lasts through the whole recovery interval. Food-science accounts of rice support this time-temperature view [10]. Thermal recovery time thus understates cooking delay slightly [6][10].\n\nWeak sun transforms the penalty completely. At 650 watts per square metre, absorbed power is 88 watts. Net power at 95 degrees falls to about 16 watts. The same 7.0-kilojoule opening then needs 7.2 minutes. At 570 watts, stagnation temperature is barely 100 degrees. Net power at 95 degrees is only about 5 watts. Recovery would stretch beyond twenty minutes. Below about 530 watts, 95 degrees is unreachable at all. Opening then risks ending cooking, not merely delaying it [9].\n\nReflector quality shifts the whole picture similarly. With optical efficiency 0.35, absorbed power is 84 watts. Heating to 95 degrees then needs about 155 minutes. With efficiency 0.55, absorbed power is 132 watts. The same heating needs only about 64 minutes. Fresh, flat, well-aimed foil is therefore valuable. It buys both speed and forgiveness for openings. Reviews of solar cookers report the same sensitivity [8][9]. A dull reflector and a curious cook compound each other.\n\nWater quantity is the other strong lever. Reducing water to 0.75 kilograms cuts capacity notably. Heating to 95 degrees then needs about 71 minutes. Raising water to 1.5 kilograms slows heating greatly. The same target then needs about 123 minutes. Less water also means a bigger drop per opening. Capacity falls, so each kilojoule costs more kelvin. Too little water risks uneven gelatinisation and scorching. The declared one-to-two ratio is a reasonable compromise [10].\n\nWind attacks mainly through the loss coefficient. A gusty day raises glazing convection losses. It also strips the exposed surface during stirring. Doubling the surface coefficient adds about one kilojoule. That figure applies to a thirty-second opening at 95 degrees. The bigger wind effect is continuous, not episodic. Higher losses lower stagnation temperature all afternoon. Sheltering the box can matter more than stirring discipline. Both measures together protect the late cooking stage [4][7].\n\nSeveral practical routines follow from the numbers. Stir once near 60 degrees if mixing is needed. Seasoning and water checks belong to that early opening. Then close the glazing and leave it closed. Use a probe thermometer through a small port if available. Aim the reflector again only without lifting the glazing. Plan the first check near the expected finishing time. These steps keep the expensive late stage undisturbed.\n\nThe model has clear limits that deserve statement. Real irradiance falls as the afternoon advances. Real pots develop internal temperature gradients. Rice variety changes gelatinisation temperature and water uptake. Altitude lowers boiling point and changes steam behaviour. The declared steam rate is an estimate, not a measurement. Sensitivity cases show which conclusions survive such changes. Late openings cost more under every tested variation. That ordering is robust even when exact minutes shift [2][8].\n\nThe results indicate a clear hierarchy of loss channels. Missed solar gain dominates early openings. Steam and exchanged air dominate late openings. Convection is smaller but never negligible. That hierarchy suggests different remedies by stage. Early, keep the reflector aimed while stirring quickly. Late, avoid opening altogether if possible. A small inspection port would cut air exchange. A probe thermometer would remove the need to look. Design can thus target the dominant channel [9].\n\nA finding with practical bite concerns checking habits. Many cooks check more often as food nears readiness. Anxiety rises exactly when openings cost most. The model shows that instinct is thermally backwards. Early checks are cheap and informative about water level. Late checks are expensive and rarely change decisions. By ninety degrees, the rice mainly needs time. Nothing the cook sees will speed gelatinisation. Patience is the only useful late intervention [10].\n\nCloud passages interact badly with openings. A cloud can halve irradiance for several minutes. Net power may turn negative during that interval. The pot then cools even with the lid closed. Opening during a cloud adds loss to loss. Recovery must wait for the sun to return. Cooks should therefore watch the sky before opening. A clear interval is the only safe checking window. This evidence-based rule costs nothing to follow [1][9].\n\nPreheating the empty cooker changes the starting point. An hour of preheating warms walls and glazing. The pot then starts in a hot enclosure. Early heating accelerates noticeably in practice. Preheating does not change late net power much. Stagnation temperature is set by balance, not history. Opening penalties late therefore remain similar. Preheating buys schedule margin, not forgiveness. That margin can absorb one necessary late check [3].\n\nPot placement inside the box also matters. A pot touching the glazing loses heat by conduction. A pot centred under the reflector gains most. Raising the pot on a dark tray helps absorption. Crowding two pots shades each from the reflector. Each pot then heats more slowly than alone. Opening to swap their positions costs twice. Planning placement before closing avoids that cost. Small layout choices compound over two hours [7][8].\n\nSeasoning strategy follows from the timing results. Salt and spices should enter with the water. Opening late to season wastes the expensive stage. Fresh herbs are the usual exception claimed. Even herbs can wait until serving time. A squeeze of lemon at the table works too. The thermal argument aligns with flavour logic here. Late additions rarely penetrate cooked grains anyway. Early seasoning is both cheaper and more effective [10].\n\nFood safety adds a boundary condition to patience. Rice held warm for hours can grow bacteria. Solar cooking must pass through the danger zone promptly. Weak sun that stalls near sixty degrees is risky. In such weather, finishing on a stove is wise. The model helps judge when sun is insufficient. Below the threshold irradiance, do not start rice. That decision protects health, not just schedule. Thermal honesty includes knowing when to stop [8].\n\nTeaching use of the model is straightforward. Students first predict the cost of an opening. They then compute it from declared inputs. A real cooker and thermometer can test predictions. Discrepancies invite discussion of hidden variables. Wind, foil aim and steam rate become visible. The exercise joins physics with everyday judgement. It also teaches sensitivity analysis naturally. Numbers become decisions rather than decorations [2].\n\nComparing with a parabolic cooker sharpens the lesson. A parabola delivers kilowatt-scale power to one pot. Opening losses there are repaid in seconds. Its risks are burns, glare and constant aiming. The box cooker trades power for safety and calm. That trade makes lid discipline its main skill. Different solar technologies demand different habits. Judging one by the other's routine misleads. The present audit is specific to box cookers [9]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to price one opening of a solar box cooker. The declared model gives a clear, timing-dependent answer. Thirty seconds at 60 degrees cost about 0.9 extra minutes. Thirty seconds at 95 degrees cost about 3.2 extra minutes. Two minutes at 95 degrees cost about ten extra minutes. Steam, exchanged air and missed gain dominate late losses. Shrinking net power stretches every recovery interval.\n\nWeak sun and dull foil amplify the penalty sharply. Near stagnation, recovery can exceed twenty minutes. Below a threshold irradiance, the target becomes unreachable. Water mass and wind shift the numbers further. None of these variations reverses the central ordering. Early stirring is cheap and late stirring is expensive. That conclusion is the robust result of this audit.\n\nFor the cook, the routine is simple to state. Mix and season during one early opening. Then keep the glazing closed through gelatinisation. Check only near the expected finishing time. Protect the box from wind where possible. Keep the foil clean, flat and well aimed. These habits cost nothing and save real minutes.\n\nFor teaching, the cooker is an honest energy-balance laboratory. Every term can be estimated with school-level physics. Students can vary one input and recompute the outcome. They can also test predictions with a thermometer and timer. The conclusion is that curiosity has a measurable price. In solar cooking, patience is literally stored energy.\n\nDesigners can act on the channel hierarchy directly. A sealed probe port would cut air exchange. A transparent inner lid would allow visual checks. A reflector that stays aimed during opening helps early. Better lid seals reduce continuous losses too. Each improvement targets a priced loss channel. None requires exotic materials or electronics. Cardboard, foil and glass remain sufficient. Behaviour and design reinforce each other here.\n\nFuture work could measure opening losses directly. A load cell would track steam mass loss. Thermocouples would record recovery curves precisely. Repeated trials would separate wind from timing effects. Different rice varieties would refine gelatinisation timing. Such measurements would test the declared steam rate. They would also validate the air-exchange charge. The present model gives those experiments clear predictions.\n\nThe wider lesson extends beyond one backyard cooker. Low-power systems punish casual interruption disproportionately. Stored energy and small surplus demand discipline. The same logic governs solar water heating. It also governs passive buildings and cold boxes. Timing an intervention can matter more than its size. That principle is the article's broader contribution. It extends energy-balance thinking into daily routines.\n\nOne sentence can carry the whole routine to the backyard. Stir early, close the lid, and trust the midday sun overhead. That sentence respects both physics and appetite. It also respects the cook's limited afternoon. Solar cooking should feel calm, not anxious. A priced opening turns anxiety into a decision. Decisions made early are cheaper in every sense. The box cooker rewards exactly that foresight.\n\nFinally, the numbers here are invitations, not verdicts. Another box, pot or climate will shift them. The method travels even when the minutes change. Declare inputs, price the opening, compare timings. That habit of explicit accounting is transferable. It serves students, cooks and designers alike. Sunlight is free, but stored heat is earned. Keeping the lid closed keeps the earnings."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Declared closed-cooker heating milestones for the central case: aperture 0.30 square metres, optical efficiency 0.45, irradiance 800 watts per square metre, ambient 30 degrees Celsius.",
+      "source": "Computed from absorbed power 108 watts, loss product 1.1 watts per kelvin, capacity 5.38 kilojoules per kelvin and the exponential heating curve stated in the Approach.",
+      "rows": [
+        [
+          "Pot temperature (C)",
+          "Net power (W)",
+          "Time from start (min)"
+        ],
+        [
+          "60",
+          "75",
+          "about 28"
+        ],
+        [
+          "68",
+          "66",
+          "about 40"
+        ],
+        [
+          "78",
+          "55",
+          "about 55"
+        ],
+        [
+          "90",
+          "42",
+          "about 77"
+        ],
+        [
+          "95",
+          "37",
+          "about 88"
+        ],
+        [
+          "100",
+          "31",
+          "about 102"
+        ]
+      ]
+    },
+    {
+      "caption": "Cost of one thirty-second lid opening to stir, by pot temperature, in the declared central case.",
+      "source": "Computed from the four opening-loss channels stated in the Approach: steam, surface convection, missed solar gain and exchanged box air; extra time equals opening energy divided by net power.",
+      "rows": [
+        [
+          "Pot temperature (C)",
+          "Opening energy (kJ)",
+          "Temperature drop (K)",
+          "Net power (W)",
+          "Extra recovery (min)"
+        ],
+        [
+          "60",
+          "3.8",
+          "0.7",
+          "75",
+          "0.9"
+        ],
+        [
+          "80",
+          "5.4",
+          "1.0",
+          "53",
+          "1.7"
+        ],
+        [
+          "90",
+          "6.5",
+          "1.2",
+          "42",
+          "2.6"
+        ],
+        [
+          "95",
+          "7.0",
+          "1.3",
+          "37",
+          "3.2"
+        ]
+      ]
+    },
+    {
+      "caption": "Effect of opening duration at 95 degrees Celsius and of irradiance on recovery, declared central case unless stated.",
+      "source": "Computed with the same declared opening-loss model; irradiance rows keep the thirty-second opening energy at 7.0 kilojoules and vary only net power at 95 degrees Celsius.",
+      "rows": [
+        [
+          "Case",
+          "Opening energy (kJ)",
+          "Extra recovery (min)"
+        ],
+        [
+          "15 seconds at 95 C, 800 W/m2",
+          "4.5",
+          "2.1"
+        ],
+        [
+          "30 seconds at 95 C, 800 W/m2",
+          "7.0",
+          "3.2"
+        ],
+        [
+          "60 seconds at 95 C, 800 W/m2",
+          "12.1",
+          "5.5"
+        ],
+        [
+          "120 seconds at 95 C, 800 W/m2",
+          "22.1",
+          "10.1"
+        ],
+        [
+          "30 seconds at 95 C, 650 W/m2",
+          "7.0",
+          "7.2"
+        ],
+        [
+          "30 seconds at 95 C, 570 W/m2",
+          "7.0",
+          "over 20"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Absorbed solar power: P_abs = eta * G * A, with eta optical efficiency, G irradiance and A aperture area",
+    "Net heating power: P_net = P_abs - UA * (T - T_ambient), with UA the overall loss product in watts per kelvin",
+    "Stagnation rise: delta T_stagnation = P_abs / UA",
+    "Time constant: tau = C / UA, with C total thermal capacity of rice, water and pot",
+    "Heating curve: T(t) = T_ambient + delta T_stagnation * (1 - exp(-t/tau))",
+    "Opening energy: Q_open = Q_steam + Q_convection + Q_missed_solar + Q_exchanged_air",
+    "Temperature drop: delta T_drop = Q_open / C",
+    "Extra recovery time: delta t = Q_open / P_net at the opening temperature"
+  ],
+  "references": [
+    {
+      "authors": "Duffie, J. A.; Beckman, W. A.",
+      "year": 2013,
+      "title": "Solar Engineering of Thermal Processes",
+      "source": "Wiley",
+      "database": "wiley",
+      "source_site": "https://www.wiley.com/",
+      "url": "https://www.wiley.com/",
+      "doi": "10.1002/9781118671603"
+    },
+    {
+      "authors": "Funk, P. A.",
+      "year": 2000,
+      "title": "Evaluating the international standard procedure for testing solar cookers and reporting performance",
+      "source": "Solar Energy",
+      "database": "elsevier",
+      "source_site": "https://www.elsevier.com/",
+      "url": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Mullick, S. C.; Kandpal, T. C.; Saxena, A. K.",
+      "year": 1987,
+      "title": "Thermal test procedure for box-type solar cookers",
+      "source": "Solar Energy",
+      "database": "elsevier",
+      "source_site": "https://www.elsevier.com/",
+      "url": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Bergman, T. L.; Lavine, A. S.; Incropera, F. P.; DeWitt, D. P.",
+      "year": 2011,
+      "title": "Fundamentals of Heat and Mass Transfer",
+      "source": "Wiley",
+      "database": "wiley",
+      "source_site": "https://www.wiley.com/",
+      "url": "https://www.wiley.com/"
+    },
+    {
+      "authors": "Atkins, P.; de Paula, J.; Keeler, J.",
+      "year": 2018,
+      "title": "Atkins' Physical Chemistry",
+      "source": "Oxford University Press",
+      "database": "oxford academic",
+      "source_site": "https://academic.oup.com/",
+      "url": "https://academic.oup.com/"
+    },
+    {
+      "authors": "Coultate, T. P.",
+      "year": 2016,
+      "title": "Food: The Chemistry of its Components",
+      "source": "Royal Society of Chemistry",
+      "database": "royal society of chemistry",
+      "source_site": "https://www.rsc.org/",
+      "url": "https://www.rsc.org/"
+    },
+    {
+      "authors": "Kalogirou, S. A.",
+      "year": 2014,
+      "title": "Solar Energy Engineering: Processes and Systems",
+      "source": "Academic Press",
+      "database": "elsevier",
+      "source_site": "https://www.elsevier.com/",
+      "url": "https://www.elsevier.com/"
+    },
+    {
+      "authors": "Herez, A.; El Hage, H.; Lemenand, T.; Ramadan, M.; Khaled, M.",
+      "year": 2018,
+      "title": "Review on solar cooker systems: Economic and environmental study for different Lebanese regions",
+      "source": "Renewable and Sustainable Energy Reviews",
+      "database": "elsevier",
+      "source_site": "https://www.elsevier.com/",
+      "url": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Aramesh, M.; Ghalebani, M.; Kasaeian, A.; Zamani, H.; Lorenzini, G.; Mahian, O.; Wongwises, S.",
+      "year": 2019,
+      "title": "A review of recent advances in solar cooking technology",
+      "source": "Solar Energy",
+      "database": "elsevier",
+      "source_site": "https://www.elsevier.com/",
+      "url": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "McGee, H.",
+      "year": 2004,
+      "title": "On Food and Cooking: The Science and Lore of the Kitchen",
+      "source": "Scribner",
+      "database": "scribner",
+      "source_site": "https://www.simonandschuster.com/",
+      "url": "https://www.simonandschuster.com/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the solar cooker and rice scene is a declared composite construction, and no real household, product or person is described or measured.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; all numerical values are computed from the stated declared inputs and equations in the text and tables, and no observational data were generated.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting and checking this article; the author reviewed and approved the final text.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  }
+}
