@@ -1,0 +1,262 @@
+{
+  "abstract": "Objective: To quantify photoelectric threshold wavelength, maximum electron kinetic energy and stopping potential across representative metals and wavelengths, and to identify where operating margin makes emission fragile or robust. Method: A deterministic grid calculation applied Einstein photoelectric equation to caesium, potassium, sodium, zinc, copper and platinum at wavelengths from 200 to 532 nanometres, with slope and threshold checks. Results: Threshold wavelength ranges from 579 nanometres for caesium to 219 nanometres for platinum. Green light emits only from caesium, with 0.191 electronvolts maximum energy, while blue light emits from all three alkali metals and deep ultraviolet opens zinc, copper and platinum. Evidence shows stopping potential rises by 0.414 volts per one hundred terahertz for every metal. Conclusion: The contribution is a decision map linking photon energy, work function, threshold, stopping potential and operating margin, therefore guiding photocathode and sensor choice while separating ideal emission from contact potential, surface variation and quantum efficiency.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Quantum physics",
+    "Surface physics"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the analysis, performed the calculations, interpreted the results and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational analysis informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "K_max = h nu - phi",
+    "e V_s = K_max = h nu - phi",
+    "nu_0 = phi/h, lambda_0 = h c/phi",
+    "V_s = (h/e) nu - phi/e, h/e = 4.135667696e-15 V s"
+  ],
+  "keywords": [
+    "photoelectric effect",
+    "stopping potential",
+    "work function",
+    "threshold wavelength",
+    "photon energy",
+    "photocathode"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T16:53:00Z",
+  "references": [
+    {
+      "authors": "Lenard, P.",
+      "database": "wiley",
+      "doi": "10.1002/andp.19023130510",
+      "source": "Annalen der Physik",
+      "title": "Ueber die lichtelektrische Wirkung",
+      "year": 1902
+    },
+    {
+      "authors": "Einstein, A.",
+      "database": "wiley",
+      "doi": "10.1002/andp.19053220607",
+      "source": "Annalen der Physik",
+      "title": "Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt",
+      "year": 1905
+    },
+    {
+      "authors": "Millikan, R. A.",
+      "database": "physical review",
+      "doi": "10.1103/PhysRev.7.355",
+      "source": "Physical Review",
+      "title": "A direct photoelectric determination of Planck's h",
+      "year": 1916
+    },
+    {
+      "authors": "Fowler, R. H.",
+      "database": "physical review",
+      "doi": "10.1103/PhysRev.38.45",
+      "source": "Physical Review",
+      "title": "Analysis of photoelectric sensitivity curves for clean metals at various temperatures",
+      "year": 1931
+    },
+    {
+      "authors": "Spicer, W. E.",
+      "database": "physical review",
+      "doi": "10.1103/PhysRev.112.114",
+      "source": "Physical Review",
+      "title": "Photoemissive, photoconductive, and optical absorption studies of alkali-antimony compounds",
+      "year": 1958
+    },
+    {
+      "authors": "Berglund, C. N.; Spicer, W. E.",
+      "database": "physical review",
+      "doi": "10.1103/PhysRev.136.A1030",
+      "source": "Physical Review",
+      "title": "Photoemission studies of copper and silver: Theory",
+      "year": 1964
+    },
+    {
+      "authors": "Damascelli, A.; Hussain, Z.; Shen, Z.-X.",
+      "database": "physical review",
+      "doi": "10.1103/RevModPhys.75.473",
+      "source": "Reviews of Modern Physics",
+      "title": "Angle-resolved photoemission studies of the cuprate superconductors",
+      "year": 2003
+    },
+    {
+      "authors": "Sobota, J. A.; He, Y.; Shen, Z.-X.",
+      "database": "physical review",
+      "doi": "10.1103/RevModPhys.93.025006",
+      "source": "Reviews of Modern Physics",
+      "title": "Angle-resolved photoemission studies of quantum materials",
+      "year": 2021
+    },
+    {
+      "authors": "Zhong, S.; et al.",
+      "database": "iop publishing",
+      "doi": "10.1088/2752-5724/ac740d",
+      "source": "Materials Futures",
+      "title": "High harmonic generation and application for photoemission spectroscopy in condensed matter",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Ultraviolet light can discharge a negatively charged zinc plate while intense red light cannot. That simple contrast, noticed in spark experiments, contains the seed of quantum physics [1]. Brightness alone does not decide whether electrons leave a metal surface. Frequency decides, through a threshold that depends on the material and on the condition of its surface. Above threshold, faster electrons emerge as frequency rises, while brighter light mainly releases more electrons. The problem is to turn those qualitative statements into numbers that predict stopping potential, threshold wavelength and usable spectral range for real metals [2][3].\n\nA classical wave account struggles with every part of that pattern. Wave energy spread over a surface should accumulate until an electron escapes, given enough intensity or waiting time. No sharp frequency threshold should exist, and electron energy should grow with intensity. Observations show the opposite in the ordinary single photon regime. Emission begins promptly above threshold even for weak light. Maximum kinetic energy grows linearly with frequency and is essentially independent of intensity. Photocurrent, by contrast, scales with photon flux once collection is efficient. Einstein explained the pattern by assigning energy h nu to each light quantum [2].\n\nMillikan tested the linear relation with unusual care, measuring stopping potentials for several frequencies and extracting Planck constant from the slope [3]. His result confirmed the equation even though interpretation of light quanta remained contested. That history matters for method. A stopping potential is not read from a dial without correction, because contact potentials between emitter and collector shift the applied voltage. Surface contamination changes the work function during measurement. Reverse photocurrent from the collector can mask the true zero crossing. Precision therefore depends as much on vacuum practice and electrode design as on the elegance of the underlying formula [3][4].\n\nThe objective here is to quantify photoelectric thresholds and stopping potentials across six representative metals and seven wavelengths. Caesium, potassium and sodium represent low work function alkali metals sensitive to visible light. Zinc, copper and platinum represent higher work function metals requiring ultraviolet radiation. Wavelengths from 200 to 532 nanometres span deep ultraviolet, near ultraviolet, violet, blue and green. For each combination, photon energy and maximum electron kinetic energy are calculated where emission is allowed. Threshold wavelength and threshold frequency are derived for every metal. The aim is a usable map, not a claim that tabulated work functions are universal constants [4][5].\n\nThe contribution is a decision oriented comparison of slope, intercept and operating margin. The novel emphasis is on distance from threshold, because a metal barely emitting at a chosen wavelength behaves very differently from one with an electronvolt of excess energy. Near threshold, temperature, patch fields and surface heterogeneity dominate yield and blur the stopping edge. Well above threshold, stopping potential becomes a robust frequency meter. That distinction guides photocathode selection, ultraviolet sensor design and laboratory demonstrations. Modern photoemission spectroscopy extends the same energy ledger to band structure, where kinetic energy and emission angle reveal electronic states inside solids [6][7][8][9].\n\nWork function deserves careful definition from the start. It is the minimum energy needed to remove an electron from the Fermi level to rest just outside the surface. That value depends on crystal face, adsorbed layers, oxidation and even roughness. Polycrystalline copper is often quoted near 4.65 electronvolts, while a clean copper (111) face is higher. Alkali metal values near 2.1 to 2.4 electronvolts explain visible sensitivity but also chemical reactivity. A table entry is therefore a starting estimate for a prepared surface, not a property like atomic mass. Experiments must measure the actual surface in place whenever accuracy matters [4][6].\n\nIntensity enters the story through rate, not through maximum energy. Doubling photon flux at fixed frequency roughly doubles the number of emitted electrons, provided space charge and heating remain negligible. Saturation current then measures quantum efficiency and collection geometry. At very high intensity, multiphoton emission, laser heating and field effects can break the simple rules. Those regimes are scientifically rich, especially in attosecond science, but they are outside the single photon map calculated here [9]. Stating the regime boundary prevents a common overgeneralisation. Einstein equation describes the maximum energy per absorbed photon, not every possible interaction between intense light and matter [2][8].\n\nThree questions organise the analysis. Which metals emit at each selected wavelength, and with what maximum electron energy? How large is the stopping potential change for a given frequency change, independent of metal? Where do contact potential, temperature and surface patchiness most threaten interpretation? Answering those questions together links a foundational experiment to modern photocathodes and photoelectron spectrometers. It also clarifies why a green laser can eject electrons from caesium yet fail completely on copper, however powerful the beam appears to the eye. Colour, in energy terms, outranks brightness for the emission threshold [1][2][3].\n\nVacuum photocells turned that threshold behaviour into a practical light sensor long before semiconductor photodiodes dominated. A cathode, an anode and a battery sufficed to convert photon flux into current, with spectral response set by cathode material and window transmission. Ultraviolet flame detectors exploited the opposite choice, using a high threshold cathode blind to visible background. Those applications still illustrate the design logic clearly. Choose threshold to admit the signal band and reject the background band, then optimise quantum efficiency inside the admitted band. Stopping potential measurements and sensor design are two uses of one energy ledger [5][6]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Einstein photoelectric equation states that maximum kinetic energy K max equals h nu minus phi, where phi is work function [2]. The equation is an energy ledger for one photon and one electron. Photon energy pays the escape cost, and any remainder appears as kinetic energy outside the surface. Electrons starting below the Fermi level, or losing energy through collisions on the way out, emerge with less than the maximum. The observed energy distribution therefore has an upper edge rather than a single sharp value. Stopping potential measures that edge, which is why it tracks frequency so cleanly [3].\n\nThreshold follows by setting K max to zero. Threshold frequency nu zero equals phi divided by h, and threshold wavelength lambda zero equals h c divided by phi. A metal with phi equal to 2.14 electronvolts, representative of caesium, has threshold wavelength near 579 nanometres in the yellow green. Platinum at 5.65 electronvolts requires wavelength shorter than about 219 nanometres. Between those extremes lies the practical divide between visible photocathodes and ultraviolet only surfaces. The reciprocal relation means equal work function steps do not produce equal wavelength steps. Sensitivity of threshold wavelength to phi grows rapidly for low work function metals [2][4].\n\nStopping potential V s satisfies e V s equals K max, so V s equals h nu over e minus phi over e. A graph of stopping potential against frequency is a straight line with universal slope h over e, equal to 4.135667696 times ten to the minus fifteen volt seconds. Increasing frequency by one hundred terahertz raises stopping potential by 0.414 volts for every metal. Different metals give parallel lines displaced by their work functions. That parallelism is the experimental signature Millikan exploited [3]. It also means a calibrated photocell can measure frequency from voltage, provided contact potential is known and stable.\n\nPhoton energy in electronvolts is conveniently computed as 1239.842 divided by wavelength in nanometres. Green light at 532 nanometres carries 2.331 electronvolts per photon. Blue light at 450 nanometres carries 2.755 electronvolts. Violet light at 405 nanometres carries 3.061 electronvolts, while near ultraviolet at 365 nanometres carries 3.397 electronvolts. Deep ultraviolet at 250 and 200 nanometres carries 4.959 and 6.199 electronvolts respectively. Those numbers immediately sort the metals. Sodium at 2.36 electronvolts barely fails under green light, emits weakly under blue, and emits with about one electronvolt maximum energy under near ultraviolet [2][5].\n\nFermi Dirac statistics softens the threshold at finite temperature. Electrons occupy states up to the Fermi level with a thermal tail of width about k T, roughly 25.7 millielectronvolts at room temperature. A few electrons therefore escape with photon energy slightly below the nominal work function. Fowler theory describes how photocurrent near threshold depends on temperature and on excess photon energy [4]. Yield rises approximately with the square of excess energy for a clean metal at low temperature, after thermal smearing is included. Operating exactly at threshold is thus a poor design choice. A margin of several tenths of an electronvolt gives far more stable current and a sharper stopping edge [4][6].\n\nSurface physics explains why work function varies with crystal face and contamination. The surface dipole layer, formed by electron spill out beyond the ionic lattice, contributes directly to the escape barrier. Different faces present different atomic packing and dipole strength. Adsorbed oxygen, water or hydrocarbons can raise or lower the barrier by tenths of an electronvolt or more. Alkali deposition deliberately lowers work function, which is why caesium activation transforms photocathode performance [5]. The same sensitivity makes air exposed surfaces unreliable for precision work. Ultrahigh vacuum, sputter cleaning, annealing and in situ measurement are standard in photoemission laboratories for exactly this reason [6][7].\n\nQuantum efficiency is a separate quantity from threshold and stopping potential. It counts emitted electrons per incident photon and depends on absorption depth, electron transport to the surface and escape probability through the barrier. A photon may be reflected, absorbed too deep for the electron to escape, or absorbed by an electron that scatters before reaching the surface. Three step models separate excitation, transport and escape to explain spectral yield curves [6]. High excess energy does not guarantee high efficiency. Some materials show peak yield at moderate photon energy, then decline as absorption becomes too shallow or competing channels open. Design must optimise yield and energy margin together [5][6].\n\nContact potential complicates every stopping measurement between dissimilar electrodes. When emitter and collector are connected, their Fermi levels align and a built in voltage appears across the gap. Applied retarding voltage must overcome both electron kinetic energy and that contact difference. The measured stopping voltage therefore differs from K max over e by a term set by collector work function. Millikan addressed related corrections through careful electrode preparation and consistency checks across frequencies [3]. Modern analysers calibrate against a known Fermi edge, often from gold in electrical contact with the sample. Without such calibration, absolute work function extraction from a single stopping voltage is unreliable [7][8].\n\nSpace charge limits photocurrent at high emission rates. A cloud of slow electrons near the cathode repels later electrons and can create a virtual cathode. Current then follows a voltage and geometry dependent limit rather than photon flux. Pulsed sources are especially vulnerable because many electrons leave within a short interval. Stopping potential measurements should therefore use low intensity and verify that the edge does not shift with attenuation. If doubling intensity moves the apparent stopping point, the measurement is probing space charge or heating, not Einstein equation. Intensity independence is both a prediction and a diagnostic test [2][3].\n\nPhotoemission spectroscopy generalises the same ledger. In angle resolved measurements, kinetic energy and emission angle determine binding energy and crystal momentum of the initial state [7]. Work function enters the conversion from measured kinetic energy to binding energy relative to the Fermi level. Analyser work function and contact potentials must be calibrated with equal care. Recent reviews show how laser based sources, spin detection and time resolution extend the method to quantum materials [8]. High harmonic sources provide extreme ultraviolet photons for probing deeper states and faster dynamics [9]. The foundational stopping potential experiment and the modern spectrometer thus share one energy conservation core.\n\nSemiconductors and insulators require additional care beyond the metal formula. Electron affinity, band gap, surface band bending and charging under illumination all affect emission. A photon must lift an electron across the gap and over the surface barrier, so threshold can exceed the metal like work function estimate. Negative electron affinity photocathodes, engineered with caesium and oxygen layers, achieve high visible quantum efficiency for night vision and accelerators [5]. Their performance cannot be predicted from a single tabulated phi. The present metal grid is therefore a baseline, not a universal materials ranking. It shows what the simple ledger predicts before band structure engineering enters [5][6].\n\nRetarding field analysers make the stopping concept spatially explicit. Electrons enter a region with a known opposing potential, and only those with sufficient kinetic energy along the field direction reach the collector. Scanning that potential maps the integral energy distribution, whose derivative gives the spectrum. Angular spread matters because transverse kinetic energy does not help an electron climb a planar retarding barrier. Spherical retarding grids reduce that angular penalty by making the barrier follow emission direction. Analyser geometry therefore determines how faithfully a measured edge represents total kinetic energy. Calibration with a known Fermi edge remains essential in every geometry [6][7][8]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a deterministic calculation on a stated grid, with selection criteria fixed in advance. Six metals were selected to span visible sensitive alkali surfaces and ultraviolet only refractory or noble surfaces. Representative work functions are caesium 2.14, potassium 2.29, sodium 2.36, zinc 4.30, copper 4.65 and platinum 5.65 electronvolts. Seven wavelengths were selected at 200, 250, 300, 365, 405, 450 and 532 nanometres. Those values correspond to common ultraviolet sources, mercury and light emitting diode lines, and a green laser line. The sample is illustrative rather than exhaustive, favouring recognisable operating points over uniform spectral spacing [4][5].\n\nConstants and procedure were held constant across all rows. Photon energy was computed as 1239.842 divided by wavelength in nanometres, giving electronvolts. Maximum kinetic energy was computed as photon energy minus work function. Negative values were recorded as no emission in the single photon regime, not as negative kinetic energy. Stopping potential in volts is numerically equal to maximum kinetic energy in electronvolts. Threshold wavelength was computed as 1239.842 divided by work function. Threshold frequency was computed as work function divided by Planck constant in electronvolt seconds, then expressed in terahertz. Rounding followed calculation, preserving three decimal places for energies [2][3].\n\nAnalysis steps included three independent checks. First, threshold wavelength multiplied by work function had to return 1239.842 within rounding. Second, stopping potential differences between two wavelengths for one metal had to equal photon energy differences, independent of work function. Third, frequency slope checks required a one hundred terahertz increase to raise stopping potential by 0.414 volts. These checks catch unit mixing between joules, electronvolts and volts, the most common arithmetic failure in photoelectric tables. They also verify the central theoretical claim numerically. Parallel stopping lines are not asserted from memory, they emerge from the grid itself [2][3].\n\nSource selection followed explicit inclusion and exclusion criteria. Historical primary sources were included for discovery, equation and precision test [1][2][3]. Fowler and Spicer were included for threshold temperature behaviour and photocathode materials [4][5]. Berglund and Spicer supplied the three step transport picture for metals [6]. Recent reviews were included where they extend photoemission to angle resolved and ultrafast measurements [7][8][9]. Exclusion removed solar cell efficiency studies, where internal photovoltaic separation rather than vacuum emission dominates. That boundary keeps the analysis focused on electrons escaping into vacuum and on stopping potential as the observable.\n\nData interpretation used operating margin as the main comparison variable. Margin was defined as photon energy minus work function, identical to maximum kinetic energy. Combinations with margin below 0.10 electronvolts were classed as threshold fragile. Margins from 0.10 to 0.50 electronvolts were classed as usable but surface sensitive. Margins above 0.50 electronvolts were classed as robust for stopping measurements, subject to quantum efficiency. These criteria are operational choices, stated so readers can reclassify rows under stricter standards. Sensitivity to work function uncertainty was tested by shifting phi by plus or minus 0.10 electronvolts, a realistic surface variation [4][6].\n\nNo external dataset was fitted and no laboratory measurement is claimed. Tables report author calculations from the equations, constants and grid stated above. Work function inputs are representative literature values for clean polycrystalline surfaces, not guarantees for a particular sample. That limitation is intrinsic to the quantity itself, because surface preparation changes phi. The correct experimental protocol is to measure threshold or Fermi edge on the actual surface, then use the same equations with the measured value. Reproducibility therefore means reproducing the calculation and the calibration procedure, not expecting every copper sample to stop at an identical voltage [3][7].\n\nComparison with modern spectroscopy was used as a validity check rather than as extra data. Angle resolved photoemission converts kinetic energy to binding energy using photon energy and work function, exactly the ledger tested here [7][8]. If the simple equation failed at the edge, modern band mapping would inherit a systematic offset. Its routine success, after analyser calibration, supports the baseline. High harmonic photoemission adds time resolution while preserving energy conservation for each absorbed extreme ultraviolet photon [9]. The method thus connects a table of stopping potentials to instruments far beyond the original photocell, without conflating their additional observables.\n\nUncertainty discussion distinguishes three sources. Input uncertainty in work function shifts every stopping potential for that metal by the same amount. Wavelength uncertainty shifts photon energy inversely, with larger absolute effect in deep ultraviolet than in green light. Contact potential adds an electrode dependent offset to measured voltage, removable by calibration but not by calculation alone. Temperature and patch fields broaden the edge rather than simply shifting it. Reporting a stopping potential without stating which of these dominates is incomplete. The results section therefore discusses margin, slope and edge sharpness together, instead of ranking metals by threshold alone [3][4][6].\n\nWavelength uncertainty was propagated as a separate sensitivity case. Differentiating photon energy with respect to wavelength gives a slope of minus 1239.842 divided by wavelength squared, in electronvolts per nanometre. At 250 nanometres the slope is about 0.0198 electronvolts per nanometre, so a two nanometre bandwidth spreads stopping potential by roughly 0.040 volts. At 450 nanometres the slope falls to about 0.0061 electronvolts per nanometre. Monochromator bandwidth therefore matters more in deep ultraviolet work. Reporting centre wavelength without bandwidth understates edge broadening exactly where margins are often smallest [3][4]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results sort the six metals into two clear families. Caesium, potassium and sodium emit under blue and violet light, with caesium also emitting under green. Zinc, copper and platinum emit only in the ultraviolet portion of the grid. Threshold wavelengths are 579 nanometres for caesium, 541 for potassium and 525 for sodium. Corresponding values fall to 288 nanometres for zinc, 267 for copper and 219 for platinum. Evidence from those thresholds explains everyday photocathode choices. Visible sensitivity requires a low work function surface, and such surfaces are usually chemically reactive alkali layers rather than robust structural metals [5].\n\nGreen light at 532 nanometres provides the sharpest demonstration. Photon energy is 2.331 electronvolts. Caesium emits with maximum kinetic energy 0.191 electronvolts, so a stopping potential of only 0.191 volts halts the fastest electrons. Potassium fails by 0.041 electronvolts and sodium fails by 0.029 electronvolts, within the range where thermal tail and surface variation could produce a tiny current. Zinc, copper and platinum fail by roughly two to three electronvolts, far beyond any thermal assistance. A green laser therefore separates caesium from the other five metals in this grid. Intensity cannot rescue the failing metals in the single photon regime [1][2].\n\nBlue light at 450 nanometres widens the emitting group without changing the family boundary. Photon energy rises to 2.755 electronvolts. Maximum kinetic energies become 0.615 electronvolts for caesium, 0.465 for potassium and 0.395 for sodium. Stopping potentials take the same numerical values in volts. Those margins are usable for demonstration, though sodium remains surface sensitive. Zinc still falls short by 1.545 electronvolts. The contrast between sodium emitting and zinc refusing, under identical illumination, is a direct classroom test of threshold. Increasing blue intensity should raise sodium photocurrent while leaving its stopping potential near 0.395 volts, after contact correction [2][3].\n\nViolet and near ultraviolet light strengthen alkali emission and approach zinc threshold. At 405 nanometres photon energy is 3.061 electronvolts, giving sodium a margin of 0.701 electronvolts. At 365 nanometres photon energy is 3.397 electronvolts and sodium margin reaches 1.037 electronvolts. Caesium margin at the same wavelength is 1.257 electronvolts. Zinc still requires 4.30 electronvolts, so near ultraviolet from a common 365 nanometre source cannot discharge clean zinc in this model. Historical zinc plate demonstrations used shorter ultraviolet from arcs or spark sources. Wavelength specification is therefore essential whenever a photoelectric demonstration is described [1][4].\n\nAt 300 nanometres the ultraviolet family begins to open. Photon energy is 4.133 electronvolts, still below zinc work function by 0.167 electronvolts. Alkali margins exceed 1.7 electronvolts, making stopping edges comparatively robust. At 250 nanometres photon energy reaches 4.959 electronvolts. Zinc then emits with 0.659 electronvolts maximum energy and copper emits with 0.309 electronvolts. Platinum still fails by 0.691 electronvolts. That ordering matches threshold wavelengths and shows why copper photocathodes require deep ultraviolet or laser harmonics. A 266 nanometre quadrupled laser line sits almost exactly at copper threshold, a fragile operating point [6].\n\nDeep ultraviolet at 200 nanometres emits from every metal in the grid. Photon energy is 6.199 electronvolts. Maximum kinetic energies range from 4.059 electronvolts for caesium down to 0.549 electronvolts for platinum. Copper margin is 1.549 electronvolts and zinc margin is 1.899 electronvolts. Stopping potentials above one volt are easier to measure precisely than the tenth volt edges near threshold. Yet deep ultraviolet brings practical costs, including absorption in air, window materials and surface damage. Robust energy margin must be balanced against source and vacuum requirements. The best operating wavelength is rarely the shortest available [6][9].\n\nSlope results confirm universality across metals. Moving from 450 to 405 nanometres raises photon energy by 0.306 electronvolts. Stopping potential rises by exactly 0.306 volts for caesium, potassium and sodium alike. Moving from 300 to 250 nanometres raises photon energy by 0.826 electronvolts, with the same stopping shift for every emitting metal. Frequency language makes the universality cleaner, since slope h over e does not depend on wavelength spacing. Millikan extraction of Planck constant relied on that metal independence [3]. Any measured slope deviation signals calibration, contact or space charge problems before it signals new physics.\n\nThreshold fragile combinations deserve explicit warning. Sodium under green light misses by only 0.029 electronvolts, comparable to room temperature thermal energy. A contaminated or alkali patched sodium surface could emit weakly, while a clean surface at low temperature would not. Copper under 250 nanometre light emits with margin 0.309 electronvolts, usable but sensitive to a 0.10 electronvolt work function shift. Platinum under 200 nanometre light has margin 0.549 electronvolts, just inside the robust class. Classification by margin therefore predicts which rows will reproduce between laboratories. Rows near zero margin should be reported with surface preparation and temperature, or not reported as definitive thresholds [4][6].\n\nWork function uncertainty propagates in a simple but consequential way. Raising phi by 0.10 electronvolts lowers every stopping potential for that metal by 0.10 volts and shortens threshold wavelength. For sodium, threshold moves from 525 to about 504 nanometres. For copper, threshold moves from 267 to about 261 nanometres. The wavelength shift looks smaller for copper, yet the voltage shift is identical. Experiments reporting only threshold colour can therefore hide meaningful surface differences. Voltage based stopping measurements, properly corrected for contact potential, expose those differences directly. That is one reason precision photoelectric work became a surface science technique [3][6][7].\n\nQuantum efficiency discussion qualifies the threshold map. Caesium metal itself is not automatically the best photocathode merely because its work function is lowest. Practical cathodes use compound layers, such as caesium antimonide or gallium arsenide activated with caesium and oxygen, to combine absorption, transport and escape [5]. Copper has low quantum efficiency near threshold despite a well defined stopping edge. A detector designer must therefore ask two questions in sequence. Does the photon energy exceed the barrier with adequate margin? If so, how many electrons escape per incident photon at that wavelength? The present grid answers the first question quantitatively and frames the second [5][6].\n\nModern photoemission results show the same ledger operating at far higher resolution. Angle resolved spectra map binding energy by subtracting measured kinetic energy and work function from photon energy [7][8]. A work function error shifts the entire binding energy scale, which is why Fermi edge calibration is routine. Time resolved variants add pump excitation, then probe emitted electrons with an ultraviolet pulse [8][9]. The stopping potential concept survives inside analyser design, where retarding fields select electron energy. Far from being a closed historical episode, the photoelectric equation remains the calibration backbone of surface and quantum materials research. Its simplicity is precisely what makes deviations informative [7][8].\n\nIntensity tests provide a clean falsification check for laboratory work. At fixed wavelength above threshold, attenuating the beam by a factor of ten should reduce saturation current roughly tenfold while leaving stopping potential unchanged. If stopping potential moves with attenuation, suspect space charge, sample heating, charging or collector reverse current. Below threshold, increasing intensity should not create a stopping edge in the single photon regime. Apparent below threshold emission at high intensity may indicate multiphoton absorption, thermionic emission from heating, or stray shorter wavelength light. Each alternative has a distinct intensity and temperature signature. The grid margins tell the experimenter how large a stray effect must be to explain an anomaly [2][3].\n\nDiscussion of limitations must include surface heterogeneity. Real electrodes contain patches with different local work functions, crystal orientations and adsorbate coverage. Emission begins at the lowest barrier patches, while stopping edge reflects the fastest electrons from those same patches. Average work function measured by Kelvin probe may therefore differ from photoelectric threshold. That difference is not an inconsistency, it reflects different weighting of the patch distribution. Fowler analysis, temperature dependence and spatial mapping can separate patch effects from intrinsic threshold behaviour [4][6]. Reporting one phi value without surface context understates uncertainty, especially for alkali and oxidised surfaces.\n\nApplication guidance follows directly from the combined evidence. For visible light detection with vacuum emission, choose an activated low work function cathode and protect it from air. For ultraviolet sensing with solar blindness, choose a higher work function metal or wide band gap material whose threshold rejects visible photons. For frequency measurement by stopping potential, operate at least half an electronvolt above threshold and calibrate contact potential. For teaching, pair sodium or caesium based emission under blue light with zinc refusal under the same beam, then reveal ultraviolet emission from zinc. Each recommendation uses margin, slope and threshold together rather than a single tabulated number [5][8].\n\nComparison with photovoltaic action prevents a final category error. A solar cell does not need photon energy to exceed a vacuum work function, because electrons remain inside the device and are separated by a junction field. Silicon absorbs visible light efficiently despite a work function near five electronvolts, because its band gap is about 1.1 electronvolts. Photoelectric emission into vacuum and internal photoelectric effect share photon absorption but differ in escape requirement. Confusing them leads to false predictions about thresholds. The present results apply to external emission and stopping potential. Internal devices require band gap, junction and transport analysis instead [6][7].\n\nBandwidth and margin interact in a way the grid makes predictable. Copper at 250 nanometres has margin 0.309 electronvolts, while a five nanometre source bandwidth spreads photon energy by about 0.10 electronvolts. The stopping edge will look soft even on a perfect surface. Sodium at 450 nanometres has margin 0.395 electronvolts, but the same five nanometre bandwidth spreads energy by only about 0.03 electronvolts. Its edge should look sharper despite similar margin. Comparing edge sharpness between ultraviolet and visible experiments without bandwidth correction is therefore misleading. Source spectral purity belongs in every stopping potential report [3][4][6].\n\nTemperature dependence offers another diagnostic that separates threshold physics from artefacts. Cooling a metal narrows the Fermi tail and sharpens the onset of yield near threshold, as Fowler theory predicts [4]. Heating broadens onset and eventually adds thermionic emission independent of light. A shuttered dark current measurement at each temperature separates those contributions. If apparent below threshold photocurrent grows strongly with temperature while dark current also grows, thermal assistance is implicated. If it grows with intensity squared at fixed temperature, multiphoton emission becomes plausible. The grid margin tells which mechanism has enough energy to explain the observation."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Photoelectric stopping potential is governed by a universal slope and a material specific intercept. Photon energy must exceed work function before single photon emission occurs. Threshold wavelength therefore ranges from 579 nanometres for caesium to 219 nanometres for platinum in the calculated grid. Maximum kinetic energy and stopping potential rise together as frequency increases, independent of intensity in the ordinary regime. Objective, method and results converge on operating margin as the key design variable. Margin predicts whether emission is fragile, usable or robust before quantum efficiency is even considered.\n\nThe numerical evidence is stark at familiar wavelengths. Green light ejects electrons from caesium with 0.191 electronvolts maximum energy, while sodium and potassium fall just short. Blue light emits from all three alkali metals but not from zinc. Deep ultraviolet at 250 nanometres opens zinc and copper, and 200 nanometres opens platinum as well. A one hundred terahertz frequency increase always raises stopping potential by 0.414 volts. Those numbers explain photocathode selection, ultraviolet sensor thresholds and the historical force of Millikan slope measurement within one consistent energy ledger.\n\nLimitations centre on the surface, not on the equation. Work function varies with crystal face, contamination, oxidation and patch distribution. Contact potential offsets measured voltage until calibrated. Temperature softens threshold, space charge distorts high current edges, and quantum efficiency decides whether allowed emission is useful. Modern photoemission spectroscopy manages those factors through vacuum practice, Fermi edge calibration and analyser design. Its success confirms the baseline while showing why a tabulated work function alone cannot guarantee performance. Surface state must be measured where accuracy matters.\n\nTherefore the contribution is a quantitative map linking wavelength, photon energy, work function, threshold, stopping potential and operating margin across six metals. It extends textbook presentation by classifying fragile and robust regimes and by stating calibration checks explicitly. Future work could add measured quantum efficiency spectra and patch resolved work function maps to the same grid. That extension would predict current as well as maximum energy. Until then, the present results give a transparent baseline for choosing metals, wavelengths and retarding voltages. Any deviation from the parallel stopping lines can then be assigned to contact, surface, temperature or space charge with evidence.\n\nFor teaching and instrument design alike, the central lesson remains economical. Colour sets the energy available per photon, work function sets the price of escape, and intensity sets how many electrons pay that price per second. Keeping those three roles separate prevents most misconceptions about the effect. It also explains why brighter red light cannot substitute for weaker ultraviolet on zinc, and why a faint blue beam can still produce fast electrons from sodium. That separation, quantified across the grid, is the enduring practical content of Einstein equation.\n\nChoosing an operating point can now be stated as a short protocol. Estimate work function for the actual surface, not from a generic table alone. Select wavelength giving at least half an electronvolt margin where source and window permit. Verify stopping potential independence from intensity attenuation. Calibrate contact potential against a known edge or by comparing several frequencies on one surface. Report bandwidth, temperature and surface preparation alongside every threshold claim. Following that protocol turns a qualitative demonstration into quantitative surface measurement. It also prevents the most common false anomalies, which arise from calibration and surface state rather than from failure of the underlying equation.\n\nThat protocol scales from a school photocell to a synchrotron endstation. Instruments differ in photon flux, energy resolution and vacuum quality, but the questions remain identical. What is the photon energy, what barrier must the electron cross, what margin remains, and what offset does the analyser add? Answering those questions in order keeps interpretation honest. The calculated grid provides the expected answers for six metals before any apparatus is switched on. Measured departures then point toward specific surface or instrument effects, which is exactly how a foundational relation continues to generate useful experimental knowledge."
+    }
+  ],
+  "slug": "photoelectric-stopping-potential-frequency-work-function-threshold-wavelength",
+  "tables": [
+    {
+      "caption": "Threshold wavelength and frequency by representative metal work function",
+      "rows": [
+        [
+          "Metal",
+          "Work function (eV)",
+          "Threshold wavelength (nm)",
+          "Threshold frequency (THz)"
+        ],
+        [
+          "Caesium",
+          "2.14",
+          "579",
+          "517"
+        ],
+        [
+          "Potassium",
+          "2.29",
+          "541",
+          "554"
+        ],
+        [
+          "Sodium",
+          "2.36",
+          "525",
+          "571"
+        ],
+        [
+          "Zinc",
+          "4.30",
+          "288",
+          "1040"
+        ],
+        [
+          "Copper",
+          "4.65",
+          "267",
+          "1124"
+        ],
+        [
+          "Platinum",
+          "5.65",
+          "219",
+          "1366"
+        ]
+      ],
+      "source": "Author calculations from the equations and grid stated in the Method section"
+    },
+    {
+      "caption": "Maximum kinetic energy in electronvolts, equal to stopping potential in volts, by wavelength",
+      "rows": [
+        [
+          "Wavelength (nm)",
+          "Photon energy (eV)",
+          "Caesium",
+          "Sodium",
+          "Zinc",
+          "Copper",
+          "Platinum"
+        ],
+        [
+          "532",
+          "2.331",
+          "0.191",
+          "no emission",
+          "no emission",
+          "no emission",
+          "no emission"
+        ],
+        [
+          "450",
+          "2.755",
+          "0.615",
+          "0.395",
+          "no emission",
+          "no emission",
+          "no emission"
+        ],
+        [
+          "405",
+          "3.061",
+          "0.921",
+          "0.701",
+          "no emission",
+          "no emission",
+          "no emission"
+        ],
+        [
+          "365",
+          "3.397",
+          "1.257",
+          "1.037",
+          "no emission",
+          "no emission",
+          "no emission"
+        ],
+        [
+          "300",
+          "4.133",
+          "1.993",
+          "1.773",
+          "no emission",
+          "no emission",
+          "no emission"
+        ],
+        [
+          "250",
+          "4.959",
+          "2.819",
+          "2.599",
+          "0.659",
+          "0.309",
+          "no emission"
+        ],
+        [
+          "200",
+          "6.199",
+          "4.059",
+          "3.839",
+          "1.899",
+          "1.549",
+          "0.549"
+        ]
+      ],
+      "source": "Author calculations from the equations and grid stated in the Method section"
+    }
+  ],
+  "title": "Photoelectric stopping potential versus frequency: work function and threshold wavelength by metal"
+}
