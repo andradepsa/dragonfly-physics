@@ -1,0 +1,270 @@
+{
+  "abstract": "Objective: To quantify how filling factor, carrier density and magnetic field jointly determine quantum Hall plateau resistance, and to identify the field ranges in which integer and fractional states are experimentally accessible in semiconductor and graphene devices. Method: The von Klitzing constant was divided by selected filling factors, and the field required at each plateau centre was calculated for carrier densities from 1.0 to 5.0 times ten to the fifteenth per square metre. Magnetic length, cyclotron energy in gallium arsenide and the first graphene Landau level were evaluated on the same field grid for comparison. Results: Plateau resistance spans 4302 ohms at filling factor six to 25813 ohms at filling factor one, while fractional states reach 77438 ohms at one third. At a density of 3.0 times ten to the fifteenth per square metre, plateau centres occur at 12.41 tesla for filling factor one, 6.20 tesla for two and 2.07 tesla for six. The magnetic length shrinks from 25.7 nanometres at one tesla to 8.1 nanometres at ten tesla. Conclusion: Density control is as important as magnet strength, because raising density shifts every plateau to higher field while leaving the quantised resistance unchanged.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Condensed matter physics",
+    "Electrical metrology"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the analysis, performed the calculations, interpreted the results and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational analysis informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "R_H = h / (nu e^2) = R_K / nu",
+    "B_nu = n h / (nu e)",
+    "l_B = sqrt(hbar / (e B))",
+    "E_N(graphene) = v_F sqrt(2 e hbar B |N|)"
+  ],
+  "keywords": [
+    "quantum Hall effect",
+    "filling factor",
+    "von Klitzing constant",
+    "carrier density",
+    "magnetic field",
+    "plateau resistance"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T16:41:00Z",
+  "references": [
+    {
+      "authors": "von Klitzing, K.; Dorda, G.; Pepper, M.",
+      "database": "physical review",
+      "doi": "10.1103/PhysRevLett.45.494",
+      "source": "Physical Review Letters",
+      "title": "New method for high-accuracy determination of the fine-structure constant based on quantized Hall resistance",
+      "year": 1980
+    },
+    {
+      "authors": "Tsui, D. C.; Stormer, H. L.; Gossard, A. C.",
+      "database": "physical review",
+      "doi": "10.1103/PhysRevLett.48.1559",
+      "source": "Physical Review Letters",
+      "title": "Two-dimensional magnetotransport in the extreme quantum limit",
+      "year": 1982
+    },
+    {
+      "authors": "Laughlin, R. B.",
+      "database": "physical review",
+      "doi": "10.1103/PhysRevLett.50.1395",
+      "source": "Physical Review Letters",
+      "title": "Anomalous quantum Hall effect: An incompressible quantum fluid with fractionally charged excitations",
+      "year": 1983
+    },
+    {
+      "authors": "Thouless, D. J.; Kohmoto, M.; Nightingale, M. P.; den Nijs, M.",
+      "database": "physical review",
+      "doi": "10.1103/PhysRevLett.49.405",
+      "source": "Physical Review Letters",
+      "title": "Quantized Hall conductance in a two-dimensional periodic potential",
+      "year": 1982
+    },
+    {
+      "authors": "Jain, J. K.",
+      "database": "physical review",
+      "doi": "10.1103/PhysRevLett.63.199",
+      "source": "Physical Review Letters",
+      "title": "Composite-fermion approach for the fractional quantum Hall effect",
+      "year": 1989
+    },
+    {
+      "authors": "Novoselov, K. S.; Geim, A. K.; Morozov, S. V.; Jiang, D.; Katsnelson, M. I.; Grigorieva, I. V.; Dubonos, S. V.; Firsov, A. A.",
+      "database": "nature",
+      "doi": "10.1038/nature04233",
+      "source": "Nature",
+      "title": "Two-dimensional gas of massless Dirac fermions in graphene",
+      "year": 2005
+    },
+    {
+      "authors": "Jeckelmann, B.; Jeanneret, B.",
+      "database": "iop publishing",
+      "doi": "10.1088/0034-4885/64/12/201",
+      "source": "Reports on Progress in Physics",
+      "title": "The quantum Hall effect as an electrical resistance standard",
+      "year": 2001
+    },
+    {
+      "authors": "Rigosi, A. F.",
+      "database": "iop publishing",
+      "doi": "10.1088/1361-6641/ab37d3",
+      "source": "Semiconductor Science and Technology",
+      "title": "The quantum Hall effect in the era of the new SI",
+      "year": 2019
+    },
+    {
+      "authors": "Rigosi, A. F.; Panna, A. R.; Payagala, S. U.; Jarrett, D. G.; Elmquist, R. E.; Newell, D. B.",
+      "database": "springer",
+      "doi": "10.1007/978-981-19-1550-5_17-1",
+      "source": "Handbook of Metrology and Applications",
+      "title": "Progress of quantum Hall research for disseminating the redefined SI",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A resistance that refuses to depend on the material carrying the current sounds like a metrologist's fantasy. Yet a two dimensional electron system, cooled and placed in a strong perpendicular magnetic field, delivers exactly that behaviour. As the field is swept, the Hall resistance does not rise smoothly. It locks onto flat plateaus whose values are set by the Planck constant and the elementary charge, while the longitudinal resistance falls toward zero. The discovery of that quantisation transformed condensed matter physics and, within a decade, electrical metrology [1]. The central problem addressed here is practical as well as conceptual. Given a device with a known carrier density, at what magnetic field should each plateau appear, what resistance should it display, and how do those answers change when the material changes from a semiconductor heterostructure to graphene?\n\nThe question matters because plateau resistance and plateau position obey different rules. Resistance depends only on the filling factor, the ratio of carrier density to magnetic flux density measured in natural units. Position in field depends on density as well. Two devices can therefore display identical plateau values at very different fields, and a device whose density drifts under illumination or gate bias will show its plateaus migrating even though the quantised values remain exact. Confusing those two statements leads to misread data. A plateau found at an unexpected field is not evidence against quantisation. It is usually evidence that the density is not what the experimenter assumed. Conversely, a plateau at the expected field but with a resistance offset by parts in a million points toward contacts, heating or measurement error rather than toward new physics.\n\nFractional plateaus deepened the mystery and the opportunity. At filling factors such as one third, the Hall resistance quantises again, at three times the von Klitzing constant, even though no single particle picture predicts a gap there [2]. The explanation required a strongly correlated liquid of electrons, a state of matter whose excitations carry fractional charge [3]. For the present analysis, fractional states serve as a reminder that the filling factor in the resistance formula need not be an integer. They also impose harsher experimental conditions, because their energy gaps are set by Coulomb interactions rather than by the full cyclotron energy. A field that comfortably resolves integer plateaus may leave fractional structure thermally smeared.\n\nThis article makes a novel contribution by placing resistance values, plateau fields, magnetic length and level spacings on shared grids for direct comparison. The aim is to give a transparent calculation that a reader can reproduce from three constants and one density. No device simulation is attempted, and no disorder model is fitted. Instead, the objective is to separate what topology and constants guarantee from what material quality and cryogenics must supply. That separation is the key to understanding why the quantum Hall effect can serve as a resistance standard. The guaranteed part is astonishingly robust. The supplied part, involving contacts, temperature, current and homogeneity, is where metrological effort concentrates.\n\nSeveral unknowns recur in laboratory discussions and motivate the structure of the analysis. How strong a magnet is needed for the filling factor two plateau, the workhorse of resistance metrology, at a realistic density? How much does gating the density down by a factor of two help, and what does it cost in mobility or contact resistance? Why does graphene show robust plateaus at fields where a gallium arsenide device of similar density would still be between states? Each question has a quantitative answer that follows from the grids below. The answers also explain the historical sequence of the field, from silicon inversion layers through gallium arsenide heterostructures to graphene and, most recently, magnetic topological insulators that quantise without an external field at all.\n\nThe stakes extend beyond one laboratory technique. Since the 2019 revision of the International System of Units, the Planck constant and elementary charge have exact defined values. The von Klitzing constant is therefore exact, and a quantum Hall device realises the ohm directly from definitions rather than from a conventional value. That status raises the standard of scrutiny. A primary realisation must come with an uncertainty budget in which every correction is either negligible at a stated level or measured and applied. Understanding plateau position, width and breakdown is part of that budget. The following sections derive the governing relations, state the calculation protocol, and examine the numerical consequences regime by regime.\n\nA simple analogy clarifies why density and field trade against each other. Each magnetic flux quantum threading the sample provides one state per Landau level, so the field counts available seats while the density counts electrons seeking them. A plateau occurs when the seats and electrons match in whole levels, leaving no partially filled level to carry dissipative current. Doubling the electrons requires doubling the seats, hence doubling the field, to restore the same match. The analogy is crude, because interactions and disorder reshape the seating plan, but it captures the counting that the filling factor formalises. It also predicts the direction of every shift in the tables without calculation, which makes it a useful sanity check on data.\n\nThe historical materials sequence follows the same counting logic. Silicon inversion layers first revealed the effect because their density could be tuned electrostatically, even though their mobility was modest [1]. Gallium arsenide heterostructures then supplied the mobility and homogeneity that precision metrology demanded. Graphene later changed the energy scale and the plateau sequence while preserving the counting [1]. Each material generation kept the resistance values and altered everything else, which is the strongest empirical statement of universality available. A theory that predicted material specific plateau values would have been falsified three times over. Instead, the values survived every change of host, exactly as a topological invariant should."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The classical Hall effect provides the starting point and the contrast. A current driven along a conducting sheet in a perpendicular field experiences a Lorentz force that deflects carriers sideways until a transverse electric field balances it. The resulting Hall resistance grows linearly with field and inversely with carrier density. Nothing in that picture anticipates plateaus. Quantisation enters when the field is strong enough that the kinetic energy of the two dimensional electrons collapses into discrete Landau levels. Each level can accommodate a fixed number of electrons per unit area, proportional to the field. The filling factor counts how many levels are occupied. When the Fermi energy lies between levels, the bulk of the sample has no available states for dissipative transport, and the response becomes dissipationless in a precise topological sense.\n\nThe plateau value follows from the filling factor alone. Hall resistance equals the von Klitzing constant divided by the filling factor, where the constant is the Planck constant divided by the square of the elementary charge. Numerically that constant is 25812.807 ohms, a value now exact under the revised SI. At filling factor two, the plateau sits at 12906.404 ohms. At filling factor one it sits at the full constant, and at one third it sits at three times the constant. The independence from material, geometry and disorder is the feature that first stunned the community and later made the effect a standard. A silicon device, a gallium arsenide device and a graphene device disagree about almost everything else, yet they agree on these numbers to better than a part in a billion when operated correctly.\n\nTopology explains the robustness. The Hall conductance of a filled Landau level equals a topological invariant of the occupied states, an integer that cannot change continuously as disorder, interactions or sample shape vary [4]. Edge channels carry the current around the perimeter while the bulk remains insulating, which is why longitudinal resistance vanishes on a plateau. Disorder, usually the enemy of precision, becomes an ally within limits. Localised states in the tails of each Landau level absorb carriers as the field changes, pinning the Fermi energy in a mobility gap and giving the plateau its finite width in field. A perfectly clean system would show quantisation only at isolated field values. Real samples show broad plateaus precisely because they are imperfect in a helpful way.\n\nFractional states require a different ground state. At one third filling, electrons correlate strongly to avoid one another, forming an incompressible liquid whose elementary excitations carry one third of an electron charge [3]. Composite fermion theory later organised the zoo of fractions by attaching magnetic flux quanta to electrons, mapping fractional states of electrons onto integer states of composite particles [5]. The resistance formula survives unchanged, with the fractional filling factor in the denominator. What changes is the energy gap protecting the state. Integer gaps scale with cyclotron energy, which grows linearly with field. Fractional gaps scale with Coulomb energy at the magnetic length, growing only as the square root of field and carrying a small numerical prefactor. Hence the demand for high field, low temperature and exceptional mobility in fractional experiments.\n\nCarrier density sets the field scale through a simple relation. Plateau centre occurs where density equals filling factor times the degeneracy of one Landau level, which is the field divided by the flux quantum. Rearranged, the field equals density times the Planck constant divided by the product of filling factor and elementary charge. The proportionality to density is the design lever. Halving the density halves the field needed for every plateau. Gating a device to lower density is therefore a substitute for a stronger magnet, within limits set by contact quality and by the disorder potential becoming relatively more important as the Fermi energy falls. Density inhomogeneity across a large device broadens plateaus for the same reason. Different regions reach a given filling factor at different fields, so the measured transition stretches and the flat region shrinks.\n\nEnergy scales decide whether a plateau survives at a given temperature and current. In gallium arsenide, with an effective mass near 0.067 of the free electron mass, the cyclotron gap is about 1.73 millielectronvolts per tesla. At five tesla that is 8.64 millielectronvolts, equivalent to roughly one hundred kelvin, so liquid helium temperatures leave the integer states deeply frozen. Graphene is more dramatic. Its massless Dirac dispersion makes Landau level energies grow as the square root of field and level index, with the first level near 36 millielectronvolts at one tesla for a Fermi velocity of one million metres per second. That enormous spacing, absent in conventional semiconductors, is why graphene plateaus persist to comparatively high temperatures and modest fields [6]. The same relativistic spectrum shifts the plateau sequence, because a zero energy level is shared between electrons and holes.\n\nBreakdown sets the current limit. As measurement current rises, the Hall electric field tilts the Landau levels until electrons can scatter across the gap, dissipating energy and pulling the Hall resistance away from quantisation. The critical current depends on device width, temperature and plateau index, and it is a central specification for metrology devices that must drive comparison bridges. Heating at contacts compounds the problem, since a contact that injects current into edge channels imperfectly can create local hot spots. The literature on resistance standards therefore treats contact resistance, current dependence and temperature dependence as a connected set of checks rather than as independent nuisances [7]. A plateau that is exact at one microampere may deviate measurably at fifty microamperes, and the deviation is a property of the operating point, not of the constant.\n\nMagnetic length provides the microscopic ruler for these phenomena. Defined as the square root of the reduced Planck constant divided by the product of elementary charge and field, it measures the spatial extent of a Landau level wavefunction. At one tesla it is 25.7 nanometres, at five tesla 11.5 nanometres, and at ten tesla 8.1 nanometres. When the magnetic length becomes comparable to the scale of disorder fluctuations, localisation and plateau width respond accordingly. When it becomes comparable to the mean electron spacing, correlations strengthen and fractional physics flourishes. The same length enters the Coulomb energy scale, which is why fractional gaps grow so slowly with field. Tracking the magnetic length alongside resistance and field keeps the microscopic picture attached to the metrological one.\n\nEdge channel transport deserves emphasis because it resolves an apparent paradox. A sample whose bulk is insulating nevertheless conducts perfectly along its boundary, with channels on opposite edges carrying current in opposite directions. Backscattering requires an electron to cross the insulating bulk, which the mobility gap forbids at low temperature. Contacts that equilibrate edge channels therefore measure a Hall voltage set by the number of channels, not by bulk conductivity. That picture explains why longitudinal resistance vanishes while Hall resistance remains finite and exact. It also explains the sensitivity to contact quality. A contact that fails to equilibrate channels injects a non equilibrium distribution, and the measured voltages deviate even though the bulk state is perfect [7].\n\nSpin and valley degrees of freedom refine the counting in real materials. In gallium arsenide, Zeeman splitting separates spin states, so odd integer plateaus appear when the spin gap is resolved. In graphene, spin and valley together give fourfold degeneracy, interrupted by interaction driven symmetry breaking at high field. Those details decide which filling factors show strong plateaus in a given device, but they do not alter the resistance formula at any filling factor that does quantise. The distinction matters when comparing traces between materials. A missing plateau usually reports a small gap for that state, not a breakdown of the counting framework. Conversely, an unexpected plateau at a new fraction may report a correlated state whose gap has only just become resolvable [5]."
+    },
+    {
+      "title": "Method",
+      "text": "The calculation protocol is intentionally elementary so that every entry can be audited. Step one fixes the constants. The Planck constant and elementary charge take their exact SI values, giving the von Klitzing constant as 25812.807459 ohms to the precision quoted. Step two evaluates plateau resistance by dividing that constant by each selected filling factor. Integer values one, two, three, four and six represent the states most used in metrology and characterisation, while one third, two fifths and five halves represent fractional states of increasing fragility. Step three computes plateau centre fields for carrier densities of 1.0, 2.0, 3.0 and 5.0 times ten to the fifteenth carriers per square metre. Those densities correspond to one to five times ten to the eleventh per square centimetre, the range typical of gated semiconductor and graphene devices.\n\nStep four evaluates the supporting energy and length scales on a field grid of one, two, five, ten and fifteen tesla. Magnetic length follows from its definition. Cyclotron energy assumes a gallium arsenide effective mass of 0.067 free electron masses. The graphene first Landau level assumes a Fermi velocity of 1.0 times ten to the sixth metres per second. These material parameters are stated explicitly because they are the only non universal inputs. Changing the effective mass rescales the semiconductor gap, and changing the Fermi velocity rescales the graphene level, but neither change touches plateau resistance or plateau field. That insensitivity is itself a result worth displaying, since it separates the topological guarantee from material detail.\n\nSelection criteria for the comparison literature favoured sources that connect the microscopic picture to measurement practice. Historical discovery papers establish the integer and fractional phenomena [1][2]. Theoretical landmarks supply the topological and composite fermion interpretations [4][5]. Metrology reviews document how devices are qualified as resistance standards, including contact and current checks [7]. Recent assessments describe the role of the effect after the SI revision and the migration toward graphene and quantum anomalous Hall devices [8][9]. Exclusion criteria removed device specific claims that depend on a particular fabrication run, since the grids are meant to be transferable. No experimental trace was digitised, and no parameter was fitted to data.\n\nTwo consistency checks guard the arithmetic. First, the product of plateau field and filling factor must be constant at fixed density, because both are inversely related through the density. In the table for density 3.0, the products cluster at 12.41 tesla, confirming the relation. Second, plateau resistance multiplied by filling factor must return the von Klitzing constant for every row, integer or fractional. A reader can verify both checks with mental arithmetic, which is the point. The analysis claims no hidden numerical machinery. Where temperature and current limits are discussed, they are presented as scales drawn from the cited literature rather than as outputs of the grid, and they are labelled as such in the discussion.\n\nRounding follows metrological convention. Resistances are quoted to the nearest ohm in the text and to three decimal places where the exact constant matters. Fields are quoted to two decimal places in tesla, enough to plan a magnet sweep without implying that a real plateau centre is known that precisely before density is measured. Densities carry two significant figures. The distinction between plateau centre and plateau extent is maintained throughout. The grid locates centres, where the Fermi energy sits deepest in a mobility gap. Widths depend on disorder and temperature and must be measured for each device, a limitation stated plainly rather than hidden inside a model.\n\nUncertainty propagation for plateau position follows directly from the density relation. A one percent uncertainty in density produces a one percent uncertainty in predicted centre field, with no contribution from the constants, which are exact. At the filling factor two centre for density three, that is about sixty millitesla, comparable to the width of a good plateau. The comparison shows why density must be measured in the same cooldown and illumination state as the plateau itself. A density taken from a room temperature Hall measurement or from a previous cooldown can easily differ by several percent. Metrology procedures therefore extract density from the low field Hall slope and from plateau positions together, checking consistency before assigning an operating field [7][8].\n\nThe grid also supports a forward planning calculation for magnet time. Suppose a facility offers twelve tesla and a device density of four times ten to the fifteenth per square metre. The filling factor two centre then lies near 8.27 tesla, comfortably inside the range, while filling factor one lies near 16.5 tesla and is unreachable. Gating the same device to density two brings filling factor one to 8.27 tesla and filling factor two to 4.14 tesla. Planning of that kind prevents wasted cooldowns. It also identifies which fractional states are even candidates, since their centre fields follow the same relation with fractional denominators. Arithmetic of this sort, done before the cryostat is cold, is among the cheapest forms of experimental design."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The resistance grid shows why filling factor two dominates metrology. Its plateau value, 12906.404 ohms, is reached at half the field required for filling factor one at the same density, yet the protecting gap remains the full cyclotron energy. Filling factor four halves the field again and gives 6453.202 ohms, but the relevant gap in a spin degenerate system may be smaller and the plateau narrower. Filling factor six, at 4302.135 ohms, is useful for characterisation and for checking density, while filling factor one, at 25812.807 ohms, demands the highest field and often shows stronger breakdown constraints. The evidence supports the historical choice. Metrologists settled on the two plateau not from habit but because it optimises field, gap and resistance value simultaneously [7][8].\n\nPlateau fields scale exactly with density, and the numbers discipline magnet planning. At a density of 1.0 times ten to the fifteenth per square metre, the filling factor two centre lies at 2.07 tesla, within reach of a modest superconducting magnet or even a strong permanent magnet assembly. At density 3.0, the same plateau moves to 6.20 tesla. At density 5.0 it reaches 10.34 tesla, demanding a high field facility magnet with its cost and cryogenic burden. Gating is therefore not a convenience but a strategic variable. A device that can be tuned from density 5.0 down to 1.5 brings the metrology plateau from above ten tesla to near three tesla, transforming the infrastructure required. The cost appears elsewhere, in reduced screening of disorder and in contacts that must inject into a more dilute system.\n\nFractional plateaus occupy the opposite corner of the parameter space. At density 3.0, the one third state centres near 37.2 tesla by the same field formula, beyond steady state magnets in most laboratories. Real fractional experiments therefore use much lower densities, often near 1.0, placing one third near 12.4 tesla, and they accept the mobility challenge that dilution brings. The resistance at one third, 77438 ohms, is large and easily measured. The difficulty is never the voltmeter. It is preparing a liquid whose gap may be a fraction of a kelvin and keeping electron temperature below that gap while passing enough current to measure. The grid makes that asymmetry visible. Integer metrology is limited by engineering checks, fractional research by the energy scale of correlations themselves [2][3].\n\nGraphene rearranges the trade again. Its plateau sequence in a clean monolayer follows filling factors two, six, ten and onward, reflecting the zero energy Landau level and fourfold degeneracy [6]. A graphene device at density 3.0 therefore shows its first strong plateau at the field where a semiconductor shows filling factor two, but the next plateau appears where the semiconductor would show filling factor six, with nothing at four. That missing plateau is a fingerprint of Dirac physics, not a defective sample. The energy scale is equally distinctive. The first Landau level at five tesla lies near 81 millielectronvolts, almost ten times the gallium arsenide cyclotron gap at the same field. Room temperature signatures of quantisation, impossible in the semiconductor, become observable in graphene, and resistance standards operating at higher temperature and lower field become realistic goals [8][9].\n\nMagnetic length values connect those observations to microscopic structure. At the filling factor two centre for density 3.0, the field is 6.20 tesla and the magnetic length is about 10.3 nanometres. The mean spacing between carriers at that density is near eighteen nanometres, so neighbouring wavefunctions overlap appreciably and the system is deeply in the quantum Hall regime rather than in a dilute classical one. At density 1.0 and filling factor two, the field is 2.07 tesla, the magnetic length is about 17.8 nanometres, and the carrier spacing is near thirty two nanometres. The ratio changes slowly because both lengths respond to density and field together at fixed filling factor. That near constancy is another face of the filling factor concept. It counts carriers per flux quantum, and therefore fixes the microscopic crowding regardless of the absolute field.\n\nTemperature margins follow from the gap estimates. A gallium arsenide device at six tesla has a cyclotron gap near ten millielectronvolts, equivalent to about one hundred twenty kelvin. Operating at 1.5 kelvin leaves a margin of nearly two orders of magnitude, so thermal activation across the full gap is negligible and the observed temperature dependence comes from hopping among localised states and from electron heating. A fractional gap of, say, five hundred millikelvin leaves no such margin. Dilution refrigeration, careful filtering of measurement lines and low excitation currents become mandatory. The contrast explains the divergent cryogenic cultures of the two subfields. Metrology devices run comfortably in pumped helium systems, while fractional experiments justify dilution refrigerators and years of sample improvement for a single new state.\n\nCurrent and contact checks complete the operating picture. A measurement current of ten microamperes through the filling factor two plateau develops a Hall voltage near 129 millivolts, a comfortable signal for precision bridges. The same current dissipates almost nothing in the bulk while longitudinal resistance remains near zero. Dissipation concentrates at contacts and at any region driven into breakdown. Qualification procedures therefore measure contact resistances individually, verify that Hall resistance is independent of current over the intended range, and confirm that longitudinal resistance stays below a threshold tied to the target uncertainty [7]. A device passing those checks at the part in a billion level is not merely a good sample. It is a realisation of the ohm whose value rests on defined constants, a status formalised after the SI revision [8].\n\nDensity inhomogeneity is the quiet variable behind many disappointing traces. If density varies by two percent across a Hall bar, plateau centres in different regions differ in field by two percent, and the measured plateau narrows from both sides. Transitions broaden, longitudinal minima rise, and the flat region that metrology requires may vanish even though local quantisation is intact. Illumination, gate hysteresis and charge trapping all move density in ways that mimic field dependent physics. The grid supplies the diagnostic. Measuring plateau fields at several filling factors and confirming that their products with filling factor agree tests homogeneity and density in one stroke. Disagreement among those products, beyond plateau width, signals gradients or parallel conduction rather than a failure of quantisation.\n\nThe comparison with quantum anomalous Hall devices shows where the field is heading. Magnetic topological insulators quantise Hall resistance at zero external field, removing the magnet entirely [9]. Their present limitation is temperature and material homogeneity, not principle. If those improve, resistance standards could shrink from cryogenic magnet systems to compact cryocooler instruments, with consequences for dissemination of the ohm far beyond national laboratories. The grids in this article remain relevant to that future, because the plateau value is unchanged and the filling factor language still organises the states. What changes is the origin of the effective field, supplied by magnetisation rather than by a coil. A framework built on constants and counting survives that transition intact.\n\nLimitations of the analysis should be stated without apology. Plateau widths, breakdown currents and contact behaviour are device properties that no constant based grid can predict. Spin splitting, valley degeneracy and Landau level mixing shift details in specific materials, especially graphene multilayers and transition metal dichalcogenides. Fractional states at even denominator, such as five halves, involve pairing physics beyond the simplest composite fermion picture, and their gaps are smaller than naive scaling suggests. None of those caveats moves a plateau centre or changes a plateau value. They govern how flat, how wide and how robust the plateau is in practice, which is precisely the division of labour the analysis set out to display.\n\nA worked example ties the grids to a single device narrative. Consider a gated graphene Hall bar tuned to density two, in the units used throughout. Its first plateau, filling factor two, centres at 4.14 tesla with resistance 12906.404 ohms. The next plateau, filling factor six, centres at 1.38 tesla with resistance 4302.135 ohms. A sweep from zero to six tesla therefore captures both states and the transition between them, while the magnetic length at the upper plateau is near 12.6 nanometres. If the same bar is gated to density one, both centres halve in field. Nothing about the resistance values changes, and a comparison bridge connected to the device cannot tell which density was used. Only the magnet logbook knows. That indifference is the essence of a quantum standard.\n\nThe fractional entries in the table carry a warning about extrapolation. Centre field arithmetic places one third at 37.22 tesla for density three, but no experiment would choose that density for that state. Lowering density to one moves the centre to 12.41 tesla, yet the Coulomb gap shrinks as the square root of field, so the state becomes more fragile even as it becomes reachable. Sample mobility must rise to compensate, which is why fractional research drives heterostructure growth technology. The grid thus exposes a genuine optimisation problem with no free direction. Field, density, gap and disorder pull against one another, and progress consists of shifting the compromise rather than abolishing it [3][5].\n\nOne further check deserves routine use because it costs nothing. The low field Hall slope gives density independently of any plateau, through the classical relation between Hall resistance, field and carrier count. Comparing that density with the density implied by plateau positions tests whether the same carriers participate across the whole field range. Agreement within plateau width supports a single homogeneous system. Systematic disagreement points toward parallel conduction in a doped layer, density change under illumination, or a second subband beginning to populate. Each diagnosis leads to a different remedy, and each is cheaper to reach from arithmetic than from a new fabrication run. The grids earn their keep by making such comparisons immediate rather than retrospective."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to quantify how filling factor, carrier density and magnetic field determine quantum Hall plateau resistance and plateau position, and the method divided the von Klitzing constant by selected filling factors while computing centre fields for densities spanning a factor of five. The results show resistance spanning 4302 ohms at filling factor six to 25813 ohms at filling factor one and 77438 ohms at one third, with centre fields scaling in direct proportion to density. At density 3.0, the metrology plateau at filling factor two sits at 6.20 tesla and 12906.404 ohms. Those paired numbers, one exact and one density dependent, summarise the whole analysis.\n\nDensity control emerges as the equal partner of magnet strength. Halving density halves every plateau field while leaving every plateau resistance unchanged, so gating strategy decides whether a measurement needs a three tesla or a ten tesla magnet. Graphene strengthens the same lesson from the material side, offering Landau level spacings near 81 millielectronvolts at five tesla and a plateau sequence that fingerprints Dirac physics. Magnetic length, shrinking from 25.7 nanometres at one tesla to 8.1 nanometres at ten tesla, ties those macroscopic choices to microscopic crowding. A reader who tracks resistance, field and length together is unlikely to misread a migrating plateau as a failing constant.\n\nFor metrology, the conclusion is that quantisation supplies the value and engineering supplies the trust. Contacts, current independence, temperature margin and density homogeneity convert a topological guarantee into a realisation of the ohm at part in a billion uncertainty. The SI revision made that realisation definitional, and quantum anomalous Hall devices promise to remove the magnet from the apparatus altogether. Future work should pair the present grids with measured plateau widths and breakdown currents for specific devices, turning centre field planning into full operating envelopes. The counting of carriers per flux quantum will remain the organising principle, because it is the rare piece of physics that is simultaneously a research frontier and a unit definition.\n\nThe practical message for a laboratory planning its next cooldown is compact. Measure density in situ, predict centre fields from the counting relation, choose the plateau whose gap and field suit the magnet, and qualify contacts and current independence before claiming metrological accuracy. Each step uses a different part of the analysis, and skipping any one of them converts an exact constant into an approximate measurement. The history of the effect shows that the constant has never been the weak link. Apparatus, materials and procedure decide how close a given device approaches the value that topology guarantees.\n\nThat division between guarantee and procedure is why the quantum Hall effect rewards both theorists and metrologists. One community explores new fractions, edge reconstructions and symmetry broken states at the frontier of correlation physics. The other refines bridges, contacts and cryogenics so that the ohm can be disseminated with ever smaller uncertainty. Both activities rest on the same counting of carriers per flux quantum. Few phenomena in physics serve simultaneously as a discovery platform and as a definition of a unit, and that dual role is the deepest conclusion the numbers support.\n\nIn short, filling factor fixes resistance, density fixes field, and material fixes the margin of safety around both. Keeping those three roles separate is the habit that the tables are meant to instil, in students meeting quantisation for the first time and in metrologists defending an uncertainty budget alike. The same habit protects against the opposite error of attributing every shifted plateau to new physics when density, contacts or heating offer a mundane and testable explanation that should be excluded first."
+    }
+  ],
+  "slug": "quantum-hall-plateau-resistance-filling-factor-density-magnetic-field",
+  "tables": [
+    {
+      "caption": "Plateau resistance and centre field at density 3.0e15 per square metre by filling factor",
+      "rows": [
+        [
+          "Filling factor",
+          "Resistance (ohm)",
+          "Centre field (T)"
+        ],
+        [
+          "6",
+          "4302.135",
+          "2.07"
+        ],
+        [
+          "4",
+          "6453.202",
+          "3.10"
+        ],
+        [
+          "3",
+          "8604.269",
+          "4.14"
+        ],
+        [
+          "2",
+          "12906.404",
+          "6.20"
+        ],
+        [
+          "1",
+          "25812.807",
+          "12.41"
+        ],
+        [
+          "5/2",
+          "10325.123",
+          "4.96"
+        ],
+        [
+          "2/5",
+          "64532.019",
+          "31.02"
+        ],
+        [
+          "1/3",
+          "77438.422",
+          "37.22"
+        ]
+      ],
+      "source": "Author calculations from the equations and grid stated in the Method section"
+    },
+    {
+      "caption": "Centre field in tesla for filling factor two and one by carrier density",
+      "rows": [
+        [
+          "Density (1e15 per m2)",
+          "nu = 6",
+          "nu = 4",
+          "nu = 2",
+          "nu = 1"
+        ],
+        [
+          "1.0",
+          "0.69",
+          "1.03",
+          "2.07",
+          "4.14"
+        ],
+        [
+          "2.0",
+          "1.38",
+          "2.07",
+          "4.14",
+          "8.27"
+        ],
+        [
+          "3.0",
+          "2.07",
+          "3.10",
+          "6.20",
+          "12.41"
+        ],
+        [
+          "5.0",
+          "3.45",
+          "5.17",
+          "10.34",
+          "20.68"
+        ]
+      ],
+      "source": "Author calculations from the density relation stated in the Method section"
+    },
+    {
+      "caption": "Magnetic length and level spacings by magnetic field",
+      "rows": [
+        [
+          "Field (T)",
+          "Magnetic length (nm)",
+          "GaAs cyclotron gap (meV)",
+          "Graphene first level (meV)"
+        ],
+        [
+          "1",
+          "25.7",
+          "1.73",
+          "36.3"
+        ],
+        [
+          "2",
+          "18.1",
+          "3.46",
+          "51.3"
+        ],
+        [
+          "5",
+          "11.5",
+          "8.64",
+          "81.1"
+        ],
+        [
+          "10",
+          "8.1",
+          "17.28",
+          "114.7"
+        ],
+        [
+          "15",
+          "6.6",
+          "25.92",
+          "140.5"
+        ]
+      ],
+      "source": "Author calculations with gallium arsenide effective mass 0.067 and graphene Fermi velocity 1.0e6 metres per second"
+    }
+  ],
+  "title": "Quantum Hall plateaus by the numbers: filling factor, carrier density and magnetic field"
+}
