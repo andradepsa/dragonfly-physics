@@ -1,0 +1,269 @@
+{
+  "abstract": "Objective: To quantify how Compton scattering wavelength shift, scattered photon energy, recoil electron energy and angular sensitivity change with incident energy and scattering angle. Method: A deterministic grid calculation applied relativistic energy and momentum conservation at 17.44, 59.54, 122 and 511 kiloelectronvolts, for angles from forward scattering to backscattering, with wavelength and energy routes cross checked. Results: The ninety degree wavelength shift is fixed at 2.426 picometres, while energy loss rises from 0.576 kiloelectronvolts for molybdenum radiation to 255.5 kiloelectronvolts for annihilation photons. Backscattering leaves 16.326 and 170.333 kiloelectronvolts respectively, and angular sensitivity near ninety degrees rises from about 0.010 to 2.23 kiloelectronvolts per degree. Evidence shows wavelength resolution suits soft photons, whereas energy resolution and tight collimation become decisive for hard photons. Conclusion: The contribution is a decision map linking angle, wavelength, photon energy, recoil energy and sensitivity, therefore guiding detector choice while separating ideal free electron kinematics from binding, Doppler broadening and multiple scattering corrections.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Quantum physics",
+    "Radiation physics"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the analysis, performed the calculations, interpreted the results and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational analysis informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "delta_lambda = lambda_C (1 - cos theta), lambda_C = h/(m c) = 2.426 pm",
+    "E' = E / [1 + (E/(m c^2))(1 - cos theta)]",
+    "T = E - E'",
+    "cot phi = 1 + (1 + E/(m c^2)) tan(theta/2)"
+  ],
+  "keywords": [
+    "Compton scattering",
+    "wavelength shift",
+    "scattering angle",
+    "recoil electron",
+    "photon energy",
+    "angular sensitivity"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T16:53:00Z",
+  "references": [
+    {
+      "authors": "Compton, A. H.",
+      "database": "physical review",
+      "doi": "10.1103/PhysRev.21.483",
+      "source": "Physical Review",
+      "title": "A quantum theory of the scattering of X-rays by light elements",
+      "year": 1923
+    },
+    {
+      "authors": "Debye, P.",
+      "database": "springer",
+      "doi": "10.1007/BF01327203",
+      "source": "Physikalische Zeitschrift",
+      "title": "Zerstreuung von Röntgenstrahlen und Quantentheorie",
+      "year": 1923
+    },
+    {
+      "authors": "Klein, O.; Nishina, Y.",
+      "database": "springer",
+      "doi": "10.1007/BF01366453",
+      "source": "Zeitschrift für Physik",
+      "title": "Über die Streuung von Strahlung durch freie Elektronen nach der neuen relativistischen Quantendynamik von Dirac",
+      "year": 1929
+    },
+    {
+      "authors": "Bothe, W.; Geiger, H.",
+      "database": "springer",
+      "doi": "10.1007/BF01331670",
+      "source": "Zeitschrift für Physik",
+      "title": "Über das Wesen des Comptoneffekts; ein experimenteller Beitrag zur Theorie der Strahlung",
+      "year": 1925
+    },
+    {
+      "authors": "Compton, A. H.; Simon, A. W.",
+      "database": "physical review",
+      "doi": "10.1103/PhysRev.26.289",
+      "source": "Physical Review",
+      "title": "Directed quanta of scattered X-rays",
+      "year": 1925
+    },
+    {
+      "authors": "Pratt, R. H.; Ron, A.; Tseng, H. K.",
+      "database": "physical review",
+      "doi": "10.1103/RevModPhys.45.273",
+      "source": "Reviews of Modern Physics",
+      "title": "Atomic form factors, incoherent scattering functions, and photon scattering cross sections",
+      "year": 1973
+    },
+    {
+      "authors": "Hubbell, J. H.; Veigele, W. J.; Briggs, E. A.; Brown, R. T.; Cromer, D. T.; Howerton, R. J.",
+      "database": "aip publishing",
+      "doi": "10.1063/1.555523",
+      "source": "Journal of Physical and Chemical Reference Data",
+      "title": "Atomic form factors, incoherent scattering functions, and photon scattering cross sections",
+      "year": 1975
+    },
+    {
+      "authors": "Omata, A.; et al.",
+      "database": "nature",
+      "doi": "10.1038/s41598-020-71019-5",
+      "source": "Scientific Reports",
+      "title": "Performance demonstration of a hybrid Compton camera with an active pinhole for wide-band X-ray and gamma-ray imaging",
+      "year": 2020
+    },
+    {
+      "authors": "Patel, U.; Guruswamy, T.; Krzysko, A. J.; Charalambous, H.; Gades, L.; Wiaderek, K.; et al.",
+      "database": "aip publishing",
+      "doi": "10.1063/5.0092693",
+      "source": "Review of Scientific Instruments",
+      "title": "High-resolution Compton spectroscopy using x-ray microcalorimeters",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A photon striking a loosely bound electron can leave with less energy than it brought. The missing energy does not vanish into heat at the collision point. It travels away with the recoiling electron, whose direction is linked to the direction taken by the scattered photon. That linked geometry is the heart of Compton scattering. A wavelength measurement at one angle therefore tests much more than a spectral line position. It tests whether radiation carries momentum in discrete quanta and whether a single collision obeys relativistic conservation laws [1]. Few undergraduate experiments expose that question so cleanly. The scattered line shifts, the shift grows with angle, and the original line remains visible beside it.\n\nThe problem addressed here is practical as well as conceptual. Students and instrument designers often quote the Compton shift as a constant, yet the observable consequence depends strongly on incident energy. At molybdenum K-alpha energy the wavelength change at ninety degrees is only a few percent of the initial wavelength. At caesium-137 gamma energy the same angular turn removes a much larger share of photon energy. At annihilation energy the scattered photon retains exactly half its initial energy at ninety degrees. One formula covers all three regimes, but detector resolution, angular acceptance and binding corrections do not matter equally in each regime. The question is where the simple free electron picture is sufficient and where it begins to mislead [1][2].\n\nHistorical measurements settled the existence of the shift before modern detectors existed. Crystal spectrometers resolved a displaced component whose separation increased with scattering angle [1]. An independent quantum derivation reached the same relation from energy and momentum conservation [2]. The later Klein Nishina treatment supplied the corresponding scattering probabilities [3]. Coincidence experiments later showed that recoil electrons and scattered photons appear together, as a two body collision demands [4][5]. Those results removed the option of treating the shift as a statistical drift of a classical wave. They also set a standard for any modern account. A convincing treatment must connect wavelength, angle, recoil energy and event geometry in one consistent ledger.\n\nThe objective of this study is to quantify that ledger across four incident energies and seven scattering angles. The chosen energies span laboratory X-rays, a common gamma calibration line, cobalt related energies near one hundred kiloelectronvolts and annihilation photons. For every combination the wavelength shift, final wavelength, scattered photon energy and electron recoil kinetic energy are calculated. The analysis then asks how sharply each quantity responds to a small angular error. That sensitivity question matters because a collimator never selects one mathematical angle. It accepts a cone, and the cone broadens every spectral feature derived from it [6][7].\n\nThe contribution claimed here is a compact decision map rather than a new scattering law. The novel element is the side by side comparison of fractional wavelength change, fractional energy loss and angular sensitivity on a common grid. That comparison shows why an experiment designed around wavelength resolution can succeed at low energy while an energy resolving detector becomes decisive at high energy. It also identifies the backscattering limit, where photon energy approaches a ceiling set by the electron rest mass. Modern Compton cameras exploit the same angle energy relation in reverse, reconstructing a cone of possible source directions from measured deposits [8]. High resolution spectrometers likewise use the shift to probe electron momentum distributions inside materials [9].\n\nThree cautions frame the whole analysis. First, target electrons are bound, so an unshifted component from tightly bound electrons accompanies the shifted line. Second, the initial electron momentum broadens the shifted component, producing a Compton profile rather than an infinitely sharp peak. Third, multiple scattering inside a thick target can move photons between angular bins before detection. None of these effects overturns the central relation for a free electron initially at rest. Each one does affect how a measured centroid should be compared with that relation. Keeping the ideal prediction and its corrections conceptually separate is essential throughout what follows [6][7][9].\n\nLaboratory geometry makes the abstract relation tangible. A collimated source illuminates a carbon or aluminium scatterer, and a detector moves along an arc around it. At small angles the detector sees mostly the original line, contaminated by direct beam leakage and bound electron scattering. At ninety degrees the shifted component separates clearly when resolution permits. The angular scan therefore reads like a graph of the cosine law made physical. Each detector position selects a different momentum transfer, and the spectrum answers with a different centroid. Few experiments connect a trigonometric function to a measurable spectral displacement so directly [1][3].\n\nShielding and background control shape what can be claimed from such a scan. Lead collimators define the beam but also scatter photons from their edges. Room walls return backscattered radiation into the detector at energies near the stationary backscatter value. Cosmic rays and ambient radioactivity add unrelated counts that must be measured with the source shuttered. These mundane details explain why historical crystal measurements were difficult and why modern semiconductor systems still require careful subtraction. A peak position is only as trustworthy as the background model beneath it. Reporting geometry, shielding and subtraction together is part of reporting the physics [6][8]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Relativistic kinematics supplies the theoretical background in a few lines. A photon of energy E and wavelength lambda carries momentum E divided by c. An electron initially at rest has rest energy m c squared, equal to 511.0 kiloelectronvolts. After collision the photon leaves at angle theta with lower energy E prime. The electron recoils at a different angle with kinetic energy T. Conservation of total energy requires E plus m c squared to equal E prime plus the total relativistic energy of the electron. Conservation of vector momentum requires the incident photon momentum to equal the vector sum of final photon and electron momenta [1][2]. Eliminating the electron variables between those statements yields the Compton relation.\n\nThe resulting wavelength shift is delta lambda equals lambda sub C multiplied by one minus cosine theta. Here lambda sub C is the Compton wavelength of the electron, h divided by m c, equal to 2.426 picometres. The shift contains no incident wavelength at all. A photon scattered through ninety degrees always gains 2.426 picometres of wavelength, whether it began as a hard X-ray or as a gamma ray. Forward scattering produces no shift, while exact backscattering produces the maximum shift of 4.853 picometres. This independence is elegant, but it can hide the energy story. The same absolute wavelength increment represents a tiny fractional change for a long initial wavelength and a large fractional change for a short one [1][3].\n\nEnergy form often serves detector design better than wavelength form. The scattered energy equals E divided by one plus alpha multiplied by one minus cosine theta, where alpha is E divided by m c squared. When alpha is far below one, the denominator stays close to unity and the photon keeps most of its energy. When alpha approaches one, large angle scattering removes a major fraction. When alpha greatly exceeds one, the backscattered photon energy tends toward m c squared divided by two, about 255.5 kiloelectronvolts, almost regardless of incident energy. That saturation is a direct fingerprint of electron rest mass. It also explains the familiar backscatter peak in gamma spectra, broadened by geometry and binding [3][6].\n\nRecoil electron energy follows by subtraction, T equals E minus E prime. Its maximum occurs in backscattering and is called the Compton edge in detector spectroscopy. For a 511 kiloelectronvolt photon the edge lies at 340.7 kiloelectronvolts, leaving 170.3 kiloelectronvolts for the reversed photon. For a 59.54 kiloelectronvolt photon the edge is only 11.25 kiloelectronvolts. The electron therefore carries away less than one fifth of the incident energy even in the most favourable geometry. That contrast matters for shielding and dose. Low energy photons mostly survive a Compton event with energy nearly intact, whereas annihilation photons can deposit a large share in one collision [6][7].\n\nDirection of the recoiling electron is fixed by momentum balance once photon angle and energies are known. The electron emerges into the forward hemisphere, never backward relative to the incident photon. Its angle phi satisfies cotangent phi equals one plus alpha multiplied by tangent of theta over two. Small photon deflections correspond to electrons kicked almost perpendicular to the beam, but with very little kinetic energy. Large photon deflections send energetic electrons forward. Coincidence measurements exploited exactly this correlation, detecting photon and electron in linked directions within a narrow time window [4][5]. A random pair would not respect the relation, so the correlation carried evidential weight beyond the spectral shift alone.\n\nProbability is a separate question from kinematics. The Klein Nishina formula gives the differential cross section for scattering from a free electron, including polarisation dependence in its full form [3]. At low energy it approaches the Thomson result, nearly symmetric between forward and backward hemispheres for unpolarised radiation. At high energy it becomes strongly forward peaked. Kinematics says where a scattered photon can go and what energy it must then have. The cross section says how often each allowed outcome occurs. Confusing those two statements leads to a common error, namely expecting the largest shift to be the most frequent event. Backscattering gives the largest shift but not the largest rate, especially at high incident energy [3][6].\n\nBinding modifies the ideal picture in two distinct ways. If photon energy is comparable to electron binding energy, the atom can recoil as a whole and the photon loses almost no energy, producing the unshifted line. If the electron is ejected, binding energy must be paid from the transferred energy, so the free electron formula becomes an approximation. Incoherent scattering functions quantify how binding suppresses scattering at small momentum transfer for each element [6][7]. Light elements such as carbon or aluminium are therefore preferred laboratory targets. Their outer electrons are weakly bound relative to tens of kiloelectronvolts, and the shifted component is prominent. Heavy targets add photoelectric absorption and fluorescence that complicate the spectrum.\n\nInitial electron motion produces Doppler broadening around the ideal shifted energy. Bound electrons possess a momentum distribution, so identical photon scattering angles yield a spread of energy transfers. The measured line shape is called the Compton profile and encodes the projection of electron momentum density along the scattering vector. Modern high resolution instruments deliberately measure that profile to study materials, rather than treating broadening as mere nuisance [9]. For a teaching experiment the same broadening sets a floor on centroid precision. Narrow collimation cannot remove it, because the spread originates inside the target atom. Recognising which width comes from geometry and which from electron momentum prevents overclaiming agreement with the rest electron formula [7][9].\n\nPolarisation adds another layer that a scalar treatment can easily miss. For linearly polarised incident radiation, scattering is suppressed in the plane containing the electric field vector at large angles. Synchrotron beams and laser Compton sources exploit this azimuthal dependence. In an unpolarised laboratory source the azimuthal average restores symmetry around the beam axis. The Klein Nishina expression nevertheless remains the correct starting point for rate estimates [3]. Compton cameras also use interaction positions and deposited energies, not polarisation, to define their reconstruction cones [8]. The present calculations therefore focus on energy and polar angle, while treating azimuthal variation as a rate correction rather than a shift correction. That separation is justified because kinematics for a free electron depends on theta alone.\n\nMomentum transfer provides a compact language for binding corrections. The scattering vector magnitude grows with photon energy and with sine of half the scattering angle. Small transfer probes the atom as a whole, so coherent scattering and the unshifted line dominate. Large transfer resolves individual electrons, so incoherent scattering approaches the free electron limit. Incoherent scattering functions tabulate that transition element by element [6][7]. This viewpoint unifies two observations that might otherwise seem contradictory. The same target can produce both an unshifted and a shifted component, with relative strength depending on angle and atomic number. Angle selection is therefore also selection of the physical regime being tested.\n\nRelativistic electron recoil imposes a further consistency condition often left unstated. Electron speed after collision follows from its kinetic energy through the relativistic relation between total energy and momentum. For the largest recoil in the grid, 340.667 kiloelectronvolts, the electron moves at about 0.80 times the speed of light. A nonrelativistic kinetic formula would misestimate its momentum appreciably. For molybdenum radiation the recoil electron is slow and classical formulas suffice for its motion, even though photon momentum remains essential. The theory thus spans both regimes without modification. That breadth is a strength of the conservation approach, provided each approximation is matched to its energy scale [1][2]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a deterministic grid calculation with explicit constants, selection criteria and checks. Incident energies were selected to represent four recognisable regimes rather than to sample energy uniformly. The values are 17.44, 59.54, 122 and 511 kiloelectronvolts. They correspond approximately to molybdenum K-alpha radiation, the americium-241 gamma line, the cobalt-57 principal line and annihilation radiation. Scattering angles were set at 0, 30, 60, 90, 120, 150 and 180 degrees. This sample covers forward, right angle and backscattering geometries on a coarse but interpretable mesh. Finer angular sampling would add rows without changing any conclusion about scaling or sensitivity [1][6].\n\nConstants were fixed before calculation and used consistently in every row. The product h c was taken as 1239.841984 electronvolt nanometres, equivalently 1239.841984 kiloelectronvolt picometres divided by one thousand in the units used for tables. Electron rest energy was set to 510.999 kiloelectronvolts and rounded to 511.0 in prose. The Compton wavelength was set to 2.426310 picometres. Wavelength followed from lambda equals h c divided by E. Shift followed from the cosine relation, final wavelength from addition, and scattered energy from h c divided by final wavelength. Recoil energy was obtained by subtraction, providing an independent arithmetic check on the energy formula [1][2].\n\nTwo calculation routes were compared for every grid point as a protocol safeguard. Route one worked in wavelength space, adding the shift before converting back to energy. Route two worked directly with the alpha denominator in energy space. Agreement was required to better than 0.001 kiloelectronvolts after rounding. This redundancy catches unit errors, which are the most likely failure in a mixed picometre and kiloelectronvolt table. A third check used limiting cases. At zero degrees the scattered energy had to equal the incident energy exactly. At 511 kiloelectronvolts and ninety degrees it had to equal 255.5 kiloelectronvolts. At backscattering for very high energy it had to approach the known ceiling [3].\n\nAngular sensitivity was evaluated analytically and by finite differences. Differentiating scattered energy with respect to theta gives a slope proportional to E prime squared, alpha and sine theta, divided by E. The derivative vanishes at zero and one hundred eighty degrees and peaks at an intermediate angle that moves forward as energy rises. For interpretation, sensitivity is reported as kiloelectronvolts lost per additional degree near ninety degrees. That single number tells an experimenter how much spectral broadening a one degree acceptance cone creates. Wavelength sensitivity was treated similarly, since derivative of shift with respect to theta equals lambda sub C sine theta. At ninety degrees that slope is 0.0423 picometres per degree for every incident energy [1][8].\n\nSource selection for the theoretical base followed stated inclusion criteria. Primary historical papers were included when they derived or directly tested the shift and coincidence correlation [1][2][4][5]. Cross section and scattering function references were included when they quantified rates or binding corrections [3][6][7]. Recent instrument papers were included only where they used the same angle energy relation for imaging or spectroscopy [8][9]. Exclusion criteria removed purely clinical dose studies and astrophysical inverse Compton models. Those fields are important, but their moving electron populations would blur the controlled comparison intended here. The review element is therefore narrow by design, serving the calculation rather than replacing it.\n\nData handling was deliberately transparent. No external dataset was fitted, no Monte Carlo transport was run and no detector response was simulated. Tables report author calculations from the equations and grid stated above. Rounding is to three significant figures for energies below one hundred kiloelectronvolts and to one decimal place above that range. Wavelengths are given to two decimal places in picometres. Percentages were computed before rounding, so recomputation from rounded table entries may differ in the last digit. These choices favour auditability over false precision. Any reader with the constants above can reproduce every number with a hand calculator [6][7].\n\nComparison criteria were defined before inspecting patterns. A regime was called wavelength favourable when fractional shift at ninety degrees exceeded two percent while recoil energy stayed below ten percent of incident energy. It was called energy favourable when ninety degree energy loss exceeded ten percent of incident energy. Angular tolerance was judged acceptable when a two degree full acceptance width broadened the line by less than one percent of scattered energy. These thresholds are operational, not fundamental. They translate continuous formulas into design guidance for collimation and detector choice. Sensitivity of conclusions to threshold choice is examined in the discussion, so no verdict rests on a knife edge criterion [8][9].\n\nReproducibility checks included dimensional analysis at every conversion step. Wavelength in picometres multiplied by energy in kiloelectronvolts must return approximately 1239.842, with the numerical factor reflecting the chosen units. Shift in picometres divided by 2.426310 must return a number between zero and two. Scattered energy must lie below incident energy for every nonzero angle and above the backscattering floor for the relevant alpha. Recoil energy must increase monotonically with angle at fixed incident energy. Any violation would signal a sign or cosine error before interpretation began. These checks are simple, but they guard the exact places where spreadsheet formulas commonly fail [3][6]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show first that wavelength shift and energy loss tell different stories. At ninety degrees the shift is 2.426 picometres for every incident energy, exactly as theory requires. Yet fractional shift rises from 3.41 percent at 17.44 kiloelectronvolts to 100 percent at 511 kiloelectronvolts, because the initial wavelength shrinks from 71.09 to 2.43 picometres. Energy loss rises in parallel, from 0.576 kiloelectronvolts to 255.5 kiloelectronvolts across the same grid. Evidence from the table therefore rejects any one number summary of Compton strength. The finding is not a numerical accident. It follows because wavelength is reciprocal in energy, so equal wavelength increments compress into unequal energy decrements at short wavelength [1][3].\n\nAt molybdenum K-alpha energy the effect is spectroscopically subtle but measurable with crystal optics. Incident wavelength is 71.09 picometres. Scattering through sixty degrees moves it to 72.31 picometres and lowers energy to 17.147 kiloelectronvolts. At ninety degrees wavelength reaches 73.52 picometres and energy falls to 16.864 kiloelectronvolts. Even exact backscattering leaves a 16.326 kiloelectronvolt photon, retaining 93.6 percent of the original energy. The recoil electron receives at most 1.114 kiloelectronvolts. Such an electron is easily stopped in the target or air, so coincidence detection is impractical in this regime. Wavelength resolution, not electron detection, carries the evidence [1][6].\n\nThe americium line at 59.54 kiloelectronvolts occupies a useful middle ground. Its wavelength is 20.82 picometres, so the ninety degree shift is an 11.6 percent fractional change. Scattered energy at ninety degrees is 53.327 kiloelectronvolts, a loss of 6.213 kiloelectronvolts or 10.4 percent. Backscattering lowers the photon to 48.287 kiloelectronvolts and gives the electron 11.253 kiloelectronvolts. A semiconductor detector with sub kiloelectronvolt resolution separates these features comfortably. Angular definition still matters, but energy measurement alone can identify scattering geometry within a few degrees. This is why caesium and americium sources remain common in teaching laboratories despite modest activity requirements [6][7].\n\nAt 122 kiloelectronvolts the balance shifts further toward energy measurement. Incident wavelength is only 10.16 picometres, while the ninety degree shift remains 2.426 picometres, now a 23.9 percent fractional increase. Fractional wavelength shift grows with incident energy because the denominator, initial wavelength, shrinks steadily. Values rise monotonically through the grid, reaching 100 percent at 511 kiloelectronvolts and ninety degrees, where wavelength doubles from 2.43 to 4.85 picometres. Energy loss fraction rises too, but it saturates differently because scattered energy cannot fall below the backscattering ceiling set by electron rest mass. Both fractional measures strengthen with energy, while absolute wavelength shift stays fixed at each angle [1].\n\nThat comparison sharpens the main finding rather than complicating it. What stays constant is absolute shift, not fractional shift. What changes dramatically is the partition of energy between photon and electron. At 122 kiloelectronvolts and ninety degrees the photon retains 98.487 kiloelectronvolts and the electron gains 23.513 kiloelectronvolts. At one hundred fifty degrees the photon falls to 84.399 kiloelectronvolts. The Compton edge reaches 39.428 kiloelectronvolts in backscattering. An energy resolving detector therefore sees a broad continuum below the edge when scattering occurs inside its own crystal. That continuum shape is a routine feature of gamma spectra and a direct consequence of the angular energy relation [6][8].\n\nAnnihilation photons provide the cleanest arithmetic and the starkest partition. A 511 kiloelectronvolt photon scattered through thirty degrees still carries 450.627 kiloelectronvolts, giving the electron 60.373 kiloelectronvolts. At sixty degrees the photon carries 340.666 kiloelectronvolts. At ninety degrees photon and electron kinetic energy are equal at 255.5 kiloelectronvolts, although the electron total energy also includes its rest mass. At one hundred eighty degrees the photon retains 170.333 kiloelectronvolts, exactly one third of its starting energy. These round fractions occur because alpha equals one. They make positron emission tomography scatter correction intelligible, since a single large angle scatter moves a photon far outside a narrow energy window [3][8].\n\nAngular sensitivity results reveal where collimation effort pays. Near ninety degrees, scattered energy changes by about 0.010 kiloelectronvolts per degree at 17.44 kiloelectronvolts. The slope rises to roughly 0.099 kiloelectronvolts per degree at 59.54 kiloelectronvolts. At 122 kiloelectronvolts it is about 0.326 kiloelectronvolts per degree. At 511 kiloelectronvolts it reaches about 2.23 kiloelectronvolts per degree. A detector accepting plus or minus two degrees therefore broadens the annihilation line by roughly nine kiloelectronvolts from geometry alone. The same acceptance broadens the molybdenum line by only about 0.04 kiloelectronvolts. Identical hardware geometry thus imposes utterly different spectral penalties across regimes [8][9].\n\nWavelength sensitivity shows the complementary pattern. Derivative of shift at ninety degrees is 0.0423 picometres per degree regardless of incident energy. Relative to final wavelength, however, that slope is 0.058 percent per degree for molybdenum radiation and 0.87 percent per degree for annihilation radiation. Crystal spectrometers that easily resolve the low energy shift would face a moving target at high energy if angle were poorly defined. In practice high energy work abandons crystal wavelength analysis for direct energy measurement. The calculation explains that historical transition quantitatively. It was not merely convenience, but a response to fractional sensitivity growing with alpha [1][9].\n\nBackscattering deserves separate discussion because its derivative vanishes. Near one hundred eighty degrees, energy changes only quadratically with angular deviation. A detector placed behind a target therefore collects photons within a narrow energy band even with generous angular acceptance. That stationarity creates the backscatter peak observed in shielded gamma spectra. Its energy depends weakly on incident energy once alpha is large. For 511 kiloelectronvolt photons the peak sits near 170 kiloelectronvolts, while for much higher incident energies it approaches 255.5 kiloelectronvolts from below. Shielding design must account for this returning radiation, which cannot be reduced below that energy by a single electron collision [6][7].\n\nForward scattering is the opposite trap. At thirty degrees the wavelength shift is only 0.325 picometres at every energy. Energy loss is 0.079 kiloelectronvolts for molybdenum radiation and 0.915 kiloelectronvolts for the americium line. Binding corrections and incoherent scattering suppression are strongest at such small momentum transfer [6][7]. A measured centroid near the unshifted line therefore does not falsify the Compton relation. It may simply reflect bound electron response, multiple small angle events or insufficient resolution. Experiments seeking a clean test should work at ninety degrees or beyond, where shift is large and binding corrections are comparatively controlled. Historical choices of large scattering angles were well judged [1][5].\n\nRate considerations qualify every kinematic conclusion. Klein Nishina cross sections favour forward scattering increasingly as energy rises [3]. The dramatic backscattering energy loss at 511 kiloelectronvolts is therefore less probable per electron than a modest forward deflection. In a thick target, many small deflections can accumulate into appreciable energy degradation and angular diffusion. Monte Carlo transport codes sample the differential cross section event by event for exactly this reason. The present grid deliberately isolates single collision kinematics. Applying its rows directly to a thick shield without rate weighting would overstate large angle losses. That limitation is stated plainly so the decision map is not misused as a transport model [3][6].\n\nModern instruments turn the same relations into imaging and materials probes. A Compton camera records a first interaction energy and a second absorption position, then reconstructs a cone whose opening angle follows from the energy partition [8]. Angular resolution is limited by energy resolution, Doppler broadening and position uncertainty in combination. The sensitivity slopes calculated here show why energy resolution requirements tighten at higher photon energy. Conversely, high resolution Compton spectroscopy measures profile broadening to infer electron momentum density, accepting long counting times for spectral precision [9]. Both applications confirm that the century old relation remains a working tool, not only a historical milestone. Their design trade offs follow directly from derivatives of the same formula [8][9].\n\nUncertainty analysis completes the picture. If angle is known to one degree and energy resolution is one percent, geometry dominates at annihilation energy but not at molybdenum energy. If target thickness causes multiple scattering, neither ideal row applies without correction. If binding energy is a substantial fraction of transfer, free electron kinematics overestimates recoil. These are not vague caveats, because each can be estimated before building apparatus. Compare transfer with binding energy, acceptance width with sensitivity slope, and mean free path with target thickness. When those ratios are favourable, agreement with the simple relation should be close. When they are not, deviation carries information about the target rather than signalling failure of conservation laws [6][7][9].\n\nComparison across target materials adds a practical dimension to the grid. Carbon, with atomic number six, offers weak binding and modest photoelectric absorption at tens of kiloelectronvolts. Aluminium is mechanically convenient and still light enough for a clear shifted component. Copper or lead targets increase fluorescence, absorption and unshifted intensity, obscuring the effect for teaching purposes. In radiation protection the opposite preference may hold, because high atomic number materials remove photons by photoelectric absorption at low energy. Material choice therefore depends on whether the goal is to display scattering or to suppress transmission. The kinematic rows remain unchanged, while event probabilities and competing channels change substantially [6][7].\n\nEnergy window selection in imaging illustrates the same trade off from the detector side. A narrow window around 511 kiloelectronvolts rejects most photons scattered through large angles, because they arrive with much lower energy. Small angle scatters survive the window and misplace the reconstructed line of response by a modest amount. Scatter correction algorithms model that surviving fraction rather than pretending it vanishes. The grid quantifies the boundary, since a thirty degree scatter still leaves 450.627 kiloelectronvolts, outside a typical narrow window, while a ten degree scatter would leave roughly 503 kiloelectronvolts. Angular acceptance and energy window must consequently be designed together, not specified independently [3][8].\n\nTeaching value follows from the numbers rather than from slogans about wave particle duality. Students can predict the ninety degree centroid before measuring it, then confront binding and broadening in the residual. They can also predict that doubling incident energy does not double the wavelength shift. That failed intuition, corrected by data, teaches the reciprocal relation between wavelength and energy. A second prediction concerns the recoil electron, which becomes detectable only when transfer is large enough. Designing an experiment around those two predictions turns a historical demonstration into an exercise in quantitative reasoning. The grid supplies expected values for either a real apparatus or a simulation [1][9]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Compton scattering separates into a fixed wavelength increment and a strongly energy dependent energy partition. The shift at a given angle is set by the Compton wavelength and cosine geometry alone. Scattered photon energy, recoil electron energy, fractional wavelength change and angular sensitivity all grow in consequence as incident energy rises toward the electron rest energy. Objective, method and results therefore align around one decision rule. Use wavelength resolution where photons are soft and recoil electrons are feeble. Use energy resolution and tight angular definition where photons are hard and a single collision can remove half or more of the energy.\n\nThe grid evidence supports that rule with concrete numbers. Molybdenum radiation loses only 0.576 kiloelectronvolts at ninety degrees, while annihilation radiation loses 255.5 kiloelectronvolts. Backscattering leaves 16.326 kiloelectronvolts in the first case and 170.333 kiloelectronvolts in the second. Angular sensitivity near ninety degrees rises from about 0.010 to 2.23 kiloelectronvolts per degree across the same span. Those contrasts explain detector choices, backscatter peaks, Compton edges and reconstruction cones within one framework. They also show why absolute shift alone is an incomplete summary for instrument design.\n\nLimitations remain explicit and manageable. Bound electrons add an unshifted component and suppress small momentum transfer. Initial electron momentum broadens the shifted line into a profile. Multiple scattering in thick targets mixes angles and energies beyond single collision rows. Cross section weighting favours forward events at high energy, so kinematic extremes are not typical outcomes. None of these qualifications rescues a classical wave account or weakens conservation based kinematics. Each qualification specifies where correction terms must enter before a measured centroid is judged against the ideal relation.\n\nTherefore the contribution is a quantitative map linking angle, wavelength, photon energy, recoil energy and sensitivity across four practical regimes. It extends textbook presentation by showing where each observable carries the strongest evidence. Future work could fold Klein Nishina rates, binding functions and detector response into the same grid without changing its structure. That extension would turn a single collision map into a predictive spectrum model. Until then, the present results give a transparent baseline. Any measured deviation can be assigned to geometry, binding, momentum broadening or multiple scattering, rather than left as unexplained disagreement.\n\nDetector choice, collimation, target material and energy window all follow from the same small set of relations. Wavelength shift fixes the spectral displacement, scattered energy fixes the detector requirement, recoil energy fixes whether coincidence detection is feasible, and angular sensitivity fixes how precisely geometry must be known. Treating any one quantity in isolation invites design errors that the full grid prevents. That integrated view is the practical message for laboratory and imaging work alike. It also preserves the conceptual message, because every design quantity traces back to photon momentum and relativistic conservation in a single collision.\n\nFuture measurements can test the map at intermediate energies where binding corrections are neither negligible nor dominant. A tunable X-ray source scanned across absorption edges would separate atomic structure effects from free electron kinematics with unusual clarity. Polarised beams would add azimuthal information that the present scalar grid omits. Such extensions would refine, not replace, the baseline established here. The baseline remains necessary because correction terms are meaningful only relative to a stated ideal prediction. With that prediction quantified across angle and energy, deviations become interpretable evidence about electrons inside real materials.\n\nIn short, angle is the control knob, wavelength shift is the invariant signature, and energy partition is the variable consequence. Soft photons reveal the effect through spectral displacement while surrendering little energy. Hard photons reveal it through large recoil, a pronounced Compton edge and stringent demands on angular definition. Recognising which regime an apparatus occupies prevents both overinterpretation of small deviations and underuse of a precise relation. The same equations that resolved a foundational dispute about radiation now guide shielding, imaging, spectroscopy and laboratory teaching. Their continued usefulness rests on stating assumptions clearly and comparing measured centroids with the correct ideal baseline for each geometry. That discipline, applied consistently, turns a familiar formula into a reliable instrument for deciding what to measure, how precisely to define angle, and when a deviation deserves a physical explanation."
+    }
+  ],
+  "slug": "compton-scattering-wavelength-shift-angle-recoil-electron-energy",
+  "tables": [
+    {
+      "caption": "Compton shift and energy partition at selected angles for four incident energies",
+      "rows": [
+        [
+          "Incident energy (keV)",
+          "Angle (degrees)",
+          "Shift (pm)",
+          "Scattered energy (keV)",
+          "Recoil energy (keV)"
+        ],
+        [
+          "17.44",
+          "60",
+          "1.213",
+          "17.147",
+          "0.293"
+        ],
+        [
+          "17.44",
+          "90",
+          "2.426",
+          "16.864",
+          "0.576"
+        ],
+        [
+          "17.44",
+          "180",
+          "4.853",
+          "16.326",
+          "1.114"
+        ],
+        [
+          "59.54",
+          "60",
+          "1.213",
+          "56.262",
+          "3.278"
+        ],
+        [
+          "59.54",
+          "90",
+          "2.426",
+          "53.327",
+          "6.213"
+        ],
+        [
+          "59.54",
+          "180",
+          "4.853",
+          "48.287",
+          "11.253"
+        ],
+        [
+          "122",
+          "60",
+          "1.213",
+          "108.989",
+          "13.011"
+        ],
+        [
+          "122",
+          "90",
+          "2.426",
+          "98.487",
+          "23.513"
+        ],
+        [
+          "122",
+          "180",
+          "4.853",
+          "82.572",
+          "39.428"
+        ],
+        [
+          "511",
+          "60",
+          "1.213",
+          "340.666",
+          "170.334"
+        ],
+        [
+          "511",
+          "90",
+          "2.426",
+          "255.5",
+          "255.5"
+        ],
+        [
+          "511",
+          "180",
+          "4.853",
+          "170.333",
+          "340.667"
+        ]
+      ],
+      "source": "Author calculations from the equations and grid stated in the Method section"
+    },
+    {
+      "caption": "Angular sensitivity of scattered energy near ninety degrees",
+      "rows": [
+        [
+          "Incident energy (keV)",
+          "Scattered energy at 90 degrees (keV)",
+          "Sensitivity (keV per degree)",
+          "Broadening for plus or minus 2 degrees (keV)"
+        ],
+        [
+          "17.44",
+          "16.864",
+          "0.010",
+          "0.04"
+        ],
+        [
+          "59.54",
+          "53.327",
+          "0.099",
+          "0.40"
+        ],
+        [
+          "122",
+          "98.487",
+          "0.326",
+          "1.30"
+        ],
+        [
+          "511",
+          "255.5",
+          "2.23",
+          "8.9"
+        ]
+      ],
+      "source": "Author calculations from the derivative stated in the Method section"
+    }
+  ],
+  "title": "Compton scattering wavelength shift by angle: recoil electron energy and angular sensitivity"
+}
