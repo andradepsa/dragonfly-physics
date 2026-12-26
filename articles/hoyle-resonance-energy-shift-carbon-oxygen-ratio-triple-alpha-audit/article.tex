@@ -1,0 +1,248 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Physics (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-csFRdWAyUHcs
+% Published: 26 December 2026, 17:23 UTC (GMT) (2026-12-26T17:23:13Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHYSICS}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Shifting the Hoyle Resonance: Carbon, Oxygen and the Stellar Thermostat Audit},pdfauthor={Dragonfly Journal of Physics},
+  pdfsubject={Dragonfly Journal of Physics},pdfkeywords={Hoyle resonance, triple-alpha process, carbon oxygen ratio, stellar nucleosynthesis, helium burning, resonance energy shift}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHYSICS\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Shifting the Hoyle Resonance: Carbon, Oxygen and the Stellar Thermostat Audit\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 26 December 2026, 17:23 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT209 · Nuclear Astrophysics, Stellar Evolution, Physics Education\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this article is to audit a popular claim about the Hoyle resonance in carbon formation inside a Sun-like star. The claim says that a small shift in the resonance energy would erase carbon, oxygen, or both from the universe. The method is a transparent calculation with stated inputs, not a new stellar evolution code. Fixed-temperature Boltzmann factors are computed for resonance shifts between minus 300 and plus 500 kiloelectronvolts. A second calculation asks how much hotter or cooler helium burning must run to restore the same exponential factor. Those two simple results are then compared with published stellar model studies of carbon and oxygen yields. The results show a sharp contrast between the two viewpoints. At a fixed temperature of 150 million kelvin, a plus 100 kiloelectronvolt shift cuts the resonant factor to about 0.00044 of its standard value. Yet restoring the exponent needs only about 26 percent more temperature, near 190 million kelvin instead of 150 million. Published models likewise keep significant carbon production over a far wider shift range than the fixed-temperature factor suggests. The conclusion is that the stellar thermostat, burning lifetime, and competing oxygen production must enter any honest verdict. Therefore the resonance is genuinely sensitive, but sensitivity at fixed temperature is not the same as fragility of carbon itself.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} Hoyle resonance, triple-alpha process, carbon oxygen ratio, stellar nucleosynthesis, helium burning, resonance energy shift}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-csFRdWAyUHcs} (\url{https://andradepsa.github.io/dragonfly-physics/articles/hoyle-resonance-energy-shift-carbon-oxygen-ratio-triple-alpha-audit/})\\[3pt]
+\textbf{Published:} 26 December 2026, 17:23 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Shifting the Hoyle Resonance: Carbon, Oxygen and the Stellar Thermostat Audit. Dragonfly Journal of Physics. Published 26 December 2026, 17:23 UTC (GMT). \texttt{Dragonfly-csFRdWAyUHcs}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+Carbon formation inside a Sun-like star is a catalogue theme with a famous twist. Three helium nuclei must combine to make one carbon nucleus. No stable nucleus with mass number five or eight helps them along the way. The second step therefore passes through an excited state of carbon-12. That state is the Hoyle resonance, predicted from astrophysical evidence before its laboratory confirmation \cite{ref1}. Its energy sits about 379 kiloelectronvolts above the three-alpha threshold. Helium burning near 100 to 200 million kelvin can reach that energy only through the thermal tail. A rare radiative decay then leaves stable carbon instead of three separate alpha particles again \cite{ref1}.
+
+The problem examined here is a claim often repeated in popular accounts. The claim says that moving the resonance by a modest amount would destroy carbon production. Sometimes the same story is told in reverse for oxygen. A lower resonance is said to burn carbon onward into oxygen too efficiently. A higher resonance is said to starve the star of carbon from the start. Both versions sound plausible because an exponential factor really is involved. The research question is quantitative rather than rhetorical. How large is the fixed-temperature effect, and how much can a real star compensate?
+
+That question matters because two different sensitivities are easily confused. The first sensitivity belongs to a reaction rate at one fixed temperature and density. The second belongs to the final yield of a self-regulating star. A star is not a furnace held at an externally fixed temperature. If energy generation falls, the core contracts and heats until generation recovers. If generation rises too fast, expansion and cooling push back the other way. This feedback is the stellar thermostat in everyday language. Any audit that ignores it answers a different problem from the one stars pose.
+
+Earlier counterfactual studies already show why the distinction is decisive. One influential calculation varied the underlying nuclear forces by small percentages. Outside a narrow window, carbon or oxygen production fell by factors of thirty to one thousand \cite{ref2}. That result is real, but it is not a licence for every popular retelling. Force variations move many nuclear levels at once, not only one resonance. They also change binding energies and competing reaction channels together. A single resonance shift is a cleaner and narrower experiment. It should be judged on its own stated terms.
+
+Later stellar models varied only the triple-alpha resonance energy itself. Massive-star calculations then found significant carbon over a surprisingly wide range. Carbon remained viable down to about minus 300 kiloelectronvolts in those models. Significant abundances also survived increments up to about plus 500 kiloelectronvolts \cite{ref3}. Oxygen yields moved in the opposite direction to carbon yields. The allowed oxygen range was somewhat smaller than the carbon range \cite{ref3}. Those findings do not make the resonance unimportant. They show that yield sensitivity is weaker than naive rate sensitivity.
+
+The contribution of this article is a small, checkable bridge between those statements. It is a new approach for classroom and public discussion, not a new stellar code. First, the fixed-temperature Boltzmann penalty is computed openly. Second, the temperature change needed to cancel that penalty is computed openly. Third, both numbers are confronted with published yield calculations. The reader can reproduce every table entry with a pocket calculator. No hidden simulation, tuned parameter, or private data set carries the argument. That transparency is the original element of the audit.
+
+The catalogue variant behind the article is carbon formation inside a Sun-like star. A Sun-like star will burn helium in a core flash and later in a quieter phase. Its carbon and oxygen ash will mostly stay locked in a white dwarf remnant. Massive stars, by contrast, eject much of their yield into space. Both settings use the same triple-alpha gateway. Both also face the same competition from alpha capture on carbon. That competition converts some fresh carbon into oxygen during helium burning. The carbon to oxygen ratio therefore records two rates, not one.
+
+Three warnings frame the whole analysis from the start. A resonance shift is a counterfactual, not a measured uncertainty. The actual resonance energy is known far more precisely than 50 kiloelectronvolts. Widths, screening, density, and composition also affect real reaction rates. Holding them fixed is a declared simplification, not a claim about nature. Finally, carbon abundance alone does not settle questions about life. Chemistry, planets, and time enter that larger story elsewhere. This article audits one physical claim and stops at its proper border.
+
+The structure follows the audit logic in order. Theoretical Background explains the resonance, the exponential factor, and the thermostat. Approach states every input, equation, and comparison rule before any result appears. Development and Discussion presents the tables and tests the popular claim against them. Sensitivity cases vary temperature, shift size, and the competing oxygen channel. Conclusion returns to the objective and states what survives the audit. Citations appear throughout, so each borrowed fact can be traced. Computed numbers are labelled as computed, never as observations.
+
+A Sun-like star also gives the claim a human scale. The carbon in living tissue was forged in earlier generations of stars. Some of that carbon came from giants not unlike the future Sun. Some came from massive stars that ended in explosions. The mixture arriving at a young planetary system records both sources. Asking whether carbon survives a resonance shift is therefore concrete. It asks whether the ash of helium burning keeps its familiar proportions. Framed that way, the audit serves astronomy and chemistry together. It also shows why one number, quoted alone, misleads both fields.
+
+\section{Theoretical Background}
+Stellar nucleosynthesis explains how light nuclei build heavier ones in hot interiors. Hydrogen burning leaves helium ash in the core of an ageing star. Contraction then raises the core temperature toward helium ignition. Near 100 million kelvin, alpha particles collide with enough energy for fusion. The product carbon-12 has exactly the mass of three alpha particles combined. Energy conservation still requires the excess binding energy to leave somehow. A gamma ray carries it away in the successful branch of the reaction \cite{ref4}.
+
+The path is sequential because beryllium-8 is barely unbound. Two alpha particles briefly form beryllium-8, which decays almost immediately. Its lifetime is only about ten to the minus sixteen seconds. A tiny equilibrium population nevertheless exists while collisions continue. A third alpha particle occasionally arrives during that brief existence. The combined system then reaches an excited state of carbon-12. Most such systems fall apart into three alpha particles again. A small radiative branch, roughly one in a few thousand, reaches the ground state \cite{ref4}.
+
+The Hoyle state makes that rare branch astrophysically sufficient. It is the second excited state of carbon-12, with spin and parity zero plus. Its excitation energy is about 7.65 megaelectronvolts above the ground state. Relative to three free alpha particles, it lies near 379 kiloelectronvolts. Relative to beryllium-8 plus an alpha particle, it lies near 287 kiloelectronvolts. Those two reference points are often mixed up in popular writing. The distinction matters when a shift is quoted in kiloelectronvolts. This article always measures shifts from the three-alpha threshold value.
+
+Thermal energy at helium-burning temperatures is much smaller than 379 kiloelectronvolts. At 150 million kelvin, the thermal scale kT is about 12.9 kiloelectronvolts. Only the far tail of the Maxwell-Boltzmann distribution reaches the resonance. That tail carries a factor close to the exponential of minus resonance energy over kT. Small energy shifts therefore multiply the rate by large factors. A plus 50 kiloelectronvolt shift at that temperature gives a factor near 0.021. A plus 100 kiloelectronvolt shift gives a factor near 0.00044. The arithmetic behind those numbers is developed in the Approach section.
+
+Resonance properties beyond energy also enter a complete rate calculation. The alpha width controls how readily the state forms and decays back. The radiative width controls the small branch that makes stable carbon. Laboratory measurements of carbon-12 resonances have revised rates at extreme temperatures \cite{ref5}. Higher resonances matter in hotter explosive environments, such as supernovae. At quiet helium-burning temperatures, the Hoyle state dominates the rate. Reviews of the Hoyle state summarise its structure, widths, and remaining puzzles \cite{ref6}. A shift experiment that freezes the widths is therefore an idealisation.
+
+Cluster structure gives the state its unusual character. The Hoyle state is often pictured as three alpha particles in a loose arrangement. That picture helps explain its large size and strong alpha decay. It also explains why microscopic models find the state hard to reproduce. Ab initio calculations have nevertheless identified the state from nuclear forces. Such work supports the reality of the level without invoking astrophysical need. The level is a fact of nuclear structure first. Its astrophysical importance follows from where that structure happens to sit.
+
+Oxygen enters through the next alpha capture. A carbon-12 nucleus can capture a fourth alpha particle and emit a gamma ray. The product is oxygen-16, the next rung of the alpha ladder. This reaction competes for the same alpha particles as carbon production. It also consumes the carbon that triple-alpha reactions have just made. Its rate at helium-burning energies is famously hard to measure directly. Extrapolation from higher energies leaves a stubborn uncertainty in the rate \cite{ref7}. The carbon to oxygen ratio inherits that uncertainty in every stellar model.
+
+Textbooks present the competition as a balance of two temperature-sensitive rates. Triple-alpha burning rises extremely steeply with temperature near ignition. Carbon alpha capture rises steeply too, but with a different slope. A hotter core therefore does not simply make more of everything. It changes the mixture that helium burning leaves behind. Standard treatments derive both rates from resonance and direct-capture contributions \cite{ref8}. They also include electron screening, which slightly eases Coulomb repulsion in dense plasma. Screening is modest in helium cores but never conceptually optional.
+
+The stellar thermostat follows from hydrostatic equilibrium and energy transport. A core that generates too little energy cannot support its own weight. It contracts, gravitational energy becomes heat, and the temperature climbs. Higher temperature raises the reaction rate until balance returns. A core generating too much energy expands and cools instead. This negative feedback stabilises most burning stages for long periods. Helium shell flashes and core flashes are partial exceptions. Degenerate matter can heat without expanding, so feedback arrives late there.
+
+Lifetime is the second compensating variable after temperature. A slower reaction can still process much helium if burning lasts longer. A faster reaction may exhaust the fuel sooner and change later stages. Yields integrate rate, fuel supply, mixing, and time together. That integral is why final abundances move less than instantaneous rates. Stellar model studies that vary the resonance energy confirm the buffering. Low and intermediate mass stars show their own pattern of sensitivity \cite{ref9}. Massive stars show the wider viable range quoted in the Introduction \cite{ref3}.
+
+Dredge-up and mass loss decide how much ash ever leaves the star. In low-mass giants, convection can carry carbon to the surface late in life. Carbon stars display that enrichment in their spectra and dust. In massive stars, winds and the final explosion expel processed layers. A yield locked inside a remnant does not enrich the next generation. Popular claims about cosmic carbon must therefore specify the stellar population. One Sun-like star is a clear physical example, not the whole cosmic budget.
+
+Fine-tuning language needs the same care as the physics. Sensitivity means an output changes when an input changes. Fragility means the output collapses under a small change. The first statement is easy to prove for the Hoyle resonance. The second requires the full stellar calculation, including feedback. Confusing the two words inflates a rate calculation into a cosmic verdict. This article keeps the words separate throughout. That verbal discipline is part of the audit, not decoration around it.
+
+Uncertainty also has two different meanings in this subject. Measurement uncertainty describes how well the real resonance energy is known. Counterfactual shift describes a hypothetical universe with different nuclear physics. The first is tiny, well below one kiloelectronvolt for the level energy. The second is explored at tens or hundreds of kiloelectronvolts. Nothing in laboratory data suggests the real value might move. The exercise tests understanding, not the stability of nature. Keeping that boundary explicit protects readers from a false alarm.
+
+\section{Approach}
+The method has four steps, each stated before its result is used. Step one fixes the standard resonance energy and the shift grid. Step two computes fixed-temperature Boltzmann factors from one equation. Step three computes the temperature that would restore the standard exponent. Step four compares those transparent numbers with published stellar yield studies. No step borrows authority from the next one. Each table can be checked without accepting the later interpretation. That separation is the protocol of the audit.
+
+The standard resonance energy is 379 kiloelectronvolts above the three-alpha threshold. Rounded values are used because the audit concerns factors, not precision metrology. Shifts of minus 300, minus 200, minus 100, and minus 50 kiloelectronvolts are tested. Positive shifts of 50, 100, 200, 300, and 500 kiloelectronvolts complete the grid. The negative end approaches the threshold itself, where the picture changes qualitatively. The positive end matches the widest range in published massive-star models \cite{ref3}. Intermediate values show where the popular claim starts to bite.
+
+Temperatures of 100, 150, 200, and 250 million kelvin span helium burning. The lowest value represents gentle ignition conditions in a low-mass core. The middle values represent sustained core helium burning. The highest value represents hotter massive-star or shell conditions. Real cores move through this range as fuel and structure evolve. No single temperature describes a whole burning lifetime. Presenting four columns prevents one chosen temperature from rigging the verdict. Readers can see the penalty soften as temperature rises.
+
+The fixed-temperature factor is the exponential of minus shift over kT. Here kT is expressed in kiloelectronvolts for direct comparison with the shift. At 100 million kelvin, kT equals about 8.62 kiloelectronvolts. At 150 million kelvin, it equals about 12.93 kiloelectronvolts. At 200 and 250 million kelvin, it equals about 17.23 and 21.54. Widths, density, screening, and composition are held fixed by declaration. The factor therefore isolates the exponential term and nothing else. It is an upper-bound style diagnostic, not a predicted yield ratio.
+
+The compensation calculation inverts the same exponential logic. Restoring the standard exponent requires temperature to scale with resonance energy. The new temperature equals the old temperature times shifted energy over standard energy. A plus 100 kiloelectronvolt shift raises 379 to 479 kiloelectronvolts. The ratio is about 1.264, so 150 million kelvin becomes about 190 million. A minus 100 kiloelectronvolt shift gives a ratio near 0.736. The same core could then run near 110 million kelvin instead. This is the thermostat expressed as one line of arithmetic.
+
+Three criteria decide how results are interpreted. First, a factor is called severe only below one hundredth at fixed temperature. Second, compensation is called plausible only within the helium-burning temperature range. Third, yield claims require support from an actual stellar model study. The third criterion is the strictest and the most important. It forbids promoting a Boltzmann factor into an abundance verdict. It also forbids dismissing sensitivity merely because compensation exists. Both errors appear in popular writing, in opposite directions.
+
+Comparison sources were selected for direct relevance to the shift experiment. The force-variation study represents the strongest traditional sensitivity claim \cite{ref2}. The massive-star resonance study represents the widest modern yield calculation \cite{ref3}. The low and intermediate mass study covers stars closer to the Sun-like case \cite{ref9}. Rate reviews supply the nuclear physics behind the equations \cite{ref5}\cite{ref6}\cite{ref7}. Textbook treatment supplies screening, competition, and rate structure \cite{ref8}. No source is asked to support a claim outside its own scope.
+
+Selection also excluded several tempting but weaker comparisons. Anthropic arguments were excluded because they assume what the audit tests. Single-sentence quotations without numbers were excluded as evidence. Studies varying many constants at once were used only as background. That exclusion keeps the single-resonance experiment clean. Inclusion required a stated shift, a stated stellar setting, or a stated rate. Exclusion followed whenever those elements could not be identified. The criteria are simple enough for a student to reuse.
+
+A toy competition index illustrates the carbon to oxygen tension. It divides a normalised oxygen-channel strength by the triple-alpha factor. The index is deliberately not presented as a predicted abundance ratio. Its only job is to show direction and rough scale. When the resonance rises, carbon production weakens relative to oxygen capture. When the resonance falls, carbon production strengthens relative to that channel. Real ratios also depend on temperature history and alpha supply. The toy index therefore appears in discussion, never as a headline result.
+
+Rounding follows a declared rule throughout the article. Factors are given to two or three significant figures. Temperatures are rounded to the nearest million kelvin in prose. Tables keep one extra digit so readers can verify the arithmetic. Percentages are computed from unrounded ratios before rounding. No result changes direction under any reasonable rounding choice. That stability check is part of the method, not an afterthought. It guards against dramatic claims built on decimal dust.
+
+Limitations are recorded here rather than discovered later. The audit does not evolve a star, mix its layers, or expel its ash. It does not vary resonance widths, screening, or the oxygen-channel rate. It does not model the helium flash in degenerate matter. It does not treat metallicity, rotation, or binary interaction. Each omission is acceptable for isolating one exponential claim. Each omission would be unacceptable in a production yield calculation. The conclusion is worded to respect exactly that boundary.
+
+\section{Development and Discussion}
+The fixed-temperature results confirm that the exponential sensitivity is real. Table one lists the Boltzmann factor for each shift and temperature. At 150 million kelvin, a plus 50 kiloelectronvolt shift leaves a factor of 0.021. That is roughly a forty-eight-fold suppression of the resonant term. A plus 100 kiloelectronvolt shift leaves a factor of 0.00044. That is a suppression by more than two thousand times. A plus 200 kiloelectronvolt shift leaves a factor near two in ten million. Nobody should call those numbers small or reassuring by themselves \cite{ref8}.
+
+Temperature softens the penalty without removing it. At 250 million kelvin, the plus 100 kiloelectronvolt factor rises to 0.0096. The suppression is then about one hundredfold rather than two thousandfold. At 100 million kelvin, the same shift leaves only 0.0000091. The suppression exceeds one hundred thousand times at that cooler setting. A claim quoted without a temperature is therefore incomplete. The same shift can be catastrophic, severe, or merely serious. Which word applies depends on where helium actually burns.
+
+Negative shifts show the mirror image at fixed temperature. At 150 million kelvin, minus 50 kiloelectronvolts multiplies the factor by about 48. Minus 100 kiloelectronvolts multiplies it by about 2,300. Minus 200 kiloelectronvolts multiplies it by about five million. Those gains cannot translate directly into carbon abundance. Fuel supply, alpha capture into oxygen, and shorter burning lifetimes intervene. A faster gateway also drains the helium reservoir sooner. The star then moves to a different structure and temperature history.
+
+Table two converts each shift into a compensation temperature. Starting from 150 million kelvin, plus 50 kiloelectronvolts needs about 170 million. Plus 100 kiloelectronvolts needs about 190 million kelvin. Plus 200 kiloelectronvolts needs about 229 million kelvin. Plus 300 kiloelectronvolts needs about 269 million kelvin. Plus 500 kiloelectronvolts needs about 348 million kelvin. The first three values sit inside or near normal helium-burning territory. The last value pushes toward much hotter, shorter-lived burning regimes.
+
+Negative shifts need cooler burning to restore the same exponent. Minus 50 kiloelectronvolts lowers the matching temperature to about 130 million kelvin. Minus 100 kiloelectronvolts lowers it to about 110 million kelvin. Minus 200 kiloelectronvolts lowers it to about 71 million kelvin. Minus 300 kiloelectronvolts lowers it to about 31 million kelvin. That last value lies far below ordinary helium ignition. Other physics, including degeneracy and competing channels, would dominate there. Compensation arithmetic has a domain, and the table shows its edge.
+
+The contrast between the two tables is the central finding. Fixed-temperature factors move by orders of magnitude for 100 kiloelectronvolt shifts. Compensation temperatures move by only about one quarter for the same shift. Both statements are correct because they answer different questions. The first asks what happens if the star is forbidden to respond. The second asks how strongly the star must respond to recover. Real stars do respond, through contraction, heating, and changed lifetimes. Evidence from stellar models shows that response buffering the yields \cite{ref3}\cite{ref9}.
+
+Published massive-star models support the buffered picture directly. Carbon yields fell for positive shifts, as the exponential argument expects. Yet significant carbon survived up to about plus 500 kiloelectronvolts \cite{ref3}. Carbon yields rose for negative shifts, again matching the sign of the effect. Viability persisted down to about minus 300 kiloelectronvolts in those models \cite{ref3}. Oxygen moved oppositely, with a somewhat narrower allowed range. The direction of the popular claim is right in every case. Its implied cliff edge is not where the models put it.
+
+Low and intermediate mass stars add an important qualification. Their carbon production includes helium shell flashes on the asymptotic giant branch. Flash temperatures spike far above quiet core values for short periods. Dredge-up then carries part of the ash to the surface. Sensitivity studies for these stars found a softer response than early estimates \cite{ref9}. Strong shell-flash production partly offsets weaker quiescent burning. A Sun-like star therefore has more than one carbon-making episode. Judging it by one core temperature understates its resilience.
+
+The force-variation result deserves a careful reading rather than dismissal. Varying strong and Coulomb forces moved production by factors of thirty to one thousand \cite{ref2}. That experiment changed the whole nuclear landscape at once. Binding energies, thresholds, and several resonances moved together. It cannot be converted into a statement about one resonance alone. Popular accounts sometimes perform exactly that conversion without warning. The audit separates the experiments so each claim keeps its evidence. Strong sensitivity to everything is not fragility to one thing.
+
+Oxygen is where the audit becomes genuinely two-sided. Raising the resonance weakens carbon production at any fixed temperature. The carbon that does form then faces alpha capture into oxygen. Hotter compensation burning also strengthens that oxygen channel. Both effects push the carbon to oxygen ratio downward. Lowering the resonance strengthens carbon production instead. Cooler compensation burning weakens the oxygen channel at the same time. Both effects then push the ratio upward. The ratio is thus more sensitive than either yield alone.
+
+That ratio sensitivity explains the narrower oxygen window in model studies \cite{ref3}. A universe can retain substantial carbon while losing its oxygen balance. It can also retain oxygen while carbon becomes comparatively scarce. Water chemistry needs oxygen, and organic chemistry needs carbon. Both elements matter, but they do not fail at the same shift. Any verdict naming only one element hides half the result. The honest summary is a shifting mixture, not a single cliff.
+
+The toy competition index makes the direction concrete without overclaiming. Normalise the standard mixture index to one at 150 million kelvin. A plus 100 kiloelectronvolt shift cuts the carbon gateway factor to 0.00044. Before compensation, the relative oxygen pressure rises by over two thousand times. After heating to 190 million kelvin, the gateway factor is restored. The oxygen channel, however, now runs at the hotter temperature. Its rate is higher than in the standard case. Compensation therefore saves carbon production more fully than the mixture ratio.
+
+Uncertainty in the oxygen channel rate widens every ratio statement. The carbon alpha capture rate still carries a significant extrapolation uncertainty \cite{ref7}. A ten percent rate goal has been discussed for reliable nucleosynthesis modelling. Until that precision is routine, ratio predictions keep a visible error band. Resonance shift experiments inherit that band on top of their own variation. Reporting a single ratio without the band would be false precision. The tables here avoid that trap by reporting factors, not abundances.
+
+Laboratory nuclear physics keeps the real resonance firmly in place. Measurements of carbon-12 resonances revised rates mainly at extreme temperatures \cite{ref5}. Reviews of the Hoyle state confirm its energy and decay properties \cite{ref6}. Ab initio theory reproduces the state from underlying nuclear interactions \cite{ref10}. None of that work suggests the level could drift by 50 kiloelectronvolts. The counterfactual is a thinking tool with a clearly marked label. It tests stellar feedback, not the reliability of nuclear data. Readers should leave with more trust in the measurement, not less.
+
+Classroom use follows naturally from the two-table structure. Students first compute the alarming fixed-temperature factor themselves. They then compute the modest compensation temperature from the same numbers. The surprise between the tables teaches feedback better than a slogan. A final discussion asks what else changes at the hotter temperature. Oxygen capture, lifetime, degeneracy, and mass loss all enter that discussion. The exercise fits stellar evolution and elements as a curriculum theme. It also trains the habit of asking what was held fixed.
+
+Several failure modes of the popular claim can now be named precisely. The first failure is quoting a rate factor as a yield factor. The second is omitting the temperature at which the factor was computed. The third is borrowing force-variation results for a single-resonance story. The fourth is reporting carbon while ignoring the oxygen mixture. The fifth is treating a counterfactual shift as measurement uncertainty. Each failure is understandable, because the exponential is genuinely dramatic. Each is also avoidable with the checks applied here.
+
+The audit also identifies where sensitivity truly becomes fragility. Shifts beyond a few hundred kiloelectronvolts demand extreme compensation temperatures. Near plus 500 kiloelectronvolts, matching needs about 348 million kelvin. Burning there is fast, oxygen production is strong, and lifetimes shrink. Near minus 300 kiloelectronvolts, the resonance approaches the threshold itself. The whole sequential picture then changes character. Model viability limits near those values are physically intelligible \cite{ref3}. Fragility exists, but at the edges of a wide interval.
+
+A final sensitivity check varies the starting temperature instead of the shift. From 100 million kelvin, plus 100 kiloelectronvolts needs about 126 million. From 200 million kelvin, the same shift needs about 253 million. The percentage rise is identical, near 26 percent in both cases. The absolute regime reached is very different, however. Hotter starting points are pushed sooner into oxygen-dominated burning. Cooler starting points have more thermal headroom for compensation. Starting conditions therefore decide how much buffering a star can use.
+
+Density and screening would refine, not reverse, these conclusions. Higher density raises the three-body encounter rate strongly. Screening lowers effective Coulomb barriers by a modest factor. Both effects can offset part of a positive resonance shift. Neither removes the exponential dependence on resonance energy. Including them belongs in a full stellar model, as published studies do \cite{ref3}\cite{ref9}. Their absence here is declared and bounded. The audit claim survives because it concerns the comparison of viewpoints.
+
+\section{Conclusion}
+The objective was to audit whether a small Hoyle resonance shift would erase carbon, oxygen, or both. The method combined fixed-temperature Boltzmann factors, compensation temperatures, and published stellar model evidence. That combination separates rate sensitivity from yield fragility. The separation is the main contribution of the article. It gives teachers and readers a checkable alternative to cliff-edge slogans. Every number behind the verdict can be recomputed from stated inputs.
+
+The results support sensitivity without supporting instant collapse. At 150 million kelvin, plus 100 kiloelectronvolts cuts the resonant factor to about 0.00044. Restoring the exponent needs about 190 million kelvin, a rise near 26 percent. Stellar models keep significant carbon over shifts from about minus 300 to plus 500 kiloelectronvolts \cite{ref3}. Oxygen responds oppositely and within a somewhat narrower range. The carbon to oxygen mixture is therefore the most sensitive quantity. Carbon alone and oxygen alone each tell only part of the story.
+
+The conclusion is that the stellar thermostat must enter any honest claim. Temperature, lifetime, density, and competing alpha capture all respond together. Holding temperature fixed manufactures a fragility that real stars partly escape. Ignoring the exponential manufactures a calm that the physics does not support. Between those errors lies the defensible statement. The Hoyle resonance is a sensitive gateway inside a self-regulating star. Its position shapes the carbon and oxygen mixture profoundly.
+
+Therefore carbon formation in a Sun-like star should be taught with both tables. The first table honours the drama of the thermal tail. The second table honours the feedback that makes stars stable furnaces. Together they explain why models find a wide viable interval \cite{ref3}\cite{ref9}. They also show where that interval ends and fragility begins. That balanced picture is more interesting than the slogan it replaces. It also happens to be the one the evidence supports.
+
+Future work could extend the same audit in three declared directions. A stellar evolution calculation for one Sun-like mass would test the compensation estimate directly. Varying the oxygen channel rate alongside the resonance would map the mixture uncertainty. Including resonance width changes would test the frozen-width simplification used here. Each extension would keep the present tables as its transparent baseline. That baseline is valuable precisely because its assumptions stay visible. Readers can see which added ingredient moves the verdict, and by how much. The objective, method, results, and conclusion would remain comparable across versions. Carbon, oxygen, resonance energy, and stellar thermostat would stay the organising terms.
+
+For the catalogue theme, the final message is encouraging rather than alarming. Carbon formation inside a Sun-like star is sensitive physics, not a house of cards. The Hoyle resonance sits where thermal tails can reach it. The stellar thermostat then defends the burning against moderate counterfactual shifts. Oxygen competition keeps the mixture honest and prevents single-element slogans. Students who compute both tables learn exponentials and feedback in one exercise. They also learn to ask what a claim held fixed. That habit transfers far beyond stellar nucleosynthesis, into every quantitative argument they will meet.
+
+One sentence can carry the whole audit for a reader in a hurry. Shifting the Hoyle resonance changes carbon and oxygen production strongly at fixed temperature, yet the stellar thermostat, burning lifetime, and competing capture soften that change into a wide viable interval with a shifting mixture. That sentence keeps the objective, the method, the results, and the conclusion together. It refuses both panic and complacency, which is exactly where the evidence points. Carbon remains a sensitive product of helium burning. Oxygen remains its inseparable partner in the same fire. The resonance energy remains a small number with large, but buffered, consequences.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Fixed-temperature Boltzmann factor for the triple-alpha resonant term by Hoyle resonance shift and helium-burning temperature. Source: Computed from the stated equation exp(-shift/kT) with standard resonance energy 379 keV; widths, density and screening held fixed by declaration.}\begin{tabularx}{\linewidth}{>{\hsize=1.031\hsize\raggedright\arraybackslash}X>{\hsize=1.031\hsize\raggedright\arraybackslash}X>{\hsize=0.979\hsize\raggedright\arraybackslash}X>{\hsize=0.979\hsize\raggedright\arraybackslash}X>{\hsize=0.979\hsize\raggedright\arraybackslash}X}\toprule Resonance shift (keV) & 100 million K & 150 million K & 200 million K & 250 million K \\ -300 & 1,316,239,791,633,297 & 12,010,378,034 & 36,280,019 & 1,116,179 \\ -200 & 12,010,378,034 & 5,244,504 & 109,592 & 10,760 \\ -100 & 109,592 & 2,290 & 331 & 104 \\ -50 & 331 & 47.85 & 18.19 & 10.18 \\ +50 & 0.00302 & 0.0209 & 0.055 & 0.0982 \\ +100 & 9.12e-06 & 0.000437 & 0.00302 & 0.00964 \\ +200 & 8.33e-11 & 1.91e-07 & 9.12e-06 & 9.29e-05 \\ +300 & 7.6e-16 & 8.33e-11 & 2.76e-08 & 8.96e-07 \\ +500 & 6.33e-26 & 1.59e-17 & 2.52e-13 & 8.33e-11 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Compensation temperature that restores the standard Boltzmann exponent after a Hoyle resonance shift, starting from 150 million kelvin. Source: Computed from temperature scaling with shifted resonance energy over the standard 379.47 keV value stated in this article.}\begin{tabularx}{\linewidth}{>{\hsize=0.878\hsize\raggedright\arraybackslash}X>{\hsize=0.935\hsize\raggedright\arraybackslash}X>{\hsize=0.833\hsize\raggedright\arraybackslash}X>{\hsize=1.354\hsize\raggedright\arraybackslash}X}\toprule Resonance shift (keV) & Shifted resonance (keV) & Temperature ratio & Matching temperature from 150 million K \\ -300 & 79 & 0.209 & 31 million K \\ -200 & 179 & 0.473 & 71 million K \\ -100 & 279 & 0.736 & 110 million K \\ -50 & 329 & 0.868 & 130 million K \\ +50 & 429 & 1.132 & 170 million K \\ +100 & 479 & 1.264 & 190 million K \\ +200 & 579 & 1.527 & 229 million K \\ +300 & 679 & 1.791 & 269 million K \\ +500 & 879 & 2.318 & 348 million K \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Audit summary comparing fixed-temperature claims with the stellar-feedback reading for selected resonance shifts. Source: Computed factors and temperatures from this article, compared with the published stellar model ranges cited in the text.}\begin{tabularx}{\linewidth}{>{\hsize=0.889\hsize\raggedright\arraybackslash}X>{\hsize=1.067\hsize\raggedright\arraybackslash}X>{\hsize=1.109\hsize\raggedright\arraybackslash}X>{\hsize=0.935\hsize\raggedright\arraybackslash}X}\toprule Claim tested & Fixed-temperature verdict & With stellar feedback & Audit verdict \\ Plus 100 keV erases carbon & Factor 0.00044 at 150 million K & About 190 million K restores exponent & Sensitive, not erased \\ Minus 100 keV floods carbon & Factor about 2,300 at 150 million K & About 110 million K restores exponent & Mixture shifts, fuel limits \\ Plus 500 keV keeps carbon & Factor near 10\textasciicircum{}-17 at 150 million K & About 348 million K needed & Edge of model viability \\ Minus 300 keV keeps balance & Enormous fixed-temperature gain & About 31 million K matching & Picture changes qualitatively \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Fixed-temperature factor: F = exp(-Delta_E / (k_B T)), with Delta_E the resonance shift\end{equation}
+\begin{equation}Thermal scale: k_B T = 8.62 keV at T = 100 million K, scaling linearly with T\end{equation}
+\begin{equation}Compensation temperature: T_new = T_old * (E_R + Delta_E) / E_R, with E_R = 379.47 keV\end{equation}
+\begin{equation}Triple-alpha sequence: alpha + alpha <-> Be-8, then Be-8 + alpha -> C-12 (Hoyle state) -> C-12 + gamma\end{equation}
+\begin{equation}Competing channel: C-12 + alpha -> O-16 + gamma\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved in this article; the resonance shifts are counterfactual calculations declared as such, and no observations are claimed.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly available; all numerical values are computed from the stated inputs and equations in the text and tables, and no observational data were generated.
+\paragraph{Author Contributions} The author conceived, wrote and revised the article.
+\paragraph{License} This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0).
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Hoyle, F. (1954). On Nuclear Reactions Occurring in Very Hot Stars. I. The Synthesis of Elements from Carbon to Nickel. \textit{The Astrophysical Journal Supplement Series}. \href{https://doi.org/10.1086/190005}{https://doi.org/10.1086/190005}
+\bibitem{ref2} Oberhummer, H.; Csótó, A.; Schlattl, H. (2000). Stellar Production Rates of Carbon and Its Abundance in the Universe. \textit{Science}. \href{https://doi.org/10.1126/science.289.5476.88}{https://doi.org/10.1126/science.289.5476.88}
+\bibitem{ref3} Huang, L.; Adams, F. C.; Grohs, E. (2019). Sensitivity of carbon and oxygen yields to the triple-alpha resonance in massive stars. \textit{Astroparticle Physics}. \href{https://doi.org/10.1016/j.astropartphys.2018.09.005}{https://doi.org/10.1016/j.astropartphys.2018.09.005}
+\bibitem{ref4} Fowler, W. A. (1984). Experimental and theoretical nuclear astrophysics; the quest for the origin of the elements. \textit{Reviews of Modern Physics}. \href{https://doi.org/10.1103/RevModPhys.56.149}{https://doi.org/10.1103/RevModPhys.56.149}
+\bibitem{ref5} Fynbo, H. O. U.; Diget, C. A.; Bergmann, U. C.; et al. (2005). Revised rates for the stellar triple-alpha process from measurement of 12C nuclear resonances. \textit{Nature}. \href{https://doi.org/10.1038/nature03219}{https://doi.org/10.1038/nature03219}
+\bibitem{ref6} Freer, M.; Fynbo, H. O. U. (2014). The Hoyle state in 12C. \textit{Progress in Particle and Nuclear Physics}. \href{https://doi.org/10.1016/j.ppnp.2014.06.001}{https://doi.org/10.1016/j.ppnp.2014.06.001}
+\bibitem{ref7} deBoer, R. J.; Görres, J.; Wiescher, M.; et al. (2017). The 12C(alpha,gamma)16O reaction and its implications for stellar helium burning. \textit{Reviews of Modern Physics}. \href{https://doi.org/10.1103/RevModPhys.89.035007}{https://doi.org/10.1103/RevModPhys.89.035007}
+\bibitem{ref8} Iliadis, C. (2015). Nuclear Physics of Stars. \textit{Wiley-VCH}. \href{https://doi.org/10.1002/9783527692668}{https://doi.org/10.1002/9783527692668}
+\bibitem{ref9} Schlattl, H.; Heger, A.; Oberhummer, H.; Rauscher, T.; Csótó, A. (2004). Sensitivity of the C and O production on the 3alpha rate. \textit{Astronomy and Astrophysics}. \url{https://arxiv.org/abs/astro-ph/0307528}
+\bibitem{ref10} Epelbaum, E.; Krebs, H.; Lee, D.; Meissner, U.-G. (2011). Ab Initio Calculation of the Hoyle State. \textit{Physical Review Letters}. \href{https://doi.org/10.1103/PhysRevLett.106.192501}{https://doi.org/10.1103/PhysRevLett.106.192501}
+\end{thebibliography}
+\end{document}
