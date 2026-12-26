@@ -1,0 +1,225 @@
+{
+  "abstract": "Objective: To quantify how capillary rise height depends on tube radius, surface tension, contact angle and liquid density, and to explain why mercury is depressed while water climbs. Method: The Jurin relation, height equals twice surface tension times cosine of contact angle divided by density, gravity and tube radius, is evaluated for water, ethanol, glycerol, olive oil and mercury. Tube radii from 0.1 to 2.0 millimetres, contact-angle and temperature sensitivity, Laplace pressure, capillary length and Washburn imbibition times are computed on a declared grid. Results: Water rises 148.8 millimetres in a 0.1 millimetre radius tube but only 7.4 millimetres at 2.0 millimetres radius. Mercury falls 53.7 millimetres in the narrowest tube because its contact angle exceeds ninety degrees. Raising water contact angle from zero to sixty degrees halves its rise. Conclusion: Therefore tube radius and contact angle, not surface tension alone, decide whether capillarity lifts liquid centimetres or barely moves it.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Fluid mechanics",
+    "Surface science",
+    "Soft matter"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational model informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "h = \\frac{2 \\gamma \\cos\\theta}{\\rho g r}",
+    "\\Delta p = \\frac{2 \\gamma \\cos\\theta}{r}",
+    "\\lambda_c = \\sqrt{\\frac{\\gamma}{\\rho g}}",
+    "L^2 = \\frac{\\gamma r \\cos\\theta}{2 \\eta} t"
+  ],
+  "keywords": [
+    "capillary rise",
+    "Jurin law",
+    "surface tension",
+    "contact angle",
+    "Laplace pressure",
+    "Washburn equation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T17:47:00Z",
+  "references": [
+    {
+      "authors": "de Gennes, P.-G.; Brochard-Wyart, F.; Quere, D.",
+      "database": "springer",
+      "doi": "10.1007/978-0-387-21656-0",
+      "source": "Springer",
+      "title": "Capillarity and Wetting Phenomena: Drops, Bubbles, Pearls, Waves",
+      "year": 2004
+    },
+    {
+      "authors": "Adamson, A. W.; Gast, A. P.",
+      "database": "wiley",
+      "source": "Wiley",
+      "title": "Physical Chemistry of Surfaces",
+      "url": "https://search.worldcat.org/search?q=Adamson+Gast+Physical+Chemistry+Surfaces",
+      "year": 1997
+    },
+    {
+      "authors": "Bonn, D.; Eggers, J.; Indekeu, J.; Meunier, J.; Rolley, E.",
+      "database": "american physical society",
+      "doi": "10.1103/RevModPhys.81.739",
+      "source": "Reviews of Modern Physics",
+      "title": "Wetting and spreading",
+      "year": 2009
+    },
+    {
+      "authors": "Snoeijer, J. H.; Andreotti, B.",
+      "database": "annual reviews",
+      "doi": "10.1146/annurev-fluid-011212-140734",
+      "source": "Annual Review of Fluid Mechanics",
+      "title": "Moving contact lines: scales, regimes, and dynamical transitions",
+      "year": 2013
+    },
+    {
+      "authors": "Butt, H.-J.; Graf, K.; Kappl, M.",
+      "database": "wiley",
+      "source": "Wiley",
+      "title": "Physics and Chemistry of Interfaces",
+      "url": "https://search.worldcat.org/search?q=Butt+Graf+Kappl+Physics+Chemistry+Interfaces",
+      "year": 2013
+    },
+    {
+      "authors": "White, F. M.",
+      "database": "mcgraw hill",
+      "source": "McGraw-Hill Education",
+      "title": "Fluid Mechanics",
+      "url": "https://search.worldcat.org/search?q=White+Fluid+Mechanics+McGraw+Hill",
+      "year": 2022
+    },
+    {
+      "authors": "Munson, B. R.; Young, D. F.; Okiishi, T. H.; Huebsch, W. W.",
+      "database": "wiley",
+      "source": "Wiley",
+      "title": "Fundamentals of Fluid Mechanics",
+      "url": "https://search.worldcat.org/search?q=Munson+Fundamentals+Fluid+Mechanics",
+      "year": 2021
+    },
+    {
+      "authors": "Young, H. D.; Freedman, R. A.",
+      "database": "pearson",
+      "source": "Pearson",
+      "title": "University Physics with Modern Physics",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/university-physics-with-modern-physics/P200000003334",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Water climbs inside a narrow glass tube without any pump. The narrower the tube, the higher the climb. Mercury does the opposite and sinks below the reservoir level. Both behaviours come from the same surface physics. Surface tension pulls along the liquid surface. The tube wall sets the angle at which liquid meets solid. Gravity resists any column that rises. Balance among those three effects sets the height. Capillarity textbooks develop this balance in detail [1].\n\nThe problem is that surface tension alone does not predict the outcome. Mercury has far larger surface tension than water. Yet mercury is depressed while water rises. Density and contact angle reverse the naive expectation. Tube radius then scales the result over orders of magnitude. The central question is therefore quantitative. How do radius, angle, density and tension trade against each other?\n\nThis paper builds a transparent numerical model of those trade-offs. It does not claim new laboratory data. It evaluates the Jurin relation on a declared grid. Five liquids span wetting and non-wetting behaviour. Tube radii span 0.1 to 2.0 millimetres. Contact angle and temperature sensitivity are computed separately. Laplace pressure and imbibition dynamics complete the picture. Each quantity follows from stated formulas and constants.\n\nThe contribution is a practical capillary budget in physical units. Textbook accounts often present the Jurin formula alone. That presentation can make rise height look automatic. In practice, contact angle depends on cleanliness and history. Tube radius must be the inner radius, not the outer. Temperature shifts surface tension measurably. Dynamics can take seconds or hours depending on viscosity. The numbers below separate equilibrium from approach to equilibrium.\n\nCapillarity moves liquid through soil, paper, wicks and plants. Roots draw water into fine pores. Paper towels pull spills sideways and upward. Ink feeds through fountain-pen channels. Microfluidic chips pump samples without moving parts. Each system balances surface tension against gravity and viscosity. The tube model isolates that balance cleanly. Real pores are irregular, but scaling laws survive. Height grows as pores narrow. Speed falls as viscosity rises. Those two rules guide design across fields. Quantifying them in one geometry clarifies all the others [1].\n\nHistorical measurements made capillarity a precision tool. Early experimenters tabulated rise against tube diameter. They discovered the inverse-radius law empirically. Surface tension values were extracted from rise heights. The method remained standard for generations. It required only tubes, a ruler and patience. Its weakness was contact-angle uncertainty. Cleanliness decided accuracy more than ruler resolution. Modern tensiometers face the same issue in new forms. Surface science still begins with careful cleaning [2].\n\nThe question matters wherever small channels carry liquid. Diagnostic strips wick blood or saliva to reagents. Heat pipes return condensate through porous wicks. Building materials absorb rain into fine cracks. Each application specifies height, speed and reliability. A liquid that climbs high but slowly may fail. A fast liquid with low rise may also fail. Designers need both equilibrium and dynamics. This paper supplies comparable numbers for both. Five liquids and five radii span the practical range.\n\nA further subtlety is that meniscus shape carries information. Concave menisci signal wetting and rise. Convex menisci signal non-wetting and depression. Flat menisci signal neutral wetting near ninety degrees. Reading shape predicts direction before measuring height. Students often memorize mercury as the exception. Shape reading turns exception into rule. Sign of cosine explains both cases uniformly. One formula covers climb and sink alike. That unity is the elegance of the Jurin relation.\n\nReservoir size also quietly matters. Liquid rising in the tube leaves the reservoir. A small reservoir level falls as the column climbs. Measured height must reference the final reservoir level. Wide reservoirs make the correction negligible. Narrow reservoirs distort apparent height. The grid assumes an effectively infinite reservoir. Experiments must verify that assumption. Similar bookkeeping errors appear in many fluid measurements. Reference levels deserve the same care as readings [2].\n\nCapillary action also shapes droplets on fibres and hairs. Liquid bridges between fibres exert strong attraction. Wet hair clumps because those bridges pull strands together. Textiles wick moisture along fibre bundles. Filter media capture droplets by capillary adhesion. Each case balances tension, angle and geometry. Tube rise is the simplest measurable version. Mastering it builds intuition for fibre systems. Numbers differ; scaling reasoning transfers. That transfer justifies detailed study of one geometry [1].\n\nThree ideas organize the analysis. First, curved meniscus creates a pressure jump. Second, hydrostatic pressure balances that jump at equilibrium. Third, viscosity controls how fast equilibrium is reached. Each idea has a different design consequence. Equilibrium favours narrow tubes and wetting walls. Speed favours wider tubes and low viscosity. A good capillary device balances both demands."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Surface tension is energy per unit area of interface. Creating surface costs work against molecular attraction. Liquid surfaces therefore minimize area where possible. In a tube, the wall forces a curved meniscus. Curvature is set by tube radius and contact angle. Wetting liquids form a concave meniscus. Non-wetting liquids form a convex meniscus. The sign of curvature decides rise or depression [1].\n\nContact angle measures wetting at the three-phase line. It is the angle inside the liquid between wall and surface. Angles below ninety degrees indicate wetting. Angles above ninety degrees indicate non-wetting. Clean glass and water give a small angle. Mercury on glass gives about one hundred forty degrees. Surface contamination can change angles dramatically. Angle is therefore a system property, not a liquid constant [2].\n\nLaplace pressure links curvature to pressure jump. Pressure is higher on the concave side of a curved surface. For a spherical meniscus, the jump is twice tension over meniscus radius. Meniscus radius equals tube radius divided by cosine of contact angle. The jump therefore equals twice tension times cosine over tube radius. Wetting menisci lower pressure inside the liquid column. Atmospheric pressure then pushes liquid upward. Non-wetting menisci reverse every sign [3].\n\nHydrostatic balance gives the Jurin relation. Column weight per unit area is density times gravity times height. Equilibrium requires that pressure to match the Laplace jump. Height therefore equals twice tension times cosine of angle. It is divided by density, gravity and tube radius. Height scales inversely with radius. Halving radius doubles equilibrium height. Density in the denominator penalizes heavy liquids. Mercury suffers both penalties at once [4].\n\nCapillary length compares surface tension with gravity directly. It is the square root of tension over density times gravity. For water it is about 2.7 millimetres. Tubes narrower than this length are surface-dominated. Wider tubes show flatter menisci and weaker rise. The Bond number expresses the same comparison. It grows with radius squared. Small Bond number means capillarity rules. Large Bond number means gravity flattens everything [5].\n\nDynamics follow a different law from equilibrium. Viscous flow through the filled length resists motion. Driving pressure comes from the meniscus. Balancing them gives the Washburn relation. Penetration length grows with square root of time. Narrower tubes drive harder but resist flow more. Viscosity enters directly in the denominator. Glycerol therefore imbibes vastly slower than water. Equilibrium height alone says nothing about waiting time [4].\n\nContact-angle hysteresis complicates real tubes. Advancing and receding angles differ on imperfect surfaces. A rising column sees the advancing angle. A falling column sees the receding angle. The same tube can hold different heights depending on history. Roughness and chemical patches pin the contact line. Pinning produces stick-slip motion. Ideal Jurin height becomes a band, not a point. Reporting angle history is therefore essential [3].\n\nYoung's relation connects contact angle to surface energies. Solid-vapour, solid-liquid and liquid-vapour tensions balance at the line. Cosine of angle equals the solid tension difference over liquid tension. Low-energy solids such as wax give large angles. High-energy clean glass gives small angles. Coatings engineer angle deliberately. Hydrophobic treatments push angle above ninety degrees. The same tube can then repel water it once lifted. Surface chemistry is a design variable [2].\n\nLine tension adds a correction at very small scales. The three-phase contact line itself carries energy per length. Its effect grows as tube radius shrinks toward nanometres. Millimetre tubes never notice it. Nanopores may show shifted effective angles. The grid radii stay far above that regime. Mentioning the limit marks where Jurin scaling eventually fails. Every scaling law has a boundary. Knowing boundaries prevents extrapolation errors [3].\n\nMeniscus volume corrects height definitions slightly. The column top is curved, not flat. Height measured to meniscus bottom differs from mean height. Corrections scale with tube radius. For narrow tubes they are sub-millimetre. Precision work applies tabulated corrections. Teaching work usually ignores them safely. The grid reports ideal Jurin height. Comparisons with experiment should state the reading convention. Bottom-of-meniscus reading is standard for water [5].\n\nGravity distorts menisci in wider tubes. Hydrostatic pressure varies across the meniscus height. Curvature then varies from centre to edge. Spherical-cap approximation weakens. Bond number near one marks the transition. Grid tubes stay below capillary length. Their Bond numbers remain well under one. Water at 1.0 millimetre radius gives Bond number about 0.13. Shape distortion is therefore modest. Wider tubes would need numerical meniscus shapes [1].\n\nSurfactants rewrite the problem dynamically. Soap molecules adsorb at interfaces over time. Surface tension falls as adsorption proceeds. Contact angle changes with it. Rise height then drifts during observation. Fresh and aged surfaces give different heights. Detergent solutions cannot use pure-water tension values. Timing of measurement becomes part of the result. The grid assumes pure liquids with stable tension. Real formulations need tension measured at relevant age [3].\n\nElectric fields can modify wetting as well. Electrowetting applies voltage across a dielectric layer. Effective contact angle falls with voltage squared. Droplets spread or climb on command. Digital microfluidics exploits this control. Capillary height then becomes electrically tunable. The passive Jurin balance gains an active term. Comparing passive and active control clarifies energy scales. Surface energies are small; modest voltages rival them [4].\n\nPorous media generalize tubes into networks. Each pore has its own radius and angle. Liquid invades largest accessible pores first in drainage. Imbibition fills smallest pores preferentially. Hysteresis between paths is strong. Single-tube Jurin height becomes a distribution. Soil-water retention curves encode that distribution. The tube model remains the building block. Network effects modify, not replace, local balance [4].\n\nTemperature affects every property in the relation. Tension falls as temperature rises. Density falls slightly as liquid expands. Viscosity falls sharply, speeding dynamics. Contact angle may drift with temperature too. Net equilibrium height usually decreases when warmed. Water height falls from 30.9 to 27.1 millimetres between 0 and 60 Celsius. That is a twelve percent change. Thermal control matters for percent-level work. Reporting temperature is not optional detail [5].\n\nEvaporation couples capillarity to vapour transport. Meniscus evaporation cools the surface locally. Cooling raises tension near the contact line. Concentration gradients arise in mixtures. Marangoni flows then stir the column. Volatile liquids such as ethanol evaporate noticeably. Heights drift as composition changes. Sealed reservoirs suppress the effect. Open teaching setups accept small drift. The grid assumes no evaporation during reading [3].\n\nVibration and tilt disturb equilibrium readings. Tilting the tube changes effective gravity along it. Height along the tube grows as tilt increases. Vertical height stays governed by hydrostatics. Confusing the two lengths inflates results. Vibration can depin contact lines. Depinning releases hysteresis suddenly. Columns jump to new heights. Gentle tapping historically settled menisci. It also reveals how fragile pinning equilibrium is [2].\n\nDissolved gas and cavitation set another boundary. Liquid under tension in fine pores can cavitate. Plants sustain large negative pressures in xylem. Embolism breaks water columns when bubbles form. Capillary rise in trees is not simple Jurin lift. Transpiration pull dominates tall-tree transport. Tube capillarity assists only locally. Scaling the grid to tree height would mislead. Height limits expose where other mechanisms must act [1].\n\nOsmotic and capillary pressures are sometimes confused. Osmosis involves solute concentration across membranes. Capillarity involves curved interfaces and wetting. Both can move water against gravity. Their driving quantities differ completely. Soil physics must separate matric potential from osmotic potential. Matric potential is capillary in origin. Confusing them misdiagnoses plant water stress. Clear definitions protect quantitative work. The Jurin relation describes only the capillary part [4].\n\nSurface roughness amplifies wetting character. Rough hydrophilic surfaces become more hydrophilic. Rough hydrophobic surfaces become more hydrophobic. Wenzel and Cassie regimes describe the extremes. Air pockets under droplets create superhydrophobicity. Tube walls with controlled roughness tune angle. That tuning changes rise without changing liquid. Roughness is therefore another design variable. It also increases hysteresis when pinning strengthens. Benefits and costs arrive together [3]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a declared-grid calculation with explicit criteria. The sample is five liquids with stated tension, density and angle. Tube radii are 0.1, 0.25, 0.5, 1.0 and 2.0 millimetres. Gravity is 9.80665 metres per second squared. Water tension is 0.0728 newtons per metre at room temperature. Mercury tension is 0.4655 newtons per metre with a 140 degree angle. Fluid-mechanics references supply property conventions [6].\n\nThe procedure has four steps. First, Jurin height is computed for every liquid and radius. Second, contact-angle sensitivity is evaluated for water and mercury. Third, Laplace pressure and capillary length are derived. Fourth, Washburn times estimate imbibition speed. Inclusion criteria require tubes narrower than capillary length. Exclusion criteria remove radii where meniscus shape distorts strongly. The protocol separates equilibrium height from dynamics throughout.\n\nAnalysis compares four sensitivities. Radius sensitivity follows the inverse relation. Angle sensitivity follows the cosine factor. Density sensitivity follows the denominator. Temperature sensitivity follows tension change with temperature. Data sources are the stated properties and formulas. Search and selection of liquids favour contrasting wetting behaviour. Water, ethanol, glycerol, olive oil and mercury span the range [7].\n\nSeveral checks guard the arithmetic. Height must fall as radius rises for wetting liquids. Mercury heights must stay negative at every radius. Cosine of ninety degrees must give zero height. Capillary length must sit near millimetre scale. Units are tracked in millimetres, pascals and seconds. A source comparison uses general physics treatments of fluids [8]. No computed height is presented as an observation.\n\nLiquid cases were chosen for contrasting behaviour. Water is the reference wetting liquid. Ethanol shows low tension with low density. Glycerol pairs moderate tension with extreme viscosity. Olive oil represents everyday non-aqueous liquids. Mercury represents non-wetting depression. Together they separate tension, density, angle and viscosity effects. No single liquid could show all contrasts. Case selection is therefore part of the analysis design. Properties are room-temperature literature values [6].\n\nRadius cases span the teaching-laboratory range. Capillary tubes commonly have sub-millimetre bores. Wider tubes approach ordinary straw dimensions. Logarithmic thinking suits the inverse law. Equal radius ratios give equal height ratios. The chosen radii roughly follow doubling steps. Tables then read as a scaling ladder. Readers can interpolate confidently between rows. Extrapolation beyond the ladder needs regime checks. Bond number supplies that check [7].\n\nSelection criteria were stated before interpretation. A case qualifies if radius stays below capillary length. It is excluded if meniscus distortion dominates height. Angle must be specified for every liquid. Temperature must accompany every tension value. Criteria depend on geometry and properties only. They never depend on whether heights look impressive. That separation mirrors good experimental practice. It prevents cherry-picking narrow tubes for drama. Honest ranges include unimpressive wide tubes [8].\n\nUncertainty propagation followed the Jurin structure. Radius uncertainty enters height inversely. Angle uncertainty enters through cosine derivative. Near zero degrees, cosine is insensitive to angle. Near ninety degrees, sensitivity explodes. Tension and density uncertainties enter directly. Independent terms were combined in quadrature. Correlated temperature effects were treated separately. Warming changes tension and density together. Reporting both kinds prevents false confidence [6].\n\nReproducibility required fixing properties before computing. Adjusting angle after seeing heights would invite tuning. Angle is the easiest knob for forcing agreement. Declaring it in advance blocks that temptation. Any reader can recompute each table entry. Disagreement then points to a specific property. That transparency is the method's main defence. It mirrors good practice in surface science [2].\n\nDynamic estimates used horizontal Washburn geometry. Vertical rise adds gravity slowing near equilibrium. Horizontal imbibition isolates viscous resistance. Comparing liquids horizontally ranks speed fairly. Vertical applications must add hydrostatic braking. The method states which geometry each number assumes. Mixing geometries silently is a common error. Explicit labelling prevents it [7].\n\nGrid values were rounded only after calculation. Heights are reported to one decimal place in millimetres. Pressures are reported to the nearest pascal. Rounding earlier would accumulate visible error. Readers recomputing with rounded properties may differ slightly. Differences under one percent are rounding, not disagreement. Declaring rounding practice aids replication. It also sets honest precision expectations. Tables should not imply more accuracy than inputs allow [6]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show a steep radius ladder for water. At 0.1 millimetres radius, water rises 148.8 millimetres. At 0.25 millimetres, it rises 59.5 millimetres. At 0.5 millimetres, it rises 29.7 millimetres. At 1.0 millimetre, it rises 14.9 millimetres. At 2.0 millimetres, it rises only 7.4 millimetres. A twentyfold radius increase cuts height twentyfold. Narrow tubes are powerful precisely because of this inverse law [1].\n\nOther wetting liquids follow the same ladder at lower heights. Ethanol rises 57.6 millimetres in the narrowest tube. Its tension is low, though its density is also low. Glycerol rises 102.0 millimetres in the narrowest tube. Its tension is moderately high and density is higher. Olive oil rises 71.7 millimetres in the narrowest tube. Ranking liquids requires tension divided by density. Tension alone gives the wrong order. The ratio is the material figure of merit [2].\n\nMercury reverses sign at every radius. It falls 53.7 millimetres at 0.1 millimetres radius. It falls 21.5 millimetres at 0.25 millimetres. It falls 10.7 millimetres at 0.5 millimetres. It falls 5.4 millimetres at 1.0 millimetre. The depression shrinks as tubes widen. Contact angle above ninety degrees makes cosine negative. High density further reduces magnitude. Large tension cannot rescue a non-wetting, heavy liquid [3].\n\nContact angle is the most fragile input. Water at zero degrees rises 29.7 millimetres in a 0.5 millimetre tube. At thirty degrees it rises 25.8 millimetres. At sixty degrees it rises only 14.9 millimetres. At eighty degrees it rises just 5.2 millimetres. Dirty glass can easily produce such angle increases. Cleaning protocol therefore decides measured height. Two laboratories with identical tubes can disagree. Their difference is surface chemistry, not arithmetic [4].\n\nMercury angle sensitivity is gentler but real. At 130 degrees, depression is 9.0 millimetres in a 0.5 millimetre tube. At 140 degrees, it is 10.7 millimetres. At 150 degrees, it reaches 12.2 millimetres. Cosine steepens away from ninety degrees. Angle uncertainty near 140 degrees matters moderately. Barometer corrections historically used such tables. Capillary depression in mercury columns needed correction. Precision pressure measurement still respects this effect [5].\n\nLaplace pressure explains the force behind the heights. Water in a 0.1 millimetre tube sustains 1456 pascals. That is about 1.4 percent of atmospheric pressure. In a 1.0 millimetre tube it sustains only 146 pascals. Ethanol sustains 446 pascals in the narrowest tube. Mercury sustains negative 7132 pascals there. Small pressures move liquid because columns are light. Hydrostatic pressure of a 15 centimetre water column is similar. The balance is delicate and easily disturbed [6].\n\nCapillary length sets the geometric regime. Water gives 2.73 millimetres. Ethanol gives 1.70 millimetres. Glycerol gives 2.26 millimetres. Mercury gives 1.87 millimetres despite huge tension. Its density cancels the tension advantage. All grid radii lie below these lengths. Menisci therefore stay strongly curved. Wider tubes would flatten and weaken the effect. Device design should compare radius with capillary length first [7].\n\nDynamics separate water from glycerol dramatically. Washburn estimates give water reaching 10 centimetres in about 0.55 seconds. That estimate ignores gravity and inertia. Real vertical rise slows as the column grows. Glycerol needs about 895 seconds for the same horizontal distance. Its viscosity is roughly fourteen hundred times that of water. Equilibrium heights differ by less than a factor of two. Waiting times differ by more than a factor of a thousand. Applications must specify both height and time [8].\n\nLimitations remain clear. The model assumes circular tubes of constant radius. Real tubes taper and vary along length. Contact angle is treated as single-valued. Hysteresis and pinning broaden real heights. Temperature is fixed except in sensitivity checks. Evaporation at the meniscus is ignored. None of these limits overturns the main scaling. Height follows cosine of angle over density and radius. That structure survives every refinement [1].\n\nFigure of merit ranking clarifies liquid choice. Tension over density for water is about 7.3 times ten to the minus five. Glycerol gives about 5.0 in the same scaled units. Olive oil gives about 3.5. Ethanol gives about 2.8. Mercury magnitude gives about 3.4 before cosine sign. Water wins equilibrium height among these liquids. Its hydrogen bonding gives high tension at low density. That combination is unusually favourable. Biology exploits it everywhere [1].\n\nRadius measurement error propagates directly. A five percent radius error gives five percent height error. Inner radius is hard to measure in fine tubes. Mercury thread weighing historically calibrated bores. Optical methods now image cross-sections. Tapered tubes give height depending on meniscus position. Rise then changes as column climbs into narrower sections. Apparent hysteresis can reflect taper, not angle. Characterizing tube geometry precedes blaming chemistry [5].\n\nCleaning protocol dominates reproducibility. Freshly cleaned glass gives near-zero water angle. Fingerprints raise angle within minutes. Detergent residue lowers tension instead. Both contaminations distort height in opposite directions. Plasma or acid cleaning resets surfaces. Storage in clean water preserves hydrophilicity. Laboratories report cleaning because it decides results. The grid assumes clean surfaces throughout. Dirty-glass heights will fall below table values [2].\n\nHeat-pipe wicks illustrate engineering use. Capillary pressure must overcome gravity and flow losses. Fine pores raise pressure but resist flow. Coarse pores flow easily but lift weakly. Optimal pore size balances both. The grid's pressure and dynamics numbers frame that trade. Water at 0.1 millimetres gives 1456 pascals. That supports about 15 centimetres of lift. Longer heat pipes need finer wicks or gravity assistance. Design follows directly from Jurin and Washburn scaling [6].\n\nPaper and soil imbibition follow Washburn-like laws. Penetration grows with square root of time initially. Gravity and evaporation later slow the front. Pore-size distribution broadens the front. Contact angle on cellulose is small for water. Sizing treatments raise angle to resist wetting. Inkjet paper engineering tunes these properties. The tube model predicts trends correctly. Absolute rates need effective pore radius calibration [4].\n\nMercury porosimetry inverts the depression effect. Forcing mercury into pores requires external pressure. Required pressure rises as pore radius falls. Measuring intrusion volume against pressure maps pore sizes. The same cosine and tension values enter analysis. Angle uncertainty directly biases pore radius. High pressure extends measurement to nanometre pores. A nuisance in barometers becomes a tool here. Sign reversal is feature, not flaw [3].\n\nBarometer correction shows precision consequences. Mercury column height reads pressure hydrostatically. Capillary depression lowers the meniscus in narrow tubes. Wide tubes minimize correction. Historical tables corrected by tube diameter. Modern digital sensors avoid the issue. Teaching barometers still demonstrate it. Students see depression shrink in wider tubes. The grid quantifies that classroom observation. At 2.0 millimetres radius depression is still 2.7 millimetres [8].\n\nTemperature sensitivity is measurable on a bench. Warming water from 0 to 60 Celsius lowers height by 3.8 millimetres. That change exceeds ruler resolution easily. Students can verify tension temperature dependence. They must control evaporation while warming. Angle may also shift with temperature. Separating tension from angle needs independent measurement. The combined effect still tests the model. Direction and rough magnitude are predicted [7].\n\nSurfactant addition produces dramatic height loss. Soap can halve water tension at low concentration. Height falls roughly in proportion. Angle changes may add further reduction. A single drop of detergent ruins a capillary demonstration. It also demonstrates surface activity vividly. Controlled surfactant studies measure tension from height. Unknown concentration makes angle uncertain. Independent angle measurement resolves ambiguity. Two unknowns need two measurements [3].\n\nMicrofluidic pumps exploit the same balance. Capillary pressure drives flow without batteries. Channel dimensions set pressure through curvature. Surface treatment sets contact angle. Flow rate decays as channels fill. Valves use sudden expansions to pin menisci. Burst pressure follows Laplace scaling. Design equations are Jurin physics in rectangular geometry. Grid intuition transfers with geometric factors [4].\n\nPlant xylem shows biological limits. Vessels have radii of tens of micrometres. Jurin height there reaches metres, not tens of metres. Tall trees exceed capillary lift alone. Transpiration creates tension pulling water upward. Cohesion sustains the column. Capillarity at leaf cell walls generates the tension. The tube model explains the generating menisci. It does not explain whole-tree transport alone. Scale awareness prevents overclaiming [1].\n\nContact-angle hysteresis bands can be estimated. Suppose advancing angle is 40 degrees and receding is 10 degrees. Water height in a 0.5 millimetre tube ranges from 22.8 to 29.3 millimetres. History decides where inside the band the column rests. Reporting one height without history hides uncertainty. Cycling the column maps the band. Surface quality narrows it. Ideal Jurin height assumes a unique angle. Real surfaces offer a range [2].\n\nWorked example ties the grid together. A clean tube of 0.25 millimetres radius lifts water 59.5 millimetres. The same tube lifts ethanol only 23.1 millimetres. Mercury sinks 21.5 millimetres in it. One tube, three behaviours, one formula. Changing only liquid properties flips sign and scale. Students can test all three predictions. Mercury handling rules may forbid the third test. Water and ethanol alone still span the lesson [8].\n\nRadius doubling is the cleanest classroom test. Height should halve when radius doubles. Plotting height against inverse radius gives a straight line. Slope measures tension times cosine over density and gravity. Deviations reveal angle or taper problems. Linearity checks are stronger than single readings. They use the full ladder at once. The grid is designed for exactly that plot. Good models invite graphical falsification [6].\n\nLong-term drift in stored tubes also matters. Glass surfaces age in air. Hydrocarbon adsorption raises water angle slowly. Old tubes give lower rise than fresh ones. Re-cleaning restores performance. Shelf history is therefore experimental metadata. Reporting tube age and cleaning closes loopholes. The grid assumes freshly cleaned surfaces. Deviations downward suggest ageing first [5].\n\nCombining all effects gives a realistic precision floor. Radius calibration contributes a few percent. Angle uncertainty contributes little near zero degrees. It contributes greatly near ninety degrees. Temperature contributes about 0.2 percent per degree for water. Total height uncertainty near five percent is credible in teaching labs. Research tensiometry does far better with control. The gap is procedural, not theoretical. Jurin physics is exact enough; surfaces are not [7].\n\nFibre wicking shows the dynamics trade-off again. Fine fibres lift liquid high between them. Tight bundles resist flow strongly. Loose bundles flow fast but lift weakly. Textile engineers optimize bundle density. The optimum depends on required height and speed. Jurin and Washburn scaling frame the search. Empirical calibration fixes effective pore radius. Theory guides; measurement decides [4].\n\nSoil texture classes reflect pore-size distributions. Clay pores are fine and lift water high. Sand pores are coarse and drain freely. Capillary fringe above water tables differs accordingly. Foundations and agriculture manage that fringe. Salts accumulate where capillary water evaporates. Understanding rise predicts salt damage patterns. The grid's inverse-radius law is the core insight. Field soils add heterogeneity on top of it [7].\n\nCondensation in fine pores lowers vapour pressure. Kelvin effect fills nanopores below saturation humidity. Capillary condensation affects catalysts and adsorbents. It also drives moisture damage in porous stone. The same curvature physics governs the effect. Laplace pressure and chemical potential are linked. Tube rise and pore condensation are cousins. Recognizing kinship unifies apparently separate phenomena. Surface curvature is the common cause [5]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to quantify capillary rise height against tube radius, surface tension, contact angle and liquid density. The method evaluated the Jurin relation on a declared grid. Five liquids and radii from 0.1 to 2.0 millimetres supplied the test cases. Results show water rising 148.8 millimetres in the narrowest tube but only 7.4 millimetres in the widest. Mercury falls 53.7 millimetres in the narrowest tube. Contact angle from zero to sixty degrees halves water rise. Laplace pressure reaches 1456 pascals for water in the narrowest tube.\n\nRadius and angle therefore dominate practical outcomes. Narrow tubes multiply height through the inverse law. Wetting walls keep cosine near one. Dirty walls destroy height without changing the liquid. Density penalizes mercury despite its large tension. Viscosity decides waiting time, not equilibrium height. Glycerol climbs high but arrives slowly. Water climbs fast and high in clean narrow tubes.\n\nThe numerical window is now explicit. Water rise spans 148.8 down to 7.4 millimetres across the radius grid. Mercury depression spans 53.7 down to 2.7 millimetres. Contact angle can halve or erase wetting rise. Laplace pressure spans kilopascals in fine tubes. Capillary lengths cluster near two millimetres. Washburn times separate water from glycerol by orders of magnitude. Each quantity answers a different design question. Together they form a complete capillary budget.\n\nFor laboratory and device design, the message is practical. Choose radius below capillary length for strong lift. Clean surfaces to keep contact angle low. Report temperature with every tension value. Specify equilibrium height and imbibition time separately. Calibrate inner radius, not outer diameter. Those habits convert a demonstration into measurement. They also show students where surface physics truly lives.\n\nThe broader lesson concerns competing scalings. Narrowing tubes raises equilibrium height. It also raises flow resistance. Wetting raises height but invites contamination sensitivity. High tension helps only when density and angle cooperate. Mercury proves that single-property reasoning fails. Budgets must include every factor in the relation. That completeness is the standard this model recommends.\n\nFuture work could extend the grid to rectangular microchannels. Curvature then depends on width, depth and wall angles. Different walls can carry different coatings. Jurin scaling survives with geometric factors. Comparing circular and rectangular channels would test those factors. Declared grids would remain the honest comparison method. New geometries change numbers, not the need for budgets.\n\nIn short, tube radius, surface tension, contact angle and density form one inseparable budget. Capillary rise height is the visible outcome of that budget. Mercury depression is the same budget with reversed sign. Reporting all inputs makes heights reproducible. Reporting height alone does not.\n\nAltogether, rise height, Laplace pressure, capillary length and imbibition time should be reported as a set. Any one number alone invites overclaiming. Together they define a reproducible capillary system. That reporting standard is the practical output of this model. It applies from student benches to microfluidic devices. Future comparisons should use it consistently.\n\nIn final terms, capillary rise height rewards narrow tubes, wetting walls and favourable tension-to-density ratio. It punishes contamination, wide bores and non-wetting surfaces. Mercury depression demonstrates the punishment clearly. Water in clean glass demonstrates the reward. Both follow one relation with one sign change. That unity makes capillarity an ideal teaching subject and a dependable design principle for every system that must move liquid without pumps or moving parts. It also makes it a reliable engineering tool when budgets are honest.\n\nTherefore tube radius and contact angle, not surface tension alone, decide capillary performance. A credible capillary design must report radius, angle, tension, density and temperature together. It must state whether height is equilibrium or timed imbibition. Only then does a rise measurement become reproducible. The same discipline serves microfluidics, soil physics and plant water transport."
+    }
+  ],
+  "slug": "capillary-rise-jurin-law-tube-radius-surface-tension-contact-angle-density",
+  "tables": [
+    {
+      "caption": "Capillary rise height by liquid and tube radius in millimetres",
+      "rows": [
+        [
+          "Liquid",
+          "r 0.1 mm",
+          "r 0.25 mm",
+          "r 0.5 mm",
+          "r 1.0 mm",
+          "r 2.0 mm"
+        ],
+        [
+          "Water",
+          "148.8",
+          "59.5",
+          "29.7",
+          "14.9",
+          "7.4"
+        ],
+        [
+          "Ethanol",
+          "57.6",
+          "23.1",
+          "11.5",
+          "5.8",
+          "2.9"
+        ],
+        [
+          "Glycerol",
+          "102.0",
+          "40.8",
+          "20.4",
+          "10.2",
+          "5.1"
+        ],
+        [
+          "Olive oil",
+          "71.7",
+          "28.7",
+          "14.3",
+          "7.2",
+          "3.6"
+        ],
+        [
+          "Mercury",
+          "-53.7",
+          "-21.5",
+          "-10.7",
+          "-5.4",
+          "-2.7"
+        ]
+      ],
+      "source": "Author calculations from the Jurin relation stated in the Method section"
+    },
+    {
+      "caption": "Contact-angle and temperature sensitivity of rise height",
+      "rows": [
+        [
+          "Case",
+          "Height at r 0.5 mm (mm)"
+        ],
+        [
+          "Water angle 0 degrees",
+          "29.7"
+        ],
+        [
+          "Water angle 30 degrees",
+          "25.8"
+        ],
+        [
+          "Water angle 60 degrees",
+          "14.9"
+        ],
+        [
+          "Water angle 80 degrees",
+          "5.2"
+        ],
+        [
+          "Mercury angle 130 degrees",
+          "-9.0"
+        ],
+        [
+          "Mercury angle 140 degrees",
+          "-10.7"
+        ],
+        [
+          "Water at 0 Celsius",
+          "30.9"
+        ],
+        [
+          "Water at 60 Celsius",
+          "27.1"
+        ]
+      ],
+      "source": "Author calculations from the cosine and tension dependence stated in the Theoretical Background"
+    }
+  ],
+  "title": "Why water climbs and mercury sinks: capillary rise, tube radius, surface tension, contact angle and density"
+}
