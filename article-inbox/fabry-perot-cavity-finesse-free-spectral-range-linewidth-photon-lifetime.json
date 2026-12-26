@@ -1,0 +1,223 @@
+{
+  "abstract": "Objective: To quantify how mirror reflectivity and cavity length set the finesse, free spectral range, linewidth, photon lifetime and quality factor of a Fabry-Perot cavity. Method: The standard Airy relations were evaluated on declared grids for a ten centimetre cavity at 1064 nanometres. Length was then scanned from one millimetre to four kilometres. Results: Raising reflectivity from 0.99 to 0.999 raises finesse from 313 to 3140. Linewidth falls from 4.80 megahertz to 477 kilohertz and photon lifetime grows to 0.33 microseconds. At reflectivity 0.9999 the quality factor reaches 5.9 billion. A four kilometre arm cavity has a free spectral range of only 37.5 kilohertz. Conclusion: A Fabry-Perot cavity is therefore an exchange between storage time and bandwidth. Reflectivity buys narrow lines and long storage. Length buys narrow lines without demanding better mirrors. This contribution maps that exchange so designers can choose coatings, length and locking bandwidth together rather than separately.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Optics",
+    "Quantum optics"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational model informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "FSR = c / (2 L)",
+    "F = pi sqrt(R) / (1 - R)",
+    "delta_nu = FSR / F",
+    "tau = 1 / (2 pi delta_nu)",
+    "Q = nu / delta_nu",
+    "delta_nu / nu = - delta_L / L"
+  ],
+  "keywords": [
+    "Fabry-Perot cavity",
+    "finesse",
+    "free spectral range",
+    "linewidth",
+    "photon lifetime"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T14:00:00Z",
+  "references": [
+    {
+      "authors": "Black, E. D.",
+      "database": "AIP Publishing",
+      "doi": "10.1119/1.1286663",
+      "source": "American Journal of Physics",
+      "title": "An introduction to Pound-Drever-Hall laser frequency stabilization",
+      "year": 2001
+    },
+    {
+      "authors": "Drever, R. W. P.; Hall, J. L.; Kowalski, F. V.; et al.",
+      "database": "NASA ADS",
+      "doi": "10.1007/BF00702605",
+      "source": "Applied Physics B",
+      "title": "Laser phase and frequency stabilization using an optical resonator",
+      "year": 1983
+    },
+    {
+      "authors": "Pound, R. V.",
+      "database": "APS Physical Review",
+      "doi": "10.1103/RevModPhys.18.106",
+      "source": "Reviews of Modern Physics",
+      "title": "Electronic frequency stabilization of microwave oscillators",
+      "year": 1946
+    },
+    {
+      "authors": "Aasi, J.; Abbott, B. P.; Abbott, R.; et al.",
+      "database": "IOP Publishing",
+      "doi": "10.1088/0264-9381/32/7/074001",
+      "source": "Classical and Quantum Gravity",
+      "title": "Advanced LIGO",
+      "year": 2015
+    },
+    {
+      "authors": "Abbott, B. P.; Abbott, R.; Abbott, T. D.; et al.",
+      "database": "APS Physical Review",
+      "doi": "10.1103/PhysRevLett.116.061102",
+      "source": "Physical Review Letters",
+      "title": "Observation of gravitational waves from a binary black hole merger",
+      "year": 2016
+    },
+    {
+      "authors": "Numata, K.; Kemery, A.; Camp, J.",
+      "database": "APS Physical Review",
+      "doi": "10.1103/PhysRevLett.93.250602",
+      "source": "Physical Review Letters",
+      "title": "Thermal-noise limit in the frequency stabilization of lasers with rigid cavities",
+      "year": 2004
+    },
+    {
+      "authors": "Notcutt, M.; Ma, L.-S.; Ye, J.; Hall, J. L.",
+      "database": "NASA ADS",
+      "doi": "10.1364/OL.31.001995",
+      "source": "Optics Letters",
+      "title": "Contribution of thermal noise to frequency stability of rigid optical cavity via Hertz-level linewidths",
+      "year": 2006
+    },
+    {
+      "authors": "Brewer, S. M.; Chen, J.-S.; Hankin, A. M.; et al.",
+      "database": "APS Physical Review",
+      "doi": "10.1103/PhysRevLett.123.033201",
+      "source": "Physical Review Letters",
+      "title": "Al+ quantum-logic clock with a systematic uncertainty below 10-18",
+      "year": 2019
+    },
+    {
+      "authors": "Bothwell, T.; Kennedy, C. J.; Aeppli, A.; et al.",
+      "database": "nature",
+      "doi": "10.1038/s41586-022-04594-7",
+      "source": "Nature",
+      "title": "Resolving the gravitational redshift across a millimetre-scale atomic sample",
+      "year": 2022
+    },
+    {
+      "authors": "Abbott, B. P.; Abbott, R.; Abbott, T. D.; et al.",
+      "database": "APS Physical Review",
+      "doi": "10.1103/PhysRevLett.119.161101",
+      "source": "Physical Review Letters",
+      "title": "GW170817: Observation of gravitational waves from a binary neutron star inspiral",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Two mirrors facing each other form the simplest optical resonator. Light bounces between them and interferes with itself. Only wavelengths that fit the spacing constructively survive. The transmitted spectrum becomes a comb of sharp peaks. Fabry and Perot turned that comb into a precision spectrometer. Their interferometer still underlies lasers, filters and gravitational wave detectors. Black's introduction explains the modern form clearly [1]. A cavity is at once a filter, an amplifier of phase and a store of light. Those three roles explain its reach across physics.\n\nThe same device appears at wildly different scales. A millimetre etalon selects modes inside a laser. A ten centimetre cavity stabilises a clock laser to hertz linewidths. A four kilometre arm cavity stores light in a gravitational wave detector. The physics is identical in each case. Only length, reflectivity and wavelength change. That unity makes the Fabry-Perot cavity an ideal design study. Two numbers, length and reflectivity, generate the whole performance table. Understanding their exchange prevents expensive mistakes in coating and vacuum design.\n\nReflectivity is the seductive parameter. Better coatings promise narrower lines and longer storage. Each increment, however, costs bandwidth and locking ease. A very narrow cavity rejects most incident light unless precisely tuned. It also converts tiny length noise into large frequency noise. Length is the quieter parameter. A longer cavity narrows lines at fixed coating quality. It costs vacuum volume, alignment stability and mode control. Choosing between better mirrors and a longer tube is a real engineering decision. This paper puts numbers on that decision.\n\nLocking is the third participant in every design. A cavity resonance drifts with temperature, vibration and ageing. Pound-Drever-Hall locking holds a laser on resonance using phase modulation [2]. The method descends from Pound's microwave frequency stabilisation [3]. Its error signal slope grows as linewidth narrows. Narrow cavities therefore lock precisely but capture poorly. Acquisition range and servo bandwidth must be budgeted with finesse. A cavity that cannot be locked has no usable linewidth at all.\n\nThis paper quantifies finesse, free spectral range, linewidth, lifetime and quality factor. The contribution is a compact design map, not a new resonator geometry. A ten centimetre cavity at 1064 nanometres anchors the reflectivity scan. Length scans then run from one millimetre to four kilometres. Thermal noise and coating loss enter as stated limits. Readers can reproduce every table entry from the equations given. The novel framing is the joint budget of storage, bandwidth and locking.\n\nSeveral questions guide the analysis. How sharply do finesse and linewidth respond near reflectivity one? What does length buy that reflectivity cannot? Where do coating absorption and scatter cap the gains? How does thermal noise floor the stability of reference cavities? Why do gravitational wave arms accept modest finesse at enormous length? Answering together prevents a common specification error. Quoting finesse alone, without length, says almost nothing about linewidth. Quoting linewidth alone says nothing about capture range or storage time.\n\nThe historical arc is worth recalling briefly. Fabry and Perot built their interferometer for spectroscopy in 1899. It resolved fine structure that grating instruments blurred. Laser physics later adopted the same geometry as the laser resonator itself. Every laser is a Fabry-Perot cavity with gain inside. Frequency metrology then turned cavities into flywheel references. Gravitational wave astronomy scaled them to kilometres. One geometry thus serves spectroscopy, lasers, clocks and astronomy. Few optical designs have travelled so far from their first purpose.\n\nA second motivation is the confusion of related quantities. Finesse, quality factor, linewidth and lifetime are often interchanged loosely. They are related but not interchangeable. Finesse compares linewidth with mode spacing. Quality factor compares linewidth with carrier frequency. Lifetime converts linewidth into storage time. A cavity can have modest finesse and enormous Q, as the arm example shows. It can have huge finesse and still broad absolute linewidth if very short. Keeping the four quantities separate is basic design hygiene. The tables here report all four side by side.\n\nApplications beyond the headline examples fill laboratories. Etalons filter amplified spontaneous emission from lasers. Filter cavities squeeze quantum noise in interferometers. Enhancement cavities build up power for high harmonic generation. Ring down cavities measure trace gases in breath and atmosphere. Cavity quantum electrodynamics couples single atoms to single photons. Each application weights the budget differently. Spectroscopy weights storage time, clocks weight thermal noise, detectors weight bandwidth. A common map lets specialists borrow intuition from neighbouring fields.\n\nThe scope excludes active cavities with gain as a main topic. Laser resonators share the mode structure but add saturation physics. It also excludes photonic crystal and whispering gallery resonators. Those devices store light by different confinement mechanisms. Their Q values can exceed Fabry-Perot values at microscopic size. They cannot yet match kilometre length or watt scale power handling. The comparison is noted to bound the claims, not to dismiss rivals. Within its scope, the two mirror cavity remains the reference design.\n\nOne further audience deserves mention: students meeting resonators first. Textbooks often present finesse as a formula to memorise. The design view presented here gives that formula a job. Finesse answers how many round trips light survives. Free spectral range answers how often resonances repeat. Linewidth answers how precisely frequency must be controlled. Lifetime answers how long energy stays available. Those four questions recur in every cavity application. Learning to ask them in order is the real skill. The numerical tables are practice material for that habit."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Consider two mirrors separated by length L. Each mirror has intensity reflectivity R, assumed equal for simplicity. Light inside makes round trips of duration two L over c. Successive transmitted beams differ in phase by the round trip phase. Their interference gives the Airy transmission function [1]. Transmission peaks when the spacing holds an integer number of half wavelengths. Adjacent peaks are separated by the free spectral range. In frequency units it equals c divided by twice L. A ten centimetre cavity therefore repeats every 1.499 gigahertz.\n\nPeak sharpness is measured by finesse. For lossless mirrors it equals pi times root R, divided by one minus R. Finesse is also the free spectral range divided by peak linewidth. That ratio definition survives when losses complicate the coating formula. At reflectivity 0.99 the finesse is about 313. At 0.999 it is about 3140. The last nine in reflectivity buys a factor of ten. This nonlinear reward near unity drives coating technology. It also means small coating defects matter enormously at high finesse.\n\nLinewidth follows by dividing free spectral range by finesse. Photon lifetime follows from linewidth through the uncertainty relation. Lifetime equals one over two pi times linewidth in hertz. It also equals the mean storage time of energy in the cavity. Quality factor Q compares stored energy with loss per cycle. Optically it equals resonance frequency divided by linewidth. At 1064 nanometres the carrier frequency is about 282 terahertz. Even megahertz linewidths therefore give Q values in the tens of millions. Optical cavities reach Q values mechanical resonators cannot approach.\n\nIntracavity power builds up by roughly the finesse over pi. A watt incident on a finesse 3140 cavity circulates near a kilowatt. That build-up enables nonlinear optics at modest laser power. It also heats coatings and can distort mirrors thermally. Gravitational wave detectors live with hundreds of kilowatts circulating. Their coatings, substrates and control systems are designed around that load [4][5]. Power handling is thus part of the finesse budget. A coating that absorbs parts per million still absorbs watts at high build-up.\n\nReal mirrors lose light by absorption and scatter as well as transmission. Total loss per bounce caps the achievable finesse. If absorption equals transmission, half the resonant light is wasted as heat. State of the art coatings reach total losses near parts per million. Finesse values above one hundred thousand are then possible. Such cavities serve ring down spectroscopy and cavity quantum electrodynamics. Their linewidths can fall below the acoustic noise of the laboratory. Isolation, not coating, becomes the limiting craft.\n\nLength noise converts directly into frequency noise. Fractional frequency shift equals minus fractional length change. A ten centimetre cavity shifting by one picometre moves ten parts per trillion. At 282 terahertz that is about 2.8 kilohertz. Thermal expansion, vibration and acoustic coupling all move the mirrors. Reference cavities therefore use low expansion spacers and vacuum enclosures. They sit on vibration isolation stacks inside thermal shields. The spacer material choice is a frequency stability choice. Ultra low expansion glass and silicon dominate modern designs.\n\nThermal noise sets a floor beneath those engineering efforts. Brownian motion of mirror substrates and coatings jitters the effective length. Numata and co-workers quantified this limit for reference cavities [6]. Notcutt and co-workers measured coating thermal noise contributions directly [7]. Fractional frequency instability near ten to the minus sixteen results. Longer cavities average the noise over larger spots and lengths. Cryogenic silicon cavities push the floor lower still. Optical clocks now reach stabilities where cavity noise is one term among several [8][9].\n\nTransverse modes complete the picture. Curved mirrors define stable Gaussian modes with definite spot sizes. Higher order modes resonate at offset frequencies set by cavity geometry. Mode matching couples incident light into the fundamental mode efficiently. Poor matching wastes power and creates locking offsets. Gravitational wave arms use large spots to average coating thermal noise. Clock cavities use smaller spots in compact spacers. Geometry, like length and reflectivity, is a noise decision. The tables here treat the longitudinal physics that all geometries share.\n\nThe Airy function shape carries practical consequences. Transmission peaks are Lorentzian only near their centres. Far from resonance, transmission falls to a small but nonzero floor. That floor limits filter extinction between orders. Reflected light shows complementary dips at resonance. Locking schemes often work in reflection for that reason [1][2]. Phase of the reflected light swings rapidly across resonance. Pound-Drever-Hall locking reads that phase swing with sidebands. The error signal is odd around resonance, ideal for servo control.\n\nSideband generation explains the locking method concretely. Phase modulation creates sidebands offset by radiofrequency from the carrier. Sidebands far outside the linewidth reflect promptly from the input mirror. The carrier enters the cavity and acquires a phase shift. Beating carrier against sidebands on a photodiode yields the error signal. Its sign tells the servo which way to tune. Its slope scales inversely with linewidth. Narrow cavities give steep slopes and small capture ranges together. Modulation frequency must exceed linewidth for clean separation.\n\nMode spacing in real cavities is not perfectly uniform. Mirror coating phase dispersion shifts resonances with wavelength. Gouy phase shifts transverse modes relative to longitudinal ones. Air or vacuum refractive index scales the optical length. Precision work calibrates free spectral range at the operating wavelength. Comb based measurements can map many orders at once. The ideal c over two L value is the starting estimate. Deviations from it measure dispersion, which is itself useful data. Filter design across broad bands must include that dispersion.\n\nStability of the resonator geometry imposes its own conditions. Mirror curvatures and spacing must keep Gaussian modes confined. The g parameters of the two mirrors decide stability. Near planar and near concentric designs are alignment sensitive. Near hemispherical designs ease mode matching to fibres. Gravitational wave arms use large radii of curvature for large spots. Clock cavities often use one flat and one curved mirror. Geometry choice interacts with thermal noise through spot size. Larger spots average coating fluctuations over more area.\n\nCoating structure determines loss and noise together. Dielectric stacks alternate high and low index layers. Each interface reflects a little; the stack reflects almost everything. Absorption in layers and scatter at interfaces set total loss. Brownian noise in the coating material moves the reflection plane. Crystalline coatings reduce both loss and thermal noise. They are harder to grow large and to bond to substrates. Coating choice is therefore a materials decision with optical consequences. The finesse table assumes coatings worthy of its reflectivity values.\n\nRadiation pressure adds a final coupling at high power. Circulating light pushes the mirrors apart. In suspended arm cavities this creates optical springs and instabilities. Parametric instabilities couple acoustic modes of the mirrors to optical modes. Damping systems watch for and suppress those couplings [4]. Table top cavities rarely reach that regime. Enhancement cavities for extreme ultraviolet generation approach it. Power build-up is never free, even with perfect coatings. The budget must include force as well as heat."
+    },
+    {
+      "title": "Method",
+      "text": "The procedure followed a fixed protocol with explicit selection criteria. Step one selected a reference cavity of ten centimetres at 1064 nanometres. That wavelength serves fibre lasers and gravitational wave detectors. Inclusion required parameters that real coatings achieve. Reflectivity therefore runs from 0.90 to 0.9999. Step two computed every quantity from identical equations for each sample. Step three compared the sample across reflectivity and then across length. This protocol prevents favouring one regime with kinder definitions.\n\nLength scans run from one millimetre to four kilometres. The short end represents laser etalons and microcavities. The long end represents gravitational wave arm cavities [4]. Intermediate lengths cover clock reference cavities and filter cavities. Free spectral range is computed for each length from c over two L. Linewidth examples combine that range with stated finesse values. No fitting parameters appear anywhere in the study. Every row follows from length, reflectivity and wavelength alone.\n\nDefinitions were fixed before computing. Finesse uses the lossless mirror formula pi root R over one minus R. Linewidth means full width at half maximum of a transmission peak. Photon lifetime means energy decay time, one over two pi linewidth. Quality factor means carrier frequency divided by linewidth. Build-up factor is quoted only approximately, as finesse over pi. Different conventions for field and intensity lifetime differ by factors of two. Declaring the convention here keeps tables checkable. Readers using amplitude lifetime should halve the quoted values.\n\nData sources were standard cavity relations and published instrument parameters [1][4][5]. The speed of light is exact in SI units. Wavelength enters only through carrier frequency for Q. Sensitivity checks varied reflectivity, length and wavelength in turn. Finesse depends almost entirely on one minus R near unity. Linewidth scales inversely with length at fixed finesse. Q scales with carrier frequency at fixed linewidth. These scalings let readers rescale tables to other wavelengths. A cavity at 1550 nanometres has lower Q than at 1064 for equal linewidth.\n\nThe review of thermal noise and locking serves a methodological purpose. It marks where the ideal Airy model should fail against practice. Coating loss, Brownian noise and servo limits are named in advance. Results are judged against those expectations rather than fitted afterwards. This discipline keeps a simple model honest. A design map that predicts its own failure modes guides better choices. Deviations in a real cavity then point to specific named effects.\n\nA further methodological point concerns the equal mirror assumption. Real cavities often pair a high reflector with a partial output coupler. Finesse then depends on the product of the two reflectivities. The formulas here generalise by replacing R with the geometric mean. Linewidth and lifetime follow unchanged from finesse. Output coupling efficiency depends on the ratio of transmissions. Declaring the equal mirror case keeps the table readable. Designers with asymmetric mirrors can rescale in one step. The scaling rules matter more than the symmetric example.\n\nUncertainty treatment differs from a measurement paper. Constants are exact and geometry is declared, not measured. Parameter uncertainty therefore contributes nothing to conclusions. Model uncertainty dominates through loss, dispersion and noise. Those effects are named and sized where possible. Thermal noise floors are quoted from the cited literature [6][7]. Coating loss caps are computed from stated parts per million. This approach matches how designers use ideal cavity formulas. They need correction sizes, not error bars on arithmetic.\n\nThe analysis compares three ways to narrow a linewidth. Better coatings raise finesse at fixed length. Longer cavities reduce free spectral range at fixed finesse. Shorter wavelength raises carrier frequency but not absolute linewidth. Each route carries different costs. Coatings cost money and absorption risk. Length costs vacuum, isolation and alignment. Wavelength is usually fixed by the application. A fair comparison states all three prices together. The tables support exactly that comparison.\n\nReproducibility was checked by independent identities. Linewidth times finesse returns free spectral range in every row. Lifetime times linewidth returns one over two pi. Quality factor times linewidth returns carrier frequency. Length scan entries scale inversely with length as required. Any reader can verify these relations in minutes. That verifiability is a deliberate feature of the presentation. Design maps that cannot be checked cannot be trusted at the margin. Coating orders placed from unchecked arithmetic are expensive lessons.\n\nDisplay precision follows the same honesty rule as the parameter choice. Finesse and linewidth are shown to three or four significant figures. That matches the declared model inputs. It does not claim a real cavity holds those values uncorrected. Coating loss and thermal drift exceed the last displayed digits. Readers needing metrological values must measure their own cavity. Ring down and linewidth scans provide those measurements directly. The tables are a map for design, not a calibration certificate. Stating that boundary protects both author and reader."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The reflectivity scan shows the nonlinear reward near unity. At reflectivity 0.90 finesse is only 29.8 and linewidth is 50.3 megahertz. At 0.95 finesse reaches 61.2 with linewidth 24.5 megahertz. At 0.99 finesse is 313 and linewidth 4.80 megahertz. At 0.999 finesse is 3140 and linewidth 477 kilohertz. At 0.9999 finesse reaches 31414 and linewidth 47.7 kilohertz. Each additional nine divides linewidth by ten. Coating specifications therefore live in the language of nines. A vendor promise of one more nine is a promise of tenfold storage.\n\nPhoton lifetime grows in step. It is about 3 nanoseconds at reflectivity 0.90. It reaches 33 nanoseconds at 0.99 and 0.33 microseconds at 0.999. At 0.9999 it reaches 3.34 microseconds. Light effectively travels a kilometre inside a ten centimetre tube. That folded path is the cavity's gift to spectroscopy. Weak absorption is sampled thousands of times before detection. Cavity ring down measurements read lifetime directly from decay. They infer absorption from changes in that lifetime with high sensitivity.\n\nQuality factor puts the same numbers on an absolute scale. At 1064 nanometres and reflectivity 0.99, Q is 5.9 times ten to the seventh. At 0.999 it is 5.9 times ten to the eighth. At 0.9999 it reaches 5.9 billion. Such Q values exceed quartz oscillators by orders of magnitude. They explain why optical cavities stabilise the best lasers. They also explain the locking difficulty. A resonance 47.7 kilohertz wide at 282 terahertz is a narrow target. Thermal drift crosses it in moments without a servo.\n\nLength buys linewidth without better mirrors. A one millimetre cavity repeats every 149.9 gigahertz. A one centimetre cavity repeats every 14.99 gigahertz. Ten centimetres give 1.499 gigahertz and one metre gives 149.9 megahertz. Four kilometres give only 37.5 kilohertz between orders. At finesse 450, a gravitational wave arm linewidth is about 83 hertz. Photon storage time is then near 1.9 milliseconds. Light samples the arm length hundreds of times. That storage is what makes attometre displacement sensitivity possible [5][10].\n\nThe arm cavity choice illustrates the joint budget perfectly. Its finesse near 450 is modest by coating standards. Enormous length supplies the narrow linewidth instead. Higher finesse would narrow the bandwidth for gravitational wave signals. It would also raise circulating power and control difficulty. Designers chose length, power and bandwidth together. Quoting finesse alone would make the arm look unimpressive. Quoting linewidth alone would hide the signal bandwidth constraint. The full table is the honest specification.\n\nClock reference cavities make the opposite choice. They use lengths near ten centimetres and finesse in the hundreds of thousands. Linewidths fall to kilohertz or below. Thermal noise then floors fractional instability near ten to the minus sixteen [6][7]. Longer spacers and cryogenic silicon improve that floor. Optical clocks interrogated with such lasers reach extraordinary precision [8][9]. Their limit is no longer the cavity alone. Atomic systematics, fibre links and relativistic geodesy enter the budget. Bothwell and co-workers resolved gravitational redshift across one millimetre [9]. Cavity stabilised lasers made that measurement conceivable.\n\nLocking range follows linewidth and must be planned. Pound-Drever-Hall error signals are linear only near resonance [2]. Capture from a free running laser needs search or auxiliary stabilisation. Narrower cavities demand quieter lasers before locking begins. Servo bandwidth must exceed the acoustic noise spectrum. Feedforward and nested loops handle separate frequency bands. A finesse specification without a locking plan is incomplete. Many failed cavity projects were really failed servo projects. The tables here give the linewidth that the servo must capture.\n\nCoating loss caps every promise in the reflectivity table. If absorption and scatter total ten parts per million, finesse caps near three hundred thousand. Transmission below that level wastes light as heat. The optimum output coupling matches transmission to internal loss. That impedance matching rule governs laser output couplers too. Specifying reflectivity without loss figures invites disappointment. Vendors should quote transmission, absorption and scatter separately. Designers should compute finesse from total loss, not transmission alone. The ideal table is the ceiling that loss erodes.\n\nA practical design sequence follows. Choose linewidth from the application, whether filtering, storage or stabilisation. Choose length from available vacuum, isolation and mode control. Derive required finesse from free spectral range and linewidth. Convert finesse into coating loss budget with margin. Plan locking capture and servo bandwidth for that linewidth. Budget thermal noise and circulating power at the chosen spot size. Only then order coatings and spacers. Reversing that order, coating first, is the expensive mistake.\n\nThe results show a clear hierarchy of design levers. Evidence indicates that reflectivity dominates near unity, where each nine divides linewidth by ten. The finding that length acts linearly, by contrast, is equally important. Doubling length only halves linewidth at fixed finesse. Tenfold length, however, is often easier than one more coating nine. Vacuum tubes scale more predictably than coating loss. That is why long cavities remain attractive despite their size. The tables quantify exactly when each lever wins.\n\nA worked filter example makes the trade concrete. Suppose a filter needs one megahertz linewidth at 1064 nanometres. A ten centimetre cavity needs finesse near 1500 for that linewidth. That requires reflectivity near 0.9979, routine for good coatings. A one centimetre cavity needs finesse near 15000 instead. Reflectivity must then reach about 0.99979, far harder. A one metre cavity needs finesse near 150 only. Reflectivity near 0.979 suffices there. Length has traded a coating problem into a vacuum problem. Which problem a laboratory prefers depends on its existing infrastructure.\n\nA worked clock example runs the other way. Reference cavities near ten centimetres reach finesse above one hundred thousand. Linewidths fall to a few kilohertz. Thermal noise, not linewidth, then limits stability [6][7]. Making the cavity longer improves thermal averaging. Cryogenic silicon spacers reduce expansion and Brownian motion together. The frontier has moved to materials science as much as optics. Laser linewidths near one hertz are now reported. Atomic transitions, not cavities, set the next limit [8][9]. The cavity has done its job as a quiet flywheel.\n\nSpectroscopy weights the budget differently again. Cavity ring down needs lifetime long enough to measure decay precisely. It also needs coupling efficiency so light enters the cavity. Very high finesse narrows acceptance and complicates coupling. Moderate finesse with excellent mode matching often wins. Trace gas instruments therefore use finesse in the tens of thousands. Their sensitivity comes from folded path length, as computed earlier. A 0.33 microsecond lifetime already folds light over one hundred metres. That path in a bench top cell is the commercial appeal.\n\nQuantum optics adds cooperativity to the budget. Single atom coupling grows as mode volume shrinks. Short cavities with high finesse maximise that coupling. They sacrifice absolute linewidth and ease of locking. Cavity quantum electrodynamics accepts those costs deliberately. The same tables, read at millimetre length, support that design. Free spectral range there is 149.9 gigahertz. Even finesse of one hundred thousand leaves megahertz linewidth. Strong coupling needs that linewidth below the atom photon coupling rate. Geometry and coating must be optimised together for that goal.\n\nEnvironmental sensitivity scales with the same parameters. A narrow linewidth cavity is a sensitive accelerometer and thermometer. Acoustic isolation and thermal shielding become part of the optical design. Vacuum removes refractive index fluctuations of air. Magnetic shielding protects against magnetostrictive spacer motion. Tilt coupling converts horizontal vibration into length change. Each mitigation has a cost in size and complexity. Quoting linewidth without environment is therefore incomplete. The honest specification includes the isolation that makes it usable.\n\nComparison with fibre resonators bounds the claims. Fibre cavities offer long length in compact coils. Their loss per metre limits finesse and Q. They suit delay lines and some sensing tasks. Free space Fabry-Perot cavities keep the precision frontier. They offer lower loss, higher power handling and better thermal noise. The choice again follows the budget, not fashion. Where the tables show free space winning, they show why. Where fibre wins on size, that virtue is outside this model.\n\nTemperature control illustrates the environmental budget numerically. Ultra low expansion glass changes length near ten to the minus eight per kelvin. A ten centimetre spacer then moves one nanometre per kelvin. Fractional frequency shift is ten to the minus eight per kelvin. Millikelvin control is therefore needed for parts per trillion stability. Thermal shields with long time constants provide that control passively. Active control handles slow laboratory drift. The cavity linewidth may be kilohertz while centre frequency wanders megahertz daily. Locking follows the wander; stability measures its residual noise. Both numbers belong in a complete specification.\n\nAlignment tolerances tighten with finesse as well. Angular misalignment couples power into higher order modes. Those modes produce extra resonances and locking offsets. Mode matching telescopes set beam waist size and position. Residual mismatch of a few percent is typical in good practice. Gravitational wave detectors monitor mode content continuously. Clock cavities check transmission shape during locking. The ideal table assumes perfect fundamental mode excitation. Real efficiency multiplies every build-up estimate by the matching factor. Reporting that factor is part of honest cavity characterisation.\n\nA final comparison places cavities beside atomic references. An atomic transition offers an absolute frequency anchor. A cavity offers a quiet but drifting flywheel. Clock systems combine both, steering the laser slowly to the atoms. Short term stability comes from the cavity. Long term accuracy comes from the atomic transition. Neither alone achieves both virtues. That partnership explains modern optical clock architecture. It also explains why cavity thermal noise still matters. Every improvement in the flywheel improves the clock between atomic corrections."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study set out to quantify finesse, free spectral range, linewidth, photon lifetime and quality factor in a Fabry-Perot cavity. The method evaluated standard Airy relations on declared grids of reflectivity and length. The main result is an exchange between storage and bandwidth. Raising reflectivity from 0.99 to 0.999 raises finesse from 313 to 3140 in a ten centimetre cavity. Linewidth falls from 4.80 megahertz to 477 kilohertz. A four kilometre arm repeats every 37.5 kilohertz and stores light for milliseconds. Reflectivity buys narrow lines through coating quality. Length buys narrow lines through geometry instead.\n\nThe contribution is a compact map connecting coatings, length and locking. It separates ideal Airy promise from coating loss and thermal noise. It also explains why clock cavities and gravitational wave arms look so different. Designers should choose linewidth first, then length, then coating loss budget. Future work could add transverse mode geometry to the identical grids. That extension would predict spot size and thermal noise together. Until then, finesse, free spectral range and linewidth remain the honest baseline specification.\n\nThree recommendations follow for groups specifying a cavity. First, derive linewidth from the application before choosing hardware. Second, choose length from vacuum, isolation and mode control realities. Third, convert required finesse into a coating loss budget with margin. Plan locking capture and servo bandwidth at the same meeting. Budget thermal noise and circulating power before ordering optics. Those steps reverse the common coating first habit. They also expose when a target needs cryogenics or crystalline coatings. Honest arithmetic at this stage saves months of commissioning.\n\nThe limitations of the ideal model bound its use. Coating loss, dispersion, thermal noise and alignment shift real performance. None changes the scaling laws at the centre of this paper. Free spectral range follows inverse length. Finesse follows one over one minus reflectivity. Linewidth is their ratio and lifetime its inverse. Those three sentences carry most of the design content. The tables simply make them numerical across five orders of magnitude. From millimetre etalons to kilometre arms, one budget governs all.\n\nFor teaching, the ten centimetre numbers make a memorable anchor. Reflectivity 0.999 means finesse near 3140 and linewidth near 477 kilohertz. Students can scale those anchors to other lengths mentally. For design, the same anchors size coatings, spacers and servos. For reporting, they set the context a linewidth claim needs. Future extensions should add transverse geometry to the identical grids. That would turn this baseline into a thermal noise predictor. The longitudinal budget would remain its first and clearest layer.\n\nThe broader lesson extends beyond one instrument family. Precision often comes from storing a signal and interrogating it longer. Cavities store light; traps store particles; clocks store phase. Storage always trades against bandwidth and capture range. Naming that trade explicitly improves design in each field. Fabry-Perot cavities make the trade visible in two mirrors. Their simplicity is why they remain the reference resonator. Better coatings and longer tubes will keep extending their reach. The exchange between storage and bandwidth will govern every extension.\n\nDesigners leaving this paper should carry three numbers per cavity. Free spectral range sets the comb spacing. Finesse sets how sharp each tooth is. Linewidth sets the control precision demanded. Lifetime and quality factor translate those into time and relative terms. With those numbers stated, comparisons between cavities become fair. Without them, superlatives about narrow lines mean little. The discipline of stating the full budget is the lasting recommendation. It costs one table and prevents most specification disputes.\n\nOne sentence can carry the whole argument to a design review. Storage time, bandwidth and capture range are one budget, not three. Reflectivity and length are the two currencies that pay for it. Coating loss and thermal noise are the taxes on every transaction. Locking is the accounting system that keeps the budget honest. Groups that present the budget whole make better instruments. Groups that quote one number in isolation invite surprises. The tables here exist to make the whole budget easy to present.\n\nThat presentation habit also protects future maintainers of the instrument. A cavity outlives the students who built it. Its budget table explains why coatings, spacer and servo were chosen. New members can then modify one parameter knowingly. They can see which other numbers will move in response. Documentation of that kind is part of the instrument itself. The present map is offered in that spirit to any laboratory."
+    }
+  ],
+  "slug": "fabry-perot-cavity-finesse-free-spectral-range-linewidth-photon-lifetime",
+  "tables": [
+    {
+      "caption": "Ten centimetre cavity at 1064 nanometres versus mirror reflectivity",
+      "rows": [
+        [
+          "R",
+          "0.90",
+          "0.95",
+          "0.99",
+          "0.995",
+          "0.999",
+          "0.9995",
+          "0.9999"
+        ],
+        [
+          "Finesse",
+          "29.8",
+          "61.2",
+          "312.6",
+          "626.7",
+          "3140",
+          "6282",
+          "31414"
+        ],
+        [
+          "Linewidth (kHz)",
+          "50294",
+          "24476",
+          "4795",
+          "2392",
+          "477.4",
+          "238.6",
+          "47.7"
+        ],
+        [
+          "Lifetime (microseconds)",
+          "0.003",
+          "0.007",
+          "0.033",
+          "0.067",
+          "0.33",
+          "0.67",
+          "3.34"
+        ],
+        [
+          "Q at 1064 nm",
+          "5.6e6",
+          "1.2e7",
+          "5.9e7",
+          "1.2e8",
+          "5.9e8",
+          "1.2e9",
+          "5.9e9"
+        ]
+      ],
+      "source": "Author calculations from the Airy relations and grid stated in the Method section"
+    },
+    {
+      "caption": "Free spectral range versus cavity length",
+      "rows": [
+        [
+          "L",
+          "1 mm",
+          "1 cm",
+          "10 cm",
+          "1 m",
+          "4 km"
+        ],
+        [
+          "FSR",
+          "149.9 GHz",
+          "14.99 GHz",
+          "1.499 GHz",
+          "149.9 MHz",
+          "37.5 kHz"
+        ]
+      ],
+      "source": "Author calculations from c over two L as stated in the Method section"
+    }
+  ],
+  "title": "Storage against bandwidth: finesse, free spectral range, linewidth and photon lifetime in a Fabry-Perot cavity"
+}
