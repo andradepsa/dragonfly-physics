@@ -1,19 +1,35 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "vortex-shedding-bridge-oscillations.json",
-      "reasons": [
-        "already published as Dragonfly-7eK0Z4y8dnNf; redundant inbox copy removed"
-      ]
+      "slug": "vortex-shedding-karman-street",
+      "title": "Vortex Shedding and the Karman Street: Periodic Wakes Behind Bluff Bodies",
+      "discipline": "Physics",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "This article examines vortex Shedding and the Karman Street: Periodic Wakes Behind Bluff Bodies, with attention to the alternating wake instability behind cylinders and other bluff bodies. The objective is to explain how Strouhal number and bluff body jointly determine the observable behaviour, and where that explanation reaches its limits. The method combines critical review of the established theory with quantitative benchmarks, including Strouhal number at about 0.2 and shedding onset at Re about 47. Results show that Strouhal number is dimensionless shedding frequency near 0.2 for cylinders, a finding that reorganizes how shear layer and wake should be taught and applied. Evidence from smoke and dye visualization in water channels and from hot-wire spectra behind heated cylinders is weighed against the main competing interpretations. The analysis contributes a novel synthesis linking lock-in to bridge and chimney design, and it identifies three-dimensional wake modes complicate two-dimensional models as the outstanding obstacle. Applications extend to offshore riser fatigue life and heat exchanger tube bundles, where the scales derived here can be used directly. The conclusion argues that progress now depends on measurements isolating bluff body more cleanly, and it states testable expectations for that programme.",
+      "keywords": [
+        "vortex shedding",
+        "Karman vortex street",
+        "Strouhal number",
+        "bluff body",
+        "flow-induced vibration"
+      ],
+      "code": "L7D3KMeH0gpc"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46020,
+  "batch_inbox_bytes": 43865,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-L7D3KMeH0gpc"
+  ]
 }
