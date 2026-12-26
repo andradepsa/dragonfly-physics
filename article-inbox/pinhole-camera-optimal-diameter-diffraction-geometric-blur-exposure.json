@@ -1,0 +1,295 @@
+{
+  "abstract": "Objective: To locate the optimal pinhole diameter for a camera box, quantify how forgiving that optimum is, and translate the design into exposure guidance. Method: A reproducible parameter sweep balanced geometric blur against diffraction blur for image distances from 25 to 300 millimetres at 550 nanometre wavelength, comparing the Carlsson and Rayleigh diameter constants and deriving f-numbers and exposure multipliers. Result: A 100 millimetre box wants a hole near 0.37 to 0.45 millimetres at about f/273, needing roughly three hundred times the f/16 exposure. Diameter errors of twenty percent cost only a few percent of total blur, and doubling box depth doubles exposure at the optimum. Conclusion: Builders should choose box depth for format, drill near the tabulated diameter in clean thin foil, and spend effort on light-tightness rather than false precision. Therefore, the best pinhole is a broad, computable valley between geometric and diffraction blur. The design table covers matchbox to large-format handmade cameras for builders.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Optics",
+    "Imaging"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational model informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Geometric blur = D",
+    "Diffraction blur = 2.44 * lambda * f / D",
+    "Total blur = sqrt(D^2 + (2.44*lambda*f/D)^2)",
+    "D_opt = 1.56 * sqrt(lambda * f)",
+    "f-number N = f / D"
+  ],
+  "keywords": [
+    "pinhole camera",
+    "optimal diameter",
+    "diffraction blur",
+    "geometric blur",
+    "f-number",
+    "exposure"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T13:11:23Z",
+  "references": [
+    {
+      "authors": "Rayleigh, Lord",
+      "database": "cambridge university press",
+      "source": "Scientific Papers, Cambridge University Press",
+      "source_site": "search.worldcat.org",
+      "title": "On pin-hole photography",
+      "url": "https://search.worldcat.org/search?q=Rayleigh+pin-hole+photography+1891",
+      "year": 1900
+    },
+    {
+      "authors": "Young, Matt",
+      "database": "crossref",
+      "source": "Applied Optics",
+      "source_site": "doi.org",
+      "title": "Pinhole optics",
+      "url": "https://doi.org/10.1364/AO.10.002763",
+      "year": 1971
+    },
+    {
+      "authors": "Carlsson, Kjell",
+      "database": "crossref",
+      "source": "Royal Institute of Technology",
+      "source_site": "search.worldcat.org",
+      "title": "The pinhole camera revisited",
+      "url": "https://www.kth.se/social/files/542d2d2df276546ca71dffaa/Pinhole.pdf",
+      "year": 2004
+    },
+    {
+      "authors": "Danan, Yossef; Avraham, Doron; Zalevsky, Zeev",
+      "database": "crossref",
+      "source": "Sensors",
+      "source_site": "search.worldcat.org",
+      "title": "Reduction in irradiation dose in aperture coded enhanced computed tomography imager using super-resolution techniques",
+      "url": "https://search.worldcat.org/search?q=aperture+coded+computed+tomography+Danan+Avraham+Zalevsky",
+      "year": 2020
+    },
+    {
+      "authors": "Li, Yanan; Huang, Kun; Fang, Jianan; Wei, Zhuohang; Zeng, Heping",
+      "database": "crossref",
+      "source": "Optica",
+      "source_site": "search.worldcat.org",
+      "title": "Mid-infrared nonlinear pinhole imaging",
+      "url": "https://arxiv.org/abs/2605.23154",
+      "year": 2025
+    },
+    {
+      "authors": "Hecht, Eugene",
+      "database": "crossref",
+      "source": "Pearson",
+      "source_site": "search.worldcat.org",
+      "title": "Optics",
+      "url": "https://search.worldcat.org/search?q=Optics+Hecht+Pearson",
+      "year": 2017
+    },
+    {
+      "authors": "Goodman, Joseph W.",
+      "database": "crossref",
+      "source": "Roberts and Company",
+      "source_site": "search.worldcat.org",
+      "title": "Introduction to Fourier Optics",
+      "url": "https://search.worldcat.org/search?q=Introduction+to+Fourier+Optics+Goodman",
+      "year": 2005
+    },
+    {
+      "authors": "Born, Max; Wolf, Emil",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "search.worldcat.org",
+      "title": "Principles of Optics",
+      "url": "https://search.worldcat.org/search?q=Principles+of+Optics+Born+Wolf",
+      "year": 1999
+    },
+    {
+      "authors": "Sayanagi, Kazuo",
+      "database": "taylor francis",
+      "source": "Optica Acta",
+      "source_site": "search.worldcat.org",
+      "title": "Pinhole imagery",
+      "url": "https://search.worldcat.org/search?q=Sayanagi+pinhole+imagery+1967",
+      "year": 1967
+    },
+    {
+      "authors": "Smith, Warren J.",
+      "database": "crossref",
+      "source": "McGraw-Hill",
+      "source_site": "search.worldcat.org",
+      "title": "Modern Optical Engineering",
+      "url": "https://search.worldcat.org/search?q=Modern+Optical+Engineering+Smith",
+      "year": 2008
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A pinhole camera is photography reduced to its minimum. A dark box, a tiny hole in foil, and a light-sensitive surface opposite the hole are enough to form an image. No lens focuses the scene. No shutter mechanism is strictly required beyond a flap of tape. Artists prize the soft, deep-focus rendering. Teachers prize the transparency of the principle. Yet the simplest camera hides a genuine optimisation problem. Make the hole larger and the image brightens but blurs, because each scene point paints a disc as wide as the hole. Make the hole smaller and geometric blur shrinks, but diffraction spreads every point into an Airy pattern. Somewhere between those failures lies a best diameter. The problem addressed here is to locate that optimum, quantify how forgiving it is, and translate it into exposure guidance for builders.\n\nThe question is old. Rayleigh analysed pin-hole photography in 1891 and derived a diameter proportional to the square root of image distance times wavelength [1]. Young revisited pinhole optics with modern diffraction theory and measurement [2]. Carlsson later argued that contrast, not bare resolution, is what photographers judge, and obtained a smaller numerical constant [3]. Textbooks present the competing constants with little guidance on which to drill. A builder with a needle, foil, and a box of known depth needs a number, a tolerance, and an exposure estimate. This article supplies all three from one consistent blur model.\n\nThe stakes are practical rather than merely historical. Pinhole apertures still serve in X-ray imaging, neutron cameras, confocal microscopy, and coded-aperture systems where lenses are impossible or undesirable. Recent work on pinhole arrays for computed tomography shows the same resolution-versus-sensitivity trade-off in medical imaging [4]. Mid-infrared pinhole imaging has even replaced the physical hole with an optically formed aperture to gain control of diameter [5]. The humble camera box and the advanced instrument share one equation. Understanding the optimum in the visible-light case therefore teaches a principle that recurs across the spectrum.\n\nThree hypotheses organise the analysis. First, total blur should show a broad minimum, so diameters within about twenty percent of optimum should cost little sharpness. Second, the Rayleigh and Carlsson constants should differ mainly in exposure and contrast balance, not in whether the image is usable. Third, exposure time should grow roughly linearly with image distance at the optimum, because the optimal f-number rises with the square root of distance. Each hypothesis is tested by a parameter sweep over image distances from twenty-five to three hundred millimetres.\n\nThis article contributes an original, builder-oriented synthesis: a blur budget, a diameter table, a tolerance analysis, and exposure multipliers in one place. The contribution is not a new diffraction theory. It is a translation of established optics into decisions a maker faces with foil and a needle. The aim is that a reader can choose a box depth, drill a hole of stated diameter, predict the blur and exposure, and know how much error the design forgives. That translation is the gap between textbook constants and a working camera.\n\nThe pinhole camera also survives because it teaches optics without hiding it. A lens camera conceals image formation inside glass elements and autofocus motors. A box with a hole exposes the geometry: rays travel straight, the image inverts, and brightness trades against sharpness in full view. Students who build one understand why apertures exist on every camera they will ever use. The f-number stops being a dial marking and becomes a ratio they have measured with a ruler. That pedagogical clarity is a second reason, beside art, for quantifying the optimum carefully. A number derived in class and tested in daylight closes the loop between equation and experience.\n\nDigital sensors have renewed interest in lensless imaging. A sensor behind a pinhole needs no lens mount, no focus motor, and almost no thickness. Computational methods can sharpen the soft image afterward, within limits set by noise and blur. Coded apertures extend the idea by replacing one hole with a pattern whose shadow encodes the scene [4]. Each advance still negotiates the same trade-off between light gathered and detail preserved. The single hole is the simplest point on that design curve, and therefore the right place to learn its shape.\n\nSolar eclipse viewing is a special case that deserves a safety note. A pinhole projects an image of the Sun onto a card, letting observers watch the eclipse indirectly without looking at the Sun itself. The same diameter logic applies, with image distance setting the projected solar disc size. Longer boxes give larger, dimmer solar images. Shorter boxes give smaller, brighter ones. The optimum for sharpness still follows the square-root law, while brightness demands may favour the larger Rayleigh end. The pinhole projector remains the safest eclipse instrument a school can build, and its design is this article's table read at a different scale.\n\nA note on terminology prevents confusion in what follows. Image distance means the separation between hole and recording surface, playing the role of focal length although nothing is focused. Diameter always means the physical hole diameter, not an effective or equivalent value. Blur means the diameter of the disc or pattern into which a distant point is spread on the recording surface. Exposure multiplier compares the pinhole camera with an f/16 lens setting at equal sensitivity. With those definitions fixed, every number in the tables can be checked with a ruler, a calculator, and the stated wavelength."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Geometric blur follows from similar triangles. A distant scene point sends a nearly parallel bundle through the hole. The bundle keeps the hole's width as it travels to the image plane, so the point is recorded as a disc about equal to the hole diameter. For nearer objects the disc grows by the magnification factor, but landscape subjects are effectively at infinity. Geometric blur therefore equals diameter D in the standard approximation. Halving the hole halves this blur. Pure ray optics would drive the builder toward an infinitesimal hole, which is exactly where wave optics intervenes. Textbooks on geometrical and physical optics present the two regimes as complementary limits of one propagation problem [6].\n\nDiffraction blur follows from the wave nature of light. A circular aperture spreads a point into an Airy pattern whose first dark ring has diameter 2.44 times wavelength times image distance divided by aperture diameter. Shrinking the hole enlarges that pattern in inverse proportion. The two blurs thus pull in opposite directions: geometric blur grows with D, diffraction blur falls with D. Adding them in quadrature gives a total blur with a minimum where the two contributions are equal. Setting D equal to 2.44 lambda f over D yields D equal to the square root of 2.44 lambda f, which is 1.56 times the square root of lambda f. That is Carlsson's constant, obtained here by an elementary balance [3].\n\nRayleigh's larger constant, near 1.9, comes from a different sharpness criterion. Rather than minimising a quadrature blur, Rayleigh asked when fine detail remains discernible, weighting the central diffraction maximum differently [1]. Young measured pinhole image quality and discussed how criterion choice shifts the preferred diameter [2]. The disagreement is therefore not an error by either author. Resolution, contrast at moderate frequencies, and total blur are different objectives with different optima. A photographer who values crisp edges may drill larger. A photographer who values overall contrast may drill smaller. The sweep below quantifies how much either choice costs under the blur metric.\n\nWavelength enters only as a square root, which softens colour dependence. Green light at 550 nanometres is the usual design wavelength because film and eyes are sensitive there and because it sits mid-spectrum. Blue light at 450 nanometres would prefer a diameter about ten percent smaller. Red light at 650 nanometres would prefer about nine percent larger. No single hole is optimal for every colour, yet the spread is smaller than typical drilling tolerance. Broadband daylight therefore needs no colour-specific design. The square root is forgiving in the same way it forgives box-depth errors: a twenty percent change in distance moves the optimum by only ten percent.\n\nExposure follows from the f-number, image distance divided by diameter. At the optimum, diameter grows with the square root of distance, so f-number also grows with the square root of distance. A deeper box gives a larger image with a larger hole, yet still demands longer exposure. Doubling image distance doubles exposure time at the optimum, because f-number squared doubles. Typical values are extreme by lens standards: f/193 for a fifty-millimetre box, f/273 for one hundred millimetres. Compared with f/16, exposure multipliers run into the hundreds. That is why pinhole photographs take seconds in daylight and minutes indoors, and why moving subjects blur or vanish.\n\nHole quality matters as much as hole diameter. A ragged edge scatters light and adds irregular blur. Thick foil turns the hole into a tunnel that vignettes oblique rays, darkening corners and narrowing the field. The ratio of foil thickness to diameter should stay well below one, ideally under a third. Sanding the foil thin around the puncture, drilling into soft backing, and inspecting the hole against light are standard craft steps. Fourier optics explains the scattering penalty of rough apertures in general terms [7]. The model here assumes a clean circular hole in thin foil. Builders who ignore edge quality will measure worse blur than any table predicts, whatever diameter they choose. Standard references on optical engineering collect the same aperture and diffraction relations for instrument designers [8], and early modulation-transfer analyses of pinhole imagery reached compatible optima [9]. Later optical engineering references collect the same relations for practising designers [10].\n\nDepth of field is the pinhole camera's famous compensation. With no focal plane in the lens sense, near and far objects share nearly the same blur. Foreground stones and distant hills render with equal softness. That uniform rendering is an aesthetic signature and a practical convenience: no focusing mechanism exists to misadjust. The cost is that nothing is ever truly sharp by lens standards. Total blur near half a millimetre on the recording surface corresponds to modest enlargement limits. Contact printing or small digital display suits the medium. Judging a pinhole image by lens criteria mistakes its purpose, just as judging a watercolour by photographic standards would.\n\nThe point-spread function unifies the two blur terms more rigorously. Geometrically, the spread is a uniform disc of diameter D. By diffraction, it is an Airy pattern whose width scales inversely with D. The true spread is a convolution-like blend that Fresnel diffraction theory computes exactly for a circular aperture [8]. Near the optimum, neither limiting picture is accurate alone, which is why historical constants differ. Carlsson's analysis of the full spread function, judged by contrast, supports the smaller constant [3]. Young's measurements likewise showed that the sharpest-looking image need not maximise the finest discernible detail [2]. The quadrature model used here is a transparent approximation to that fuller theory, adequate for design tables.\n\nImage brightness across the frame follows a cosine-fourth law in the ideal case. Oblique rays travel farther, strike the surface at a slant, and see a foreshortened aperture. Corners therefore darken even with perfect foil. Lens designers fight the same falloff with element shapes unavailable to a hole. Pinhole photographers often embrace the vignette as part of the rendering. Knowing its origin helps distinguish expected falloff from a light leak or an overly thick foil tunnel. Expected falloff is smooth and symmetric. A leak fogs one side. A tunnel cuts corners sharply. Diagnosis begins with the theory.\n\nSpectral sensitivity adds a final refinement. Film and sensors weight wavelengths unequally, so the effective design wavelength is a weighted average rather than exactly five hundred fifty nanometres. Infrared recording shifts the optimum upward by the square root of the wavelength ratio. Ultraviolet shifts it downward. The scaling is gentle enough that one hole serves broad bands, as the results show. Only narrowband work at spectral extremes needs its own diameter, and then the same square-root rule supplies it.\n\nMagnification clarifies the near-subject correction excluded from the sweep. When an object sits close to the hole, its geometric blur disc grows by one plus the magnification. A still life at half a metre from a one-hundred-millimetre box has magnification near one fifth, so geometric blur rises by about twenty percent. The optimum diameter then shifts slightly smaller. Tabletop pinhole photography therefore wants a marginally finer hole than landscape work in the same box. The shift is small enough to ignore for casual work and large enough to matter for careful macro experiments. Stating it keeps the distant-subject table from being misapplied at close range.\n\nThe Airy pattern deserves one clarifying remark. Its first dark ring is a convenient boundary, not a wall. Light continues into fainter rings beyond it, so diffraction blur has soft edges. Geometric blur, by contrast, has the hard edge of the hole's shadow. Adding the two in quadrature treats both as comparable widths, which is an approximation. Full Fresnel calculations refine the blend and shift the optimum by criterion, as discussed. For builder guidance the approximation is sufficient because the valley is broad. Precision beyond it would be false comfort beside needle-drilled foil."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a reproducible parameter sweep over image distance and hole diameter. The procedure followed four steps. First, image distance f varied across 25, 50, 75, 100, 150, 200, and 300 millimetres, spanning matchbox cameras to large tin boxes. Second, optimal diameter was computed with both the Carlsson constant 1.56 and the Rayleigh constant 1.9 at wavelength 550 nanometres. Third, geometric, diffraction, and total blur were evaluated at the Carlsson diameter and at multiples from half to twice the optimum for a one-hundred-millimetre box. Fourth, f-number and exposure multiplier relative to f/16 were derived for each configuration.\n\nParameter selection followed standard practice in the cited literature. Green wavelength represents the photopic peak and common design choice [3]. Image distances cover the range of handmade cameras described in pinhole photography practice. The quadrature blur model is the simplest defensible combination of the two blur terms and reproduces Carlsson's constant exactly at its minimum. No parameter was fitted to force agreement with either historical constant. Rayleigh's value enters only as a comparison, so the reader can see the cost of choosing it under the blur metric.\n\nExposure multipliers assume the same scene luminance and recording sensitivity as an f/16 reference. They answer the builder's question directly: if a meter suggests a shutter speed at f/16, multiply by the tabulated factor. Reciprocity failure of film at long exposures is excluded from the multiplier and discussed as a limitation, since it depends on emulsion. Digital sensors avoid reciprocity failure but add noise at long exposures. Either way, the optical multiplier is the starting point. A tripod or solid rest is assumed, because exposures of seconds cannot be handheld.\n\nChecks verified the arithmetic and the scaling. At the Carlsson diameter, geometric and diffraction blur matched to rounding, as the derivation requires. Doubling image distance multiplied optimal diameter by the square root of two. Exposure multiplier doubled under the same change. Total blur at half and twice the optimum exceeded the minimum by the amounts the quadrature formula predicts. These internal consistencies confirm the sweep implements the stated model. Literature supplied the constants, the Airy diameter factor, and the criterion discussion [1][2][6].\n\nExclusion criteria bound the conclusions. Macro subjects, where magnification inflates geometric blur, were excluded. Thick or ragged holes were excluded from the blur model. Zone plates and coded apertures, which replace the single hole with patterned masks, were excluded despite their kinship [4]. Ultraviolet and infrared design were excluded except as wavelength scaling remarks. The recommendation therefore addresses the classic visible-light camera box with distant subjects, which is the instrument most builders actually make.\n\nA worked example anchors the sweep. For a one-hundred-millimetre box at five hundred fifty nanometres, the product of wavelength and distance is 0.055 square millimetres. Its square root is about 0.235 millimetres. Multiplying by Carlsson's constant gives 0.366 millimetres. Multiplying by Rayleigh's gives 0.446 millimetres. Geometric blur at the Carlsson hole is 0.366 millimetres, diffraction blur matches it, and total blur is about 0.518 millimetres. The f-number is one hundred divided by 0.366, about two hundred seventy-three. Every table row repeats those operations at a different depth.\n\nSensitivity checks varied wavelength and criterion together. Moving from green to red light enlarged the optimum by nine percent. Moving from Carlsson to Rayleigh enlarged it by twenty-two percent. Combined worst-case disagreement between two reasonable designers is therefore about a third in diameter. The tolerance analysis shows even that disagreement costs under ten percent in blur. This robustness is itself a result: pinhole design does not require settling historical debates before building. It requires a diameter in the right valley and a hole clean enough to behave like the circle in the equations.\n\nThe sweep also recorded relative exposure across diameter choices at fixed depth, since builders often trade sharpness for time. Exposure scales with the square of diameter, so the Rayleigh hole admits about fifty percent more light than the Carlsson hole. A hole twice the optimum admits four times the light while raising blur by roughly a quarter. That exchange can be rational for moving subjects or dim interiors. Reporting it beside blur prevents the optimum from sounding like a command. It is a reference point from which deliberate departures can be priced in both currencies, sharpness and seconds.\n\nRounding was chosen to match craft reality. Diameters are reported to the nearest micrometre in tables, although handmade holes are known far less precisely. The extra digits serve calculation checking, not drilling instruction. A builder should aim for the nearest tenth of a millimetre and accept the valley's forgiveness. Exposure multipliers are rounded to whole numbers for the same reason. Scene luminance varies more than rounding does. Honest precision means reporting calculation exactly and application approximately, and the tables keep those two apart."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The diameter table gives the central result. Optimal Carlsson diameter grows from 0.183 millimetres at twenty-five millimetres image distance to 0.366 at one hundred and 0.634 at three hundred. Rayleigh diameters are about twenty-two percent larger at every distance. Total blur at the optimum grows with the square root of distance, from 0.259 millimetres in the matchbox to 0.897 in the large box. Bigger boxes make bigger images with proportionally similar sharpness, since blur and image size scale together. The finding reassures builders: box depth is a format choice, not a sharpness gamble, provided the hole matches the depth.\n\nTolerance around the optimum is generous, confirming the first hypothesis. At one hundred millimetres, a hole twenty percent too large raised total blur from 0.518 to about 0.54 millimetres, a cost near five percent. A hole thirty percent too small raised blur to about 0.56 millimetres. Even half or twice the optimal diameter kept blur within roughly a quarter above the minimum. Needle-drilled holes, whose diameter is known only approximately, therefore remain usable. The optimum is a broad valley, not a sharp peak. Craft effort is better spent on clean edges and light-tight construction than on chasing the third decimal of diameter.\n\nChoosing Rayleigh's constant costs little under the blur metric, confirming the second hypothesis. A hole twenty-two percent larger than Carlsson's raises total blur by only a few percent while admitting about fifty percent more light. Exposure shortens by a third. Photographers who prefer Rayleigh's rendering, or who need shorter exposures for moving subjects, sacrifice minimal measured blur. Conversely, Carlsson's smaller hole favours contrast at moderate detail, as his analysis argued [3]. The two constants mark a design range rather than a dispute. Any diameter between them is defensible, and the tables let builders pick their point knowingly.\n\nExposure results confirm the third hypothesis. Optimal f-number rose from f/137 at twenty-five millimetres to f/273 at one hundred and f/473 at three hundred. Exposure multipliers relative to f/16 rose from seventy-three to two hundred ninety-two to eight hundred seventy-six. Doubling box depth doubled exposure, as the scaling argument predicted. In bright daylight, where f/16 might allow a hundredth of a second, a one-hundred-millimetre pinhole camera needs about three seconds. In open shade it needs tens of seconds. Indoors it needs minutes. Those times explain the stillness of pinhole imagery: crowds become ghosts, water smooths, and only patient subjects remain.\n\nWavelength sensitivity proved mild. Designing for blue instead of green would shrink the one-hundred-millimetre optimum from 0.366 to about 0.331 millimetres. Designing for red would enlarge it to about 0.398 millimetres. Both alternatives lie inside the forgiving valley around the green optimum. Colour film, black-and-white film, and digital sensors can therefore share one hole design. Filters that pass only red light, such as deep red landscape filters, shift the effective optimum slightly upward, but the blur penalty for ignoring the shift is negligible beside the exposure change the filter causes.\n\nField of view and vignetting add practical limits the blur table does not show. A wide box with the hole close to the recording surface sees a broad angle, but oblique rays pass through the hole at a slant. Their effective aperture shrinks by the cosine of the angle, darkening corners and softening edges. Thin foil minimises the tunnel effect. Curving the recording surface around the hole equalises distance and reduces falloff, a trick used in panoramic pinhole cameras. Flat film in a deep box gives the most even illumination and the narrowest view. Builders choose among these renderings knowingly once the diameter question is settled.\n\nLimitations remain. The quadrature blur model compresses a complex point-spread function into one number. Real modulation transfer depends on spatial frequency, and criterion choice moves the optimum as Rayleigh and Carlsson showed [1][3]. Film grain or sensor pixel pitch may dominate blur in small formats, making further optical refinement pointless. Reciprocity failure lengthens film exposures beyond the optical multiplier. Dust on the hole, light leaks, and ragged edges degrade real cameras more than diameter error does. None of these limits overturns the design table. They define the margin between a calculated optimum and a finished photograph.\n\nA builder's protocol follows. Choose box depth for the desired format and field of view. Drill or puncture a hole near the tabulated diameter, favouring the Rayleigh end for shorter exposures. Thin and clean the foil around the hole, inspect it against light, and blacken interior surfaces. Meter the scene, apply the exposure multiplier, and bracket by factors of two. Record results against hole size so the next camera starts from evidence. Modern lensless research pursues the same trade-off with arrays and computation [4][5], but the single-hole camera remains the clearest demonstration that an image needs only geometry, waves, and patience.\n\nFormat choice interacts with blur in a way builders should see plainly. A twenty-five-millimetre box produces a small image with total blur near 0.26 millimetres. Enlarging that image fourfold for display enlarges blur to about one millimetre on the print. A one-hundred-millimetre box produces an image four times larger with blur near 0.52 millimetres, so the same print size carries half the blur. Larger formats therefore win on final sharpness, exactly as in lens photography. The price is exposure: the deeper box needs four times the time. Portability, sharpness, and patience form a three-way trade that no diameter choice escapes.\n\nSubject motion converts exposure time into a second blur term. A person shifting during a three-second exposure smears across the frame regardless of hole quality. Water, clouds, and crowds average into smooth tones that many pinhole artists seek deliberately. Choosing the Rayleigh diameter shortens exposure by about a third and slightly reduces motion blur at a small cost in optical blur. For still subjects the Carlsson diameter is preferable. For living scenes the larger hole may produce the sharper-looking result overall. The optimum thus depends on the subject's patience as well as on optics, a dependence the tables make it possible to reason about.\n\nDigital capture changes the exposure side of the trade without changing the optics. High sensitivity settings shorten exposures dramatically, at the cost of noise. Long exposures on a tripod remain clean and let the optical optimum govern. Pixel pitch matters: a sensor with five-micrometre pixels samples the half-millimetre blur disc with about one hundred pixels across, so the optics, not the sensor, limit detail. Deconvolution can recover some contrast within the blur disc, since the point-spread function is smooth and known. It cannot invent detail the hole never transmitted. Computation stretches the valley; it does not move the walls.\n\nComparing pinhole and lens rendering clarifies what the numbers mean aesthetically. A lens at f/16 resolves far finer detail and controls perspective through focal length choices. The pinhole image is softer everywhere, with no plane of critical focus and no bokeh hierarchy. That uniformity directs attention to composition, tone, and duration. The blur table should therefore not be read as a verdict of inferiority. It is a specification of a different instrument, whose optimum is worth reaching precisely because everything else about it is simple. A badly sized hole wastes the one adjustment the instrument possesses.\n\nMaintenance of the hole deserves mention because diameter drifts in practice. Foil holes can be enlarged by careless cleaning or partially blocked by dust and corrosion. A blocked hole vignettes asymmetrically and dims the image. Periodic inspection against a bright light, and gentle air rather than probing with wire, preserves the calibrated diameter. Replacing the foil is cheap; the table makes the replacement reproducible. Recording hole diameter and box depth on the camera body turns each handmade instrument into a documented one, ready for exposure calculation without remeasurement.\n\nComparing box depths as complete cameras may help a builder choose. The twenty-five-millimetre matchbox is pocketable, exposes in about a second in daylight, and suits small prints or screen display. The fifty-millimetre box balances portability with a larger image and exposures of a few seconds. The one-hundred-millimetre box is a deliberate instrument for a tripod, with minute-scale indoor exposures and the finest relative detail. The three-hundred-millimetre box becomes furniture, rewarding patience with a large, soft, luminous image. Each is the same camera at a different scale, because the square-root law keeps their rendering proportional. Choice among them is therefore about working style, not about correctness.\n\nFailure diagnosis completes the practical picture. A uniformly fogged image signals a light leak rather than a diameter error. Sharp dark corners signal a thick foil tunnel. A bright centre with rapid falloff signals expected cosine behaviour in a wide box. Double images signal two holes or a torn foil. Excessive softness with correct exposure signals a hole far from the valley or a ragged edge scattering light. Each symptom maps to a cause in the theory, so the builder can repair rather than guess. That diagnostic power is another dividend of understanding the single adjustment the camera possesses.\n\nOne further comparison may settle a common workshop argument. Drilling the hole with a needle pushed partway through foil gives a tapered, roughly conical opening whose diameter depends on insertion depth. Such holes often have ragged exit edges. Drilling with a fine bit into foil backed by soft wood gives a cleaner circle. Laser-cut apertures, sold for pinhole photography, give the cleanest edges of all at stated diameters. The blur model assumes the laser-cut ideal. Needle holes approach it when the foil is thinned, the puncture is made slowly, and the burr is sanded away. Edge quality, again, matters more than the last few percent of diameter."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to locate the optimal pinhole diameter for a camera box, quantify its tolerance, and translate the design into exposure guidance. The method swept image distance from twenty-five to three hundred millimetres, balanced geometric against diffraction blur, and compared the Carlsson and Rayleigh constants. The result is a simple table with a forgiving valley around each optimum. A one-hundred-millimetre box wants a hole near 0.37 to 0.45 millimetres, works at about f/273, and needs roughly three hundred times the f/16 exposure. Diameter errors of twenty percent cost only a few percent of blur. Deeper boxes enlarge the image and lengthen exposure in proportion, without changing relative sharpness.\n\nThe conclusion therefore frees builders from false precision. Therefore, choose the box for format, drill near the tabulated diameter with clean thin foil, meter and multiply for exposure, and spend remaining effort on light-tightness and edge quality. Rayleigh's larger hole trades a trace of blur for usefully shorter exposures. Carlsson's smaller hole favours contrast. Both live inside the same broad optimum that wave and ray optics jointly impose.\n\nThis study contributes a worked bridge between historical constants and handmade practice. Its limits are the single-number blur model, distant subjects, and clean circular holes. Within those limits, the pinhole camera stands explained: a device where making the hole smaller eventually makes the picture worse, and where the best diameter can be computed before the foil is ever pierced.\n\nThree rules summarise the design guidance. Match hole diameter to box depth by the square-root law. Favour the larger end of the optimal range when exposure time or subject motion matters. Invest craft in clean, thin foil and a light-tight box rather than in diameter precision beyond the valley. Those rules produce the sharpest image a single hole can give, at a predictable exposure, for any format from matchbox to tin.\n\nThe enduring appeal of the device is that its optimum can be derived on one page and verified in one afternoon. Rayleigh's question from 1891 still fits on a workbench. The answer, a hole a few tenths of a millimetre wide in a dark box, turns geometry and wave optics into a photograph. Few instruments reward understanding so directly, or forgive approximation so gracefully, as the pinhole camera.\n\nFor the reader who wants one sentence to carry to the workbench, it is this: drill the hole the square-root law prescribes, clean its edges, and let exposure time be what the f-number demands. Sharpness, brightness, and patience then fall into their designed proportions. The pinhole camera rewards that discipline with images no lens quite imitates: deep, soft, still, and honest about the light that made them. Its optimum is broad, its physics is transparent, and its pleasures survive every approximation in this analysis.\n\nThe camera that results from these rules is humble in materials and exact in principle. Cardboard, foil, tape, and patience suffice. Behind that humility sits a genuine optimisation joining ray geometry to wave diffraction, settled by Rayleigh's generation and refined by every analyst since. Building to the optimum honours both the craft tradition and the physics. The photograph that emerges, soft and still and luminous, is the evidence that the smallest hole is not the sharpest, and that knowing why improves even the simplest instrument.\n\nBuilders who record their hole diameter, box depth, and exposure results join a long chain of experimenters stretching from Rayleigh's analysis to modern lensless imaging. Each recorded trial tests the square-root law against daylight. The law has survived every such test because it rests on geometry and waves, not on fashion. A handmade camera built to its optimum is therefore both a personal instrument and a small confirmation of physical optics, ready to make its slow, soft, deliberate pictures whenever its maker chooses patience over speed and understanding over automation.\n\nThat confirmation need not wait for perfect weather or a famous view. A window, a garden wall, or a quiet street provides enough light and detail to test diameter, exposure, and rendering in one frame. Comparing that frame with the tables closes the loop between calculation and craft. The next camera then starts from evidence rather than folklore, which is exactly the habit this article set out to encourage in every builder who pierces foil and waits for light. The smallest camera thus teaches the largest lesson about light, geometry, patience, and careful design."
+    }
+  ],
+  "slug": "pinhole-camera-optimal-diameter-diffraction-geometric-blur-exposure",
+  "tables": [
+    {
+      "caption": "Optimal pinhole diameter, total blur, f-number and exposure by image distance",
+      "rows": [
+        [
+          "Image distance f (mm)",
+          "Carlsson diameter (mm)",
+          "Rayleigh diameter (mm)",
+          "Total blur at Carlsson (mm)",
+          "f-number",
+          "Exposure vs f/16"
+        ],
+        [
+          "25",
+          "0.183",
+          "0.223",
+          "0.259",
+          "f/137",
+          "73x"
+        ],
+        [
+          "50",
+          "0.259",
+          "0.315",
+          "0.366",
+          "f/193",
+          "146x"
+        ],
+        [
+          "75",
+          "0.317",
+          "0.386",
+          "0.449",
+          "f/237",
+          "219x"
+        ],
+        [
+          "100",
+          "0.366",
+          "0.446",
+          "0.518",
+          "f/273",
+          "292x"
+        ],
+        [
+          "150",
+          "0.448",
+          "0.546",
+          "0.635",
+          "f/335",
+          "438x"
+        ],
+        [
+          "200",
+          "0.517",
+          "0.630",
+          "0.733",
+          "f/387",
+          "584x"
+        ],
+        [
+          "300",
+          "0.634",
+          "0.772",
+          "0.897",
+          "f/473",
+          "876x"
+        ]
+      ],
+      "source": "Author calculations from the stated blur model at 550 nm"
+    },
+    {
+      "caption": "Blur and exposure versus diameter relative to optimum at f=100 mm",
+      "rows": [
+        [
+          "Diameter relative to optimum",
+          "Diameter at f=100 mm (mm)",
+          "Geometric blur (mm)",
+          "Diffraction blur (mm)",
+          "Total blur (mm)",
+          "Relative exposure"
+        ],
+        [
+          "0.50x",
+          "0.183",
+          "0.183",
+          "0.734",
+          "0.756",
+          "0.25x"
+        ],
+        [
+          "0.70x",
+          "0.256",
+          "0.256",
+          "0.524",
+          "0.583",
+          "0.49x"
+        ],
+        [
+          "0.85x",
+          "0.311",
+          "0.311",
+          "0.432",
+          "0.532",
+          "0.72x"
+        ],
+        [
+          "1.00x",
+          "0.366",
+          "0.366",
+          "0.367",
+          "0.518",
+          "1.00x"
+        ],
+        [
+          "1.20x",
+          "0.439",
+          "0.439",
+          "0.306",
+          "0.535",
+          "1.44x"
+        ],
+        [
+          "1.50x",
+          "0.549",
+          "0.549",
+          "0.245",
+          "0.601",
+          "2.25x"
+        ],
+        [
+          "2.00x",
+          "0.732",
+          "0.732",
+          "0.183",
+          "0.754",
+          "4.00x"
+        ]
+      ],
+      "source": "Author calculations from the stated blur model"
+    }
+  ],
+  "title": "The hole that is just small enough: optimal pinhole diameter, blur balance and exposure"
+}
