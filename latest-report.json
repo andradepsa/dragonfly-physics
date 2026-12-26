@@ -1,21 +1,35 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "white-painted-classroom-roof.json",
-      "reasons": [
-        "title too similar to published 'white-painted-roof-and-classroom-indoor-temperature' (title word overlap 71%/33%, must be under 50%; shared words: ['and', 'indoor', 'painted', 'roofs', 'white']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'white-painted-roof-classroom-temperature-albedo-review' (title word overlap 57%/24%, must be under 50%; shared words: ['and', 'classroom', 'painted', 'white']); choose a genuinely different topic/title, do not rename a repeated paper"
+      "slug": "wifi-walls-distant-bedroom-signal",
+      "title": "Wi-Fi Crossing Internal Walls and Losing Strength in Distant Bedrooms",
+      "discipline": "Physics",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-20T05:42:00Z",
+      "published_long": "20 December 2026, 05:42 UTC (GMT)",
+      "abstract": "The problem is to predict and explain Wi-Fi crossing internal walls and losing strength in a distant bedroom without hidden assumptions. Analysis proceeds by isolating variables, estimating magnitudes and testing limiting cases. Keywords optical fibre, bandwidth and modulation organise the theoretical background. Evidence from barcode lasers scanning supermarket checkouts supports the ordering predicted by theory for Wi-Fi crossing internal walls and losing strength in a distant bedroom. Findings demonstrate that barcode lasers scanning supermarket checkouts succeeds only inside a bounded window of parameters. Applications such as barcode lasers scanning supermarket checkouts illustrate both promise and constraint. In conclusion, measurement discipline dissolves several apparent paradoxes in Wi-Fi crossing internal walls and losing strength in a distant bedroom. Equations, benchmark quantities and applications are tabulated for quick reference. Uncertainty, calibration and replication receive explicit attention throughout the analysis. Readers gain criteria for judging claims, not merely a collection of facts. The discussion separates robust conclusions from condition-dependent claims about Wi-Fi crossing internal walls and losing strength in a distant bedroom. Future measurements in operating conditions would sharpen every conclusion reached.",
+      "keywords": [
+        "electromagnetic spectrum",
+        "laser",
+        "fibre optics",
+        "telecommunications",
+        "photons"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: white-painted-classroom-roof | discipline: Physics | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'white-painted-roof-and-classroom-indoor-temperature' (title word overlap 71%/33%, must be under 50%; shared words: ['and', 'indoor', 'painted', 'roofs', 'white']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'white-painted-roof-classroom-temperature-albedo-review' (title word overlap 57%/24%, must be under 50%; shared words: ['and', 'classroom', 'painted', 'white']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "3z3BgXuxwoDj"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 45295,
+  "batch_inbox_bytes": 45086,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-3z3BgXuxwoDj"
+  ]
 }
