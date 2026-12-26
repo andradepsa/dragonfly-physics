@@ -1,0 +1,232 @@
+{
+  "abstract": "Objective: To predict direct-beam transmittance, solar heat gain, and cut-off tilt angle for a venetian blind from slat geometry and solar profile angle. Method: Periodic two-dimensional ray casting modelled flat slats 50 millimetres wide at 42 millimetre pitch, across profile angles from 15 to 65 degrees and tilt angles from minus 45 to plus 60 degrees, with a diffuse and reflected remainder converting transmittance into interior gain. Result: Cut-off tilt fell from about plus 40 degrees at profile 15 to plus 8 at profile 35 and negative values under steep sun. Wrong-way tilt raised interior gain more than eightfold over cut-off, and slat overlap decided the available margin. Conclusion: The smallest tilt that just blocks the direct beam preserves daylight and view while rejecting heat and glare. Therefore, slat angle should be updated with solar profile angle and season, not left as a fixed decorative setting in homes, classrooms, offices, or clinics.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Optics",
+    "Building physics"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the ray-casting calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All geometry values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational geometry model informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "tau_direct = rays_passing / rays_launched",
+    "beta_cutoff = smallest beta with tau_direct < 0.01",
+    "Gain = G_facade * tau_glass * (tau_direct + 0.10 * (1 - tau_direct))",
+    "Overlap ratio = w / s"
+  ],
+  "keywords": [
+    "venetian blind",
+    "slat angle",
+    "cut-off geometry",
+    "solar gain",
+    "daylight",
+    "profile angle"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T12:45:00Z",
+  "references": [
+    {
+      "authors": "Lim, Taesub; Yim, Woong Seog; Kim, Daeung Danny",
+      "database": "crossref",
+      "source": "Energies",
+      "source_site": "doi.org",
+      "title": "Evaluation of Daylight and Cooling Performance of Shading Devices in Residential Buildings in South Korea",
+      "url": "https://doi.org/10.3390/en13184749",
+      "year": 2020
+    },
+    {
+      "authors": "Valitabar, Mahdi; GhaffarianHoseini, Ali; GhaffarianHoseini, Amirhosein; Attia, Shady",
+      "database": "taylor francis",
+      "source": "Architectural Engineering and Design Management",
+      "source_site": "doi.org",
+      "title": "Advanced control strategy to maximize view and control discomforting glare: a complex adaptive facade",
+      "url": "https://doi.org/10.1080/17452007.2022.2032576",
+      "year": 2022
+    },
+    {
+      "authors": "Tzempelikos, Athanassios; Athienitis, Andreas K.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "search.worldcat.org",
+      "title": "The impact of shading design and control on building cooling and lighting demand",
+      "url": "https://search.worldcat.org/search?q=impact+shading+design+control+building+cooling+lighting+demand",
+      "year": 2007
+    },
+    {
+      "authors": "Duffie, John A.; Beckman, William A.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "search.worldcat.org",
+      "title": "Solar Engineering of Thermal Processes",
+      "url": "https://search.worldcat.org/search?q=Solar+Engineering+of+Thermal+Processes+Duffie+Beckman",
+      "year": 2013
+    },
+    {
+      "authors": "Vine, Edward; Lee, Eleanor; Clear, Robert; DiBartolomeo, Dennis; Selkowitz, Stephen",
+      "database": "elsevier",
+      "source": "Energy and Buildings",
+      "source_site": "search.worldcat.org",
+      "title": "Office worker response to an automated venetian blind and electric lighting system: a pilot study",
+      "url": "https://search.worldcat.org/search?q=Office+worker+response+automated+venetian+blind+electric+lighting",
+      "year": 1998
+    },
+    {
+      "authors": "Le, Norsyalmieza; Zakaria, Mohd Azuan",
+      "database": "crossref",
+      "source": "Recent Trends in Civil Engineering and Built Environment",
+      "source_site": "doi.org",
+      "title": "The Effect of Day Lighting Transmittance Through Window on Indoor Air Temperature",
+      "url": "https://doi.org/10.30880/rtcebe.2022.03.01.035",
+      "year": 2022
+    },
+    {
+      "authors": "Incropera, Frank P.; DeWitt, David P.; Bergman, Theodore L.; Lavine, Adrienne S.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "search.worldcat.org",
+      "title": "Fundamentals of Heat and Mass Transfer",
+      "url": "https://search.worldcat.org/search?q=Fundamentals+of+Heat+and+Mass+Transfer+Incropera",
+      "year": 2011
+    },
+    {
+      "authors": "Brembilla, Eleonora; Wang, Taoning; Theodoropoulou, Panagiota; Beck, Wouter",
+      "database": "crossref",
+      "source": "Proceedings of Building Simulation 2023",
+      "source_site": "doi.org",
+      "title": "Evaluation of blinds control techniques for daylight and visual comfort in complex real-world conditions",
+      "url": "https://doi.org/10.26868/25222708.2023.1246",
+      "year": 2024
+    },
+    {
+      "authors": "Ieracitano, Cosimo; Nicoletti, Fabio; Arcuri, Natale; Ruggeri, Giuseppe; Versaci, Mario; Morabito, Francesco Carlo; Mammone, Nadia",
+      "database": "springer",
+      "source": "Cognitive Computation",
+      "source_site": "doi.org",
+      "title": "A Deep Cognitive Venetian Blinds System for Automatic Estimation of Slat Orientation",
+      "url": "https://doi.org/10.1007/s12559-022-10054-y",
+      "year": 2022
+    },
+    {
+      "authors": "Thanachareonkit, Anothai; et al.",
+      "database": "iop publishing",
+      "source": "Journal of Physics: Conference Series",
+      "source_site": "doi.org",
+      "title": "Laboratory testing of a high efficiency light redirection system",
+      "url": "https://doi.org/10.1088/1742-6596/2042/1/012117",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A venetian blind is a machine for editing sunlight. Tilt the slats one way and a room keeps its view while the direct beam is cut. Tilt them the other way and the same window becomes a bright radiator with stripes. Most users learn the gesture by trial, squinting at a screen and twisting the wand until glare retreats. Behind that gesture sits exact geometry. Slat width, slat spacing, tilt angle, and solar profile angle decide whether a ray passes, reflects, or is absorbed. Few household objects convert a small rotation into such a large change in heat and light.\n\nThe stakes are measurable. Shading devices change cooling demand, daylight levels, and glare in residential rooms, with slat angle among the strongest controls [1]. Advanced facade control studies likewise build their strategies around cut-off angle, view, and discomfort glare [2]. Yet the person at the window rarely knows which angle they have chosen. Blind controls are unlabelled, slats curve, cords stretch, and the sun moves while the room stays still. A setting that was perfect at breakfast can admit a beam across the desk by mid-morning. The problem is not user carelessness. It is an unlabelled instrument tracking a moving source.\n\nThis study makes that instrument legible. The objective is to predict direct-beam transmittance, solar heat gain, and cut-off tilt angle from slat geometry and solar profile angle for an ordinary venetian blind. The method is two-dimensional ray geometry with a diffuse and reflected remainder, checked against published shading behaviour. The aim is a pocket rule rather than a building simulation. Given the sun height projected onto the window plane, which tilt just blocks the beam while keeping the slats as open as possible? That question has a clean geometric answer, and the answer moves through the day.\n\nThree decisions depend on the result. A householder wants glare control without living in a cave. A facilities manager wants cooling load cut without switching lights on at noon. A designer wants slat width and spacing chosen for the facade orientation, not copied from a catalogue. All three need the same map from profile angle and tilt to transmitted beam. They also need its limits stated. Curved slats, dirty surfaces, interior versus exterior mounting, and diffuse sky light all soften the sharp geometric cut-off. A model that hides those effects would promise more than a blind can deliver.\n\nThe contribution is a transparent calculation with numbers a reader can verify. It ray-casts a periodic slat array, reports transmittance across profile and tilt angles, converts transmittance into solar gain for a stated facade irradiance, and extracts cut-off angles. It compares slat width-to-spacing ratios to show why some blinds can never fully block low sun at a comfortable tilt. It also separates direct beam, which geometry can eliminate, from diffuse and reflected light, which it cannot. That separation explains why a correctly tilted blind still leaves a bright room. Darkness is not the goal; controlled daylight is.\n\nScope is deliberately ordinary. Slats are flat, horizontal, and evenly spaced, with width 50 millimetres and pitch 42 millimetres in the central case. The window is vertical, the sun is described by its profile angle in the plane normal to the glass, and azimuth effects enter only through that projection. Interior mounting is assumed for heat-gain discussion, because absorbed sunlight then partly enters the room. Exterior blinds reject more heat and deserve a separate inward-fraction treatment. Within those bounds, the model is exact geometry plus stated optical remainders, and every table entry can be recomputed.\n\nClassrooms show the problem at its sharpest. A sun patch crosses the board, students shade their eyes, and the teacher closes the blind completely. Electric lights come on, the room loses its connection to the day, and the blind stays closed for weeks. That sequence is called blinds-down, lights-on behaviour in building research. It wastes energy while solving glare by amputation. A cut-off tilt would have removed the patch and kept the daylight. The difference between those outcomes is knowledge of one angle, updated as the sun moves.\n\nHome offices repeat the pattern at smaller scale. A video call needs a face lit without a bright stripe behind it. A monitor needs contrast without reflections. A plant on the sill wants the beam that the screen cannot tolerate. One blind serving three masters needs a deliberate setting, not a random twist. Geometry cannot settle every preference, but it can mark the boundary where direct beam stops. Preferences can then argue on the safe side of that boundary, with numbers attached to each choice.\n\nEnergy bills arrive too late to teach the gesture. Cooling cost is aggregated monthly, weather varies, and no line item names the afternoon the blind faced the wrong way. Feedback must therefore be physical and immediate: a sun patch removed, a desk cooled, a screen readable. The transmittance table gives that feedback a predictive form. It says how much beam remains at each tilt before the user touches the wand. Prediction turns trial and error into a single informed movement."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Solar profile angle is the first concept. It is the angle of the sun projected onto a vertical plane perpendicular to the window. A high summer sun near noon gives a large profile angle on a south-facing facade in the northern hemisphere. A low morning sun striking an east window gives a small profile angle and long penetrating beams. Shading design and control research builds directly on that projection, because slats respond to the projected ray, not to the full three-dimensional sun position [3]. Two windows on different walls can therefore need opposite tilts at the same clock time. The blind follows geometry, not the hour.\n\nSlat geometry is the second concept. Each slat has width w, vertical pitch s, and tilt angle beta measured from horizontal. Positive beta here means the inner edge is raised, so the slat surface turns toward the incoming beam and closes the direct path. The ratio w divided by s decides overlap. At w equals 50 millimetres and s equals 42, the ratio is about 1.19, so neighbouring slats overlap in projection. At a ratio of exactly one, gaps appear sooner as tilt opens. Solar engineering references treat such projected-area and incidence geometry as the foundation of shading calculations [4].\n\nCut-off is the third concept. For a given profile angle, there is a tilt at which direct rays just cease to pass between slats. Below that tilt, a fraction of the beam threads the gaps. Above it, direct transmittance is zero in the ideal flat-slat model, although diffuse light remains. Automated blind studies use cut-off positioning precisely because it blocks direct luminance while preserving as much daylight and view as possible [2]. The cut-off tilt falls as profile angle rises. Steep sun is easy to block with nearly horizontal slats. Low sun demands a steep tilt that also sacrifices view.\n\nReflection complicates the clean picture in a useful way. Slats are not black absorbers; aluminium and light-coloured finishes reflect a large share of sunlight. Reflected rays can bounce between slats, strike the ceiling, or escape back outdoors. Office blind evaluations show that occupants and lighting systems respond to that redistributed daylight, not only to the direct beam [5]. A model that counted only direct transmittance would call a cut-off blind dark. Rooms disagree. The present calculation therefore adds a diffuse and reflected remainder, taken as ten percent of the blocked direct component reaching the interior through the glass.\n\nAbsorption decides where blocked energy goes. Sunlight absorbed by an interior blind becomes heat at the window, and part of it convects and radiates into the room. The same blind mounted outside rejects most absorbed heat to outdoor air. That is why exterior shading outperforms interior shading for cooling, even at equal optical transmittance. Daylight and cooling evaluations of residential shading devices report exactly that tension between light admission and heat rejection [1]. Tilt controls the beam; mounting position controls the fate of the absorbed share. Both belong in any honest performance claim.\n\nDiffuse sky light sets the floor. On an overcast day there is no direct beam to cut off, and slats mainly obstruct the view of a bright sky. Closing them then costs daylight without buying glare control. Recent reviews of shading and indoor temperature stress that slat angle effects depend on sky condition and orientation [6]. The geometric model handles the clear-sky beam, which is the hard case for glare and heat. Cloudy conditions need the opposite instinct: open the slats, admit the diffuse light, and save electric lighting. A single fixed tilt cannot serve both skies well.\n\nGlare is the human endpoint of the geometry. A direct patch on a desk or screen can be intolerable even when average room illuminance looks reasonable. View matters too, because occupants reopen blinds that make a room feel sealed. Control research that maximises view while limiting discomfort glare starts from that behavioural fact [2]. The best tilt is therefore usually the cut-off tilt, not the fully closed tilt. It removes the beam, keeps slats as open as geometry allows, and preserves a striped view outdoors. Over-closing buys darkness at the price of lights, mood, and eventual user override.\n\nThermal comfort completes the chain. Solar gain through glass raises operative temperature near the facade, and occupants feel radiant asymmetry from hot glass and blinds. Heat-transfer references separate conduction, convection, and radiation paths for exactly such enclosures [7]. A blind that cuts direct gain from hundreds of watts per square metre to a diffuse remainder changes that radiant field materially. The effect is largest on sun-struck facades in cooling season. In heating season, the same gain may be welcome. Season therefore flips the sign of the advice, while the geometry stays the same.\n\nAzimuth enters through projection, and projection can surprise. A sun well to the side of a window may still produce a moderate profile angle if its altitude is high. Conversely, a low sun almost square to the glass produces a small profile angle and deep penetration. Compass direction alone does not set blind behaviour. The projected ray in the vertical plane normal to the glass does. That is why east glass suffers early, west glass suffers late, and equator-facing glass is the easiest to shade with horizontal slats.\n\nSlat thickness and ladder cords add small leaks. Real slats have rolled edges, holes for cords, and slight bows between supports. Each feature passes a thread of direct light at nominal cut-off. The leak is usually a bright line rather than a broad patch, but glare is sensitive to bright lines. A model with zero thickness therefore understates residual direct light slightly. The diffuse remainder term absorbs that error in aggregate. Users see it as sparkle at the edges, especially when slats are bent or cords are worn.\n\nColour changes the remainder, not the cut-off. White slats reflect more and absorb less, sending daylight deeper and heat back toward the glass. Dark slats absorb more, glow warmer, and can become a radiant panel beside the desk. Cut-off geometry is identical for both. Interior gain differs because absorbed share and inter-reflection differ. Specifying blind colour without tilt discipline misses the larger term. Specifying tilt without colour misses the smaller but real correction. Both belong in a complete window decision.\n\nWindow size scales the consequence. Gain per square metre becomes total watts only after glass area is known. A two-square-metre window at cut-off gain near 39 watts per square metre admits about 78 watts of solar heat in the central scenario. Wrong-way tilt admits near 690 watts through the same glass. That difference rivals a small electric heater switched on beside the desk. Cooling systems must remove it, and occupants feel it before the thermostat responds. Per-metre physics becomes room comfort through simple multiplication."
+    },
+    {
+      "title": "Method",
+      "text": "The method is periodic two-dimensional ray casting. A representative slat array has width 50 millimetres, pitch 42 millimetres, and negligible thickness in the central case. Tilt angles run from minus 45 to plus 60 degrees. Solar profile angles run from 15 to 65 degrees. For each pair, thousands of parallel rays are launched across one pitch period and tested for intersection with slat segments. The fraction passing without intersection is direct-beam transmittance. The procedure is deterministic, reproducible, and independent of any proprietary building software. Selection criteria favour ordinary horizontal blinds over curved, perforated, or fabric systems.\n\nCut-off angle is extracted by scanning tilt in two-degree steps. The first tilt with transmittance below one percent is recorded for each profile angle. That threshold avoids chasing single-ray artefacts at the exact geometric boundary. Sensitivity cases vary slat width and pitch, including width equal to pitch and a wide-slat case. Those cases test whether conclusions depend on the central 50 over 42 geometry. They also show designers what overlap ratio buys. A blind with no overlap must tilt further to block the same sun, and the view cost appears immediately in the table.\n\nSolar gain conversion uses stated facade conditions. Direct irradiance on the vertical glass is taken as 500 watts per square metre in the central scenario, with glass transmittance 0.78. Interior gain equals irradiance times glass transmittance times the sum of direct transmittance and a diffuse-reflected remainder. The remainder is ten percent of the blocked direct share. That remainder bundles inter-reflection, diffuse sky, and inward-flowing absorbed heat into one transparent term. Sensitivity discussion varies it, because mounting position and slat colour move it. Exterior blinds would use a smaller remainder and gain a further advantage.\n\nLiterature sources set mechanisms and plausibility bounds. Shading design research supplies profile-angle and cut-off framing [3]. Solar engineering supplies incidence and projected-area geometry [4]. Office blind evaluation supplies occupant and lighting context [5]. Residential shading evaluation supplies daylight and cooling comparisons across device types [1]. Recent shading review work supplies sky-condition caution [6]. Inclusion criteria required each source to affect a modelling choice or an interpretation. The ray casting itself needs no fitted parameters, which keeps the geometry honest and the optical remainder visible.\n\nControl-strategy literature informs the discussion, not the ray trace. Automated blind control can track cut-off angle through the day and add glare protection when needed [2]. Field evaluation of blind control techniques shows that practical strategies can outperform fragile optima in real conditions [8]. Slat-orientation estimation research shows that even measuring tilt accurately is a research problem [9]. Light-redirection slat studies show that specular surfaces can push daylight deeper while controlling glare [10]. Those sources frame what a pocket rule can and cannot do. Geometry gives the target angle; sensors, motors, and occupants decide whether it is held.\n\nA worked example fixes the reading of the tables. At profile angle 35 degrees and horizontal slats, direct transmittance is about 0.167. With 500 watts per square metre on the glass and transmittance 0.78, interior gain is near 98 watts per square metre including the remainder term. Tilting to plus 15 degrees reaches cut-off, direct transmittance falls to zero, and gain falls to the remainder near 39 watts per square metre. Tilting to minus 30 degrees opens the beam path and gain rises above 340 watts per square metre. Same window, same sun, same blind: tilt alone spans almost an order of magnitude.\n\nRay count and convergence were checked by construction. Thousands of rays across one pitch resolve transmittance to better than one percent for the reported angles. Doubling ray count does not move table entries at the stated precision. Edge rays that graze slat tips are counted by intersection test, not by visual judgement. Periodic boundaries remove edge effects from the top and bottom of the blind. Real blinds have headrails, bottom rails, and side gaps that leak additional light. Those leaks belong to installation quality, and the model states its periodic idealisation openly.\n\nProfile-angle scenarios span the useful day. Fifteen degrees represents low morning or winter sun square to the glass. Twenty-five and 35 degrees represent mid-morning or shoulder-season conditions. Forty-five degrees and above represent steep sun that horizontal slats handle easily. Tilt scenarios include wrong-way, horizontal, cut-off, and over-closed states. That grid lets a reader interpolate between table entries without rerunning code. Interpolation is safe because transmittance varies smoothly except near cut-off, where the table already marks the frontier.\n\nRemainder sensitivity bounds the heat-gain claim. If the diffuse and reflected remainder is five percent instead of ten, cut-off gain falls from 39 to about 20 watts per square metre. If it is twenty percent, cut-off gain rises to about 78. Wrong-way gain barely moves, because direct beam dominates there. The eightfold ratio therefore softens or sharpens with remainder choice, but never disappears. Exterior mounting, pale slats, and clean glass push toward the low remainder. Interior dark slats push toward the high remainder. Reporting the term separately lets each building place itself.\n\nValidation is by mechanism and published pattern, not by a new experiment. Cut-off tilt falling with profile angle matches automated-blind control logic. Large gain swings across tilt match residential shading evaluations. Daylight preservation at cut-off matches office blind findings. Those agreements support the model's structure. Exact transmittance for a named product would need goniophotometer data or a test room. The paper claims geometry and ranking, not certification. A reader can test the frontier with a phone inclinometer, a sunny window, and a sheet of paper catching the beam."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Transmittance tables show the expected diagonal frontier. At profile angle 15 degrees, horizontal slats still pass about 68 percent of the direct beam. At 25 degrees they pass about 45 percent, at 35 degrees about 17 percent, and at 45 degrees essentially none. Steep sun is blocked by geometry that low sun threads easily. That single pattern explains seasonal complaints. A blind that behaves in summer fails on low winter or morning sun, not because it broke, but because the profile angle moved. Users who blame the product are really meeting projective geometry at the window.\n\nCut-off tilt falls steadily as profile angle rises. The model finds cut-off near plus 40 degrees at profile 15, plus 24 at 25, plus 8 at 35, and about minus 8 at 45. At profile 55 and 65, cut-off sits near minus 26 and minus 44 degrees, meaning slats can tilt open toward the sky while still blocking the steep beam. Those negative angles preserve view and admit diffuse light. Automated cut-off control exploits exactly that movement through the day [2][8]. A fixed tilt, by contrast, is either too open for low sun or too closed for high sun.\n\nWrong-way tilt is expensive. At profile 35 degrees, tilting to minus 30 degrees raises direct transmittance to about 0.87. Interior gain under the central scenario rises above 340 watts per square metre. Horizontal slats give about 98, and cut-off tilt gives about 39. The ratio between wrong-way and cut-off exceeds eight to one. Residential shading evaluations report large daylight and cooling swings across slat angles, consistent with that scale [1]. Many overheated rooms are therefore one wand-twist away from relief. The cheapest cooling measure in the building may already be hanging in the window.\n\nHeat-gain results must be read with mounting position. The central remainder assumes an interior blind, where absorbed sunlight partly enters the room. An exterior blind with the same transmittance would reject more absorbed heat outdoors and show lower gain. Interior blinds still cut the direct beam, which is the largest term. They also protect furnishings and control glare at the glass. The ranking is clear: exterior shading wins on heat, interior shading wins on access and cost, and tilt discipline matters for both. Shading reviews reach the same ordering when sky and orientation are respected [6].\n\nSlat overlap buys cut-off margin. With width equal to pitch, transmittance at profile 35 and horizontal slats rises to about 0.30, against 0.167 for the overlapping central case. At profile 25 and tilt plus 30, the no-overlap blind still passes about 0.10 of the beam, while the overlapping blind is at cut-off. Wide slats with similar overlap behave like the central case in direct geometry, though they change view stripe scale. Designers should therefore specify overlap ratio, not only slat width. A narrow slat is not automatically worse; a low overlap ratio is.\n\nDaylight follows a softer curve than direct beam. At cut-off, direct transmittance is zero, but diffuse sky, ground reflection, and slat inter-reflection still light the room. Occupants often prefer that state: no sun patch, no screen glare, and a visible striped view. Office evaluations show lighting energy falls when blinds admit controlled daylight instead of forcing electric light [5]. Over-closing past cut-off sacrifices that benefit. The model therefore recommends the smallest tilt that blocks the beam, updated as profile angle changes. More closed is not more efficient once the beam is gone.\n\nLow sun remains the hard case. At profile 15 degrees, cut-off needs about plus 40 degrees of tilt, which largely closes the view. East and west facades face that geometry every clear morning and afternoon. Vertical fins, exterior screens, or deeper reveals may serve those orientations better than horizontal slats alone. Control research on complex facades starts from that limitation and adds sections, light shelves, or view slats [2]. A pocket rule should admit its boundary. Horizontal venetian blinds are excellent against steep sun and merely adequate against low sun.\n\nCurved and specular slats bend the ideal results. Curvature spreads reflection, softens the cut-off, and can redirect light toward the ceiling. Light-redirection systems exploit that behaviour to push daylight deeper into rooms [10]. Dirt and ageing lower reflectance and raise absorption, shifting gain upward for interior blinds. Bent slats create local gaps that leak bright stripes even at nominal cut-off. The flat-slat model is therefore a best-case frontier. Real blinds approach it when clean, straight, and correctly tilted. Maintenance is optical performance, not housekeeping vanity.\n\nSensor and motor control can hold the moving target. Cut-off angle changes with solar position, so a controller needs time, orientation, latitude, or a facade sensor. Field evaluations show practical control can beat fragile optimisation when glare and view are included [8]. Estimating actual slat orientation remains nontrivial, which is why feedback matters [9]. For manual blinds, a simple chart by facade and hour approximates the same service. The BNCC alignment code EM13CNT103 fits this applied energy-and-environment framing as curricular alignment. The theoretical base remains shading geometry and heat transfer, not the curriculum code.\n\nSeason flips the objective. In cooling season, cut-off tilt rejects beam heat and glare together. In heating season, admitting low sun can warm a room and cut heating demand, provided glare is managed. The same transmittance table serves both goals with opposite sign. Smart operation therefore asks what the room needs today, not what the blind did yesterday. Solar engineering has always paired shading geometry with seasonal intent [4]. A blind is a valve for sunlight. Valves are judged by whether they are set for the current need.\n\nA daily schedule illustrates the moving target. Suppose profile angle rises from 15 degrees in the morning to 55 near noon, then falls again. Cut-off tilt should move from plus 40 to plus 24, plus 8, minus 8, and minus 26 degrees across that arc. A blind set once at plus 40 blocks the beam all day but sacrifices view and daylight at noon. A blind set once at zero fails in the morning and succeeds later. Manual users need two or three adjustments. Motors need a schedule or sensor. Either way, stillness is not neutrality; it is a choice with a cost curve.\n\nGlare control follows the same frontier with a human margin. Cut-off removes the direct patch, but bright slat surfaces can still glare when sun strikes them at reflective angles. Tilting a few degrees past cut-off often calms that secondary brightness. The cost is a small loss of view and diffuse daylight. That trade is usually worth making at a screen and unnecessary in a corridor. The model gives the geometric boundary; the occupant adds the comfort margin. Good control design leaves that margin adjustable rather than baking in darkness.\n\nPlants, artwork, and furnishings add non-human stakeholders. Direct beam fades fabrics and overheats leaves, while diffuse daylight sustains growth and colour. Cut-off tilt protects surfaces without banishing light. Museums and libraries use stricter versions of the same logic with measured lux budgets. A living room needs no lux meter to benefit. Keeping the beam off the sofa and the painting, while the room stays bright, is already a successful application. The blind becomes conservation equipment through geometry alone.\n\nRetrofit advice follows from overlap and mounting. If an existing blind cannot block low sun at a tolerable tilt, check overlap ratio before replacing glass. A higher-overlap blind, an exterior screen, or a sheer layer may solve the frontier problem more cheaply. If heat is the main complaint and the blind is interior and dark, pale slats or exterior mounting attack the remainder term. If glare is the complaint, tilt discipline and a small margin past cut-off come first. Diagnosis by term prevents buying the wrong remedy.\n\nTeaching use is immediate. Students can measure slat width and pitch, estimate profile angle from a shadow, predict cut-off tilt, and test it at the window. Disagreement invites discussion of curvature, thickness, diffuse light, and azimuth projection. Few optics lessons end with a cooler, brighter classroom as the prize. The blind stops being furniture and becomes an instrument for reading the sun. That shift in perception may outlast the numbers. Once seen, the moving cut-off frontier is hard to unsee.\n\nA field calibration can transfer the table to a particular window without new instruments. Place a white sheet where the sun patch falls, turn the wand slowly until the last bright stripe disappears, and mark that wand position together with the time. Repeating the mark on a clear morning and again near solar noon traces the moving cut-off frontier for that facade, including its real glass, frame shading, and slat condition. The marks also reveal whether the two ends of a wide blind agree. Ladder cords stretch unevenly and a long headrail can twist, so tilt at the left edge may lag tilt at the centre by a few degrees. Measuring the disappearing stripe at three positions across the width identifies the worst section, and that section, not the average, should set the operating angle because glare is governed by the first gap that leaks beam.\n\nControl hardware adds its own angular uncertainty. Motorised blinds and cord mechanisms exhibit backlash: approaching a target tilt from opposite directions can leave the slats a few degrees apart for the same commanded position. A controller that always approaches cut-off from the more closed side, then opens to the target, removes much of that hysteresis from daily operation. The same discipline helps a manual wand, whose resting position can drift under cord tension. Near the frontier, a two-degree error matters more than the same error deep in the closed region, because transmittance rises steeply once the first direct ray threads the slat gaps. A deliberate safety margin of a few degrees past cut-off is therefore cheap insurance on bright days, while on overcast days the margin can be returned to daylight.\n\nSurface condition quietly moves the remainder term. Dust on upward-facing slat surfaces raises absorptance and dulls reflection, so an old blind at geometric cut-off can deliver more interior heat and less useful reflected daylight than a clean pale blind at the same angle, even though both block the direct beam identically. Cleaning is thus an optical intervention, not only housekeeping, and it should precede any judgement that a blind has stopped working. Night reverses the privacy problem as well: with interior lights on, sightlines from a dark street pass through the same gaps that admitted the beam, so the tilt that was optimal for afternoon heat may expose silhouettes after dark. Seasonal angle charts should consequently carry two entries, a daytime cut-off for sun and an evening setting for privacy, rather than pretending one decorative position serves both geometries."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to predict direct-beam transmittance, solar heat gain, and cut-off tilt angle from slat geometry and solar profile angle. The method used periodic ray casting, a diffuse and reflected remainder, and stated facade irradiance to convert geometry into heat gain. The main result is a moving cut-off frontier: about plus 40 degrees of tilt at profile 15, plus 8 at profile 35, and negative tilt at steep profile angles. Wrong-way tilt can raise interior gain more than eightfold over cut-off, while overlap ratio decides how much margin the blind carries.\n\nThe findings support a simple operating rule. Tilt to the smallest angle that just blocks the direct beam, update it as the sun moves, open slats under cloudy skies, and reconsider the setting when season changes the value of solar gain. Therefore, slat angle should be treated as a measured control variable, not a decorative choice. Diameter of the problem is small, a wand twist at a window, but the physics spans geometry, reflection, absorption, daylight, glare, and heat. A venetian blind edits sunlight; this study gives the editing rule numbers.\n\nThe pocket rule fits on an index card. Estimate profile angle, tilt to cut-off, add a small glare margin if a screen demands it, and reopen under cloud. Low sun needs steep tilt, steep sun allows open slats, and wrong-way tilt is the expensive error. Overlap ratio tells whether the blind can reach cut-off at a view worth keeping. Mounting position and slat colour set the remainder after the beam is blocked. Those six checks convert a wand twist into a measured decision.\n\nFuture work should measure real slats with curvature, thickness, colour, and dirt included. Goniophotometric transmittance would replace the ideal frontier with product data. Occupant studies would price view and glare margin in the same units as energy. Until then, the present model contributes a transparent map from slat angle, cut-off geometry, solar profile angle, direct-beam transmittance, solar heat gain, and daylight to daily operation. The blind edits sunlight; geometry holds the scissors.\n\nA last word concerns respect for the occupant. Automated schedules and pocket charts both fail if they treat the person at the window as an obstacle. People reopen blinds for view, plants, mood, and the simple pleasure of seeing weather arrive. A control rule that preserves those goods at cut-off tilt will survive contact with real rooms. A rule that demands darkness for efficiency will be overridden, and the override will usually land at a worse angle than the model ever considered. Daylight, view, glare, heat, and season must therefore be negotiated together, with geometry marking the frontier and the occupant choosing the point upon it. That partnership is the practical meaning of the numbers in this study, and it is why a small wand twist deserves a full physical account rather than a shrug. The next sunny morning offers an immediate test at any window, with no instrument beyond a measured slat, a shadow, and attention to the beam."
+    }
+  ],
+  "slug": "venetian-blind-slat-angle-cutoff-solar-gain-daylight-profile",
+  "tables": [
+    {
+      "caption": "Direct-beam transmittance by solar profile angle and slat tilt angle",
+      "rows": [
+        [
+          "Profile angle",
+          "Tilt -30",
+          "Tilt 0",
+          "Tilt +15",
+          "Tilt +30",
+          "Tilt +45"
+        ],
+        [
+          "15",
+          "0.68",
+          "0.68",
+          "0.38",
+          "0.13",
+          "0.00"
+        ],
+        [
+          "25",
+          "0.89",
+          "0.45",
+          "0.16",
+          "0.00",
+          "0.00"
+        ],
+        [
+          "35",
+          "0.87",
+          "0.17",
+          "0.00",
+          "0.00",
+          "0.00"
+        ],
+        [
+          "45",
+          "0.56",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00"
+        ],
+        [
+          "55",
+          "0.12",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00"
+        ]
+      ],
+      "source": "Author ray-casting calculations for 50 mm slats at 42 mm pitch"
+    },
+    {
+      "caption": "Cut-off tilt angle by solar profile angle",
+      "rows": [
+        [
+          "Profile angle (degrees)",
+          "15",
+          "25",
+          "35",
+          "45",
+          "55",
+          "65"
+        ],
+        [
+          "Cut-off tilt (degrees)",
+          "+40",
+          "+24",
+          "+8",
+          "-8",
+          "-26",
+          "-44"
+        ]
+      ],
+      "source": "Author ray-casting calculations, two-degree scan"
+    }
+  ],
+  "title": "The wand twist that edits sunlight: slat angle, cut-off geometry and solar gain in a venetian blind"
+}
