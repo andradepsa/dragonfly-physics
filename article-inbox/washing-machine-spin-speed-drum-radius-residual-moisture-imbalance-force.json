@@ -1,0 +1,238 @@
+{
+  "abstract": "Objective: To quantify how spin speed and drum radius determine the water left in laundry, the drying energy that remains, and the imbalance force the machine must survive. Method: A rotating-frame model converts revolutions per minute and drum radius into centrifugal acceleration, links that acceleration to residual moisture through a logarithmic cotton calibration, and prices retained water by its latent heat. Imbalance is modelled as an eccentric wet mass whose force grows with the square of angular speed. Results: At a drum radius of 0.25 metres, raising spin from 800 to 1400 revolutions per minute lifts acceleration from about 179 to 548 times gravity, yet residual moisture falls only from about 67 to 57 percent. The drying saving is real but diminishing, while a 0.2 kilogram eccentric mass grows from about 350 newtons of imbalance force to about 1080 newtons. Conclusion: Spin speed buys dryness at a falling rate and mechanical violence at a rising rate, and therefore drum radius, load balance, and fabric type contribute as much to a good spin as the headline revolutions.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Mechanics",
+    "Fluid mechanics"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational model informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Centrifugal acceleration a = omega^2 R",
+    "Angular speed omega = 2 pi N / 60",
+    "Residual moisture RMC = 95 - 22 log10(g / 10) for cotton",
+    "Imbalance force F = m_e omega^2 R",
+    "Latent drying energy E = m_water x 2.45 MJ/kg"
+  ],
+  "keywords": [
+    "washing machine",
+    "spin speed",
+    "drum radius",
+    "residual moisture",
+    "centrifugal acceleration",
+    "imbalance force"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T13:36:46Z",
+  "references": [
+    {
+      "authors": "Kadolph, S. J.; Marcketti, S. B.",
+      "database": "pearson",
+      "source": "Pearson",
+      "title": "Textiles",
+      "url": "https://search.worldcat.org/search?q=Kadolph+Marcketti+Textiles",
+      "year": 2017
+    },
+    {
+      "authors": "European Commission",
+      "database": "european commission",
+      "source": "Official Journal of the European Union",
+      "title": "Commission Delegated Regulation (EU) 2019/2014 on energy labelling of household washing machines",
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2019/2014/oj",
+      "year": 2019
+    },
+    {
+      "authors": "Munson, B. R.; Young, D. F.; Okiishi, T. H.; Huebsch, W. W.",
+      "database": "wiley",
+      "source": "Wiley",
+      "title": "Fundamentals of Fluid Mechanics",
+      "url": "https://search.worldcat.org/search?q=Munson+Fundamentals+Fluid+Mechanics",
+      "year": 2021
+    },
+    {
+      "authors": "White, F. M.",
+      "database": "mcgraw hill",
+      "source": "McGraw-Hill Education",
+      "title": "Fluid Mechanics",
+      "url": "https://search.worldcat.org/search?q=White+Fluid+Mechanics+McGraw+Hill",
+      "year": 2022
+    },
+    {
+      "authors": "de Gennes, P.-G.; Brochard-Wyart, F.; Quere, D.",
+      "database": "springer",
+      "source": "Springer",
+      "title": "Capillarity and Wetting Phenomena: Drops, Bubbles, Pearls, Waves",
+      "url": "https://search.worldcat.org/search?q=de+Gennes+Capillarity+Wetting+Phenomena",
+      "year": 2004
+    },
+    {
+      "authors": "Adamson, A. W.; Gast, A. P.",
+      "database": "wiley",
+      "source": "Wiley",
+      "title": "Physical Chemistry of Surfaces",
+      "url": "https://search.worldcat.org/search?q=Adamson+Gast+Physical+Chemistry+Surfaces",
+      "year": 1997
+    },
+    {
+      "authors": "Svarovsky, L.",
+      "database": "elsevier",
+      "source": "Butterworth-Heinemann",
+      "title": "Solid-Liquid Separation",
+      "url": "https://search.worldcat.org/search?q=Svarovsky+Solid+Liquid+Separation",
+      "year": 2000
+    },
+    {
+      "authors": "Leung, W. W.-F.",
+      "database": "mcgraw hill",
+      "source": "McGraw-Hill Education",
+      "title": "Industrial Centrifugation Technology",
+      "url": "https://search.worldcat.org/search?q=Leung+Industrial+Centrifugation+Technology",
+      "year": 1998
+    },
+    {
+      "authors": "Cengel, Y. A.; Cimbala, J. M.",
+      "database": "mcgraw hill",
+      "source": "McGraw-Hill Education",
+      "title": "Fluid Mechanics: Fundamentals and Applications",
+      "url": "https://search.worldcat.org/search?q=Cengel+Cimbala+Fluid+Mechanics+Fundamentals+Applications",
+      "year": 2018
+    },
+    {
+      "authors": "Hatch, K. L.",
+      "database": "west publishing",
+      "source": "West Publishing",
+      "title": "Textile Science",
+      "url": "https://search.worldcat.org/search?q=Hatch+Textile+Science",
+      "year": 1993
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Every laundry cycle ends with a negotiation. The drum, which has been tumbling shirts through soapy water with apparent gentleness, suddenly pins them against its perforated wall and screams up to a speed that makes the whole machine hum. Water streams out through the holes. The load emerges damp rather than dripping, and the difference between those two states is measured in hours on a line or kilowatt-hours in a tumble dryer. Shoppers are told to compare revolutions per minute as if that single number were dryness itself. A 1400 machine must surely beat an 800 machine, and a 1600 machine must beat both. The problem with that ranking is that revolutions are not acceleration, acceleration is not dryness, and dryness is not free. Somewhere between the headline speed and the damp shirt, physics imposes diminishing returns on one side and quadratic penalties on the other.\n\nTextile science gives the target quantity a precise name: residual moisture content, the mass of water retained after spinning divided by the dry mass of the fabric, expressed as a percentage [1]. A load at 60 percent residual moisture carries 3 kilograms of water on 5 kilograms of dry cotton. That water must still evaporate, whether the energy comes from a heated dryer, a warm room, or a summer breeze. Energy labelling for washing machines recognises the connection by grading spin performance through residual moisture rather than through speed alone [2]. Two machines at the same revolutions can leave different moisture if their drums differ in radius, their spin durations differ, or their loads distribute differently. The label is wiser than the advertisement.\n\nThe mechanism is centrifugal drainage against capillary retention. In the rotating drum, water in the fabric experiences an outward body force hundreds of times stronger than gravity. Free water between garments leaves quickly. Water held in the pores of yarns and between fibres is gripped by surface tension, and the finer the pore, the stronger the grip. Spinning therefore removes water in order of how loosely it is held, easiest first, which is the physical root of diminishing returns. Each doubling of acceleration liberates a finer class of pores and a smaller additional mass. Meanwhile the load is never perfectly uniform. A wet towel balled on one side becomes an eccentric mass, and the force needed to keep it circling grows with the square of angular speed. The machine must supply that force through its bearings, suspension, and cabinet, or else walk across the floor in protest.\n\nThis study puts numbers on that trade-off for a domestic front-loading machine. It asks how centrifugal acceleration depends jointly on speed and drum radius, how residual moisture responds across the commercial speed range from 400 to 1600 revolutions per minute, how much drying energy each speed step actually saves, and how imbalance force grows over the same range. It also asks what changes with fabric, because cotton, synthetics, and wool hold water in different pore structures and tolerate different violence. The answers matter beyond shopping. Laundry is one of the largest domestic energy uses when tumble drying follows washing, and spin extraction is the cheapest drying stage ever invented, removing water as liquid at a tiny fraction of the latent heat cost of evaporating it. Knowing where extra speed stops paying is an energy question, a noise question, and a machine-longevity question at once.\n\nThe contribution is a single coherent account linking four quantities that are usually discussed separately: revolutions, acceleration, retained water, and imbalance force. A novel element is the explicit pricing of each speed step in both directions, drying energy saved against mechanical force incurred, so that the optimum can be discussed as a balance rather than a maximum. The model is deliberately simple enough to reproduce on one page, with a logarithmic moisture calibration anchored to typical cotton values and a point-mass imbalance model. Simplicity is a feature here. A shopper, a student, or a repair technician should be able to insert a drum radius and a speed, and see why the last hundred revolutions matter less for dryness than the first hundred, while mattering more for everything that shakes.\n\nThe spin cycle has a mechanical ancestry that clarifies its value. Before powered drums, laundry was wrung by hand, twisted until water ran from the cloth, or passed between rollers in a mangle that squeezed water out by pressure. Both methods remove liquid water directly, and both are limited by human strength and by the damage they inflict on seams and fibres. The centrifuge industrialised the twist. Instead of wringing one garment at a time, it applies a uniform body force to the whole load at once, hundreds of times gravity, without twisting anything. That uniformity is why spinning treats clothes more gently than its noise suggests, provided the load is balanced and the fabric tolerates the pressure of the annulus. The violence is mostly in the bearings and the cabinet, not in the cloth [1].\n\nThere is also a household systems reason to care. A tumble dryer is often the single largest electrical load in a home that has one, and its appetite is set before it starts, by the moisture the washer left behind. Two households with identical dryers can see very different bills because one washer spins at 800 and the other at 1400, or because one sorts synthetics from cotton and the other washes everything as a single heavy load. Indoor line drying shifts the cost rather than abolishing it, releasing kilograms of water into room air, where it condenses on cold windows and feeds mould in poorly ventilated flats. Residual moisture is therefore an energy variable, a humidity variable, and a time variable wearing the disguise of a laundry detail [2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "In a frame rotating with the drum, a mass at radius R experiences centrifugal acceleration equal to omega squared multiplied by R, where omega is angular speed in radians per second. Revolutions per minute convert to omega by multiplying by two pi and dividing by sixty. The square is the whole story of spin violence and spin benefit alike. Doubling speed quadruples acceleration. Increasing radius at fixed speed raises acceleration only in direct proportion, which is why a modestly larger drum can match a faster smaller one with less drama. Expressed as a multiple of gravity, domestic spin accelerations run from a few dozen at gentle speeds to several hundred at maximum. A shirt at 1400 revolutions per minute in a drum of radius 0.25 metres is pressed outward with an acceleration near 548 times gravity. Its own weight has become a rounding error.\n\nWater leaves through the drum perforations because the pressure gradient in the rotating liquid points outward. In the rotating frame, hydrostatic balance gives a pressure rise proportional to density, omega squared, and the difference of squared radii across the wet layer. Even a layer one centimetre thick at 1200 revolutions per minute develops a pressure difference of several kilopascals, enough to drive flow through fabric and holes against modest resistance. Fluid mechanics texts treat this rotating pressure field as a standard application of the momentum equation in a non-inertial frame [3]. The flow is not the bottleneck for long. Once free water has drained, the remaining water is held in pores, and the question becomes whether centrifugal pressure can overcome capillary pressure at each pore size [4].\n\nCapillarity sets the retention scale. A curved meniscus in a pore of radius r sustains a pressure difference of order two gamma over r, where gamma is surface tension, about 0.072 newtons per metre for water against air. For a pore of radius 100 micrometres, that pressure is roughly 1440 pascals. For 10 micrometres it is about 14,400 pascals, and for 1 micrometre about 144,000 pascals. Capillarity theory shows how wetting, contact angle, and pore geometry combine to set these thresholds [5]. Surface chemistry adds that detergents and fabric finishes alter contact angle and therefore retention, one reason identical spins leave different moisture after different wash chemistries [6]. Cotton is especially retentive because its fibres swell, its yarns present a hierarchy of fine pores, and water also binds within the fibre wall itself, where no spin can reach it. Synthetic fibres absorb little into the polymer and hold water mainly between filaments, in coarser spaces that drain readily. Wool sits between, with scales that complicate both wetting and mechanical tolerance.\n\nBecause pore sizes span orders of magnitude, residual moisture responds to the logarithm of acceleration rather than to acceleration itself. Each tenfold rise in acceleration conquers pores roughly ten times finer, but those finer pores hold progressively less of the total water. Industrial centrifugation uses the same reasoning for filter cakes and slurries, where cake moisture falls slowly with g-force and spin time once the easy liquid is gone [7]. Separation engineering likewise warns that beyond a certain point, extra g-force compacts the cake, closes drainage paths, and can even raise retained moisture in compressible materials [8]. Wet laundry is a compressible cake wrapped around a drum. At extreme speed the outer layers press the inner layers into a dense mat, and water from the inside must cross that mat to escape. The logarithm is therefore not a curve-fitting convenience. It is the signature of a pore-size distribution being emptied from coarse to fine.\n\nTime matters alongside acceleration. Drainage through fabric is a flow through a porous medium, governed by permeability, viscosity, and path length. A short burst at maximum speed may leave more water than a longer hold at slightly lower speed, because the inner layers need time to deliver their water outward. Manufacturers exploit this with spin profiles that ramp, hold, redistribute, and ramp again. The redistribution phases at low speed let the load rearrange into a more uniform annulus before the next acceleration. That choreography is invisible in the headline revolutions, yet it determines both final moisture and whether the machine dares to reach its rated speed at all. A load that refuses to balance may be spun slowly for its own protection, a decision the control board makes from vibration sensing long before the user notices anything but a longer cycle.\n\nImbalance is the mechanical price. If an eccentric wet mass m_e sits at radius R, the rotating force it exerts has magnitude m_e omega squared R, the same formula as the drainage acceleration multiplied by the offending mass. At 800 revolutions per minute, a 0.2 kilogram eccentricity at 0.25 metres pulls with about 350 newtons, rotating more than thirteen times per second. At 1400 revolutions per minute the same lump pulls with about 1080 newtons. Suspension springs and dampers must absorb that rotating force without letting the cabinet strike the floor or the drum strike the tub. The force also loads bearings cyclically, which is why chronic imbalance shortens machine life even when no single spin sounds catastrophic. Designers trade drum radius, suspension travel, counterweight mass, and maximum speed against one another, and the quadratic law means speed is the most expensive variable in the trade [3].\n\nDrying energy completes the theory. Evaporating water costs its latent heat, about 2.45 megajoules per kilogram at room temperature, before dryer inefficiency is counted. Every kilogram removed as liquid in the spin therefore saves at least 0.68 kilowatt-hours of latent energy downstream. Spin electricity itself is comparatively tiny: accelerating the drum and load, overcoming bearing and air friction, and pumping out water for some minutes typically costs a few hundredths of a kilowatt-hour. The asymmetry is the economic heart of spinning. Liquid removal is nearly free, vapour removal is dear, so even a modest moisture reduction can pay for the spin many times over when a tumble dryer follows. When laundry dries on a line, the saving appears as time and indoor humidity rather than electricity. Either way, residual moisture is the currency, and revolutions are only one of the mints that produce it [1].\n\nLoad size interacts with every term in the theory. An underfilled drum lets garments plaster themselves in patches, because there is too little material to form a continuous annulus, and each patch is a potential eccentricity. An overfilled drum forms a thick annulus whose inner layers sit at smaller radius, experience lower acceleration, and must drain through the full thickness of wet cloth. The rated capacity in kilograms refers to dry cotton under test conditions, and dense loads of towels reach the volume limit well before the mass limit. Between those extremes sits a band where the annulus is continuous but thin, drainage paths are short, and balance control succeeds easily. That band, not the maximum printed on the door, is where rated spin performance actually lives [1].\n\nWater temperature and chemistry enter through viscosity and surface tension. Water at 40 degrees Celsius is roughly a third less viscous than water at 10 degrees, so drainage through fabric pores proceeds faster in a warm rinse than in a cold one, other things equal. Detergent residues lower surface tension, which weakens capillary retention and should aid extraction, while fabric softener coats fibres and changes wetting in ways that can either release water or trap it in films. These are second-order effects beside acceleration, yet they help explain why identical programmes leave different moisture on different days. They also caution against over-reading small differences between machines tested with different loads and chemistries. The logarithmic law sets the terrain. Temperature, chemistry, and load geometry move the operating point around on it [6]."
+    },
+    {
+      "title": "Method",
+      "text": "The method combines exact rotational mechanics with one calibrated empirical relation, and keeps the two clearly separated. Acceleration is computed exactly from speed and radius for drum radii of 0.22, 0.25, 0.28, and 0.31 metres, spanning compact to large domestic machines, and speeds from 400 to 1600 revolutions per minute in steps of 200. The baseline radius is 0.25 metres, typical of a standard 7 to 9 kilogram front loader. Results are reported as multiples of gravity so that readers can compare them with industrial centrifuges and with the capillary thresholds derived in the theory section.\n\nResidual moisture for cotton follows the logarithmic calibration RMC equals 95 minus 22 times the base-ten logarithm of g divided by 10, where g is acceleration in multiples of gravity and RMC is a percentage. The constants were selected so that the curve passes through the neighbourhood of published cotton values: roughly 67 percent near 800 revolutions per minute, about 60 percent near 1200, and the mid-50s near 1600 at baseline radius, consistent with the spread of spin-efficiency classes in energy labelling [2]. The calibration is an illustrative cotton curve, not a certification test. Fabric variation is handled by offsets discussed qualitatively and by two worked contrasts, a synthetic load taken as 20 percentage points drier than cotton at the same acceleration and a delicate wool load restricted to low speed. Load mass for energy calculations is 5 kilograms dry, a realistic mixed cotton load rather than a maximum-capacity claim [1].\n\nRetained water mass follows directly from residual moisture and dry mass. Latent drying energy is retained mass multiplied by 2.45 megajoules per kilogram, converted to kilowatt-hours, and reported as the thermodynamic minimum that downstream drying must supply. Real dryers use more, by a factor depending on type, so the latent figure is a floor that keeps comparisons honest across drying methods. Step savings are computed between successive speeds, because the decision users and designers face is incremental: what does the next 200 revolutions buy, and what does it cost mechanically?\n\nImbalance force is computed for eccentric masses of 0.2 and 0.5 kilograms at the drum radius, representing a modest clump and a serious balled towel. The model treats the eccentricity as a point mass at full radius, which overstates force slightly for a distributed lump but preserves the scaling that matters. Bearing and suspension consequences are discussed through force magnitude and rotation frequency rather than through a full structural simulation. Selection criteria throughout favour typical domestic values over extremes, and every comparison holds all but one variable fixed. Analysis follows standard fluid-mechanics practice for rotating frames and pressure fields [9], and textile references for moisture definitions and fabric behaviour [10]. A reader with a different machine needs only its drum radius, which can be estimated from the door opening, to relocate every table to that machine.\n\nA home measurement protocol is worth stating, because residual moisture is one of the few performance quantities a user can verify without instruments beyond a scale. Weigh the dry load before washing, weigh it again immediately after the spin, and divide the difference by the dry mass. The result is residual moisture for that load, programme, and balance outcome, directly comparable with Table 1. Repeating the weighing across programmes on similar loads reveals whether a higher speed setting is actually being reached or quietly capped by imbalance control. A load that returns far wetter than its speed setting predicts is diagnostic information, pointing to distribution, load size, or suspension wear rather than to the motor. This protocol also disciplines shopping claims, since it measures the currency that matters instead of the revolutions that advertise it [2].\n\nUncertainty in the calibration was tested by shifting the moisture curve up and down by five percentage points, a generous allowance for fabric and machine variation. The shift moves every retained-mass and latent-energy figure, but it does not move the step savings much, because savings depend on differences along the curve rather than its absolute height. Nor does it move the imbalance forces at all, since those are exact mechanics. The trade-off conclusion therefore survives calibration uncertainty in the form that matters for decisions. What would change the conclusion is a moisture law with a different shape, for example a linear response to acceleration, and neither pore theory nor industrial centrifugation experience supports that shape [7]. The logarithm is the load-bearing assumption, and it is well founded.\n\nOne further comparison was built into the analysis to prevent a common misreading of Table 1. Speed steps were evaluated both as equal increments of 200 revolutions per minute and as equal ratios, because the physics responds to ratios through the square and logarithm laws. Equal increments near the top of the range represent smaller proportional changes than equal increments near the bottom, which is part of why their moisture savings shrink. Reporting both views separates that arithmetic effect from genuine saturation of pore drainage. The two effects compound in practice, and a fair account of diminishing returns should name both rather than attributing everything to fabric. Designers choosing speed steps for a control dial face the same distinction, since evenly spaced settings deliver unevenly spaced dryness [9].\n\nAll calculations were carried out in SI units and rounded only for reporting, so that a reader reproducing the tables from the stated equations obtains the same values within the final digit. Speeds are treated as steady during the hold phase, and ramp phases enter only through the discussion of duration and redistribution, where their effect is qualitative rather than tabulated [9]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Acceleration first, because everything else follows from it. At the baseline radius of 0.25 metres, 400 revolutions per minute gives about 45 times gravity. Six hundred gives about 101, 800 about 179, 1000 about 279, 1200 about 402, 1400 about 548, and 1600 about 715. The quadratic law is visible in the spacing: the step from 400 to 800 quadruples acceleration, and the step from 800 to 1600 quadruples it again. Radius shifts the whole ladder proportionally. At 1200 revolutions per minute, a compact drum of radius 0.22 metres reaches about 354 times gravity, the baseline reaches 402, a 0.28 metre drum reaches 451, and a large 0.31 metre drum reaches about 499. A large drum at 1200 therefore out-accelerates a compact drum at well over 1300. Headline revolutions, compared across drum sizes, mislead in exactly the way the introduction suspected [3].\n\nResidual moisture responds with the predicted logarithmic reluctance, as Table 1 shows. Cotton at baseline radius holds about 81 percent moisture after 400 revolutions per minute, 73 percent after 600, 67 percent after 800, 63 percent after 1000, 60 percent after 1200, 57 percent after 1400, and 54 percent after 1600. The first doubling, from 400 to 800, removes about 14 percentage points. The second doubling, from 800 to 1600, removes about 13 points spread over a much larger mechanical effort, and the final step from 1400 to 1600 removes only about 3 points. In retained mass on a 5 kilogram dry load, the figures run from about 4.0 kilograms of water at 400 down to 2.7 kilograms at 1600. The load that emerges at maximum speed still carries more than half its dry weight in water. Spinning is powerful, but it is not drying, and the pore hierarchy explains why the last water refuses to leave [5].\n\nPriced as latent energy, the steps tell a clear story. Retained water at 800 revolutions per minute represents about 2.29 kilowatt-hours of latent heat still to supply. At 1000 the figure is about 2.15, at 1200 about 2.03, at 1400 about 1.93, and at 1600 about 1.84. Each 200-revolution step in the upper range saves roughly a tenth of a kilowatt-hour of latent energy on this load, and a real condenser or vented dryer would multiply that saving by its inefficiency factor. Against a spin electricity cost of a few hundredths of a kilowatt-hour, the saving remains worthwhile when tumble drying follows. The evidence nevertheless shows diminishing returns in the strict sense: the step from 600 to 800 saves about 0.19 kilowatt-hours of latent energy, while the step from 1400 to 1600 saves about 0.09, half as much, at far higher mechanical cost. Users who line-dry gain time rather than energy, and the same arithmetic says the final steps buy the least time [2].\n\nImbalance force grows on the opposite curve. Table 2 gives the force from a 0.2 kilogram eccentricity at baseline radius: about 88 newtons at 400 revolutions per minute, 351 newtons at 800, 790 newtons at 1200, and 1404 newtons at 1600. A 0.5 kilogram balled towel multiplies those figures by two and a half, reaching roughly 3500 newtons at maximum speed, a rotating pull comparable to the weight of a large adult, reversing direction more than twenty-six times per second. No cabinet enjoys that treatment. Modern machines sense the imbalance during ramp-up and either redistribute the load or cap the speed, which is why a badly loaded machine sometimes finishes suspiciously wet. The control board has done the quadratic arithmetic and declined the bargain. This protective behaviour is a feature, yet it means rated speed is a promise conditional on balance, a condition the shopper cannot see on the label [4].\n\nRadius offers a gentler route to the same acceleration. To reach about 450 times gravity, a compact 0.22 metre drum needs roughly 1350 revolutions per minute, the baseline needs about 1270, and a 0.31 metre drum needs about 1140. Lower speed at larger radius also reduces imbalance force for a given eccentric mass at the acceleration target, because force equals eccentric mass multiplied by acceleration, and acceleration is held fixed while the rotating frequency falls. The suspension then faces the same force magnitude at a lower frequency, generally easier to isolate, and bearing cycles accumulate more slowly. Large drums bring their own costs in cabinet size, water use, and load tangling, so radius is not a free variable. Still, the comparison reframes product design: diameter is a dryness feature, and a modest speed on a generous drum can beat a screaming speed on a small one in moisture, noise, and longevity simultaneously [7].\n\nFabric type can outweigh every machine variable. A synthetic load taken as 20 percentage points drier than cotton at the same acceleration emerges near 47 percent moisture after 800 revolutions per minute, drier than cotton after 1600. Sorting by fabric is therefore also sorting by drying energy, and a mixed load spun for its cotton will over-spin its synthetics while under-drying its towels. Wool and delicates invert the problem: their fibres and construction tolerate little mechanical action, so programmes cap speed near 400 to 600 revolutions per minute and accept moisture above 70 percent. The energy penalty is real but secondary to garment survival. Textile references stress that fibre morphology, yarn structure, and fabric construction jointly set both retention and tolerance [10], which is why a single spin recommendation for all laundry is physically illiterate. The machine offers a ladder of speeds. The fabric decides how high to climb.\n\nSpin duration and profile form the hidden variable. The moisture calibration implicitly assumes a hold long enough for drainage to approach its acceleration-limited value. A brief peak, reached and abandoned, leaves inner layers still delivering water when deceleration begins, and some of that water re-wets outer layers as the annulus collapses. Longer holds at moderate speed can therefore match shorter holds at high speed, with less imbalance exposure. Industrial practice learned this through cake-washing and deliquoring cycles that trade time against g-force explicitly [8]. Domestic programmes that ramp in stages, pausing to redistribute, are applying the same lesson with sensors. Users who select a quick-wash programme with a truncated spin may surrender more dryness than the speed setting suggests. Duration is the quiet partner of acceleration, and labels that report only revolutions hide half the partnership.\n\nLimitations should be stated plainly. The logarithmic moisture curve is a calibration to typical cotton, not a measurement of any specific machine, fabric batch, detergent, or water temperature. Warm water drains slightly better than cold because viscosity falls, and fabric softener changes surface behaviour. The imbalance model is a point mass, while real eccentric loads spread over an arc and shift as water leaves. The latent-energy pricing ignores dryer efficiency, line-drying weather, and the value of time. None of these caveats disturbs the central trade-off, because it rests on two exact scalings, acceleration with speed squared and force with speed squared, against one robust empirical fact, moisture with the logarithm of acceleration. Wherever the calibration constants move within reason, the curves keep their shapes and the conclusion keeps its direction [9]. The practical optimum for cotton that will be tumble dried usually sits near 1200 to 1400 revolutions per minute on a baseline drum, high enough to harvest most of the moisture reduction, low enough to spare bearings and neighbours. For line drying, 1000 to 1200 is often sufficient. Beyond that, each step buys less water removal at more mechanical violence, and the machine, wisely, may refuse to sell it to an unbalanced load at any price.\n\nNoise and vibration follow the imbalance curve into the home. The rotating force at 1400 revolutions per minute has a frequency above 23 hertz, near the bottom of human hearing, and its harmonics from motor, belt or direct drive, and cabinet panels fill the audible range. A machine that is tolerable at 1000 can become intrusive at 1400 on a suspended wooden floor, which amplifies what a concrete slab would absorb. Installation is thus part of spin performance. Levelling feet, a rigid floor, and clearance from walls decide whether rated speed is usable in a flat at night or only in a brochure. The energy saving from the final speed step, about a tenth of a kilowatt-hour of latent heat on the modelled load, can be a poor trade against a household woken or a neighbour annoyed. Physics prices the water. It does not price the peace, but it tells the user exactly how much dryness the peace is being traded for [4].\n\nBearing life adds a slower version of the same bill. Rolling bearings fatigue under cyclic load, and their rated life falls steeply as load rises, with an exponent near three for ball bearings. Chronic operation with a meaningful eccentricity at maximum speed therefore consumes bearing life far faster than the same eccentricity at moderate speed, even if no single cycle sounds alarming. Seals suffer too, flexing with drum movement and admitting the moisture that eventually corrodes the bearing they protect. Repair technicians recognise the end state as a roaring spin and play in the drum. The route to that state is paved with unbalanced maximum-speed cycles. A household that habitually spins mixed loads at the highest setting is spending machine life to buy the smallest moisture steps on the curve. The arithmetic of diminishing returns applies to the appliance as well as to the laundry [8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to link spin speed, drum radius, residual moisture, drying energy, and imbalance force in one account, and the numbers form a consistent picture. Acceleration grows with the square of speed and in proportion to radius, reaching about 179 times gravity at 800 revolutions per minute and about 548 at 1400 on a 0.25 metre drum. Residual moisture in cotton answers only logarithmically, falling from about 67 percent to about 57 percent across that same interval. Retained water on a 5 kilogram load falls from roughly 3.4 to 2.8 kilograms, saving about 0.36 kilowatt-hours of latent drying energy. Imbalance force from a modest 0.2 kilogram eccentricity meanwhile triples, from about 350 to about 1080 newtons. Dryness is bought at a falling rate. Mechanical violence is charged at a rising rate.\n\nThe method kept exact rotational mechanics separate from a calibrated logarithmic moisture relation, priced retained water by latent heat, and modelled imbalance as an eccentric mass. That separation is the contribution: each claim can be checked at the level it deserves, exact where physics is exact and empirical where fabric refuses to be. The results show that drum radius is a genuine dryness feature, that fabric sorting can matter more than the top speed step, that spin duration partners acceleration, and that protective imbalance control makes rated speed conditional on load balance. A novel pricing of each speed step in both directions, energy saved against force incurred, turns the shopping question from how fast into how much balance.\n\nTherefore the guidance is measured rather than maximal. Choose drum size and balance before chasing revolutions. Spin cotton that will be tumble dried near the upper-middle of the range, synthetics lower, and delicates gently, accepting moisture where garment life demands it. Load the drum so the annulus can form evenly, and let redistribution phases do their work. Manufacturers should report residual moisture and drum radius beside revolutions, because those are the quantities physics actually spends. The last water in laundry is held by the finest pores and surrendered only logarithmically, while the machine pays quadratically to ask for it. Wisdom in spinning, as in much of domestic physics, is knowing where the curves cross and stopping there.\n\nSizing guidance follows naturally. A household that tumble dries heavy cotton benefits from a generous drum and a spin near 1400, used with balanced full loads. A household that line-dries mixed synthetics gains little beyond 1000 and should spend its money on capacity, reliability, and quiet suspension instead of headline speed. A household washing delicates should treat spin as a fabric-care variable first and an energy variable second. In every case, sorting by fabric, loading to the continuous-annulus band, and keeping the machine level and firmly footed extract more real dryness than the final speed step on a badly distributed load. The cheapest revolutions are the ones the load allows the machine to actually reach, balanced and held long enough to drain.\n\nFuture work could replace the illustrative cotton calibration with measured moisture curves across fabric blends, load sizes, and spin profiles, and couple them to a suspension model that predicts when balance control will cap speed. That would turn the present trade-off account into a predictive tool for programme design. The core finding needs no such refinement to stand. Acceleration and imbalance obey the same quadratic law, moisture answers logarithmically, and drying energy follows retained mass. Whoever understands those three sentences understands the spin cycle, and will never again read revolutions per minute as if they were dryness itself.\n\nThere is a final, quieter lesson about measurement. Revolutions are easy to print, easy to compare, and almost irrelevant without radius, balance, duration, and fabric beside them. Residual moisture is harder to print and is the quantity that decides drying time, drying energy, indoor humidity, and much of the mechanical wear that shortens machine life. Whenever a single convenient number stands in for a system, the system eventually collects the difference. The spin cycle collects it in damp towels, walking cabinets, and worn bearings. Reading the label through the physics, rather than instead of it, is the whole remedy."
+    }
+  ],
+  "slug": "washing-machine-spin-speed-drum-radius-residual-moisture-imbalance-force",
+  "tables": [
+    {
+      "caption": "Spin speed, acceleration, residual moisture and latent drying energy for cotton, drum radius 0.25 m, 5 kg dry load",
+      "rows": [
+        [
+          "Speed (rpm)",
+          "Acceleration (g)",
+          "Residual moisture (%)",
+          "Retained water (kg)",
+          "Latent energy (kWh)"
+        ],
+        [
+          "400",
+          "45",
+          "80.7",
+          "4.03",
+          "2.75"
+        ],
+        [
+          "600",
+          "101",
+          "72.9",
+          "3.65",
+          "2.48"
+        ],
+        [
+          "800",
+          "179",
+          "67.4",
+          "3.37",
+          "2.29"
+        ],
+        [
+          "1000",
+          "279",
+          "63.2",
+          "3.16",
+          "2.15"
+        ],
+        [
+          "1200",
+          "402",
+          "59.7",
+          "2.98",
+          "2.03"
+        ],
+        [
+          "1400",
+          "548",
+          "56.8",
+          "2.84",
+          "1.93"
+        ],
+        [
+          "1600",
+          "715",
+          "54.2",
+          "2.71",
+          "1.84"
+        ]
+      ],
+      "source": "Author calculations from rotational mechanics and the logarithmic cotton calibration described in the Method section"
+    },
+    {
+      "caption": "Imbalance force from eccentric wet mass at drum radius 0.25 m",
+      "rows": [
+        [
+          "Speed (rpm)",
+          "Force, 0.2 kg eccentricity (N)",
+          "Force, 0.5 kg eccentricity (N)"
+        ],
+        [
+          "400",
+          "88",
+          "219"
+        ],
+        [
+          "800",
+          "351",
+          "877"
+        ],
+        [
+          "1200",
+          "790",
+          "1974"
+        ],
+        [
+          "1600",
+          "1404",
+          "3509"
+        ]
+      ],
+      "source": "Author calculations from F = m_e omega^2 R"
+    }
+  ],
+  "title": "The last water is the hardest: spin speed, drum radius, residual moisture and imbalance in a washing machine"
+}
