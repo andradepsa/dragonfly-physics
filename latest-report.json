@@ -1,35 +1,20 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "women-in-physics-contributions-barriers",
-      "title": "Women in Physics: Scientific Contributions and Structural Barriers",
-      "discipline": "Physics",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "This article examines women in Physics: Scientific Contributions and Structural Barriers, with attention to the documented achievements of women physicists and obstacles they faced. The objective is to explain how Matilda effect and Marie Curie jointly determine the observable behaviour, and where that explanation reaches its limits. The method combines critical review of the established theory with quantitative benchmarks, including women physics PhDs at about 20 percent and Nobel Prizes in physics to women at 5 of above 200. Results show that Matilda effect is systematic under-recognition of women's work, a finding that reorganizes how Lise Meitner and Emmy Noether should be taught and applied. Evidence from bibliometric analysis of authorship and citations and from archival biography and correspondence study is weighed against the main competing interpretations. The analysis contributes a novel synthesis linking Chien-Shiung Wu to equity policy in science, and it identifies historical records undercount contributions as the outstanding obstacle. Applications extend to curriculum representation and mentorship programme design, where the scales derived here can be used directly. The conclusion argues that progress now depends on measurements isolating Marie Curie more cleanly, and it states testable expectations for that programme.",
-      "keywords": [
-        "women in physics",
-        "Marie Curie",
-        "Lise Meitner",
-        "gender equity",
-        "history of science"
+      "file": "wrist-xray-lead-apron.json",
+      "reasons": [
+        "title too similar to published 'x-ray-wrist-examination-and-lead-apron-protection-for-companions' (title word overlap 78%/47%, must be under 50%; shared words: ['and', 'companions', 'for', 'lead', 'ray', 'wrist', 'x']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "code": "XHnFtZoj3THp"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: wrist-xray-lead-apron | discipline: Physics | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'x-ray-wrist-examination-and-lead-apron-protection-for-companions' (title word overlap 78%/47%, must be under 50%; shared words: ['and', 'companions', 'for', 'lead', 'ray', 'wrist', 'x']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43794,
+  "batch_inbox_bytes": 44925,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-XHnFtZoj3THp"
-  ]
+  "code_check": []
 }
