@@ -1,0 +1,263 @@
+{
+  "title": "The Weekend Rebound: How Fast Radon Returns After a Ventilation Purge in a Granite Basement",
+  "slug": "radon-basement-ventilation-purge-rebound-time-constant-audit",
+  "discipline": "Physics",
+  "bncc": "EM13CNT103",
+  "journal": "Dragonfly Journal of Physics",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-27T02:50:00Z",
+  "article_type": "theoretical",
+  "abstract": "Opening the windows of a granite basement can make a radon reading fall within an hour. The harder question is how quickly the reading climbs back after the windows close. The objective of this article is to audit that rebound with a transparent one zone model. The method treats soil entry, outdoor air, radioactive decay, and ventilation as competing rates. A declared invented basement of 60 cubic metres starts at 300 becquerels per cubic metre. Its closed air exchange rate is 0.05 air changes per hour. A one hour purge at 2.0 air changes per hour lowers the model value to about 56. Results show that the closed rebound time constant is about 17.4 hours. The concentration crosses 100 after roughly 3.5 hours and 200 after roughly 15.5 hours. A single daily purge lowers the daily average to about 158, not to the purge minimum. Four shorter purges with the same total fan time give a lower average near 91. Continuous exchange near 0.18 air changes per hour holds the model near 100. The conclusion is that purge timing matters as much as purge strength. A brief airing is a measurement event, while steady removal is a control strategy. This contribution separates those two ideas with numbers that any reader can recompute.",
+  "keywords": [
+    "radon",
+    "ventilation purge",
+    "rebound time constant",
+    "indoor air",
+    "radioactive decay",
+    "basement"
+  ],
+  "classification": [
+    "Physics"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A basement can smell fresh an hour after its windows are opened. The air feels exchanged. Dust settles, humidity shifts, and the room seems reset. Radon does not respect that impression. It is colourless, odourless, and continuously supplied from the ground. A short airing therefore answers only half of the practical problem. The other half begins when the windows close again [1].\n\nThe question studied here is deliberately narrow. How fast does radon return after a strong but brief ventilation purge? The question matters because occupants often judge success by the lowest reading they see. A detector display after airing can look reassuring. That display may describe a transient minimum rather than the exposure that follows. The gap between those two quantities is the problem addressed in this audit [1][2].\n\nRadon in homes comes mainly from radium in soil and rock. Granite terrains are a familiar example, although granite alone does not fix the indoor level. Soil permeability, cracks, sumps, service entries, and pressure differences all shape entry. Two neighbouring houses can therefore differ sharply. Indoor concentration is a balance between entry and removal, not a property of the rock alone [3][4].\n\nThat balance has a clock. Radon 222 decays with a half life of about 3.82 days. Ventilation usually removes indoor radon much faster than decay does. When ventilation stops, however, the source does not stop with it. Soil gas keeps entering through the same paths. The concentration then relaxes toward its closed house value. The speed of that relaxation is set by the sum of the remaining removal rates [3][5].\n\nHealth guidance is written in terms of long term average concentration. The World Health Organization handbook proposed a reference level of 100 becquerels per cubic metre. It added that the level should not exceed 300 where 100 cannot be achieved [1]. More recent guidance keeps the emphasis on testing, mitigation, and long term averages [2]. A one hour minimum cannot be compared directly with such reference levels. The comparison needs the hours that follow the purge.\n\nEpidemiology explains why the average deserves that respect. Pooled residential studies found lung cancer risk rising with long term radon exposure. The association remained after accounting for smoking in the European collaborative analysis [6]. A North American study in Iowa reached a compatible conclusion with detailed exposure reconstruction [7]. Those studies concern years of exposure. They do not assign a risk to one afternoon in a basement. They do show why a flattering short reading is the wrong summary statistic [6][7].\n\nThis article makes a specific contribution to that measurement problem. It separates three quantities that are often confused. The first is the purge minimum. The second is the rebound trajectory after closing. The third is the daily average under a repeated purge schedule. A new approach is not claimed for radon physics itself. The contribution is an audit format that prices timing, not only fan strength.\n\nThe scenario is invented and declared as such. No real basement was measured for this article. No house, occupant, detector, or granite outcrop is being judged. The numbers are round teaching inputs chosen for inspection. Their role is to expose the structure of the rebound. A reader with measured entry and exchange rates can substitute those values. The equations remain the same, and the conclusion can be retested [3].\n\nThree findings preview the argument. First, a strong one hour purge can cut the model concentration by more than four fifths. Second, most of that gain is surrendered within a day of closed conditions. Third, spreading the same fan time across the day beats concentrating it in one purge. Each finding follows from one exponential equation. None requires a simulation package or hidden parameter [3][4].\n\nThe article proceeds in a fixed order. The theoretical background states the decay, entry, and ventilation terms. The approach declares every numerical input and its status. The development computes purge, rebound, repeated schedules, and continuous ventilation. The conclusion returns to the practical distinction between airing and control. Throughout, concentration is reported in becquerels per cubic metre. One becquerel is one nuclear decay per second [5].\n\nA familiar household scene motivates the arithmetic. A family airs the basement on Saturday morning before guests arrive. The detector later shows a much lower value than usual. By Sunday evening the room has been closed for a day. Nobody knows whether Saturday airing still protects anyone. This audit replaces that guess with a rebound curve and a daily average [2].\n\nThe distinction also matters for buyers and tenants. A short visit during an aired hour can misrepresent a house. A long term test under normal living conditions gives the fairer picture. Guidance documents stress test duration and closed conditions for exactly this reason [8]. Physics explains the bias. The source keeps working while the visitor is absent.\n\nOne more confusion deserves removal at the start. Radon concentration is not a property that a house either has or lacks. It is a state that moves with weather, heating, windows, and fans. A single number without conditions is therefore incomplete. This article always pairs numbers with the ventilation state that produced them. That discipline is what makes the rebound visible at all [1]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Radon 222 is a noble gas in the uranium 238 decay chain. Its parent in soil and rock is radium 226. Because radon is a gas, a fraction of the atoms formed in mineral grains can escape into pore air. That escape is called emanation. Soil gas then moves by diffusion and by pressure driven flow. Entry into a house is usually dominated by flow through openings near the ground [3][4].\n\nThe decay constant of radon 222 follows from its half life. With a half life of 3.8235 days, or 91.76 hours, the decay constant is the natural logarithm of two divided by 91.76 hours. The result is about 0.00755 per hour. The corresponding mean life is about 132 hours. Decay alone would need days to clear a room. Ordinary air exchange acts on a scale of hours, so ventilation normally dominates removal [3].\n\nThat comparison is the first key to the rebound. In a closed basement exchanging 0.05 air changes per hour, ventilation removes radon at 0.05 per hour. Decay adds only 0.00755 per hour. The total removal constant is therefore about 0.0576 per hour. Its reciprocal, the time constant, is about 17.4 hours. After one time constant, the gap to the closed steady value falls to about 37 percent of its starting size [3].\n\nEntry is the opposing term. Indoor air is often slightly depressurised relative to soil gas. Warm indoor air rising through a house can create that pressure difference. Exhaust fans and wind can add to it. Soil gas then flows through cracks, joints, hollow block walls, and utility penetrations. Nazaroff described this transport as a coupling between soil properties and building pressure fields [4]. Sealing and sub slab depressurisation attack the entry term directly [1][2].\n\nA one zone model compresses those paths into a single entry rate. The entry rate E is expressed in becquerels per hour. Dividing by room volume V gives a source strength per unit volume. Ventilation brings in outdoor air with its own radon concentration. Outdoor values are usually far below elevated indoor values, but they are not zero. A declared outdoor value of 10 becquerels per cubic metre is used here [1][5].\n\nThe governing balance can now be stated in words. The rate of change of concentration equals entry per volume, plus outdoor radon carried in by ventilation, minus radon carried out, minus radon lost by decay. In symbols, dC/dt equals a plus n times C_out minus the sum lambda plus n, all multiplied by C. Here a is E divided by V, n is air changes per hour, and lambda is the decay constant [3].\n\nSetting the derivative to zero gives the steady concentration. It is the sum a plus n C_out, divided by lambda plus n. This fraction explains two familiar observations. Doubling ventilation does not quite halve concentration, because outdoor air adds a small floor. Also, very strong ventilation approaches the outdoor value rather than zero. The floor matters when a purge reading is interpreted as proof of safety [1][3].\n\nAway from steady state, the solution is an exponential approach. Concentration at time t equals the steady value plus the starting gap multiplied by exp of minus k t. The constant k is lambda plus n for whichever regime is active. During a purge, k is large and the approach is fast. After closing, k is small and the return is slow but persistent. The same equation governs both directions [3].\n\nConcentration is not the whole dose story. Radon progeny, especially polonium isotopes, deliver much of the alpha dose to lung tissue. Progeny attach to aerosols and surfaces, so their indoor behaviour differs from the gas. The equilibrium factor summarises the progeny level relative to the gas. It varies with ventilation, aerosols, and deposition. This article audits gas concentration only and makes no dose claim [5][9].\n\nReference levels nevertheless use gas concentration as the practical metric. The handbook value of 100 becquerels per cubic metre is a long term reference, with 300 as an upper bound where lower values are not achievable [1]. National programmes set their own action levels and testing protocols. Short term tests are screening tools with stated conditions. Closed house conditions are specified precisely because ventilation changes the result [2][8].\n\nVentilation standards add a second caution. Residential ventilation is designed for moisture, odours, and general indoor air quality. ASHRAE Standard 62.2 sets minimum rates and system requirements for dwellings [10]. Those rates were not written as radon mitigation for a high entry basement. A house can satisfy a general ventilation rule and still need radon specific mitigation. Conversely, radon control by dilution can demand more air than general guidance suggests [10][2].\n\nThe literature therefore supports a timing audit. Entry physics explains why the source persists [4]. Decay physics explains why waiting is weak removal [3]. Epidemiology explains why the long term average is the quantity of concern [6][7]. Guidance explains why test conditions must be declared [1][8]. The missing piece is arithmetic that connects a purge minimum to the following day. That arithmetic is supplied next.\n\nPressure is the hidden hand in the entry term. A temperature difference between indoors and outdoors creates stack pressure. The pressure is largest near the top and bottom of a heated house. Basements therefore tend to draw soil gas inward during cold weather. Exhaust appliances can strengthen that draw. Balanced ventilation can weaken it by avoiding sustained depressurisation [4][10].\n\nSoil properties set how much gas that pressure can move. Dry, permeable soil transmits gas readily over metres. Wet or clay rich soil restricts flow and shortens the capture zone. Fractured granite can provide fast paths that bypass soil resistance. Entry rate is thus a site property, not a rock label. Calibration from a measured steady value respects that site specificity [3][4].\n\nMixing is another idealisation worth naming. Real basements have corners, stored boxes, and closed internal doors. Concentration can vary between the entry point and the breathing zone. A fan that purges one corner may short circuit another. The one zone model assumes perfect mixing throughout. That assumption favours ventilation, so real purge performance may be worse. The rebound conclusion is therefore conservative in direction [3].\n\nThe exponential form also explains why intuition misleads. People expect recovery to be linear, like a tank refilling at constant speed. Exponential approach is fastest at first and slows near the target. Half the gap closes in about 12 hours under closed conditions. The remaining gap then takes days to disappear. Early rebound is thus quicker than a linear guess suggests [3]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with invented inputs. No measurement campaign was performed. No detector was placed in any basement. The scenario is a teaching model built from round numbers. Its purpose is to compare schedules under identical entry conditions. Every input is stated before any result is drawn from it.\n\nThe room is a basement of 60 cubic metres. That volume corresponds to a floor of 20 square metres and a ceiling of 3 metres. The closed house air exchange rate is 0.05 air changes per hour. The purge rate is 2.0 air changes per hour. Outdoor radon is fixed at 10 becquerels per cubic metre. The starting closed concentration is set at 300 becquerels per cubic metre [1].\n\nThe entry rate is not chosen independently. It is calibrated so that the closed steady state equals the declared starting value. Solving the steady equation for the source strength gives a equals 300 times 0.05755, minus 0.05 times 10. The result is about 16.77 becquerels per cubic metre per hour. Multiplied by 60 cubic metres, entry is about 1006 becquerels per hour. Calibration keeps the scenario internally consistent [3].\n\nFour schedules are compared under that same entry rate. The first is a single one hour purge followed by closed rebound. The second repeats that purge once per day. The third splits fan time into two or four shorter purges. The fourth replaces purges with continuous exchange at several rates. Comparing schedules at fixed entry isolates timing from source strength.\n\nThe analysis uses the exponential solution in each regime. Purge and closed periods are joined by continuity of concentration. Repeated schedules are solved at their periodic fixed point. That means the concentration at the start of one day equals the start of the next. Daily averages are computed by integrating the exponential over each period. No numerical integration step is hidden from the reader [3].\n\nSelection criteria for the reported quantities were fixed in advance. The purge minimum shows what a detector might display. Crossing times for 100, 148, 200, and 250 show how long relief lasts. The daily average shows the exposure relevant summary. Fan air volume and winter heating load show the cost side. Reporting all four prevents a single flattering number from carrying the argument.\n\nTwo cost calculations use standard air properties. Air density is taken as 1.2 kilograms per cubic metre. Specific heat is taken as 1005 joules per kilogram per kelvin. The winter temperature difference is declared as 20 kelvin. Heating power is then flow rate times density times specific heat times temperature difference. Heat recovery is excluded, and that exclusion is stated as a limitation [10].\n\nUncertainty is handled by sensitivity cases rather than false precision. Entry rate is halved and doubled in the discussion. Closed exchange is varied around the declared value. Outdoor concentration is varied to show the purge floor. These cases test whether the ranking of schedules survives. A result that flips under small input changes would be reported as fragile.\n\nSeveral exclusions bound the claim. Progeny equilibrium and dose are excluded. Room to room mixing and upstairs transport are excluded. Weather driven entry variation is excluded. Detector response time and counting statistics are excluded. The audit therefore ranks ventilation schedules for one zone. It does not certify any real house or replace a long term test [2][8].\n\nReproducibility is part of the protocol. Each table can be recomputed from the stated equations. Inputs carry units at first use. Rounded values are marked with the word about where rounding could mislead. A reader who prefers measured entry can solve for it from a closed steady reading. The same rebound formula then applies without alteration [3][4].\n\nA worked calibration example shows how a reader would use the method. Suppose a long term closed reading averages 300 in a 60 cubic metre basement. Suppose leakage is estimated at 0.05 air changes per hour. The entry estimate is then about 1006 becquerels per hour. If leakage were really 0.10, the same reading would imply roughly double entry. Entry and leakage cannot be separated from one steady reading alone [3].\n\nThat identifiability limit shapes the reporting. Results are stated for the declared pair of entry and leakage. They are not stated as universal basement behaviour. A second measurement at a different ventilation rate would separate the pair. Two steady readings give two equations for entry and leakage. The audit design therefore doubles as a measurement proposal for real houses [4][2].\n\nRounding policy follows the same discipline. Concentrations are reported to the nearest whole unit. Times are reported to one decimal place where they guide decisions. Rates keep two or three significant figures. No result depends on the last digit of any input. A reader recomputing with full precision will land within a unit or two."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Results begin with the purge itself. At 2.0 air changes per hour, the removal constant is 2.0076 per hour. The purge steady value is about 18.3 becquerels per cubic metre. That floor reflects continuing entry plus outdoor air at 10. Starting from 300, half an hour of purging reaches about 122. One hour reaches about 56. Two hours reach about 23, close to the floor [3].\n\nThe first result is therefore a warning about diminishing returns. The first hour removes about 244 units of concentration. The second hour removes only about 33 more. Extending a purge chases an exponential tail toward 18.3. Fan time spent there buys little additional relief. The same fan time spent later, after rebound, would remove far more radon per hour. Timing already matters inside the purge decision.\n\nClosing the windows switches the removal constant to 0.0576 per hour. The target steady value returns to 300. From the one hour purge value of about 56, the rebound reaches about 95 after 3 hours. It reaches about 127 after 6 hours and about 178 after 12 hours. After 24 hours it stands near 239. After 48 hours it is about 285, and after 72 hours about 296.\n\nCrossing times make the relief window concrete. The model crosses 100 after about 3.5 hours of closed conditions. It crosses 148 after about 8.2 hours. It crosses 200 after about 15.5 hours and 250 after about 27.5 hours. A purge before a short visit can therefore cover the visit. The same purge cannot cover a weekend of closed occupancy. The evidence separates those two uses clearly [1][2].\n\nThe decay term deserves explicit credit and explicit limits. Of the closed removal constant 0.0576 per hour, decay contributes 0.00755. That is about 13 percent of closed removal. During the purge, decay contributes under half of one percent. Waiting for radon to decay is thus a weak strategy indoors. Ventilation or entry reduction must do the work, which matches mitigation guidance [1][5].\n\nRepeated daily purging changes the starting point. With one purge hour and 23 closed hours each day, the periodic cycle starts near 233. The purge then reaches about 47, lower than the first day value of 56. The closed period average is about 160. The full daily average is about 158. One daily purge therefore cuts the average by about 47 percent. It does not hold the room near its purge minimum [3].\n\nSplitting the same fan time improves the average. Two one hour purges, separated by 11 closed hours, use twice the fan time. Their cycle peaks near 161 and averages about 103. Four half hour purges use the same total fan time as the two purge schedule. Each closed stretch lasts 5.5 hours. The cycle then peaks near 123 and averages about 91. Distribution beats concentration at equal fan time.\n\nThe mechanism is simple enough to state without mathematics. A purge removes radon in proportion to how much is present. Purging a room that is already near its floor wastes removal capacity. Waiting lets concentration rebuild, which restores removal efficiency. But waiting also raises the average that occupants breathe. Frequent short purges balance those effects. They intervene before the rebound climbs too far [3][4].\n\nContinuous ventilation removes the sawtooth entirely. At 0.10 air changes per hour, the steady value is about 165. At 0.20 it is about 90. At 0.30 it is about 64, and at 0.50 about 43. Solving the steady equation for a target of 100 gives about 0.178 air changes per hour. For 148 the requirement is about 0.113, and for 50 about 0.410 [1].\n\nAir volume comparisons keep the schedules honest. The target 100 continuous rate moves about 10.7 cubic metres per hour. Over a day that is about 256 cubic metres of air. One daily purge hour moves 120 cubic metres and averages about 158. Four half hour purges move 240 cubic metres and average about 91. Similar air volumes can thus give different averages. Schedule, not only volume, is the design variable [10].\n\nWinter heating load prices the dilution strategy. Heating 10.7 cubic metres per hour across 20 kelvin needs about 72 watts. Over a day that is about 1.72 kilowatt hours of heat. A one hour purge at 120 cubic metres per hour needs about 804 watts while running. Its daily heat cost is about 0.80 kilowatt hours. Four half hour purges cost about 1.61 kilowatt hours, close to the continuous case [10].\n\nHeat recovery would change that cost comparison. A balanced system with recovery can cut the heating penalty substantially. It does not change the concentration arithmetic at a given exchange rate. The audit therefore separates air rate from heat cost. Readers in mild climates can scale the heating figures by their temperature difference. Readers with recovery can apply their unit effectiveness to the same flows [10].\n\nSensitivity to entry rate is linear and unsurprising. Halving entry halves the source strength to about 8.38. The closed steady value then falls to about 154. Doubling entry raises it to about 591. Purge floors and crossing times shift accordingly. The ranking of schedules does not change. Frequent short purges still beat one long purge at equal fan time [3][4].\n\nSensitivity to closed leakage is more instructive. If closed exchange is 0.10 rather than 0.05, the same entry gives a steady value near 165. The rebound time constant shortens to about 9.3 hours. Relief after a purge is then smaller but also less necessary. If closed exchange is only 0.02, the steady value rises above 600. Tight construction without radon control concentrates the source term [1][10].\n\nOutdoor concentration sets the purge floor. With outdoor air at 10, the purge steady value is about 18.3. With outdoor air at 20, it rises to about 28.3. A detector reading near 25 after purging may therefore reflect outdoor air. It need not indicate a weak fan or a failed purge. Interpreting purge readings requires the outdoor term in the equation [3][5].\n\nDetector behaviour adds a practical caveat. Many consumer monitors average over hours and respond slowly to steps. A display after one purge hour may still carry earlier air in its average. Short term test protocols specify closed conditions for this reason [8]. The model values here are instantaneous concentrations. A real instrument would smooth the sawtooth and delay the apparent rebound. Long term testing remains the reference measurement [2][8].\n\nMitigation guidance puts these results in their place. Dilution is a legitimate physical mechanism, but entry reduction is usually more robust. Sub slab depressurisation reverses the pressure driving soil gas indoors. Sealing major openings supports that system. Ventilation then handles residual entry rather than the full source. The audit supports that ordering by showing the cost of dilution alone [1][2][9].\n\nA final comparison summarises the development. One daily purge hour averages about 158. The same fan time split into four half hours, doubled to two fan hours, averages about 91. Continuous exchange at 0.178 air changes per hour holds about 100 without peaks. The purge minimum near 56 appears in none of those averages. That absence is the central finding of the audit.\n\nA two measurement design follows directly from the steady equation. Measure the long term average under closed conditions first. Then measure again under a known continuous exchange rate. Each reading gives one equation linking entry and leakage. Solving the pair estimates both quantities for that house. The rebound after any future purge can then be predicted. Few household instruments are used this way, but the algebra is elementary [3].\n\nOccupancy timing can be priced with the same curve. Suppose the basement is used as a workshop for two evening hours. A purge ending just before use keeps values near 56 to 95. The average during those two hours is roughly 75. Without the purge, the same hours sit near 300. Targeted purging before short occupancy is therefore rational. It fails only when stretched into a claim about the whole week [2].\n\nSleeping in the basement reverses that judgement. Eight closed night hours after an evening purge span the steep rebound. Values climb from about 56 toward about 150 by morning. The night average is roughly 105. A daily purge before bed thus leaves the sleeper near the reference level. Continuous exchange or entry control fits sleeping occupancy far better [1][9].\n\nSeason changes both terms of the balance. Winter stack pressure tends to raise entry. Winter also raises the heating cost of dilution air. Summer windows may provide free exchange at high rates. The same house can therefore need mitigation in January and pass in July. Long term tests spanning seasons average that variation. Short tests should state the season beside the result [1][8].\n\nEnergy and radon goals can conflict if handled separately. Tightening a house envelope saves heat but concentrates soil gas. Adding balanced ventilation with heat recovery addresses both goals. Exhaust only ventilation can depressurise the basement and raise entry. Supply biased systems can pressurise against soil gas. Ventilation design for radon is thus about pressure as well as flow [4][10].\n\nThe half gap time is a useful rule of thumb. Under closed conditions it is the natural logarithm of two divided by 0.0576. That gives about 12.0 hours. Twelve hours after the purge, the value is near 178, halfway back to 300. Occupants who remember only one number should remember that one. Half the benefit of airing is gone by the next morning [3]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to price the rebound after a ventilation purge. The method was a declared one zone audit with invented inputs. Entry, decay, outdoor air, and exchange were separated as competing rates. Results show a fast purge, a slow rebound, and a daily average far above the purge minimum. The conclusion is that timing is a physical variable, not a housekeeping detail.\n\nA one hour purge at 2.0 air changes per hour cut the model value from 300 to about 56. Closed rebound crossed 100 in about 3.5 hours. It crossed 200 in about 15.5 hours and reached about 239 in a day. A brief airing therefore protects a short visit. It does not reset the basement for the week that follows [1][3].\n\nRepeated schedules sharpen the practical advice. One daily purge averaged about 158. Four half hour purges averaged about 91 with twice the fan time. Continuous exchange near 0.178 air changes per hour held about 100 steadily. Where dilution is the chosen tool, small and frequent beats large and rare. Where entry is high, source control remains the stronger intervention [2][9].\n\nThe limits of the audit are plain. The basement is invented, the zone is single, and progeny dose is excluded. Entry is held constant while real entry varies with weather and pressure. Detector smoothing is described but not modelled. None of those limits rescues the purge minimum as a summary statistic. Each one argues for long term measurement under declared conditions [2][8].\n\nThe contribution offered here is a reusable audit frame. Calibrate entry from a closed steady reading. Compute the purge floor from outdoor air. Apply the exponential rebound with the closed time constant. Compare schedules by daily average, peak, air volume, and heating load. That sequence turns a reassuring display into an honest exposure estimate.\n\nRadon rewards patience in measurement and punishes haste in interpretation. The gas returns on a clock set by leakage and decay. Respecting that clock is the difference between airing a room and controlling it.\n\nFor the household scene that opened this article, the answer is concrete. Saturday airing protects Saturday guests. By Sunday evening the model value is back near 260. The weekend average remains far above the Saturday minimum. Planning around the rebound curve prevents a false sense of completion. It also prevents needless alarm during a short, well timed visit.\n\nFor measurement practice, the lesson is equally direct. Record ventilation state beside every short reading. Prefer long term averages for decisions about mitigation. Use two ventilation states when entry and leakage must be separated. Report peaks and averages together, never the minimum alone. Those habits cost nothing and remove most of the bias identified here [2][8].\n\nFor mitigation design, the ordering is clear. Reduce entry where entry is large. Use continuous, preferably balanced, ventilation for the residual. Reserve strong purges for short occupancy and temporary relief. Check the result with a long term test after the work. Physics, guidance, and epidemiology point in the same direction [1][6][9].\n\nThe granite beneath a house does not negotiate. It supplies radon on its own schedule, indifferent to open windows. Ventilation answers on a schedule chosen by occupants. Matching the second schedule to the first is the whole art. A purge is a sentence in that conversation. Continuous control is the paragraph that actually changes the average.\n\nA final word on fairness to the simple purge is due. Airing a basement is cheap, immediate, and genuinely effective for hours. The audit criticises only the inference drawn from it afterwards. Used with a clock in hand, a purge is a sound tool. Used as a certificate, it misleads. The numbers above let any reader tell the two uses apart."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Declared purge and rebound concentrations for the invented 60 cubic metre basement, in becquerels per cubic metre.",
+      "source": "Computed from the exponential balance stated in the Approach section.",
+      "rows": [
+        [
+          "Stage",
+          "Time (h)",
+          "Concentration (Bq/m3)"
+        ],
+        [
+          "Closed starting value",
+          "0",
+          "300"
+        ],
+        [
+          "Purge at 2.0 air changes per hour",
+          "0.5",
+          "122"
+        ],
+        [
+          "Purge at 2.0 air changes per hour",
+          "1",
+          "56"
+        ],
+        [
+          "Purge at 2.0 air changes per hour",
+          "2",
+          "23"
+        ],
+        [
+          "Closed rebound after one hour purge",
+          "3",
+          "95"
+        ],
+        [
+          "Closed rebound after one hour purge",
+          "6",
+          "127"
+        ],
+        [
+          "Closed rebound after one hour purge",
+          "12",
+          "178"
+        ],
+        [
+          "Closed rebound after one hour purge",
+          "24",
+          "239"
+        ],
+        [
+          "Closed rebound after one hour purge",
+          "48",
+          "285"
+        ]
+      ]
+    },
+    {
+      "caption": "Repeated purge schedules and continuous ventilation compared at the same declared entry rate.",
+      "source": "Computed from the periodic exponential solution and steady state equation stated in the Approach section.",
+      "rows": [
+        [
+          "Schedule",
+          "Fan or exchange rate",
+          "Peak (Bq/m3)",
+          "Daily average (Bq/m3)"
+        ],
+        [
+          "One purge of 1 h daily",
+          "2.0 air changes per hour while purging",
+          "233",
+          "158"
+        ],
+        [
+          "Two purges of 1 h daily",
+          "2.0 air changes per hour while purging",
+          "161",
+          "103"
+        ],
+        [
+          "Four purges of 0.5 h daily",
+          "2.0 air changes per hour while purging",
+          "123",
+          "91"
+        ],
+        [
+          "Continuous ventilation",
+          "0.10 air changes per hour",
+          "165",
+          "165"
+        ],
+        [
+          "Continuous ventilation",
+          "0.178 air changes per hour",
+          "100",
+          "100"
+        ],
+        [
+          "Continuous ventilation",
+          "0.30 air changes per hour",
+          "64",
+          "64"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Decay constant: lambda = ln(2) / 91.76 h = 0.00755 per hour for radon 222",
+    "Balance: dC/dt = a + n * C_out - (lambda + n) * C, with C in Bq/m3 and n in air changes per hour",
+    "Calibrated source: a = 300 * 0.05755 - 0.05 * 10 = 16.77 Bq/m3 per hour, so entry E = a * 60 m3 = about 1006 Bq/h",
+    "Steady state: C_ss = (a + n * C_out) / (lambda + n), giving 300 closed and 18.3 during the purge",
+    "Transient: C(t) = C_ss + (C_0 - C_ss) * exp(-(lambda + n) * t) in each ventilation regime",
+    "Closed time constant: tau = 1 / (0.00755 + 0.05) = 17.4 h",
+    "Exchange for target 100: n = (16.77 - 100 * 0.00755) / (100 - 10) = 0.178 air changes per hour",
+    "Heating power: P = Q * rho * c_p * delta_T, giving about 72 W at 10.7 m3/h and 20 K"
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved; the basement is a declared invented teaching scenario, and no real house was measured or judged.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; no external dataset was used.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "license": "CC BY 4.0"
+  },
+  "references": [
+    {
+      "authors": "World Health Organization",
+      "year": 2009,
+      "title": "WHO Handbook on Indoor Radon: A Public Health Perspective",
+      "source": "World Health Organization",
+      "database": "who",
+      "source_site": "https://www.who.int/",
+      "url": "https://www.who.int/"
+    },
+    {
+      "authors": "World Health Organization",
+      "year": 2024,
+      "title": "Radon and Health",
+      "source": "World Health Organization",
+      "database": "who",
+      "source_site": "https://www.who.int/",
+      "url": "https://www.who.int/"
+    },
+    {
+      "authors": "Nazaroff, W. W.; Nero, A. V.",
+      "year": 1988,
+      "title": "Radon and Its Decay Products in Indoor Air",
+      "source": "Wiley",
+      "database": "wiley",
+      "source_site": "https://www.wiley.com/",
+      "url": "https://www.wiley.com/"
+    },
+    {
+      "authors": "Nazaroff, W. W.",
+      "year": 1992,
+      "title": "Radon Transport from Soil to Air",
+      "source": "Reviews of Geophysics",
+      "database": "wiley",
+      "source_site": "https://agupubs.onlinelibrary.wiley.com/",
+      "url": "https://agupubs.onlinelibrary.wiley.com/"
+    },
+    {
+      "authors": "International Commission on Radiological Protection",
+      "year": 2014,
+      "title": "Radiological Protection against Radon Exposure, ICRP Publication 126",
+      "source": "Annals of the ICRP",
+      "database": "sage journals",
+      "source_site": "https://journals.sagepub.com/",
+      "url": "https://journals.sagepub.com/"
+    },
+    {
+      "authors": "Darby, S.; Hill, D.; Auvinen, A.; et al.",
+      "year": 2005,
+      "title": "Radon in Homes and Risk of Lung Cancer: Collaborative Analysis of Individual Data from 13 European Case-Control Studies",
+      "source": "BMJ",
+      "database": "pubmed",
+      "source_site": "https://www.bmj.com/",
+      "url": "https://www.bmj.com/"
+    },
+    {
+      "authors": "Field, R. W.; Steck, D. J.; Smith, B. J.; et al.",
+      "year": 2000,
+      "title": "Residential Radon Gas Exposure and Lung Cancer: The Iowa Radon Lung Cancer Study",
+      "source": "American Journal of Epidemiology",
+      "database": "oxford academic",
+      "source_site": "https://academic.oup.com/",
+      "url": "https://academic.oup.com/"
+    },
+    {
+      "authors": "United States Environmental Protection Agency",
+      "year": 2016,
+      "title": "A Citizen's Guide to Radon: The Guide to Protecting Yourself and Your Family from Radon",
+      "source": "United States Environmental Protection Agency",
+      "database": "epa",
+      "source_site": "https://www.epa.gov/",
+      "url": "https://www.epa.gov/"
+    },
+    {
+      "authors": "United Nations Scientific Committee on the Effects of Atomic Radiation",
+      "year": 2020,
+      "title": "Lung Cancer from Exposure to Radon, UNSCEAR 2019 Report Annex B",
+      "source": "United Nations",
+      "database": "unscear",
+      "source_site": "https://www.unscear.org/",
+      "url": "https://www.unscear.org/"
+    },
+    {
+      "authors": "American Society of Heating, Refrigerating and Air-Conditioning Engineers",
+      "year": 2022,
+      "title": "Ventilation and Acceptable Indoor Air Quality in Residential Buildings, ANSI/ASHRAE Standard 62.2",
+      "source": "ASHRAE",
+      "database": "ashrae",
+      "source_site": "https://www.ashrae.org/",
+      "url": "https://www.ashrae.org/"
+    }
+  ]
+}
