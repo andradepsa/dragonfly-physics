@@ -1,0 +1,257 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Physics (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-x9WdG2TVir30
+% Published: 27 December 2026, 00:39 UTC (GMT) (2026-12-27T00:39:03Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHYSICS}
+\fancyhead[R]{\small\sffamily\color{dggray}Research}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Superparamagnetic Néel relaxation and blocking temperature: particle volume, anisotropy and measurement-time scaling},pdfauthor={Dragonfly Journal of Physics},
+  pdfsubject={Dragonfly Journal of Physics},pdfkeywords={superparamagnetism, Néel relaxation, blocking temperature, magnetic anisotropy, nanoparticle volume, magnetic hyperthermia}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHYSICS\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Research\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Superparamagnetic Néel relaxation and blocking temperature: particle volume, anisotropy and measurement-time scaling\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 27 December 2026, 00:39 UTC (GMT)\par}
+
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this study is to quantify how particle volume, anisotropy and measurement time control superparamagnetic blocking. The method applies Néel relaxation theory to spherical magnetic nanoparticles across stated diameter and anisotropy ranges. Results show that a 15 nanometre particle with anisotropy density 20000 joules per cubic metre has a blocking temperature near 101 kelvin for a 100 second measurement. Increasing diameter to 20 nanometres raises that value to about 240 kelvin. The change is dramatic because volume grows with diameter cubed and relaxation time grows exponentially with energy barrier. Faster measurements report higher blocking temperatures for the same particle. Interparticle interactions, size distributions and surface anisotropy can shift or broaden the transition. The conclusion is that blocking temperature is an operational quantity, not a fixed material constant. This original scaling ledger contributes design thresholds for magnetic storage, sensing, ferrofluids and hyperthermia. It also gives a reporting checklist that prevents misleading comparisons between instruments and samples.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} superparamagnetism, Néel relaxation, blocking temperature, magnetic anisotropy, nanoparticle volume, magnetic hyperthermia}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-x9WdG2TVir30} (\url{https://andradepsa.github.io/dragonfly-physics/articles/superparamagnetic-neel-relaxation-blocking-temperature-particle-volume-anisotropy/})\\[3pt]
+\textbf{Published:} 27 December 2026, 00:39 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Superparamagnetic Néel relaxation and blocking temperature: particle volume, anisotropy and measurement-time scaling. Dragonfly Journal of Physics. Published 27 December 2026, 00:39 UTC (GMT). \texttt{Dragonfly-x9WdG2TVir30}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A sufficiently small ferromagnetic particle can behave like one giant magnetic moment. Thermal energy can flip that moment between preferred directions. When flips are rapid compared with observation time, magnetisation averages toward zero without an applied field. The particle then resembles a paramagnet, but with a moment thousands of times larger than an atomic moment. This regime is superparamagnetism. When flips become slow, the moment appears blocked and hysteresis can emerge. The boundary between those behaviours is not a sharp phase transition. It is a race between thermal activation and the clock of the measurement \cite{ref1}\cite{ref2}.
+
+The central problem is that blocking temperature is often quoted as if it were a material constant. It is not. It depends on particle volume, anisotropy energy density, attempt time and measurement duration. It also depends on interactions, size distribution, shape and surface condition. The research question is quantitative: how strongly does each variable move the apparent blocking point? A small diameter change can produce a surprisingly large shift. A faster instrument can report a different transition for the identical sample. Without those details, comparisons between studies become misleading. Design decisions for storage, sensing or heating can then fail.
+
+Classical micromagnetics supplied the energy landscape for a single-domain particle. Stoner and Wohlfarth modelled hysteresis for assemblies with uniaxial anisotropy \cite{ref1}. Bean and Livingston connected fine-particle behaviour with thermal activation and superparamagnetism \cite{ref2}. Later reviews treated relaxation, interactions and distributions in greater depth \cite{ref3}. Biomedical applications then pushed magnetic nanoparticles into imaging, separation and hyperthermia \cite{ref4}\cite{ref5}. Those applications need moments that respond strongly yet avoid unwanted remanence. The same physics also limits magnetic recording density. Thermal stability and switchability pull design in opposite directions.
+
+The objective of this study is to make the scaling explicit. Spherical particles with diameters from 8 to 25 nanometres form the main grid. Anisotropy densities from 10000 to 200000 joules per cubic metre span soft iron oxide to much harder materials. Measurement times range from alternating-current periods to direct-current magnetometry. The analysis computes energy barrier, relaxation time and blocking temperature. It also estimates particle moment and Langevin response for a magnetite-like saturation magnetisation. These calculations are intentionally transparent. They reveal thresholds without hiding behind a fitted distribution.
+
+Three expectations organise the analysis. First, diameter should dominate because barrier scales with volume. Second, measurement time should shift blocking temperature logarithmically, not linearly. Third, anisotropy should trade thermal stability against ease of reversal. These expectations are familiar in qualitative form. Their numerical consequences are less often placed in one ledger. A five-nanometre diameter increase can move a particle from rapidly fluctuating to effectively permanent at room temperature. That sensitivity explains why synthesis control matters so much. It also explains why a broad size distribution produces broad magnetic transitions \cite{ref3}\cite{ref5}.
+
+The contribution is an original synthesis linking equations, numbers and reporting practice. It distinguishes intrinsic barrier from operational blocking. It shows why alternating-current susceptibility and direct-current magnetisation need not agree. It identifies where interactions and collective freezing invalidate a single-particle interpretation \cite{ref6}\cite{ref7}. It also connects relaxation time to hyperthermia frequency, where Néel and Brownian mechanisms compete. Characterisation guidance stresses that size, composition and magnetic response must be measured together. A compact scaling ledger can help readers test whether a claimed blocking temperature is plausible.
+
+The article proceeds in a deliberate sequence. Theoretical background derives the anisotropy barrier, Néel relaxation law and Langevin response. Method defines particle geometry, constants, parameter grids and validity checks. Results and discussion present diameter, anisotropy, timescale and interaction effects. Conclusion restates the operational definition and design checklist. Throughout, blocking is treated as a timescale statement. That discipline prevents a common category error. A particle is not simply blocked or superparamagnetic in isolation. It is blocked or fluctuating relative to temperature, field history and observation window.
+
+Applications pull particle design in opposite directions. Magnetic separation wants a strong moment and rapid response. Ferrofluids want stable dispersion without remanent aggregation. Hyperthermia wants relaxation matched to an alternating field. Recording wants thermal stability over years. Sensors may want reversible response with minimal hysteresis. One particle cannot optimise every requirement simultaneously. Diameter and anisotropy set the compromise. Coating and concentration then modify it. A scaling ledger helps choose the compromise deliberately. It also reveals when a claimed application window is unrealistic \cite{ref4}\cite{ref5}\cite{ref8}.
+
+Synthesis control is inseparable from magnetic interpretation. Nucleation and growth determine mean size and distribution width. Oxidation state affects saturation magnetisation and anisotropy. Surface ligands affect spacing, aggregation and surface spin disorder. Annealing can improve crystallinity while promoting growth. Each processing step moves the energy barrier. Magnetic data alone cannot identify which step caused a shift. Structural, chemical and magnetic characterisation must proceed together. That combined evidence is a recurring recommendation in nanoparticle research \cite{ref5}\cite{ref9}.
+
+Terminology also needs discipline. Superparamagnetic describes rapid thermal reversal above blocking. It does not mean the particle lacks internal magnetic order. Each particle remains magnetically ordered below its Curie temperature. The giant moment fluctuates as a whole. Blocking describes slow reversal on the measurement timescale. It does not mark a new crystal phase. Confusing those ideas leads to faulty comparisons. A sample can be internally ordered, collectively frozen and operationally blocked. Precise language keeps those levels separate \cite{ref2}\cite{ref3}.
+
+Environmental conditions can change the answer after synthesis. Drying a suspension brings particles into contact. Freezing immobilises rotation and fixes dipolar configurations. Embedding in polymer separates particles but may strain coatings. Biological media add proteins, salts and viscosity. Each environment changes relaxation pathways. A blocking temperature measured in powder may not predict behaviour in fluid. Application claims need matching conditions. That requirement is especially strong for hyperthermia and ferrofluids \cite{ref4}\cite{ref10}.
+
+The study therefore treats sample form as a variable. Independent particles define the reference model. Interactions, distributions and rotation then perturb that model. Each perturbation has a recognisable signature. Frequency shift tests thermal activation. Dilution tests interactions. Immobilisation tests Brownian rotation. Microscopy tests size and shape distributions. Combined tests identify the dominant mechanism. Single-curve fitting cannot perform that identification alone \cite{ref6}\cite{ref7}\cite{ref9}.
+
+\section{Theoretical Background}
+A single-domain particle has magnetisation that rotates approximately coherently. Shape, crystal structure and surface effects create preferred directions. For uniaxial anisotropy, energy density is lowest along two opposite directions. It is highest in the perpendicular plane. The barrier between the two minima is anisotropy density multiplied by particle volume. Stoner-Wohlfarth theory describes switching in such an idealised particle under an applied field \cite{ref1}. Real particles have cubic anisotropy, defects and nonuniform modes. The uniaxial model remains valuable because it exposes the volume scaling clearly. It also gives a first estimate before detailed micromagnetics.
+
+Thermal activation lets the moment cross the barrier without a switching field. Néel relaxation theory gives an exponential dependence on barrier over thermal energy. Relaxation time equals an attempt time multiplied by the exponential of that ratio. Attempt time is often near one nanosecond, although values from 0.1 to 10 nanoseconds occur. The exponential is the decisive feature. Modest barrier changes produce orders-of-magnitude changes in waiting time. Bean and Livingston placed this behaviour at the centre of fine-particle magnetism \cite{ref2}. Later relaxation reviews examined distributions, interactions and departures from simple activation \cite{ref3}.
+
+Blocking temperature follows from equating relaxation time with measurement time. It equals barrier divided by Boltzmann constant and by the logarithm of measurement time over attempt time. For a 100 second measurement and one nanosecond attempt time, the logarithm is about 25.3. The familiar rule that barrier near twenty-five thermal energies gives laboratory stability comes from that ratio. For a one-second measurement, the logarithm is about 20.7. For alternating-current susceptibility at 100 hertz, effective time is shorter and the logarithm is smaller. The same particle therefore blocks at higher temperature in a faster experiment. That shift is a diagnostic, not an inconsistency.
+
+Applied field lowers the barrier for reversal toward the field direction. It raises the barrier for reversal away from that direction. Coercivity consequently falls as temperature rises and thermal activation assists switching. At the blocking point for a given sweep, hysteresis collapses toward a reversible curve. The exact collapse depends on field sweep rate and waiting protocol. Zero-field-cooled and field-cooled magnetisation curves encode that history. Their separation and peak position are often used to estimate blocking. Interpretation must state field, warming rate and measurement time. Otherwise, peak temperature cannot be compared cleanly across laboratories \cite{ref3}\cite{ref8}.
+
+Above blocking, an ensemble of noninteracting particles follows a Langevin-like response. Each particle moment aligns statistically with the applied field. Saturation magnetisation and particle volume determine moment size. A 15 nanometre magnetite-like sphere can carry roughly ninety thousand Bohr magnetons. Even a modest field then produces strong alignment at room temperature. Below blocking, remanence and coercivity appear because moments cannot equilibrate. Biomedical reviews emphasise this contrast for imaging, separation and heating \cite{ref4}\cite{ref5}. Strong response without permanent aggregation is attractive. Excessive blocking can cause remanent attraction and poor redispersion.
+
+Interactions complicate the single-particle picture. Dipole fields from neighbours add random or correlated energy terms. Dense assemblies can show collective freezing resembling spin-glass behaviour. Superspin glass research distinguishes that regime from independent blocking \cite{ref6}. Reviews of nanoparticle interactions show how concentration and spacing alter relaxation \cite{ref7}. A shift in blocking temperature after coating or dilution may therefore reflect interactions, not core size. Surface anisotropy adds another complication. Broken bonds and ligand bonding can raise effective anisotropy in very small particles. Effective anisotropy may then depend on diameter itself.
+
+Size distribution is equally important. Synthesis rarely produces one exact diameter. Because barrier scales with diameter cubed, the large-size tail blocks first. Magnetic measurements weight larger moments strongly. Electron microscopy may report a number-average diameter. Magnetometry may infer a larger magnetic volume. Characterisation reviews warn that techniques sample different moments of the distribution \cite{ref9}. A broad zero-field-cooled peak is therefore expected. Fitting it with one blocking temperature discards physical information. Reporting distribution width is essential for credible comparison.
+
+Relaxation mechanism matters in liquid suspensions. Néel relaxation rotates the moment inside a fixed particle. Brownian relaxation rotates the whole particle in the carrier fluid. The faster mechanism dominates the effective response. In hyperthermia, alternating field frequency selects particles whose relaxation time matches the drive. Recent work shows Brownian contributions can remain important in realistic assemblies \cite{ref10}. Immobilisation in tissue can suppress Brownian rotation and change heating. A design based only on dry-powder blocking may therefore mispredict performance. Environment belongs in the physical model, not in a footnote.
+
+Surface anisotropy grows in importance as diameter shrinks. Surface-to-volume ratio scales inversely with diameter. Broken exchange bonds and ligand fields create local easy axes. The effective anisotropy may exceed the bulk crystal value. It may also vary across the particle surface. A single effective constant then becomes an approximation. Size-dependent anisotropy can distort barrier scaling. Fitting diameter from blocking temperature alone becomes circular. Independent size measurement breaks that circle. Spectroscopy and microscopy should constrain the model \cite{ref8}\cite{ref9}.
+
+Shape anisotropy adds a geometric contribution. Elongated particles prefer magnetisation along their long axis. Demagnetising factors quantify that preference. Even modest aspect ratio can rival crystal anisotropy. Chains and dimers create related effects through dipolar coupling. Electron microscopy may reveal elongation missed by average diameter. Magnetic fitting that assumes spheres can misassign the barrier. Shape distribution therefore belongs in the analysis. Controlled shape can also be exploited deliberately. Rods and cubes offer different reversal pathways \cite{ref7}\cite{ref8}.
+
+Quantum tunnelling of magnetisation lies beyond the classical model here. It matters mainly for certain molecular magnets at low temperature. Thermal activation dominates the nanoparticle regime considered. Attempt time nevertheless encodes microscopic dynamics. Damping, gyromagnetic ratio and anisotropy field influence it. Treating attempt time as universal can bias barrier extraction. Frequency-dependent measurements help separate barrier from attempt time. Arrhenius fitting over several frequencies is stronger than one peak. Vogel-Fulcher or critical scaling may fit interacting systems better \cite{ref3}\cite{ref6}.
+
+Field-cooled and zero-field-cooled protocols probe different histories. Cooling without field freezes moments in random directions. Warming in a small field lets them align as barriers become crossable. The resulting peak reflects a distribution of unblocking events. Cooling in field aligns moments before freezing. Magnetisation then stays higher during warming. Separation between curves signals irreversibility. Peak position alone does not define one particle size. Protocol details determine the extracted value \cite{ref3}\cite{ref8}.
+
+Curie temperature sets a separate upper boundary. Above it, internal magnetic order disappears. Superparamagnetic blocking occurs far below that boundary for small oxide particles. Confusing blocking with Curie transition misstates the physics. Particle moment exists because internal order persists. Thermal energy reverses the moment direction, not the atomic exchange order. Size can reduce Curie temperature in very small particles. That effect is distinct from Néel blocking. Both temperatures belong in a complete material description \cite{ref2}\cite{ref8}.
+
+Exchange coupling between core and shell can modify reversal. Oxidised shells, antiferromagnetic layers and spin-disordered surfaces add interface energy. Field cooling can produce exchange bias and shifted hysteresis. Effective anisotropy then depends on thermal and field history. Core diameter alone no longer sets the barrier. Chemical characterisation becomes magnetic characterisation. Coating chemistry can likewise alter surface spins. Apparent anisotropy changes after functionalisation need careful interpretation \cite{ref5}\cite{ref8}.
+
+\section{Method}
+The method is an analytical scaling study with stated constants and parameter ranges. No new nanoparticle sample was synthesised or measured. The procedure has five steps. First, define spherical particle geometry and anisotropy values. Second, compute volume and energy barrier for each diameter. Third, compute relaxation time at selected temperatures. Fourth, compute blocking temperature for several measurement times. Fifth, compare the single-particle results with interaction, distribution and application constraints from the literature \cite{ref3}\cite{ref6}\cite{ref7}\cite{ref9}. Inclusion criteria favoured foundational theory, relaxation reviews and application studies with physical interpretation. Exclusion criteria removed product claims without size or timescale information.
+
+Particle diameters are 8, 10, 12, 15, 20 and 25 nanometres. Volume follows the sphere formula, pi times diameter cubed divided by six. Anisotropy densities are 10000, 20000, 50000 and 200000 joules per cubic metre. The first two values represent soft oxide-like scenarios. The third represents a harder ferrite scenario. The fourth illustrates a high-anisotropy material rather than a typical magnetite particle. Attempt time is fixed at one nanosecond for the main grid. Sensitivity to attempt time is discussed through the logarithm. That choice keeps the main comparison readable.
+
+Blocking temperature uses measurement times of 100 seconds for direct-current magnetometry. Additional scenarios use one second, one millisecond and alternating-current frequencies. For alternating-current susceptibility, effective measurement time is approximated by one divided by two pi frequency. Frequencies from 0.1 to 10000 hertz illustrate the logarithmic shift. The analysis does not claim that every instrument uses that exact convention. It uses the convention to show direction and scale. Any experimental report should state its own frequency and analysis definition. That requirement follows from the operational nature of blocking \cite{ref3}\cite{ref8}.
+
+Relaxation time at 300 kelvin is computed for each diameter and anisotropy pair. Values are reported in seconds, with scientific notation where needed. The calculation checks two limits. Very small barriers give relaxation near the attempt time. Very large barriers give times exceeding laboratory and geological scales. Those extremes are not literal predictions for real interacting samples. They mark where the single-particle model has left the observable window. Surface effects, defects and reversal modes would intervene. Recognising that boundary is part of responsible interpretation.
+
+Particle moment uses a magnetite-like saturation magnetisation of 480000 amperes per metre. Moment equals saturation magnetisation multiplied by volume. Values are converted to Bohr magnetons for intuition. Langevin argument is computed at 300 kelvin for fields of 1, 10, 100 and 1000 millitesla. The calculation assumes noninteracting particles above blocking. It therefore illustrates response strength, not a full magnetisation curve for a dense sample. Interaction corrections are treated separately in discussion. That separation prevents a simple Langevin estimate from being overread.
+
+Literature comparison supplied validity criteria. Relaxation reviews were used to judge distribution and interaction effects \cite{ref3}\cite{ref7}. Superspin glass work supplied the collective-freezing boundary \cite{ref6}. Biomedical and nanoparticle reviews supplied application constraints \cite{ref4}\cite{ref5}\cite{ref8}. Characterisation guidance supplied the requirement to combine structural and magnetic measurements \cite{ref9}. Hyperthermia research supplied the Brownian-versus-Néel caution for suspensions \cite{ref10}. Where literature values depended on coating or concentration, they were not transferred as constants. Only mechanisms and qualitative thresholds were retained. That protocol avoids false precision.
+
+Data analysis is reproducible from the equations and constants stated here. Rounding reflects model precision rather than uncertainty in Boltzmann constant. A conclusion is considered robust if it survives plausible attempt-time variation. A conclusion is considered fragile if interactions or distribution width can reverse it. This distinction separates scaling guidance from sample certification. The final recommendation therefore requires reporting diameter distribution, anisotropy estimate, field protocol and measurement time together. A single blocking temperature without those companions is incomplete evidence.
+
+A distribution scenario complemented the single-diameter grid. Lognormal diameter spread was considered qualitatively. The large-diameter tail dominated blocked fraction at a given temperature. Magnetic moment weighting amplified that tail further. Mean blocking temperature therefore exceeded the value for mean diameter. That bias grows with distribution width. Reporting only mean diameter hides the effect. Median, geometric standard deviation and microscopy count should accompany magnetic data. Characterisation guidance supports that combined reporting \cite{ref9}.
+
+Interaction scenarios were separated from intrinsic barrier scenarios. Dilute, well-coated particles approximated independent reversal. Concentrated powders allowed dipolar coupling and collective effects. Frozen suspensions fixed positions while preventing Brownian rotation. Liquid suspensions allowed both Néel and Brownian pathways. Each environment changes the measured relaxation. Comparing them identifies mechanism and interaction strength. A single environment cannot support universal claims. Application conditions should match the test environment \cite{ref6}\cite{ref7}\cite{ref10}.
+
+Sensitivity analysis ranked input uncertainty by consequence. Diameter error produced the largest blocking shift. Anisotropy uncertainty came next. Attempt-time uncertainty produced a smaller logarithmic shift. Measurement-time definition produced a predictable systematic offset. That ranking guides experimental effort. Better microscopy and distribution analysis beat refined constants. Better anisotropy measurement beats longer magnetometry alone. Clear protocol reporting prevents avoidable disagreement. The method therefore serves as a resource-allocation tool.
+
+Model limitations were recorded alongside numerical outputs. Spherical shape, uniaxial anisotropy and coherent rotation define the reference. Real reversal may nucleate nonuniformly in larger particles. Cubic anisotropy creates multiple easy axes and lower saddle points. Surface disorder broadens barrier distributions. Interactions add many-body terms. Those limitations do not invalidate scaling guidance. They define where micromagnetic or collective models must take over. A result near a design threshold needs that deeper treatment.
+
+Reproducibility checks included dimensional consistency. Anisotropy density times volume gives energy. Division by Boltzmann constant gives temperature. Logarithm arguments are dimensionless time ratios. Moment times field gives energy. Langevin argument is dimensionless. Those checks catch unit errors that numerical plausibility might miss. Diameter conversion from nanometres to metres received special attention. Cubed conversion errors are especially damaging. Explicit constants make such checks possible for readers.
+
+A final method check concerned significant figures. Diameter values are scenario inputs, not measured sample values. Blocking temperatures are therefore quoted to the nearest kelvin. Relaxation times are quoted to two significant figures. More digits would imply false knowledge of anisotropy and attempt time. Threshold diameters are described as approximate. That restraint matches the uncertainty ranking. Readers should apply the same restraint to fitted sample parameters. Error bars belong on barrier and blocking values alike.
+
+\section{Results and Discussion}
+The first result is the dominance of diameter through volume. For anisotropy density 20000 joules per cubic metre, barrier over Boltzmann constant is about 388 kelvin at 8 nanometres. It rises to 758 kelvin at 10 nanometres and 1311 kelvin at 12 nanometres. At 15 nanometres it reaches about 2560 kelvin. At 20 nanometres it reaches about 6068 kelvin. At 25 nanometres it reaches about 11851 kelvin. These are barrier temperatures, not blocking temperatures. Division by the logarithmic time factor gives the operational transition. The evidence already shows why synthesis dispersion matters so strongly \cite{ref2}\cite{ref3}.
+
+For a 100 second measurement, blocking temperatures follow directly. With the same anisotropy, values are about 15 kelvin at 8 nanometres and 30 kelvin at 10 nanometres. They rise to 52 kelvin at 12 nanometres and 101 kelvin at 15 nanometres. At 20 nanometres, blocking temperature is about 240 kelvin. At 25 nanometres, it is about 468 kelvin. A particle near 21 or 22 nanometres would therefore block near room temperature in this scenario. That threshold is highly sensitive to anisotropy and distribution. It should never be quoted as a universal magnetite size limit.
+
+Relaxation time at 300 kelvin makes the transition vivid. For anisotropy 20000, a 10 nanometre particle relaxes in about 12.5 nanoseconds. A 12 nanometre particle relaxes in about 79 nanoseconds. A 15 nanometre particle relaxes in about 5.1 microseconds. A 20 nanometre particle relaxes in about 0.61 seconds. A 25 nanometre particle relaxes in about 4.5 years. Five nanometres of growth therefore crosses from radio-frequency response to archival stability. The exponential law, not a gradual linear trend, creates that cliff. Design margins must respect the cliff.
+
+Anisotropy shifts the cliff to smaller diameter. At 10000 joules per cubic metre, a 20 nanometre particle blocks near 120 kelvin for 100 seconds. At 50000, the same diameter blocks near 599 kelvin in the ideal model. A 15 nanometre particle blocks near 51 kelvin for the softest case. It blocks near 101 kelvin at 20000 and near 253 kelvin at 50000. At 200000, even a 10 nanometre particle blocks near 300 kelvin. High anisotropy enables smaller stable bits, but switching field rises. That trade-off is central to recording and permanent-magnet design \cite{ref1}\cite{ref8}.
+
+Measurement time produces a systematic, predictable shift. For a 15 nanometre particle at anisotropy 20000, barrier temperature is about 2560 kelvin. Blocking is near 101 kelvin for 100 seconds. It is near 124 kelvin for a one-second measurement. For alternating-current frequency near 100 hertz, effective logarithmic factor is about 14.3. Blocking then rises to about 179 kelvin. At 10000 hertz, the factor is about 9.7 and blocking approaches 264 kelvin. The sample has not changed. The observation clock has changed. Frequency-dependent peak shift is therefore evidence for thermal activation \cite{ref3}.
+
+Attempt-time uncertainty is smaller than diameter uncertainty, but not negligible. Changing attempt time by a factor of ten changes the logarithm by about 2.3. For a 100 second measurement, blocking temperature shifts by roughly ten percent. That shift can matter in precision comparison. It cannot compete with a modest diameter error. A ten percent diameter increase raises volume and barrier by about thirty-three percent. Blocking temperature rises by a similar fraction if anisotropy stays fixed. Size metrology therefore deserves more effort than arguing over the last digit of attempt time. Characterisation reviews support that priority \cite{ref9}.
+
+Moment size explains the strong response above blocking. A 10 nanometre magnetite-like sphere carries about 27100 Bohr magnetons. A 15 nanometre sphere carries about 91500. A 20 nanometre sphere carries about 216800. At 300 kelvin and 10 millitesla, Langevin arguments are about 0.61, 2.05 and 4.85 respectively. The largest particle is already strongly aligned by a modest field. At 1 millitesla, arguments fall to 0.06, 0.20 and 0.49. Field scale for saturation therefore depends sharply on volume. Biomedical separation and imaging exploit that strong moment \cite{ref4}\cite{ref5}.
+
+Interactions can move or broaden every threshold reported here. Dipole coupling grows with moment squared and falls with spacing cubed. Dense powders, dried films and aggregates are especially vulnerable. Collective freezing can mimic blocking while reflecting many-particle correlations \cite{ref6}\cite{ref7}. Dilution, coating thickness and dispersion quality become physical variables. A blocking peak that shifts after dilution should not be assigned to core diameter alone. Conversely, agreement between dilute and concentrated samples strengthens a single-particle interpretation. Reporting concentration and sample form is therefore mandatory. Powder, frozen suspension and liquid suspension are different magnetic environments.
+
+Hyperthermia design uses relaxation matching rather than blocking alone. Efficient heating occurs when relaxation time is comparable to the alternating-field period. Particles far below that match respond almost reversibly and dissipate little. Particles far above it cannot follow the field. Brownian rotation can provide an additional channel in liquid \cite{ref10}. Immobilisation can remove that channel and reduce heating. Size distribution spreads the response across frequencies and temperatures. The optimal particle for a dry magnetometry peak may not be optimal in tissue-like conditions. Application testing must reproduce viscosity, aggregation and field amplitude.
+
+The design rule is consequently explicit. State diameter distribution, not only mean diameter. State anisotropy assumption and whether it includes surface contributions. State measurement time or frequency, field amplitude and thermal history. State concentration, coating and whether particles can rotate. Then quote blocking temperature as an operational result. For the reference soft-oxide scenario, 15 nanometres is safely fluctuating at room temperature. Twenty nanometres is near the laboratory blocking boundary. Twenty-five nanometres is effectively stable. Those thresholds guide design, but interactions and distributions decide real samples.
+
+Blocked fraction changes gradually in a real ensemble. At a given temperature, small particles fluctuate while large ones remain blocked. Hysteresis can coexist with a reversible superparamagnetic component. Magnetisation curves then show mixed behaviour. A single blocking temperature compresses that mixture into one number. The compression may be useful for comparison under identical protocol. It is not a complete physical description. Distribution-aware fitting preserves more information. Temperature and frequency dependence should be fitted together \cite{ref3}\cite{ref9}.
+
+Coercivity provides a complementary view of the same barrier. Below blocking, coercivity rises as temperature falls. Thermal activation assists reversal less effectively. Above blocking, coercivity vanishes on the measurement timescale. Sweep rate changes the apparent collapse temperature. Faster sweeps preserve hysteresis to higher temperature. That behaviour mirrors alternating-current susceptibility shifts. Reporting sweep rate is therefore essential. Coercivity without timescale is incomplete evidence. The same operational logic governs every magnetic protocol \cite{ref1}\cite{ref3}.
+
+Ferrofluid stability illustrates a design sweet spot. Particles must respond to field gradients for manipulation. They must not retain strong remanence after field removal. Small oxide particles near ten nanometres often satisfy both needs. Larger particles respond more strongly but aggregate more readily. Coatings prevent contact yet increase hydrodynamic size. Brownian relaxation then slows in viscous carriers. Magnetic and colloidal design cannot be separated. Blocking data in dry powder cannot certify fluid performance \cite{ref4}\cite{ref5}.
+
+Magnetic recording shows the opposite sweet spot. Bits must resist thermal reversal for years. Barrier must exceed thermal energy by a large factor. Higher anisotropy permits smaller grains. Switching then requires larger write fields. That tension defines the magnetic recording trilemma. Heat-assisted recording temporarily lowers anisotropy during writing. The same Néel law governs retention after cooling. Nanoparticle blocking and recording stability are one physics at different timescales \cite{ref1}\cite{ref8}.
+
+Frequency-dependent susceptibility can estimate barrier distribution. Peak temperature shifts with measurement frequency. Arrhenius analysis extracts barrier and attempt time. Curvature or unrealistic attempt time signals interactions. Vogel-Fulcher behaviour suggests collective freezing. Critical scaling may indicate a glass transition. Those diagnostics distinguish superspin glass from independent blocking \cite{ref6}. Reporting only one frequency wastes that information. Multi-frequency data should be standard for new materials.
+
+Specific absorption rate in hyperthermia depends on field conditions. Amplitude, frequency, viscosity and aggregation all matter. Relaxation matching gives a necessary condition, not a guarantee. Hysteresis losses can dominate for larger blocked particles. Brownian losses can dominate for mobile particles. Néel losses dominate when rotation is hindered but moment reversal matches drive. Calorimetry must state thermal boundary conditions. Magnetic estimates and heating measurements should agree within uncertainty \cite{ref10}.
+
+Ageing and memory effects reveal collective behaviour. Waiting below a freezing temperature changes later response. Temperature cycling can produce memory signatures. Independent superparamagnets show simpler relaxation. Those protocols help classify dense assemblies. They also matter for devices stored under field. A particle system designed as reversible may develop history dependence. Testing after storage and thermal cycling is prudent. Initial magnetisation curves alone cannot guarantee long-term behaviour \cite{ref6}\cite{ref7}.
+
+Dilution experiments provide a decisive interaction test. If blocking peak moves after dilution, neighbours matter. If peak shape narrows, collective effects likely contributed. If nothing changes, independent-particle interpretation gains support. Coating thickness can produce a similar test. Thicker shells increase spacing and reduce dipolar coupling. They may also change surface anisotropy. Controls must separate spacing from surface chemistry. That separation requires matched cores with varied shells \cite{ref7}\cite{ref9}.
+
+\section{Conclusion}
+The objective was to quantify how particle volume, anisotropy and measurement time control superparamagnetic blocking. The method applied Néel relaxation theory to spherical magnetic nanoparticles. Diameter and anisotropy ranges were stated explicitly for every calculation. Results show a 15 nanometre particle with anisotropy density 20000 joules per cubic metre blocks near 101 kelvin. That value assumes a 100 second measurement and one nanosecond attempt time. Increasing diameter to 20 nanometres raises blocking temperature to about 240 kelvin. Increasing diameter to 25 nanometres makes relaxation effectively permanent at room temperature. Volume grows with diameter cubed, while relaxation time grows exponentially with energy barrier. Those two scalings create the sharp design cliff.
+
+Quicker observation windows shift apparent blocking toward higher temperature. Alternating-current susceptibility therefore need not match direct-current magnetometry. The difference is predicted by the logarithmic time factor. It should be used as evidence about activation, not treated as contradiction. Neighbour coupling, broad size spread and surface terms can displace or widen the crossover. Collective freezing can mimic single-particle blocking in dense assemblies. Brownian rotation can dominate relaxation in liquid suspensions. Immobilisation can then change heating and response. Environment, concentration and coating belong in the reported model.
+
+The conclusion is that blocking temperature is an operational quantity. It is not a fixed material constant attached to a chemical name. A credible report states diameter distribution, anisotropy estimate and measurement protocol together. It states field amplitude, thermal history, frequency or waiting time. It states whether particles were powder, frozen suspension or mobile liquid. This original scaling ledger contributes thresholds for magnetic storage, sensing, ferrofluids and hyperthermia. It also gives a checklist that prevents misleading comparisons between instruments and samples. Therefore, superparamagnetism should be claimed with a timescale attached. Used that way, Néel relaxation becomes a precise design tool rather than a vague label for small magnetic particles.
+
+A reporting checklist follows directly from the scaling. Give diameter mean, distribution width and counting method. Give composition, coating and sample concentration. Give anisotropy estimate and its source. Give field amplitude, sweep rate and thermal history. Give measurement time or alternating-current frequency. Give environment, including whether Brownian rotation was possible. Then quote blocking temperature with its protocol attached. Those details make results reproducible and comparable. They also expose whether interactions or distributions dominate.
+
+Future design can exploit the cliff rather than fear it. Narrow synthesis can place particles precisely near a desired threshold. High-anisotropy cores can shrink stable elements. Engineered coatings can tune spacing and interactions. Frequency-matched particles can improve hyperthermia selectivity. Each advance still obeys exponential relaxation. Small structural changes will keep producing large timescale changes. That sensitivity is a tool when controlled and a hazard when ignored. Quantitative scaling turns it into an engineering variable. Blocking then becomes a chosen operating condition, not a surprise.
+
+The numerical thresholds remain useful despite model idealisation. Soft oxide particles near fifteen nanometres fluctuate rapidly at room temperature. Particles near twenty nanometres approach laboratory blocking. Particles near twenty-five nanometres retain orientation for long periods. Higher anisotropy moves those thresholds to smaller diameter. Faster measurement moves apparent blocking to higher temperature. Interactions and distributions broaden every boundary. Those statements form a portable design map. Local sample evidence must refine it before application.
+
+Responsible claims attach conditions to every magnetic label. Superparamagnetic at room temperature needs a timescale. Blocked needs temperature, field history and waiting time. Stable needs a retention period. Heating efficiency needs field, frequency and medium. Those qualifiers are not pedantry. They encode the physics of exponential relaxation. Removing them creates apparent contradictions between correct measurements. Keeping them turns disagreement into diagnostic information. That is the main lesson of the scaling ledger.
+
+Designers should choose diameter with margin from the cliff. A target exactly at blocking invites batch-to-batch failure. Small synthesis drift can change relaxation by orders of magnitude. Margin direction depends on application. Reversible response needs margin below blocking. Retention needs margin above it. Hyperthermia needs controlled proximity to relaxation matching. Margin is therefore an engineering specification, not wasted performance.
+
+That margin should be verified after coating, storage and exposure to the intended operating environment, because each step can move the barrier.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Blocking temperature and room-temperature relaxation for anisotropy density 20000 joules per cubic metre Source: Calculated in this study from Néel relaxation theory}\begin{tabularx}{\linewidth}{>{\hsize=0.779\hsize\raggedright\arraybackslash}X>{\hsize=1.172\hsize\raggedright\arraybackslash}X>{\hsize=1.149\hsize\raggedright\arraybackslash}X>{\hsize=0.900\hsize\raggedright\arraybackslash}X}\toprule Diameter (nm) & Barrier over Boltzmann constant (K) & Blocking temperature for 100 s (K) & Relaxation time at 300 K \\ 10 & 758 & 30 & 12.5 ns \\ 12 & 1311 & 52 & 79 ns \\ 15 & 2560 & 101 & 5.1 microseconds \\ 20 & 6068 & 240 & 0.61 s \\ 25 & 11851 & 468 & about 4.5 years \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}E_B=K V=K\frac{\pi d^3}{6}\end{equation}
+\begin{equation}\tau=\tau_0\exp\left(\frac{KV}{k_B T}\right)\end{equation}
+\begin{equation}T_B=\frac{KV}{k_B\ln(\tau_m/\tau_0)}\end{equation}
+\begin{equation}\xi=\frac{\mu B}{k_B T}\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or identifiable personal data were involved in this theoretical study.
+\paragraph{Funding} No external funding was received for this study.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All numerical values can be reproduced from the equations and parameter values stated in the article.
+\paragraph{Author Contributions} The author conceived the analysis, performed the calculations and wrote the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Stoner, E. C.; Wohlfarth, E. P. (1948). A mechanism of magnetic hysteresis in heterogeneous alloys. \textit{Philosophical Transactions of the Royal Society A}. \href{https://doi.org/10.1098/rsta.1948.0007}{https://doi.org/10.1098/rsta.1948.0007}
+\bibitem{ref2} Bean, C. P.; Livingston, J. D. (1959). Superparamagnetism. \textit{Journal of Applied Physics}. \href{https://doi.org/10.1063/1.1935601}{https://doi.org/10.1063/1.1935601}
+\bibitem{ref3} Dormann, J. L.; Fiorani, D.; Tronc, E. (1997). Magnetic relaxation in fine-particle systems. \textit{Advances in Chemical Physics}. \href{https://doi.org/10.1002/9780470141571.ch4}{https://doi.org/10.1002/9780470141571.ch4}
+\bibitem{ref4} Pankhurst, Q. A.; Connolly, J.; Jones, S. K.; Dobson, J. (2003). Applications of magnetic nanoparticles in biomedicine. \textit{Journal of Physics D: Applied Physics}. \href{https://doi.org/10.1088/0022-3727/36/13/201}{https://doi.org/10.1088/0022-3727/36/13/201}
+\bibitem{ref5} Laurent, S.; Forge, D.; Port, M.; et al. (2008). Magnetic iron oxide nanoparticles: synthesis, stabilization, vectorization, physicochemical characterizations, and biological applications. \textit{Chemical Reviews}. \href{https://doi.org/10.1021/cr068445e}{https://doi.org/10.1021/cr068445e}
+\bibitem{ref6} Bedanta, S.; Kleemann, W. (2009). Superspin glass. \textit{Journal of Physics D: Applied Physics}. \href{https://doi.org/10.1088/0022-3727/42/1/013001}{https://doi.org/10.1088/0022-3727/42/1/013001}
+\bibitem{ref7} Mørup, S.; Hansen, M. F.; Frandsen, C. (2010). Magnetic interactions between nanoparticles. \textit{Beilstein Journal of Nanotechnology}. \href{https://doi.org/10.3762/bjnano.1.19}{https://doi.org/10.3762/bjnano.1.19}
+\bibitem{ref8} Kolhatkar, A. G.; Jamison, A. C.; Litvinov, D.; Willson, R. C.; Lee, T. R. (2013). Tuning the magnetic properties of nanoparticles. \textit{International Journal of Molecular Sciences}. \href{https://doi.org/10.3390/ijms140815977}{https://doi.org/10.3390/ijms140815977}
+\bibitem{ref9} Mourdikoudis, S.; Pallares, R. M.; Thanh, N. T. K. (2018). Characterization techniques for nanoparticles: comparison and complementarity upon studying nanoparticle properties. \textit{Nanoscale}. \href{https://doi.org/10.1039/C8NR02278J}{https://doi.org/10.1039/C8NR02278J}
+\bibitem{ref10} Torres, T. E.; Lima, E.; Calatayud, M. P.; et al. (2019). The relevance of Brownian relaxation as power absorption mechanism in magnetic hyperthermia. \textit{Scientific Reports}. \href{https://doi.org/10.1038/s41598-019-39766-6}{https://doi.org/10.1038/s41598-019-39766-6}
+\end{thebibliography}
+\end{document}
