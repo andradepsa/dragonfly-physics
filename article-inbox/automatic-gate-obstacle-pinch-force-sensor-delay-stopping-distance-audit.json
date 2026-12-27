@@ -1,0 +1,230 @@
+{
+  "title": "When the Gate Keeps Pushing: Pinch Force, Sensor Delay and Stopping Distance in an Automatic Gate Obstacle Audit",
+  "slug": "automatic-gate-obstacle-pinch-force-sensor-delay-stopping-distance-audit",
+  "discipline": "Physics",
+  "bncc": "EM13CNT107",
+  "journal": "Dragonfly Journal of Physics",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-27T03:22:18Z",
+  "article_type": "theoretical",
+  "abstract": "An automatic gate that moves slowly is often assumed to squeeze gently. The objective of this article is to audit that assumption for an obstacle stop. The method is a declared invented composite model of a 180 kilogram sliding gate travelling at 0.20 metres per second, with a 120 newton extra-force detection threshold, a 0.35 second sensor delay and a soft obstacle spring. Results show a stopping travel budget of 40 millimetres before detection, 70 millimetres during delay and about 14 millimetres while braking, giving roughly 124 millimetres of intrusion and a pinch force bound near 373 newtons. Motor work during the delay, about 16 joules, dwarfs the 3.6 joules of kinetic energy. Sensitivity analysis covers speed, delay, threshold and obstacle stiffness, plus false triggers from slope and wind. The conclusion is that slow speed alone cannot certify gentle contact. A combined package of lower closing speed, faster response and a lower threshold cuts the bound to about 116 newtons. This contribution offers a new framework for fair automatic gate obstacle claims.",
+  "keywords": [
+    "automatic gate safety",
+    "pinch force",
+    "sensor delay",
+    "stopping distance",
+    "obstacle detection",
+    "machine safety"
+  ],
+  "classification": [
+    "Physics"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An automatic sliding gate looks gentle because it moves slowly. A typical residential leaf travels at about the pace of a slow walk. That calm motion hides a stubborn physical fact. The motor keeps pushing after the leaf meets an obstacle. Safety therefore depends less on speed alone than on detection. It depends on how much extra force triggers a stop. It also depends on how long the controller waits before acting. During that waiting time, the leaf continues into whatever blocks it. This article audits that chain with a declared invented model. No gate was tested and no person was exposed to risk.\n\nThe catalogue theme behind the audit is simple to state. An automatic gate motor should stop or reverse at an obstacle. Standards for power operated doors treat that behaviour as a safety function, not a convenience feature [1]. General machinery risk assessment likewise asks designers to reduce risk by design before relying on warnings [2]. Those documents set duties and test ideas. They do not, by themselves, show a student where the newtons come from. A transparent calculation can fill that gap. It can separate the force needed to notice contact from the force reached before motion ends. That separation is the heart of the present analysis.\n\nThree quantities are often confused in casual discussion. The first is kinetic energy, which is small for a slow heavy leaf. The second is drive force, which the motor can sustain for seconds. The third is pinch force at the obstacle, which grows while compression continues. Introductory mechanics distinguishes energy, force and impulse for exactly this reason [3]. A gate can carry little kinetic energy and still squeeze hard. The motor does fresh work during every centimetre of delayed travel. That work, not the stored motion alone, sets the peak load in the base case below. Naming the distinction early prevents a false reassurance from the small energy number.\n\nThe declared scenario uses round, checkable inputs. The leaf mass is 180 kilograms. Its steady speed is 0.20 metres per second. Contact raises the required drive force above a learned baseline. The controller declares an obstacle after an extra 120 newtons. Filtering, relay action and braking then take a further 0.35 seconds. The obstacle is first modelled as a soft spring of 3,000 newtons per metre. A motor force cap of 450 newtons represents current limiting or a slipping clutch. Every value is invented for teaching. None describes a named product, installer or household.\n\nThe objective is to map where the stopping distance accumulates. Detection itself consumes travel, because force must build before a threshold is crossed. Delay consumes more travel at full speed. Braking consumes a final, smaller distance. The audit adds those three parts without hiding any of them. It then asks which improvement buys the most safety. Lower speed, faster response and a lower force threshold compete for attention. A sensitivity ledger ranks them under identical declared conditions. That ranking is more useful than a single pass or fail label.\n\nResults preview the argument. In the base case the leaf travels 40 millimetres before detection. It travels another 70 millimetres during the response delay. Braking adds about 14 millimetres, for 124 millimetres in total. The corresponding pinch force bound reaches about 373 newtons. Motor work during the delay alone is roughly 16 joules. That figure dwarfs the 3.6 joules of kinetic energy at contact. A combined improvement package cuts the bound to about 116 newtons. The package halves speed near closing, shortens delay and lowers the threshold.\n\nThis contribution offers a new framework for reading gate safety claims. The framework treats stopping as a travel budget with three named accounts. It treats pinch force as threshold plus stiffness multiplied by later travel. It also states the false-trigger cost of an over-sensitive threshold. Wind load, slope and dirty rails can imitate an obstacle. Good design must separate those disturbances from genuine contact. The article therefore avoids a naive call for the lowest possible threshold. It seeks a balanced setting backed by independent sensing. A light curtain or safety edge can detect presence before force builds.\n\nThe structure follows that logic. The theoretical background explains drive force, spring compression, delay and braking. The approach declares the composite model and its comparison rules. The development section computes the base ledger and sensitivity cases. It also examines stiff obstacles, false triggers and an improved protocol. The conclusion restates what slow motion can and cannot certify. Throughout, the invented status of the scenario stays explicit. Numbers illustrate a mechanism and support design reasoning. They do not certify any real gate as safe or unsafe.\n\nA driveway gate also differs from a factory machine in its users. Children, visitors, pets and delivery riders may meet it without training. The operator may be indoors, watching through a camera or not watching at all. Remote closing therefore removes the human judgement that a held button provides. Safety functions must then act without supervision. That context raises the value of a simple audit. It shows which settings protect an unsupervised closing cycle. It also shows where supervision, fencing or a pedestrian side gate remain necessary. Engineering controls and layout controls answer different parts of the risk.\n\nThe question is deliberately narrow. Given a declared leaf, speed, threshold and delay, where does stopping travel accumulate? That narrowness is a strength for teaching. Students can recompute every millimetre from first principles. They can then argue about realistic inputs with evidence in hand. A vague debate about whether gates are dangerous becomes a ledger debate. Which term dominates, and which lever shrinks it cheapest? Those are answerable questions. The article keeps that discipline from introduction to conclusion."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A sliding gate leaf moves under several horizontal forces. The motor applies drive force through a rack and pinion. Rolling resistance opposes motion at the wheels and guides. A slope adds or subtracts a component of weight. Acceleration requires net force equal to mass times acceleration. University physics texts present that balance as Newton's second law in component form [4]. Engineering dynamics adds the same bookkeeping for rigid bodies in translation [5]. At steady speed on level ground, drive force merely matches resistance. Any sustained rise above that baseline signals extra load. Current sensing exploits that signal, because motor torque tracks current.\n\nThe pinion converts torque into tangential force at the rack. Force equals torque divided by pinion radius. With a declared radius of 35 millimetres, 120 newtons needs 4.2 newton metres. The 450 newton cap corresponds to about 15.8 newton metres. Machine component design treats such conversions with allowances for efficiency and overload [6]. Gear teeth, rack fixing and guide rollers all share the load path. A force limit therefore protects the mechanism as well as the obstacle. A slipping clutch caps transmitted torque mechanically. An electronic current limit caps it by control. Both create a ceiling, but neither removes travel already accumulated.\n\nObstacle stiffness decides how travel becomes force. A soft body, clothing layer or rubber edge compresses appreciably. A steel post compresses almost not at all. A linear spring model writes force as stiffness times compression. That idealisation is crude, yet it exposes the governing trade-off. Detection at an extra 120 newtons needs 40 millimetres at 3,000 newtons per metre. The same threshold needs only 12 millimetres at 10,000 newtons per metre. It needs barely one millimetre against a very stiff obstacle. Soft contact is detected late in distance, though gently at first. Stiff contact is detected early in distance, then force rises brutally. One threshold cannot optimise both extremes by itself.\n\nSensor delay is the second theoretical pillar. Current must rise, be sampled and be distinguished from starting transients. Filters reject noise, but filtering takes time. A controller then commands stop or reverse. Contactors, relays and drive electronics add their own lag. Control theory describes such lag as dead time in the loop [7]. During dead time the plant continues under the old command. Here the old command is simply to keep driving. At 0.20 metres per second, each tenth of a second costs 20 millimetres. Delay is therefore measured most honestly in millimetres of intrusion. Milliseconds sound small; centimetres of squeeze do not.\n\nBraking forms the third pillar. Once reverse force acts, deceleration equals net force divided by mass. A declared net braking force of 250 newtons gives about 1.39 metres per second squared. Stopping distance from 0.20 metres per second is then near 14 millimetres. The formula is speed squared divided by twice the deceleration. Doubling speed quadruples that braking term. Delay travel only doubles with speed, by contrast. Detection travel does not depend on speed in the spring model. Each account in the travel budget thus scales differently. Sensitivity analysis must respect those different scaling laws.\n\nEnergy accounting sharpens the picture. Kinetic energy is one half mass times speed squared. For 180 kilograms at 0.20 metres per second, that is 3.6 joules. If the motor switched off at contact, that energy would set the squeeze. The motor does not switch off instantly, however. It performs work equal to average force times delay travel. Average extra force during delay is roughly 225 newtons in the base case. Multiplied by 70 millimetres, the work is about 16 joules. Continued drive therefore dominates stored kinetic energy by more than four to one. Safety reasoning that quotes only kinetic energy misses the main actor.\n\nImpulse and duration matter alongside peak force. A brief spike and a sustained squeeze are different hazards. Standards for automated vehicular gates address construction and entrapment protection together [8]. Electrical safety requirements for gate drives likewise treat abnormal operation as a design case [9]. The present audit does not reproduce any standard test. It borrows only the discipline of naming the hazard scenario. Peak force, intrusion distance and duration form a minimal trio. Reporting one without the others invites misleading comparisons. A soft obstacle may show modest force yet large intrusion. A stiff obstacle may show the reverse pattern.\n\nFalse triggers complete the theory. Baseline drive force is not a constant of nature. Wind presses on the leaf and loads its guides. A driveway slope adds a steady gravity component. Dirt, ice or a bent rail raises rolling resistance. Starting acceleration adds a predictable transient. A threshold set too close to baseline variation causes nuisance reversals. Users may then disable the safety function entirely. That human response is a genuine safety failure mode. Risk assessment standards warn against safeguards that invite defeat [2]. The design problem is therefore a discrimination problem, not only a force problem.\n\nIndependent presence sensing changes the discrimination task. A photocell beam detects an object before contact, within its coverage. A pressure-sensitive edge detects contact at the leaf itself. Each device has blind zones and failure modes of its own. Robotics safety practice combines sensing layers rather than trusting one channel [10]. The audit model keeps current sensing as the base channel. It then values speed reduction and faster response as complementary layers. That layered view guides the improvement package later. No single number, threshold or device carries the whole safety case.\n\nPressure adds another layer beyond total force. The same 373 newtons spread over a padded edge differ from that force on a narrow bar. Contact area decides local pressure for a given load. Rounded edges, rubber profiles and wide meeting stiles therefore matter. They do not change the travel budget in this model. They change how the resulting force is delivered. A complete design review must inspect geometry as well as electronics. Sharp corners near the closing post deserve special suspicion. So do gaps that trap fingers while the leaf still moves. Entrapment geometry can turn modest force into a serious local load.\n\nReversal behaviour also deserves theoretical attention. Stopping removes further drive, but it leaves the obstacle compressed. Reversing actively releases that compression. The release distance and time form part of the hazard duration. A controller that stops and holds may prolong squeezing. A controller that reverses too eagerly may create a second hazard behind the leaf. Designers must consider both sides of the moving leaf. The audit counts intrusion until motion ends. It does not model the release phase. That omission is declared and conservative for peak force. It is not conservative for duration, which field tests should record.\n\nTemperature and supply voltage shift the electrical side of the system. Cold grease raises resistance on winter mornings. A sagging battery reduces available torque and speed. Mains voltage variation changes motor behaviour in the other direction. Baseline learning can absorb slow seasonal drift. It cannot absorb a sudden obstruction without also masking it. Adaptation rate is therefore a safety parameter, not a convenience setting. Fast learning hides obstacles; slow learning invites nuisance trips. The declared threshold assumes a stable, honest baseline. Real commissioning should test that assumption across seasons."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with invented inputs. No gate, motor, obstacle or household was measured. The scenario is a transparent teaching model with round numbers. Its purpose is to compare design choices under identical conditions. Every input appears before use in the calculation. Every output follows from equations stated in the article. Readers may substitute their own mass, speed and threshold values. The structure of the travel budget is the object of study. Product certification is explicitly outside the scope.\n\nThe declared leaf has a mass of 180 kilograms. It travels steadily at 0.20 metres per second before contact. Rolling resistance uses a coefficient of 0.02 on weight. That gives a baseline resistance near 35 newtons on level ground. A two percent slope would add about another 35 newtons. Gentle acceleration at 0.10 metres per second squared needs 18 newtons. Normal drive force therefore sits roughly between 35 and 90 newtons. The controller is assumed to learn that baseline. An obstacle is declared at 120 newtons above baseline. That extra-force threshold is the detection rule under audit [3].\n\nThree obstacle stiffness values span the plausible range. The soft case uses 3,000 newtons per metre. It stands for a padded edge against a compliant body region. The medium case uses 10,000 newtons per metre. The stiff case uses 100,000 newtons per metre. None is a measured property of human tissue. Human response depends on body part, area, duration and health. The spring values are declared modelling stand-ins only. Their role is to show how detection travel changes. Any injury inference would need proper biomechanical evidence. This article makes no such inference.\n\nResponse delay is declared as 0.35 seconds in the base case. The interval covers filtering, decision, switching and brake engagement. Sensitivity cases use 0.15 and 0.60 seconds instead. During delay the leaf is assumed to keep full speed. That assumption is conservative but physically transparent. A drive that ramps down sooner would travel less. Net braking force after delay is 250 newtons. It combines reverse drive, friction and the obstacle reaction. The resulting deceleration is about 1.39 metres per second squared. Braking travel follows from the speed-squared formula.\n\nThe analysis procedure has five steps. Step one computes detection travel from threshold divided by stiffness. Step two computes delay travel from speed times delay. Step three computes braking travel from speed and deceleration. Step four sums the three travels into total intrusion. Step five converts total compression into a pinch force bound. That bound is capped at the declared 450 newton drive limit. The cap represents current limiting or clutch slip. Where the cap binds, the spring formula no longer sets force. Travel then depends on slip behaviour and remaining energy. Those capped cases are flagged rather than over-modelled.\n\nComparison variants change one input at a time. Speed varies across 0.10, 0.20 and 0.30 metres per second. Delay varies across the three values already declared. Threshold varies across 60, 120 and 240 newtons. Stiffness varies across the soft, medium and stiff cases. A final package combines three favourable changes at once. It uses 0.10 metres per second near the closing zone. It uses 0.15 seconds of delay and a 60 newton threshold. The package tests whether modest combined changes beat one dramatic change. That question matters for real retrofit decisions.\n\nInclusion and exclusion criteria keep the model honest. Included effects are detection travel, delay travel and braking travel. Also included are drive-force capping and baseline disturbance estimates. Excluded effects are leaf flexure, rack backlash and guide impact. Motor electrical transients appear only through the delay term. Obstacle motion, such as a person stepping back, is excluded. So is any medical judgement about tolerable force. Those exclusions are declared so readers avoid overclaiming. A compliance test would need calibrated instruments and standard procedures. Nothing here replaces that professional activity.\n\nData sources for the audit are the declared inputs themselves. No external dataset was used and no test rig exists to share. Reference works supply mechanics, machine design and safety framing. They do not supply the scenario numbers. That separation supports reproducibility with a hand calculator. Significant figures stay modest throughout the results. Travels appear to the nearest millimetre or so. Forces appear to three figures at most. Extra digits would imply knowledge the model does not possess. The restraint is part of the method, not decoration.\n\nUncertainty handling stays deliberately simple. Inputs are round declared values, so formal error propagation would pretend to knowledge. Instead, sensitivity ranges show how outputs move. That approach matches the teaching purpose of the audit. A reader who distrusts the delay value can read the delay row. A reader with a heavier leaf can rescale braking travel. Mass enters braking and kinetic energy, but not delay travel. Speed enters delay linearly and braking quadratically. Those scaling rules let readers adapt the ledger quickly. They also prevent false precision in the headline numbers.\n\nTwo worked checks guard the arithmetic. First, the three travel accounts sum to the stated total. Second, threshold plus stiffness times later travel reproduces the force bound. Both checks use independent routes to the same result. The improved package passes the same two checks. Table values were rounded only after those checks. Rounding explains millimetre-level differences a reader may find. It does not affect any ranking or conclusion. Reproducibility here means transparent arithmetic, not identical rounding."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Results begin with the base travel budget. Detection needs 120 newtons of extra force. At a soft stiffness of 3,000 newtons per metre, that needs 40 millimetres. Delay then adds 0.20 times 0.35, or 70 millimetres. Braking adds speed squared over twice the deceleration, about 14 millimetres. Total intrusion is therefore about 124 millimetres. The evidence shows delay as the largest single account. Detection ranks second and braking a distant third. A designer who only strengthens the brake attacks the smallest term. A designer who shortens delay attacks the largest.\n\nPinch force follows from total compression in the soft case. Multiplying 3,000 newtons per metre by 0.124 metres gives about 373 newtons. Equivalently, force equals threshold plus stiffness times later travel. The threshold contributes 120 newtons of that total. Delay travel contributes 210 newtons. Braking travel contributes the remaining 43 newtons or so. This decomposition is the audit in one line. The force at detection is not the force at rest. Most of the peak accumulates after the controller already knows. Knowing sooner matters less than acting sooner, once detection has occurred. Both matter, but the ledger assigns their shares.\n\nEnergy results reinforce the same lesson. Kinetic energy at contact is only 3.6 joules. Motor work during delay is about 16 joules. Work during detection travel adds roughly 2.4 joules more. The drive therefore supplies several times the stored motion energy. This finding contradicts the intuition that slow means harmless. Slowness limits kinetic energy, which scales with speed squared. Slowness does not limit sustained force, which the motor maintains. A heavy slow leaf is a press, not a projectile. Its hazard is squeezing over time, not impact. Teaching that distinction is the conceptual core of the article.\n\nSpeed sensitivity is strong and partly nonlinear. At 0.10 metres per second, delay travel falls to 35 millimetres. Braking travel falls to about 4 millimetres. Total intrusion becomes roughly 79 millimetres. The soft-case force bound falls to about 236 newtons. At 0.30 metres per second, delay travel rises to 105 millimetres. Braking travel rises to about 32 millimetres. Total intrusion reaches roughly 177 millimetres. The uncapped force bound would exceed 530 newtons. The 450 newton cap then binds instead. Halving speed near closing is thus a powerful lever. It shrinks two of the three travel accounts at once.\n\nDelay sensitivity is linear and unforgiving. A fast 0.15 second response gives 30 millimetres of delay travel. Total intrusion falls to about 84 millimetres. The force bound falls to about 253 newtons. A slow 0.60 second response gives 120 millimetres of delay travel. Total intrusion rises to about 174 millimetres. The uncapped bound passes 520 newtons and hits the cap. Each extra tenth of a second costs 20 millimetres here. It also adds 60 newtons in the soft case. Filter settings chosen only to avoid nuisance trips carry that price. The price should be stated beside any debounce recommendation.\n\nThreshold sensitivity shows a subtler pattern. A 60 newton threshold detects after 20 millimetres of soft compression. Total intrusion becomes about 104 millimetres. The force bound becomes about 313 newtons. A 240 newton threshold needs 80 millimetres before detection. Total intrusion rises to about 164 millimetres. Its uncapped bound approaches 493 newtons, again hitting the cap. Lowering the threshold helps, but with diminishing drama. Delay travel still contributes its fixed 210 newtons. Threshold policy alone cannot rescue a slow controller. It must pair with faster action or lower speed.\n\nStiffness sensitivity reverses the apparent problem. The medium obstacle detects after only 12 millimetres. Total intrusion is about 96 millimetres, less than the soft case. Yet the uncapped force bound exceeds 960 newtons. The drive cap binds long before motion stops. The stiff obstacle detects after about one millimetre. Its uncapped bound is larger still, and the cap binds almost immediately. Capped force does not mean capped harm, however. Contact area shrinks against stiff objects, raising local pressure. Duration at the cap also matters. The audit therefore reports capped cases as a regime change. Beyond the cap, clutch slip and control behaviour govern outcomes. A spring calculation alone cannot describe that regime honestly.\n\nThe cap itself deserves scrutiny. A 450 newton limit sounds protective in a brochure. In the base geometry it still permits about 124 millimetres of intrusion. It also permits sustained force near the cap in stiff cases. Lowering the cap would help stiff contact most. It would barely change the soft base case, which peaks below it. Raising the cap for a heavier leaf would worsen stiff cases. Force limiting is thus a backstop, not a detection strategy. Standards treat protective devices as part of a system for this reason [1]. The ledger shows exactly which term each device can influence.\n\nFalse-trigger analysis bounds the threshold from below. Baseline resistance is about 35 newtons on level ground. A two percent slope adds about 35 newtons more. Wind at 12 metres per second gives dynamic pressure near 88 pascals. On a 4.8 square metre leaf, normal load approaches 465 newtons with a drag factor. If guide friction converts five percent into drive load, that adds about 23 newtons. Dirt or misalignment can add a comparable disturbance. A 60 newton threshold sits close to that disturbance budget. A 120 newton threshold buys margin against nuisance reversal. The trade-off is real and quantifiable. Adaptive baselines can reclaim some margin by learning slope and friction. They must not learn an obstacle as normal, however. Slow adaptation with hard limits is the safer pattern.\n\nThe improved package combines the three favourable levers. Speed near closing drops to 0.10 metres per second. Delay drops to 0.15 seconds through faster filtering and switching. Threshold drops to 60 newtons with an adaptive baseline. Detection travel becomes 20 millimetres in the soft case. Delay travel becomes 15 millimetres. Braking travel becomes about 4 millimetres. Total intrusion is roughly 39 millimetres. The force bound falls to about 116 newtons. That is under one third of the base-case bound. No single change achieves that reduction alone. The package result demonstrates complementarity among modest improvements.\n\nIndependent sensing can improve the ledger further. A photocell that sees the obstacle before contact removes detection travel. A safety edge that triggers at low force shrinks it sharply. Either device still leaves delay and braking travel. Presence sensing therefore complements, rather than replaces, fast stopping. Coverage gaps remain near posts, hinges and low objects. Dirt, misalignment and sunlight can defeat optical beams. Layered protection follows established machinery practice [2]. It also follows robotics practice for collaborative spaces [10]. The audit numbers give each layer a measurable job. A layer that cannot change a ledger term is decoration.\n\nLimitations bound every conclusion in this section. The obstacle is a linear spring, not a person. The leaf is rigid, with no flexure or rack backlash. Speed stays constant during delay by assumption. Braking force is a single declared average value. Baseline learning is idealised and never fooled. Real gates add installation quality as a dominant variable. A bent rail or weak post can rewrite every term. Field verification with calibrated force measurement remains essential. The model ranks design levers; it does not certify installations. That boundary protects readers from misusing the numbers.\n\nComparison with a naive safety claim shows the stakes. Naive reasoning quotes slow speed and small kinetic energy. It concludes that contact must be gentle. The audit shows 124 millimetres of intrusion instead. It shows a force bound near 373 newtons in the soft case. It shows capped force against stiff obstacles. None of those results needs exotic equipment or dishonest inputs. Each follows from threshold, delay and stiffness acting together. The gap between brochure comfort and ledger reality is a methods gap. Closing it costs one honest travel budget per design.\n\nMass sensitivity clarifies which fears are misplaced. Doubling leaf mass to 360 kilograms doubles kinetic energy to 7.2 joules. Braking travel also doubles, to about 29 millimetres, at fixed braking force. Detection and delay travel stay unchanged. Total intrusion rises only to about 139 millimetres. The soft force bound rises to about 417 newtons. A heavier leaf is worse, but not twice as bad overall. Delay still dominates the ledger. Conversely, a light 90 kilogram leaf brakes in about 7 millimetres. Its total intrusion is near 117 millimetres. Lightness alone does not rescue a slow controller. That result surprises readers who equate mass with danger.\n\nBraking-force sensitivity tells a similar story. Doubling net braking force halves braking travel to about 7 millimetres. Total intrusion falls from 124 to about 117 millimetres. The force bound falls by only about 21 newtons. Halving braking force doubles that travel to about 29 millimetres. Total intrusion rises to about 139 millimetres. Even weak braking is not the main villain here. Stronger brakes help most at higher speeds, where braking travel grows quadratically. At the declared residential speed, response time matters more. Investment should follow the ledger, not intuition. A faster sensor chain beats a fiercer brake in this regime.\n\nThe release phase adds a duration estimate. After stopping at 124 millimetres of intrusion, reversal must undo that travel. At the same 0.20 metres per second, full release takes about 0.62 seconds. Compression above the detection threshold persists for roughly 0.42 seconds of that release. Adding delay and braking time gives a squeeze duration near one second. That duration is long enough to matter for a trapped limb. It is also long enough for a bystander to react. Duration reporting would strengthen any real test protocol. Peak force without duration hides this whole phase. The audit flags duration as a required companion metric.\n\nInstallation quality can overwhelm every declared input. A leaf that binds halfway raises baseline force unevenly. The controller may learn that binding as normal. Threshold margin then vanishes exactly where travel is hardest. A loose rack adds backlash before drive force responds. Worn rollers add stick-slip motion and current spikes. Each defect attacks a different ledger account. Commissioning should therefore include a full-travel baseline record. Spikes at one position indicate mechanical trouble, not safety sensitivity. Fixing the mechanics restores the meaning of the threshold. Electronics cannot compensate indefinitely for a crooked leaf.\n\nA school investigation could test parts of this ledger safely. Students can time a toy gate or a motorised cart without any person as obstacle. Foam blocks of different stiffness can stand in for the spring cases. A current sensor can record when the threshold is crossed. Rulers or video frames can measure travel after contact. Those measurements would test delay and detection travel directly. They would also teach calibration and repeatability. No student should ever test pinch force on a body part. The declared model exists partly to make that boundary clear. Curiosity belongs on the bench, with foam and instruments."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this audit was to test a familiar reassurance. A slow automatic gate was assumed gentle because its kinetic energy is small. The method was a declared composite model with invented inputs. Detection travel, sensor delay and braking travel were separated account by account. Results show total intrusion of about 124 millimetres in the base case. The pinch force bound reaches about 373 newtons against a soft obstacle. Motor work during delay exceeds kinetic energy several times over. Slow motion alone therefore cannot certify gentle contact.\n\nThe conclusion is that stopping is a travel budget. Force must build before a threshold can declare an obstacle. The leaf keeps moving while the controller filters and switches. Braking then needs its own final distance. Each account scales differently with speed, delay and stiffness. Delay dominates the base ledger, ahead of detection and braking. Stiff obstacles shift the problem from intrusion to capped force. Soft obstacles shift it back toward late detection. A balanced design must handle both regimes at once.\n\nThe improved package shows a practical path forward. Halving speed near closing shrinks delay and braking travel together. Faster response cuts the largest single account directly. A lower threshold with adaptive baseline detects earlier. Combined, those changes cut intrusion to about 39 millimetres. The corresponding bound drops to roughly 116 newtons. Independent presence sensing can remove detection travel where coverage allows. Layered protection matches the machinery safety framing in the references [1][2]. No single device or setting carries the whole case.\n\nThis contribution offers a new framework for gate obstacle claims. The framework reports intrusion, peak force bound and duration together. It separates threshold force from force accumulated after detection. It prices false-trigger margin against pinch reduction openly. It also flags the capped regime where spring arithmetic stops governing. Future field work could measure delay and threshold on installed gates. Such measurements would test the ledger against real controllers. Until then, the declared audit stands as a transparent warning. Count the millimetres after contact, not only the speed before it. That habit turns a comforting adjective into checkable physics.\n\nFor installers and owners, the practical checklist is short. Measure or obtain the real closing speed near the post. Ask how obstacle detection works and how fast it acts. Keep photocells clean, aligned and impossible to bypass casually. Fix binding, slope surprises and worn rollers before raising thresholds. Never defeat a safety edge to stop nuisance reversals. Treat repeated reversals as a mechanical symptom worth diagnosing. Those habits protect the ledger terms that matter most. They cost attention more than exotic hardware.\n\nFor teaching, the gate turns one driveway object into linked physics. Force balance explains the baseline and the threshold. Springs explain detection travel against soft and stiff obstacles. Kinematics explains delay travel and braking distance. Energy accounting exposes the motor work hidden behind slow motion. Students who master those links can audit the next safety claim they meet. That transfer, from one invented gate to everyday machinery, is the real return.\n\nThe numbers also give buyers a sharper set of questions. Ask for closing speed, detection method and response behaviour in writing. Ask what happens when a photocell is blocked or misaligned. Ask whether force limiting is mechanical, electronic or both. Ask how the installer verifies obstacle response after commissioning. Vague reassurance about slow, gentle motion should no longer suffice. A supplier who understands the travel budget can answer plainly. A supplier who cannot may still sell a sound gate. The burden of proof, however, has shifted to evidence. That shift is the lasting value of a small declared audit."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Declared stopping travel budget for the invented automatic gate obstacle audit, base case and improved package.",
+      "source": "Computed from mass 180 kg, base speed 0.20 m/s, threshold 120 N, delay 0.35 s, soft stiffness 3000 N/m and braking force 250 N; package uses 0.10 m/s, 60 N and 0.15 s.",
+      "rows": [
+        [
+          "Case",
+          "Detection travel (mm)",
+          "Delay travel (mm)",
+          "Braking travel (mm)",
+          "Total intrusion (mm)",
+          "Pinch force bound (N)"
+        ],
+        [
+          "Base case",
+          "40",
+          "70",
+          "14",
+          "124",
+          "373"
+        ],
+        [
+          "Improved package",
+          "20",
+          "15",
+          "4",
+          "39",
+          "116"
+        ]
+      ]
+    },
+    {
+      "caption": "Sensitivity of intrusion and pinch force bound to speed, delay, threshold and obstacle stiffness.",
+      "source": "Computed one change at a time from the declared base case; force bound capped at the declared 450 N drive limit where marked.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Values tested",
+          "Total intrusion (mm)",
+          "Force bound (N)",
+          "Reading"
+        ],
+        [
+          "Speed (m/s)",
+          "0.10 / 0.20 / 0.30",
+          "79 / 124 / 177",
+          "236 / 373 / 450 cap",
+          "Slower closing shrinks two accounts"
+        ],
+        [
+          "Delay (s)",
+          "0.15 / 0.35 / 0.60",
+          "84 / 124 / 174",
+          "253 / 373 / 450 cap",
+          "Each 0.10 s costs 20 mm"
+        ],
+        [
+          "Threshold (N)",
+          "60 / 120 / 240",
+          "104 / 124 / 164",
+          "313 / 373 / 450 cap",
+          "Lower threshold needs false-trigger margin"
+        ],
+        [
+          "Stiffness (N/m)",
+          "3000 / 10000 / 100000",
+          "124 / 96 / 86",
+          "373 / 450 cap / 450 cap",
+          "Stiff contact reaches the drive cap"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Kinetic energy: E_k = (1/2) * m * v^2 = 0.5 * 180 * 0.20^2 = 3.6 J",
+    "Detection travel: x_det = F_threshold / k = 120 / 3000 = 0.040 m = 40 mm",
+    "Delay travel: x_delay = v * t_delay = 0.20 * 0.35 = 0.070 m = 70 mm",
+    "Braking deceleration: a = F_brake / m = 250 / 180 = 1.39 m/s^2; x_brake = v^2 / (2a) = 0.014 m = 14 mm",
+    "Total intrusion: x_total = x_det + x_delay + x_brake = 40 + 70 + 14 = 124 mm",
+    "Pinch force bound: F_peak = min(F_cap, k * x_total) = min(450, 3000 * 0.124) = 373 N",
+    "Motor work during delay: W = F_average * x_delay = 225 * 0.070 = 16 J, about 4.4 times E_k",
+    "Improved package: x_total = 60/3000 + 0.10*0.15 + 0.10^2/(2*1.39) = 0.039 m; F_peak = 3000 * 0.039 = 116 N"
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved; the gate, motor and obstacle are a declared invented teaching scenario, and no real gate was tested or certified.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; no external dataset was used.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "license": "CC BY 4.0"
+  },
+  "references": [
+    {
+      "authors": "European Committee for Standardization",
+      "year": 2021,
+      "title": "EN 12453:2017+A1:2021 Safety in use of power operated doors: Requirements and test methods",
+      "source": "CEN",
+      "database": "cen",
+      "source_site": "https://standards.cencenelec.eu/",
+      "url": "https://standards.cencenelec.eu/"
+    },
+    {
+      "authors": "International Organization for Standardization",
+      "year": 2010,
+      "title": "ISO 12100:2010 Safety of machinery: General principles for design, risk assessment and risk reduction",
+      "source": "ISO",
+      "database": "iso",
+      "source_site": "https://www.iso.org/",
+      "url": "https://www.iso.org/"
+    },
+    {
+      "authors": "Halliday, D.; Resnick, R.; Walker, J.",
+      "year": 2021,
+      "title": "Fundamentals of Physics",
+      "source": "Wiley",
+      "database": "wiley",
+      "source_site": "https://www.wiley.com/",
+      "url": "https://www.wiley.com/"
+    },
+    {
+      "authors": "Young, H. D.; Freedman, R. A.",
+      "year": 2020,
+      "title": "University Physics with Modern Physics",
+      "source": "Pearson",
+      "database": "pearson",
+      "source_site": "https://www.pearson.com/",
+      "url": "https://www.pearson.com/"
+    },
+    {
+      "authors": "Beer, F. P.; Johnston, E. R.; Cornwell, P. J.; Self, B. P.",
+      "year": 2020,
+      "title": "Vector Mechanics for Engineers: Dynamics",
+      "source": "McGraw Hill",
+      "database": "mcgraw hill",
+      "source_site": "https://www.mheducation.com/",
+      "url": "https://www.mheducation.com/"
+    },
+    {
+      "authors": "Juvinall, R. C.; Marshek, K. M.",
+      "year": 2020,
+      "title": "Fundamentals of Machine Component Design",
+      "source": "Wiley",
+      "database": "wiley",
+      "source_site": "https://www.wiley.com/",
+      "url": "https://www.wiley.com/"
+    },
+    {
+      "authors": "Ogata, K.",
+      "year": 2010,
+      "title": "Modern Control Engineering",
+      "source": "Pearson",
+      "database": "pearson",
+      "source_site": "https://www.pearson.com/",
+      "url": "https://www.pearson.com/"
+    },
+    {
+      "authors": "ASTM International",
+      "year": 2020,
+      "title": "ASTM F2200-20 Standard Specification for Automated Vehicular Gate Construction",
+      "source": "ASTM International",
+      "database": "astm",
+      "source_site": "https://www.astm.org/",
+      "url": "https://www.astm.org/"
+    },
+    {
+      "authors": "International Electrotechnical Commission",
+      "year": 2015,
+      "title": "IEC 60335-2-103 Household and similar electrical appliances: Particular requirements for drives for gates, doors and windows",
+      "source": "IEC",
+      "database": "iec",
+      "source_site": "https://webstore.iec.ch/",
+      "url": "https://webstore.iec.ch/"
+    },
+    {
+      "authors": "Siciliano, B.; Khatib, O. (eds.)",
+      "year": 2016,
+      "title": "Springer Handbook of Robotics",
+      "source": "Springer",
+      "database": "springer",
+      "source_site": "https://link.springer.com/",
+      "url": "https://link.springer.com/"
+    }
+  ]
+}
