@@ -1,0 +1,301 @@
+{
+  "title": "Egg Cartons on a Bedroom Door: Sound Absorption versus Transmission Loss by Frequency",
+  "slug": "egg-carton-door-sound-absorption-transmission-loss-frequency-audit",
+  "discipline": "Physics",
+  "bncc": "EM13CNT301",
+  "journal": "Dragonfly Journal of Physics",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-27T00:43:35Z",
+  "article_type": "theoretical",
+  "abstract": "The objective of this article is to audit egg cartons glued to a bedroom door as sound insulation. The central problem is a confusion between sound absorption inside a room and transmission loss through a door. The method is a declared composite model, invented for illustration, rather than a measurement of any real home. The model combines the mass law, a thin porous layer, Sabine reverberation, and a composite area calculation for gaps. The results show that the cartons add under one decibel of transmission loss at speech frequencies. They also show that a one centimetre under-door gap caps the whole door near twenty-two decibels. Absorption still softens echoes and dulls consonants, especially above one thousand hertz. That softening explains why the trick feels effective while voices remain clearly audible through the leaf. The conclusion is that egg cartons are a modest absorber and a weak insulator. Sealing gaps, adding real mass, and using a solid door matter far more for privacy. Frequency therefore decides the verdict, because thin cardboard cannot control long low-frequency waves.",
+  "keywords": [
+    "egg cartons",
+    "sound absorption",
+    "transmission loss",
+    "bedroom door",
+    "acoustic insulation"
+  ],
+  "classification": [
+    "Acoustics",
+    "Sound Insulation",
+    "Room Acoustics"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A bedroom door covered with egg cartons is a familiar homemade remedy. The cartons look technical, with their regular cups and rough grey surface. Their shape suggests a studio wall, even when the material is only moulded pulp. A student may glue dozens of trays across a hollow door before an examination week. The hope is simple and understandable, because privacy at home often feels scarce. Yet the problem is that two different physical jobs are being promised at once. One job is calming reflections inside the bedroom itself. The other job is blocking voices travelling from the corridor into that room. Textbooks separate these jobs carefully, because their mechanisms and materials differ [1]. Room acoustics treats the first job through absorption, diffusion, and reverberation time [2]. This article asks which job egg cartons can actually perform. It also asks at which frequencies any benefit should appear. The question matters because speech is not a single pure tone. Voices carry vowel power at low frequencies and consonant detail much higher. A treatment can dull the detail while leaving the voice perfectly recognisable. That partial change can feel like insulation, even when privacy barely improves.\n\nThe gap in everyday advice is rarely a lack of enthusiasm. The gap is a lack of numbers attached to each claimed effect. Advertisements and videos often show a microphone before and after treatment. The microphone usually sits inside the treated room, near the treated surface. Such a test mainly reveals fewer reflections around the microphone position. It does not prove that less sound crossed the door from outside. A fair audit must therefore place source and receiver on opposite sides. It must also report frequency bands, because one average number hides the physics. Low waves bend, leak, and shake light panels with comparative ease. Short waves interact strongly with thin porous layers and small surface relief. Egg cartons sit exactly at that boundary between appearance and mechanism. Their cups scatter some short waves and their fibres absorb some energy. Their mass, however, remains tiny beside even a light hollow door. The contribution of this article is a transparent separation of those effects. It offers a new framework for judging a common claim without expensive equipment. The framework combines mass, thickness, area, gaps, and reverberation in one ledger.\n\nThe catalogue theme behind this study is an acoustic insulation test at a bedroom door. That theme belongs to scientific investigation in physics, rather than to product marketing. Investigation begins by naming the variable that a claim actually changes. Here the changed variables are surface absorption and added surface density. The unchanged variables are equally important for an honest conclusion. The door leaf stays hollow, the frame stays light, and gaps remain open. Walls, floor, and ceiling continue to flank sound around the treated leaf. A carton layer cannot seal a keyhole or compress a perimeter gasket. It cannot turn a 10 kilogram per square metre leaf into masonry. Recognising those limits is not a dismissal of household experimentation. It is the step that makes experimentation informative instead of theatrical. A student can still test absorption with claps, recordings, and careful controls. The same student should not promise silence to a sleeping sibling. This distinction protects both curiosity and credibility in school science. It also explains why professional studios use cartons rarely, if at all. Studios instead combine mass, sealed construction, and purpose-built porous absorbers [1].\n\nThree research questions organise the audit that follows here. First, how much transmission loss can the added carton mass provide? Second, how much reverberant level can the added absorption remove? Third, which weakness dominates once a realistic door gap is included? Each question receives a calculation with declared inputs and visible arithmetic. No invented bedroom is presented as a measured household case. The composite model is a teaching instrument, not a disguised field survey. Its value lies in orders of magnitude and in comparisons between interventions. A result near 0.7 decibels cannot become twenty decibels through optimistic rounding. A gap that caps performance near 22 decibels deserves attention before decoration. Frequency tables then show where cartons help and where they cannot. Speech bands receive special weight because privacy is the usual motive. Music bass receives separate comment because neighbours often complain about thump. The article closes with a practical order of improvements for a real door. That order starts with seals, continues with mass, and ends with absorption. Egg cartons enter last, as a finishing surface rather than a barrier.\n\nReaders should keep one perceptual warning in mind throughout. Human hearing judges loudness, clarity, annoyance, and privacy in different ways. A duller voice can seem farther away, even at similar sound pressure. Reduced echo also makes a small bedroom feel calmer and more controlled. Those genuine comfort gains should not be mocked or denied. They simply answer a different question from the insulation question. Privacy depends on speech intelligibility at the receiver position. Intelligibility survives surprisingly large reductions in level, especially for familiar voices. A parent calling a name remains understandable through many light doors. Removing consonant brightness may even make the remaining murmur more noticeable. The ear then strains toward a signal that has lost its detail. Good design therefore states its target before choosing a material. If the target is recording quality, absorption deserves first place. If the target is sleep beside a corridor, sealing and mass lead. If the target is both, the door needs a layered solution. Physics rewards that clarity because each layer then has a defined task."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Sound insulation and sound absorption describe different energy paths. Transmission loss compares incident power on one side with transmitted power beyond. Absorption coefficient compares absorbed power with power incident on a surface. A surface can absorb well while transmitting almost everything that remains. An open window is the extreme example of that apparent paradox. It absorbs the room sound that reaches it, by letting energy escape. Nobody calls an open window a good sound insulator. Egg cartons are far less extreme, yet the same accounting applies. Their porous pulp converts some acoustic motion into heat through friction. The rest reflects, scatters, or drives the door leaf behind them. Structural vibration then reradiates sound into the bedroom air. Fahy and Gardonio develop this coupled air and structure picture in detail [3]. Their treatment warns against judging a partition by surface finish alone. Panel mass, stiffness, damping, mounting, and leaks all enter the result. A decorative layer changes only some entries in that list. The audit therefore assigns each carton effect to its proper column.\n\nThe mass law gives a first estimate for a limp single panel. In its common form, transmission loss rises with surface density and frequency. Doubling either quantity adds about six decibels in the ideal region. The Springer Handbook of Acoustics presents this scaling among broader partition theory [4]. Real doors depart from the ideal through resonances and coincidence effects. Hollow leaves also contain internal cavities and stiff connecting rails. Those details create dips that a simple formula cannot predict exactly. Still, the mass law is excellent for comparing small added layers. A moulded tray of 0.08 kilograms over 0.09 square metres is light. Its surface density is roughly 0.9 kilograms per square metre. A hollow door leaf might already contribute about 10 kilograms per square metre. Adding the trays raises that total by only nine percent. Nine percent more mass yields well under one decibel ideally. Glue, paint, and a second carton layer cannot change that conclusion. Even doubling the carton layer would remain a minor mass intervention. This is the first hard limit on the insulation claim.\n\nPorous absorption follows a different rule, governed by thickness and flow resistance. Air must move through interconnected pores for viscous losses to occur. Fibres, foam cells, and granular paths all create that resistance. Allard and Atalla model such materials through equivalent fluid properties [5]. Their framework explains why density alone does not guarantee absorption. A layer can be too open, too closed, or simply too thin. Egg carton pulp is thin, irregular, and partly sealed by glue. Its cups create cavities, but the solid backing limits air motion. At a rigid wall, particle velocity approaches zero at the surface. A porous layer therefore works best away from that velocity node. The classic optimum places material near a quarter wavelength from backing. For a five centimetre relief, that frequency is near 1700 hertz. Below 500 hertz, the wavelength exceeds 68 centimetres in air. A five centimetre carton is then acoustically almost invisible as absorber. Above 2000 hertz, the same relief becomes a respectable fraction of wavelength. Frequency dependence is thus not a detail; it is the mechanism.\n\nStandard tests keep these quantities apart through different laboratory arrangements. ISO 354 measures absorption by reverberation decay in a diffuse room [6]. The specimen changes the decay rate, and equivalent absorption area follows. That result describes the room side, not privacy across a partition. ISO 10140-2 instead measures airborne sound insulation between coupled rooms [7]. Source and receiving levels are compared, with receiving absorption corrected. A door specimen fills an aperture, and flanking paths are suppressed. The two standards can rank the same material in opposite ways. Thick mineral wool scores highly for absorption and poorly alone as barrier. Lead sheet scores highly as barrier and poorly as room absorber. Egg cartons belong nearer the first family, but with modest thickness. Their cups also scatter sound, which is diffusion rather than absorption. Scattering can break flutter echo between parallel bedroom walls. It does not remove much energy from the combined corridor and room system. Confusing a lively echo test with an insulation test is therefore easy. The standards exist precisely to prevent that category mistake.\n\nReverberation connects absorption to the level heard inside a room. Sabine's relation estimates decay time from volume and total absorption area. Adding absorption shortens decay and lowers the reverberant field level. The direct field from a nearby source changes much less. In a bedroom, corridor speech arrives through the door as transmitted energy. That energy then builds a reverberant field among walls and furniture. Cartons on the door can absorb part of each returning reflection. The steady level falls by ten times the logarithm of absorption ratio. Doubling total room absorption would give only three decibels reduction. A door offers under two square metres in a typical small bedroom. Even perfect absorption there cannot double the whole room total usually. Beds, curtains, clothes, and occupants already contribute several sabins. The carton contribution is therefore a fraction of a decibel in level. Its effect on decay time and echo character can still be audible. Shorter decay improves clarity for a person speaking inside the room. It does not stop the corridor voice from entering in the first place.\n\nLeaks obey area accounting, and small openings carry disproportionate power. Transmission coefficients add after weighting by each element's area fraction. An open gap has a coefficient near one, unlike a solid leaf. A gap covering half a percent of the door can dominate transmission. This is why acoustic doors use drop seals and compression gaskets. It is also why a keyhole can betray an otherwise heavy door. Egg cartons glued across the leaf leave the perimeter gap untouched. Their cups may even prevent a later gasket from seating properly. Flanking through a light partition wall imposes another ceiling. Sound can travel through the wall beside the door, then reradiate. Ventilation grilles and hollow frames provide further parallel paths. The composite calculation later in this article makes the gap effect explicit. Its message is practical rather than merely mathematical. Money and effort should first close the paths with coefficient near one. Only after sealing does added mass reveal its full benefit. Absorption then improves the room that the sealed door protects.\n\nSpeech privacy adds a psychoacoustic layer above the physical ledger. Vowels carry much power between 100 and 1000 hertz approximately. Consonants carry intelligibility cues extending beyond 4000 hertz. A thin absorber preferentially removes the higher part of that spectrum. The transmitted voice becomes muffled, which listeners may call quieter. Yet vowel rhythm and familiar phrasing can remain easy to follow. Privacy ratings therefore consider spectrum, background level, and listener task. A quiet bedroom at night offers little masking sound. Even a reduced voice can stand out against that low background. During daytime, traffic or a fan may mask the same transmitted speech. The carton layer cannot claim credit for that masking effect. Honest evaluation should test at night, with the corridor voice controlled. It should also test understanding, not only a phone decibel application. Phone microphones compress, filter, and misreport low frequencies. Their readings can still compare conditions if position and settings stay fixed. The model below uses physics first and treats perception as interpretation."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite calculation with invented illustrative inputs. No bedroom, corridor, family, or commercial carton product was measured. This declaration matters because the numbers must not masquerade as field data. A standard door measures 0.90 metres by 2.10 metres here. Its area is therefore 1.89 square metres, a realistic single leaf. The bare leaf surface density is set at 10 kilograms per square metre. One carton layer adds 0.9 kilograms per square metre over the leaf. Painted wood absorption is set at 0.10 across the speech bands. Carton absorption rises from 0.05 at 125 hertz to 0.65 near 2000 hertz. Those coefficients are plausible teaching values, not a certified product rating. The bedroom volume is 31.2 cubic metres, from three by four by 2.6 metres. Initial total absorption is six sabins at the reference condition. Each assumption is stated so a reader can replace it transparently. Sensitivity checks then vary mass, gap size, and absorption in turn. The aim is robust ordering of interventions, not false precision.\n\nSource selection followed the mechanism being tested at each step. Absorption and diffusion references came first, because the claim begins there [1]. Room acoustics supplied reverberation and modal context for the bedroom [2]. Structural acoustics supplied the partition and reradiation viewpoint [3]. Handbook scaling supplied the mass law and its limits [4]. Porous material theory supplied thickness and flow resistance reasoning [5]. Laboratory standards supplied the definitions that keep quantities separate [6]. Insulation measurement practice supplied the coupled room comparison [7]. A practical handbook supplied construction guidance for doors and seals [8]. Health guidance supplied context for night noise and sleep disturbance [9]. Natural fibre research supplied a comparison for thin bio-based absorbers [10]. Field measurement practice supplied warnings about flanking in real buildings [11]. Inclusion criteria required a named mechanism, a usable equation, or a definition. Exclusion criteria removed testimonials, product claims, and uncalibrated demonstrations. This selection protocol keeps the audit theoretical and reproducible. Any reader can rebuild every table from the stated inputs.\n\nThree calculations form the core analysis procedure of this study. The first applies the mass law at six octave band centre frequencies. Frequencies run from 125 hertz to 4000 hertz inclusive. Bare and carton covered leaves are compared at each band. The second applies Sabine decay and reverberant level change. It uses the difference between carton and painted wood absorption. The third applies composite transmission through leaf plus under-door gap. Gap heights of zero, five, ten, and twenty millimetres are compared. Each step isolates one mechanism before combining the conclusions. That separation prevents absorption gains from hiding transmission weakness. It also prevents a sealed laboratory ideal from hiding household leaks. Numbers are rounded to one decimal place in the tables. Rounding is declared because extra digits would imply measurement accuracy. The model ignores coincidence dips, panel resonances, and modal variation. Those omissions are conservative for the main comparison, as discussed later. A real door could perform worse than the mass law at some bands.\n\nCriteria for success were fixed before interpreting the results. An insulation claim would need at least three decibels improvement. Three decibels represents roughly half the transmitted acoustic power. Smaller changes can be measured, but they rarely transform privacy. An absorption claim would need a clear decay or echo change. That change could be smaller in level, yet still perceptible in character. A practical recommendation would need to beat sealing on cost or effort. Cartons are cheap and available, so effort includes cleaning and fire concerns. Moulded pulp near heaters introduces a household safety consideration. Dust, insects, and moisture can also collect in the cups. Those issues do not enter the acoustic equations, but they affect advice. The analysis therefore reports physics first and practicality second. It avoids declaring a winner from price alone. A free intervention that does not meet its stated target is not effective. It may still be worthwhile for a different, honestly named target. That distinction guides the final recommendations for students and families.\n\nSeveral checks guard against arithmetic or conceptual mistakes here. Units were tracked for density, area, volume, and absorption separately. Limiting cases were tested, including zero gap and doubled absorption. The mass law difference was checked against the density ratio directly. Composite transmission was checked by letting the gap area approach zero. Sabine decay was checked against the familiar three decibel doubling rule. Frequency trends were checked against wavelength and quarter wavelength reasoning. Citation order was checked so each reference appears where its mechanism enters. Tables were recomputed from equations rather than copied from intuition. These steps are modest, but they mirror good laboratory notebook practice. They also make disagreement productive, because a critic can change one input. If a reader owns heavier trays, the density ratio can be updated. If a door is solid, the starting density rises and carton gain falls. If the gap is sealed, the composite ceiling rises immediately. The framework thus survives replacement of its illustrative numbers. That portability is the main methodological contribution of the article."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is a small, almost frequency independent mass gain. At 125 hertz, the bare leaf estimate is 14.9 decibels. The carton covered estimate rises only to 15.7 decibels. At 500 hertz, the values are 27.0 and 27.7 decibels. At 4000 hertz, they reach 45.0 and 45.8 decibels ideally. The gain stays near 0.7 decibels across the whole table. That constancy follows directly from the density ratio of 1.09. Twenty times the logarithm of 1.09 is about 0.75 decibels. Frequency raises both curves together, but it does not amplify the carton. Real coincidence and resonance dips would disturb the smooth curves. They would not create a large new benefit from light pulp. A second carton layer would raise density to 11.8 kilograms per square metre. The ideal gain would still be only about 1.4 decibels. Four layers would approach 2.7 decibels, with mounting and fire problems. The result shows that mass is simply the wrong lever here. Egg cartons cannot insulate by weight, however neatly they are glued [3].\n\nThe second result concerns absorption, where cartons perform more credibly. At 125 hertz, their assumed coefficient is only 0.05. That is below painted wood in the model, because cups trap little long wave energy. At 500 hertz, the coefficient reaches 0.35, a useful improvement. At 1000 hertz, it reaches 0.55, and at 2000 hertz, 0.65. The added absorption area at 1000 hertz is about 0.85 sabins. Bedroom decay time falls from 0.84 seconds to about 0.73 seconds. Reverberant level falls by roughly 0.6 decibels at that band. Listeners can notice the shorter decay, especially with claps or music. Speech recorded inside the room gains clarity and loses flutter echo. Corridor speech entering the room loses a little reverberant build-up. Yet the direct transmitted component remains governed by the leaf and gaps. Absorption therefore improves the room response after sound has entered. It does not close the entry path that privacy depends upon. This finding matches porous layer theory and the quarter wavelength estimate [5]. Thin natural fibre panels show the same high frequency bias [10].\n\nThe third result is the dominance of a modest under-door gap. With no gap, the 500 hertz leaf estimate is 27.0 decibels. A five millimetre gap lowers composite performance to about 24.4 decibels. A ten millimetre gap lowers it further to about 21.7 decibels. A twenty millimetre gap brings the composite near 18.9 decibels. The gap area at ten millimetres is only 0.009 square metres. That is under half a percent of the total door area. Nevertheless, its transmission coefficient near one outweighs the leaf. Adding cartons to the leaf barely moves the composite result. The covered leaf with a ten millimetre gap stays near 22.0 decibels. Sealing that gap gains roughly five decibels in the model. That single seal beats the carton mass gain by about seven times. A perimeter gasket and drop seal are therefore the first purchase. They also reduce draughts, dust, light, and corridor cooking smells. Few acoustic interventions offer such a clear household co-benefit. Field measurement guidance repeatedly warns that flanking and leaks dominate [11].\n\nCombining the three results explains the familiar subjective impression. The bedroom sounds less echoing after cartons cover the door. Consonants from the corridor become duller and less sharp. A phone application may show a small reduction at some positions. The family may conclude that insulation has improved substantially. Yet vowel power still crosses the light leaf and the open gap. Familiar words remain intelligible in a quiet night bedroom. Sleep can still be disturbed by rhythm, laughter, and door slams. Health guidance treats night noise as a sleep and wellbeing issue [9]. A muffled but intelligible voice can remain annoying at low level. The relevant test is therefore understanding and awakening, not brightness alone. Cartons change brightness more than they change intelligibility. That mismatch is the heart of the audit's conclusion. It also suggests a better school experiment for students. Measure word recognition through the door, with and without cartons. Then seal the gap and repeat the same word list. The comparison teaches mechanism, perception, and experimental control together.\n\nSensitivity analysis shows which assumptions could rescue the claim. If carton density doubled, mass gain would reach about 1.4 decibels. If absorption reached perfection over the door, level gain would stay modest. Perfect absorption would add about 1.7 sabins beyond painted wood. Reverberant level would fall by roughly 1.1 decibels in the model. Decay time would shorten more noticeably, improving recording conditions. If the door were solid at 25 kilograms per square metre, carton gain would shrink. The density ratio would fall to about 1.036, giving 0.3 decibels. If the gap were sealed and walls were massive, leaf mass would matter more. Even then, a proper added panel would outperform pulp trays. Gypsum board, plywood, or a second solid leaf adds far more density. Those panels need sealed edges and safe fixing to work well. A heavy curtain can help absorption and some mid frequency blocking. It still cannot replace a sealed solid door for privacy. The ordering of interventions is robust across plausible inputs.\n\nFrequency specific advice follows from the wavelength argument. Bass from music or traffic needs mass, sealing, and structural decoupling. Cartons offer essentially nothing against a neighbour's subwoofer. Speech privacy needs leaf performance across 250 to 2000 hertz. Seals and a solid core address that range most directly. Echo control for calls or recording needs absorption at 500 hertz upward. Cartons can contribute there, though foam or mineral wool performs better. A bookshelf, wardrobe, and heavy curtains often absorb more area. They also avoid covering a fire exit door with flammable pulp. Diffusion from carton cups can reduce flutter between bare walls. That benefit is real, but it should be named as diffusion. Naming matters because each mechanism suggests a different placement. Absorbers belong at reflection points, not necessarily on the door. Barriers belong in the transmission path, sealed around every edge. Diffusers belong where scattered reflections improve the room sound. A carton on the door mixes all three roles weakly. Better design assigns each role to a suitable material and place.\n\nLimitations of the composite model deserve explicit statement here. The mass law ignores stiffness, coincidence, and hollow leaf resonances. Real transmission loss will show dips and peaks around the smooth estimate. Absorption coefficients for cartons vary with pulp, paint, and mounting. Glue can seal pores and reduce the assumed high frequency absorption. Room modes make low frequency levels vary strongly with position. Flanking through walls and floor can cap performance below the door estimate. Background masking can change privacy without changing transmission at all. None of these limitations plausibly reverses the main ordering. They could make a real carton installation perform worse, not dramatically better. A laboratory test could refine coefficients for a specific tray product. ISO absorption and insulation procedures would keep the quantities separate [6][7]. Such testing would be valuable for a school or university project. It would also demonstrate why one microphone reading cannot settle the claim. Until then, the declared model provides a defensible order of magnitude. Its transparency is preferable to a precise sounding but invented measurement.\n\nPractical recommendations can now be stated in a defensible order. First, seal the under-door gap with a drop seal or brush strip. Second, add perimeter gaskets so the closed door compresses evenly. Third, consider a solid core door if privacy remains inadequate. Fourth, add absorption inside the bedroom for echo and recording quality. Fifth, use cartons only as a low cost absorber or diffuser experiment. Keep them away from heaters, candles, and escape route hardware. Check tenancy rules before gluing anything to a rented door. Removable panels protect both the door and the deposit. For a student experiment, record word lists through the closed door. Keep speaker level, positions, and background conditions constant between trials. Test bare door, carton door, sealed door, and sealed plus carton conditions. Report correct words by frequency shaped voice, not only decibel readings. That design turns a folk remedy into genuine physics investigation. It also respects the catalogue theme of testing insulation at a bedroom door."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit egg cartons on a bedroom door as sound insulation. The method was a declared composite model, invented for illustration. The model combined mass law transmission, thin porous absorption, Sabine reverberation, and gap area accounting. The results show a consistent separation between absorption and insulation. Cartons add about 0.7 decibels of transmission loss through added mass. They add useful absorption mainly above 500 hertz, peaking near 2000 hertz. Bedroom decay falls from about 0.84 to 0.73 seconds at 1000 hertz. Reverberant level falls by roughly 0.6 decibels at that frequency. A ten millimetre under-door gap caps composite performance near 22 decibels. Sealing that gap gains about five decibels, far more than the cartons. Frequency therefore decides the verdict for this familiar household remedy. Thin cardboard cannot control long low frequency waves or open leaks. It can soften echoes and dull consonants inside the room. That softening explains why the trick feels effective to many users. Voices nevertheless remain audible and often intelligible through the light leaf.\n\nIn short, the cartons absorb modestly yet insulate weakly against corridor voices. Sealing gaps should come first in any serious privacy project. Adding real mass through a solid door should come second. Absorption should then improve the protected room's echo and clarity. Cartons may serve last, as a cheap experiment in absorption and diffusion. They should not be sold, promised, or graded as sound insulation. This contribution gives students a framework for testing similar claims. The framework asks which mechanism changes, at which frequency, and by how much. It also asks which unchanged weakness still dominates the result. Those questions transfer to curtains, foam panels, bookshelves, and wall hangings. Each material can then be judged by mass, thickness, area, and sealing. The bedroom door becomes a physics laboratory rather than a marketing surface. That is the educational value of the audit, beyond one folk remedy. Future work could measure a specific tray under standard conditions. Absorption and transmission should still be reported as separate quantities. Until such data exist, the declared model supports a clear recommendation. Seal first, add mass second, absorb third, and name each effect honestly.\n\nA final comparison helps families decide where limited money should go. A brush strip and gasket set usually cost less than many decorative panels. Their installation takes an afternoon and leaves the door looking ordinary. The model credits that sealing work with about five decibels at 500 hertz. Cartons, glue, and paint may cost little, but they demand hours of fitting. Their model credit is under one decibel of transmission loss. Absorption panels inside the bedroom can then be chosen for appearance and safety. Curtains, bedding, and a filled bookshelf may already provide much of that absorption. Each purchase can therefore be matched to the mechanism it truly serves. This ordering also avoids covering a bedroom door with flammable pulp. Fire safety, cleaning, moisture, and tenancy rules belong in the decision. A remedy that creates new household risks needs a larger benefit than this. The frequency tables show that such a larger benefit is not available. Low speech and bass pass through mass and gaps, not through surface texture. High consonants soften, yet intelligibility and rhythm remain through the leaf. Honest naming protects the buyer, the student, and the sleeping occupant alike.\n\nFor teaching, the door offers a complete investigation in one familiar object. Students can predict mass gain from surface density before touching any material. They can predict absorption from thickness and wavelength at each octave band. They can then test word recognition, decay, and gap sealing in separate trials. Each trial changes one variable and keeps source and receiver positions fixed. Results can be compared with the composite model rather than with advertising claims. Disagreement then points to resonances, flanking, masking, or measurement error. Those are exactly the ideas that scientific investigation should reveal. The catalogue theme is therefore fulfilled more deeply than a simple demonstration. Egg cartons remain useful in the classroom, but as a question, not as an answer. Their cups make absorption and diffusion visible to the hand and ear. Their lightness makes the mass law equally visible in the calculation. Their failure to seal a gap makes composite transmission impossible to ignore. Few household objects teach three mechanisms and their confusion so compactly. That pedagogical value survives the negative verdict on insulation. Indeed, the negative verdict is what makes the investigation worth doing."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Mass law transmission loss for bare and carton covered door leaves.",
+      "source": "Computed from declared surface densities 10.0 and 10.9 kilograms per square metre; illustrative model, not a measurement.",
+      "rows": [
+        [
+          "Frequency (Hz)",
+          "Bare leaf (dB)",
+          "Carton covered (dB)",
+          "Gain (dB)"
+        ],
+        [
+          "125",
+          "14.9",
+          "15.7",
+          "0.8"
+        ],
+        [
+          "250",
+          "21.0",
+          "21.7",
+          "0.7"
+        ],
+        [
+          "500",
+          "27.0",
+          "27.7",
+          "0.7"
+        ],
+        [
+          "1000",
+          "33.0",
+          "33.7",
+          "0.7"
+        ],
+        [
+          "2000",
+          "39.0",
+          "39.8",
+          "0.8"
+        ],
+        [
+          "4000",
+          "45.0",
+          "45.8",
+          "0.8"
+        ]
+      ]
+    },
+    {
+      "caption": "Absorption and reverberation change from cartons on the door.",
+      "source": "Computed from declared absorption coefficients, door area 1.89 square metres, room volume 31.2 cubic metres and initial absorption 6 sabins; illustrative model.",
+      "rows": [
+        [
+          "Frequency (Hz)",
+          "Carton alpha",
+          "Added absorption (sabins)",
+          "Decay time (s)"
+        ],
+        [
+          "125",
+          "0.05",
+          "-0.09",
+          "0.85"
+        ],
+        [
+          "250",
+          "0.15",
+          "0.09",
+          "0.83"
+        ],
+        [
+          "500",
+          "0.35",
+          "0.47",
+          "0.78"
+        ],
+        [
+          "1000",
+          "0.55",
+          "0.85",
+          "0.73"
+        ],
+        [
+          "2000",
+          "0.65",
+          "1.04",
+          "0.71"
+        ],
+        [
+          "4000",
+          "0.60",
+          "0.95",
+          "0.72"
+        ]
+      ]
+    },
+    {
+      "caption": "Composite transmission loss at 500 hertz with under-door gaps.",
+      "source": "Computed by area weighted transmission coefficients for a 0.90 metre wide door; illustrative model, not field data.",
+      "rows": [
+        [
+          "Gap height (mm)",
+          "Gap area (m2)",
+          "Bare composite (dB)",
+          "Carton composite (dB)"
+        ],
+        [
+          "0",
+          "0.0000",
+          "27.0",
+          "27.7"
+        ],
+        [
+          "5",
+          "0.0045",
+          "24.4",
+          "24.9"
+        ],
+        [
+          "10",
+          "0.0090",
+          "21.7",
+          "22.0"
+        ],
+        [
+          "20",
+          "0.0180",
+          "18.9",
+          "19.1"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Mass law: TL = 20 * log10(m * f) - 47, with surface density m and frequency f",
+    "Added density ratio: m_total / m_leaf = 10.9 / 10.0 = 1.09",
+    "Mass gain: delta_TL = 20 * log10(1.09) = 0.75 decibels",
+    "Quarter wavelength frequency: f_q = c / (4 * d), with sound speed c and layer depth d",
+    "Added absorption: delta_A = S_door * (alpha_carton - alpha_wood)",
+    "Sabine decay: T60 = 0.161 * V / A, with room volume V and absorption A",
+    "Reverberant level change: delta_L = 10 * log10(A_after / A_before)",
+    "Composite transmission: tau_total = (S_leaf * tau_leaf + S_gap * tau_gap) / S_total"
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the bedroom, door and carton values form a declared composite construction invented for illustration, and no named product or household is measured or judged.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; all numerical values are computed from the stated invented inputs and equations in the text and tables, and no observational data were generated.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting and checking this article; the author reviewed and approved the final text.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "references": [
+    {
+      "authors": "Cox, T. J.; D'Antonio, P.",
+      "year": 2016,
+      "title": "Acoustic Absorbers and Diffusers: Theory, Design and Application",
+      "source": "Taylor & Francis",
+      "database": "taylor francis",
+      "source_site": "https://www.taylorfrancis.com/",
+      "url": "https://doi.org/10.1201/9781315369211"
+    },
+    {
+      "authors": "Kuttruff, H.",
+      "year": 2016,
+      "title": "Room Acoustics",
+      "source": "Taylor & Francis",
+      "database": "taylor francis",
+      "source_site": "https://www.taylorfrancis.com/",
+      "url": "https://doi.org/10.1201/9781315716268"
+    },
+    {
+      "authors": "Fahy, F.; Gardonio, P.",
+      "year": 2007,
+      "title": "Sound and Structural Vibration: Radiation, Transmission and Response",
+      "source": "Elsevier",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "url": "https://doi.org/10.1016/B978-0-08-045047-4.X5000-5"
+    },
+    {
+      "authors": "Rossing, T. D. (ed.)",
+      "year": 2014,
+      "title": "Springer Handbook of Acoustics",
+      "source": "Springer",
+      "database": "springer",
+      "source_site": "https://link.springer.com/",
+      "url": "https://doi.org/10.1007/978-1-4939-0755-7"
+    },
+    {
+      "authors": "Allard, J. F.; Atalla, N.",
+      "year": 2009,
+      "title": "Propagation of Sound in Porous Media: Modelling Sound Absorbing Materials",
+      "source": "Wiley",
+      "database": "wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "url": "https://doi.org/10.1002/9780470747339"
+    },
+    {
+      "authors": "International Organization for Standardization",
+      "year": 2003,
+      "title": "ISO 354:2003 Acoustics: Measurement of Sound Absorption in a Reverberation Room",
+      "source": "International Organization for Standardization",
+      "database": "iso",
+      "source_site": "https://www.iso.org/",
+      "url": "https://www.iso.org/standard/34545.html"
+    },
+    {
+      "authors": "International Organization for Standardization",
+      "year": 2021,
+      "title": "ISO 10140-2:2021 Acoustics: Laboratory Measurement of Sound Insulation of Building Elements",
+      "source": "International Organization for Standardization",
+      "database": "iso",
+      "source_site": "https://www.iso.org/",
+      "url": "https://www.iso.org/standard/79486.html"
+    },
+    {
+      "authors": "Everest, F. A.; Pohlmann, K. C.",
+      "year": 2021,
+      "title": "Master Handbook of Acoustics",
+      "source": "McGraw Hill",
+      "database": "mcgraw hill",
+      "source_site": "https://www.mheducation.com/",
+      "url": "https://www.mheducation.com/highered/product/master-handbook-acoustics-everest-pohlmann/M9781260473599.html"
+    },
+    {
+      "authors": "World Health Organization",
+      "year": 2018,
+      "title": "Environmental Noise Guidelines for the European Region",
+      "source": "World Health Organization",
+      "database": "who",
+      "source_site": "https://www.who.int/",
+      "url": "https://www.who.int/publications/i/item/9789289053563"
+    },
+    {
+      "authors": "Berardi, U.; Iannace, G.",
+      "year": 2015,
+      "title": "Acoustic characterization of natural fibers for sound absorption applications",
+      "source": "Building and Environment",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "url": "https://doi.org/10.1016/j.buildenv.2015.01.021"
+    },
+    {
+      "authors": "ASTM International",
+      "year": 2020,
+      "title": "ASTM E336-20 Standard Test Method for Measurement of Airborne Sound Attenuation between Rooms in Buildings",
+      "source": "ASTM International",
+      "database": "astm",
+      "source_site": "https://www.astm.org/",
+      "url": "https://doi.org/10.1520/E0336-20"
+    }
+  ]
+}
