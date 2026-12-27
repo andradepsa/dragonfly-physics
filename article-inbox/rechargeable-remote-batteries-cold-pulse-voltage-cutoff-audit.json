@@ -1,0 +1,319 @@
+{
+  "title": "Warm in the Pocket: Rechargeable Remote-Control Batteries, Cold Pulse Voltage and the Cutoff That Winter Exposes",
+  "slug": "rechargeable-remote-batteries-cold-pulse-voltage-cutoff-audit",
+  "discipline": "Physics",
+  "bncc": "EM13CNT107",
+  "journal": "Dragonfly Journal of Physics",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-27T02:15:52Z",
+  "article_type": "theoretical",
+  "abstract": "A television remote that fails on a cold evening invites a simple verdict. The rechargeable batteries, people say, cannot stand the winter. The objective of this article is to audit that verdict for a composite remote control. The method combines pulse-voltage arithmetic, a daily charge budget and charge-retention modelling. Two AAA cells in series supply an infrared remote with a stated cutoff voltage. Alkaline cells and nickel-metal hydride rechargeable cells are compared at warm and cold temperatures. The results show that fresh and half-used cells of both kinds pass easily. Late cells fail in the cold and recover when warmed, without gaining charge. Button presses use less charge than the sleeping electronics at ordinary viewing rates. Standard rechargeable cells lose far more charge by self-discharge during idle months. Low self-discharge rechargeable cells largely remove that idle loss. The conclusion is that winter mainly exposes a late battery state. Cold raises internal resistance, so each infrared pulse pulls terminal voltage downward. The nominal voltage printed on the cell is a poor predictor alone. Pulse voltage against the cutoff is the quantity that decides service.",
+  "keywords": [
+    "rechargeable batteries",
+    "remote control",
+    "internal resistance",
+    "pulse voltage",
+    "self-discharge",
+    "cutoff voltage"
+  ],
+  "classification": [
+    "Physics"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The remote control lives on the arm of the sofa. In summer it works from across the room without complaint. On the first cold evening it needs two presses for one command. A week later it works only when held close to the television. Someone removes the rechargeable cells and warms them in a pocket. The remote then works again for the rest of the evening. That small recovery creates a confident household theory.\n\nWinter, the theory says, drains rechargeable batteries directly. A second theory blames the lower voltage printed on rechargeable cells. Each alkaline cell is marked one point five volts. Each nickel-metal hydride cell is marked one point two volts. The remote was perhaps designed for the higher number, people argue. A third theory blames heavier winter use of the television. More evenings indoors should mean more button presses, after all.\n\nEach theory sounds plausible when stated in one sentence. Each theory also points to a different remedy. The first remedy is to abandon rechargeable cells every winter. The second remedy is to abandon them in every remote. The third remedy is simply to charge them more often. A wrong theory therefore costs money, waste or needless charging. Battery handbooks warn that nominal voltage is only a designation [1].\n\nRecent portable-cell testing likewise separates capacity, retention and recovery [2]. This article treats the three theories as testable claims. It asks which mechanism can actually produce the observed failure. The problem is not whether cold affects batteries at all. Cold certainly changes reaction rates and internal resistance in cells. The uncertain question is whether that change matters at remote-control currents. A remote draws tiny average current but sharp infrared pulses.\n\nThat contrast between average and peak current is the heart of the audit. A cell can hold ample charge and still fail a pulse. A cell can also lose charge quietly while nobody presses anything. Those two failures look identical from the sofa. They demand opposite responses from the owner. Warming fixes one failure for an evening at most. Charging fixes the other failure for months.\n\nReplacing the chemistry may fix neither failure permanently. The contribution of this article is a pulse-and-cutoff framework. It joins terminal voltage during the pulse to charge lost between uses. It also separates storage in the cold from delivery in the cold. That separation is the new approach applied to an old complaint. The scenario is a declared composite, not a measured household. Its remote, cells, temperatures and usage pattern are stated openly.\n\nReaders may substitute their own values into the same equations. The rankings matter more than any single composite number. Three claims are audited in turn throughout the article. Claim one says cold permanently drains the rechargeable cells. Claim two says one point two volts is always too weak. Claim three says winter button pressing empties the cells. A fourth folk remedy, swapping the two cells around, is also examined.\n\nSo is the related remedy of rubbing the metal contacts. The audit keeps one cutoff voltage for every comparison. It also keeps one pulse current for every comparison. Only chemistry, state of charge, temperature and contacts are varied. That discipline prevents a favourable case from hiding inside changed assumptions. The result will not crown one chemistry for every device. Cameras, toys and torches draw far larger currents than remotes.\n\nTheir verdicts may differ, and this article does not borrow them. The narrow question is the winter remote on the sofa arm. Narrow questions deserve exact arithmetic rather than broad battery folklore. Winter also changes where the remote spends its nights. It may sit beside a cold window rather than near the television. It may travel between a heated room and an unheated bedroom. Those moves make temperature a variable, not a fixed label.\n\nThe audit therefore compares zero degrees with twenty degrees. Twenty degrees represents an ordinary heated living room. Zero degrees represents a cold room, porch or window ledge. Neither value claims to describe every house in every climate. Together they bracket the conditions behind the household complaint. The question mark in the complaint deserves a direct answer. Did winter drain the cells, expose them, or merely coincide with age? The arithmetic below separates those three possibilities cleanly.\n\nThe stakes are small in money but instructive in method. A remote is the simplest battery device in most homes. If folklore misreads even this device, it will misread harder ones. Torches, clocks and toys each add their own current profile. Learning to ask about pulse, cutoff and idle loss transfers widely. The habit matters more than the particular verdict for one sofa. It replaces brand loyalty with measurable quantities and stated conditions.\n\nIt also replaces seasonal superstition with a testable sequence of checks. That transferable habit is part of the contribution claimed here."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A battery cell is usefully modelled as a voltage source with resistance. The source represents the electrochemical potential of the two electrodes. The resistance represents electrolyte, separator, electrodes and internal connections. Standard battery texts build their practical models on that picture [3]. Open-circuit voltage is measured when almost no current flows. Terminal voltage is what the device receives while current flows. The difference between them grows with current and internal resistance.\n\nThat difference is often called voltage sag under load. A multimeter resting across removed cells measures open-circuit voltage. It therefore misses the sag that occurs during an infrared pulse. This single measurement habit explains many confident misdiagnoses at home. The cell looks healthy on the meter yet fails in service. Conversely, a modest resting voltage can still drive a remote well. Low internal resistance can compensate for a lower resting voltage.\n\nHandbook treatments of battery materials stress exactly that distinction [4]. Nominal voltage is a naming convention for a cell family. It is not a promise about voltage at every state of charge. Fresh alkaline cells rest above their one point five volt label. They then decline along a long sloping discharge curve. Nickel-metal hydride cells rest above one point two volts when fresh. Their curve stays comparatively flat for much of the discharge.\n\nNear the end, their voltage falls through a sharper knee. The sloping curve gives gradual warning through weakening performance. The flat curve gives strong service followed by sudden failure. Sudden failure feels like a winter event when it arrives in winter. The calendar may only be revealing a knee reached by age. Internal resistance also rises as many cells approach exhaustion. State of charge and resistance therefore move against the user together.\n\nCold adds a third movement in the same unfavourable direction. Electrolyte conductivity falls and electrode reactions slow at low temperature. Studies of cold batteries report sharply increased series resistance [5]. Low-temperature nickel-metal hydride studies report capacity loss when very cold [6]. Those studies concern far colder conditions than a living room, however. A sofa arm at zero degrees is cold for a house. It is mild compared with vehicle batteries at minus twenty degrees.\n\nExtrapolating vehicle winter results to a remote is therefore unsafe. The audit instead states its own resistance values for its temperatures. Self-discharge is a separate mechanism from voltage sag under load. Internal side reactions consume stored charge while the cell rests. Nickel-metal hydride technology has long traded retention against other virtues [7]. Later advances improved capacity, life and charge retention together [8]. Low self-discharge variants were developed precisely for idle consumer devices.\n\nTheir retention over months is far better than older standard cells. Alkaline primary cells retain charge for years at room temperature. That shelf advantage is real and should not be minimised. It matters most when a device sits unused for long periods. A daily television remote is not such a device, though. Its sleeping electronics consume charge every hour of every day. Button presses add brief pulses on top of that background.\n\nThe relative size of sleep, presses and self-discharge is computable. Series connection adds another quiet complication to the story. Two cells in series deliver the same current through both. Their voltages add, but their usable charge does not double. The weaker cell reaches its knee while the stronger still has charge. A mixed pair can therefore pass a resting-voltage check easily. It can still fail early because one cell collapses under pulse.\n\nCutoff voltage completes the theoretical picture for this audit. Electronics stop working reliably below some supply threshold. That threshold may come from a regulator, a microcontroller or the infrared driver. Below it, commands shorten, repeat badly or vanish entirely. The relevant comparison is pulse terminal voltage against that threshold. Charge remaining in the cell cannot rescue a pulse below threshold. Equally, a pulse above threshold proves nothing about months of retention.\n\nBoth tests must be passed for satisfactory winter service. Temperature acts differently on the two tests, which is crucial. Cold worsens delivery by raising resistance during the pulse. Cold generally slows the side reactions behind self-discharge. Storage in a cold room can thus preserve charge quite well. Delivery in that same cold room can still look disappointing. Warming the cells reverses the delivery problem without adding charge.\n\nThat reversibility is the signature of resistance, not lost capacity. A permanently drained cell would not recover in a pocket. The pocket test is therefore evidence, provided it is read correctly. It proves that charge remained but could not be delivered cold. It does not prove that the cells are young or healthy. Late cells are exactly the ones whose delivery becomes temperature-sensitive. Fresh cells have enough voltage margin to hide the same physics.\n\nInfrared range adds a visible symptom before total failure arrives. Emitter output falls when pulse current cannot be sustained. Received signal strength falls with the square of distance. Halving emitter current therefore cuts range to about seventy-one percent. That geometry explains why the remote works only when held closer. It also explains why aiming suddenly seems to matter more. The television receiver has not moved or weakened overnight.\n\nThe pulse arriving from the sofa has simply become weaker. Shortened range is thus an early-warning measurement available to anyone. It appears while some commands still succeed at close distance. A household can use it before the cutoff is crossed completely. The same symptom, however, cannot identify which mechanism is responsible. Weak pulses can come from low charge, cold resistance or dirty contacts. Distinguishing them requires the comparisons built into this audit.\n\nCharge and energy must also be kept apart carefully. Charge counts how much electricity passes through the circuit. Energy multiplies that charge by the voltage delivered. Two pairs can deliver equal charge at different voltages. The higher-voltage pair then delivers more energy to the device. Series connection raises voltage while charge capacity stays single-cell sized. Parallel connection would raise charge capacity at single-cell voltage.\n\nRemotes use series pairs because their electronics need the voltage. That design choice is exactly why one weak cell matters. The pair is only as durable as its weaker member."
+    },
+    {
+      "title": "Approach",
+      "text": "The audit uses one declared composite remote control throughout. It is powered by two AAA cells connected in series. Its electronics stop working reliably below two point two volts. That cutoff equals one point one volts per cell on average. The value is an illustrative design threshold, not a universal constant. Some remotes work lower and some voice remotes demand more. Sensitivity to the cutoff is examined after the main comparison.\n\nThe infrared pulse peak current is one hundred twenty milliamperes. Each press sends a frame train lasting one quarter of a second. The infrared emitter is on for one tenth of that train. The controller draws eight milliamperes during the whole train. Sleep current between presses is five microamperes continuously. Ordinary use is forty presses per day in the main case. Light use is ten presses and heavy use is one hundred.\n\nThese inputs describe a composite construction invented for illustration. No real remote, cell brand or household is measured here. Alkaline cells are assigned eleven hundred milliampere-hours of total capacity. Eight hundred fifty milliampere-hours are usable above the cutoff. Nickel-metal hydride cells are assigned eight hundred milliampere-hours total. Seven hundred milliampere-hours are usable above the same cutoff. Average discharge voltage is one point two five volts for alkaline.\n\nIt is one point one eight volts for the rechargeable cell. Those averages convert usable charge into usable energy per pair. Standards for portable nickel-metal hydride cells define capacity and retention tests [9]. Standards for primary batteries define comparable application tests and specifications [10]. The composite values sit inside the ranges such standards contemplate. They are not copied from any single manufacturer datasheet. Resistance values are stated for fresh, half-used and late cells.\n\nFresh alkaline resistance is nought point one five ohms per cell warm. It rises to nought point three five ohms at zero degrees. Half-used alkaline resistance is nought point three ohms warm. It rises to nought point six five ohms when cold. Late alkaline resistance is nought point six ohms warm. It reaches one point two ohms in the cold case. Fresh rechargeable resistance is only nought point nought five ohms warm.\n\nIt rises to nought point one two ohms when cold. Half-used rechargeable resistance is nought point nought seven ohms warm. It rises to nought point one eight ohms when cold. Late rechargeable resistance is nought point one five ohms warm. It reaches nought point three five ohms in the cold case. Contact resistance for the whole pair is nought point nought five ohms clean. A corroded or loose contact case uses nought point three ohms.\n\nOpen-circuit pair voltages accompany each state and temperature. Fresh alkaline pairs rest at about three point one volts warm. Late alkaline pairs rest at about two point four volts warm. Fresh rechargeable pairs rest at about two point seven volts warm. Late rechargeable pairs rest at about two point three volts warm. Cold resting voltages are set slightly lower in every case. The method has four steps with explicit selection criteria.\n\nStep one computes pulse sag from current and total resistance. Step two compares terminal voltage with the stated cutoff. Step three builds a daily charge budget from sleep and presses. Step four models monthly self-discharge for three cell families. The sample of cases is a grid, not a survey. Chemistry, state, temperature and contact condition define the grid. Inclusion requires the same pulse and cutoff in every cell.\n\nExclusion removes cameras, motors and other high-current devices. Their exclusion keeps the conclusion honest about its narrow scope. Analysis follows the reporting discipline urged for battery studies [11]. Every input needed to reproduce the tables is declared here. Rounding is to two or three decimals in the tables. Verdicts use unrounded values before any rounding for display. A pass means pulse terminal voltage reaches the cutoff.\n\nA fail means it falls below the cutoff during the pulse. Margin means terminal voltage minus cutoff, in volts. Positive margin is headroom and negative margin is shortfall. Charge retention is modelled as a fixed monthly percentage loss. Alkaline loss is nought point two five percent per month. Low self-discharge rechargeable loss is one percent per month. Standard rechargeable loss is fifteen percent per month.\n\nA harsher standard case of twenty-five percent is also tabulated. Exponential retention follows from repeated monthly percentage losses. The protocol compares rankings across the grid, not brand promises. Sensitivity checks vary cutoff, contact resistance and press count. A mismatched pair case tests the weaker-cell effect separately. Warming is modelled by moving a late cold case to warm inputs. No charge is added during that warming step.\n\nAny recovery therefore comes from resistance and resting voltage alone. Two further checks guard against a rigged comparison. First, the rechargeable pair is not given a lower cutoff. Both chemistries must clear exactly the same threshold. Second, the alkaline pair is not punished with dirty contacts alone. Contact cases are applied symmetrically to both chemistries. A result favouring either side must survive those shared conditions.\n\nThe mismatched-pair case is reported separately from the main grid. It mixes one fresh and one late rechargeable cell when cold. Its purpose is diagnostic rather than competitive. It shows how a healthy-looking pair can hide one exhausted cell. Finally, service-time estimates are treated as upper-bound illustrations. They ignore ageing, leakage risk and manufacturer variation deliberately. Their role is to rank mechanisms, not to promise calendar life.\n\nTemperature is treated as the cell temperature, not room temperature. Cells inside a remote lag behind sudden room changes. A remote brought indoors warms over tens of minutes. That lag explains gradual recovery during an evening indoors. The model compares settled warm and settled cold states only. Transient warming curves are described qualitatively, not fitted. This simplification favours neither chemistry in the comparison."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is how easily fresh cells pass in the cold. A fresh alkaline pair rests at three point nought five volts cold. Its total resistance is nought point seven five ohms with clean contacts. The pulse sag is therefore nought point nought nine volts. Terminal voltage during the pulse is two point nine six volts. That clears the two point two volt cutoff by a wide margin. A fresh rechargeable pair rests lower, at two point six five volts.\n\nIts total resistance is only nought point two nine ohms, however. Pulse sag is just nought point nought three five volts. Terminal voltage is two point six two volts, rounded in the table. The rechargeable margin is smaller but still comfortably positive. Winter alone does not threaten either fresh pair in this model. Claim one already fails for cells in good condition. Half-used cells tell the same story with less headroom.\n\nA half-used alkaline pair cold rests at two point six five volts. Its pulse terminal voltage is two point four nine volts. A half-used rechargeable pair cold rests at two point four two volts. Its pulse terminal voltage is two point three seven volts. Both pass, and the alkaline margin remains the larger one. The lower nominal voltage has not made the rechargeable pair unusable. Its low resistance repays much of the resting-voltage deficit.\n\nClaim two, stated as an always, is therefore false. A weaker version of claim two survives for special remotes. A remote with a much higher cutoff could reject rechargeable cells earlier. That is a design-matching problem, not a winter problem. It would appear in summer as soon as the cells aged. Late cells reverse the picture in a revealing way. A late alkaline pair warm rests at two point four volts.\n\nPulse sag warm is nought point one five volts. Terminal voltage is two point two five volts, barely passing. The same late pair cold rests at two point three five volts. Resistance has doubled, so sag reaches nought point two nine volts. Terminal voltage falls to two point nought six volts. That misses the cutoff by about nought point one four volts. A late rechargeable pair warm rests at two point three volts.\n\nIts warm pulse terminal voltage is two point two six volts. It passes by roughly the same small margin as alkaline. Cold, it rests at two point two eight volts. Sag grows to nought point nought nine volts. Terminal voltage is two point one nine volts, just failing. The rechargeable shortfall is about nought point nought one volts. The alkaline shortfall is more than ten times larger.\n\nThat comparison surprises readers who watch only nominal voltage. Late alkaline resistance, not rechargeable voltage, causes the deeper collapse. Both chemistries nevertheless cross the line in the cold. Winter is the revealer, while lateness is the underlying condition. Warming the late pairs restores both to a bare pass. No charge entered the cells during that warming step. The pocket recovery is therefore explained without any draining story.\n\nCold withheld delivery; warmth released delivery of remaining charge. Repeated pocket warming is still a poor long-term strategy. Each evening begins closer to the knee than the last. The honest remedy at that stage is charging or replacement. Contacts can tip these borderline cases in either direction. Raising contact resistance to nought point three ohms adds sag. The extra sag is nought point nought three volts at pulse current.\n\nLate warm alkaline terminal voltage falls to two point two two volts. Late warm rechargeable terminal voltage falls to two point two three volts. Both still pass, but almost all headroom has vanished. Slightly worse contacts would push either pair below cutoff. Rubbing contacts or reseating cells can genuinely help here. It helps by cutting resistance, not by creating charge. Swapping the two cells around does nothing electrically by itself.\n\nSeries order does not change total voltage or total resistance. Any improvement after swapping came from disturbed contacts. That distinction saves users from superstitious maintenance rituals. The charge budget dismantles claim three just as clearly. Sleep current consumes nought point one two milliampere-hours per day. Forty button presses consume about nought point nought five six. Sleep therefore uses more than twice the pressing charge.\n\nTotal ordinary use is about nought point one seven six daily. Even one hundred presses raise the total only to nought point two six. Doubling winter viewing cannot empty a healthy pair quickly. A year of ordinary use consumes about sixty-four milliampere-hours. Usable capacity above cutoff is seven hundred or more. Button pressing alone would need many years to exhaust it. Real remotes fail sooner because other mechanisms intervene.\n\nSelf-discharge is the largest of those mechanisms for standard cells. A standard rechargeable pair losing fifteen percent monthly fades fast. After three idle months only sixty-one percent remains. After six idle months only thirty-eight percent remains. After twelve idle months only fourteen percent remains. That pair can enter winter already late without heavy use. Its owner then blames the first cold evening unfairly.\n\nLow self-discharge cells change that story completely. At one percent monthly loss, eighty-nine percent remains after a year. Alkaline cells retain about ninety-seven percent after a year. The retention gap between alkaline and low self-discharge cells is modest. The gap between standard and low self-discharge cells is enormous. Buying the right rechargeable type matters more than avoiding rechargeables. Energy comparisons add a necessary note of fairness.\n\nUsable alkaline energy is about two point one three watt-hours per pair. Usable rechargeable energy is about one point six five watt-hours. The alkaline pair stores roughly twenty-nine percent more usable energy. That advantage is real for a single discharge. It is repaid over repeated rechargeable cycles, of course. Each recharge restores the smaller store for another service period. Waste and cost comparisons belong to that longer accounting.\n\nThis audit claims no verdict on total lifetime cost. It only separates winter delivery from idle retention. Mismatched cells create the most deceptive failure of all. One fresh and one late rechargeable cell rest near two point four seven volts. Cold pulse terminal voltage is about two point four volts. That passes the cutoff with apparent comfort. The late cell, however, is already at its knee.\n\nContinued use drives it deeper while its partner stays healthy. Resting voltage of the pair hides the imbalance completely. Charging cells as a matched pair prevents that trap. Replacing only one cell of a pair invites it. The same warning applies to alkaline pairs, with leakage added. Old alkaline cells left in devices can leak and corrode contacts. That corrosion then raises the contact resistance modelled above.\n\nA winter failure can thus be chemical damage from last year. Sensitivity to cutoff choice bounds every conclusion honestly. Lowering cutoff to two volts rescues the late rechargeable cold case. It does not rescue the late alkaline cold case. Raising cutoff to two point four volts rejects both late pairs warm. It also rejects the half-used rechargeable pair when cold. High-cutoff remotes genuinely suit alkaline cells better.\n\nOwners of such remotes should not be told otherwise. The audit verdict is conditional, and the condition is stated. Ordinary cutoffs near two point two volts suit both chemistries. The practical order of action follows from the mechanisms. First, warm the remote and see whether service returns. Recovery points to resistance and a late state of charge. Second, clean and reseat the contacts before judging the cells.\n\nThird, charge rechargeable cells as a matched pair. Fourth, choose low self-discharge cells for idle-prone remotes. Fifth, keep alkaline cells for high-cutoff or rarely used devices. None of those steps requires abandoning rechargeables every winter. Recent portable-cell measurements support separating retention from capacity [2]. Standards likewise test those properties as distinct quantities [9][10]. Cold-battery research supports the resistance mechanism behind sag [5][6].\n\nThe composite numbers are illustrative, but the mechanisms are established. A household test can check the ranking without instruments. Note the working distance on a cold evening. Warm the remote indoors and note the distance again. Clean the contacts and repeat the same distance test. Charge or replace the pair and repeat once more. Each step isolates one mechanism in the order proposed.\n\nThat sequence turns folklore into a small home experiment [1]. A worked margin example shows how close late service really is. The late rechargeable pair warm passes by nought point nought six volts. One extra dirty contact can consume half that margin. The late alkaline pair warm passes by nought point nought five volts. Its margin is equally fragile despite the higher label voltage. Fresh pairs, by contrast, pass by more than nought point four volts.\n\nThat is why fresh cells seem immune to winter complaints. Immunity is really headroom, and headroom is spent by ageing. Every month of self-discharge spends some of that headroom silently. Every press spends a far smaller amount, as shown above. The household notices only the final crossing of the threshold. Sudden symptoms therefore coexist with gradual underlying causes. That pattern is common in threshold systems throughout physics.\n\nA bridge, a fuse and a remote all hide margin until failure. Auditing the margin is more informative than dating the symptom. The date of failure tells us when margin reached zero. It does not tell us which mechanism spent the margin. Winter timing alone is weak evidence about causation. The pocket-warming test is stronger evidence about mechanism. Contact cleaning is another discriminating test with a clear prediction.\n\nIf cleaning restores range, resistance was part of the cause. If charging restores months of service, idle loss dominated. If neither helps, the cutoff may simply be too high. Each outcome points to a different next purchase. That decision value justifies the arithmetic for such a small device. It also protects rechargeable cells from an unfair seasonal reputation. Their real weakness is idle retention in standard variants.\n\nTheir real strength is low resistance under pulse load. Alkaline cells show the opposite profile in this comparison. Their strength is retention and total usable energy. Their weakness is rising resistance late in discharge. A rational household can exploit both profiles deliberately. Daily remotes suit low self-discharge rechargeable pairs well. Rarely used remotes suit alkaline pairs left in place.\n\nHigh-cutoff remotes may demand alkaline pairs regardless of use. Spare cells of either kind belong in a cool drawer. Cool storage slows self-discharge while delivery happens indoors. That advice reverses the folk fear of cold storage itself. Cold is an enemy at the moment of the pulse. Cold is a friend during months on the shelf. Keeping those moments apart resolves the apparent contradiction.\n\nThe contradiction was the engine of the original folklore."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit why rechargeable remote batteries seem weaker in winter. Three claims were tested against one declared composite remote control. The method combined pulse-voltage arithmetic with a daily charge budget. Charge-retention modelling covered alkaline, standard and low self-discharge cells. Fresh and half-used pairs passed the cutoff even when cold. Late pairs failed cold and recovered when warmed without gaining charge. That recovery identifies resistance, not permanent draining by winter.\n\nThe lower nominal voltage of rechargeable cells was not decisive alone. Low internal resistance repaid much of their resting-voltage deficit. Late alkaline cells actually collapsed further under the cold pulse. Button presses used less charge than the sleeping electronics. Heavier winter viewing therefore cannot explain a sudden failure. Self-discharge during idle months was the dominant hidden loss. Standard rechargeable cells lost most charge within a year idle.\n\nLow self-discharge rechargeable cells retained most of theirs. Alkaline cells retained slightly more and stored more usable energy. High-cutoff remotes remain a genuine exception favouring alkaline cells. Dirty contacts and mismatched pairs can tip borderline cases. The conclusion is that winter exposes late batteries more than it drains them. Cold raises resistance, so infrared pulses pull terminal voltage downward. Pulse voltage against the cutoff decides whether commands survive.\n\nOwners should warm, clean, charge as a pair, then judge. Choosing low self-discharge cells prevents the commonest idle failure. That sequence respects both the physics and the household budget. The audit also leaves a reusable checklist for other small devices. Ask what current the device draws in pulses, not only on average. Ask what cutoff voltage its electronics actually require. Ask how long it sits idle between periods of use.\n\nAsk whether its cells are matched in age and charge. Those four questions predict most household battery disappointments. They also prevent the commonest wrong purchase after a failure. A torch with high current will punish late alkaline resistance sooner. A clock with tiny current will reward alkaline retention longer. A toy motor will expose weak cells faster than a remote. The same equations apply once each current profile is stated.\n\nNothing in the conclusion depends on brand loyalty or habit. It depends on margin, resistance, retention and cutoff, all declared. Readers who substitute local values may reach a different ranking. A colder house, a higher cutoff or older cells can flip it. That possibility strengthens rather than weakens the present result. The framework survives even when its composite verdict changes. Winter, in short, is a revealer of margins already spent.\n\nTreating it as a drainer leads to wasteful seasonal replacement. Treating it as a test leads to charging, cleaning and better cell choice. One final distinction deserves emphasis before the verdict is used. Failing in winter is an observation, not an explanation. Explaining it requires separating delivery, retention and design threshold. Delivery fails when pulse voltage falls below the cutoff. Retention fails when idle months consume the stored charge.\n\nDesign mismatch fails when the cutoff sits too high. Each failure has a different remedy and a different cost. Warming tests delivery within a single evening at home. Cleaning contacts tests resistance without buying anything new. Charging as a matched pair tests retention over following months. Substituting alkaline cells tests whether the cutoff was the problem. Running those tests in order avoids replacing healthy cells.\n\nIt also avoids keeping exhausted cells out of seasonal loyalty. The composite remote therefore teaches a general diagnostic discipline. Measure the margin, name the mechanism, then choose the remedy. Winter will keep exposing late batteries in cold rooms. Owners who understand pulse voltage will no longer blame the season."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Pulse terminal voltage for the composite remote with clean contacts. Cutoff is 2.20 volts and pulse current is 120 milliamperes.",
+      "source": "Computed from declared composite inputs; illustrative model, not a measurement.",
+      "rows": [
+        [
+          "Case",
+          "Resting pair (V)",
+          "Total resistance (ohm)",
+          "Pulse sag (V)",
+          "Terminal voltage (V)",
+          "Verdict"
+        ],
+        [
+          "Alkaline fresh, 0 C",
+          "3.05",
+          "0.75",
+          "0.090",
+          "2.96",
+          "Pass"
+        ],
+        [
+          "NiMH fresh, 0 C",
+          "2.65",
+          "0.29",
+          "0.035",
+          "2.62",
+          "Pass"
+        ],
+        [
+          "Alkaline half-used, 0 C",
+          "2.65",
+          "1.35",
+          "0.162",
+          "2.49",
+          "Pass"
+        ],
+        [
+          "NiMH half-used, 0 C",
+          "2.42",
+          "0.41",
+          "0.049",
+          "2.37",
+          "Pass"
+        ],
+        [
+          "Alkaline late, 20 C",
+          "2.40",
+          "1.25",
+          "0.150",
+          "2.25",
+          "Pass"
+        ],
+        [
+          "NiMH late, 20 C",
+          "2.30",
+          "0.35",
+          "0.042",
+          "2.26",
+          "Pass"
+        ],
+        [
+          "Alkaline late, 0 C",
+          "2.35",
+          "2.45",
+          "0.294",
+          "2.06",
+          "Fail"
+        ],
+        [
+          "NiMH late, 0 C",
+          "2.28",
+          "0.75",
+          "0.090",
+          "2.19",
+          "Fail"
+        ]
+      ]
+    },
+    {
+      "caption": "Daily charge budget of the composite remote at three press rates. Sleep current is five microamperes.",
+      "source": "Computed from declared composite inputs; illustrative model, not a measurement.",
+      "rows": [
+        [
+          "Presses per day",
+          "Sleep (mAh/day)",
+          "Presses (mAh/day)",
+          "Total (mAh/day)",
+          "Total per year (mAh)"
+        ],
+        [
+          "10",
+          "0.120",
+          "0.014",
+          "0.134",
+          "48.9"
+        ],
+        [
+          "40",
+          "0.120",
+          "0.056",
+          "0.176",
+          "64.1"
+        ],
+        [
+          "100",
+          "0.120",
+          "0.139",
+          "0.259",
+          "94.5"
+        ]
+      ]
+    },
+    {
+      "caption": "Charge remaining after idle months under declared monthly self-discharge losses.",
+      "source": "Computed from declared composite inputs; illustrative model, not a measurement.",
+      "rows": [
+        [
+          "Cell family",
+          "Monthly loss (%)",
+          "After 3 months (%)",
+          "After 6 months (%)",
+          "After 12 months (%)"
+        ],
+        [
+          "Alkaline",
+          "0.25",
+          "99.3",
+          "98.5",
+          "97.0"
+        ],
+        [
+          "Low self-discharge NiMH",
+          "1",
+          "97.0",
+          "94.1",
+          "88.6"
+        ],
+        [
+          "Standard NiMH",
+          "15",
+          "61.4",
+          "37.7",
+          "14.2"
+        ],
+        [
+          "Standard NiMH, harsh",
+          "25",
+          "42.2",
+          "17.8",
+          "3.2"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Pulse terminal voltage: V_terminal = V_resting - I_pulse*(2*R_cell + R_contacts)",
+    "Pulse sag at 120 milliamperes: delta_V = 0.120*(2*R_cell + R_contacts)",
+    "Charge per press: Q_press = (8 mA*0.25 s + 12 mA*0.25 s)/3600 = 0.00139 mAh",
+    "Daily charge: Q_day = 0.120 mAh sleep + presses*0.00139 mAh",
+    "Usable pair energy: E_pair = 2*Q_usable*V_average, with Q in ampere-hours",
+    "Charge retention after m months: Q(m) = Q(0)*(1 - monthly_loss)^m"
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved; the remote, cells and conditions form a declared composite construction invented for illustration, and no real product is measured or judged.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be reproduced from the stated equations; no external dataset was used.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author reviewed and takes responsibility for its content.",
+    "license": "CC BY 4.0"
+  },
+  "references": [
+    {
+      "authors": "Linden, D.; Reddy, T. B.",
+      "year": 2011,
+      "title": "Handbook of Batteries",
+      "source": "McGraw Hill",
+      "database": "mcgraw hill",
+      "source_site": "https://www.mheducation.com/",
+      "url": "https://www.mheducation.com/"
+    },
+    {
+      "authors": "Quintero Pulido, D. F.; Covrig, C. F.; Bruchhausen, M.",
+      "year": 2025,
+      "title": "On the Performance of Portable NiMH Batteries of General Use",
+      "source": "Batteries",
+      "database": "batteries",
+      "source_site": "https://www.mdpi.com/",
+      "url": "https://www.mdpi.com/2313-0105/11/1/30"
+    },
+    {
+      "authors": "Pistoia, G.",
+      "year": 2005,
+      "title": "Batteries for Portable Devices",
+      "source": "Elsevier",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "url": "https://www.elsevier.com/"
+    },
+    {
+      "authors": "Daniel, C.; Besenhard, J. O.",
+      "year": 2011,
+      "title": "Handbook of Battery Materials",
+      "source": "Wiley",
+      "database": "wiley",
+      "source_site": "https://www.wiley.com/",
+      "url": "https://www.wiley.com/"
+    },
+    {
+      "authors": "Stuart, T. A.; Hande, A.",
+      "year": 2004,
+      "title": "HEV battery heating using AC currents",
+      "source": "Journal of Power Sources, Elsevier",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "url": "https://doi.org/10.1016/j.jpowsour.2003.10.014"
+    },
+    {
+      "authors": "Pierozynski, B.",
+      "year": 2011,
+      "title": "On the Low Temperature Performance of Nickel-Metal Hydride (NiMH) Batteries",
+      "source": "International Journal of Electrochemical Science",
+      "database": "international journal of electrochemical science",
+      "source_site": "https://www.electrochemsci.org/",
+      "url": "https://www.electrochemsci.org/"
+    },
+    {
+      "authors": "Ovshinsky, S. R.; Fetcenko, M. A.; Ross, J.",
+      "year": 1993,
+      "title": "A Nickel Metal Hydride Battery for Electric Vehicles",
+      "source": "Science",
+      "database": "science",
+      "source_site": "https://www.science.org/",
+      "url": "https://www.science.org/doi/10.1126/science.260.5105.176"
+    },
+    {
+      "authors": "Fetcenko, M. A.; et al.",
+      "year": 2007,
+      "title": "Recent advances in NiMH battery technology",
+      "source": "Journal of Power Sources, Elsevier",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "url": "https://doi.org/10.1016/j.jpowsour.2006.12.028"
+    },
+    {
+      "authors": "IEC",
+      "year": 2017,
+      "title": "IEC 61951-2 Secondary cells and batteries containing alkaline or other non-acid electrolytes: nickel-metal hydride",
+      "source": "IEC",
+      "database": "iec",
+      "source_site": "https://iec.ch/",
+      "url": "https://iec.ch/"
+    },
+    {
+      "authors": "IEC",
+      "year": 2021,
+      "title": "IEC 60086-2 Primary batteries: Physical and electrical specifications",
+      "source": "IEC",
+      "database": "iec",
+      "source_site": "https://iec.ch/",
+      "url": "https://iec.ch/"
+    },
+    {
+      "authors": "Birkl, C. R.; Roberts, M. R.; McTurk, E.; Bruce, P. G.; Howey, D. A.",
+      "year": 2017,
+      "title": "Degradation diagnostics for lithium ion cells",
+      "source": "Journal of Power Sources, Elsevier",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "url": "https://doi.org/10.1016/j.jpowsour.2016.12.011"
+    }
+  ]
+}
