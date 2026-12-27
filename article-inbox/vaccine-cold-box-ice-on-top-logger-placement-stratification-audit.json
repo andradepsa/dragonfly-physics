@@ -1,0 +1,266 @@
+{
+  "title": "The Logger Sat With the Ice: Stratification, Ice Placement and the Warmest Vial in a Cardboard Vaccine Cold Box",
+  "slug": "vaccine-cold-box-ice-on-top-logger-placement-stratification-audit",
+  "discipline": "Physics",
+  "bncc": "EM13CNT102",
+  "journal": "Dragonfly Journal of Physics",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-27T02:23:29Z",
+  "article_type": "theoretical",
+  "abstract": "A cardboard vaccine cold box can hold enough ice and still hide a warm corner. The objective of this article is to audit ice placement and temperature logger placement in one declared composite box. The method is a two-zone thermal analysis with stated geometry, wall conductance, mixing conductance and ice coupling. Ice on top, ice at the bottom and split ice receive exactly the same total coolant. Results show that total heat reaching the ice changes only modestly between placements. The warmest zone changes far more, from 5.5 degrees with ice on top to 10.3 degrees with ice at the bottom. A logger resting near bottom ice therefore reports 3.1 degrees while upper vials sit outside the two-to-eight band. Split ice gives the most uniform zones in this model, near 3.4 degrees in both halves. That uniformity still says nothing about freezing beside an unconditioned pack. The conclusion is that logger placement must follow the warmest vials, not the ice. Stratification, not ice mass alone, decides whether one reassuring number describes the whole cold box. Real vaccine transport must still follow qualified equipment and official protocol, never this composite.",
+  "keywords": [
+    "vaccine cold box",
+    "thermal stratification",
+    "ice placement",
+    "temperature logger",
+    "natural convection",
+    "heat leak"
+  ],
+  "classification": [
+    "Physics"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The box arrives after a long road journey. It is cardboard outside and lined with newspaper. Inside, the ice packs sit at the bottom. The vials rest above them in neat rows. A small temperature logger lies beside the packs.\n\nIts display shows a calm three degrees. Everyone relaxes, because the number looks safely cold. That relaxation is exactly what this article questions. A logger measures the air and surfaces around itself. It does not measure every vial in the box.\n\nIf the interior is stratified, one number can mislead. Cold air is denser than warm air. It tends to sink and pool at the bottom. Warm air tends to rise and collect under the lid. Ice placement therefore shapes the whole temperature map.\n\nIt also shapes what a badly placed logger can see.\n\nVaccines are sensitive to heat and to freezing. Guidance documents treat both extremes as real risks [1]. Many products must stay between two and eight degrees. That narrow band leaves little room for hidden gradients. A bottom reading of three degrees sounds comfortable.\n\nAn upper vial at ten degrees tells another story. The difference is not a rounding error. It is larger than the whole allowed band. The problem is therefore a measurement problem first. It is also a heat transfer problem underneath.\n\nThe question is simple to state clearly. Can the same ice protect one zone and abandon another? Can the logger then certify the protected zone only? This article answers both questions with declared arithmetic.\n\nStudies of transport coolers show wide performance differences. Container type, coolant and packing all change cold time [2].\n\nSimulated vaccine transport likewise depends strongly on configuration. Insulation, box size and coolant number matter together [3]. Those findings warn against judging by ice mass alone. They also warn against judging by one sensor alone. A cooler is not a well stirred liquid bath.\n\nIts air can separate into layers with different temperatures. Boxes, vials and packing block the air paths too. Natural convection may mix the interior or fail to mix it. The direction of that convection depends on ice position. Cold air made at the top falls through the load.\n\nCold air made at the bottom stays where it was made. That single contrast drives the audit that follows.\n\nThree folk claims are examined in this article. Claim one says more ice always means safer vials. Claim two says a cold logger proves a cold box. Claim three says ice position hardly matters at all.\n\nEach claim contains a small piece of truth. More ice does extend the time before melting ends. A logger does prove something about its own neighbourhood. Ice position does matter less in a fan stirred cabinet. A passive cardboard box has no fan, however.\n\nIts mixing is only buoyancy, blockage and conduction. Folk claims borrowed from refrigerators may fail here. The contribution of this article is a stratification audit. It separates total heat leak from temperature distribution. It also separates logger temperature from warmest vial temperature.\n\nThat separation is the new framework applied here.\n\nThe scenario is a declared composite, not a measurement. No real vaccine, route or health service is described. The box dimensions and materials are stated openly. Readers can replace them with their own values. The ranking of placements matters more than one number.\n\nCardboard and newspaper are humble insulating materials. They appear in school models of sustainable thermal systems. They also appear when proper equipment is unavailable. This article does not recommend them for real vaccines. Real transport needs qualified boxes and official protocol.\n\nThe composite is a physics exercise with a serious lesson. It shows how buoyancy can defeat a reassuring display.\n\nThe stakes extend beyond one imaginary journey. Temperature records often decide whether stock is accepted. A false reassurance can pass heat exposed vials onward. A false alarm can waste scarce and valuable doses.\n\nBoth errors begin with an unrepresentative sensor position. Understanding stratification helps place sensors more honestly. It also helps interpret old records with proper caution. A record without sensor position is incomplete evidence. The same is true for a record without packing layout.\n\nPhysics therefore belongs inside cold chain paperwork. The uncertain point is how large gradients can become. That size depends on mixing strength inside the box. The audit states mixing values instead of hiding them. Sensitivity cases then test weaker and stronger mixing.\n\nThe article proceeds in a deliberate order.\n\nTheoretical background explains conduction, convection and latent heat. The approach defines the composite box and its equations. Development compares placements, loggers and sensitivity cases. The conclusion returns to the warmest vial. Throughout, the warmest vial is the decisive object.\n\nThe coldest pack and the calmest logger are not. That discipline prevents a favourable corner from speaking for all. It also keeps freezing risk visible beside heat risk. A box can contain both risks at once. Ice contact can threaten one vial with freezing.\n\nStratification can threaten another vial with warmth. Any honest audit must hold both ends together."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Heat crosses the box wall mainly by conduction. Fourier law links heat flow to temperature difference. It also links flow to area and material conductivity. Thick, low conductivity layers slow the leak down. Cardboard and crumpled newspaper trap still air pockets.\n\nTrapped air is what makes such layers insulating. Standard heat transfer texts build wall models this way [4]. An overall conductance can summarise the whole wall. That summary is convenient for a composite audit. It hides seams, corners and compressed wet spots.\n\nThose hidden paths usually make real boxes worse. The model therefore treats its wall value as declared. It does not pretend to measure a particular box.\n\nInside the box, air moves by natural convection. Temperature differences create density differences in the air. Gravity then turns those differences into motion.\n\nConvection theory describes this buoyancy driven circulation [5]. Cold air near a pack becomes denser and sinks. Warm air near a wall becomes lighter and rises. If cold air forms at the top, it falls. Falling cold air stirs the load as it descends.\n\nIf cold air forms at the bottom, it pools. A stable cold pool resists mixing with warmer air above. The same packs can thus stir or stratify. Position decides which behaviour the box receives.\n\nThis is the physics of a stable density gradient. Light warm air above dense cold air is stable.\n\nIt resembles oil resting quietly on water. Small disturbances decay instead of growing into circulation. The reverse arrangement is unstable and overturns readily. Dense cold air above light warm air falls. That overturning is free mixing supplied by gravity.\n\nNo fan or battery is needed for it. Packing can still block the falling streams. Vial cartons create baffles, pockets and dead corners. Mixing conductance in the model represents all that blockage. A large value means easy exchange between zones.\n\nA small value means stubborn thermal separation.\n\nFree convection correlations quantify buoyancy driven transfer. They use Rayleigh and Prandtl numbers for the fluid. Classic correlations cover many geometries and regimes [6]. A packed cold box matches no clean geometry exactly. Correlations therefore guide scale rather than give exact answers.\n\nThe Rayleigh number grows with temperature difference. It also grows with the cube of length scale. Even a small box can have vigorous local motion. Vigour near a pack does not guarantee whole box mixing. Stable layering can confine motion to thin regions.\n\nThat distinction is central to this audit. Local stirring beside ice can coexist with a warm lid.\n\nIce protects the load by absorbing latent heat. Melting one kilogram absorbs about 334 kilojoules. That absorption happens near zero degrees for water ice. Gel packs behave similarly, though formulations differ.\n\nWhile ice remains, pack surfaces stay comparatively cold. Once melting ends, temperatures climb much faster. Total ice mass therefore sets an energy budget. It does not set the temperature of every vial. Distribution decides how that budget is shared.\n\nA warm corner can exhaust its local protection early. It can do so while ice remains elsewhere. Cold chain reviews stress monitoring for this reason [7].\n\nFreezing is the opposite failure in the same box. Unconditioned packs can leave a freezer far below zero. Direct contact can pull a vial below its limit.\n\nFreeze sensitive vaccines can lose potency after freezing [1]. Barriers of paper or cloth slow that contact cooling. Conditioning packs before packing also reduces the risk. Official procedures specify these steps for real transport. The present model uses a pack surface near one degree.\n\nThat choice represents conditioned coolant, not freezer packs. It lets heat stratification be studied in isolation. Freezing beside a pack needs a separate local check. Uniform zone averages never prove contact safety.\n\nA temperature logger has its own thermal behaviour. Its sensor exchanges heat with nearby air and surfaces.\n\nA logger touching a pack reads the pack neighbourhood. A logger in still air reads that air pocket. A logger among vials reads something closer to vials. Even then, its thermal mass differs from a vial. It may respond faster or slower to changes.\n\nPlacement and response time both shape the record. Monitoring guidance treats device position as important [7]. Cooler studies also fix logger placement during tests [2]. Those habits exist because position changes the answer. The audit turns that habit into explicit arithmetic.\n\nRadiation plays a smaller role inside the closed box.\n\nSurfaces exchange infrared radiation with each other. Cold packs receive radiation from warmer cartons and lid. Shiny liners can reduce that exchange somewhat. Newspaper and cardboard are not shiny, however. Their surfaces emit and absorb quite readily.\n\nRadiation still moves heat toward the cold packs. It does not directly warm the upper vials. The lid and upper walls supply that warmth instead. Heat enters through every face of the box. The top zone receives lid heat first of all.\n\nIf mixing is weak, that heat stays upstairs. The bottom zone meanwhile sits beside the ice. Two zones are enough to expose the mechanism.\n\nThermal mass adds a time dimension to the picture. Vials, cartons and packs store sensible heat. They slow temperature changes when conditions shift.\n\nA short opening may barely move vial temperature. The same opening can spike an exposed logger reading. Conversely, a logger can recover before vials do. Records must therefore be read with time constants in mind. This audit focuses on the quasi steady distribution.\n\nIt asks where temperatures settle while ice remains. Transient openings are treated as a smaller correction. That focus keeps the placement effect visible and clean. The theory now needs numbers, which the approach supplies. Density numbers make the pooling concrete and memorable.\n\nAir at five degrees has density near 1.27 kilograms per cubic metre. Air at twelve degrees is near 1.24 instead. The difference looks tiny on paper at first. Gravity acts on every cubic centimetre of that difference. Over a thirty centimetre height, it drives real motion.\n\nRayleigh numbers for this box reach into the millions. That scale signals strong buoyancy compared with viscosity. Strong buoyancy still needs a path to circulate. A stable gradient denies it that path upstairs. Motion then hugs the packs and the walls.\n\nThe lid zone exchanges heat mainly by slow conduction through air. Air conduction alone is a poor courier of cold. Its conductivity is roughly 0.026 watts per metre kelvin. Still air layers are insulators, not refrigerators. That is why newspaper works when it traps air.\n\nIt is also why a still warm layer survives. The same trapped air that protects the box can betray its top. Insulation and stratification are two faces of still air. Recognising that duality is the theoretical heart here. It explains why adding newspaper cannot stir the interior.\n\nIt also explains why splitting ice works so well. Cold sources in both zones shorten every conduction path. No zone must wait for cold to cross a stable layer. Each zone receives its own local heat sink. Distribution of sinks beats concentration of sinks."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared two-zone analysis. Step one defines the composite box geometry. Step two states wall, mixing and ice conductances. Step three solves both zone temperatures together. Step four varies placement, ambient and wall quality.\n\nStep five compares logger positions against the warmest zone. The criteria are the two-to-eight degree band. A zone outside that band fails the audit test. The sample is one composite box, not field data. Data sources are the stated inputs and cited literature.\n\nSelection of cases follows the three folk claims. Inclusion covers top, bottom and split ice. Exclusion covers fans, phase change panels and refrigeration. The protocol is arithmetic that any reader can repeat. This procedure makes every assumption visible and contestable.\n\nThe internal box measures 0.40 by 0.30 metres.\n\nIts internal height is 0.30 metres. Total internal surface area is 0.66 square metres. Internal volume is 0.036 cubic metres, or 36 litres. The wall is cardboard with newspaper insulation. Its effective thickness is taken as 0.06 metres.\n\nEffective conductivity is taken as 0.045 watts per metre kelvin. Overall wall conductance is therefore 0.75 watts per square metre kelvin. That value includes no heroic assumptions about seams. Sensitivity cases use 0.50 and 1.00 instead. Ambient temperature is 32 degrees in the base case.\n\nSensitivity cases use 27 and 37 degrees. Property values follow standard heat transfer references [4]. Air properties are consistent with handbook practice [8].\n\nThe box is split into upper and lower zones. Each zone has half the wall area, 0.33 square metres. Each zone therefore leaks heat at 0.2475 watts per kelvin.\n\nHeat enters a zone from the ambient through its walls. Heat leaves a zone toward ice or the other zone. Mixing conductance connects the two zones directly. Ice coupling conductance connects packs to their zone. Total ice coupling is 6.0 watts per kelvin.\n\nSplit ice gives half that coupling to each zone. Pack surface temperature is fixed at one degree. That represents conditioned packs with ice still present. Total coolant mass is two kilograms in base cases. Melt time follows from latent heat and heat rate.\n\nMixing conductance is the key declared assumption.\n\nIce on top receives 3.0 watts per kelvin. Falling cold air justifies the stronger exchange. Ice at the bottom receives 0.75 watts per kelvin. Stable pooling justifies the weaker exchange. Split ice receives 1.5 watts per kelvin.\n\nPacks in both zones partly stir and partly pool. A weaker bottom case uses 0.50 watts per kelvin. These are model inputs, not measured constants. Their ordering follows the buoyancy argument in theory [5]. Their magnitudes are tested rather than trusted blindly.\n\nIf mixing were infinite, placement would not matter. If mixing were zero, the far zone would cook. Reality for a packed box lies between those extremes.\n\nTwo balance equations determine the zone temperatures. Upper zone gains wall heat and mixing heat. It may also lose heat to ice above.\n\nLower zone gains wall heat and mixing heat. It may also lose heat to ice below. At quasi steady state, gains and losses balance. Solving the pair gives both temperatures at once. Heat reaching the ice follows from ice coupling.\n\nMelt duration follows from mass and latent heat. Logger readings are identified with zone temperatures. A middle logger is assigned the zone average. That assignment is itself an approximation to examine. Contact with a pack would bias a logger colder.\n\nThe audit keeps loggers in air, not touching packs.\n\nComparisons keep total ice mass fixed throughout. Only placement and mixing change between main cases. That discipline isolates distribution from energy budget. Ambient and wall sensitivity then change the budget. Opening the lid is estimated separately as a correction.\n\nOne full air exchange carries about 1.2 kilojoules. Twenty half exchanges carry about 12 kilojoules. That equals roughly 37 grams of melted ice. Openings matter, but they do not dominate here. Solar heating of the outer cardboard is excluded.\n\nA box in direct sun would fare far worse. Shade is assumed, as any sensible protocol demands. Analysis choices are stated so results can be challenged. Review of cooler studies supports this configuration focus [2]. Simulated transport work supports testing packing variants [3].\n\nRounding is kept to one decimal place for temperatures. Conductances are stated to two or three significant figures. That precision matches the declared nature of inputs. Finer digits would pretend to knowledge nobody has. Uncertainty enters mainly through mixing conductance values.\n\nThe sensitivity cases therefore vary mixing explicitly. Wall conductance and ambient temperature vary as well. Each variation changes one input at a time. That design shows which input controls the verdict. A reader with a real box can do better.\n\nTwo loggers, top and bottom, would measure the gradient. Their difference would let mixing be fitted directly. Repeating the test with split ice would check the model. Agreement within a degree would support the mechanism. Persistent disagreement would demand a richer model.\n\nEither outcome is scientifically useful for a classroom. The audit is falsifiable in that practical sense. It predicts ordering before any measurement is taken. Bottom ice should show the largest vertical gradient. Split ice should show the smallest gradient instead.\n\nLogger near ice should read coldest in both layouts. Those predictions are sharp enough to test cheaply. They require only water, ice, cardboard and patience."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base case results are striking and simple. With ice on top, the upper zone is 3.3 degrees. The lower zone is 5.5 degrees in that case. Both zones sit inside the two-to-eight band. The gradient between zones is only 2.2 degrees.\n\nHeat reaching the ice is 13.7 watts. Two kilograms of ice then last about 13.6 hours. That duration assumes the quasi steady rate throughout. Real melting slows as pack area and contact change. The ranking, not the exact hour, is the result.\n\nFalling cold air has done the mixing work. The warmest vials are at the bottom here. A logger among those vials reads the warmest zone. A logger near the top packs reads colder air. Even here, logger position changes the reported number.\n\nWith ice at the bottom, the picture reverses badly.\n\nThe lower zone is 3.1 degrees in that case. The upper zone reaches 10.3 degrees instead. The gradient grows to 7.2 degrees. Heat reaching the ice is 12.5 watts. Two kilograms of ice last about 14.8 hours.\n\nThe ice actually lasts slightly longer here. That longer life is a trap for folk claim one. Less heat reaches the ice because the top is warm. Warm upper walls leak less heat inward, paradoxically. Energy budget and vial safety have parted company.\n\nThe box preserves its ice by abandoning its lid zone. A bottom logger reports a reassuring 3.1 degrees. Upper vials sit 2.3 degrees above the band. Claim two, the cold logger claim, fails completely.\n\nSplit ice gives the most uniform result of all. Upper and lower zones both settle near 3.4 degrees.\n\nHeat reaching the ice rises to 14.2 watts. Two kilograms then last about 13.1 hours. Uniformity costs a little ice life in this model. Colder walls leak more heat from the ambient. That trade is worth making for vial safety.\n\nNo zone approaches the eight degree ceiling. No zone average approaches the freezing floor either. Contact freezing beside packs remains a separate risk. Barriers and conditioning still matter for real packs [1]. Split placement also matches common packing intuition.\n\nCoolant around the load beats coolant under it. The model explains why that intuition works physically.\n\nWeaker mixing makes the bottom ice case worse. At 0.50 watts per kelvin, the top reaches 12.6 degrees. The bottom stays near 3.0 degrees regardless. The logger beside the ice notices almost nothing.\n\nIts reading moves by only a tenth of a degree. Meanwhile the warmest vials gain another 2.3 degrees. That insensitivity is the most dangerous result here. A sensor in the protected zone cannot warn upstairs. Stronger mixing would rescue the bottom ice case.\n\nAt infinite mixing, both zones would equalise fully. Packed cartons make infinite mixing a fantasy, though. Air paths are narrow, bent and partly blocked. Buoyancy correlations assume cleaner geometries than this [6]. The declared mixing range is therefore the honest approach.\n\nConclusions must survive across that whole range. Bottom ice fails at every mixing value tested. Top and split ice pass at every value tested.\n\nAmbient temperature shifts all cases in the same direction. At 27 degrees ambient, bottom ice still fails upstairs. Its upper zone reaches 8.8 degrees in that case.\n\nTop ice keeps its warmest zone at 4.8 degrees. Split ice keeps both zones near 3.0 degrees. At 37 degrees ambient, separation grows further still. Bottom ice lets the top reach 11.8 degrees. Top ice holds its warmest zone to 6.2 degrees.\n\nSplit ice holds both zones near 3.7 degrees. Hotter weather punishes stratification more than uniformity. The reason is the larger lid heat leak. That heat accumulates where mixing cannot remove it. A long road journey often means hotter afternoons.\n\nThe audit base case is not an extreme scenario. It is an ordinary warm day with a humble box.\n\nWall quality changes the budget more than the ranking. Better insulation, at 0.50 conductance, helps every case. Bottom ice still leaves its top at 7.8 degrees. That is inside the band, but barely so.\n\nTop ice improves its warmest zone to 4.1 degrees. Poorer insulation, at 1.00 conductance, hurts every case. Bottom ice then lets the top reach 12.3 degrees. Top ice still holds its warmest zone to 6.7 degrees. Newspaper thickness therefore buys time and margin.\n\nIt does not fix a stratified layout by itself. Doubling insulation cannot stir the air inside. Placement and insulation solve different problems entirely. Both deserve attention in any thermal design [4]. Folk claim three, that position hardly matters, fails.\n\nPosition matters most exactly when insulation is poor.\n\nLogger placement deserves its own careful reading. In the bottom ice case, a bottom logger reads 3.1. A middle logger reads about 6.7 degrees instead. A top logger among vials reads 10.3 degrees. Only the top logger reveals the band violation.\n\nThe middle logger hides it behind an average. Averaging is what a single sensor implicitly does. It reports its neighbourhood, not the worst corner. In the top ice case, positions swap their meanings. A bottom logger reads the warmest zone, 5.5 degrees.\n\nA top logger near packs reads 3.3 degrees. The safe logger position depends on ice position. The rule is to follow the warmest vials. That rule survives every case in this audit. Monitoring devices only pinpoint problems they can sense [7].\n\nTime behaviour adds one more layer of caution.\n\nA vial and its contents respond slowly to air. A small logger usually responds much faster. Brief lid openings spike logger readings first. Vial temperatures barely move during those minutes. The reverse happens after a long warm exposure.\n\nAir cools quickly when ice is replaced. Vials surrender their stored heat more slowly. A recovered logger can therefore overstate recovery. Records need duration, not just extreme values. Heat exposure accumulates over time for vaccines [1].\n\nA single peak reading is incomplete evidence either way. The quasi steady audit deliberately ignores these transients. It isolates the distribution that transients ride upon. Field studies with loggers capture both effects together [2]. Their fixed logger placement makes comparisons meaningful [3].\n\nFreezing risk must not be traded away silently.\n\nTop ice can drip meltwater onto cartons below. It can also chill the nearest vials excessively. Unconditioned packs start far below zero degrees. Contact cooling then threatens freeze sensitive products [7]. This model assumes conditioned packs near one degree.\n\nReal procedures specify conditioning and barriers precisely. Split ice doubles the number of contact surfaces. Each surface needs its barrier and its spacing. Uniform zone averages hide these local extremes. A vial touching a pack lives in another climate.\n\nThe audit therefore recommends no real packing layout. It recommends a measurement principle and a physics lesson. Qualified equipment and protocol govern actual vaccine transport. Cardboard and newspaper belong to the classroom model.\n\nThe classroom lesson is rich for sustainable thermal systems. Students can build the box and test placements.\n\nThey can place two loggers, top and bottom. They can watch stratification appear in real time. They can then split the ice and compare. Prediction comes first, measurement second, explanation third. That sequence teaches conduction, convection and latent heat together.\n\nIt also teaches sensor placement as experimental design. A single thermometer is revealed as a choice. Choices have consequences that data alone cannot fix. The composite numbers give students a target to test. Disagreement with the model becomes a discussion prompt.\n\nMixing conductance can be fitted from their measurements. That fitting exercise is genuine scientific investigation. It turns a humble box into a physics laboratory.\n\nLimitations of this audit are clear and stated. Two zones cannot capture corners, edges and pockets. Mixing conductance is declared, not derived from geometry.\n\nPack temperature is fixed while ice remains. Solar load, wind and vehicle vibration are excluded. Vibration might actually mix the air somewhat. A rough road could improve the bottom ice case. A smooth highway would preserve stratification instead.\n\nHumidity, condensation and wet newspaper are excluded too. Wet insulation conducts heat far better than dry. Meltwater management therefore matters in practice. None of these limits rescues the folk claims. Each limit moves numbers, not the mechanism.\n\nStable pooling and falling cold air remain real. The warmest vial remains the decisive object. Evidence from cooler studies points the same way [2]. Configuration, not ice mass alone, decides performance [3]. The melt time paradox deserves one more examination.\n\nBottom ice lasted longest while protecting least upstairs. That result surprises students who equate ice with safety. The explanation lies in wall heat leak arithmetic. A warm upper zone reduces its own temperature difference. Smaller difference means slower heat entry through the lid.\n\nThe ice is spared precisely because vials are not. Energy accounting alone cannot detect that failure. Temperature distribution must be audited alongside energy. Any single figure of merit invites this trap. Cold time, ice mass and logger minimum all mislead alone.\n\nA pair of numbers resists the trap better. Warmest zone temperature and melt duration together tell more. Split ice wins the first and nearly ties the second. Top ice wins both against bottom ice here. That dominance makes the ranking unusually robust.\n\nChanging ambient or insulation never reverses it. Only forced mixing could erase the difference entirely. A small fan would do that in a refrigerator. A passive box on a road has no such help. Vehicle vibration is the one uncontrolled mixer present.\n\nRough roads might narrow the gradient somewhat in practice. Smooth roads and parked waiting preserve it fully. Waiting in shade at a clinic may be worst. The box sits still while the afternoon heats up. Stratification then has hours to establish itself undisturbed.\n\nRecords from that waiting period deserve special scrutiny. A bottom logger would report calm throughout the wait. Upper vials would quietly accumulate heat exposure meanwhile. Heat exposure is cumulative for many vaccine products [1]. Duration above the band matters, not just peak.\n\nTwo loggers would expose that hidden accumulation directly. Their cost is small beside a wasted vaccine batch. Their placement, top and bottom, is the whole point. One logger with the warmest vials is the minimum. Two loggers turn a guess into a gradient measurement.\n\nThat gradient is the physical quantity this audit predicts. Measuring it closes the loop between model and box."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit ice placement and logger placement. The method was a two-zone thermal analysis of one composite. The same cardboard vaccine cold box received the same ice. Only the position of that ice changed between cases. Results show total heat reaching the ice changes modestly.\n\nStratification changes the warmest vial temperature far more. Ice on top keeps both zones inside the band. Its warmest zone reaches only 5.5 degrees. Ice at the bottom abandons the upper zone. That zone reaches 10.3 degrees in the base case.\n\nA logger near bottom ice still reports 3.1 degrees. Split ice gives the most uniform zones of all. Both halves settle near 3.4 degrees in this model. Freezing beside an unconditioned pack remains possible regardless. Uniform averages never prove contact safety for vials.\n\nThe conclusion is that logger placement must follow warmest vials.\n\nA reassuring number near the ice proves very little. Stratification, not ice mass alone, decides box safety. More ice extends melting time without fixing distribution. Better newspaper insulation buys margin without stirring air. Placement, insulation and sensing solve three different problems.\n\nAll three belong in any honest thermal audit. The contribution is that separation, stated in numbers. It turns a calm display into a question. Where exactly was that logger sitting, and why there? Real vaccine transport must follow qualified equipment and protocol.\n\nThis composite box is a physics model, not guidance. Its lesson still travels well beyond the classroom. Measure where the risk lives, not where comfort lives. The warmest vial, not the coldest pack, decides. Future work could measure the gradient in a classroom box.\n\nTwo inexpensive loggers would suffice for that test. Students could fit mixing conductance from their own data. They could then predict the split ice result beforehand. Prediction, measurement and revision form a complete investigation. The physics spans conduction, convection, radiation and latent heat.\n\nFew school experiments join so many ideas so cheaply. The sustainable thermal system theme fits naturally here. Cardboard and newspaper are reused materials with real function. Their limits are as instructive as their successes. Good design respects both the material and the air.\n\nIt also respects the sensor that reports success. A number without a position is only half a measurement. A box without a gradient check is only half audited. Those two sentences summarise the whole article honestly. They apply to coolers, classrooms, greenhouses and storerooms alike.\n\nWherever still air separates into layers, position matters. Wherever one sensor speaks for a volume, caution matters. The warmest vial taught that lesson in one box. Its temperature, not the logger beside the ice, decides. Stratification is invisible until somebody measures upstairs.\n\nMeasuring upstairs is cheap, simple and decisive. That is the practical contribution to carry away. Ice placement, logger placement and insulation each matter. None of them can substitute for the other two. Together they turn a humble box into understood physics.\n\nSeparately they leave a calm display hiding a warm corner. The audit closes where it began, at the lid. Look under the lid before trusting the number. The vials up there have been waiting to be counted. Their warmth is the result that matters most.\n\nEverything else is commentary on that single fact. A final check costs almost nothing to perform. Open the lid, look at the top row, and ask where the sensor sat during the whole long, hot, dusty road journey home again."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Two-zone temperatures for the composite cardboard vaccine cold box at 32 degrees ambient. Total ice is two kilograms in every case.",
+      "source": "Computed from declared composite inputs; illustrative model, not a measurement.",
+      "rows": [
+        [
+          "Ice placement",
+          "Mixing (W/K)",
+          "Upper zone (C)",
+          "Lower zone (C)",
+          "Gradient (C)",
+          "Heat to ice (W)",
+          "Warmest verdict"
+        ],
+        [
+          "On top",
+          "3.00",
+          "3.3",
+          "5.5",
+          "2.2",
+          "13.7",
+          "Pass"
+        ],
+        [
+          "At bottom",
+          "0.75",
+          "10.3",
+          "3.1",
+          "7.2",
+          "12.5",
+          "Fail above 8"
+        ],
+        [
+          "At bottom, weaker mixing",
+          "0.50",
+          "12.6",
+          "3.0",
+          "9.6",
+          "12.0",
+          "Fail above 8"
+        ],
+        [
+          "Split top and bottom",
+          "1.50",
+          "3.4",
+          "3.4",
+          "0.0",
+          "14.2",
+          "Pass"
+        ]
+      ]
+    },
+    {
+      "caption": "Warmest zone temperature under ambient and wall sensitivity cases. The band ceiling is eight degrees.",
+      "source": "Computed from declared composite inputs; illustrative model, not a measurement.",
+      "rows": [
+        [
+          "Case",
+          "Ice on top, warmest (C)",
+          "Ice at bottom, warmest (C)",
+          "Split ice, warmest (C)"
+        ],
+        [
+          "Ambient 27 C",
+          "4.8",
+          "8.8",
+          "3.0"
+        ],
+        [
+          "Ambient 32 C",
+          "5.5",
+          "10.3",
+          "3.4"
+        ],
+        [
+          "Ambient 37 C",
+          "6.2",
+          "11.8",
+          "3.7"
+        ],
+        [
+          "Wall conductance 0.50",
+          "4.1",
+          "7.8",
+          "2.6"
+        ],
+        [
+          "Wall conductance 1.00",
+          "6.7",
+          "12.3",
+          "4.1"
+        ]
+      ]
+    },
+    {
+      "caption": "Logger reading by position compared with the warmest zone in the base case at 32 degrees ambient.",
+      "source": "Computed from declared composite inputs; illustrative model, not a measurement.",
+      "rows": [
+        [
+          "Ice placement",
+          "Logger near ice (C)",
+          "Logger in middle (C)",
+          "Logger with warmest vials (C)",
+          "Missed warmth (C)"
+        ],
+        [
+          "On top",
+          "3.3",
+          "4.4",
+          "5.5",
+          "2.2"
+        ],
+        [
+          "At bottom",
+          "3.1",
+          "6.7",
+          "10.3",
+          "7.2"
+        ],
+        [
+          "Split",
+          "3.4",
+          "3.4",
+          "3.4",
+          "0.0"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Wall heat leak: Q_wall = U*A*(T_ambient - T_zone), with U = 0.75 W/(m2 K) and A = 0.66 m2",
+    "Zone balance: U*A_zone*(T_ambient - T_zone) + G_mix*(T_other - T_zone) = G_ice*(T_zone - 1 C)",
+    "Overall wall conductance: U = k/d = 0.045/0.06 = 0.75 W/(m2 K)",
+    "Melt duration: t = m*L/Q_ice, with L = 334 kJ/kg for water ice",
+    "Two kilograms at 13.7 watts: t = 2*334000/13.7 = 13.6 hours",
+    "One full air exchange: Q = rho*V*cp*delta_T = 1.25*0.036*1005*27 = 1.2 kJ"
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved; the box, vials and conditions form a declared composite construction invented for illustration, and no real vaccine, product or health service is measured or judged. Real vaccine transport must follow qualified equipment and official protocol.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be reproduced from the stated equations; no external dataset was used.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author reviewed and takes responsibility for its content.",
+    "license": "CC BY 4.0"
+  },
+  "references": [
+    {
+      "authors": "World Health Organization",
+      "year": 2006,
+      "title": "Temperature sensitivity of vaccines",
+      "source": "World Health Organization",
+      "database": "who",
+      "source_site": "https://www.who.int/",
+      "url": "https://www.who.int/"
+    },
+    {
+      "authors": "Lowe, D. E.; Pellegrini, G.; LeMasters, E.; Carter, A. J.; Weiner, Z. P.",
+      "year": 2020,
+      "title": "Analysis and modeling of coolants and coolers for specimen transportation",
+      "source": "PLOS ONE",
+      "database": "plos one",
+      "source_site": "https://journals.plos.org/",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0231093"
+    },
+    {
+      "authors": "Ng, C. Z.; Lean, Y. L.; et al.",
+      "year": 2020,
+      "title": "Temperature-controlled transport of vaccines: a simulated experimental study",
+      "source": "Clinical and Experimental Vaccine Research",
+      "database": "clinical and experimental vaccine research",
+      "source_site": "https://synapse.koreamed.org/",
+      "url": "https://synapse.koreamed.org/upload/SynapseXML/0209cevr/pdf/cevr-9-8.pdf"
+    },
+    {
+      "authors": "Incropera, F. P.; DeWitt, D. P.; Bergman, T. L.; Lavine, A. S.",
+      "year": 2007,
+      "title": "Fundamentals of Heat and Mass Transfer",
+      "source": "Wiley",
+      "database": "wiley",
+      "source_site": "https://www.wiley.com/",
+      "url": "https://www.wiley.com/"
+    },
+    {
+      "authors": "Bejan, A.",
+      "year": 2013,
+      "title": "Convection Heat Transfer",
+      "source": "Wiley",
+      "database": "wiley",
+      "source_site": "https://www.wiley.com/",
+      "url": "https://www.wiley.com/"
+    },
+    {
+      "authors": "Churchill, S. W.; Chu, H. H. S.",
+      "year": 1975,
+      "title": "Correlating equations for laminar and turbulent free convection from a horizontal cylinder",
+      "source": "International Journal of Heat and Mass Transfer, Elsevier",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "url": "https://www.sciencedirect.com/science/article/pii/0017931075902227"
+    },
+    {
+      "authors": "Kartoglu, U.; Milstien, J.",
+      "year": 2014,
+      "title": "Tools and approaches to ensure quality of vaccines throughout the cold chain",
+      "source": "Expert Review of Vaccines, Taylor and Francis",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24865112/"
+    },
+    {
+      "authors": "ASHRAE",
+      "year": 2021,
+      "title": "ASHRAE Handbook: Fundamentals",
+      "source": "ASHRAE",
+      "database": "ashrae",
+      "source_site": "https://www.ashrae.org/",
+      "url": "https://www.ashrae.org/"
+    }
+  ]
+}
