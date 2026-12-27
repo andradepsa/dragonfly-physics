@@ -1,0 +1,273 @@
+{
+  "title": "Aim Ahead of the Sun: Re-Aiming Intervals for a Foil Solar Box Cooker Cooking Rice",
+  "slug": "solar-box-cooker-reaiming-interval-rice-backyard-tracking-audit",
+  "discipline": "Physics",
+  "bncc": "EM13CNT102",
+  "journal": "Dragonfly Journal of Physics",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-27T02:59:04Z",
+  "article_type": "theoretical",
+  "abstract": "A foil lined solar box cooker can cook rice in a sunny backyard. Its weak point is not only insulation or glass. The Sun moves while the box stays still. The objective of this article is to audit how often the box should be turned. The method compares aim now schedules with pre-aimed schedules in a declared invented composite model. Pre-aiming points the box ahead of the Sun. The misalignment then passes through zero midway between turns. Results show that pre-aiming every 30 minutes reaches 95 degrees Celsius in about 70.2 minutes. Continuous ideal tracking needs about 70.0 minutes. Aiming at the present Sun every hour needs about 72.6 minutes. Never turning the box needs about 75.5 minutes. The penalty grows when sunlight is weaker or wind raises heat loss. Under weaker sun, hourly aim now cooking trails pre-aimed half hourly cooking by about 6.2 minutes. The conclusion is that a small chalk arc and a half hour turning habit recover nearly all tracking benefit. Aiming ahead is worth about as much as halving the turning interval. This contribution turns vague advice to follow the Sun into a timed, checkable backyard routine.",
+  "keywords": [
+    "solar box cooker",
+    "re-aiming interval",
+    "pre-aiming",
+    "reflector",
+    "rice cooking",
+    "heat balance"
+  ],
+  "classification": [
+    "Physics"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A cardboard box, black paint, glass, and aluminium foil can cook lunch. That simple promise explains the enduring appeal of the solar box cooker. Recent reviews describe many versions of the same basic device [1]. The box traps sunlight as heat around a dark pot. A foil reflector can send extra light through the glass. Insulation slows the escape of that heat to the yard air [1][2].\n\nThe device nevertheless has a moving target. The Sun crosses the sky at about 15 degrees per hour. A box aimed perfectly at noon is misaimed by mid afternoon. The cook must decide how often to walk outside and turn it. Turning every few minutes is tedious. Never turning it wastes the reflector that made the box attractive.\n\nThis article studies that turning decision as a physics problem. The question is narrow and practical. How much cooking time is lost at each re-aiming interval? A second question follows immediately. Does aiming ahead of the Sun beat aiming at its present position? The answer matters because pre-aiming costs nothing. It only changes where the box points between visits.\n\nThe distinction is easy to miss in ordinary advice. Instructions often say to face the cooker toward the Sun. They rarely say whether that facing should anticipate the next half hour. Yet the geometry is not symmetric in time. A box aimed at the present Sun only drifts away from alignment. A box aimed ahead starts misaligned, becomes aligned, and then drifts equally far. Its largest error is half as large for the same interval.\n\nRice is the test load because it is a common solar cooking food. Reviews and experiments repeatedly use rice and water loads to judge cookers [1][2]. Rice also gives a clear thermal target. The grains must heat in water and stay hot long enough to soften. This audit uses reaching 95 degrees Celsius as its declared endpoint. That endpoint is a proxy, not a tasting panel.\n\nThe scenario is invented and declared as such. No backyard, cooker, pot, or meal was measured for this article. The numbers form a transparent teaching composite with round inputs. Their role is to compare schedules under identical sunlight and losses. A reader can replace the inputs with measured values. The ranking logic can then be checked again.\n\nThree findings preview the argument. First, half hourly pre-aiming is almost as good as continuous tracking. Second, hourly aiming at the present Sun costs only a few minutes in strong sun. Third, never turning the box becomes costly when sun weakens or wind rises. The practical enemy is therefore not a modest delay between turns. It is forgetting the box through the whole cooking period.\n\nThe contribution is a schedule audit rather than a new cooker design. Box geometry, reflector shape, and insulation are held fixed. Only the clock and the aiming rule change. That isolation is deliberate. Many design papers improve materials or add storage [1]. Fewer price the ordinary human routine that operates the device. A free routine improvement deserves the same numerical respect as hardware.\n\nThere is also a health and fuel context behind the small question. Solar cooking can displace smoky fuels for some meals. Reviews connect box cookers with energy access and emission goals [1][2]. A cooker that finishes reliably is more likely to be used again. Saving five minutes is minor beside that larger benefit. Avoiding an unfinished pot on a marginal day is not minor.\n\nThe article proceeds in a fixed order. The theoretical background states solar geometry, reflector behaviour, and heat balance. The approach declares every numerical input and schedule. The development computes cooking times, temperature paths, and sensitivity cases. The conclusion converts the result into a chalk arc routine. Temperatures are reported in degrees Celsius throughout.\n\nA familiar backyard scene motivates the arithmetic. Rice goes into the box late in the morning. The cook returns indoors to other tasks. A timer could call the cook out every half hour. Another timer could allow a full hour between visits. This audit prices that choice before habit hardens into advice.\n\nOne confusion deserves removal at the start. Turning the box is not the same as opening it. Opening the glass releases hot air and disturbs the pot. Turning the whole closed box preserves the heated interior. The schedules studied here rotate the sealed cooker on the ground. No lid opening penalty is charged to any schedule.\n\nA second confusion concerns the reflector. Direct sunlight through glass falls roughly with the cosine of misalignment. Reflected light is less forgiving. A tilted reflector sends its beam away at twice the angular error. That doubling is why a foil flap can help greatly when aimed well. It is also why the same flap fades faster as the Sun moves on.\n\nThe audit therefore treats direct and reflected shares separately. That separation is the mechanical heart of the model. Without a reflector, hourly turning would look almost free. With a strong reflector share, schedule discipline gains value. The numbers below show exactly how much value it gains.\n\nThe turning question also has an equity dimension. A motorised tracker suits a school demonstration or a research bench. A chalk arc suits a household with no spare cash. Advice that only works with purchased electronics excludes many intended users. Advice that works with a timer and paving marks travels further. That accessibility is part of the physics result, not decoration around it. The best schedule is the one a busy cook will actually keep [1][2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Solar box cookers work by the greenhouse effect in a small enclosure. Sunlight passes through glass and is absorbed by dark surfaces. The warmed interior loses heat by conduction, convection, and radiation. Glass and insulation slow those losses enough for cooking temperatures. Reviews describe this balance as the organising principle of box designs [1][2]. Every schedule in this article acts on the input side of that balance.\n\nSolar geometry sets the clock. Earth rotates through 360 degrees in about 24 hours. The Sun therefore appears to move about 15 degrees per hour. The exact azimuth rate varies with latitude, season, and time of day. Near noon at low latitude, azimuth can change faster than the average. This audit declares a steady 15 degrees per hour for transparency [3].\n\nThe cosine law governs a flat aperture facing a beam. Intercepted power falls with the cosine of the incidence angle. At 7.5 degrees of misalignment, the cosine is about 0.991. At 15 degrees it is about 0.966. At 30 degrees it falls to about 0.866. Small errors are therefore cheap for direct light alone. The cosine curve is flat near its peak [3].\n\nA reflector obeys a sharper rule. The law of reflection makes the reflected ray turn twice as fast as the mirror. A box rotated by an error angle displaces the reflected beam by twice that angle. Part of the beam then misses the glass or strikes it obliquely. Foil is also crinkled, so its beam is broad rather than sharp. A cosine of twice the error is a declared smooth approximation for that fading [3][4].\n\nThe model combines both shares in one alignment factor. The direct share is declared as 55 percent of absorbed power. The reflected share is declared as 45 percent. The factor is 0.55 times cos theta plus 0.45 times cos two theta. At 7.5 degrees, this factor is about 0.980. At 15 degrees, it is about 0.921. At 30 degrees, it drops to about 0.701.\n\nThat contrast explains the whole schedule problem. Direct light loses only about 3.4 percent at 15 degrees. The combined input loses about 7.9 percent at the same error. By 30 degrees, direct light loses about 13.4 percent. Combined input loses about 29.9 percent. The reflector is thus both an amplifier and a liability. It rewards attention and punishes neglect [1][3].\n\nAbsorbed power also depends on irradiance and aperture. Solar engineering writes intercepted power as irradiance times area times optical efficiency. Optical efficiency gathers glass transmission, absorptance, and reflector losses. This audit declares irradiance of 800 watts per square metre. Effective aperture is declared as 0.30 square metres. Optical efficiency is declared as 0.48. Aligned absorbed power is therefore about 115.2 watts [3].\n\nHeat loss is written in the standard lumped form. Loss power equals an overall conductance times temperature difference. The conductance is declared as 0.90 watts per kelvin. At a pot temperature of 95 degrees and air at 30 degrees, the difference is 65 kelvin. Loss power is then about 58.5 watts. More than half the aligned input is leaking away near the endpoint [4].\n\nThe load stores what remains as sensible heat. Water dominates the heat capacity of a rice pot. One kilogram of water stores about 4186 joules per kelvin. Half a kilogram of dry rice adds roughly 900 joules per kelvin. The pot adds about 250 joules per kelvin. Total heat capacity is therefore about 5336 joules per kelvin [4].\n\nThe governing balance can now be stated in words. Heat capacity times the rate of temperature rise equals absorbed solar power. From that input, heat loss to ambient air is subtracted. In symbols, C dT/dt equals P0 times the alignment factor, minus UA times T minus T ambient. Each schedule changes only the alignment factor over time. That restriction makes schedule comparison clean [3][4].\n\nStagnation temperature is the ceiling implied by that balance. It occurs where absorbed power exactly equals heat loss. With aligned input of 115.2 watts and conductance of 0.90, the rise above ambient is 128 kelvin. The declared stagnation temperature is therefore about 158 degrees Celsius. Real cookers report absorber temperatures in a broadly similar range. The load endpoint of 95 degrees sits well below that ceiling [1][5].\n\nCooking power is the standard practical summary of such a balance. Testing procedures report power delivered to a water load at a stated temperature difference. Funk proposed an international procedure for testing and reporting solar cookers [6]. Later standards work kept standardised cooking power as a central measure [7]. In this model, net power at 85 degrees is about 65.7 watts when aligned. That value sits in the familiar box cooker range [6][7].\n\nTracking devices attack misalignment mechanically. One recent system combined an Arduino based tracker with heat storage materials [8]. Such devices can hold alignment without repeated human visits. They also add cost, electronics, motors, and failure modes. A hand turned box asks a different question. How much of the tracking benefit can a simple routine recover?\n\nStorage materials attack a different weakness. Reviews describe sensible and latent storage for evening cooking [5]. Storage smooths clouds and extends cooking after sunset. It does not correct a reflector pointing away from the Sun. Schedule discipline and storage are therefore complements, not substitutes. This audit isolates the schedule because it is free.\n\nRice gelatinisation gives the endpoint its meaning. Starch granules absorb water and swell as temperature rises through roughly 60 to 80 degrees. Continued hot holding completes softening. Reaching 95 degrees in the model signals that the load has passed through that range with margin. It does not prove texture, taste, or safety. Those require an actual pot and an actual meal [2].\n\nWind enters through the loss conductance. Moving air strips heat from glass and box walls. A higher conductance lowers net power at every temperature. It also lowers the stagnation ceiling. Schedule penalties then grow because each lost watt is a larger share of net power. Sensitivity cases below test that interaction directly [4][5].\n\nClouds enter through irradiance. A passing cloud cuts input while losses continue at the hot temperature. The load can stall or even cool during a long cloudy spell. Recovery then takes longer than the cloud itself. Recent box cooker studies treat weather variability as a central performance limit [1][9]. Timing of the cloud within the cooking period also matters.\n\nThe literature therefore supports a schedule audit. Solar geometry explains why alignment decays [3]. Heat transfer explains why late losses bite hardest [4]. Cooker reviews explain why reflectors and insulation interact [1][2]. Testing standards explain how cooking power should be reported [6][7]. The missing piece is the price of the turning routine itself.\n\nAltitude and season modify the drift picture without removing it. Morning and afternoon sun also change irradiance through air mass. A box started at ten o clock faces rising input before noon. A box started at two o clock faces falling input after it. The declared steady irradiance isolates alignment from that daily curve. Real planning should start rice before the strongest sun. Starting early lets rising irradiance forgive small early errors [3].\n\nGlass angle adds a second geometric penalty. Oblique rays reflect more strongly from the lid surface. That Fresnel effect grows as incidence departs from normal. The declared optical efficiency absorbs its average effect. A strongly tilted lid would change the balance between direct and reflected shares. The schedule ranking would still favour centred error. Centring helps every angle dependent loss at once [3][4]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with invented inputs. No cooker was built or measured for this article. No rice was cooked and no backyard was observed. The scenario is a teaching model built from round numbers. Its purpose is to compare turning schedules under identical conditions [3][6]. Every input is stated before any result is drawn from it.\n\nThe cooker is a foil lined box with a glass lid. Effective aperture is declared as 0.30 square metres. That figure includes the useful reflector contribution when aligned. Optical efficiency is declared as 0.48. Irradiance is held at 800 watts per square metre in the base case. Aligned absorbed power is therefore about 115.2 watts.\n\nAmbient temperature is declared as 30 degrees Celsius. The load starts at ambient temperature. Overall loss conductance is declared as 0.90 watts per kelvin. The endpoint is a load temperature of 95 degrees Celsius. Secondary markers are recorded at 60 and 85 degrees. Those markers show where schedule differences accumulate.\n\nThe load is one kilogram of water and half a kilogram of rice. The pot mass is declared as half a kilogram of steel. Heat capacities are 4186, about 900, and about 250 joules per kelvin. Their sum is about 5336 joules per kelvin. Heating that load through 65 kelvin needs about 347 kilojoules of stored energy. Losses during heating must be supplied in addition.\n\nMisalignment grows at a declared 15 degrees per hour. The alignment factor is 0.55 cos theta plus 0.45 cos two theta. Theta is the angular error between box aim and Sun direction. The factor equals one at perfect alignment. It falls to about 0.921 at 15 degrees of error. It falls to about 0.701 at 30 degrees of error.\n\nSeven schedules are compared under those same inputs. Continuous ideal tracking holds theta at zero throughout. Pre-aimed schedules turn every 30, 60, or 120 minutes. Each pre-aimed turn points the box ahead by half the coming drift. Aim now schedules turn at the same intervals toward the present Sun. The final schedule never turns after initial alignment.\n\nPre-aiming needs a concrete picture. For a 30 minute interval, the Sun drifts 7.5 degrees. The cook aims the box 3.75 degrees ahead of the Sun. Error starts at 3.75 degrees on one side. It passes through zero after 15 minutes. It ends at 3.75 degrees on the other side. The largest error is half the interval drift.\n\nAim now scheduling has the opposite picture. The cook aims exactly at the present Sun. Error starts at zero and grows for the full interval. After 30 minutes, error reaches 7.5 degrees. After 60 minutes, it reaches 15 degrees. The average error is larger even though each visit begins perfectly. Perfection at the visit is not perfection between visits.\n\nThe temperature path is integrated in one second steps. Each step updates alignment, absorbed power, loss, and temperature. The endpoint time is the first second reaching 95 degrees. Times are reported to one decimal place in minutes. Rounding never changes a ranking in the base case. A reader can reproduce the integration in a spreadsheet [3].\n\nSelection criteria were fixed in advance. Endpoint time is the headline quantity. Times to 60 and 85 degrees show the shape of delay. Average alignment factor explains the mechanism. Sensitivity cases test weaker sun, stronger sun, wind, and load size. Cloud cases test interruptions early and late. Reporting all of these prevents one flattering schedule from carrying the argument.\n\nSensitivity cases change one input at a time. Irradiance falls to 600 or rises to 1000 watts per square metre. Loss conductance rises to 1.40 watts per kelvin for wind. It falls to 0.60 for a better insulated box. Load heat capacity is scaled for larger and smaller meals. Each case reruns the same schedule comparison.\n\nCloud cases use a declared interruption pattern. Irradiance drops to 30 percent for 20 minutes. One cloud runs from minute 20 to minute 40. Another runs from minute 40 to minute 60. A milder case drops irradiance only to 60 percent. These are stress tests, not weather forecasts. Their role is to reveal which schedule has margin.\n\nSeveral exclusions bound the claim. Solar elevation change is excluded by the steady irradiance input. Latitude and season enter only through the declared drift rate. Evaporation and boiling are excluded by stopping at 95 degrees. Pot position, glass angle, and foil shape are held fixed. Food safety and texture are outside the thermal endpoint.\n\nUncertainty is handled by sensitivity rather than false precision. The reflector share of 45 percent is a declared modelling choice. A weaker reflector would shrink schedule penalties. A stronger reflector would enlarge them. The direction of the pre-aiming advantage does not depend on that share. Its size does, and the text says so where it matters.\n\nReproducibility is part of the protocol. Inputs carry units at first use. Equations are listed after the sections. Tables report the same endpoint times discussed in prose. A reader with a measured stagnation temperature can recalibrate conductance. A reader with a pyranometer can replace the irradiance input. The schedule logic remains unchanged.\n\nA worked example shows how a reader would calibrate the model. Suppose a real box stagnates at 150 degrees in 30 degree air. Suppose aligned absorbed power is estimated at 110 watts. Conductance is then about 110 divided by 120, or 0.92 watts per kelvin. That value replaces the declared 0.90 in the balance. Endpoint times shift slightly, while schedule rankings persist. Calibration from stagnation is a standard cooker characterisation habit [6][7].\n\nTurn execution is assumed to be instant and exact. Real turning takes seconds and lands within a degree or two. A one degree aiming error changes the alignment factor by under half a percent. Execution error is therefore small beside interval drift. The routine tolerates ordinary human imprecision. It does not tolerate forgetting a visit entirely [3]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Results begin with the ideal reference. Continuous tracking reaches 60 degrees in about 26.4 minutes. It reaches 85 degrees in about 55.5 minutes. It reaches the 95 degree endpoint in about 70.0 minutes. Net power falls from 115.2 watts at the start to 56.7 watts at the endpoint. That decline is the loss term growing with temperature difference.\n\nPre-aiming every 30 minutes nearly matches the ideal. Its endpoint time is about 70.2 minutes. The penalty against continuous tracking is only about 0.2 minutes. Its average alignment factor is about 0.998. Largest error is only 3.75 degrees. A half hour routine with pre-aiming therefore recovers almost all tracking benefit.\n\nAiming at the present Sun every 30 minutes is slightly worse. Its endpoint time is about 70.7 minutes. The penalty against the ideal is about 0.7 minutes. Its average alignment factor is about 0.993. Error grows from zero to 7.5 degrees each interval. The difference from pre-aiming is small but systematic.\n\nHourly schedules separate the two aiming rules more clearly. Pre-aiming every 60 minutes reaches the endpoint in about 70.9 minutes. Aiming now every 60 minutes needs about 72.6 minutes. The aiming rule alone is worth about 1.7 minutes. No extra visits are required for that saving. The cook simply points the box ahead instead of at the Sun.\n\nAn exact equivalence explains that result. Pre-aiming over an interval has the same average alignment as aim now over half that interval. Pre-aimed hourly turning matches aim now half hourly turning at about 0.993 average factor. Pre-aimed two hourly turning matches aim now hourly turning at about 0.974. Aiming ahead is therefore worth a doubling of visit frequency. That is the central algebraic finding of the audit.\n\nNever turning the box costs more. The endpoint arrives at about 75.5 minutes. The penalty against continuous tracking is about 5.5 minutes. The penalty against half hourly pre-aiming is about 5.3 minutes. By the endpoint, misalignment has grown to about 18.9 degrees. The alignment factor there is only about 0.87.\n\nTemperature snapshots show where the delay forms. At 30 minutes, all schedules sit near 63 degrees. Early heating is fast and errors are still small. At 60 minutes, continuous tracking reaches about 88.3 degrees. Half hourly pre-aiming reaches about 88.2 degrees. Never turning reaches only about 86.5 degrees. The gap widens late, when losses are largest.\n\nThat late widening has a simple mechanism. Early net power is large, so a few lost watts barely matter. Late net power is near 57 watts, so the same lost watts are a larger share. Misalignment also grows with time in the never turn case. Both effects compound in the final approach to the endpoint. Schedule neglect is therefore back loaded.\n\nThe time above 85 degrees tells a subtler story. Continuous tracking spends about 14.6 minutes between 85 and 95 degrees. Never turning spends about 17.9 minutes in that band. Slower heating holds the rice hot for longer before the endpoint. That extra holding may help texture. It does not rescue the later serving time. Endpoint and holding time should be reported together.\n\nWeaker sun enlarges every penalty. At 600 watts per square metre, half hourly pre-aiming needs about 112.0 minutes. Hourly aim now turning needs about 118.2 minutes. The gap grows to about 6.2 minutes. Aligned absorbed power falls to about 86.4 watts. Net power near the endpoint falls to about 27.9 watts. Small alignment losses then bite much harder.\n\nStronger sun compresses the differences. At 1000 watts per square metre, half hourly pre-aiming needs about 51.6 minutes. Hourly aim now turning needs about 53.2 minutes. The gap shrinks to about 1.6 minutes. Abundant input forgives imperfect routine. Marginal days are where discipline earns its keep.\n\nWind acts like weaker sun through the loss side. Raising conductance to 1.40 watts per kelvin slows half hourly pre-aiming to about 99.6 minutes. Hourly aim now turning slows to about 105.1 minutes. The gap becomes about 5.5 minutes. Sheltering the box from wind is thus worth more than extra turning. Both measures protect the same thin late stage margin [4][9].\n\nBetter insulation reverses that pattern. Lowering conductance to 0.60 watts per kelvin speeds half hourly pre-aiming to about 61.4 minutes. Hourly aim now turning then needs about 63.4 minutes. The gap narrows to about 2.0 minutes. Hardware improvement and routine improvement are partial substitutes. The routine remains free after the hardware is built.\n\nLoad size stretches the clock and the penalties together. A larger meal with 85 percent more heat capacity needs about 129.9 minutes under half hourly pre-aiming. Hourly aim now turning needs about 134.5 minutes. The gap grows to about 4.5 minutes. Longer cooking means larger accumulated drift. Family sized loads therefore reward schedule discipline more.\n\nA smaller meal shows the opposite scaling. With 42 percent less heat capacity, half hourly pre-aiming needs about 40.8 minutes. Hourly aim now turning needs about 41.6 minutes. The gap is under one minute. Short cooking finishes before drift accumulates. Turning advice should therefore scale with load size.\n\nClouds punish every schedule, but not equally. A 20 minute cloud at 30 percent sun, starting at minute 20, delays half hourly pre-aiming to about 87.6 minutes. Hourly aim now turning reaches about 89.5 minutes. Never turning reaches about 99.1 minutes. The never turn penalty against pre-aiming grows to about 11.5 minutes. Lost alignment compounds lost irradiance.\n\nA later cloud is worse for the neglected box. The same cloud from minute 40 to minute 60 delays pre-aiming to about 91.1 minutes. Never turning then needs about 103.5 minutes. Recovery happens at high temperature, where losses are severe. A misaimed reflector recovers slowly from that stall. Margin built by good aiming is spent during recovery.\n\nThese cloud cases carry a practical warning. Forecast sun and actual sun often differ at meal scale. A schedule that looks adequate in clear sky may fail under interruption. Half hourly pre-aiming keeps the box near its best recovery posture. That posture matters most exactly when conditions deteriorate. Robustness, not clear sky speed, is the strongest argument for the routine.\n\nThe chalk arc translation makes pre-aiming physical. At a radius of one metre, 3.75 degrees spans about 6.5 centimetres of arc. A 7.5 degree step spans about 13.1 centimetres. A 15 degree hourly drift spans about 26.2 centimetres. Marks on paving can therefore encode the schedule. The cook turns the box front corner from mark to mark.\n\nShadow aiming gives a second field method. A vertical stick on the lid casts a shadow line. Pre-aiming means starting with the shadow offset to one side. The shadow crosses the centre mark midway between turns. It ends offset equally to the other side. No compass or protractor is needed after the first calibration.\n\nComparison with motorised tracking is instructive. A tracked system in the literature also added heat storage and data logging [8]. Its benefit cannot be assigned to tracking alone. This audit isolates tracking value for a plain box. Continuous tracking beats half hourly pre-aiming by only about 0.2 minutes. A motor bought only for that gain would be hard to justify.\n\nComparison with storage points the other way. Storage reviews show real benefits for evening and cloudy cooking [5][9]. Those benefits address energy timing, not alignment. A stored heat cooker still loses reflector input when misaimed. The free schedule should therefore come first. Hardware additions can then build on a well aimed box.\n\nFood and fuel context completes the development. Household air pollution from solid fuels remains a major health concern [10]. Solar cooking will not replace every fire or stove. It can reliably cover some midday meals in sunny places. Reliability at the margin decides whether that coverage is real. Turning discipline is part of reliability.\n\nThe evidence separates three advice levels. Half hourly pre-aiming is the recommended routine. Hourly pre-aiming is an acceptable compromise in strong sun. Never turning is a false economy on marginal days. Each level follows from the same heat balance. None requires new materials or electronics.\n\nA cost comparison puts the routine beside hardware. Chalk, a timer, and paving marks cost almost nothing. A tracker adds a motor, sensors, controller, and power supply [8]. Storage adds material mass and container volume [5]. Insulation upgrades add material and construction care. Each hardware route buys benefits beyond alignment. Only the routine buys alignment alone, and it buys nearly all of it.\n\nAttention cost is the real price of the routine. Half hourly visits interrupt other work four times in two hours. Hourly pre-aiming halves those interruptions for about 0.7 extra minutes. That compromise may suit a cook with competing tasks. The audit makes the trade explicit rather than moralising about diligence. Choose the interval whose attention price the household can pay. Then pre-aim within that choice without exception.\n\nFailure modes differ between schedules. A missed half hourly visit becomes an hourly interval. Pre-aiming still centres much of the error. A missed hourly visit becomes a two hour drift. Error then reaches 30 degrees before correction. Shorter nominal intervals degrade more gracefully when life intervenes. Robustness to a missed visit is a hidden dividend of the half hour habit.\n\nThe reflector share assumption deserves a final stress test. If reflected share were only 25 percent, penalties would shrink by roughly half. If it were 65 percent, penalties would grow by roughly half again. Pre-aiming would remain worth about a doubled visit frequency in both cases. That invariance follows from error centring geometry. It is the most portable result in the article [3]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to price the turning routine of a solar box cooker. The method was a declared composite heat balance with invented inputs. Direct and reflected sunlight were separated because they fade at different rates. Results show that pre-aiming every 30 minutes nearly matches continuous tracking. The conclusion is that aiming ahead is worth about as much as doubling visit frequency.\n\nThe base case numbers are compact. Continuous tracking reached 95 degrees in about 70.0 minutes. Half hourly pre-aiming needed about 70.2 minutes. Hourly aim now turning needed about 72.6 minutes. Never turning needed about 75.5 minutes. A free change of aiming rule recovered much of the hourly penalty.\n\nSensitivity cases sharpen the advice. Weaker sun widened the hourly penalty to about 6.2 minutes. Wind widened it to about 5.5 minutes. Clouds widened the never turn penalty beyond 11 minutes. Strong sun and small loads compressed all differences. Discipline matters most when the day is marginal.\n\nThe limits of the audit are plain. The cooker, load, and backyard are invented teaching composites. Irradiance and drift rate are held steady in the base case. Evaporation, boiling, texture, and food safety are excluded. Reflector share is a declared modelling choice, not a measurement. None of those limits removes the geometric advantage of pre-aiming.\n\nThe contribution offered here is a reusable schedule frame. Declare aperture, efficiency, losses, and load heat capacity. Separate direct and reflected alignment factors. Compare aim now with pre-aimed intervals at fixed hardware. Report endpoint time with sensitivity and cloud cases. That sequence turns folk advice into a checkable routine.\n\nFor the backyard cook, the routine is concrete. Mark a chalk arc where the box will sit. Aim the box about 3.75 degrees ahead of the Sun. Turn it by 7.5 degrees every half hour. Keep the lid closed while turning. Expect rice near the endpoint in about 70 minutes under the declared sun.\n\nFor cooker designers, the ordering is equally clear. Insulation and wind shelter protect the late stage margin. Reflectors raise input but demand aiming discipline. Storage extends cooking into cloud and evening. Motors add little beyond a good human routine for a plain box. Design effort should follow that order of value.\n\nThe Sun will not wait for the cook. It moves 15 degrees every hour, indifferent to lunch. A box aimed ahead meets that motion halfway. Half hourly pre-aiming turns a moving target into a steady input. That small anticipation is the difference between chasing sunlight and keeping it.\n\nFor teachers, the cooker becomes a compact physics laboratory. Students can mark the arc, predict endpoint times, and test the prediction. Cosine law, reflection doubling, heat capacity, and loss conductance all appear in one lunch. Disagreement between prediction and pot becomes a calibration exercise. Few school experiments end with edible evidence. Fewer still teach that anticipation beats reaction in a measurable way.\n\nFor households, the message stays modest and usable. Turn the closed box every half hour when possible. Aim it ahead of the Sun, not at it. Shelter it from wind and start before peak sun. On a marginal day, protect the routine rather than abandoning the meal. Those habits cost attention, not money.\n\nThe audit began with a foil lined box and a moving Sun. It ends with a timing rule that fits on a paving stone. Centre the error, halve the maximum misalignment, and keep the reflector honest. Rice, sunlight, and geometry then cooperate. That cooperation, repeated at midday, is the whole technology."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Declared turning schedules for the invented foil solar box cooker, with times to reach 95 degrees Celsius.",
+      "source": "Computed from the heat balance and alignment factor stated in the Approach section.",
+      "rows": [
+        [
+          "Schedule",
+          "Largest error (degrees)",
+          "Average alignment factor",
+          "Time to 95 C (min)"
+        ],
+        [
+          "Continuous ideal tracking",
+          "0",
+          "1.000",
+          "70.0"
+        ],
+        [
+          "Pre-aim every 30 minutes",
+          "3.75",
+          "0.998",
+          "70.2"
+        ],
+        [
+          "Aim now every 30 minutes",
+          "7.5",
+          "0.993",
+          "70.7"
+        ],
+        [
+          "Pre-aim every 60 minutes",
+          "7.5",
+          "0.993",
+          "70.9"
+        ],
+        [
+          "Aim now every 60 minutes",
+          "15",
+          "0.974",
+          "72.6"
+        ],
+        [
+          "Pre-aim every 120 minutes",
+          "15",
+          "0.974",
+          "71.9"
+        ],
+        [
+          "Never turn after initial alignment",
+          "18.9 at endpoint",
+          "falling to 0.87",
+          "75.5"
+        ]
+      ]
+    },
+    {
+      "caption": "Sensitivity of endpoint time to sunlight, wind loss, load size, and a declared cloud interruption.",
+      "source": "Computed by changing one declared input at a time in the same heat balance.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Pre-aim 30 min (min)",
+          "Aim now 60 min (min)",
+          "Gap (min)"
+        ],
+        [
+          "Base case at 800 W/m2",
+          "70.2",
+          "72.6",
+          "2.4"
+        ],
+        [
+          "Weaker sun at 600 W/m2",
+          "112.0",
+          "118.2",
+          "6.2"
+        ],
+        [
+          "Stronger sun at 1000 W/m2",
+          "51.6",
+          "53.2",
+          "1.6"
+        ],
+        [
+          "Wind loss conductance 1.40 W/K",
+          "99.6",
+          "105.1",
+          "5.5"
+        ],
+        [
+          "Better insulation conductance 0.60 W/K",
+          "61.4",
+          "63.4",
+          "2.0"
+        ],
+        [
+          "Larger load heat capacity",
+          "129.9",
+          "134.5",
+          "4.5"
+        ],
+        [
+          "Smaller load heat capacity",
+          "40.8",
+          "41.6",
+          "0.8"
+        ],
+        [
+          "Cloud at 30 percent sun, minutes 20 to 40",
+          "87.6",
+          "89.5",
+          "1.9"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Aligned absorbed power: P0 = G * A * eta = 800 * 0.30 * 0.48 = 115.2 W",
+    "Alignment factor: f(theta) = 0.55 * cos(theta) + 0.45 * cos(2 * theta)",
+    "Heat balance: C * dT/dt = P0 * f(theta) - UA * (T - T_ambient), with C = 5336 J/K and UA = 0.90 W/K",
+    "Load heat capacity: C = 4186 + 900 + 250 = 5336 J/K for water, rice, and pot",
+    "Stored energy to endpoint: E = C * 65 K = about 347 kJ from 30 C to 95 C",
+    "Stagnation temperature: T_stag = 30 + 115.2 / 0.90 = about 158 C when aligned",
+    "Solar drift: theta grows at 15 degrees per hour between turns; pre-aiming centres the error on zero",
+    "Chalk arc step: s = r * delta_theta = 1 m * 0.1309 rad = about 13.1 cm for a 7.5 degree turn"
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved; the cooker and backyard are a declared invented teaching scenario, and no real meal was cooked or judged.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; no external dataset was used.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "license": "CC BY 4.0"
+  },
+  "references": [
+    {
+      "authors": "Misra, N.; Anand, A.; Pandey, S.; Kant, K.; Shukla, A.; Sharma, A.",
+      "year": 2023,
+      "title": "Box-Type Solar Cookers: An Overview of Technological Advancement, Energy, Environmental, and Economic Benefits",
+      "source": "Energies",
+      "database": "doaj",
+      "source_site": "https://doaj.org/",
+      "url": "https://doaj.org/article/56751806f74c4c86b7841e182b0eb68b"
+    },
+    {
+      "authors": "Cuce, E.; Cuce, P. M.",
+      "year": 2013,
+      "title": "A Comprehensive Review on Solar Cookers",
+      "source": "Applied Energy",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "url": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Duffie, J. A.; Beckman, W. A.",
+      "year": 2013,
+      "title": "Solar Engineering of Thermal Processes",
+      "source": "Wiley",
+      "database": "wiley",
+      "source_site": "https://www.wiley.com/",
+      "url": "https://www.wiley.com/"
+    },
+    {
+      "authors": "Bergman, T. L.; Lavine, A. S.; Incropera, F. P.; DeWitt, D. P.",
+      "year": 2011,
+      "title": "Fundamentals of Heat and Mass Transfer",
+      "source": "Wiley",
+      "database": "wiley",
+      "source_site": "https://www.wiley.com/",
+      "url": "https://www.wiley.com/"
+    },
+    {
+      "authors": "Muthusivagami, R. M.; Velraj, R.; Sethumadhavan, R.",
+      "year": 2010,
+      "title": "Solar Cookers with and without Thermal Storage: A Review",
+      "source": "Renewable and Sustainable Energy Reviews",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "url": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Funk, P. A.",
+      "year": 2000,
+      "title": "Evaluating the International Standard Procedure for Testing Solar Cookers and Reporting Performance",
+      "source": "Solar Energy",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "url": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "American Society of Agricultural and Biological Engineers",
+      "year": 2013,
+      "title": "Testing and Reporting Solar Cooker Performance, ASAE S580.1",
+      "source": "ASABE Standards",
+      "database": "asabe",
+      "source_site": "https://www.asabe.org/",
+      "url": "https://www.asabe.org/"
+    },
+    {
+      "authors": "Komolafe, C. A.; Okonkwo, C. E.",
+      "year": 2022,
+      "title": "Design, Fabrication, and Thermal Evaluation of a Solar Cooking System Integrated With Tracking Device and Sensible Heat Storage Materials",
+      "source": "Frontiers in Energy Research",
+      "database": "frontiers in",
+      "source_site": "https://www.frontiersin.org/",
+      "url": "https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2022.821098/full"
+    },
+    {
+      "authors": "Anilkumar, B. C.; Maniyeri, R.; Anish, S.",
+      "year": 2023,
+      "title": "Thermal Performance Assessment of a Cylindrical Box Solar Cooker Fitted with Decahedron Outer Reflector",
+      "source": "Energy & Environment",
+      "database": "sage journals",
+      "source_site": "https://journals.sagepub.com/",
+      "url": "https://journals.sagepub.com/"
+    },
+    {
+      "authors": "World Health Organization",
+      "year": 2024,
+      "title": "Household Air Pollution",
+      "source": "World Health Organization",
+      "database": "who",
+      "source_site": "https://www.who.int/",
+      "url": "https://www.who.int/"
+    }
+  ]
+}
