@@ -1,0 +1,284 @@
+{
+  "title": "The Second Shower Problem: Evening Draw, Cold Refill Mixing and a PET Bottle Solar Heater",
+  "slug": "pet-bottle-solar-heater-evening-draw-refill-mixing-audit",
+  "discipline": "Physics",
+  "bncc": "EM13CNT102",
+  "journal": "Dragonfly Journal of Physics",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-27T01:35:54Z",
+  "article_type": "theoretical",
+  "abstract": "The objective of this article is to audit the evening performance of a PET bottle solar water heater. The central problem is that a warm tank at sunset does not guarantee warm showers later that night. The method is a declared composite model with a 1.8 square metre collector and a 120 litre tank. The analysis compares sunny, mixed and cloudy days, evening cooling, shower draw fractions and cold refill mixing. The results show that the tank reaches about 49.8 degrees Celsius on the sunny day. It reaches only about 41.5 degrees on the mixed day and 31.5 degrees on the cloudy day. Waiting from 17:00 to 21:00 costs less than 2 degrees in every scenario. Drawing 60 percent of the tank and refilling with cold water is far more damaging. That single draw pulls the sunny tank from 49 to about 32.8 degrees after mixing. The conclusion is that draw fraction and refill mixing, not shower timing, decide the second shower. Households should therefore protect stratification, limit the first draw and plan backup heating for cloudy days.",
+  "keywords": [
+    "PET bottle solar heater",
+    "evening draw",
+    "refill mixing",
+    "thermal stratification",
+    "solar water heating",
+    "tank losses"
+  ],
+  "classification": [
+    "Physics"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A family builds a solar water heater from discarded PET bottles. The bottles sit in rows over black painted pipes on the roof. By late afternoon the storage tank feels encouragingly warm. The first person showers in comfort at about seven in the evening. The second person, twenty minutes later, complains that the water has turned lukewarm. A third person finds only tepid water and switches on the electric shower. The family then asks a natural question. Did the heater fail, or did the family simply use the stored heat badly? This article audits that question with a transparent numerical model.\n\nThe problem matters because low-cost solar heaters promise real savings. They use sunlight that would otherwise heat the roof tiles. They also reuse plastic bottles that might otherwise become waste. Yet their collectors are modest and their tanks are often small. A household without an electric shower may depend on them completely. A household with one wants to know how much electricity they truly save. Both households need honest expectations, not sunny-day advertising. Solar engineering texts stress that performance depends on radiation, collector losses and the draw pattern together (Duffie, Beckman and Blair, 2020) [1]. Kalogirou (2014) [2] likewise treats the load profile as part of the system design. The tank temperature alone is therefore an incomplete success measure.\n\nPET bottle collectors belong to the family of flat plate collectors. Sunlight passes through the transparent bottle wall. It strikes a dark absorber surface around the water pipe. The bottle traps a layer of still air around that absorber. This trapped air reduces convective loss to the wind. The arrangement imitates the glazing of a commercial collector at very low cost. Heat transfer references explain why glazing and insulation raise collector efficiency (Incropera et al., 2007) [3]. They also explain why efficiency falls as the absorber grows hotter. The bottle is thus both the genius and the weakness of the design. It is cheap, light and replaceable, but it ages under ultraviolet light.\n\nMost popular accounts celebrate the maximum temperature reached at midday. That number is easy to photograph and easy to exaggerate. It says little about the water available at shower time. Evening performance depends on three further processes. First, the tank and pipes lose heat while the family waits. Second, each shower removes hot water from the tank. Third, cold water enters to replace what was removed. That cold refill mixes with the remaining hot water. Mixing can destroy more useful temperature than hours of standing loss. Thermodynamics texts treat such mixing as an irreversible loss of quality, even when energy is conserved (Cengel and Ghajar, 2020) [4]. This distinction between energy and usefulness sits at the centre of the audit.\n\nThe objective of this article is to separate those three processes numerically. The audit asks how hot the tank becomes on different kinds of day. It asks how much temperature is lost between sunset and a late shower. It asks how the first draw changes the water left for the next person. It also asks what simple operating rules follow from the arithmetic. The contribution is a new model focused on draw fraction and refill mixing. Earlier popular treatments usually stop at the collector and the peak temperature. This article follows the hot water into the bathroom, where it is actually used.\n\nThe scope is deliberately narrow and declared. One composite household system is modelled, not a named commercial product. No real family was measured and no roof was instrumented. Every input is stated so that readers can repeat the calculations. Readers with a different tank or climate can rescale the results. The article also discusses safety limits that the arithmetic alone cannot settle. Stored water can be too cold for hygiene or too hot for skin. Those limits frame the operating rules proposed at the end.\n\nThe structure follows the physical journey of the heat. The Theoretical Background reviews collector efficiency, storage, stratification and mixing. The Approach declares the composite system and its scenarios. The Development and Discussion presents the numerical audit and its sensitivities. The Conclusion converts the findings into practical rules for households. Readers who only want the verdict can read the abstract and conclusion. Readers who want to challenge the verdict will find every assumption exposed.\n\nThe question also has an educational dimension worth stating. A PET bottle heater is often built by students or community groups. Its physics spans radiation, convection, buoyancy and mixing in one object. Few school projects connect so many thermal ideas so cheaply. Yet a disappointing second shower can teach the wrong lesson. Students may conclude that solar heating simply does not work. The audit shows a more precise and more useful lesson. Collection, storage and use must be designed as one system. That lesson transfers directly to commercial solar installations."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A solar collector converts incident radiation into useful heat in water. Its instantaneous efficiency is the useful power divided by the incident power. Duffie, Beckman and Blair (2020) [1] write this efficiency as an optical gain term minus a loss term. The optical term depends on transmittance and absorptance. The loss term grows with the temperature difference to ambient air. It also grows when the irradiance is weak, because losses continue while gains shrink. A simple linear form captures this behaviour well enough for an audit. Efficiency falls as the collector runs hotter relative to the available sunlight.\n\nThe PET bottle modifies both terms of that balance. Its curved wall transmits much of the incoming sunlight. It also reflects some light at glancing angles, especially in the morning. The black pipe and backing absorb most of what gets through. The enclosed air suppresses the convective loss that wind would cause. Kalogirou (2014) [2] describes the same glazing function in commercial flat plate collectors. The difference lies in materials, sealing and durability. Bottle plastic softens and yellows after long ultraviolet exposure. Dust inside a cracked bottle cannot be cleaned easily. The optical term therefore decays slowly over the years of service.\n\nHeat moves from the absorber into the water by conduction and convection. Incropera et al. (2007) [3] show that each interface adds a thermal resistance. The pipe wall, any paint layer and the water film all contribute. A poor contact between pipe and absorber wastes temperature difference. That wasted difference raises the absorber temperature for the same water temperature. Higher absorber temperature then increases losses through the bottle. Good construction details thus appear directly in the efficiency equation. They are not cosmetic choices for the builder.\n\nMany PET systems circulate water by thermosiphon rather than by pump. Hot water in the collector becomes less dense than cold water in the tank. The density difference creates a small pressure head around the loop. Goswami (2015) [5] explains that this head must overcome friction in pipes and bends. The available head is only a few tens of pascals in a small system. Air locks, narrow fittings or a tank placed too low can stall circulation. A stalled collector overheats while the tank stays cool. Correct heights and generous pipe diameters are therefore functional requirements.\n\nStorage decouples the time of collection from the time of use. The tank energy balance adds collector gains and subtracts losses and draws. Tian and Zhao (2013) [6] review how storage size shapes solar thermal performance. A larger tank stores more energy but reaches a lower temperature. A smaller tank reaches shower temperature sooner but empties quickly. This trade-off cannot be escaped by collector improvements alone. It must be matched to the household draw pattern. The present audit fixes the tank at 120 litres to expose that matching problem.\n\nTank losses follow the familiar exponential cooling law. The rate of cooling is proportional to the difference from ambient temperature. The proportionality defines a time constant from mass, specific heat and loss coefficient. Halliday, Resnick and Walker (2014) [7] derive the same exponential form for Newtonian cooling. A well insulated tank has a time constant of several days. Evening waiting of a few hours then costs very little temperature. A poorly insulated tank or long uninsulated pipes shorten that constant sharply. Insulation quality thus decides whether timing matters at all.\n\nReal tanks rarely have one uniform temperature. Hot water rises and cold water sinks, producing thermal stratification. The top of the tank can be several degrees hotter than the bottom. Stratification is valuable because showers draw from the top. It is fragile because inlet jets and mixing destroy the layers. Buker and Riffat (2015) [8] note that preserving stratification improves solar system yield. A slow, diffused cold inlet at the bottom protects the hot layer. A fast inlet near the top can stir the whole tank in minutes. The fully mixed model used here is therefore a cautious bound, not a promise.\n\nMixing itself obeys a simple energy balance. The final temperature is the mass weighted average of the parts. Cengel and Ghajar (2020) [4] emphasise that mixing conserves energy while destroying exergy. Lukewarm water contains the same energy as its separated hot and cold parts. It is nevertheless far less useful for a shower. A shower needs water above a comfort threshold, not merely stored joules. This threshold effect makes draw fraction a nonlinear problem. Removing the last hot litre matters much more than removing the first.\n\nThe shower also mixes hot tank water with cold water at the tap. That deliberate mixing stretches a hot tank into more shower volume. Water at 49 degrees can be diluted to a comfortable 38 degrees. The dilution ratio follows directly from the same mass weighted average. A hotter tank therefore delivers more shower litres than its own volume. Conversely, a tank below shower temperature cannot be diluted upward. Every litre drawn is then simply a litre at that tepid temperature. This asymmetry explains why cloudy days feel disproportionately disappointing.\n\nBackup heating interacts with these effects in subtle ways. An electric element inside the tank can rescue a cloudy evening. It can also heat water that the sun would have heated for free. Moran et al. (2018) [9] frame such choices through energy balances on control volumes. The timing and placement of backup heat decide its cost. Heating only the top layer before showers is cheaper than heating the whole tank. Heating early in the morning can suppress collector efficiency all day. The audit therefore treats backup as a targeted top-up, not a default.\n\nFinally, temperature limits bound the whole discussion. Water stored for long periods in a lukewarm range can favour bacterial growth. Very hot water can scald, especially children and older people. Solar Heat Worldwide reports compiled by the IEA Solar Heating and Cooling Programme (2024) [10] discuss system operation at scale. Local health guidance should govern any real installation. This article flags the limits without replacing that guidance. The physics audit must remain honest about what it does not decide.\n\nThe bottle wall itself deserves one further remark. Polyethylene terephthalate transmits visible light well when new and clean. Its transmission in the near infrared is lower and less stable. Scratches, dust and yellowing scatter light before it reaches the absorber. Condensation inside a poorly sealed bottle adds another scattering layer. Each effect trims the optical term of the efficiency equation. None of them changes the loss term very much. Ageing therefore appears first as slower heating on marginal days. Replacing the worst bottles restores collection without rebuilding the system. Maintenance belongs inside the physical model, not outside it.\n\nFlow rate inside the collector loop also matters. Very slow circulation lets the absorber run hot and lose more heat. Very fast circulation returns lukewarm water that stirs the tank. Thermosiphon flow finds its own balance between these extremes. That self regulation is elegant but not always optimal. Pipe diameter and loop height set the operating point. Builders who copy dimensions from a working system inherit its balance. Builders who improvise dimensions may silently lose performance. The composite model assumes the loop circulates as intended."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared composite model, not a measurement campaign. Its purpose is to reveal scaling laws and orders of magnitude. Every input is declared in this section. Any reader can reproduce or challenge the arithmetic with a pocket calculator. The system represents a plausible household installation in a warm climate. It does not represent a specific product, builder or family. No brand is praised and no installation is judged.\n\nThe collector has an aperture area of 1.8 square metres. It consists of PET bottles over black pipes in the usual arrangement. The storage tank holds 120 litres of water. The tank sits above the collector, allowing thermosiphon circulation. The cold water inlet temperature is 22 degrees Celsius. The tank starts each modelled day at 24 degrees. Daytime ambient temperature is taken as 28 degrees. Evening ambient temperature is taken as 24 degrees. These values suit a warm season day rather than a cold winter morning.\n\nFour kinds of day are compared. The sunny day receives 5.5 kilowatt-hours per square metre. The mixed day receives 4.0 kilowatt-hours per square metre. The cloudy day receives 2.2 kilowatt-hours per square metre. The very cloudy day receives only 1.4 kilowatt-hours per square metre. Each day is assigned a whole-day collector efficiency. The sunny day uses 0.42 and the mixed day uses 0.40. The cloudy day uses 0.35 and the very cloudy day uses 0.32. Lower efficiency on cloudy days reflects the loss term in the collector equation (Duffie, Beckman and Blair, 2020) [1]. Weak irradiance makes fixed losses proportionally larger.\n\nUseful collected energy is area times irradiation times efficiency. Tank and pipe losses during the day are subtracted as lumped terms. The sunny day loses 2.0 megajoules before the evening. The mixed day loses 1.6 megajoules and the cloudy day loses 1.2 megajoules. The very cloudy day loses 1.0 megajoule. These lumped losses correspond to a combined loss coefficient near 2.2 watts per kelvin. Kalogirou (2014) [2] gives comparable magnitudes for insulated domestic tanks and pipe runs. The net energy then raises the tank temperature through its heat capacity. Water specific heat is taken as 4186 joules per kilogram per kelvin.\n\nEvening cooling uses the exponential law with the same loss coefficient. The tank mass is 120 kilograms. Its time constant is therefore about 63 hours. Cooling is evaluated at 17:00, 19:00, 21:00 and the following morning. Ambient temperature during the evening is 24 degrees. This step isolates the cost of simply waiting to shower. It assumes nobody draws water during the waiting period. Draw effects are added separately in the next step of the analysis.\n\nDraw scenarios remove 25, 40 or 60 percent of the tank volume. Each draw is replaced immediately by cold water at 22 degrees. The tank contents are then assumed to mix completely. This fully mixed assumption is deliberately cautious. A stratified tank with a gentle inlet would retain a hotter top layer. The mixed bound shows what happens when stratification is destroyed. It also gives households a safe planning number. The resulting temperature is the mass weighted average of remaining and refill water (Cengel and Ghajar, 2020) [4].\n\nShower volume is computed at a comfort temperature of 38 degrees. Hot tank water is diluted with cold water at the tap. The dilution formula follows from the same mixing balance. When the tank is below 38 degrees, no dilution is possible. The shower volume then equals the hot volume drawn, at tank temperature. This convention exposes the threshold effect described earlier. It avoids pretending that tepid water is equivalent to warm water.\n\nSensitivity checks vary one input at a time. Tank volume is varied between 80 and 160 litres. Collector area is varied around the base value. The loss coefficient is doubled to represent poor insulation. Stratification is represented by a top layer four degrees above the mean. Backup electricity is computed for raising the tank to 42 degrees. Each check asks whether the main verdict survives plausible changes. A verdict that flips under small changes would not deserve household rules.\n\nSeveral exclusions are declared openly. The model ignores minute by minute cloud transients. It ignores wind gusts on the collector surface. It ignores scale formation inside pipes and tank. It ignores the energy used to manufacture bottles and pipes. It treats PET ageing only qualitatively in the discussion. These exclusions keep the arithmetic transparent. They also limit the claims to orders of magnitude and comparisons. Absolute predictions for a particular roof would require measurements.\n\nThe procedure follows five explicit steps. The first step fixes the composite system and its climate inputs. The second step computes daily collection for the four day types. The third step applies evening cooling with the exponential law. The fourth step applies draw fractions and cold refill mixing. The fifth step tests sensitivity to tank size, area and insulation. The criteria for success are declared before the results. A scenario counts as comfortable at or above 38 degrees. A scenario counts as marginal between 34 and 38 degrees. Below 34 degrees counts as tepid for shower purposes. These criteria are household conventions, not physical constants. The data protocol is deliberately simple and fully reproducible. No hidden calibration factor adjusts the outputs afterwards."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The daily energy balance sets the stage for the evening. On the sunny day, 35.6 megajoules fall on the collector aperture. At 0.42 efficiency, about 15.0 megajoules enter the water. After daytime losses, 13.0 megajoules remain stored. That net energy raises 120 litres by about 25.8 degrees. The tank therefore reaches about 49.8 degrees by 17:00. This is a genuinely useful shower temperature. It also allows generous dilution at the tap. The result shows that the PET collector itself is not the weak point on a sunny day.\n\nThe mixed day tells a more marginal story. Incident energy falls to 25.9 megajoules on the aperture. Useful collection is about 10.4 megajoules before losses. Net storage is about 8.8 megajoules after losses. The tank rises by about 17.5 degrees to 41.5 degrees. That temperature still serves a comfortable shower. It leaves almost no margin for dilution or for a second draw. A family that showers generously will exhaust it quickly. The mixed day is thus the design case that deserves attention.\n\nCloudy days break the promise in a different way. The cloudy day stores only about 3.8 megajoules net. The tank reaches about 31.5 degrees by evening. That water feels tepid rather than warm. The very cloudy day reaches only about 27.8 degrees. Such water barely differs from the cold supply. No operating trick can create the missing energy. Backup heating or postponed showers are the only honest options. Pretending otherwise would mislead the household. The results indicate a clear hierarchy of day types, not a gradual disappointment.\n\nEvening waiting, by contrast, costs surprisingly little. The 63 hour time constant makes cooling slow. The sunny tank falls from 49.8 degrees at 17:00 to about 49.0 at 19:00. By 21:00 it is still near 48.2 degrees. The mixed tank falls from 41.5 to about 40.4 degrees over the same period. The cloudy tank barely moves, from 31.5 to about 31.0 degrees. Waiting for a late shower is therefore not the main enemy. Families need not rush home to catch the hot water. This finding contradicts a common intuition about stored heat. It depends, however, on decent tank and pipe insulation.\n\nPoor insulation changes that verdict measurably. Doubling the loss coefficient halves the time constant to about 32 hours. The sunny tank then loses roughly 3 degrees between 17:00 and 21:00. Overnight losses grow from about 5 degrees to about 10 degrees. A morning shower after a sunny day becomes noticeably cooler. Insulation is thus the cheapest performance upgrade available. It costs less than extra collector area and works every night. Incropera et al. (2007) [3] would predict exactly this leverage from the loss coefficient. Builders should insulate the tank before adding more bottles.\n\nThe draw analysis reveals the real evening enemy. Consider the sunny tank at 49 degrees at shower time. Drawing 25 percent and refilling cold leaves a mixed tank near 42.3 degrees. The second shower remains comfortable. Drawing 40 percent leaves about 38.2 degrees after mixing. The second shower is acceptable but no longer generous. Drawing 60 percent leaves only about 32.8 degrees. The next person receives tepid water despite the sunny day. One long first shower can therefore ruin the evening for everyone else. The energy was present, but mixing destroyed its usefulness.\n\nThe mixed day is even less forgiving. At 41 degrees, a 25 percent draw leaves about 36.3 degrees. That is already below the comfort threshold. A 40 percent draw leaves about 33.4 degrees. A 60 percent draw leaves about 29.6 degrees. On such days the tank effectively serves one good shower. Additional showers need backup heat or much shorter draws. Families should know this before the first person enters the bathroom. A simple agreed draw limit protects everyone.\n\nShower volume arithmetic softens the sunny picture usefully. Thirty litres drawn at 49 degrees dilute to about 51 litres at 38 degrees. That volume supports a normal shower with a modest flow. Forty-eight litres drawn at 49 degrees dilute to about 81 litres. Two careful showers can share that volume at the tap. The catch is the refill mixing left behind in the tank. Dilution at the tap and mixing in the tank pull in opposite directions. The first stretches hot water, while the second degrades what remains. Planning must count both effects together.\n\nStratification offers a genuine escape from the mixed bound. Suppose the top third of the sunny tank sits at 53 degrees. The mean remains near 49 degrees, with cooler water below. Drawing 30 litres from the top then yields about 58 litres at 38 degrees. A gentle bottom inlet keeps the remaining top layer largely intact. The second shower draws from water that is still hot. This is why inlet diffusers and slow refill matter so much. Buker and Riffat (2015) [8] identify the same mechanism in larger solar systems. The fully mixed numbers are a floor, not a destiny.\n\nThe thermosiphon deserves a brief quantitative check. Water density falls by roughly 9 kilograms per cubic metre between 25 and 50 degrees. With a 0.6 metre height difference, the driving pressure is about 53 pascals. That pressure must overcome friction in pipes, bends and fittings. Narrow or kinked hoses can consume it entirely. Goswami (2015) [5] warns that thermosiphon design margins are small. An air pocket at a high point can stop circulation completely. The collector then stagnates at high temperature while the tank stays cool. Builders should keep pipes short, wide and continuously rising.\n\nCollector efficiency sensitivity explains the cloudy collapse. With the linear model, efficiency at 800 watts per square metre is about 0.54. That value assumes the collector runs 15 degrees above ambient. At 200 watts per square metre, efficiency falls to about 0.28. The same temperature difference now consumes most of the weak gain. Duffie, Beckman and Blair (2020) [1] show this behaviour in standard collector curves. PET glazing cannot repeal it. Cloudy performance is limited by physics, not by builder effort. Larger area helps proportionally, but it cannot restore sunny temperatures.\n\nTank size sensitivity cuts both ways. An 80 litre tank would rise about 38.8 degrees on the sunny net energy. It might approach 60 degrees before losses grow. That temperature raises scald risk and collector losses. It also empties after one generous draw. A 160 litre tank would rise only about 19.4 degrees. It would reach roughly 43 degrees on the sunny day. That temperature serves more volume with less dilution margin. The 120 litre choice balances temperature against volume for a small family. Tian and Zhao (2013) [6] describe the same storage sizing trade-off.\n\nBackup heating numbers keep expectations honest. Raising the whole 120 litre tank from 32 to 42 degrees needs about 1.40 kilowatt-hours. Raising it from 36 degrees needs about 0.84 kilowatt-hours. A single electric shower at 5.5 kilowatts for ten minutes uses about 0.92 kilowatt-hours. One cloudy day backup therefore costs roughly one to two electric showers. Sunny days save several such showers when draws are managed. The economic case rests on the frequency of sunny and mixed days. It does not rest on peak temperature photographs.\n\nSafety limits frame these numbers from both sides. Water near 50 degrees can scald during prolonged contact. A mixing valve or careful tap discipline protects children. Water stored between 30 and 40 degrees for long periods raises hygiene concerns. Periodic heating to higher temperatures is commonly recommended by health guidance. The IEA Solar Heating and Cooling Programme (2024) [10] reports operating practice across many systems. Households should follow local guidance for their installation. PET bottles also need periodic replacement as they yellow and crack. Degraded bottles transmit less light and may leak.\n\nThe audit also clarifies what improvement money should buy first. Tank and pipe insulation protect every evening and every morning. An inlet diffuser protects stratification during every refill. A simple thermometer removes guesswork about the day type. Extra collector area helps mainly on mixed days. A larger tank helps only when draws are the binding limit. Backup control that heats only the top layer avoids waste. Moran et al. (2018) [9] would classify these as loss reduction before supply expansion. That ordering is the practical contribution of the analysis.\n\nLimitations must be stated plainly. The composite model is not a measurement of any real roof. Whole-day efficiencies hide hourly weather variation. The fully mixed draw bound understates a well stratified tank. The lumped losses hide the difference between tank and pipe losses. Climate, latitude and roof orientation will shift every number. None of these limitations overturns the central comparison. Waiting costs little, while large draws with cold refill cost a great deal. That ordering survives every sensitivity check performed here.\n\nA morning shower scenario completes the daily picture. Suppose nobody showers in the evening after the sunny day. The tank cools from 49.8 degrees at 17:00 through the night. Fourteen hours later it remains near 44 to 45 degrees. A comfortable morning shower is therefore available. Now suppose the family drew 60 percent the previous evening. Refill mixing left the tank near 32.8 degrees. Overnight cooling brings it close to 31 degrees by morning. The morning shower is tepid despite yesterday's sunshine. Evening generosity is paid for twice, at night and next morning. This double cost rarely appears in popular accounts.\n\nSeasonal variation shifts the balance between scenarios. In summer, longer days raise irradiation and ambient temperature together. Sunny and mixed days then dominate the calendar. The tank may regularly exceed 50 degrees by evening. Scald protection and bottle ageing become the main concerns. In winter, shorter days and colder inlet water dominate. Mixed days behave like the cloudy days modelled here. Backup heating moves from exception to routine. A family should therefore judge the system across seasons. One summer week proves almost nothing about annual savings.\n\nThe comparison with a commercial collector is instructive. A glazed commercial panel might reach a day efficiency near 0.55. The same sunny irradiation would then store roughly 30 percent more energy. The tank would reach the mid fifties instead of 49.8 degrees. Draw tolerance would improve, but mixing physics would remain. A 60 percent draw would still leave a much cooler tank. Better collection raises the starting point for every scenario. It does not repeal the refill mixing penalty. Operating discipline remains valuable at every price level."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this audit was to explain the disappointing second shower. The composite model followed heat from collector to tank to bathroom. On the sunny day the tank reached about 49.8 degrees by 17:00. On the mixed day it reached about 41.5 degrees. On the cloudy day it reached only about 31.5 degrees. Those three numbers define what the evening can offer. No shower discipline can rescue the cloudy day. Modest discipline transforms the sunny and mixed days.\n\nThe method separated waiting, drawing and refill mixing. Waiting from 17:00 to 21:00 cost less than 2 degrees. That result assumes a reasonably insulated tank and pipes. Drawing 60 percent of the sunny tank was far more damaging. Cold refill mixing pulled the remainder down to about 32.8 degrees. The first shower, not the clock, decided the second shower. This is the central finding of the article. It contradicts the intuition that stored heat simply leaks away.\n\nThe results support four practical rules for households. First, agree a draw limit before the first shower on mixed days. Second, protect stratification with a gentle bottom inlet. Third, insulate the tank and pipes before adding collector area. Fourth, use backup heating as a targeted top-up on cloudy days. A thermometer helps the family apply these rules without guessing. Each rule follows directly from the arithmetic presented. None requires expensive equipment or professional installation.\n\nThe conclusion is therefore encouraging but honest. A PET bottle solar heater can serve evening showers well. It does so when the day type and the draw pattern are respected. Its enemy is not the sunset, but unmanaged mixing. Families that understand that distinction will judge the system fairly. They will also save the electricity that the design promises. Future work should measure a real installation through a full season. Such measurements would test the mixed bound against true stratification. Until then, the declared model gives households a trustworthy planning tool.\n\nThe practical message can be stated in one sentence. Protect the hot layer, limit the first draw, and respect the day type. A family that follows that sentence will rarely be surprised. The thermometer reading at sunset sets the evening budget. The draw limit spends that budget fairly among everyone. Insulation and a gentle inlet guard what remains. Backup heat covers the days when the sun does not cooperate. Each element is cheap, understandable and testable at home. Together they convert a fragile novelty into a dependable appliance. That conversion, more than any peak temperature, is the real promise of the PET bottle solar heater.\n\nThe audit also offers a template for judging other low-cost systems. Declared inputs, explicit scenarios and sensitivity checks expose weak claims. Readers can substitute their own tank, climate and habits. The arithmetic will then answer their household question directly. Honest numbers build more trust than enthusiastic photographs. Trust, in turn, decides whether families keep using the system. A heater that is understood is a heater that survives. The second shower problem has a solution, and it begins with counting."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Evening tank temperature by day type for the composite PET bottle solar heater.",
+      "source": "Computed from declared composite inputs; illustrative model, not a measurement.",
+      "rows": [
+        [
+          "Day type",
+          "Irradiation (kWh/m2)",
+          "Day efficiency",
+          "Net stored (MJ)",
+          "Rise (degrees C)",
+          "Tank at 17:00 (degrees C)",
+          "Tank at 21:00 (degrees C)"
+        ],
+        [
+          "Sunny",
+          "5.5",
+          "0.42",
+          "13.0",
+          "25.8",
+          "49.8",
+          "48.2"
+        ],
+        [
+          "Mixed",
+          "4.0",
+          "0.40",
+          "8.8",
+          "17.5",
+          "41.5",
+          "40.4"
+        ],
+        [
+          "Cloudy",
+          "2.2",
+          "0.35",
+          "3.8",
+          "7.5",
+          "31.5",
+          "31.0"
+        ],
+        [
+          "Very cloudy",
+          "1.4",
+          "0.32",
+          "1.9",
+          "3.8",
+          "27.8",
+          "27.6"
+        ]
+      ]
+    },
+    {
+      "caption": "Tank temperature after one evening draw and cold refill, assuming complete mixing.",
+      "source": "Computed from declared composite inputs; illustrative model, not a measurement.",
+      "rows": [
+        [
+          "Tank before draw (degrees C)",
+          "Draw fraction",
+          "Hot volume drawn (L)",
+          "Shower volume at 38 degrees C (L)",
+          "Tank after refill mixing (degrees C)"
+        ],
+        [
+          "49",
+          "0.25",
+          "30",
+          "51",
+          "42.3"
+        ],
+        [
+          "49",
+          "0.40",
+          "48",
+          "81",
+          "38.2"
+        ],
+        [
+          "49",
+          "0.60",
+          "72",
+          "122",
+          "32.8"
+        ],
+        [
+          "41",
+          "0.25",
+          "30",
+          "36",
+          "36.3"
+        ],
+        [
+          "41",
+          "0.40",
+          "48",
+          "57",
+          "33.4"
+        ],
+        [
+          "41",
+          "0.60",
+          "72",
+          "86",
+          "29.6"
+        ],
+        [
+          "32",
+          "0.25",
+          "30",
+          "30",
+          "29.5"
+        ],
+        [
+          "32",
+          "0.40",
+          "48",
+          "48",
+          "28.0"
+        ],
+        [
+          "32",
+          "0.60",
+          "72",
+          "72",
+          "26.0"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Useful collected energy: Q_useful = A * H * eta_day",
+    "Tank temperature rise: delta_T = Q_net / (m * c_p)",
+    "Collector efficiency: eta = 0.62 - 4.5 * (T_collector - T_ambient) / G",
+    "Evening cooling: T(t) = T_ambient + (T_0 - T_ambient) * exp(-t / tau), tau = m * c_p / (UA)",
+    "Refill mixing: T_after = (1 - f) * T_tank + f * T_cold",
+    "Shower dilution volume: V_shower = V_hot * (T_tank - T_cold) / (T_shower - T_cold)"
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved; the household, PET bottle collector, tank and shower scenario form a declared composite construction invented for illustration, and no named product is measured or judged.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be reproduced from the stated equations; no external dataset was used.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author reviewed and takes responsibility for the content.",
+    "license": "CC BY 4.0"
+  },
+  "references": [
+    {
+      "authors": "Duffie, J. A.; Beckman, W. A.; Blair, N.",
+      "year": 2020,
+      "title": "Solar Engineering of Thermal Processes, Photovoltaics and Wind",
+      "source": "Wiley",
+      "database": "wiley online library",
+      "source_site": "https://www.wiley.com/",
+      "url": "https://www.wiley.com/en-us/Solar+Engineering+of+Thermal+Processes%2C+Photovoltaics%2C+and+Wind%2C+5th+Edition-p-9781119540328"
+    },
+    {
+      "authors": "Kalogirou, S. A.",
+      "year": 2014,
+      "title": "Solar Energy Engineering: Processes and Systems",
+      "source": "Elsevier Academic Press",
+      "database": "elsevier",
+      "source_site": "https://www.elsevier.com/",
+      "url": "https://www.elsevier.com/books/solar-energy-engineering/kalogirou/978-0-12-397270-5"
+    },
+    {
+      "authors": "Incropera, F. P.; DeWitt, D. P.; Bergman, T. L.; Lavine, A. S.",
+      "year": 2007,
+      "title": "Fundamentals of Heat and Mass Transfer",
+      "source": "Wiley",
+      "database": "wiley online library",
+      "source_site": "https://www.wiley.com/",
+      "url": "https://www.wiley.com/en-us/Fundamentals+of+Heat+and+Mass+Transfer%2C+6th+Edition-p-9780471457282"
+    },
+    {
+      "authors": "Cengel, Y. A.; Ghajar, A. J.",
+      "year": 2020,
+      "title": "Heat and Mass Transfer: Fundamentals and Applications",
+      "source": "McGraw-Hill Education",
+      "database": "mcgraw hill",
+      "source_site": "https://www.mheducation.com/",
+      "url": "https://www.mheducation.com/highered/product/heat-mass-transfer-fundamentals-applications-cengel-ghajar.html"
+    },
+    {
+      "authors": "Goswami, D. Y.",
+      "year": 2015,
+      "title": "Principles of Solar Engineering",
+      "source": "Taylor and Francis CRC Press",
+      "database": "taylor and francis",
+      "source_site": "https://www.tandfonline.com/",
+      "url": "https://www.tandfonline.com/books/mono/10.1201/b18136/principles-solar-engineering-yogi-goswami"
+    },
+    {
+      "authors": "Tian, Y.; Zhao, C. Y.",
+      "year": 2013,
+      "title": "A review of solar collectors and thermal energy storage in solar thermal applications",
+      "source": "Applied Energy, Elsevier",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "url": "https://doi.org/10.1016/j.apenergy.2012.11.051"
+    },
+    {
+      "authors": "Halliday, D.; Resnick, R.; Walker, J.",
+      "year": 2014,
+      "title": "Fundamentals of Physics",
+      "source": "Wiley",
+      "database": "wiley online library",
+      "source_site": "https://www.wiley.com/",
+      "url": "https://www.wiley.com/en-us/Fundamentals+of+Physics%2C+10th+Edition-p-9781118230718"
+    },
+    {
+      "authors": "Buker, M. S.; Riffat, S. B.",
+      "year": 2015,
+      "title": "Solar assisted heat pump systems for low temperature water heating applications: A systematic review",
+      "source": "Renewable and Sustainable Energy Reviews, Elsevier",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "url": "https://doi.org/10.1016/j.rser.2014.11.017"
+    },
+    {
+      "authors": "Moran, M. J.; Shapiro, H. N.; Boettner, D. D.; Bailey, M. B.",
+      "year": 2018,
+      "title": "Fundamentals of Engineering Thermodynamics",
+      "source": "Wiley",
+      "database": "wiley online library",
+      "source_site": "https://www.wiley.com/",
+      "url": "https://www.wiley.com/en-us/Fundamentals+of+Engineering+Thermodynamics%2C+9th+Edition-p-9781119392037"
+    },
+    {
+      "authors": "IEA Solar Heating and Cooling Programme",
+      "year": 2024,
+      "title": "Solar Heat Worldwide 2024",
+      "source": "IEA SHC Programme",
+      "database": "iea shc",
+      "source_site": "https://www.iea-shc.org/",
+      "url": "https://www.iea-shc.org/solar-heat-worldwide"
+    }
+  ]
+}
