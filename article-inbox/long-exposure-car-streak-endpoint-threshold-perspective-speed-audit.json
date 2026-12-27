@@ -1,0 +1,236 @@
+{
+  "title": "The Fading Ends of a Car Streak: Endpoint Threshold and Perspective Bias in Long-Exposure Speed Estimates",
+  "slug": "long-exposure-car-streak-endpoint-threshold-perspective-speed-audit",
+  "discipline": "Physics",
+  "bncc": "EM13CNT205",
+  "journal": "Dragonfly Journal of Physics",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-27T03:13:44Z",
+  "article_type": "theoretical",
+  "abstract": "A long-exposure photograph seems to offer a simple speed measurement: divide the headlight streak length by the exposure time. The objective of this article is to audit two hidden shortenings in that recipe, namely endpoint threshold trimming and perspective scale mismatch between lanes. The method is a declared invented composite model of a car travelling at 45 kilometres per hour during a 0.50 second exposure, with calibration reference and travelled lane at different depths. Results show that perspective alone reduces the apparent speed to 30.0 kilometres per hour, endpoint trimming alone gives 37.8, and both together give only 25.2 kilometres per hour, or 56 percent of the declared truth. Sensitivity analysis covers exposure duration, lane depth, viewing angle, threshold range, and the body-envelope trap. The conclusion is that a light streak is thresholded, depth-dependent evidence rather than a ruler. Lane-matched calibration, threshold bracketing, and an interval report recover the truth within a stated uncertainty. This contribution offers a new framework for fair streak-based speed estimates in school investigations.",
+  "keywords": [
+    "long-exposure speed measurement",
+    "motion blur",
+    "camera calibration",
+    "perspective geometry",
+    "computer vision",
+    "measurement uncertainty"
+  ],
+  "classification": [
+    "Physics"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A long-exposure photograph of an avenue at dusk looks deceptively quantitative. Each headlight draws a bright ribbon across the frame. The ribbon has a measurable length in pixels. The camera records an exposure time in its metadata. Dividing a converted length by that time seems to give the car speed. School investigations often use exactly this recipe, and the arithmetic is genuinely simple. The problem is that the two inputs are not what they appear to be. The visible ribbon is shorter than the distance travelled during the full exposure. Its pixel length also belongs to a lane farther from the camera than the reference objects used for scale. This article asks how large those two hidden shortenings can be, and whether a student can correct them with declared, checkable steps.\n\nThe question matters because the errors are systematic rather than random. Random scatter invites averaging, and averaging is a sound response to noise. A bias that always shortens the streak, however, survives every repetition. Ten photographs taken the same wrong way agree with each other beautifully. They also agree on a speed that is far too low. Motion blur in a single photograph has long been treated as a record of camera and scene movement, not as a clean ruler laid along the road [1]. Research on motion deblurring likewise treats the blur kernel as something to be estimated, with its extent depending on brightness, saturation, and the chosen threshold [2]. Those cautions transfer directly to a classroom speed estimate. The streak end is not a physical edge of the car. It is the place where accumulated light falls below visibility.\n\nPerspective supplies the second shortening. A metre of road near the camera covers more pixels than a metre in a farther lane. Calibration references are usually convenient objects: a kerb, a crossing stripe, a parked car, a wall. Convenience quietly selects the near side of the street. The moving car, meanwhile, may travel in the far lane. Applying a near scale to a far streak converts pixels into too few metres. Camera calibration theory exists precisely because image scale depends on depth and on the internal geometry of the camera [3]. Multiple view geometry gives the same warning in projective form: equal world lengths do not project to equal image lengths at different depths [4]. A speed estimate that ignores lane depth therefore bakes geometry into the result while pretending to measure only motion.\n\nThis article develops a declared composite audit of that combined bias. The scenario is invented, with round numbers chosen for transparency. No avenue was photographed, no car was timed, and no driver was identified. A car travels at a declared true speed of 45 kilometres per hour. The nominal exposure lasts 0.50 seconds. The far lane sits 18 metres from the camera, while the calibration reference sits 12 metres away. A brightness threshold trims the effective exposure to 0.42 seconds. Each assumption is stated before it is used, so every result can be recomputed by hand. The objective is not to accuse any real measurement. The objective is to map how a plausible student procedure can lose almost half of a true speed.\n\nThe contribution is a new framework for reading light streaks as thresholded, depth-dependent evidence. First, the audit separates the perspective factor from the endpoint factor. Second, it shows that the two factors multiply rather than cancel. Third, it turns the correction into a short protocol that fits a school investigation. That protocol calibrates scale inside the travelled lane, brackets the streak endpoints at several brightness thresholds, and reports an interval instead of a single heroic number. The framework extends familiar uncertainty teaching, where a result without an uncertainty statement is incomplete [5]. It also follows the elementary discipline of error analysis, which asks which input dominates before refining any digit [6].\n\nThree findings preview the argument. Perspective alone turns 45 kilometres per hour into an apparent 30.0 kilometres per hour. Endpoint trimming alone gives an apparent 37.8 kilometres per hour. Together they give 25.2 kilometres per hour, only 56 percent of the declared truth. None of these numbers requires exotic equipment or dishonest reading. Each follows from a reasonable-looking shortcut applied to an invented but ordinary scene. The gap between a tidy classroom answer and a defensible answer is therefore a methods gap, not an arithmetic gap. Closing it costs one extra calibration photograph and a more honest endpoint rule.\n\nThe article proceeds in four moves. The theoretical background explains image formation during exposure, thresholded endpoints, and depth-dependent scale. The approach declares the composite model, its inputs, its selection criteria, and its comparison steps. The development section computes the bias ledger, tests sensitivity to exposure, lane, angle, and threshold, and states a corrected protocol with an uncertainty budget. The conclusion restates what a streak can and cannot certify. Throughout, the invented status of the scenario is kept explicit. Numbers illustrate a mechanism; they do not describe a real street, a real vehicle, or a real enforcement decision."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A camera image is an accumulation, not an instant. During exposure, each sensor pixel integrates light arriving from a changing scene. A stationary lamp deposits its energy in nearly the same pixels for the whole exposure. A moving headlight spreads the same kind of energy along a path. The resulting streak is therefore a time integral drawn in space. Its brightness at each position reflects how long the source illuminated that position, how bright the source was, and how the optics spread the light. Single-photograph deblurring research models this accumulation with a blur kernel whose shape encodes the motion path [1]. Motion deblurring from one image must infer that kernel from the blurred evidence itself [2]. For speed estimation, the kernel extent is the quantity of interest, yet it is never observed without a rule for where it ends.\n\nThe endpoint problem follows from the shape of the accumulated profile. A headlight is not a mathematical point. Its image is a small bright disk, widened by the lens point-spread function and sometimes by saturation. As the disk sweeps along the road, interior positions receive light for the full transit of the disk. Positions near the start and finish receive light for only part of that transit. Brightness therefore ramps up at one end of the streak and ramps down at the other. Any visible-end rule selects a brightness threshold on those ramps. A high threshold, chosen to avoid background glow, cuts deeply into both ramps. A low threshold keeps more of the ramps but also admits noise, reflections, and neighbouring lights. The measured length is thus a function of a display decision. Two honest readers using different thresholds measure different streaks in the same file.\n\nSaturation complicates the profile further. Headlights are far brighter than a dusk street, so central pixels may clip at the maximum recordable value. Clipping flattens the top of the profile and can widen the bright core through blooming or veiling glare. A threshold expressed as a fraction of peak brightness then behaves differently from the unsaturated case. The fraction refers to a clipped peak, not to the true optical peak. Endpoint positions shift outward or inward depending on exposure and processing. Consumer phones add tone mapping, noise reduction, and sometimes multi-frame merging on top of the optical signal. Each operation is designed for a pleasing picture. None is designed to preserve a metrological edge. A defensible school method must therefore treat endpoint location as an estimated quantity with a stated rule, not as a fact read from the screen.\n\nPerspective scale is the second theoretical pillar. In a pinhole model, image position is focal length multiplied by a ratio of world coordinates. For an object at depth Z, a world length L parallel to the image plane projects to a pixel length proportional to L divided by Z. The proportionality constant is the focal length expressed in pixels. Doubling the depth halves the pixel length of the same world length. Camera calibration estimates these internal parameters from known patterns so that image measurements can be converted back to world units [3]. Projective geometry generalises the point: lengths, ratios, and even parallelism are not preserved under perspective projection [4]. A road scene is a textbook case, because lanes lie at systematically different depths from a pavement viewpoint. Scale is therefore a property of a place in the scene, not a property of the photograph as a whole.\n\nThe depth dependence is easy to miss because the photograph looks flat. A crossing stripe near the camera and a lane marking far away appear in one plane. The eye reads pixel distances as if they were road distances. Yet the conversion factor changes continuously across the frame, even along a single lane that recedes into the distance. A streak that travels toward or away from the camera crosses regions of different scale during one exposure. Its pixel length then mixes motion with changing magnification. The cleanest school geometry keeps the car path roughly parallel to the image plane, at nearly constant depth. Even then, the calibration reference must share that depth. A reference at a different depth imports a known ratio error, equal to the ratio of the two depths.\n\nExposure time is the third pillar, and it is less solid than metadata suggests. The recorded shutter value is nominal, often rounded to a standard step. Mechanical and electronic shutters also have opening and closing transitions. Many phone sensors read out row by row, so different rows expose at slightly different times. This rolling shutter can skew fast motion and shift apparent positions. For a half-second exposure, a readout of a few tens of milliseconds is a small correction. For the endpoint ramps, however, the relevant comparison is different. The ramps occupy the time the headlight disk crosses its own width. That interval can be comparable to shutter transitions and readout delays. Nominal time is therefore an approximation to the effective integration time of the visible streak. The audit model captures this gap with a single declared effective time, shorter than the nominal value.\n\nUncertainty theory ties the pillars together. A measurement result should state the value, the uncertainty, and the conditions under which both hold [5]. Systematic effects deserve separate treatment from random scatter, because repetition does not reduce them. Error analysis teaching makes the same point with laboratory examples: identify the dominant contribution, correct what can be corrected, and carry the rest as uncertainty [6]. Applied here, perspective and endpoint trimming are correctable biases with estimable factors. Residual uncertainty remains in scale, endpoint placement, timing, and viewing angle. The honest output is consequently an interval with a stated correction chain. A single number quoted to three significant figures would claim knowledge the photograph does not contain.\n\nA final distinction separates a point streak from a body envelope. A headlight streak records the path of one bright point, trimmed by threshold. The blurred body of the car records something else: the union of all positions occupied by an extended object. That envelope length equals car length plus travel distance, before threshold effects. Using the whole smear as travel distance overestimates speed. Using only the bright headlight ribbon underestimates it. The two errors point in opposite directions, which tempts a false comfort that they might cancel. They cancel only by accident, for one car length, one speed, and one threshold. Theory gives no reason to expect cancellation. The audit therefore follows the headlight point streak, the quantity a student most plausibly measures, and treats the body envelope as a named trap."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with invented inputs. No photograph was taken for this article. No avenue, car, driver, or licence plate was observed. The scenario is a transparent teaching model with round numbers. Its purpose is to compare a naive student procedure with corrected variants under identical declared conditions. Every input is listed before use, and every output follows by arithmetic shown in the equations. Readers can substitute their own lane depths, exposure times, and thresholds. The structure of the bias, not the particular street, is the object of study.\n\nThe declared scene is deliberately ordinary. A phone camera stands on a pavement at dusk, looking across an avenue. The car travels in the far lane, parallel to the image plane, at a constant declared speed of 12.5 metres per second. That speed equals 45 kilometres per hour, a plausible urban limit. The nominal exposure is 0.50 seconds, long enough to draw a clear ribbon. The far lane centre lies 18 metres from the camera. A convenient calibration reference, such as a near kerb marking, lies 12 metres away. The focal length expressed in pixels is declared as 960 pixels. These choices are selection criteria for clarity, not claims about any real device or street.\n\nScale follows directly from the pinhole relation. Pixel scale equals focal length in pixels divided by depth. At 12 metres the scale is 80 pixels per metre. At 18 metres the scale is 53.3 pixels per metre. A ten-metre reference near the camera spans 800 pixels. The same ten metres in the far lane span about 533 pixels. The naive procedure measures the near reference, obtains 80 pixels per metre, and applies that scale to the far-lane streak. The corrected procedure calibrates inside the travelled lane, or multiplies by the depth ratio. The comparison isolates exactly one decision: where the scale was measured.\n\nThe endpoint model is equally explicit. The headlight disk and its optical spread create brightness ramps at both streak ends. The declared visibility threshold trims a total of 0.08 seconds from the nominal exposure, split between the two ends. Effective exposure is therefore 0.42 seconds in the base case. This is a composite stand-in for threshold choice, saturation, tone mapping, and shutter transitions. It is not a measurement of any phone. Sensitivity analysis varies effective time from 0.38 to 0.46 seconds. A separate sweep varies nominal exposure from 0.25 to 2.0 seconds while holding the trimming fixed. That sweep tests whether longer exposures dilute the endpoint error, as the model predicts.\n\nThe analysis procedure has five steps. Step one computes true travel distance from declared speed and nominal time. Step two converts travel to pixels at the far-lane scale, with and without endpoint trimming. Step three applies the naive near scale and nominal time to obtain the naive speed. Step four removes one bias at a time, giving perspective-only and threshold-only variants. Step five applies both corrections and attaches an uncertainty budget. Each step changes one factor, so the ledger attributes the total error without ambiguity. The protocol mirrors good deblurring practice, where kernel extent is estimated rather than assumed [7]. It also respects the lesson of hand-held camera deblurring, namely that the imaging chain shapes the blur it records [8].\n\nInclusion and exclusion criteria keep the model honest. Included effects are perspective scale, endpoint threshold, nominal versus effective time, viewing angle, and a first-order uncertainty budget. Excluded effects are lens distortion, atmospheric refraction, road gradient, and driver behaviour. Acceleration is discussed qualitatively but held at zero in the base case. Rolling shutter is treated as part of the effective-time composite rather than modelled row by row. These exclusions are declared so that readers do not mistake a teaching audit for a forensic reconstruction. A forensic setting would demand calibrated equipment, controlled references, and legal standards far beyond a school photograph. Nothing here certifies any real vehicle speed.\n\nData sources for the audit are the declared inputs themselves. No external dataset was used, and no image file exists to share. Reference works supply the theory of blur, calibration, geometry, and uncertainty. They do not supply the scenario numbers. That separation matters for reproducibility. Any reader with a calculator can rebuild every table from the approach section alone. If a reader prefers different inputs, the equations accept them directly. The audit is therefore a reusable calculation frame, not a report of observations.\n\nTwo comparison variants guard against overclaiming. The first variant asks what happens if the student calibrates in the correct lane but keeps a high endpoint threshold. The second asks what happens if endpoints are read generously but scale comes from the near kerb. Each variant still fails, but by a different amount and for a different reason. Comparing the variants shows that partial care is not half of full care in any simple sense. Because the factors multiply, fixing the larger factor first yields the larger gain. The development section quantifies that ordering and turns it into practical advice.\n\nThe corrected protocol proposed for classroom use has four elements. Calibrate scale with markings in the same lane as the car, at the same depth. Read endpoints at several declared brightness thresholds and record the spread. Prefer a longer exposure when traffic and safety allow, diluting fixed endpoint trimming. Report a speed interval with the correction chain stated, never a bare point value. Camera calibration literature supports the first element, since scale recovery depends on known geometry at the relevant depth [9]. Computer vision practice supports the second, treating image measurements as estimates inside a model rather than raw facts [10]. The audit tests whether these elements recover the declared truth within a stated uncertainty.\n\nA final design choice concerns significant figures and reporting discipline. Inputs carry two or three significant figures at most, so outputs are quoted to three figures only where the ledger needs them. Speeds appear as 25.2, 30.0, 37.8, and 45.0 kilometres per hour. Factors appear as 0.667, 0.84, and 0.56. The corrected interval rounds its half-width to about 1.2 kilometres per hour. This restraint is part of the method, not decoration after it. Extra digits would imply endpoint and scale knowledge that the declared model does not possess. Students copying the protocol should copy the restraint as faithfully as the equations. A measurement claim is the value, the interval, and the chain of decisions together."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Results begin with the declared truth. At 12.5 metres per second for 0.50 seconds, the headlight point travels 6.25 metres. At the far-lane scale of 53.3 pixels per metre, a perfect streak would span about 333 pixels. Endpoint trimming shortens the effective time to 0.42 seconds. The visible streak therefore records 5.25 metres of travel, spanning 280 pixels. That 280-pixel ribbon is the evidence a student actually measures. Everything that follows is a story about converting those pixels back into metres and seconds. The evidence is not lying. The conversion rules decide whether the answer is honest.\n\nThe naive procedure applies the near scale of 80 pixels per metre. Dividing 280 pixels by 80 gives 3.50 metres. Dividing by the nominal 0.50 seconds gives 7.0 metres per second. Converted, the naive speed is 25.2 kilometres per hour. The declared truth is 45 kilometres per hour. The shortfall is 19.8 kilometres per hour, or 44 percent. A student reporting 25 kilometres per hour for a car travelling at the limit would draw exactly the wrong conclusion about compliance. The error is not caused by careless pixel counting. Counting the same 280 pixels more precisely changes nothing. Both conversion factors are biased in the same direction, and precision cannot repair bias.\n\nRemoving one bias at a time reveals the ledger. Correcting perspective only, while keeping the trimmed endpoints, converts 280 pixels at 53.3 pixels per metre to 5.25 metres. Dividing by nominal time gives 37.8 kilometres per hour. Correcting endpoints only, while keeping the near scale, treats the streak as 6.25 metres at the wrong scale. That path gives 30.0 kilometres per hour. The perspective factor is 12 divided by 18, or 0.667. The endpoint factor is 0.42 divided by 0.50, or 0.84. Their product is 0.56, matching the naive ratio of 25.2 to 45. The evidence shows multiplication, not addition, of fractional losses. Adding 33 percent and 16 percent would predict a 49 percent loss. The true combined loss is 44 percent, because the second factor acts on what the first factor left.\n\nThe ordering of corrections carries practical weight. Fixing perspective first recovers 12.6 kilometres per hour, from 25.2 to 37.8. Fixing endpoints first recovers only 4.8 kilometres per hour, from 25.2 to 30.0. A teacher with limited lesson time should therefore teach lane-matched calibration before endpoint refinement. That priority is invisible if both errors are lumped together as generic inaccuracy. The ledger format makes the priority explicit and quantitative. It also protects students from a common consolation. A result can be repeatable, neatly tabulated, and still wrong by a factor that matters. Repeatability certifies the procedure, not the physics.\n\nSensitivity to true speed is linear and unforgiving. At a declared 30 kilometres per hour, the naive procedure reports 16.8. At 45 it reports 25.2, and at 60 it reports 33.6. The ratio stays at 0.56 while the absolute gap grows with speed. Faster traffic therefore produces larger absolute errors under the same flawed method. A class comparing a quiet street with a fast avenue could even rank the streets correctly while misjudging both speeds badly. Ranking success would then disguise calibration failure. This is a general measurement lesson in miniature. Monotonic agreement with truth is weaker evidence than it feels. Only a known reference, or a corrected model, tests the scale of an instrument.\n\nExposure choice changes the endpoint factor in a predictable way. Holding trimming fixed at 0.08 seconds, a 0.25-second exposure keeps only 68 percent of travel in the visible streak. The base 0.50-second exposure keeps 84 percent. A 1.0-second exposure keeps 92 percent, and 2.0 seconds keeps 96 percent. Longer exposure dilutes a fixed endpoint loss, exactly as the ramp model predicts. The gain is not free, however. Longer exposures invite camera shake, overlapping vehicles, and saturated ribbons that merge across lanes. Hand-held deblurring research exists because long exposures rarely stay clean outside a tripod [8]. The practical sweet spot for a school investigation is therefore moderate: long enough to dilute trimming, short enough to keep one car isolated. Declaring the chosen exposure and its trimming assumption matters more than chasing the longest possible ribbon.\n\nLane depth sensitivity is equally direct. If the car travels at 12 metres, matching the reference, the perspective factor is 1.00 and naive scale is fair. At 15 metres the factor falls to 0.80. At 18 metres it falls to 0.667. A student who calibrates on the near kerb and measures the far lane chooses the worst cell in that table. Calibrating with lane markings in the travelled lane moves the measurement to the first cell. Road markings have the further virtue of lying in the same plane as the motion. Their known spacing, where a standard spacing can be verified locally, converts pixels at the correct depth. Where spacing cannot be verified, a measured reference placed safely at the lane edge serves the same purpose. Safety governs the choice: no calibration object justifies standing in traffic.\n\nViewing angle adds a third, smaller factor. If the car path is not parallel to the image plane, only the component across the view draws the streak. At 10 degrees from parallel, the cosine factor is 0.985, a 1.5 percent loss. At 20 degrees the factor is 0.940, a 6 percent loss. Angle error is secondary in the base geometry, but it grows quickly for a viewpoint near a bend or junction. It also couples with perspective, because a receding path changes depth during exposure. The audit holds angle at zero in the base case and treats it as a sensitivity term. A careful class can estimate angle from the road direction in the frame. Even a rough angle estimate beats assuming parallelism at a visibly oblique viewpoint.\n\nThreshold sensitivity sets the honest interval. Suppose the measured streak is fixed at 280 pixels and scale is corrected to the far lane. The recorded travel is then 5.25 metres. If effective time might plausibly range from 0.38 to 0.46 seconds, speed ranges from 49.7 down to 41.1 kilometres per hour. The declared truth, 45, sits inside that interval. Reporting the interval is not vagueness; it is the correct summary of endpoint knowledge. Reading endpoints at several brightness fractions gives students an empirical handle on that range. A low threshold lengthens the streak and lowers the implied trimming. A high threshold does the opposite. The spread across thresholds becomes data, not embarrassment. Deblurring methods formalise the same idea by estimating kernel extent with regularisation rather than by eye [7].\n\nThe body-envelope trap deserves its own warning. The declared car is 4.4 metres long. Its blurred body envelope spans car length plus travel, about 10.65 metres before threshold effects. A student who measures the whole smear and divides by exposure obtains about 76.7 kilometres per hour at correct scale. That overestimate is as wrong as the naive underestimate, in the opposite direction. Worse, mixing envelope length with near scale gives about 51.1 kilometres per hour, deceptively close to the truth. Two errors nearly cancel there by accident. A class could celebrate that agreement and learn exactly the wrong lesson. Naming the trap in advance prevents the celebration. Point streaks and body envelopes answer different questions, and only the point streak tracks travel distance.\n\nAcceleration and rolling shutter bound the model from the other side. A car accelerating at 1 metre per second squared changes speed by 0.5 metres per second during the base exposure. The streak then records average speed over the interval, not entry or exit speed. Endpoint ramps also become asymmetric, because the disk crosses its width faster at the end. Rolling readout of a few tens of milliseconds shifts rows in time and can tilt the ribbon. Neither effect rescues the naive procedure. Both add structure that a single division cannot represent. Their role in the audit is to mark the boundary of the simple model. Inside that boundary, corrections recover the truth. Outside it, the honest move is to widen the interval or choose a better instrument.\n\nThe corrected protocol can now be stated with its uncertainty budget. Lane-matched calibration removes the 0.667 perspective factor. Threshold bracketing estimates effective time instead of assuming the nominal value. Applying both corrections to the base case returns exactly 45 kilometres per hour, by construction. Residual relative uncertainties are declared as 1.5 percent for scale, 2.0 percent for endpoints, 1.0 percent for timing, and 0.5 percent for angle. Combined in quadrature, they give about 2.7 percent. The corrected result is therefore 45 plus or minus about 1.2 kilometres per hour. That statement is weaker than a bare 45.0 and far more useful. It tells a reader what the photograph can support and where further effort would pay.\n\nComparison with the naive report shows the educational stakes. Naive practice reports 25.2 kilometres per hour with no uncertainty and no correction chain. Corrected practice reports an interval near the truth with every factor declared. The difference is not mathematical sophistication. Both use one division. The difference is respect for how the image was formed: accumulation over time, thresholded visibility, and depth-dependent scale. Calibration theory, projective geometry, and uncertainty practice each contribute one piece of that respect [3][4][5]. A school investigation that teaches those pieces through one avenue photograph has done serious physics. It has also taught why enforcement-grade speed measurement uses calibrated, purpose-built instruments rather than a pleasing night picture."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this audit was to test a familiar classroom recipe. A long-exposure car streak was converted to speed with a near reference scale and nominal exposure time. The method was a declared composite model with invented inputs. Perspective scale, endpoint threshold, effective time, viewing angle, and uncertainty were separated factor by factor. Results show that the naive recipe reports 25.2 kilometres per hour for a declared truth of 45. Perspective contributes a factor of 0.667 and endpoint trimming a factor of 0.84. Their product, 0.56, explains the full shortfall without invoking careless measurement.\n\nThe conclusion is that a light streak is thresholded, depth-dependent evidence, not a ruler. Its visible ends mark a brightness decision on fading ramps. Its pixel length belongs to the depth of the travelled lane. Correcting scale inside that lane recovers more speed than refining endpoints first. Bracketing endpoints at several thresholds turns hidden trimming into a stated interval. Longer exposure dilutes fixed trimming, while oblique viewing adds a cosine loss. The body envelope must never be confused with the headlight point streak. Each rule follows from image formation, calibration geometry, and uncertainty practice.\n\nThe corrected protocol is short enough for a school investigation. Calibrate with markings or a safe reference at the travelled depth. Read endpoints under declared thresholds and keep the spread. State exposure, angle, and every correction factor beside the result. Report speed as an interval, here 45 plus or minus about 1.2 kilometres per hour. That interval honestly reflects scale, endpoint, timing, and angle uncertainty. It also shows students where better evidence would narrow the answer.\n\nThis contribution offers a new framework for fair streak-based speed estimates. The framework separates correctable bias from residual uncertainty. It warns that repeatability can certify a flawed procedure. It also explains why accidental cancellation between envelope length and wrong scale must not be celebrated. Future classroom work could compare threshold brackets across phones and exposures. Such comparisons would test the effective-time model against real devices. Until then, the declared audit stands as a transparent warning. Measure the lane you claim, threshold the ends you report, and let the interval tell the truth.\n\nThe same discipline protects any long-exposure speed claim outside school. A journalist, a residents association, or a curious cyclist might photograph traffic at dusk. Their streak length, exposure time, lane depth, and endpoint rule still decide the answer. Perspective bias does not care who holds the phone. Endpoint trimming does not vanish because the cause is worthy. Reporting the correction chain lets readers judge the speed interval for themselves. It also prevents a dramatic ribbon of light from masquerading as enforcement evidence. Honest intervals may look less decisive than a single number. They are, however, the only decisive statement the photograph can support.\n\nFor teaching, the audit turns one attractive image into four linked lessons. Motion becomes distance accumulated over a declared time. Brightness becomes a thresholded record with fading ends. Perspective becomes a scale that changes with lane depth. Uncertainty becomes an interval that survives honest scrutiny. Students who master those links can audit the next measurement claim they meet. That transfer, from one invented avenue to everyday evidence, is the real return on the exercise. The streak still glows, the arithmetic still fits on one page, and the conclusion finally matches the physics that made the picture."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Declared bias ledger for the invented long-exposure car streak, removing one factor at a time.",
+      "source": "Computed from declared speed 45 km/h, nominal exposure 0.50 s, effective exposure 0.42 s, near scale 80 px/m and far-lane scale 53.3 px/m.",
+      "rows": [
+        [
+          "Procedure",
+          "Scale used (px/m)",
+          "Time used (s)",
+          "Apparent speed (km/h)",
+          "Share of truth"
+        ],
+        [
+          "Naive: near scale, nominal time",
+          "80",
+          "0.50",
+          "25.2",
+          "0.56"
+        ],
+        [
+          "Perspective corrected only",
+          "53.3",
+          "0.50",
+          "37.8",
+          "0.84"
+        ],
+        [
+          "Endpoint corrected only",
+          "80",
+          "0.42",
+          "30.0",
+          "0.667"
+        ],
+        [
+          "Both corrections applied",
+          "53.3",
+          "0.42",
+          "45.0",
+          "1.00"
+        ]
+      ]
+    },
+    {
+      "caption": "Sensitivity of the visible streak share to exposure, lane depth and viewing angle in the declared model.",
+      "source": "Computed with fixed endpoint trimming of 0.08 s, reference depth 12 m, and cosine angle factor.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Values tested",
+          "Visible share or factor",
+          "Reading"
+        ],
+        [
+          "Nominal exposure (s)",
+          "0.25 / 0.50 / 1.0 / 2.0",
+          "0.68 / 0.84 / 0.92 / 0.96",
+          "Longer exposure dilutes trimming"
+        ],
+        [
+          "Lane depth (m)",
+          "12 / 15 / 18",
+          "1.00 / 0.80 / 0.667",
+          "Farther lane, smaller pixel scale"
+        ],
+        [
+          "Angle from parallel (degrees)",
+          "0 / 10 / 20",
+          "1.000 / 0.985 / 0.940",
+          "Oblique view shortens the streak"
+        ],
+        [
+          "True speed (km/h)",
+          "30 / 45 / 60",
+          "Naive 16.8 / 25.2 / 33.6",
+          "Absolute gap grows with speed"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "True travel: d = v * t_nominal = 12.5 * 0.50 = 6.25 m",
+    "Pixel scale at depth Z: s = f_px / Z, with f_px = 960 px; s_near = 960 / 12 = 80 px/m and s_far = 960 / 18 = 53.3 px/m",
+    "Visible streak: L_px = v * t_effective * s_far = 12.5 * 0.42 * 53.3 = 280 px",
+    "Naive speed: v_naive = (L_px / s_near) / t_nominal = (280 / 80) / 0.50 = 7.0 m/s = 25.2 km/h",
+    "Perspective factor: Z_reference / Z_lane = 12 / 18 = 0.667",
+    "Endpoint factor: t_effective / t_nominal = 0.42 / 0.50 = 0.84; combined factor = 0.667 * 0.84 = 0.56",
+    "Corrected speed: v = (L_px / s_far) / t_effective = (280 / 53.3) / 0.42 = 12.5 m/s = 45 km/h",
+    "Combined relative uncertainty: sqrt(1.5^2 + 2.0^2 + 1.0^2 + 0.5^2) = 2.7 percent, about 1.2 km/h at 45 km/h"
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved; the avenue, car and photograph are a declared invented teaching scenario, and no real vehicle, driver or licence plate was observed or identified.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; no external dataset or image file was used.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "license": "CC BY 4.0"
+  },
+  "references": [
+    {
+      "authors": "Fergus, R.; Singh, B.; Hertzmann, A.; Roweis, S. T.; Freeman, W. T.",
+      "year": 2006,
+      "title": "Removing camera shake from a single photograph",
+      "source": "ACM Transactions on Graphics",
+      "database": "acm",
+      "source_site": "https://dl.acm.org/",
+      "url": "https://dl.acm.org/"
+    },
+    {
+      "authors": "Shan, Q.; Jia, J.; Agarwala, A.",
+      "year": 2008,
+      "title": "High-quality motion deblurring from a single image",
+      "source": "ACM Transactions on Graphics",
+      "database": "acm",
+      "source_site": "https://dl.acm.org/",
+      "url": "https://dl.acm.org/"
+    },
+    {
+      "authors": "Zhang, Z.",
+      "year": 2000,
+      "title": "A flexible new technique for camera calibration",
+      "source": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "database": "ieee",
+      "source_site": "https://ieeexplore.ieee.org/",
+      "url": "https://ieeexplore.ieee.org/"
+    },
+    {
+      "authors": "Hartley, R.; Zisserman, A.",
+      "year": 2004,
+      "title": "Multiple View Geometry in Computer Vision",
+      "source": "Cambridge University Press",
+      "database": "cambridge university press",
+      "source_site": "https://www.cambridge.org/",
+      "url": "https://www.cambridge.org/"
+    },
+    {
+      "authors": "Joint Committee for Guides in Metrology",
+      "year": 2008,
+      "title": "Evaluation of measurement data: Guide to the expression of uncertainty in measurement",
+      "source": "BIPM",
+      "database": "bipm",
+      "source_site": "https://www.bipm.org/",
+      "url": "https://www.bipm.org/"
+    },
+    {
+      "authors": "Taylor, J. R.",
+      "year": 1997,
+      "title": "An Introduction to Error Analysis: The Study of Uncertainties in Physical Measurements",
+      "source": "University Science Books",
+      "database": "university science books",
+      "source_site": "https://www.uscibooks.com/",
+      "url": "https://www.uscibooks.com/"
+    },
+    {
+      "authors": "Kupyn, O.; Budzan, V.; Mykhailych, M.; Mishkin, D.; Matas, J.",
+      "year": 2018,
+      "title": "DeblurGAN: Blind motion deblurring using conditional adversarial networks",
+      "source": "Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition",
+      "database": "ieee",
+      "source_site": "https://ieeexplore.ieee.org/",
+      "url": "https://ieeexplore.ieee.org/"
+    },
+    {
+      "authors": "Su, S.; Delbracio, M.; Wang, J.; Sapiro, G.; Heidrich, W.; Wang, O.",
+      "year": 2017,
+      "title": "Deep video deblurring for hand-held cameras",
+      "source": "Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition",
+      "database": "ieee",
+      "source_site": "https://ieeexplore.ieee.org/",
+      "url": "https://ieeexplore.ieee.org/"
+    },
+    {
+      "authors": "Tsai, R. Y.",
+      "year": 1987,
+      "title": "A versatile camera calibration technique for high-accuracy 3D machine vision metrology using off-the-shelf TV cameras and lenses",
+      "source": "IEEE Journal on Robotics and Automation",
+      "database": "ieee",
+      "source_site": "https://ieeexplore.ieee.org/",
+      "url": "https://ieeexplore.ieee.org/"
+    },
+    {
+      "authors": "Szeliski, R.",
+      "year": 2022,
+      "title": "Computer Vision: Algorithms and Applications",
+      "source": "Springer",
+      "database": "springer",
+      "source_site": "https://link.springer.com/",
+      "url": "https://link.springer.com/"
+    }
+  ]
+}
