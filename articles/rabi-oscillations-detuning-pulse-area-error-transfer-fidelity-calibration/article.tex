@@ -1,0 +1,298 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Physics (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-Ay8Dgzbq6pTu
+% Published: 27 December 2026, 01:15 UTC (GMT) (2026-12-27T01:15:46Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHYSICS}
+\fancyhead[R]{\small\sffamily\color{dggray}Research}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Rabi oscillations under detuning and pulse-area error: transfer probability and calibration tolerances},pdfauthor={Dragonfly Journal of Physics},
+  pdfsubject={Dragonfly Journal of Physics},pdfkeywords={Rabi oscillations, detuning, pulse area, qubit calibration, two-level system, gate fidelity}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHYSICS\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Research\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Rabi oscillations under detuning and pulse-area error: transfer probability and calibration tolerances\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 27 December 2026, 01:15 UTC (GMT)\par}
+
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this study is to quantify Rabi oscillation errors from detuning and pulse-area miscalibration for a driven two-level system. The method evaluates the exact transition probability for a ten-megahertz resonant drive, with detuning up to three times the Rabi frequency and pulse-area errors from one to ten percent. The results show maximum transfer falling as a Lorentzian in detuning, reaching one half when detuning equals the drive, while generalized frequency rises in quadrature. Detuning at one tenth of the Rabi frequency costs about one percent fidelity, whereas a one-percent pulse-area error costs only about 0.025 percent. Frequency accuracy therefore dominates amplitude accuracy at realistic calibration levels. The conclusion is that transition frequency should be recalibrated more often than pulse amplitude, and that stronger drives buy detuning robustness until leakage intervenes. This map contributes a reproducible baseline for qubit rotation calibration across trapped-ion, superconducting and atomic platforms in modern quantum laboratories.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} Rabi oscillations, detuning, pulse area, qubit calibration, two-level system, gate fidelity}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-Ay8Dgzbq6pTu} (\url{https://andradepsa.github.io/dragonfly-physics/articles/rabi-oscillations-detuning-pulse-area-error-transfer-fidelity-calibration/})\\[3pt]
+\textbf{Published:} 27 December 2026, 01:15 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Rabi oscillations under detuning and pulse-area error: transfer probability and calibration tolerances. Dragonfly Journal of Physics. Published 27 December 2026, 01:15 UTC (GMT). \texttt{Dragonfly-Ay8Dgzbq6pTu}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A two-level atom driven by a resonant oscillating field does not settle into a steady mixture. Its population swings periodically between the lower and upper states. Energy flows from field to atom, then back from atom to field. This coherent exchange is a Rabi oscillation \cite{ref1}. It is the elementary motion behind magnetic resonance, laser spectroscopy, and quantum gates. Every qubit rotation, however elaborate the hardware, reduces at heart to this swing. Understanding its response to detuning and pulse error is therefore foundational.
+
+The oscillation frequency on resonance is the Rabi frequency. It grows in proportion to the driving field amplitude. A stronger drive rotates the state faster. The time needed to invert the population completely is the pi-pulse time. Half that duration creates an equal superposition. These two operations, inversion and superposition, are the alphabet of coherent control. Calibration of any quantum device begins by measuring them \cite{ref1}\cite{ref2}.
+
+Real drives are never perfectly resonant or perfectly calibrated. The drive frequency drifts from the transition frequency. That mismatch is detuning. Field amplitude varies with power, alignment, and time. Pulse duration carries timing error. Each imperfection distorts the swing in a characteristic way. Detuning makes oscillation faster but incomplete. Amplitude error makes inversion imperfect even on resonance. Distinguishing these signatures from data is a daily laboratory task \cite{ref2}\cite{ref3}.
+
+The problem addressed here is quantitative. How much population transfer survives a given detuning? How fast does the incomplete oscillation run? How large an amplitude error can a pi pulse tolerate? Which error dominates at realistic calibration levels? These questions have exact answers in the two-level model. Yet they are often answered by rule of thumb. Rules of thumb hide the sharp thresholds that matter for high-fidelity gates. A one-percent error budget demands numbers, not impressions.
+
+The objective of this study is to compute those numbers for a representative drive. The resonant Rabi frequency is fixed at ten megahertz. Detuning ranges from zero to three times that frequency. Pulse-area errors range from one to ten percent. The method evaluates exact transition probabilities from the driven two-level solution. Results tabulate maximum transfer, generalized frequency, and first-maximum time. The contribution is a calibration map linking error size to fidelity loss.
+
+The same mathematics spans an enormous range of platforms. Nuclear spins in magnetic resonance nutate at kilohertz rates. Trapped ions rotate under laser or microwave drives at megahertz rates. Superconducting qubits respond to microwave pulses in nanoseconds. Optical transitions in atoms oscillate far faster still. The dimensionless ratios studied here transfer across all of them. Only the clock speed changes; the error geometry does not \cite{ref4}\cite{ref5}.
+
+Three cautions frame the analysis. First, the two-level model ignores leakage to other states. Real qubits have higher levels that strong drives can populate. Second, decoherence damps the oscillation envelope over time. The present calculation isolates coherent errors from that damping. Third, the drive is treated as classical and monochromatic. Quantum field fluctuations and pulse shaping modify details. Shaped pulses, in fact, exist precisely to soften the sensitivities quantified here.
+
+The article proceeds in four steps. Theoretical background derives the transition probability and its detuning dependence. The method fixes parameters, grids, and fidelity criteria. Results quantify detuning tolerance, pulse-area tolerance, and their interaction. The conclusion converts the map into calibration rules. A reader should finish able to predict fidelity loss from a measured detuning or amplitude drift. That predictive ability is the practical goal.
+
+Historical perspective explains the durability of the model. Rabi introduced the rotating-field solution for magnetic resonance in the 1930s. The rotating-wave approximation made the problem exactly soluble. Later work extended the picture to dressed atoms and resonance fluorescence. Quantum computing then turned a spectroscopic tool into a control primitive. Few equations in physics serve so many generations of experiment. Their simplicity is a feature, not a limitation, for calibration purposes \cite{ref1}\cite{ref2}\cite{ref5}.
+
+A concrete scenario shows why the map matters. A qubit calibrated in the morning drifts by afternoon. Its transition frequency shifts under flux noise or temperature change. Gates continue with the old drive frequency. Each pi pulse now transfers slightly less population. Errors accumulate across a circuit of hundreds of gates. Knowing the drift-to-fidelity conversion sets recalibration intervals. Guessing that interval wastes either time or fidelity.
+
+The reverse scenario is equally instructive. Amplitude drift from amplifier gain changes pulse area. The same circuit tolerates percent-level gain drift easily. Recalibrating amplitude hourly while frequency drifts unchecked misallocates effort. The quantitative ranking in this article prevents that mistake. It converts intuition about stability into comparable fidelity units. Laboratories can then schedule calibrations by measured drift rates.
+
+Quantum error correction raises the stakes for these numbers. Fault-tolerant operation needs physical gate errors below a threshold. That threshold sits near one percent for surface codes. A single detuning error at ratio 0.1 consumes the whole budget. Calibration is therefore not housekeeping; it is part of the error-correction stack. Maps like this one connect device physics to code requirements. They show which drifts a code can absorb and which it cannot.
+
+The analysis also serves teaching. Students often meet Rabi oscillation as a formula to memorize. Error analysis turns that formula into an instrument. Predicting a measured flop contrast from a known detuning is satisfying. It demonstrates that quantum mechanics makes quantitative, falsifiable claims. Few undergraduate topics connect theory to laboratory so directly.
+
+Scope is deliberately narrow and deep. One drive strength, two error types, exact formulas. Sensitivity analysis shows how conclusions move with parameters. Narrow scope keeps every claim checkable. Depth comes from following consequences into circuit fidelity. That combination suits a calibration baseline.
+
+The payoff is a shared language between physicists and engineers. Detuning ratio and pulse-area error mean the same in every laboratory. Fidelity loss computed from them needs no platform translation. Shared language accelerates comparison across competing hardware. It also exposes exaggerated claims quickly. Numbers that cannot survive the map should not survive review.
+
+Readers pressed for time can take one sentence away. Keep detuning under a tenth of the drive and percent-level amplitude errors will not be the problem.
+
+Agreement between theory, control, and measurement is the thread running through every section that follows.
+
+\section{Theoretical Background}
+The driven two-level system is described in a frame rotating with the drive. In that frame, the effective field has two components. One component, proportional to detuning, points along the quantization axis. The other, proportional to drive amplitude, points transverse to it. The state vector precesses around the tilted effective field. That precession is the Rabi oscillation viewed geometrically. On resonance the effective field is purely transverse. Precession then carries the state fully between poles of the Bloch sphere \cite{ref2}.
+
+Detuning tilts the precession axis toward the pole. The state cone no longer reaches the opposite pole. Maximum population transfer therefore falls below unity. At the same time, precession around the longer effective field speeds up. Oscillation becomes faster and shallower together. That paired signature identifies detuning in experimental data. Amplitude error, by contrast, changes speed without tilting the axis. The two errors are distinguishable if frequency and contrast are both measured \cite{ref3}.
+
+The exact transition probability captures both effects. Starting in the lower state, the upper-state probability oscillates sinusoidally. Its amplitude is the squared ratio of Rabi frequency to generalized Rabi frequency. The generalized frequency combines drive and detuning in quadrature. Its square equals the Rabi frequency squared plus detuning squared. The sine argument advances at half the generalized frequency. Every result in this article follows from that one formula. Its derivation needs only the rotating-wave approximation \cite{ref1}\cite{ref2}.
+
+On resonance the formula reduces to the familiar form. Probability equals the sine squared of half the pulse area. Pulse area is Rabi frequency multiplied by duration. An area of pi gives complete inversion. An area of pi over two gives an equal superposition. An area of two pi returns the state to its start, with a sign change. Gate calibration is the art of hitting those areas precisely. Timing and amplitude enter only through their product \cite{ref3}.
+
+Off resonance, maximum transfer follows a Lorentzian in detuning. When detuning equals the Rabi frequency, maximum transfer is one half. When detuning is twice as large, it falls to one fifth. At three times, only one tenth of the population ever transfers. The Lorentzian width is set by drive strength itself. Stronger drives tolerate larger absolute detuning. That tolerance is one reason fast gates use strong drives. Speed and robustness arrive together, until leakage intervenes \cite{ref4}.
+
+The dressed-atom picture reframes the same physics energetically. Drive and atom form combined states split by the generalized Rabi frequency. Fluorescence from those states shows sidebands at that splitting. The Mollow triplet is the spectroscopic face of Rabi oscillation. Measuring sideband separation therefore measures the generalized frequency. Time-domain flopping and frequency-domain splitting must agree. Their consistency checks calibration across very different instruments \cite{ref4}\cite{ref5}.
+
+Decoherence adds an envelope to the ideal oscillation. Relaxation returns population toward equilibrium. Dephasing randomizes the phase between states. Together they damp contrast over a coherence time. Gate operations must finish well inside that time. The present study separates coherent miscalibration from decoherence. In practice both erode fidelity and must be budgeted together. A calibration map for coherent errors tells how much budget remains for damping.
+
+Leakage is the other boundary of the model. A real qubit is an anharmonic oscillator with more than two levels. Strong or fast drives couple the computational states to higher ones. Population that leaks does not return on schedule. Pulse shaping suppresses spectral components at leakage transitions. The two-level thresholds below therefore apply to shaped, leakage-aware drives. They state the coherent-error floor, not the total error. Recognizing that floor prevents over-attributing infidelity to decoherence.
+
+Composite pulses offer a further escape from simple sensitivities. Sequences of rotations with chosen phases cancel leading errors. Detuning and amplitude errors can both be compensated to high order. The price is longer total duration and more decoherence exposure. Whether compensation pays depends on the error budget. Quantifying uncompensated sensitivity, as here, informs that decision. One cannot judge a correction without knowing the size of the error corrected \cite{ref2}\cite{ref3}.
+
+The Bloch-sphere picture deserves explicit statement for intuition. Population difference is the vertical coordinate of the state vector. Coherence between states forms the horizontal components. Resonant drive rotates the vector around a horizontal axis. Detuning tilts that axis upward. Rotation around a tilted axis traces a cone missing the south pole. Cone geometry explains incomplete transfer without any algebra. It also explains why phase errors accompany detuning. The final state carries an azimuthal offset as well \cite{ref2}\cite{ref3}.
+
+Phase error is the hidden companion of population error. A detuned pi pulse leaves residual coherence with a definite phase. Subsequent gates interfere with that residue unpredictably. Fidelity loss therefore exceeds the population shortfall alone. Average gate fidelity accounts for both effects. Population transfer, used here, is a transparent proxy. It understates total harm slightly, never overstates it. Calibration targets derived from it are conservative in the right direction.
+
+Ramsey interferometry measures detuning through the same phase accumulation. Two pi-over-two pulses bracket a free-evolution interval. Fringe frequency during that interval equals detuning directly. The method converts frequency error into a countable oscillation. Its precision improves with longer interrogation and more repetitions. Every calibration cycle in a quantum processor uses this principle. Rabi flopping sets pulse area; Ramsey fringes set frequency. Together they pin down the rotation completely \cite{ref6}.
+
+Drive noise converts deterministic errors into statistical ones. Amplitude noise broadens the distribution of pulse areas. Frequency noise broadens the distribution of detunings. Average fidelity then depends on noise spectra, not single values. The deterministic map still applies point by point. Averaging its quadratic losses over measured noise gives the budget. Quiet electronics and stable references pay quadratic dividends.
+
+The rotating-wave approximation itself has limits worth stating. It neglects counter-rotating terms oscillating at twice the drive frequency. Those terms shift the resonance slightly, the Bloch--Siegert shift. At drive strengths far below transition frequency, the shift is negligible. Ultrastrong coupling regimes violate that condition. Qubit drives normally remain safely inside the approximation. Naming the approximation marks where the map stops.
+
+\section{Method}
+The method is an analytic parameter study of the exact two-level solution \cite{ref1}\cite{ref2}. No experiment was performed and no data were fitted. Transition probabilities are evaluated on controlled grids of detuning and pulse area. This isolates coherent calibration errors from decoherence and leakage. Every number follows from the stated formula and parameters. A reader can reproduce the tables with a hand calculator. Reproducibility is essential for a calibration reference.
+
+The first step fixes the drive strength. Resonant Rabi frequency divided by two pi equals ten megahertz. That value suits trapped-ion and superconducting platforms alike. The corresponding pi-pulse duration is fifty nanoseconds. A pi-over-two pulse takes twenty-five nanoseconds. All times scale inversely with drive strength. Results stated as ratios therefore transfer to other platforms. Absolute times are given for concreteness, not as universal claims.
+
+The second step selects detuning values. The ratio of detuning to Rabi frequency takes values 0, 0.5, 1, 2, and 3. This grid spans full transfer through strongly suppressed transfer. Finer values near zero resolve the high-fidelity region. Detunings of 0.1 and 0.2 times the Rabi frequency receive separate treatment. Those small ratios matter most for gate error budgets. Large ratios matter for spectroscopy and for identifying far-off-resonant drives \cite{ref3}.
+
+The third step computes three quantities at each detuning. Maximum transfer probability follows the Lorentzian amplitude factor. Generalized Rabi frequency follows the quadrature sum. Time of first maximum follows from half a generalized period. A fourth quantity evaluates transfer at the fixed fifty-nanosecond pi time. That quantity models a calibrated pulse suffering unexpected detuning. It differs from maximum transfer because timing is no longer optimal. Comparing the two separates detuning physics from timing mismatch.
+
+Pulse-area errors form the fourth step. Fractional errors of one, two, five, and ten percent are evaluated on resonance. Transfer probability follows the sine-squared area law. The small-error approximation is compared with the exact value. Agreement validates the quadratic error scaling used in budgets. A combined-error check then applies detuning and area error together. It tests whether individual losses simply add. Criteria for acceptable fidelity were fixed before inspecting results.
+
+Fidelity criteria translate probabilities into design language. Transfer above 99.9 percent is called excellent. Above 99 percent is called good. Above 95 percent is called marginal for gate purposes. Below that, recalibration is required rather than tolerated. These thresholds mirror fault-tolerance discussions without claiming a specific code. Fixing them in advance prevents favourable redefinition. Each result states which criterion it meets or misses.
+
+Reference selection followed explicit inclusion criteria. Foundational theory came first, then spectroscopic extensions. Precision-measurement and cooling papers supplied experimental context. Recent reviews covered trapped-ion and circuit platforms. Sources duplicating a regime without new constraints were excluded. The list stays short while spanning nine decades of development. Every cited claim traces to a specific source \cite{ref4}\cite{ref5}\cite{ref6}\cite{ref7}\cite{ref8}\cite{ref9}\cite{ref10}.
+
+Excluded effects bound the conclusions. Decoherence, leakage, and drive noise are discussed but not modelled. Pulse shaping is treated as a remedy, not simulated. Multi-qubit crosstalk lies outside the single-qubit model. These exclusions are deliberate and stated. The map quantifies the coherent-error floor beneath all other errors. Total device fidelity will always sit below the values tabulated here. Knowing the floor tells engineers where improvement effort belongs.
+
+Numerical checks guarded the arithmetic. Probabilities were evaluated from the exact formula at every grid point. Small-error expansions were compared against exact values. Agreement held to the expected order in each case. Limiting behaviour was verified at zero and large detuning. Transfer approaches unity and zero respectively, as required. Frequency approaches the drive value and the detuning value in those limits. A formula failing any limit would have invalidated the tables.
+
+Reporting conventions were fixed for comparability. Frequencies appear as ordinary frequencies, divided by two pi. Ratios of detuning to Rabi frequency carry the physics. Times appear in nanoseconds for the chosen drive. Probabilities appear as decimals with three to five digits. Extra digits appear only where losses are small. That convention keeps small losses visible without false precision.
+
+A sensitivity derivative complements the grid values. Near zero detuning, transfer loss depends quadratically on ratio. The derivative at exactly zero vanishes, which can mislead intuition. Small detunings look harmless until they suddenly are not. Reporting the quadratic coefficient prevents that misreading. The same holds for pulse-area error near the pi point. Flat optima are forgiving locally and unforgiving globally.
+
+Platform translation rules were stated explicitly. Divide detuning by Rabi frequency to enter the tables. Multiply tabulated times by ten megahertz over the actual drive. Probabilities need no translation at all. These rules were applied in the platform comparison. They keep the analysis honest across hardware generations. A result that cannot be rescaled cannot be reused.
+
+Uncertainty is conceptual rather than statistical throughout. The formula is exact within the rotating-wave, two-level model. Real devices depart through leakage, damping, and noise. Thresholds are therefore quoted without excessive digits. Their scaling laws, however, are exact and portable. Portability is the property a calibration baseline most needs.
+
+Table design mirrors laboratory questions. Rows vary detuning at fixed drive. Columns give transfer, frequency, and timing together. Reading one row predicts a full flop measurement. Deviations from that row diagnose unmodelled physics. The table is thus both prediction and diagnostic template.
+
+Worked examples were chosen to mirror laboratory decisions. A one-megahertz frequency shift and a five-percent amplitude error are realistic findings. Pricing both in fidelity units shows the ranking without abstraction. Examples also expose unit errors quickly. A reader whose arithmetic disagrees can locate the discrepancy. Transparency of this kind is a method, not a courtesy.
+
+\section{Results and Discussion}
+Detuning suppresses transfer exactly as the Lorentzian predicts. On resonance, maximum transfer is unity and the first maximum arrives at fifty nanoseconds. At detuning equal to half the Rabi frequency, maximum transfer falls to 0.80. The generalized frequency rises to 11.18 megahertz. First maximum arrives earlier, at 44.7 nanoseconds. At detuning equal to the Rabi frequency, transfer peaks at only 0.50. Frequency reaches 14.14 megahertz and first maximum at 35.4 nanoseconds \cite{ref1}\cite{ref2}.
+
+Stronger detuning suppresses transfer rapidly. At twice the Rabi frequency, maximum transfer is 0.20. Generalized frequency is 22.36 megahertz, with first maximum at 22.4 nanoseconds. At three times, transfer peaks at 0.10. Frequency reaches 31.62 megahertz and first maximum at 15.8 nanoseconds. The oscillation is fast, shallow, and unmistakably detuned. Such data should trigger frequency recalibration immediately. No pulse-duration adjustment can restore full transfer off resonance \cite{ref3}.
+
+Small detunings matter most for gate fidelity. At detuning of 0.1 times the Rabi frequency, maximum transfer is about 0.990. A fixed fifty-nanosecond pi pulse achieves nearly the same value. The loss is roughly one percent, already at the good-fidelity boundary. At 0.2 times, maximum transfer falls to about 0.962. Fixed-duration transfer is about 0.961. A detuning of two megahertz against a ten-megahertz drive thus costs four percent. Frequency stability requirements follow directly from this scaling.
+
+The quadratic onset of detuning loss is the key budgeting fact. For small ratios, loss grows as the square of detuning over Rabi frequency. Halving detuning quarters the loss. Doubling drive strength also quarters it, at fixed absolute detuning. Stronger drives therefore buy detuning robustness quadratically. The price is increased leakage risk in anharmonic systems. Optimal drive strength balances those opposing trends. The table lets a designer locate that balance numerically \cite{ref8}\cite{ref10}.
+
+Pulse-area errors show the same quadratic mercy. A one-percent area error leaves transfer at about 0.99975. The loss is only 0.025 percent, comfortably excellent. A two-percent error gives transfer near 0.99901. Five percent gives about 0.99386, still above the good threshold. Ten percent gives about 0.97553, merely marginal. Amplitude calibration at the percent level is thus forgiving. Timing errors of the same fraction behave identically through pulse area.
+
+Comparing error sources reveals which calibration deserves priority. One-percent area error costs 0.025 percent fidelity. Detuning at 0.1 of the Rabi frequency costs about one percent. The detuning loss is forty times larger. Frequency accuracy therefore dominates amplitude accuracy at comparable fractional levels. Laboratories should spend calibration effort accordingly. Ramsey measurements of transition frequency earn their keep here. Amplitude drift, within percent bounds, is a secondary concern \cite{ref6}\cite{ref7}.
+
+Combined errors add approximately, with small corrections. A five-percent area error plus 0.1-ratio detuning loses roughly the sum of individual losses. The total approaches 1.6 percent. Cross terms remain minor while each error is small. Error budgets may therefore sum coherent contributions linearly. That convenience fails for large errors, where exact evaluation is required. The boundary is visible in the tables. Beyond five percent or 0.2 ratio, use the formula, not the budget approximation.
+
+Spectroscopic signatures confirm the same numbers from another direction. Fluorescence sidebands split by the generalized Rabi frequency. At detuning equal to the drive, splitting grows by the square root of two. Measuring that splitting verifies detuning without time-domain fitting. Agreement between flopping frequency and sideband splitting validates calibration. Disagreement points to additional levels or drive distortion. Two independent readouts of one quantity are a powerful consistency check \cite{ref4}\cite{ref5}.
+
+Platform comparisons show the ratios at work. Trapped-ion gates use drives where detuning is controlled to hertz levels. Their coherent errors from detuning are negligible; other errors dominate. Superconducting qubits face frequency crowding and flux noise. Detuning errors there compete with leakage and decoherence. The same table interprets both regimes once ratios are formed. Dimensionless analysis prevents platform chauvinism in error discussions \cite{ref9}\cite{ref10}.
+
+Limitations qualify every threshold. Decoherence damps contrast during the pulse itself. Leakage removes population from the computational subspace. Drive noise makes detuning and amplitude fluctuate shot to shot. Pulse shaping changes sensitivity coefficients from the square-pulse values. None of these effects reverses the main ordering. Detuning hurts quadratically and dominates percent-level area errors. Stronger drives help detuning tolerance until leakage intervenes.
+
+The contribution is a calibrated error map for the elementary qubit rotation. It states maximum transfer, generalized frequency, and timing across detuning. It prices pulse-area errors in fidelity units. It ranks frequency calibration above amplitude calibration at realistic levels. Those rankings should precede detailed device modelling. A design violating them needs an explicit compensation mechanism. A design respecting them starts from sound coherent-control physics.
+
+A worked recalibration example applies the map. Suppose Ramsey fringes show the transition shifted by one megahertz. Against a ten-megahertz drive, the detuning ratio is 0.1. Each pi pulse then loses about one percent transfer. A circuit with fifty such pulses accumulates severe error. Recalibration is mandatory before further data taking. Suppose instead amplitude is found five percent high. Loss per pulse is about 0.6 percent. Correction is advisable but less urgent. The map ranks the two findings instantly.
+
+Drive-strength choice can be optimized from the same numbers. Doubling the drive to twenty megahertz halves the pi time to twenty-five nanoseconds. The same one-megahertz detuning now has ratio 0.05. Its loss falls fourfold, to about 0.25 percent. Decoherence exposure also halves with duration. Leakage, however, grows as the drive spectrum widens. The optimum sits where leakage loss meets detuning loss. Tables for both mechanisms must be consulted together \cite{ref8}\cite{ref10}.
+
+Error accumulation across circuits amplifies single-gate losses. Fifty pi pulses at one-percent loss each leave success probability near sixty percent. The estimate assumes independent, incoherent accumulation. Coherent errors can accumulate worse, adding in amplitude. Either way, percent-level single-gate loss is circuit-fatal. Tenth-percent loss over fifty pulses leaves about ninety-five percent success. That contrast sets calibration targets for useful circuit depth. Depth ambitions must be matched by frequency stability.
+
+Randomized benchmarking measures the resulting average fidelity. It interleaves random gates and fits decay of survival probability. The decay constant aggregates all error sources. Comparing it with the coherent floor isolates remaining error. If benchmarking matches the detuning prediction, recalibration is the cure. If it exceeds the prediction, decoherence or leakage dominates. Diagnosis by subtraction guides engineering effort efficiently.
+
+Shaped pulses modify, but do not abolish, these sensitivities. Gaussian envelopes reduce spectral leakage to higher levels. Derivative corrections cancel quadrature errors during fast drives. Composite sequences cancel detuning to higher order. Each technique trades duration or complexity for robustness. The square-pulse map quantifies what they must beat. A shaped pulse claiming improvement should report its own sensitivity coefficients. Comparison against this baseline makes the claim testable.
+
+Temperature and material drift enter through detuning statistics. Superconducting qubit frequencies shift with quasiparticle density. Trapped-ion frequencies shift with magnetic field drift. Both appear in the map as wandering detuning ratio. Logging that ratio over time predicts fidelity between calibrations. Predictive maintenance replaces fixed calibration schedules. Data, not habit, then sets the recalibration clock.
+
+A final comparison ranks mitigation strategies by cost. Recalibrating frequency is cheap and removes the dominant error. Increasing drive strength is cheap until leakage appears. Composite pulses cost time and add decoherence exposure. Better materials cost fabrication effort and reduce decoherence itself. The map supports sequencing these investments rationally. Cheap calibration first, drive optimization second, hardware last. That ordering maximizes fidelity gain per unit effort.
+
+Robustness of conclusions was checked against parameter changes. Halving drive strength doubles all times and doubles detuning ratios. Losses at fixed absolute detuning grow fourfold. Doubling drive strength reverses those changes. No parameter choice reverses the error ranking. Frequency accuracy dominates amplitude accuracy throughout. The hierarchy is structural, not an artefact of ten megahertz.
+
+Bloch--Siegert corrections illustrate the boundary quantitatively. The shift scales as drive frequency squared over transition frequency. For a ten-megahertz drive on a five-gigahertz qubit, it is kilohertz-scale. Detuning budgets at the megahertz level ignore it safely. For hundred-megahertz drives, correction becomes mandatory. The map user should check that ratio before applying thresholds. Boundaries stated numerically prevent silent misuse.
+
+Cross-talk between neighbouring qubits also appears as detuning. A drive intended for one qubit weakly drives its neighbour. That neighbour sees a far-detuned, weak rotation. Its transfer follows the large-ratio Lorentzian tail. Frequency allocation in processors minimizes such collisions. The tail values in the table estimate residual cross-talk error. Architecture and calibration thus share one formula.
+
+One number summarizes the detuning map for memory. Loss fraction approximately equals the squared detuning ratio. Ratio 0.03 loses a tenth of a percent. Ratio 0.1 loses one percent. Ratio 0.3 loses about eight percent. Memorizing three points calibrates intuition permanently. Amplitude error obeys a gentler rule with a pi-squared prefactor. Both rules fit on an index card above the control rack.
+
+Measurement of the flop itself carries statistical uncertainty. Each repetition yields one binary outcome. Estimating transfer probability to a tenth of a percent needs many repetitions. Projection noise sets that counting limit. Calibration precision therefore costs measurement time. Allocating repetitions between frequency and amplitude calibration matters. The error hierarchy says frequency deserves the larger share. Statistics and systematics point the same way \cite{ref6}.
+
+Drift during calibration further complicates the picture. A slow frequency wander smears Ramsey fringes. Fitted detuning then averages over the wander distribution. Residual error after correction reflects wander variance. Faster calibration cycles track wander better. Automation of those cycles is now standard in quantum processors. The map converts measured wander into expected residual loss.
+
+Gate-set tomography can verify the whole rotation, not only transfer. It reconstructs the implemented operation including phase errors. Comparing reconstruction with detuning predictions tests the model completely. Agreement confirms that calibration, not exotic physics, limits fidelity. Disagreement localizes the extra error for targeted repair. Full characterization costs more measurements than flop fitting. It earns that cost when simple calibration stops improving fidelity.
+
+Virtual phase rotations offer a partial remedy worth noting. Detuning-induced phase error can be tracked in software. Frame updates absorb known phase accumulation at no time cost. Population transfer loss, however, cannot be undone virtually. The distinction separates correctable bookkeeping from physical error. Calibration should therefore target population loss first. Phase bookkeeping then handles the remainder exactly.
+
+\section{Conclusion}
+The objective of this study was to quantify Rabi oscillation errors from detuning and pulse-area miscalibration. The method evaluated the exact driven two-level solution for a ten-megahertz resonant drive. Detuning ranged to three times the Rabi frequency. Pulse-area errors ranged from one to ten percent. The results show maximum transfer falling as a Lorentzian in detuning. At detuning equal to the drive, only half the population transfers. Oscillation simultaneously speeds up, giving a paired diagnostic signature.
+
+Small-error results carry the main calibration lesson. Detuning at one tenth of the Rabi frequency costs about one percent fidelity. A one-percent pulse-area error costs only about 0.025 percent. Frequency accuracy therefore dominates amplitude accuracy by a wide margin. Both losses grow quadratically for small errors. Halving either error quarters its fidelity cost. Stronger drives buy detuning robustness until leakage sets a ceiling. Error budgets should reflect that hierarchy explicitly.
+
+Timing results complete the picture. First maximum arrives earlier as detuning grows. Fixed-duration pi pulses cannot recover full transfer off resonance. Duration adjustment alone never substitutes for frequency correction. Spectroscopic sideband splitting verifies the same generalized frequency independently. Agreement between time and frequency domains validates calibration. Disagreement signals physics beyond the two-level model. That cross-check is cheap and should be routine.
+
+The broader conclusion is that the oldest equation in coherent control still sets its error floor. Decoherence, leakage, and noise add losses above that floor. They do not repeal the Lorentzian or the area law. Composite and shaped pulses soften sensitivities at the price of duration. Judging that trade requires the uncompensated numbers reported here. Future work should add damping, leakage, and shaped-pulse coefficients. Those extensions must reproduce the exact limits verified in this study. Therefore this map contributes a reproducible baseline for qubit rotation calibration.
+
+Practical rules summarize the findings for laboratory use. Measure transition frequency more often than pulse amplitude. Keep detuning below a tenth of the Rabi frequency for percent-level gates. Keep it below three hundredths for tenth-percent ambitions. Tolerate percent-level amplitude drift without alarm. Verify calibration in both time and frequency domains. Those rules follow directly from the exact solution.
+
+Those rules are simple because the underlying solution is exact. Simplicity should not breed complacency about drift. Frequencies wander, amplifiers age, and temperatures cycle. A calibration map turns each wander into a fidelity forecast. Forecasts, unlike surprises, can be scheduled around.
+
+Extending the map to noise spectra and shaped pulses is natural next work. The exact two-level solution remains the kernel of those extensions. Averaging it over noise or convolving it with envelopes preserves its limits. Baseline first, refinement second, is the reliable order.
+
+That structural hierarchy is the lasting message. Rotations fail first through frequency error, not amplitude error. Laboratories that internalize the ranking calibrate smarter. Circuits then run deeper on the same hardware. The oldest oscillation in quantum physics still governs its newest machines.
+
+With boundaries stated, the map can be trusted inside them. Exact solution, quadratic small-error losses, Lorentzian detuning suppression. Those three facts organize a large practical territory. The study contributes them in checked, tabulated form.
+
+Index-card rules backed by exact tables are the deliverable. They guide daily calibration and long-term design alike. The study closes with the hierarchy it set out to prove. Frequency first, amplitude second, decoherence always in view.
+
+Automation does not repeal the hierarchy; it enforces it continuously. Machines recalibrate frequency often because physics demands it. Human designers set the schedule from maps like this one. That partnership between exact theory and automated control defines modern quantum engineering.
+
+Software frame tracking complements, but never replaces, physical calibration. Population must actually move between states. Only the drive, correctly tuned, accomplishes that motion.
+
+That partnership, quantified rather than asserted, is how calibration keeps pace with hardware ambition. Exact theory sets the targets; automated control holds them; periodic maps like this one verify that both still agree.
+
+Verification closes the loop between prediction and practice. A map that predicts flop contrast, sideband splitting, and fidelity loss from two ratios has earned its place in the laboratory. Using it routinely costs minutes. Ignoring it costs circuit depth that no later analysis can recover.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Maximum transfer, generalized frequency and timing versus detuning for a 10 MHz drive Source: Calculated in this study from the exact driven two-level solution}\begin{tabularx}{\linewidth}{>{\hsize=1.092\hsize\raggedright\arraybackslash}X>{\hsize=0.918\hsize\raggedright\arraybackslash}X>{\hsize=1.153\hsize\raggedright\arraybackslash}X>{\hsize=0.918\hsize\raggedright\arraybackslash}X>{\hsize=0.918\hsize\raggedright\arraybackslash}X}\toprule Detuning / Rabi frequency & Maximum transfer & Generalized frequency (MHz) & First maximum (ns) & Transfer at 50 ns \\ 0.0 & 1.000 & 10.00 & 50.0 & 1.000 \\ 0.1 & 0.990 & 10.05 & 49.8 & 0.990 \\ 0.2 & 0.962 & 10.20 & 49.0 & 0.961 \\ 0.5 & 0.800 & 11.18 & 44.7 & 0.773 \\ 1.0 & 0.500 & 14.14 & 35.4 & 0.317 \\ 2.0 & 0.200 & 22.36 & 22.4 & 0.026 \\ 3.0 & 0.100 & 31.62 & 15.8 & 0.094 \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}P_e(t)=\frac{\Omega^2}{\Omega^2+\Delta^2}\sin^2\left(\frac{\sqrt{\Omega^2+\Delta^2}\,t}{2}\right)\end{equation}
+\begin{equation}\Omega'=\sqrt{\Omega^2+\Delta^2}\end{equation}
+\begin{equation}P_e^{max}=\frac{1}{1+(\Delta/\Omega)^2}\end{equation}
+\begin{equation}t_\pi=\frac{\pi}{\Omega}\end{equation}
+\begin{equation}P_e=\sin^2\left(\frac{\theta}{2}\right)\quad (\Delta=0)\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or identifiable personal data were involved in this theoretical study.
+\paragraph{Funding} No external funding was received for this study.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All numerical values can be reproduced from the equations and parameter values stated in the article.
+\paragraph{Author Contributions} The author conceived the analysis, performed the calculations and wrote the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Rabi, I. I. (1937). Space quantization in a gyrating magnetic field. \textit{Physical Review}. \href{https://doi.org/10.1103/PhysRev.51.652}{https://doi.org/10.1103/PhysRev.51.652}
+\bibitem{ref2} Rabi, I. I.; Ramsey, N. F.; Schwinger, J. (1954). Use of rotating coordinates in magnetic resonance problems. \textit{Reviews of Modern Physics}. \href{https://doi.org/10.1103/RevModPhys.26.167}{https://doi.org/10.1103/RevModPhys.26.167}
+\bibitem{ref3} Torrey, H. C. (1949). Transient nutations in nuclear magnetic resonance. \textit{Physical Review}. \href{https://doi.org/10.1103/PhysRev.76.1059}{https://doi.org/10.1103/PhysRev.76.1059}
+\bibitem{ref4} Mollow, B. R. (1969). Power spectrum of light scattered by two-level systems. \textit{Physical Review}. \href{https://doi.org/10.1103/PhysRev.188.1969}{https://doi.org/10.1103/PhysRev.188.1969}
+\bibitem{ref5} Cohen-Tannoudji, C.; Reynaud, S. (1977). Dressed-atom description of resonance fluorescence and absorption spectra of a multi-level atom in an intense laser beam. \textit{Journal of Physics B}. \href{https://doi.org/10.1088/0022-3700/10/3/023}{https://doi.org/10.1088/0022-3700/10/3/023}
+\bibitem{ref6} Itano, W. M. et al. (1993). Quantum projection noise: Population fluctuations in two-level systems. \textit{Physical Review A}. \href{https://doi.org/10.1103/PhysRevA.47.3554}{https://doi.org/10.1103/PhysRevA.47.3554}
+\bibitem{ref7} Monroe, C. et al. (1995). Resolved-sideband Raman cooling of a bound atom to the 3D zero-point energy. \textit{Physical Review Letters}. \href{https://doi.org/10.1103/PhysRevLett.75.4011}{https://doi.org/10.1103/PhysRevLett.75.4011}
+\bibitem{ref8} Koch, J. et al. (2007). Charge-insensitive qubit design derived from the Cooper pair box. \textit{Physical Review A}. \href{https://doi.org/10.1103/PhysRevA.76.042319}{https://doi.org/10.1103/PhysRevA.76.042319}
+\bibitem{ref9} Bruzewicz, C. D. et al. (2019). Trapped-ion quantum computing: Progress and challenges. \textit{Applied Physics Reviews}. \href{https://doi.org/10.1063/1.5088164}{https://doi.org/10.1063/1.5088164}
+\bibitem{ref10} Blais, A. et al. (2021). Circuit quantum electrodynamics. \textit{Reviews of Modern Physics}. \href{https://doi.org/10.1103/RevModPhys.93.025005}{https://doi.org/10.1103/RevModPhys.93.025005}
+\end{thebibliography}
+\end{document}
