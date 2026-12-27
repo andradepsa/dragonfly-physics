@@ -1,12 +1,112 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "atomic-spectra-telescope-mirror-detection-limits",
+      "title": "Atomic spectra in telescope mirror: detection limits",
+      "discipline": "Physics",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T01:11:00Z",
+      "published_long": "25 December 2026, 01:11 UTC (GMT)",
+      "abstract": "The objective of this article is to explain atomic spectra in telescope mirror, with detection limits treated as a controlling influence. The system studied is telescope mirror, encountered in large reflective optics under gravity, where energy level and Rydberg formula interact. The method is a structured review and quantitative analysis of recognised scientific sources, selected by explicit criteria. Results show that wavelength centres near 1451 nanometres under reference conditions, shifting measurably as signal-to-noise ratio varies across detection to quantification thresholds. Evidence from independent methods agrees on the direction and approximate magnitude of the effect in telescope mirror. The analysis also identifies boundary conditions where simple models of atomic spectra fail and caution must replace extrapolation. In conclusion, mechanism plus measurement predicts atomic spectra in telescope mirror reliably inside stated limits. Therefore practitioners should demand conditions and uncertainty alongside every claim about wavelength. This account contributes a reusable evidential discipline for atomic spectra, joining energy level, spectral line and detection limits in one chain.",
+      "keywords": [
+        "atomic spectra",
+        "telescope mirror",
+        "detection limits",
+        "energy level",
+        "physics"
+      ],
+      "code": "5aeqXTKHJlE4"
+    },
+    {
+      "slug": "cold-star-habitable-zone-orbital-period-tidal-locking-flare-audit",
+      "title": "Close Enough for Liquid Water, Close Enough for Tides: A Cold-Star Habitable-Zone Audit",
+      "discipline": "Physics",
+      "bncc": "EM13CNT209",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T23:51:00Z",
+      "published_long": "26 December 2026, 23:51 UTC (GMT)",
+      "abstract": "The objective of this article is to audit the coupled physics of a rocky planet in the habitable zone of a cold star. The scene is a declared composite model, not a measurement of any named exoplanet. The composite star has 0.30 solar masses, 0.010 solar luminosities and an effective temperature near 3300 kelvin. The method links stellar flux, orbital distance, Kepler period, equilibrium temperature, tidal acceleration and flare fluence in one transparent calculation. Results show that Earth-like flux occurs near 0.100 astronomical units, where the orbital period is only about 21 days. The same distance makes the stellar tidal acceleration roughly 300 times the solar value at Earth. A flare releasing 10^25 joules would deliver about 3600 joules per square metre at that orbit. That fluence is 100 times the value at one astronomical unit, although atmospheric damage depends on spectrum and shielding. The conclusion is that liquid water, tidal locking and flare exposure cannot be audited separately around a cold star. Moving outward weakens tides and flares, but it also lowers flux and demands stronger greenhouse warming. This contribution offers a compact quantitative checklist for judging temperate claims without confusing distance with habitability.",
+      "keywords": [
+        "habitable zone",
+        "cold star",
+        "tidal locking",
+        "flare fluence",
+        "orbital period"
+      ],
+      "code": "pGnUzqjhjpOR"
+    },
+    {
+      "slug": "plasma-wakefield-acceleration-dephasing-density-gradient-energy-gain",
+      "title": "Plasma Wakefield Acceleration: Dephasing Length, Density Scaling and the Limits of Energy Gain",
+      "discipline": "Physics",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T21:17:00Z",
+      "published_long": "26 December 2026, 21:17 UTC (GMT)",
+      "abstract": "The objective of this study is to explain why plasma wakefield accelerators can sustain accelerating fields orders of magnitude beyond conventional radio-frequency cavities, yet do not gain energy without limit as plasma density rises. The approach combines plasma-frequency scaling, wave-breaking field estimates and a dephasing ledger for laser-driven wakes at densities from 10 to the power 17 to 10 to the power 19 electrons per cubic centimetre. The results show a direct trade-off: increasing density by a factor of one hundred raises the characteristic field from about 30 to 304 gigavolts per metre, but shortens the plasma wavelength from about 106 to 10.6 micrometres and collapses the dephasing length from metre scale to millimetre scale. The findings therefore identify an intermediate density as the practical optimum for a single stage driven by an 800 nanometre laser, unless density tapering, guiding or staging extends the interaction. Density down-ramps can improve injection and phase control, but they cannot repeal the underlying scaling. The conclusion is that wakefield design should optimise field, length, injection quality and beam loading together. This original analysis contributes a compact diagnostic for judging whether a proposed stage gains energy from stronger fields or merely trades length for gradient.",
+      "keywords": [
+        "plasma wakefield acceleration",
+        "dephasing length",
+        "plasma density",
+        "laser acceleration",
+        "electron injection",
+        "beam loading"
+      ],
+      "code": "mUE9g1Cx0wLV"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "cavity-optomechanics-sideband-cooling-cooperativity-thermal-occupancy-ground-state.json",
+      "reasons": [
+        "theme already published or too similar to published 'cavity-optomechanics-cooling-of-levitated-silica-nanospheres-in-vacuum' title 'Cavity optomechanics cooling of levitated silica nanospheres in vacuum' (title word overlap 43%/21%, must be under 40%; shared words: ['cavity', 'cooling', 'optomechanics']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cavity-optomechanics-sideband-cooling-cooperativity-thermal-occupancy-ground-state | discipline: Physics | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'cavity-optomechanics-cooling-of-levitated-silica-nanospheres-in-vacuum' title 'Cavity optomechanics cooling of levitated silica nanospheres in vacuum' (title word overlap 43%/21%, must be under 40%; shared words: ['cavity', 'cooling', 'optomechanics']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "rayleigh-scattering-cross-section-size-parameter-water-sphere-wavelength-ledger.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: rayleigh-scattering-cross-section-size-parameter-water-sphere-wavelength-ledger | discipline: Physics | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "superconductivity-wind-turbine-energy-cost.json",
+      "reasons": [
+        "theme already published or too similar to published 'small-wind-turbine-farm-battery-charging-review' title 'A small wind turbine charging farm batteries on a windy smallholding: power curves and the Betz limit' (title word overlap 40%/13%, must be under 40%; shared words: ['turbine', 'wind']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'treadmill-belt-incline-motor-load-and-walking-energy-cost-at-home' title 'Treadmill belt incline motor load and walking energy cost at home' (title word overlap 40%/17%, must be under 40%; shared words: ['cost', 'energy']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'wind-turbine-wake-steering-by-yaw-misalignment-and-downstream-power' title 'Wind turbine wake steering by yaw misalignment and downstream power' (title word overlap 40%/18%, must be under 40%; shared words: ['turbine', 'wind']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'wind-turbine-blade-aerodynamic-optimisation' title 'Wind Turbine Blade Aerodynamic Optimisation' (title word overlap 40%/25%, must be under 40%; shared words: ['turbine', 'wind']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'projectile-motion-aircraft-wing-energy-cost' title 'Projectile motion in aircraft wing: energy cost' (title word overlap 40%/22%, must be under 40%; shared words: ['cost', 'energy']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: superconductivity-wind-turbine-energy-cost | discipline: Physics | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'small-wind-turbine-farm-battery-charging-review' title 'A small wind turbine charging farm batteries on a windy smallholding: power curves and the Betz limit' (title word overlap 40%/13%, must be under 40%; shared words: ['turbine', 'wind']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'treadmill-belt-incline-motor-load-and-walking-energy-cost-at-home' title 'Treadmill belt incline motor load and walking energy cost at home' (title word overlap 40%/17%, must be under 40%; shared words: ['cost', 'energy']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. theme already published or too similar to published 'wind-turbine-wake-steering-by-yaw-misalignment-and-downstream-power' title 'Wind turbine wake steering by yaw misalignment and downstream power' (title word overlap 40%/18%, must be under 40%; shared words: ['turbine', 'wind']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n4. theme already published or too similar to published 'wind-turbine-blade-aerodynamic-optimisation' title 'Wind Turbine Blade Aerodynamic Optimisation' (title word overlap 40%/25%, must be under 40%; shared words: ['turbine', 'wind']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n5. theme already published or too similar to published 'projectile-motion-aircraft-wing-energy-cost' title 'Projectile motion in aircraft wing: energy cost' (title word overlap 40%/22%, must be under 40%; shared words: ['cost', 'energy']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "wave-interference-building-facade-calibration-strategy.json",
+      "reasons": [
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'elasticity-hydroelectric-dam-calibration-strategy' title 'Elasticity in hydroelectric dam: calibration strategy' (title word overlap 40%/22%, must be under 40%; shared words: ['calibration', 'strategy']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: wave-interference-building-facade-calibration-strategy | discipline: Physics | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'elasticity-hydroelectric-dam-calibration-strategy' title 'Elasticity in hydroelectric dam: calibration strategy' (title word overlap 40%/22%, must be under 40%; shared words: ['calibration', 'strategy']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 313504,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-5aeqXTKHJlE4",
+    "Dragonfly-pGnUzqjhjpOR",
+    "Dragonfly-mUE9g1Cx0wLV"
+  ]
 }
