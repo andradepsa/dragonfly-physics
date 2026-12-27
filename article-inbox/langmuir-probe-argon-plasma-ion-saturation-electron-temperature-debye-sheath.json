@@ -1,0 +1,236 @@
+{
+  "abstract": "The objective of this study is to quantify how electron temperature, plasma density and probe area jointly determine Langmuir probe currents in an argon plasma. The method calculates ion saturation current, electron saturation current, Debye length and floating-potential offset for temperatures from one to five electronvolts and densities from ten to the sixteenth to ten to the eighteenth per cubic metre. The result shows ion currents from about six microamperes to 1.33 milliamperes for a cylindrical probe, electron currents about 176 times larger, and Debye lengths from about seven to 166 micrometres. The conclusion is that density inferred from ion current is only as reliable as the temperature, sheath model and effective area used to interpret it. This novel contribution provides a transparent diagnostic ledger separating plasma physics from probe-geometry assumptions. The analysis also links current magnitude to amplifier range, tip heating, sheath regime and reporting requirements for reproducible density inference in laboratory and processing plasmas.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the calculations, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All input parameters and equations are stated in the article; calculations can be reproduced from the Method section and cited sources.",
+    "ethics": "No human or animal subjects were involved; this is a theoretical and computational study based on published literature.",
+    "funding": "No external funding was received for this work.",
+    "license": "This article is distributed under the CC BY 4.0 license."
+  },
+  "discipline": "Physics",
+  "equations": [
+    "I_{is}\\approx0.61\\,enA\\sqrt{\\frac{kT_e}{m_i}},\\qquad I_{es}=enA\\sqrt{\\frac{kT_e}{2\\pi m_e}}",
+    "\\lambda_D=\\sqrt{\\frac{\\varepsilon_0 kT_e}{ne^2}},\\qquad V_p-V_f\\approx4.68\\,T_e[\\mathrm{eV}]\\ \\mathrm{V}"
+  ],
+  "keywords": [
+    "Langmuir probe",
+    "argon plasma",
+    "ion saturation current",
+    "electron temperature",
+    "Debye length",
+    "plasma sheath"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T22:15:59Z",
+  "references": [
+    {
+      "authors": "Chen, F. F.",
+      "database": "arxiv",
+      "doi": "10.48550/arXiv.physics/0305019",
+      "source": "Lecture notes, UCLA Plasma Physics",
+      "title": "Langmuir probe diagnostics",
+      "url": "https://doi.org/10.48550/arXiv.physics/0305019",
+      "year": 2003
+    },
+    {
+      "authors": "Lieberman, M. A.; Lichtenberg, A. J.",
+      "database": "wiley",
+      "doi": "10.1002/0471724254",
+      "source": "Wiley",
+      "title": "Principles of Plasma Discharges and Materials Processing",
+      "url": "https://doi.org/10.1002/0471724254",
+      "year": 2005
+    },
+    {
+      "authors": "Merlino, R. L.",
+      "database": "aip publishing",
+      "doi": "10.1119/1.2772072",
+      "source": "American Journal of Physics 75, 1078-1085",
+      "title": "Understanding Langmuir probe current-voltage characteristics",
+      "url": "https://doi.org/10.1119/1.2772072",
+      "year": 2007
+    },
+    {
+      "authors": "Chen, C.; Fu, W.; Zhang, C.; Lu, D.; Han, M.; Yan, Y.",
+      "database": "pubmed central",
+      "doi": "10.3390/app10228117",
+      "source": "Applied Sciences 10, 8117",
+      "title": "Langmuir probe diagnostics with optical emission spectrometry for coaxial line microwave plasma",
+      "url": "https://doi.org/10.3390/app10228117",
+      "year": 2020
+    },
+    {
+      "authors": "Druyvesteyn, M. J.",
+      "database": "springer",
+      "doi": "10.1007/BF01390728",
+      "source": "Zeitschrift fur Physik 64, 781-798",
+      "title": "Der Niedervoltbogen",
+      "url": "https://doi.org/10.1007/BF01390728",
+      "year": 1930
+    },
+    {
+      "authors": "Sheehan, J. P.; Hershkowitz, N.",
+      "database": "iop publishing",
+      "doi": "10.1088/0963-0252/20/6/063001",
+      "source": "Plasma Sources Science and Technology 20, 063001",
+      "title": "Emissive probes",
+      "url": "https://doi.org/10.1088/0963-0252/20/6/063001",
+      "year": 2011
+    },
+    {
+      "authors": "Bernstein, I. B.; Rabinowitz, I. N.",
+      "database": "aip publishing",
+      "doi": "10.1063/1.1705914",
+      "source": "Physics of Fluids 2, 112-121",
+      "title": "Theory of electrostatic probes in a low-density plasma",
+      "url": "https://doi.org/10.1063/1.1705914",
+      "year": 1959
+    },
+    {
+      "authors": "Godyak, V. A.",
+      "database": "aip publishing",
+      "doi": "10.1063/5.0059344",
+      "source": "Review of Scientific Instruments 92, 111101",
+      "title": "Probes to measure kinetic and magnetic phenomena in plasmas",
+      "url": "https://doi.org/10.1063/5.0059344",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A Langmuir probe is disarmingly simple: a small electrode inserted into a plasma, biased through a voltage sweep while current is recorded. From that current-voltage trace, physicists infer electron temperature, density and plasma potential. The method is nearly a century old, yet it remains a workhorse in low-temperature plasma laboratories. Its persistence reflects directness. Optical emission needs a collisional-radiative model. Microwave interferometry gives line-integrated density. A probe gives local information at the tip. That locality is valuable in processing plasmas, thrusters and fusion edge studies [1].\n\nThe problem is that simplicity of hardware hides complexity of interpretation. The probe perturbs the plasma it measures. A sheath forms around the tip. Ions accelerate through a presheath. Electrons respond according to their energy distribution, which may not be Maxwellian. Surface contamination changes emission and collection. Magnetic fields bend particle trajectories. Radio-frequency fields make the plasma potential oscillate during the sweep. Each effect can shift inferred temperature or density. The research question here is narrower: what currents and length scales should be expected before those complications are added?\n\nArgon is a useful reference plasma. It is monatomic, commonly used in sputtering and etching, and its ion mass is well known. Singly charged argon ions dominate many low-temperature discharges. Electron temperatures of one to five electronvolts cover a broad laboratory range. Densities from ten to the sixteenth to ten to the eighteenth per cubic metre span weakly ionised processing plasmas to dense sources. Within that box, probe currents vary by orders of magnitude. A calculation across the box shows when electronics, heating and sheath thickness become practical concerns.\n\nElectron temperature is usually obtained from the exponential part of the trace. Below plasma potential, electron current rises approximately exponentially with bias. The slope of logarithmic current against voltage gives temperature if electrons are Maxwellian. Density is often obtained from ion saturation current at strong negative bias. That current depends on density, temperature, ion mass and collection area. Temperature error therefore propagates into density. Area error does the same. Reporting density without stating temperature and area model is incomplete. The two quantities are coupled by the diagnostic itself [2].\n\nFloating potential provides another landmark. An isolated probe charges until electron and ion currents balance. Because electrons are far more mobile, the floating potential sits below plasma potential by several times electron temperature in volts. For argon, the offset factor is about 4.68 under simple Maxwellian assumptions. Measuring that offset can cross-check temperature. It can also mislead when secondary emission, photoemission or energetic electron tails are present. Landmarks are useful only when their assumptions are remembered. Probe analysis is a chain of models, not a direct readout.\n\nThis article contributes a novel transparent ledger for that chain. It calculates ion saturation, electron saturation, their ratio, Debye length and floating offset across a stated parameter grid. It extends formula recall into instrument design: current ranges for amplifiers, sheath scale compared with probe radius, and sensitivity of density to temperature error. No new plasma was produced. The value lies in making expected magnitudes explicit before an experiment. A measured current far outside the ledger signals wrong area, wrong density regime or additional physics.\n\nThree questions organise the analysis. First, how large are ion and electron saturation currents for a realistic cylindrical tip? Second, how does Debye length compare with probe size across the density-temperature grid? Third, which inference is most fragile: temperature from slope, density from ion current, or plasma potential from trace landmarks? The answers support a reporting standard. Probe papers should state geometry, area definition, ion species, temperature method, sheath model and sweep conditions. Without those details, density values cannot be reproduced or compared.\n\nPlasma processing gives the diagnostic economic weight. Etch rate, deposition uniformity and damage depend on density and electron temperature near the wafer. A probe that misreads density by a factor of two can misdirect process development. Fusion edge plasmas present harsher conditions, with heat flux and magnetic fields challenging probe survival. Space plasmas require probes that operate without controlled reference electrodes. The same current-voltage physics appears in all settings with different complications. A baseline ledger travels across those settings if its assumptions are checked.\n\nAlternative diagnostics complement rather than replace probes. Thomson scattering measures electron temperature and density with minimal perturbation but complex optics. Microwave interferometry measures line-integrated density robustly. Optical emission spectroscopy is noninvasive but model-dependent. Ion energy analysers measure distribution functions at surfaces. Agreement between independent diagnostics builds confidence. Disagreement localises model error. Probe values should therefore be presented as part of a diagnostic ensemble when possible. A lone probe number carries hidden model risk.\n\nThe historical endurance of Langmuir probes can breed overconfidence. Because traces look simple, software can return temperature and density at a button press. Automated analysis may fit inappropriate intervals or ignore hysteresis. Contamination can change traces gradually while software continues reporting numbers. Understanding expected current magnitude is a defence. If predicted ion current is one hundred microamperes and measured current is ten milliamperes, something is wrong. Order-of-magnitude literacy catches errors that curve fitting hides.\n\nThis study focuses on argon to keep ion mass and chemistry simple. Molecular gases add dissociation, multiple ion species and negative ions. Electronegative plasmas violate simple quasineutrality assumptions. Dusty plasmas add charged particles as a third component. Those systems need extended probe theory. Argon baseline results should not be transferred without checking composition. The method of building a ledger does transfer. Replace mass, species fractions and distribution assumptions, then recompute expected landmarks.\n\nEducational laboratories also benefit from expected magnitudes. Students often meet probe traces before sheath theory. Predicting current range and floating offset before switching on a discharge turns the trace into a test of understanding. Disagreement prompts questions about area, gas, contamination or distribution function. That pedagogical use mirrors research use. A probe is most instructive when theory makes a falsifiable prediction first. The grid presented here can serve as such a prediction exercise.\n\nIndustrial process control is more demanding. Probes must survive deposition, sputtering and cleaning cycles. Retractable probes sample intermittently to limit coating. Radio-frequency compensation must work across recipes. Automated analysis must flag invalid traces rather than report false density. Expected current ledgers help set validity windows. A trace outside predicted magnitude or shape should trigger maintenance, not process adjustment. Diagnostic self-awareness is part of process reliability."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Plasma quasineutrality means electron and ion densities are nearly equal in the bulk. Near a material surface, that balance breaks. Electrons reach the surface faster because of their small mass. The surface charges negatively until a sheath electric field repels most electrons and accelerates ions. The sheath thickness scales with the Debye length, which measures electrostatic screening. Debye length rises with electron temperature and falls with density. In the parameter range studied here, it spans micrometres to hundreds of micrometres. Probe radius must be compared with that scale before thin-sheath formulas are trusted [3].\n\nIons enter the sheath at approximately the Bohm speed. That speed is the square root of electron temperature energy divided by ion mass, for cold ions and Maxwellian electrons. A presheath accelerates ions to that speed while density falls by a factor near exp of minus one half, about 0.61. Ion saturation current is therefore approximately 0.61 e n A times Bohm speed. Here e is elementary charge, n is bulk density and A is collection area. The formula assumes singly charged ions, negligible ion temperature and a thin sheath. Each assumption can fail in a real discharge [2][4].\n\nElectron saturation current has a different prefactor. At plasma potential, the one-way thermal flux of Maxwellian electrons gives current density e n times the square root of k T sub e over two pi m sub e. For argon, the ratio of electron to ion saturation current is about 176, independent of temperature and density in this simple model. The ratio reflects the huge electron-ion mass difference. In practice, electron saturation is hard to reach cleanly. Drawing large electron current perturbs plasma potential and heats the tip. The measured knee is often rounded. Ion saturation is usually the more robust density channel, despite its temperature dependence.\n\nThe retarding region between floating and plasma potential carries temperature information. Electron current there follows an exponential in bias voltage divided by temperature. A straight line on a logarithmic plot supports a Maxwellian interpretation. Curvature indicates multiple electron populations, radio-frequency distortion or contamination. Druyvesteyn analysis differentiates the trace twice to obtain the electron energy distribution function. That method is powerful but amplifies noise. Smoothing choices then shape the inferred distribution. Temperature quoted from a slope should state the voltage interval fitted. Different intervals can give different answers in non-Maxwellian plasma [5].\n\nFloating potential follows from current balance. Setting electron current equal to ion saturation gives an offset below plasma potential proportional to electron temperature. For argon, the factor is about 4.68 when temperature is expressed in electronvolts and offset in volts. At three electronvolts, the offset is about fourteen volts. That is large enough to matter for surface charging and ion bombardment energy. It also means a floating probe is not at plasma potential. Confusing the two potentials introduces errors in sheath voltage and sputtering estimates. Emissive probes were developed partly to measure plasma potential more directly [6].\n\nSheath expansion complicates area. As bias becomes more negative, the sheath thickens and effective collection area grows, especially for cylindrical and spherical probes. Ion current then rises slowly instead of saturating perfectly. Orbital-motion-limited theory treats ion collection when probe radius is small compared with Debye length. Allen-Boyd-Reynolds and Bernstein-Rabinowitz-Laframboise theories treat other regimes. Choosing among them requires knowing radius over Debye length and collisionality. A single Bohm formula cannot cover every geometry. The present calculation uses it as a baseline and flags where sheath scale challenges it [4][7].\n\nCollisions and magnetic fields add further structure. At higher pressure, ions collide inside the sheath and presheath. Charge exchange creates slow ions and changes current. Magnetised plasma restricts electron motion across field lines, making collection anisotropic. Probe orientation relative to magnetic field then matters. Radio-frequency plasma adds time-varying plasma potential; uncompensated probes average the exponential characteristic and overestimate temperature. Compensation electrodes and chokes address that problem. These effects explain why probe theory remains an active subject despite its age. The baseline calculation is the starting point for recognising them [1][8].\n\nSurface condition is equally physical. Sputtered films coat the tip and change area and work function. Insulating deposits add series impedance and hysteresis between sweep directions. Heating can cause thermionic emission at strong positive bias. Secondary electron emission under ion bombardment adds apparent ion current. Cleaning by electron bombardment or ion sputtering between sweeps is common practice. Reporting sweep rate, direction and cleaning procedure is therefore part of the measurement. A current-voltage trace is a record of plasma and surface together.\n\nIon temperature modifies Bohm speed and sheath structure. Warm ions reduce the presheath density drop and change saturation current prefactor. In many processing plasmas ions remain near room temperature while electrons are hot. In fusion edge and thruster plumes, ion temperature can be significant. Charge-exchange collisions also create slow ion populations. Assuming cold ions should be justified by regime. When ion temperature approaches electron temperature, simple formulas lose accuracy. Additional measurements or kinetic modelling become necessary [2][8].\n\nSecondary electron emission can inflate apparent ion current. Energetic ions striking the probe release electrons, which leave the surface and add to measured current in the same direction as ion arrival. Material choice and surface condition control yield. At high sheath voltage the effect grows. It can make ion saturation rise with negative bias. Cleaning and material selection mitigate but do not erase the physics. Bias-dependent ion current should prompt emission checks before density is revised upward.\n\nRadio-frequency compensation deserves separate emphasis. In capacitively coupled discharges, plasma potential oscillates at the driving frequency and harmonics. Probe current responds nonlinearly, so time-averaged trace is distorted. Apparent temperature is often overestimated. Compensation electrodes capacitively coupled to the tip force it to follow oscillations. Chokes block radio-frequency current in the lead. Effectiveness depends on frequency, density and geometry. Reporting compensation design is essential in radio-frequency plasma probe work [1][8].\n\nMagnetic field effects depend on electron and ion gyroradii relative to probe size. Electrons magnetise easily; ions often remain unmagnetised at laboratory fields. Collection then becomes anisotropic and effective area changes with orientation. Cross-field transport limits electron current. Ion saturation may be less affected in some regimes, which is one reason it is preferred. Strongly magnetised fusion edge probes need specialised theory and geometry. Baseline unmagnetised formulas should not be applied there without correction.\n\nElectron energy distribution shape determines which temperature a slope represents. Bi-Maxwellian plasmas contain cold bulk and hot tail populations. Low-energy electrons dominate density; high-energy electrons dominate ionisation and current near plasma potential. A single temperature cannot describe both roles. Reporting bulk and tail temperatures with fractions is more faithful. Druyvesteyn analysis or Thomson scattering can separate populations. Slope fitting over different intervals is a warning sign, not a nuisance to average away.\n\nProbe size relative to plasma gradients and mean free paths also matters. Collisional sheaths occur when ion mean free path approaches sheath thickness. Collection then depends on pressure and gas. At atmospheric pressure, probe theory changes qualitatively and thermal effects dominate. The present collisionless baseline applies to low-pressure discharges. Pressure should always accompany probe results. Extending formulas beyond their collisional regime is a common source of density error."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a deterministic calculation for a singly ionised argon plasma with Maxwellian electrons and cold ions. Electron temperature took values of one, two, three and five electronvolts. Density took values of ten to the sixteenth, ten to the seventeenth and ten to the eighteenth per cubic metre. The probe was a cylinder of diameter 0.5 millimetre and exposed length 5 millimetres. Its lateral area, pi times diameter times length, is about 3.93 square millimetres. End area was neglected, as is common when the tip is flush or the end contribution is small. That convention is stated because area enters density linearly.\n\nIon saturation current was calculated as 0.61 e n A times the square root of electron temperature energy over argon ion mass. Argon ion mass used 39.948 atomic mass units. Electron saturation current was calculated as e n A times the square root of electron temperature energy over two pi electron mass. Debye length was calculated from permittivity, temperature and density. Floating-potential offset was calculated from current balance, giving a factor near 4.68 times temperature in electronvolts. All quantities were computed in SI units and converted only for presentation. This avoided mixed-unit errors common in plasma formulas.\n\nSelection criteria for the grid were coverage and interpretability. Temperatures span common low-temperature discharge values without entering strongly non-Maxwellian or relativistic regimes. Densities span three orders of magnitude. The probe size represents a typical laboratory tip rather than a microprobe. A smaller tip would scale currents down with area and change sheath regime. A larger tip would draw more current and perturb the plasma more strongly. Geometry is therefore part of the scenario, not an afterthought. Results should be rescaled by area only when sheath regime remains similar.\n\nThe procedure followed the inference chain used in experiments. First, expected currents were calculated so amplifier range and heating could be judged. Second, Debye length was compared with probe radius of 250 micrometres. Third, floating offset was calculated as a cross-check landmark. Fourth, error propagation was examined by scaling arguments. Density inferred from ion current varies inversely with area and with the square root of assumed temperature. A factor-of-four temperature error therefore produces a factor-of-two density error. A twenty percent area error produces a twenty percent density error. These sensitivities guide reporting priorities.\n\nLiterature sources supplied model context and validity limits [1][2][4]. Recent probe reviews emphasise that kinetic effects, magnetic fields and surface processes can dominate naive analysis [8]. The present baseline deliberately excludes those effects. Exclusion is not denial. It creates a reference against which deviations become visible. If measured ion current rises strongly with negative bias, sheath expansion or secondary emission should be suspected. If logarithmic slope changes with fit interval, electron distribution or radio-frequency distortion should be suspected. The ledger turns anomalies into diagnostics.\n\nChecks included ratio and scaling tests. Electron-to-ion saturation ratio remained near 176 across the grid, as theory requires. Ion current scaled linearly with density and as square root of temperature. Debye length scaled as square root of temperature over density. Floating offset scaled linearly with temperature. Dimensional analysis confirmed each formula. Rounding retained three significant figures at most. Input model uncertainty exceeds arithmetic precision. Presenting more digits would imply knowledge that the sheath model does not possess.\n\nUncertainty discussion separates three kinds. Parameter uncertainty comes from temperature, density and area values. Model uncertainty comes from Bohm prefactor, sheath expansion and ion temperature. Procedural uncertainty comes from sweep rate, contamination and radio-frequency compensation. The tables quantify only the first kind through scenario variation. The discussion addresses the other two qualitatively with direction of bias where known. That separation matters because averaging repeated sweeps reduces noise but not model bias. A precise trace can still yield inaccurate density if the wrong collection model is applied.\n\nNo human, animal or laboratory data were involved. The study is computational and based on published theory. Reproducibility requires only the constants and formulas stated here. A reader with a different gas can replace ion mass and recompute. A reader with a planar or spherical probe must replace area and reconsider sheath theory. A reader in magnetised or collisional plasma should treat the baseline as a limiting case. Those boundaries are part of the result. A diagnostic formula without its domain is an invitation to misuse.\n\nArea definition was treated as a measured quantity, not a nominal catalogue value. Exposed length can differ from design after insulation creep or deposition. Diameter can change through sputtering. Microscopy before and after exposure improves area knowledge. In the calculation, lateral area only was used. Including one circular end would add about 0.20 square millimetres, roughly five percent. That difference is small compared with sheath model uncertainty but systematic. Stating the convention allows correction.\n\nGas substitution scaling was checked. Ion current scales inversely with square root of ion mass. Helium ions would give about 3.16 times argon ion current at same density and temperature. Xenon ions would give about 0.55 times argon current. Floating offset factor also changes with mass. Those scalings help sanity-check multi-gas experiments. They assume singly charged ions and Maxwellian electrons. Mixed ion composition requires weighted treatment. Mass scaling is a first check, not a complete model.\n\nSweep conditions were excluded from calculation but included in interpretation criteria. Fast sweeps reduce contamination and plasma drift effects but add capacitive current. Slow sweeps improve settling but allow surface change. Upward and downward sweeps should overlap in a clean stable plasma. Hysteresis indicates contamination, heating or plasma change. Reporting both directions is a simple quality test. A single averaged trace can hide the warning. Procedural transparency costs little and adds credibility.\n\nInterpretation thresholds were set by magnitude. Currents below one microampere demand careful leakage control. Currents above one milliampere demand heating and perturbation checks. Radius over Debye length below about five demands sheath-model scrutiny. Floating offset disagreement above twenty percent demands distribution or emission checks. These thresholds are practical guides, not sharp physical boundaries. They convert table values into laboratory decisions.\n\nReference potential handling was separated from plasma physics. Measured bias is relative to chamber wall or another electrode, not automatically to plasma potential. Wall sheaths and grounding impedance shift the trace. Floating potential of the probe is measurable without knowing plasma potential. Plasma potential requires a landmark or emissive probe. Calculations here use plasma potential as origin. Experimental comparison must align origins before comparing offsets. Many apparent disagreements are reference shifts.\n\nReproducibility was prioritised over exhaustive correction. Constants, area convention, gas mass and formulas are stated. A reader can reproduce every table entry. Corrections for emission, collisions or magnetic field can then be added transparently. That order matters. Starting with a complex model whose inputs are unmeasured creates false sophistication. Starting with a baseline and adding evidenced corrections creates cumulative knowledge. The method section models that discipline."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Ion saturation currents span more than two orders of magnitude across the grid. At one electronvolt and ten to the sixteenth per cubic metre, the current is about 6.0 microamperes. At three electronvolts and ten to the seventeenth, it is about 103 microamperes. At five electronvolts and ten to the eighteenth, it reaches about 1.33 milliamperes. The finding is practical: one amplifier range cannot serve the whole grid well. Low-current cases need leakage control and shielding. High-current cases need attention to voltage drop, tip heating and plasma perturbation. Instrument design follows from expected current, not habit [1][2].\n\nElectron saturation currents are far larger. The same three cases give about 1.05 milliamperes, 18.2 milliamperes and 235 milliamperes respectively. The ratio stays near 176 because both currents share density, area and square-root temperature scaling. Drawing hundreds of milliamperes from a small tip is rarely benign. It can depress local plasma potential, heat the probe to emission and distort the trace knee. This evidence explains why electron saturation is often avoided as the primary density measure. The exponential slope and ion branch usually carry more reliable information [4][5].\n\nTemperature dependence is weaker than density dependence. Raising temperature from one to five electronvolts multiplies saturation currents by root five, about 2.24. Raising density by a factor of one hundred multiplies currents by one hundred. A current measurement alone therefore constrains density far more strongly than temperature, once area is known. Conversely, density inferred from ion current inherits temperature uncertainty only through a square root. That is forgiving but not negligible. If true temperature is four electronvolts and analysis assumes one, inferred density is twice the true value. Slope fitting quality still matters.\n\nDebye lengths range from about 7.4 micrometres at one electronvolt and highest density to about 166 micrometres at five electronvolts and lowest density. Probe radius is 250 micrometres. Radius over Debye length therefore ranges from about 1.5 to 34. The thin-sheath Bohm picture is most comfortable at high density. At low density and high temperature, sheath thickness is comparable to radius. Effective area expansion and orbital effects become important. A single prefactor across the whole grid is thus an approximation whose quality varies. Reporting radius over Debye length would make that variation visible [3][7].\n\nFloating-potential offsets are substantial. They are about 4.7 volts at one electronvolt, 9.4 volts at two, 14.0 volts at three and 23.4 volts at five. A floating surface in such plasma is bombarded by ions accelerated through roughly that sheath drop, plus presheath contribution. For materials processing, that energy can approach sputtering or damage thresholds. For probe analysis, the offset provides a temperature cross-check only if plasma potential is independently known. Emissive probes, inflection-point methods and energy analysers can supply that reference. Without it, floating potential alone mixes temperature with plasma potential [6].\n\nThe most fragile inference is plasma potential from a rounded knee. Electron saturation, sheath expansion, resistance and radio-frequency oscillation all blur the transition. Temperature from a clean exponential interval is more robust, provided electrons are Maxwellian. Density from ion saturation is robust in scaling but exposed to area and model prefactor. These rankings suggest an analysis order. First inspect logarithmic trace for straightness and hysteresis. Second estimate temperature over a stated interval. Third compute density with stated area and sheath model. Fourth cross-check floating offset and Debye regime. Reversing the order invites circular confirmation.\n\nNon-Maxwellian electrons change the story qualitatively. A hot tail can dominate current near plasma potential while bulk electrons dominate density. Single-slope temperature then depends on fit interval. Druyvesteyn second-derivative analysis can reveal two populations, at the cost of noise amplification. Optical or Thomson scattering comparisons can validate the distribution. In radio-frequency discharges, compensation is essential before interpreting curvature as physics. The baseline ledger helps here by predicting Maxwellian landmarks. Departures from those landmarks are data, not merely error [5][8].\n\nA reporting standard follows. State gas, pressure and power or source conditions. State probe material, diameter, exposed length and area definition. State sweep range, rate, direction and cleaning method. State temperature fit interval and whether radio-frequency compensation was used. State density formula, ion mass and sheath regime. State floating and plasma potentials separately. With those entries, another laboratory can reproduce the inference and judge disagreement. Langmuir probes remain powerful because they are local and direct. Their credibility depends on exposing the model chain between current and claimed plasma parameters.\n\nAmplifier and cabling implications follow directly. Microampere ion currents are vulnerable to leakage across contaminated insulators. Guarding, clean feedthroughs and short leads matter. Milliampere electron currents cause voltage drops in series resistance and heating at contacts. Four-wire thinking and current limiting protect both probe and plasma. Dynamic range across one sweep can exceed one hundred to one. Logarithmic or dual-range acquisition may be needed. Electronics design should start from the current ledger.\n\nTip heating deserves quantitative respect. Power dissipation is current times sheath voltage. At electron saturation, hundreds of milliamperes through volts of sheath drop deposit watts in a millimetre-scale tip. That can cause emission, melting or outgassing. Even ion branch heating matters at high density and large negative bias. Pulsed bias or fast sweeps limit energy deposition. Probe survival is part of diagnostic validity. A glowing tip is no longer the electrode assumed by theory.\n\nDensity profile measurements multiply these concerns. Moving a probe through plasma gradients changes local density and temperature. Probe shaft perturbs flow and sheath. Spatial resolution is set by tip size and sheath scale, not only positioning accuracy. In steep gradients, averaging over the tip biases values. Repeated insertion can coat or erode the tip between positions. Profile data should include repeat points to test drift. Local measurement does not mean point measurement.\n\nComparison with independent diagnostics is the strongest validation. Interferometry can check density magnitude along a chord. Thomson scattering can check temperature. Emissive probes can check plasma potential. Optical emission can check trends. Perfect agreement is not expected because volumes and models differ. Order-of-magnitude agreement with understood differences is the goal. Persistent factor-of-two disagreement should trigger model review. The ledger predicts what each diagnostic should roughly see.\n\nLimitations remain. Maxwellian electrons, cold singly charged ions, unmagnetised collisionless sheath and clean surface were assumed. Real plasmas violate each assumption somewhere. The value of the baseline is diagnostic contrast. It tells the experimentalist which departure matters by showing expected landmarks. Extended theory should be added one effect at a time, with evidence. Adding every correction at once can fit a trace while explaining nothing. Parsimony protects inference.\n\nUncertainty propagation can be summarised for laboratory use. Density error equals area error plus half temperature error plus model prefactor error, in fractional terms. Temperature error from slope fitting grows when fit interval is narrow or radio-frequency distortion is present. Plasma potential error shifts sheath voltage and ion energy estimates. Floating offset error mixes temperature and reference errors. A compact uncertainty budget with those terms is more useful than repeated-sweep standard deviation alone. Precision without accuracy misleads process decisions.\n\nTrace shape diagnostics deserve routine reporting. Ion branch slope, logarithmic straightness, knee sharpness and hysteresis each test a different assumption. Publishing representative traces alongside derived parameters allows readers to judge analysis. Numerical tables alone hide invalid fits. Modern data systems can archive full traces cheaply. Reanalysis with improved models then remains possible. Probe literature would gain credibility from trace-level transparency.\n\nThe grid also guides probe miniaturisation. Smaller tips reduce perturbation and improve spatial resolution. They also reduce current and increase sheath-regime sensitivity. At low density, Debye length may exceed tip radius, changing collection model. Microprobes therefore need theory matched to regime, not scaled-down macroscopic formulas. The Debye table identifies where that transition begins. Design and theory must shrink together.\n\nA final practical check concerns time resolution. Plasma parameters can change during a sweep in pulsed or unstable discharges. The trace then mixes temporal change with voltage response. Fast sweeps, repeated sweeps and time-stamped acquisition separate those effects. In pulsed plasmas, bias points should be sampled at fixed delay after pulse start. Otherwise apparent temperature and density vary with sweep speed. Reporting sweep timing relative to discharge cycle is therefore essential. Steady-state formulas require steady plasma during measurement, or an acquisition scheme that enforces equivalent conditions."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study quantified how electron temperature, plasma density and probe area determine Langmuir probe currents in an argon plasma. The method calculated ion saturation current, electron saturation current, Debye length and floating-potential offset across a stated temperature and density grid. The result showed ion currents from about six microamperes to 1.33 milliamperes for the cylindrical probe studied. Electron currents were about 176 times larger. Debye lengths ranged from about seven to 166 micrometres, comparable to probe radius at low density and high temperature.\n\nDensity inferred from ion current therefore inherits every weakness in temperature estimate, sheath model and effective collection area. Floating potential sits several temperature units below plasma potential and must not be confused with it. The novel contribution of this diagnostic ledger is separation of plasma physics from probe-geometry assumptions. It gives expected current ranges before an experiment and turns departures from Maxwellian landmarks into useful evidence.\n\nFuture work should compare the baseline with measured traces in collisional, magnetised and radio-frequency plasmas. Sheath-expansion models should be tested where radius and Debye length are comparable. Electron energy distributions should be reported when slope temperature depends on fit interval. Langmuir probes will remain central to low-temperature plasma diagnosis. Their results become reproducible when geometry, area, temperature method, sheath model and sweep conditions are stated together.\n\nA practical analysis sequence follows. Predict currents and Debye length before inserting the probe. Choose amplifier range and sweep limits accordingly. Record upward and downward sweeps with cleaning history. Inspect logarithmic slope and hysteresis before fitting. Estimate temperature over a stated interval. Compute density with stated area, ion mass and sheath model. Cross-check floating offset and radius over Debye length. Compare with an independent diagnostic where possible.\n\nFor reporting, the minimum ledger is short. Gas and source conditions, probe geometry and area convention, sweep conditions, compensation method, temperature fit interval, density formula and potential landmarks should all appear. Those details allow reproduction and fair comparison. They also reveal when two studies disagree because of models rather than plasma. Standard reporting would raise the value of probe literature considerably.\n\nLangmuir probes endure because they ask the plasma a direct electrical question. The answer arrives as current against voltage. Turning that answer into temperature, density and potential requires theory. The calculations here make that theory quantitative for argon across a broad laboratory grid. Used with stated assumptions and independent checks, probe diagnosis remains powerful. Used as a black box, it manufactures numbers. The ledger helps keep it in the first category.\n\nThe compact lesson is that probe current is not density, slope is not automatically temperature and floating potential is not plasma potential. Each derived quantity passes through a model. Stating that model converts a trace into a measurement. Hiding it converts a measurement into an assertion. The argon ledger quantifies the conversion across common laboratory conditions. It also shows where sheath scale, heating and emission demand extended treatment.\n\nFuture probe systems will automate sweeping, cleaning, compensation and validity checks. Automation should encode the checks described here rather than bypass them. Expected current windows, hysteresis tests, slope-straightness metrics and Debye-regime flags can all be automated. Human judgement then focuses on anomalies. That is the right division of labour. A century-old diagnostic remains modern when its assumptions are monitored as carefully as its currents. That discipline also makes negative results useful, because a trace that violates predicted landmarks identifies missing physics, surface change or acquisition error instead of silently producing a plausible but unsupported density value for later process decisions."
+    }
+  ],
+  "slug": "langmuir-probe-argon-plasma-ion-saturation-electron-temperature-debye-sheath",
+  "tables": [
+    {
+      "caption": "Langmuir probe currents and Debye length for argon, cylindrical tip area 3.93 mm2",
+      "rows": [
+        [
+          "Te eV",
+          "Density per m3",
+          "Ion current uA",
+          "Electron current mA",
+          "Debye length um"
+        ],
+        [
+          "1",
+          "1.0e16",
+          "6.0",
+          "1.05",
+          "74"
+        ],
+        [
+          "1",
+          "1.0e17",
+          "59.6",
+          "10.5",
+          "24"
+        ],
+        [
+          "1",
+          "1.0e18",
+          "596",
+          "105",
+          "7.4"
+        ],
+        [
+          "3",
+          "1.0e16",
+          "10.3",
+          "1.82",
+          "129"
+        ],
+        [
+          "3",
+          "1.0e17",
+          "103",
+          "18.2",
+          "41"
+        ],
+        [
+          "3",
+          "1.0e18",
+          "1033",
+          "182",
+          "13"
+        ],
+        [
+          "5",
+          "1.0e16",
+          "13.3",
+          "2.35",
+          "166"
+        ],
+        [
+          "5",
+          "1.0e17",
+          "133",
+          "23.5",
+          "53"
+        ],
+        [
+          "5",
+          "1.0e18",
+          "1334",
+          "235",
+          "17"
+        ]
+      ],
+      "source": "Author calculation from Theoretical Background equations"
+    },
+    {
+      "caption": "Floating-potential offset below plasma potential for argon",
+      "rows": [
+        [
+          "Te eV",
+          "Offset V",
+          "Reading"
+        ],
+        [
+          "1",
+          "4.7",
+          "Mild sheath drop"
+        ],
+        [
+          "2",
+          "9.4",
+          "Noticeable ion energy"
+        ],
+        [
+          "3",
+          "14.0",
+          "Processing relevant"
+        ],
+        [
+          "5",
+          "23.4",
+          "Large sheath drop"
+        ]
+      ],
+      "source": "Author calculation from Method section"
+    }
+  ],
+  "title": "Langmuir Probe Diagnosis of Argon Plasma: Ion Saturation, Electron Temperature and Debye Sheath Scales"
+}
