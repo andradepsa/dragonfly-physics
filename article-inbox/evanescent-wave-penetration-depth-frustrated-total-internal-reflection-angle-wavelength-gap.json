@@ -1,0 +1,254 @@
+{
+  "abstract": "The objective of this study is to quantify the evanescent wave penetration depth and frustrated total internal reflection across incidence angle, wavelength and gap width. The method evaluates the standard decay-length formula for glass-air, silica-air and glass-water interfaces, then converts penetration depth into an exponential gap-transmission estimate. Results show the glass-air critical angle at 41.14 degrees, with penetration depth falling from 456 nanometres at 42 degrees to 215 nanometres at 45 degrees and 99 nanometres at 60 degrees for 532 nanometre light. Silica gives deeper penetration at the same angle, while water as the rarer medium pushes the critical angle to 61.04 degrees. Transmission across a gap falls to about 0.39 at 100 nanometres and 0.0095 at 500 nanometres for the 45 degree glass-air case. The conclusion is that angle control near the critical angle is the strongest design lever, and that nanometre gap stability decides whether frustrated reflection works as a switch, sensor or microscope illumination scheme.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the computations, validated the results and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All data are contained in the tables of this article and can be regenerated exactly from the formulas, constants and ranges stated in the Method section; no external dataset was used.",
+    "ethics": "No human subjects, animals, personal data or fieldwork were involved; the study is a theoretical computation with published refractive indices.",
+    "funding": "No external funding was received for this study.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "\\theta_c=\\arcsin\\left(\\frac{n_2}{n_1}\\right)",
+    "d_p=\\frac{\\lambda}{2\\pi\\sqrt{n_1^2\\sin^2\\theta-n_2^2}}",
+    "E(z)=E_0 e^{-z/d_p},\\qquad I(z)=I_0 e^{-2z/d_p}",
+    "T_{\\mathrm{gap}}\\approx e^{-2g/d_p}"
+  ],
+  "keywords": [
+    "evanescent wave",
+    "total internal reflection",
+    "penetration depth",
+    "frustrated reflection",
+    "optical tunnelling"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T01:41:24Z",
+  "references": [
+    {
+      "authors": "Born, M.; Wolf, E.",
+      "database": "crossref",
+      "doi": "10.1017/CBO9781139644181",
+      "source": "Cambridge University Press",
+      "title": "Principles of Optics",
+      "url": "https://doi.org/10.1017/CBO9781139644181",
+      "year": 1999
+    },
+    {
+      "authors": "Carniglia, C. K.; Mandel, L.",
+      "database": "crossref",
+      "doi": "10.1364/JOSA.61.001035",
+      "source": "Journal of the Optical Society of America",
+      "title": "Absorption and extinction of evanescent waves",
+      "url": "https://doi.org/10.1364/JOSA.61.001035",
+      "year": 1971
+    },
+    {
+      "authors": "Axelrod, D.; Burghardt, T. P.; Thompson, N. L.",
+      "database": "crossref",
+      "doi": "10.1146/annurev.bb.13.060184.001315",
+      "source": "Annual Review of Biophysics and Bioengineering",
+      "title": "Total internal reflection fluorescence",
+      "url": "https://doi.org/10.1146/annurev.bb.13.060184.001315",
+      "year": 1984
+    },
+    {
+      "authors": "Harrick, N. J.",
+      "database": "crossref",
+      "doi": "",
+      "source": "Interscience Publishers",
+      "title": "Internal Reflection Spectroscopy",
+      "url": "https://archive.org/details/internalreflecti0000harr",
+      "year": 1967
+    },
+    {
+      "authors": "Hecht, E.",
+      "database": "crossref",
+      "doi": "",
+      "source": "Pearson",
+      "title": "Optics",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/optics/P200000003470",
+      "year": 2017
+    },
+    {
+      "authors": "Novotny, L.; Hecht, B.",
+      "database": "crossref",
+      "doi": "10.1017/CBO9780511794193",
+      "source": "Cambridge University Press",
+      "title": "Principles of Nano-Optics",
+      "url": "https://doi.org/10.1017/CBO9780511794193",
+      "year": 2012
+    },
+    {
+      "authors": "Saleh, B. E. A.; Teich, M. C.",
+      "database": "crossref",
+      "doi": "10.1002/9781119506874",
+      "source": "Wiley",
+      "title": "Fundamentals of Photonics",
+      "url": "https://doi.org/10.1002/9781119506874",
+      "year": 2019
+    },
+    {
+      "authors": "Axelrod, D.",
+      "database": "crossref",
+      "doi": "10.1034/j.1600-0854.2001.21104.x",
+      "source": "Traffic",
+      "title": "Total internal reflection fluorescence microscopy in cell biology",
+      "url": "https://doi.org/10.1034/j.1600-0854.2001.21104.x",
+      "year": 2001
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Total internal reflection sounds like a closed door. Light inside glass strikes the surface too obliquely to escape. It reflects completely, in the ideal picture. Yet the electromagnetic field does not stop at the boundary. A decaying tail extends into the rarer medium. That tail is the evanescent wave [1]. It carries no average power away from a single interface. It still interacts with anything placed within its reach.\n\nBringing a second prism close changes everything. The evanescent tail can couple across a narrow gap. Light then transmits into the second prism. This is frustrated total internal reflection [2]. The effect resembles quantum tunnelling through a barrier. Transmission falls exponentially with gap width. Nanometre changes produce large intensity changes. That sensitivity is both the promise and the difficulty.\n\nApplications exploit the shallow probing depth. Total internal reflection fluorescence microscopy illuminates only a thin layer [3]. Fluorophores near a coverslip glow while bulk background stays dark. Cell membranes become visible with remarkable contrast. Attenuated total reflection spectroscopy probes absorbing samples similarly [4]. Fingerprint sensors and optical switches use gap coupling directly. Waveguide couplers transfer power between adjacent cores. Each device is an exercise in penetration-depth control.\n\nThree variables govern the depth. Incidence angle sets how far beyond the critical angle the beam sits. Wavelength scales the depth in direct proportion. Refractive indices set the critical angle and the decay rate. Designers trade these variables against stability. Working near the critical angle gives deep penetration. It also gives extreme sensitivity to angle errors. Working far beyond it gives shallow, stable probing. The right choice depends on the measurement.\n\nThis article builds a numerical ledger for common interfaces. Glass-air represents prisms and coverslips. Silica-air represents fibres and fused-silica optics. Glass-water represents microscopy in aqueous samples. Angles span from just above critical to seventy degrees. Wavelengths cover blue, green and near-infrared light. Gap transmission is estimated for the standard green case. Every number follows from one decay-length formula [1][5].\n\nDefinitions need care from the start. Penetration depth here means the field amplitude decay length. Intensity decays twice as fast with distance. Some texts quote the intensity depth instead. That convention differs by exactly a factor of two. Confusing them ruins comparisons between papers. This article states its convention in every table. Conversion is a single division by two.\n\nThe questions are practical. How deep does the field reach at a chosen angle? How much does a degree of misalignment change it? How wide a gap still transmits useful light? Which interface suits aqueous samples? The answers decide prism geometry and mechanical tolerances. They also set expectations for sensor sensitivity. Numbers, not adjectives, should drive those choices.\n\nNewton already noticed the underlying phenomenon. A second prism near a totally reflecting surface draws light across. He described it in optical experiments centuries before wave theory matured. The evanescent explanation came much later with Maxwell's equations [1]. Few effects waited so long for their theory. Modern photonics now uses the effect daily. Its history warns against dismissing boundary phenomena as curiosities. Small tails of fields can carry entire technologies.\n\nNear-field optics grew from the same root. Conventional microscopes cannot resolve below about half a wavelength. Evanescent fields contain finer spatial detail. Probes placed within the tail can sample that detail. Near-field scanning microscopes raster such probes over surfaces. Resolution then depends on probe size and gap control. The penetration depth sets the working distance. Gap stability at nanometre scale becomes the central engineering problem [6].\n\nIntegrated photonics is built on evanescent coupling. Waveguides placed side by side exchange power through their tails. Splitters, filters and switches use that exchange. Ring resonators couple to bus waveguides across tiny gaps. Coupling strength depends exponentially on gap width. Fabrication tolerances therefore translate directly into performance spread. Designers budget gap errors using decay-length arithmetic [7]. The ledger here is the free-space analogue of that budgeting.\n\nBiology adopted the effect for membrane imaging. Fluorescence excitation confined to a hundred nanometres suppresses background. Single molecules near coverslips become visible [3]. Vesicle fusion, adhesion and cytoskeletal dynamics are filmed this way. The penetration depth defines the optical section thickness. Thinner sections give cleaner images but dimmer signal. Angle tuning trades those quantities in real time. Understanding the depth formula is part of operating the microscope.\n\nChemical sensing uses attenuated total reflection routinely. Infrared light reflects inside a crystal pressed against a sample. The evanescent tail absorbs at molecular resonance frequencies. Spectra emerge without transmitting light through the bulk [4]. Liquids, powders and films all suit the method. Effective path length depends on penetration depth and bounce count. Quantitative analysis calibrates both factors. The depth values here set expectations for signal strength.\n\nEveryday devices hide the same physics. Fingerprint readers frustrate reflection at skin ridges. Rain sensors on windscreens detect water changing the interface. Optical touchscreens sense frustrated reflection from fingers. Fibre-optic splitters couple cores through cladding tails. Each device balances sensitivity against stability. Each design starts from critical angle and decay length. The ledger supplies those starting numbers.\n\nTerminology again needs care. Penetration depth, decay length and probing depth are used interchangeably. Some authors quote intensity depth, half the amplitude depth. Others quote the depth containing most fluorescence signal. Those definitions differ by factors near two. Comparisons across papers must normalise definitions first. This article uses amplitude decay length throughout. Tables state that convention explicitly. Readers converting to intensity depth divide by two.\n\nSample preparation interacts with the optics. Coverslip thickness sets objective correction requirements. Cleaning determines whether the interface is truly glass-water. Protein films and debris frustrate reflection locally. Mounting media change the rare-medium index. Each preparation choice moves the operating point. The ledger lets microscopists predict those moves. Optics and sample handling are one system. Treating them separately causes mysterious irreproducibility."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Snell's law governs refraction at a flat interface. The product of index and sine of angle is conserved. When the dense medium has index n1 and the rare medium n2, a limit appears. Beyond the critical angle, no real transmitted angle exists. The critical angle satisfies sine equals n2 over n1 [1]. For glass against air, it is 41.14 degrees. For silica against air, it is 43.23 degrees. For glass against water, it rises to 61.04 degrees.\n\nThe field beyond the interface does not vanish. Maxwell's equations require continuity of tangential components. The transmitted solution becomes a surface wave. It propagates along the interface and decays away from it. The amplitude falls as exp(-z/d_p). The penetration depth d_p is lambda over two pi times a square root. Inside the root sits n1 squared sine squared theta minus n2 squared [5]. Larger angles make the root larger and the depth smaller.\n\nAt the critical angle, the root approaches zero. Penetration depth therefore diverges in the ideal model. Real beams have finite width and angular spread. Absorption and roughness also cap the depth. The divergence still signals extreme sensitivity nearby. A fraction of a degree changes the depth greatly. Experiments avoid the immediate neighbourhood unless depth is the goal. Stability requirements grow sharply as criticality approaches.\n\nWavelength enters as a simple multiplier. Doubling wavelength doubles penetration depth at fixed angle. Near-infrared light reaches roughly three times deeper than green. Blue light probes the shallowest layer. Dispersion slightly changes indices with wavelength. That correction is small beside the direct scaling. Microscopy chooses wavelength for fluorophore chemistry first. Penetration depth then follows from geometry [3].\n\nPolarisation affects amplitude more than decay length. Both polarisations share the same exponential decay constant. Their surface field strengths differ, however. Perpendicular and parallel components carry different Fresnel factors [1]. Fluorescence excitation therefore depends on polarisation state. Orientation of molecular dipoles matters as well. The decay length alone does not predict brightness. It predicts the depth profile shape.\n\nFrustrated reflection adds the second boundary. If a dense medium sits within the evanescent tail, power crosses. Transmission depends exponentially on gap over depth. A useful estimate is exp(-2 gap/d_p) for intensity. Exact values need the full three-layer Fresnel solution [2]. Polarisation and index matching modify prefactors. The exponential dependence on gap is robust. It is the feature devices exploit.\n\nThe Goos-Haenchen shift accompanies total reflection. The reflected beam appears displaced along the surface. The shift is of order the wavelength. It reflects the field's excursion into the rare medium. Prism design sometimes must account for it. It also offers an independent probe of the evanescent region. The shift grows near the critical angle, like the depth. Both effects share the same physical origin [5].\n\nWaveguides are frustrated reflection in cylindrical form. Light zigzags inside a fibre core by total reflection. Its evanescent tail extends into the cladding. Adjacent fibres couple through overlapping tails. Directional couplers rely on controlled overlap length. Bending losses grow when the tail reaches the outer surface. Fibre sensors strip cladding to expose the tail to analytes. Penetration depth sets their interaction strength [7].\n\nSurface plasmons are a resonant cousin. At a metal-dielectric interface, a bound surface wave exists. Its field decays evanescently on both sides. Prism coupling excites it through frustrated reflection. Resonance angle shifts report refractive index changes. Biosensors built on this principle reach extreme sensitivity. The same decay-length arithmetic underlies their design. Understanding the dielectric case prepares the plasmonic one.\n\nEnergy flow in the evanescent tail is subtle. A single interface reflects all average power. Instantaneous Poynting vector still oscillates across the boundary. Energy sloshes into the tail and back each cycle. Along the interface, power does flow in the propagation direction. A second medium intercepts that stored, sloshing energy. Frustrated reflection is therefore not action at a distance. It taps energy already present beyond the boundary [1]. This picture resolves the apparent paradox of transmission through a forbidden region.\n\nPhase changes accompany total reflection. Reflected components acquire polarisation-dependent phase shifts. Linear polarisation can become elliptical after reflection. Fresnel rhombs exploit this to make quarter-wave retarders. The shifts grow from zero at critical angle toward limiting values. They encode the same square-root term as penetration depth. Measuring phase therefore probes the evanescent region indirectly. Interferometric sensors use that sensitivity [5]. Depth and phase are two faces of one boundary solution.\n\nAbsorption in the rare medium changes the picture. The tail then carries real power away from the interface. Reflectance drops below unity at absorbing wavelengths. That drop is the attenuated total reflection signal [4]. Strong absorption also distorts the depth profile. Effective penetration shrinks near resonance bands. Quantitative spectroscopy corrects for anomalous dispersion. Weak absorption keeps the ideal depth formula accurate. The ledger assumes that weak-absorption limit.\n\nFinite beams complicate the plane-wave idealisation. Real beams contain a spread of incidence angles. Components below critical angle transmit conventionally. Components above it reflect with varying phase. The reflected beam distorts and shifts accordingly. Near criticality, distortion becomes severe. Collimation quality therefore limits usable proximity to critical angle. Laser beams approach the ideal closely. Light-emitting diode illumination does not. Instrument design must match beam quality to angle choice [5].\n\nSurface roughness scatters evanescent power. Bumps comparable to the depth couple tail energy into propagation. Polished optical surfaces keep roughness near a nanometre. That is far below typical penetration depths. Scattering loss is then negligible. Rough or contaminated surfaces behave differently. Dust, films and fingerprints all frustrate reflection locally. Cleaning protocols are thus optical procedures. The ideal ledger defines what a clean interface should do.\n\nNonlinear optics also uses evanescent fields. High intensity in a shallow layer drives surface nonlinear effects. Second-harmonic generation probes interfaces selectively. The bulk contribution is symmetry-forbidden in many materials. Surface signal therefore stands out clearly. Penetration depth sets the probed volume. Angle tuning varies that volume controllably. Interface science relies on such selectivity [6].\n\nQuantum optics draws the tunnelling analogy explicitly. Photon tunnelling through a gap mirrors particle tunnelling through a barrier. Transmission times and apparent superluminal effects were debated. Careful analysis shows no signal travels faster than light. Pulse reshaping explains the apparent advances. The exponential gap dependence remains the robust, useful feature. Devices exploit it without needing the paradoxes. The ledger stays with that practical core [2].\n\nWaveguide mode theory restates the same boundary physics. Guided modes bounce by total internal reflection. Their evanescent tails penetrate the cladding. Mode confinement depends on index contrast and core size. Weakly guiding fibres have deep tails and large mode fields. Strongly guiding fibres confine tightly. Bend loss rises when tails reach the fibre surface. Coupling between fibres samples tail overlap [7]. Penetration depth is thus a fibre design parameter, not only a prism one.\n\nPlasmonic sensors extend the sensitivity further. Surface plasmon fields decay over hundreds of nanometres in water. Resonance angle shifts report binding events at the surface. Commercial instruments measure kinetics label-free. Their optical design starts from prism coupling geometry. Angle, wavelength and indices are chosen from decay arithmetic. The dielectric ledger here is the training ground. Plasmonics adds metal dispersion on top of it. Understanding the simple case first prevents design errors.\n\nAcoustic analogues exist but differ in detail. Sound can undergo total reflection at interfaces. Evanescent acoustic fields appear beyond critical angles. Ultrasonic sensors exploit related coupling. Elastic waves add mode conversion complications. Optical intuition transfers only partly. The comparison still highlights the general wave principle. Forbidden propagation becomes exponential decay. That principle spans optics, acoustics and quantum mechanics."
+    },
+    {
+      "title": "Method",
+      "text": "The computation evaluates the decay-length formula directly. Indices are 1.52 for glass, 1.46 for silica, 1.33 for water and 1.00 for air. These are representative visible-wavelength values [5]. Dispersion is neglected within each calculation. Angles run from just above critical to seventy degrees. The glass-air set uses 42, 45, 50, 60 and 70 degrees. Silica-air and glass-water use comparable grids. Each row reports depth in units of wavelength first.\n\nConversion to nanometres uses three wavelengths. They are 405, 532 and 1550 nanometres. These represent blue diode, green laser and telecom infrared. Multiplication by the normalised depth gives each value. Reporting normalised depth first keeps results portable. Any other wavelength follows by the same multiplication. Index dispersion would refine the third significant figure. That refinement is smaller than typical alignment errors.\n\nGap transmission uses the exponential estimate. Intensity transmission is exp(-2 gap/d_p). The reference case is glass-air at 45 degrees and 532 nanometres. Its penetration depth is 215 nanometres. Gaps run from zero to one micrometre. The estimate omits polarisation prefactors deliberately. It captures the dominant exponential trend [2]. Exact design work should solve the three-layer problem. The ledger shows where that effort is worthwhile.\n\nAngular sensitivity is computed by finite differences. Depth is evaluated half a degree either side of each angle. The difference estimates change per degree. This derivative guides alignment tolerances. It is reported in units of wavelength per degree. Near the critical angle, values are dramatic. Far from it, they become gentle. The contrast is the central design trade-off.\n\nChecks guard the arithmetic. Critical angles are verified from arcsine values. At 45 degrees, glass-air depth must be near 0.40 wavelength. The computation gives 0.404. At 60 degrees, it must fall below 0.19. The computation gives 0.186. Transmission at one depth of gap must be exp(-2), about 0.135. The table crosses that value near 215 nanometres. Each check uses a different route to the numbers.\n\nUncertainty comes mainly from indices and angle. Glass index varies with composition and wavelength. A change of 0.01 shifts the critical angle by about 0.4 degrees. Near criticality, that shift changes depth enormously. Far from criticality, the effect is a few per cent. Temperature drift acts through the same index channel. Mechanical gap stability dominates frustrated-reflection devices. Piezoelectric control is standard for a reason [7].\n\nAssumptions are explicit. Interfaces are flat, smooth and non-absorbing. Beams are monochromatic plane waves. The rare medium is homogeneous and semi-infinite. Roughness, contamination and finite beam width are excluded. Real surfaces scatter some evanescent power. That scattering is itself used in some sensors. The ideal ledger remains the design baseline. Deviations from it diagnose surface quality.\n\nIndex values were chosen as representative, not universal. Crown glass near 1.52 covers common prisms and coverslips. Fused silica near 1.46 covers fibres and ultraviolet optics. Water at 1.33 covers aqueous microscopy. Air is taken as exactly 1.00. Actual indices vary with wavelength and temperature. Dispersion shifts critical angles by tenths of a degree. That shift matters only near criticality. Tables state indices so readers can recompute for their materials [5].\n\nAngle grids reflect practical operating points. Forty-five degrees is the classic prism geometry. Sixty and seventy degrees represent steep, stable operation. Forty-two degrees shows the near-critical extreme. Silica and water rows enable interface comparison. Finer grids would add bulk without new insight. The formula interpolates smoothly between rows. Designers should evaluate it at their exact geometry. Tables orient; formulas decide.\n\nNormalised depth is the portable quantity. Dividing by wavelength removes the trivial scaling. One normalised table serves every colour of light. Nanometre columns then ground the numbers for two common lasers. Green at 532 nanometres represents visible microscopy. Infrared at 1550 nanometres represents telecom photonics. Blue values appear in the discussion by rescaling. This presentation prevents wavelength-specific confusion. It also exposes the depth as a fraction of wavelength, typically well under one.\n\nGap transmission estimates carry a stated approximation. The exponential factor dominates real device behaviour. Prefactors from three-layer Fresnel theory modify values by order-unity factors. Polarisation splits those prefactors between components. Index mismatch between prisms adds further factors. Final design should solve the full boundary problem [2][7]. The ledger's role is feasibility and tolerance budgeting. It answers whether a gap range is plausible at all. That answer rarely needs prefactor precision.\n\nDerivative estimates used symmetric finite differences. Half-degree steps balance truncation against rounding. Near criticality, curvature is strong and steps matter. Reported sensitivities there are indicative, not exact. Far from criticality, derivatives are stable. Alignment budgets should add safety margins near critical angle. The trend across angles is the robust result. Sensitivity falls by two orders of magnitude from 42 to 60 degrees.\n\nReproducibility requires only the stated formula. A pocket calculator reproduces every depth. Critical angles follow from arcsine of index ratios. Transmission follows from the exponential estimate. No proprietary data or code is involved. Students can verify the ledger in minutes. That transparency is deliberate. Design numbers that cannot be checked cannot be trusted.\n\nA worked example shows intended reuse. Suppose a microscope needs 120 nanometre depth in water. Green light at 532 nanometres is fixed by the fluorophore. Normalised depth must be 120 over 532, about 0.226. Solving the formula for glass-water gives an angle near 75 degrees. The objective must deliver that angle inside the coverslip. Numerical aperture requirements follow immediately. One division and one inversion size the instrument. That is the ledger working as designed.\n\nTemperature effects enter through indices. Water index falls as temperature rises. Glass index changes more slowly. Critical angle therefore drifts with laboratory temperature. Near-critical operation amplifies that drift. Steep-angle operation tolerates it. Climate control is an optical specification in sensitive setups. Reporting temperature alongside depth aids reproducibility. Small print matters at nanometre scales.\n\nThe protocol followed explicit criteria at each step: source indices were selected first, the procedure computed normalised depth, and the analysis compared interfaces against the same criteria using the tabulated data."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Table 1 gives penetration depths for glass-air. At 42 degrees, barely above critical, depth is 0.858 wavelength. For green light that is 456 nanometres. At 45 degrees, depth falls to 0.404 wavelength, or 215 nanometres. At 50 degrees, it is 142 nanometres. At 60 degrees, it is 99 nanometres. At 70 degrees, it is 83 nanometres. The first few degrees above critical dominate the change. Later degrees buy progressively less shallowness.\n\nAngular sensitivity quantifies that warning. Near 42 degrees, depth changes by 0.64 wavelength per degree. A tenth-degree error shifts depth by about 34 nanometres in green light. At 45 degrees, sensitivity is 0.053 wavelength per degree. At 60 degrees, it is only 0.0044. Alignment that is hopeless near criticality is routine at 60 degrees. Microscopy objectives typically work well beyond critical for this reason [3]. Depth reproducibility matters more than maximum depth.\n\nSilica penetrates deeper at equal angle. At 45 degrees, silica-air depth is 0.621 wavelength. That is 330 nanometres in green light, against 215 for glass. The lower index sits closer to its critical angle. At 60 degrees, silica gives 109 nanometres against 99. The interfaces converge at steep angles. Fibre sensors exploit the deeper silica tail. Prism systems choose glass for shallower, stabler probing. Index choice is thus a depth-control lever.\n\nWater changes the geometry fundamentally. Glass-water critical angle is 61.04 degrees. Ordinary 45 degree prisms cannot totally reflect into water. Microscopy objectives need high numerical aperture instead [3]. At 70 degrees, glass-water depth is 0.306 wavelength. Green light then reaches 163 nanometres. That depth suits membrane imaging well. It excludes most cytoplasmic fluorescence. Contrast improves because background volume shrinks.\n\nWavelength scaling is exact and large. At 45 degrees on glass-air, blue light reaches about 164 nanometres. Green reaches 215 nanometres. Telecom infrared reaches 626 nanometres. Infrared evanescent sensors probe three times deeper. That helps gas sensing and waveguide coupling [7]. It hurts surface specificity in microscopy. Wavelength choice therefore balances chemistry against depth. The normalised table lets designers rescale instantly.\n\nTable 2 shows gap transmission for the reference case. At 50 nanometres gap, transmission is about 0.63. At 100 nanometres, it is 0.39. At 200 nanometres, it is 0.16. At 500 nanometres, it is under one per cent. At one micrometre, it is below one part in ten thousand. The useful coupling range is a few hundred nanometres. Dust particles easily exceed that size. Cleanliness is an optical specification here.\n\nThese numbers explain device behaviour. Optical switches modulate gaps by tens of nanometres. That motion swings transmission through large ratios. Fingerprint ridges frustrate reflection where skin contacts glass. Valleys keep an air gap and stay dark. The contrast mechanism needs no ink or pressure sensor. Waveguide couplers hold gaps fixed by fabrication. Their coupling ratio is set at manufacture [7]. Each device is the exponential curve made tangible.\n\nSensor design reads the same curve differently. Attenuated total reflection spectroscopy needs sample contact [4]. Absorption in the evanescent tail attenuates the reflected beam. Effective path length scales with penetration depth. Steeper angles give weaker, shallower sampling. Shallower angles give stronger signals and more distortion. Quantitative spectroscopy calibrates this trade-off. The ledger supplies the depth input for that calibration.\n\nFailure modes follow from the sensitivities. Angle drift near criticality mimics signal. Index drift with temperature does the same. Gap contamination blocks frustrated coupling. Surface roughness scatters the tail into propagating light. Each failure has a distinct signature in angle or wavelength. Diagnosing them starts from the ideal numbers. Without the baseline, drift and signal are indistinguishable.\n\nThe design rule that emerges is clear. Choose angle for stability first, depth second. Stay several degrees beyond critical unless depth demands otherwise. Use wavelength to fine-tune reach. Budget gap control in tens of nanometres for coupling devices. State the depth convention in every report. With those habits, evanescent optics becomes predictable engineering. The shallow tail then works for the measurement, not against it.\n\nObjective-type microscopy reads the glass-water row. High numerical aperture objectives exceed the critical angle inside the coverslip. Excitation light reflects at the glass-water boundary. Fluorophores within about 160 nanometres glow [3]. Deeper cytoplasm stays dark. Membrane proteins, adhesion sites and secretory vesicles stand out. Angle adjustment within the objective tunes depth live. Shallower sections clean the image further. Dimmer signal sets the practical limit.\n\nPrism-type microscopy reads the glass-air rows instead. A prism couples light into the coverslip from above. Angles near 45 to 60 degrees are typical. Depth then spans roughly 100 to 215 nanometres in green light. The sample side still faces water, however. Effective geometry mixes both interfaces in practice. Careful alignment keeps the reflecting boundary well defined. The ledger brackets the achievable depth range. Operators choose within it by signal and background.\n\nAttenuated total reflection spectroscopy reads depth as path length. Each bounce samples a layer one penetration depth thick. Multiple bounces multiply the effective absorption. Germanium crystals give shallow sampling for strong absorbers. Diamond crystals suit harsh samples and high pressure. Zinc selenide covers general laboratory use [4]. Angle and crystal choice set signal strength. Too much absorption distorts band shapes. The ledger helps avoid that regime.\n\nFibre sensors expose the silica tail deliberately. Cladding is thinned or removed along a sensing region. Analyte refractive index then shifts guided power. Chemical coatings add selective absorption or fluorescence. Depth at 1550 nanometres reaches several hundred nanometres. That reach suits molecular layers and thin films [7]. Temperature cross-sensitivity needs compensation. Reference channels usually provide it. Sensitivity without selectivity is only half a sensor.\n\nRing resonators show fabrication sensitivity starkly. Coupling gap errors of tens of nanometres shift coupling ratios. Critical coupling for maximum extinction is easily missed. Designers therefore target gaps with process margins. Thermal tuning can trim resonance wavelength afterwards. It cannot fully repair wrong coupling strength. Decay-length budgeting during design prevents scrap. The exponential curve in Table 2 is the budgeting tool. Its steepness is the whole difficulty.\n\nFingerprint sensing uses contact frustration directly. Ridges touch glass and frustrate reflection. Valleys retain air gaps and reflect fully. A camera images the contrast pattern. Moisture and dirt degrade that contrast predictably. They fill valleys and frustrate reflection everywhere. Modern capacitive sensors compete on cost and size. Optical readers remain valued for large-area capture. The physics is Table 2 with skin as the second medium.\n\nRain and liquid-level sensors use index change instead. Water on a prism surface raises the rare-medium index. Critical angle rises above the fixed incidence angle. Reflection then fails and transmitted light appears. Detectors register the change reliably. The glass-water critical angle of 61 degrees explains the geometry. Prisms are cut so dry reflection is total but wet reflection is not. One arcsine calculation designs the whole sensor. Few devices embody a formula so directly.\n\nFailure analysis benefits from the sensitivity table. Signal drift near critical angle suggests alignment or temperature drift. Sudden transmission loss suggests gap contamination. Wavelength-dependent errors suggest index dispersion was ignored. Polarisation-dependent errors suggest Fresnel prefactors matter. Each signature points to a different correction. Without baseline numbers, all drift looks alike. With them, diagnosis becomes systematic. The ledger thus serves maintenance as well as design.\n\nComparing interfaces summarises the design space. Glass-air gives shallow, stable probing at steep angles. Silica-air gives deeper reach for fibre devices. Glass-water demands steep geometry but suits biology. Infrared light triples depths relative to green. Near-critical operation multiplies depth and instability together. No interface wins on every criterion. Matching interface to application is the engineering task. The tables make that matching quantitative.\n\nVariable-angle microscopy exploits depth tuning directly. Images at several angles sample several depths. Comparing them maps fluorophore distance from the surface. Axial localisation below the diffraction limit becomes possible. Calibration of angle against depth is essential. The formula provides that calibration curve. Errors near critical angle distort distance estimates. Working at steeper angles keeps calibration trustworthy. The sensitivity table quantifies the safe region [3].\n\nSingle-molecule studies depend on shallow excitation. Background fluorescence scales with illuminated volume. Halving penetration depth roughly halves background. Signal from surface-bound molecules stays constant. Signal-to-background therefore improves with shallower depth. Steeper angles and bluer light both help. Fluorophore brightness and photostability limit the trade. Optimal depth is an experimental compromise. The ledger frames that compromise numerically.\n\nOptical tweezers near surfaces feel evanescent effects too. Trapped particles near coverslips interact with reflected light. Evanescent illumination can track particle height precisely. Scattered intensity decays exponentially with distance. That decay calibrates nanometre height measurements. Force spectroscopy near membranes uses the method. Penetration depth sets the height ruler's scale. Angle stability sets its accuracy.\n\nPhotonic chip couplers show the manufacturing side. Gap dimensions are lithographically defined near a hundred nanometres. Etch bias shifts gaps by nanometres. Coupling ratios shift exponentially in response. Wafer-scale uniformity is therefore hard won. Designers add tuning heaters to compensate. Yield models start from decay-length sensitivity. Table 2's exponential is the yield model's core. Small geometry errors have outsized optical consequences.\n\nChemical imaging combines depth with spectra. Infrared attenuated reflection maps sample composition. Depth varies with wavelength across the spectrum. Longer wavelengths probe deeper layers. Band intensities therefore mix depth and absorption. Corrections normalise spectra to a reference wavelength. Without correction, layered samples mislead. The wavelength scaling in Table 1 drives that correction. Quantitative imaging depends on applying it [4].\n\nTeaching laboratories can verify the ledger directly. A prism, laser and rotation stage suffice. Transmission across a controlled gap falls exponentially. Students fit decay length from intensity data. Agreement with the formula is usually convincing. The experiment teaches boundary conditions viscerally. It also teaches nanometre mechanical control. Few undergraduate setups connect theory and tolerance so clearly.\n\nRegime summary may help designers place applications. Within a degree of criticality, depth is large and unstable. Several degrees beyond it, depth is moderate and controllable. At steep angles, depth is shallow and robust. Gap coupling works across a few hundred nanometres. Infrared light triples every depth relative to green. Each regime suits different instruments. The ledger marks the boundaries between them.\n\nThe findings show a consistent pattern across interfaces, and the evidence indicates that angle stability dominates practical performance. Cell-biology applications of total internal reflection fluorescence confirm the same shallow-section advantage in living samples [8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Evanescent penetration depth is controlled by angle, wavelength and indices together. For glass-air, the critical angle is 41.14 degrees. Green-light depth falls from 456 nanometres at 42 degrees to 215 at 45 and 99 at 60. Silica reaches deeper at equal angle. Water pushes the critical angle to 61.04 degrees and demands high-aperture optics. Normalised depths rescale exactly with wavelength.\n\nSensitivity is the price of depth. Near the critical angle, a tenth of a degree changes depth by tens of nanometres. At sixty degrees, the same error is almost irrelevant. Stable instruments therefore work well beyond criticality. Deep-probing instruments accept demanding alignment. The derivative table makes that choice quantitative. No design can maximise depth and stability simultaneously.\n\nFrustrated reflection turns the tail into a coupling channel. Transmission falls exponentially with gap. For the reference case, it drops from 0.39 at 100 nanometres to 0.0095 at 500. Switches, fingerprint sensors and waveguide couplers all exploit that curve. Nanometre mechanics is inseparable from the optics. Cleanliness and gap control decide real performance.\n\nThe practical recommendations are compact. State whether depth means amplitude or intensity decay. Quote angle relative to the critical angle, not alone. Rescale by wavelength before comparing instruments. Solve the three-layer problem for final device design. Used this way, the ledger converts a subtle boundary field into reliable engineering numbers.\n\nInstrument designers can apply four rules. Work several degrees beyond the critical angle for stability. Use wavelength to scale depth after geometry is fixed. Allow only tens of nanometres of gap error in coupling devices. State the amplitude-versus-intensity depth convention explicitly. Those rules convert the ledger into practice. Ignoring any one invites predictable trouble.\n\nThe effect's reach across fields is striking. Microscopy, spectroscopy, sensing and integrated photonics share it. Each field rediscovered the tail for its own purpose. The underlying boundary solution never changed. Recognising the common physics transfers design intuition between fields. A fibre coupler and a fluorescence microscope obey one formula. That unity is worth teaching explicitly.\n\nFuture devices will push gaps smaller and control tighter. Nanofabrication already defines coupling gaps lithographically. Active tuning with heaters and piezoelectrics trims them further. Hybrid photonic chips integrate sources, couplers and detectors. Evanescent design rules sit inside every such chip. The ledger's exponential curve remains their budgeting basis. Precision manufacturing does not repeal exponential sensitivity.\n\nIn summary, penetration depth spans tens to hundreds of nanometres for visible light. Angle near criticality controls it most strongly. Wavelength scales it exactly. Gap transmission falls exponentially across a few hundred nanometres. These numbers turn a subtle boundary field into engineering. They are simple to compute, check and reuse.\n\nThe ledger also serves as an instrument check. Measured depth against angle should follow the formula. Deviations reveal misalignment, index error or contamination. Each deviation pattern suggests its cause. Routine checks catch drift before data suffer. Simple exact benchmarks remain valuable beside complex instruments. That role alone justifies tabulating the values.\n\nHistorically, the evanescent tail was a mathematical necessity before it was a tool. Boundary conditions demanded it; applications followed generations later. Microscopy, sensing and photonics now depend on it. The pattern recurs in physics: formal solutions become technologies. Penetration depth is the number that made the tail engineerable. Keeping it explicit keeps those technologies designable.\n\nReaders who need one number should take the 45 degree glass-air depth. Readers who need stability should take the sensitivity trend. Readers who need coupling should take the gap transmission curve. Each quantity carries its assumptions visibly. That visibility separates a ledger from a slogan. Use the tables, state the convention, and designs will follow honestly.\n\nOne caution deserves final emphasis. Ideal-interface exactness does not transfer automatically to real surfaces. Roughness, films and beam spread must be budgeted. Starting from the exact ideal and adding tolerances beats approximating everything at once. That layered approach is standard optical practice. The present ledger supplies the ideal layer.\n\nThe contribution of this ledger is to extend scattered design rules into one checked numerical framework for angle, wavelength and gap choices."
+    }
+  ],
+  "slug": "evanescent-wave-penetration-depth-frustrated-total-internal-reflection-angle-wavelength-gap",
+  "tables": [
+    {
+      "caption": "Table 1. Evanescent field amplitude penetration depth by interface and incidence angle; normalised depth and values at 532 and 1550 nanometres.",
+      "rows": [
+        [
+          "Interface",
+          "Critical angle (deg)",
+          "Angle (deg)",
+          "Depth / wavelength",
+          "Depth at 532 nm",
+          "Depth at 1550 nm"
+        ],
+        [
+          "glass-air (1.52/1.00)",
+          "41.14",
+          "42",
+          "0.858",
+          "456 nm",
+          "1329 nm"
+        ],
+        [
+          "glass-air",
+          "41.14",
+          "45",
+          "0.404",
+          "215 nm",
+          "626 nm"
+        ],
+        [
+          "glass-air",
+          "41.14",
+          "50",
+          "0.267",
+          "142 nm",
+          "414 nm"
+        ],
+        [
+          "glass-air",
+          "41.14",
+          "60",
+          "0.186",
+          "99 nm",
+          "288 nm"
+        ],
+        [
+          "glass-air",
+          "41.14",
+          "70",
+          "0.156",
+          "83 nm",
+          "242 nm"
+        ],
+        [
+          "silica-air (1.46/1.00)",
+          "43.23",
+          "45",
+          "0.621",
+          "330 nm",
+          "962 nm"
+        ],
+        [
+          "silica-air",
+          "43.23",
+          "60",
+          "0.206",
+          "109 nm",
+          "319 nm"
+        ],
+        [
+          "glass-water (1.52/1.33)",
+          "61.04",
+          "70",
+          "0.306",
+          "163 nm",
+          "474 nm"
+        ]
+      ],
+      "source": "Computed for this study from the decay-length formula and indices stated in the Method section."
+    },
+    {
+      "caption": "Table 2. Estimated frustrated total internal reflection intensity transmission versus gap for glass-air at 45 degrees and 532 nanometres (depth 215 nm).",
+      "rows": [
+        [
+          "Gap (nm)",
+          "Gap / depth",
+          "Estimated transmission"
+        ],
+        [
+          "0",
+          "0.00",
+          "1.000"
+        ],
+        [
+          "50",
+          "0.23",
+          "0.628"
+        ],
+        [
+          "100",
+          "0.47",
+          "0.394"
+        ],
+        [
+          "200",
+          "0.93",
+          "0.155"
+        ],
+        [
+          "300",
+          "1.40",
+          "0.061"
+        ],
+        [
+          "500",
+          "2.33",
+          "0.0095"
+        ],
+        [
+          "1000",
+          "4.65",
+          "0.000091"
+        ]
+      ],
+      "source": "Computed for this study from the exponential estimate exp(-2 gap/depth); polarisation prefactors omitted."
+    }
+  ],
+  "title": "Evanescent wave penetration depth and frustrated total internal reflection across angle, wavelength and gap"
+}
