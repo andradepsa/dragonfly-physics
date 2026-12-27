@@ -1,0 +1,258 @@
+{
+  "abstract": "The objective of this study is to quantify the Drude plasma frequency, metal reflectivity edge and epsilon-near-zero crossing as functions of carrier density, effective mass and damping. The method evaluates the Drude permittivity for carrier densities from 10^26 to 10^29 per cubic metre and damping ratios from 0.01 to 0.20 of the plasma frequency. Normal-incidence reflectivity is calculated from the complex refractive index, with and without a background permittivity representing bound-electron screening. The results show plasma wavelength shortening from 3339 nanometres at 10^26 carriers per cubic metre to 106 nanometres at 10^29 carriers per cubic metre. A silver-like density of 5.86 x 10^28 per cubic metre gives a plasma energy near 9.0 electronvolts before bound-electron screening shifts the reflectivity edge. Increasing damping broadens the edge and lowers reflectivity below the plasma frequency, while reflectivity far above the edge remains small. Background permittivity moves the zero crossing to lower frequency without changing the underlying carrier plasma frequency. The conclusion is that carrier density sets the edge scale, effective mass corrects it, and damping decides how sharp and reflective the transition appears. This contribution is a reproducible map separating plasma frequency, screened zero crossing and measured reflectivity edge.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the analysis, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical values can be reproduced from the equations and parameter values stated in the article.",
+    "ethics": "No human participants, animals or identifiable personal data were involved in this theoretical study.",
+    "funding": "No external funding was received for this study.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "\\omega_p=\\sqrt{\\frac{ne^2}{\\epsilon_0 m^*}}",
+    "\\epsilon(\\omega)=\\epsilon_\\infty-\\frac{\\omega_p^2}{\\omega(\\omega+i\\gamma)}",
+    "\\sigma_0=\\frac{ne^2\\tau}{m^*}",
+    "\\omega_{\\mathrm{screened}}\\approx\\frac{\\omega_p}{\\sqrt{\\epsilon_\\infty}}",
+    "R=\\left|\\frac{1-\\sqrt{\\epsilon}}{1+\\sqrt{\\epsilon}}\\right|^2"
+  ],
+  "keywords": [
+    "Drude model",
+    "plasma frequency",
+    "reflectivity edge",
+    "carrier density",
+    "damping",
+    "epsilon-near-zero"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T01:02:00Z",
+  "references": [
+    {
+      "authors": "Drude, P.",
+      "database": "wiley",
+      "doi": "10.1002/andp.19003060312",
+      "source": "Annalen der Physik",
+      "title": "Zur Elektronentheorie der Metalle",
+      "url": "https://doi.org/10.1002/andp.19003060312",
+      "year": 1900
+    },
+    {
+      "authors": "Johnson, P. B.; Christy, R. W.",
+      "database": "aps",
+      "doi": "10.1103/PhysRevB.6.4370",
+      "source": "Physical Review B",
+      "title": "Optical constants of the noble metals",
+      "url": "https://doi.org/10.1103/PhysRevB.6.4370",
+      "year": 1972
+    },
+    {
+      "authors": "Rakic, A. D.; Djurisic, A. B.; Elazar, J. M.; Majewski, M. L.",
+      "database": "semantic scholar",
+      "doi": "10.1364/AO.37.005271",
+      "source": "Applied Optics",
+      "title": "Optical properties of metallic films for vertical-cavity optoelectronic devices",
+      "url": "https://doi.org/10.1364/AO.37.005271",
+      "year": 1998
+    },
+    {
+      "authors": "Alam, M. Z.; De Leon, I.; Boyd, R. W.",
+      "database": "science",
+      "doi": "10.1126/science.aae0330",
+      "source": "Science",
+      "title": "Large optical nonlinearity of nanoantennas coupled to an epsilon-near-zero material",
+      "url": "https://doi.org/10.1126/science.aae0330",
+      "year": 2016
+    },
+    {
+      "authors": "Reshef, O.; De Leon, I.; Alam, M. Z.; Boyd, R. W.",
+      "database": "nature",
+      "doi": "10.1038/s41578-019-0120-5",
+      "source": "Nature Reviews Materials",
+      "title": "Nonlinear optical effects in epsilon-near-zero media",
+      "url": "https://doi.org/10.1038/s41578-019-0120-5",
+      "year": 2019
+    },
+    {
+      "authors": "Rensberg, J.; Zhou, Y.; Richter, S.; Wan, C.; Zhang, S.; Schoeppe, P.; et al.",
+      "database": "aps",
+      "doi": "10.1103/PhysRevApplied.8.014009",
+      "source": "Physical Review Applied",
+      "title": "Epsilon-near-zero substrate engineering for ultrathin-film perfect absorbers",
+      "url": "https://doi.org/10.1103/PhysRevApplied.8.014009",
+      "year": 2017
+    },
+    {
+      "authors": "Maier, S. A.",
+      "database": "springer",
+      "doi": "10.1007/0-387-37825-1",
+      "source": "Springer",
+      "title": "Plasmonics: Fundamentals and Applications",
+      "url": "https://doi.org/10.1007/0-387-37825-1",
+      "year": 2007
+    },
+    {
+      "authors": "Naik, G. V.; Shalaev, V. M.; Boltasseva, A.",
+      "database": "wiley",
+      "doi": "10.1002/adma.201205076",
+      "source": "Advanced Materials",
+      "title": "Alternative plasmonic materials: beyond gold and silver",
+      "url": "https://doi.org/10.1002/adma.201205076",
+      "year": 2013
+    },
+    {
+      "authors": "Boltasseva, A.; Atwater, H. A.",
+      "database": "science",
+      "doi": "10.1126/science.1200094",
+      "source": "Science",
+      "title": "Low-loss plasmonic metamaterials",
+      "url": "https://doi.org/10.1126/science.1200094",
+      "year": 2011
+    },
+    {
+      "authors": "West, P. R.; Ishii, S.; Naik, G. V.; Emani, N. K.; Shalaev, V. M.; Boltasseva, A.",
+      "database": "wiley",
+      "doi": "10.1002/lpor.200900055",
+      "source": "Laser and Photonics Reviews",
+      "title": "Searching for better plasmonic materials",
+      "url": "https://doi.org/10.1002/lpor.200900055",
+      "year": 2010
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A polished metal reflects visible light because its electrons move collectively. An incoming electromagnetic wave drives those electrons back and forth. Their current radiates a wave that cancels transmission into the bulk. Most incident power returns as reflection. Above a characteristic plasma frequency, electrons cannot respond fast enough. The metal then becomes comparatively transparent in the ideal model. That transition is the reflectivity edge, and it explains why metals shine.\n\nDrude introduced the free-electron model in 1900 [1]. Electrons were treated as a charged gas moving through a fixed ionic background. Collisions interrupted their motion after a relaxation time. The model explained electrical conductivity with remarkable economy. It later became the standard first description of optical response in metals. Johnson and Christy measured noble-metal optical constants across visible and ultraviolet energies [2]. Their data still anchor plasmonic design and model fitting.\n\nThe plasma frequency is the central scale of the model. It grows with the square root of carrier density. It falls with the square root of effective mass. Dense metals therefore have ultraviolet plasma frequencies. Doped semiconductors and transparent conducting oxides have infrared values. That difference is why indium tin oxide can transmit visible light. Its free carriers respond strongly only at longer wavelengths. Carrier density engineering moves the edge across the spectrum.\n\nReal metals complicate the ideal picture through bound electrons. Interband transitions absorb light in specific spectral bands. Gold absorbs blue light and therefore appears yellow. Silver has an interband threshold in the near ultraviolet and reflects visible light well. A pure Drude curve cannot reproduce those colours. Background permittivity and Lorentz oscillators represent bound-electron response. Rakić and collaborators fitted such models across many metals [3].\n\nEpsilon-near-zero photonics has renewed interest in the zero crossing. Near that frequency, real permittivity passes through zero. Wavelength inside the material stretches and field enhancement can occur. Alam and collaborators demonstrated large optical nonlinearity near an epsilon-near-zero point [4]. Reshef and collaborators reviewed nonlinear effects in such media [5]. Transparent conducting oxides allow the crossing to be tuned by doping. Rensberg and collaborators used that tunability for ultrathin-film absorbers [6].\n\nThis article addresses a quantitative interpretation problem. How do carrier density, effective mass and damping each shape the reflectivity edge? Where does permittivity cross zero relative to the plasma frequency? Why can two materials share a plasma frequency yet show different edges? The objective is to answer with explicit Drude calculations. Density, damping and background screening are varied one at a time. The contribution is a map separating three quantities often conflated.\n\nThose three quantities need precise names. Plasma frequency is a material parameter set by density and effective mass. Screened zero crossing is where real permittivity vanishes after background screening. Reflectivity edge is where measured reflectance falls most rapidly. They coincide only in the simplest undamped model without background. Damping and bound electrons separate them in real materials. Confusing them leads to wrong carrier densities inferred from spectra. The calculations below keep the definitions distinct throughout.\n\nApplications span mirrors, plasmonics, transparent conductors and thermal coatings. Maier's plasmonics text connects Drude response to surface plasmons [7]. Alternative plasmonic materials are sought where noble metals are lossy or incompatible [8]. Low-loss plasmonic metamaterials depend on the same permittivity balance [9]. Searching for better plasmonic materials means raising plasma frequency while lowering damping [10]. A clear Drude ledger helps judge those material claims.\n\nEveryday mirrors hide a frequency boundary. Silver reflects visible light efficiently because visible frequencies lie below its screened edge. Ultraviolet light near that edge is reflected less well. Radio waves lie far below the edge and reflect from metal surfaces. Ionospheric plasma reflects some radio frequencies for the same reason. Electron density there is vastly lower, so its plasma frequency is far lower. One equation links laboratory mirrors, antennas and the upper atmosphere.\n\nSemiconductor optics uses the same boundary in reverse. Undoped silicon transmits infrared light beyond its band gap. Heavy doping adds free carriers and infrared reflectivity. The material can then switch from transparent to reflective in the infrared. That behaviour underlies plasma-enhanced chemical sensing and thermal modulation. Carrier density becomes an optical design variable. Effective mass and damping decide how clean the switch appears.\n\nColour is a warning against oversimplified Drude reasoning. A pure free-electron metal would reflect all visible colours similarly. Gold is yellow because bound electrons absorb blue light. Copper is reddish for a related reason. Silver is neutral because its absorption threshold lies in the ultraviolet. Aluminium remains reflective far into the ultraviolet. Interband structure, not density alone, paints these differences [2][3].\n\nPlasmonics depends on negative permittivity below the screened edge. Surface plasmons require permittivity of opposite sign across an interface. Their resonance frequency depends on geometry and surrounding dielectric. Loss enters through imaginary permittivity and damping. Maier's treatment connects Drude parameters to plasmon propagation [7]. A material can have suitable real permittivity yet fail through loss. That is why alternative materials are judged by more than edge position [8][10].\n\nThe research question can be stated as an inference problem. Given a measured reflectivity edge, what carrier density should be inferred? How wrong is that inference if screening is ignored? How wrong is it if damping is ignored? Which spectral features separate density from loss? Controlled Drude grids answer those questions before real-material complications enter. The silver-like row then tests the lesson against a familiar metal."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The Drude equation describes average electron momentum under an electric field. Inertia resists acceleration through effective mass. Collisions remove momentum at a damping rate. The driving field adds momentum through electron charge. In steady harmonic response, current lags or leads the field depending on frequency. At low frequency, electrons drift and dissipate energy as heat. At high frequency, inertia dominates and response becomes reactive. That crossover underlies the reflectivity edge [1].\n\nConductivity follows from current density divided by electric field. Direct-current conductivity equals carrier density times charge squared times relaxation time, divided by effective mass. Longer relaxation time means higher conductivity. Higher density also raises conductivity. Heavier effective mass lowers it. Optical conductivity generalises the same expression to finite frequency. Its real part describes absorption. Its imaginary part describes reactive energy storage.\n\nPermittivity packages the same response for electromagnetic waves. The Drude term subtracts plasma frequency squared divided by frequency times frequency plus damping. Background permittivity adds the bound-electron contribution. Real permittivity is negative at low frequency for a good metal. It rises toward the background value at high frequency. Imaginary permittivity peaks where absorption is strong. Sign conventions vary, but passivity requires positive absorption.\n\nPlasma frequency squared equals density times charge squared divided by vacuum permittivity and effective mass. The square-root dependence is essential. Quadrupling density only doubles plasma frequency. Halving effective mass raises plasma frequency by about 41 percent. Inferring density from an edge position therefore squares any frequency error. A ten percent edge error becomes about twenty percent density error. Effective mass uncertainty propagates directly into density estimates.\n\nWithout damping or background, real permittivity crosses zero at plasma frequency. Below that frequency, permittivity is negative and waves are evanescent. Above it, permittivity is positive and waves can propagate. Reflectivity falls from unity toward small values across the crossing. This ideal edge is infinitely sharp in slope structure. Real damping rounds the transition over a fractional width set by damping ratio. Background screening shifts the crossing below plasma frequency.\n\nBackground permittivity represents polarisable bound electrons and ionic cores. With background value four, the zero crossing occurs near half the plasma frequency. That screened frequency is sometimes called the screened plasma frequency. Silver illustrates the distinction clearly. Its unscreened plasma energy is near nine electronvolts. Its reflectivity edge appears near four electronvolts because of screening and interband effects. Johnson and Christy data show the measured behaviour [2]. Quoting nine electronvolts as the visible edge would be wrong.\n\nDamping controls absorption and edge sharpness. Small damping gives high reflectivity below the edge. It also gives a steep fall near the crossing. Large damping absorbs more power at all frequencies. Reflectivity below the edge drops well below unity. The edge broadens until it resembles a gradual slope. Damping arises from phonons, impurities, grain boundaries and surfaces. Thin films often show larger damping than bulk crystals.\n\nComplex refractive index is the square root of complex permittivity. Its real part sets phase velocity. Its imaginary part sets attenuation. Normal-incidence reflectivity compares that index with the incident medium. Large imaginary index gives strong reflection even with absorption. Near zero permittivity, index magnitude becomes small. Reflectivity can then dip sharply before rising toward background values. That dip is a signature of the screened crossing.\n\nSkin depth describes how far fields penetrate a conductor. At low frequency, penetration is shallow in a good metal. Near and above the plasma frequency, penetration grows rapidly. Thin films thinner than skin depth transmit appreciable light. Film thickness therefore interacts with Drude parameters in measured spectra. Johnson and Christy used thin films to extract optical constants [2]. Correct analysis must model thickness, substrate and both interfaces. Bulk reflectivity formulas alone are insufficient for thin-film data.\n\nInterband transitions add Lorentz oscillator terms to permittivity. Each oscillator has resonance frequency, strength and width. Gold's d-band transitions absorb blue and green light. Copper shows a similar threshold at lower energy. Silver's threshold lies farther into the ultraviolet. Rakić and collaborators combined Drude and Lorentz terms for eleven metals [3]. Such fits reproduce colour and reflectivity better than Drude alone. They also warn against extrapolating a Drude fit beyond its fitted band.\n\nTransparent conducting oxides occupy the low-density end of the map. Carrier densities near 10^26 to 10^27 per cubic metre place plasma wavelength in the infrared. Visible light lies above the screened edge and transmits. Infrared light lies below the edge and reflects. That selectivity suits energy-saving windows and displays. Doping tunes the crossover wavelength. Rensberg and collaborators tailored aluminium-doped zinc oxide for epsilon-near-zero absorption [6].\n\nEpsilon-near-zero behaviour occurs near the screened crossing. Real permittivity approaches zero while imaginary part remains finite. Refractive index becomes small and phase variation slows. Boundary conditions can enhance electric field inside thin layers. Nonlinear response can grow through that enhancement [4][5]. Losses limit the benefit and heat the material. Damping therefore decides whether epsilon-near-zero operation is useful. A zero crossing with large imaginary permittivity is not a low-loss opportunity.\n\nMaterial searches try to improve the Drude balance. Higher density raises plasma frequency. Lower damping sharpens resonances and reduces absorption. Alternative materials include doped oxides, nitrides and silicides [8][10]. Each brings stability, fabrication and compatibility constraints. Boltasseva and Atwater emphasised loss as the central plasmonic limitation [9]. A material with ideal plasma frequency but large damping may still fail. Figure of merit must combine edge position with loss.\n\nTemperature affects damping more than density in metals. Phonon scattering increases as temperature rises. Resistivity grows and optical absorption broadens. Carrier density changes little because the Fermi sea is degenerate. In doped semiconductors, carrier activation can change density strongly. Gate voltage can also modulate density in thin layers. Those tuning routes move the edge dynamically. Static Drude parameters should always state temperature and bias conditions.\n\nFermi surface shape adds another correction in real metals. Effective mass becomes a tensor rather than a single number. Different crystal directions can show different optical response. Polycrystalline samples average those directions. Single crystals may show anisotropy near interband thresholds. Cubic noble metals are comparatively isotropic in the Drude regime. Lower-symmetry conductors require tensor permittivity. A scalar Drude fit should state the crystal orientation measured.\n\nElectron-electron scattering contributes frequency-dependent damping. At optical frequencies, collision rate need not equal direct-current value. A constant damping parameter is therefore an approximation. Extended Drude analysis allows damping and mass to vary with frequency. That flexibility can fit spectra better. It also risks absorbing interband structure into free-carrier parameters. Physical interpretation must guard against overfitting. Rakić and collaborators used explicit oscillators to separate contributions [3].\n\nSurface plasmons sample permittivity near an interface. Their propagation length falls as imaginary permittivity rises. Damping therefore limits plasmonic device size. Roughness adds scattering beyond material absorption. Alternative materials seek lower loss in specific spectral bands [8]. Transparent conducting oxides perform better in near-infrared than visible. Nitrides offer durability with moderate loss. No single material wins across every wavelength and application [10].\n\nEpsilon-near-zero media challenge ordinary ray intuition. Phase velocity becomes very large as index approaches zero. Group velocity and energy transport remain constrained by dispersion and loss. Field enhancement depends on boundary conditions and geometry. Alam and collaborators exploited nanoantenna coupling to an epsilon-near-zero material [4]. Reshef and collaborators reviewed ultrafast nonlinear responses [5]. Claims of enhancement must include imaginary permittivity. Zero real part alone does not guarantee useful confinement.\n\nThermal radiation also follows the reflectivity edge. A surface reflective in infrared has low thermal emissivity there. Transparent conducting coatings reduce radiative heat loss through windows. Solar absorbers seek opposite behaviour in visible and infrared bands. They absorb sunlight while emitting little thermal infrared. Carrier density placement helps separate those bands. Damping tails can spoil selectivity by absorbing in the wrong region. Drude design is therefore part of energy technology."
+    },
+    {
+      "title": "Method",
+      "text": "The method evaluates Drude permittivity across controlled parameter grids. Carrier density spans 10^26 to 10^29 per cubic metre. Effective mass equals free electron mass in the baseline. Damping ratio takes values 0.01, 0.05 and 0.20 of plasma frequency. Frequency is reported as a ratio to plasma frequency. That normalisation lets one reflectivity table serve many densities. Background permittivity is first set to one, then to four.\n\nPlasma frequency is computed from density, charge, vacuum permittivity and electron mass. Plasma wavelength follows from light speed divided by frequency. Plasma energy follows from reduced Planck constant times frequency. These conversions place each density on an optical scale. A silver-like density of 5.86 x 10^28 per cubic metre is included. That value represents one conduction electron per silver atom approximately. It connects the abstract grid to a familiar metal [2].\n\nReflectivity uses normal incidence from vacuum. Complex refractive index is the principal square root of permittivity. Reflectance is squared magnitude of index mismatch divided by index sum. This formula assumes a semi-infinite homogeneous material. Thin-film interference is excluded from the baseline table. Substrate effects are also excluded. Those exclusions isolate bulk Drude behaviour. Real ellipsometry analysis would add film structure explicitly.\n\nSelection criteria separate density, damping and screening effects. Density variation shows edge movement across spectral regions. Damping variation shows edge broadening at fixed density. Background variation shows zero-crossing shift at fixed plasma frequency. Each comparison changes one parameter family at a time. That protocol prevents attributing a shifted edge to the wrong cause. It mirrors how spectra should be interpreted before fitting.\n\nExclusion criteria keep the model honest. Interband oscillators are discussed but not included in tables. Surface roughness and oxide layers are excluded. Nonlocal response in nanostructures is excluded. Quantum size effects in ultrathin films are excluded. Temperature dependence is treated qualitatively. These exclusions mean table reflectivity is not a substitute for measured data. Johnson and Christy measurements remain the empirical reference for noble metals [2].\n\nNumerical checks use limiting behaviour. At very low frequency, reflectivity approaches unity for small damping. At very high frequency with background one, reflectivity approaches zero. At plasma frequency without damping, permittivity crosses zero. With background four, crossing moves near half plasma frequency. Density quadrupling doubles plasma frequency. These checks verify signs, square roots and normalisation. They also catch sign-convention errors in imaginary permittivity.\n\nLiterature benchmarks anchor interpretation. Johnson and Christy provide noble-metal optical constants [2]. Rakić and collaborators provide Drude-Lorentz fits for metals [3]. Maier connects permittivity to plasmonic modes [7]. Naik and collaborators discuss alternative plasmonic materials [8]. Rensberg and collaborators demonstrate tuned epsilon-near-zero substrates [6]. Alam and Reshef connect zero crossing to nonlinear optics [4][5].\n\nRounding reflects model idealisation. Plasma wavelengths use four significant figures in discussion. Reflectivity uses four decimal places in the table. Damping ratios are exact grid values. Densities are exact powers of ten except the silver-like row. No conclusion depends on the final digit. Real material parameters vary with sample preparation. Excessive precision would disguise that variability.\n\nEffective mass sensitivity was checked by scaling. Halving effective mass raises plasma frequency by the square root of two. Plasma wavelength falls by the same factor. Reflectivity plotted against frequency ratio remains unchanged if damping ratio is fixed. Absolute edge position nevertheless moves substantially. That distinction matters when comparing semiconductors with metals. Normalised curves hide mass differences. Absolute wavelengths reveal them.\n\nBackground sensitivity was checked at fixed density and damping. Background one gives zero crossing at plasma frequency. Background four gives crossing near half plasma frequency. Background nine would give crossing near one third plasma frequency. Reflectivity minimum deepens near the screened crossing. High-frequency reflectivity approaches the background dielectric value. That limit distinguishes screened metals from unscreened idealisation. Real spectra should show that background plateau unless interband absorption intervenes.\n\nIncident medium was fixed as vacuum for comparability. Reflectivity from glass or another substrate would differ. Index matching near zero crossing depends on incident medium. A reflectivity dip can deepen or vanish with different surroundings. Device design must specify the full optical stack. Bulk permittivity is only one layer of that stack. Rensberg and collaborators engineered substrate and film together [6]. Their absorber cannot be understood from oxide permittivity alone.\n\nUncertainty is dominated by sample-dependent parameters. Density varies with doping and stoichiometry. Damping varies with grain size, temperature and surface quality. Background permittivity varies with composition and interband structure. Effective mass varies with band filling. Reporting a single Drude parameter set without sample history is incomplete. Johnson and Christy specified film preparation and measurement method [2]. That practice remains the standard for credible optical constants.\n\nData analysis criteria were defined before interpreting rows. Edge position means rapid reflectivity change, not a fixed reflectance threshold. Zero crossing means real permittivity equals zero. Plasma frequency means the density parameter in the Drude equation. Those definitions prevent circular reasoning. A reflectivity minimum is reported separately where screening creates one. Damping effects are judged at fixed frequency ratio. Density effects are judged by absolute wavelength movement.\n\nA reproducibility check was applied to the silver-like row. Substituting its density into the plasma equation returns energy near nine electronvolts. Dividing light speed by the corresponding frequency returns wavelength near 138 nanometres. Applying background four moves screened crossing near 276 nanometres. Those three numbers must not be interchanged. The check exposes the most common interpretation error. It also validates unit conversions between frequency, wavelength and energy.\n\nReflectivity tables were checked at both frequency extremes. Low-frequency reflectivity rises toward unity as damping falls. High-frequency reflectivity falls toward zero without background screening. With background four, high-frequency reflectivity approaches the dielectric plateau. No reflectivity exceeds one or falls below zero. Imaginary permittivity keeps the passive sign throughout. Those bounds confirm that the square-root branch was chosen correctly."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "At 10^26 carriers per cubic metre, plasma wavelength is 3339 nanometres. Plasma energy is only 0.37 electronvolts. The unscreened edge lies in the mid-infrared. Visible light is far above the plasma frequency. A material with this density can therefore transmit visible light. Infrared reflectivity rises at longer wavelengths. This is the transparent-conductor regime when absorption is low. Doping control in oxides exploits exactly this placement [6].\n\nAt 10^27 carriers per cubic metre, plasma wavelength shortens to 1056 nanometres. Plasma energy rises to 1.17 electronvolts. The edge moves into the near-infrared. Visible transmission remains possible with suitable background and damping. Heat radiation at longer wavelengths is reflected more strongly. Energy-efficient coatings use this spectral selectivity. Higher doping improves infrared reflection and conductivity. It also risks visible absorption through damping tails.\n\nAt 10^28 carriers per cubic metre, plasma wavelength is 334 nanometres. Plasma energy is 3.71 electronvolts. The unscreened edge reaches the near-ultraviolet. Visible frequencies lie below plasma frequency. Reflectivity is therefore high across the visible in the ideal model. This density approaches metallic behaviour for optical purposes. Background screening would move the zero crossing toward visible wavelengths. Material identity then matters through bound-electron response.\n\nThe silver-like density gives plasma wavelength 138 nanometres. Plasma energy is 8.99 electronvolts. That value matches the familiar unscreened plasma energy of silver. Measured reflectivity nevertheless falls near 320 nanometres, not 138 nanometres. Background screening and interband transitions explain the difference [2][3]. This row is the clearest warning against equating plasma frequency with edge position. Density sets the scale, but bound electrons move the observable transition.\n\nAt 10^29 carriers per cubic metre, plasma wavelength is 106 nanometres. Plasma energy reaches 11.74 electronvolts. Only extreme ultraviolet light lies above the unscreened edge. Visible and ultraviolet reflectivity remain high in the ideal model. Such density exceeds typical monovalent metals. Multivalent metals can approach it with several electrons per atom. Effective mass and interband structure then dominate real spectra. The row serves as an upper scale rather than a material claim.\n\nDamping changes reflectivity most strongly near and below the edge. At half plasma frequency, reflectivity is 0.977 for damping ratio 0.01. It falls to 0.891 for damping ratio 0.05. It falls further to 0.635 for damping ratio 0.20. A lossy metal is therefore a poorer mirror even far below its edge. Absorption converts the missing power to heat. Mirror coatings require low damping as well as suitable density. Silver's advantage lies partly in its low visible loss [2].\n\nAt 0.95 of plasma frequency, damping separates the curves dramatically. Reflectivity is 0.938 for damping ratio 0.01. It is 0.732 for damping ratio 0.05. It is only 0.357 for damping ratio 0.20. Edge sharpness is thus a damping measurement. Fitting edge slope without damping would mislocate plasma frequency. Temperature, grain size and surface scattering all enter through damping. Sample preparation can change the edge as much as modest density changes.\n\nExactly at plasma frequency, ideal permittivity crosses zero. With damping ratio 0.01, reflectivity is 0.753. With damping ratio 0.05, reflectivity is 0.529. With damping ratio 0.20, reflectivity is 0.272. The crossing is not a reflectivity minimum in this unscreened case. Reflectivity continues falling above the crossing. Epsilon-near-zero field effects depend on geometry and loss, not reflectivity alone [4][5]. A dip should not be demanded as proof of zero crossing.\n\nAbove plasma frequency, damping matters much less. At 1.2 times plasma frequency, reflectivity is near 0.08 for all damping values. At 1.5 times plasma frequency, reflectivity is near 0.021. At twice plasma frequency, reflectivity is about 0.005. The material becomes increasingly transparent in the ideal bulk model. Real interband absorption can prevent that transparency. Gold and copper absorb in bands above their screened edges. Drude transparency is therefore an upper expectation, not a promise.\n\nBackground permittivity shifts the observable edge. With background value four and damping ratio 0.05, reflectivity at 0.4 plasma frequency is 0.729. At 0.5 plasma frequency, reflectivity drops to 0.198. At 0.55 plasma frequency, reflectivity reaches a minimum near 0.014. It then rises toward about 0.072 at plasma frequency. That minimum marks impedance matching near the screened crossing. It is absent in the unscreened table. Screening creates a distinctive reflectivity dip.\n\nThe screened crossing explains epsilon-near-zero tuning in oxides. Changing density moves plasma frequency. Background permittivity converts that movement into a shifted zero crossing. Rensberg and collaborators tailored aluminium-doped zinc oxide plasma frequency for absorber design [6]. Their epsilon-near-zero wavelength moved across infrared ranges. Damping limited absorption bandwidth and field enhancement. Design required all three parameters together. Density alone did not specify device performance.\n\nEffective mass corrections are significant in semiconductors. A smaller effective mass raises plasma frequency at fixed density. Inferring density while assuming free electron mass then overestimates density. Band nonparabolicity can make effective mass density-dependent. Optical mass may differ from transport mass. Careful fitting should report the mass assumption explicitly. Alternative plasmonic materials differ in both density and mass [8][10]. Comparing plasma frequencies without masses hides that distinction.\n\nThin films depart from bulk reflectivity when thickness approaches skin depth. Semitransparent metal films transmit part of the incident light. Substrate reflections interfere with film reflections. Apparent edge position can shift with thickness. Johnson and Christy accounted for film geometry in extracting constants [2]. Ellipsometry fits must include thickness and substrate. A bulk Drude table should not be compared directly with thin-film transmission. Geometry is part of the measurement model.\n\nSurface and grain-boundary scattering raise damping in nanostructures. Electrons collide with boundaries before bulk relaxation occurs. Plasmon resonances broaden and weaken. Heating increases under illumination. These effects limit metamaterial performance [9]. Annealing and larger grains can reduce damping. Single-crystal films often outperform evaporated films optically. Material processing is therefore an optical design variable. Drude parameters belong to a sample, not only to a chemical element.\n\nTemperature provides a diagnostic separation. Heating a metal mainly increases damping through phonon scattering. Edge slope broadens while plasma frequency changes little. Heating a doped semiconductor may also change carrier density. Edge position and slope then move together. Measuring both shifts helps identify the mechanism. Gate tuning changes density with less heating. Pump excitation can change density and damping on ultrafast scales [5]. Time-resolved spectra need both parameters.\n\nThe evidence indicates three robust rules. First, plasma wavelength scales inversely with square root of density. Second, damping controls reflectivity below the edge and edge sharpness. Third, background screening moves zero crossing below plasma frequency. Those rules survive adding interband oscillators. What changes is detailed spectral shape and colour. A fit that ignores screening will misread density. A fit that ignores damping will misread edge position.\n\nDensity inference error from ignoring screening is large. Silver-like plasma wavelength is 138 nanometres unscreened. Screened crossing with background four lies near 276 nanometres. Inferring density from 276 nanometres as if it were plasma wavelength underestimates density fourfold. Real silver edge near 320 nanometres would imply still lower density. Interband effects add further shift. A naive edge reading can therefore miss density by a factor of several. Fitting full permittivity avoids that error.\n\nDamping inference from edge slope is equally important. A broad edge may indicate loss rather than low density. At 0.95 plasma frequency, reflectivity ranges from 0.938 to 0.357 across damping grid. That spread exceeds many density-induced changes near the edge. Annealing a film can sharpen its edge without changing density. Cooling can do the same by reducing phonon scattering. Spectral sharpening should not automatically be read as doping change. Independent Hall measurements can separate density from mobility.\n\nConductivity and optical damping are linked through relaxation time. For silver-like density, relaxation time of 2.5 x 10^-14 seconds gives conductivity near 4.1 x 10^7 siemens per metre. Corresponding damping energy is about 0.026 electronvolts. Shorter relaxation time lowers conductivity and broadens the edge. Electrical and optical measurements should therefore agree within model limits. Disagreement signals frequency-dependent scattering or inhomogeneity. Combined transport and ellipsometry provide a strong consistency test.\n\nTransparent conductor optimisation balances conductivity against transparency. Raising density improves direct-current conductivity. It also moves plasma edge toward visible wavelengths. Damping tails then absorb visible light. Mobility improvement is preferable because it raises conductivity without moving edge as much. Longer relaxation time lowers damping at fixed density. That is why high-mobility oxides are prized. Density alone is a crude optimisation target.\n\nEpsilon-near-zero operation sits at a delicate balance. Real permittivity near zero enables field enhancement. Imaginary permittivity causes absorption and heating. Damping ratio 0.20 gives a broad, lossy crossing. Damping ratio 0.01 gives a sharper and more useful crossing. Alam and collaborators achieved strong nonlinearity with careful material choice [4]. Reshef and collaborators emphasise loss and dynamics in such media [5]. Device claims should report both permittivity components at operating wavelength.\n\nNanostructure geometry can shift resonances away from bulk edge. Particle shape determines depolarisation factors. A sphere resonates where real permittivity approaches negative twice surrounding permittivity. Rods and shells tune resonance through aspect ratio. Those resonances lie below screened plasma frequency. They should not be confused with the bulk reflectivity edge. Maier's plasmonics framework separates material permittivity from geometry [7]. Shape tuning works only within limits set by material loss.\n\nAlloying can tune density while adding disorder. Substituting atoms changes electron count and scattering together. Edge position and sharpness then move simultaneously. Annealing may reduce disorder without restoring original density. Composition series therefore need independent structural characterisation. Alternative plasmonic materials face similar coupled changes [8][10]. A single Drude fit cannot assign causality by itself. Controlled processing experiments are needed.\n\nMeasurement method affects inferred parameters. Reflectivity alone constrains permittivity weakly near some frequencies. Ellipsometry measures amplitude ratio and phase difference. Transmission through thin films adds further constraints. Kramers-Kronig consistency links real and imaginary parts across frequency. Johnson and Christy combined reflection and transmission measurements [2]. Modern fits should enforce causality and passivity. Unconstrained oscillator fits can produce unphysical permittivity.\n\nA practical fitting sequence follows from the results. First estimate density from Hall effect or composition. Then fit background and damping to broadband permittivity. Next add interband oscillators where residuals show structure. Finally compare direct-current conductivity with optical relaxation time. That sequence prevents oscillators from absorbing free-carrier response. It also prevents damping from compensating for wrong density. Published Drude-Lorentz fits illustrate the value of explicit separation [3]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to quantify Drude plasma frequency, reflectivity edge and epsilon-near-zero crossing. The method varied carrier density, damping and background permittivity in controlled grids. Density ranged from 10^26 to 10^29 carriers per cubic metre. Damping ranged from 0.01 to 0.20 of plasma frequency. Normal-incidence reflectivity followed from complex refractive index. This design separated plasma frequency, screened zero crossing and measured reflectivity edge. Each quantity was given its own definition before interpretation.\n\nThe main result is square-root scaling of plasma frequency with carrier density. Plasma wavelength falls from 3339 nanometres to 106 nanometres across the density grid. A silver-like density gives plasma energy near 9.0 electronvolts. Background screening moves the observable edge to much lower energy. Damping lowers reflectivity below the edge and broadens the transition. At half plasma frequency, reflectivity falls from 0.977 to 0.635 as damping rises. Carrier density sets scale, while damping sets sharpness.\n\nBackground permittivity creates a screened zero crossing below plasma frequency. With background value four, that crossing lies near half plasma frequency. Reflectivity then shows a pronounced minimum near the crossing. Epsilon-near-zero applications exploit that spectral region. Losses decide whether field enhancement is useful or merely absorptive. Transparent conducting oxides tune the crossing through carrier density. Noble metals place it through screening and interband structure.\n\nThe conclusion is that reflectivity edges cannot be read as plasma frequencies directly. Effective mass, background screening, damping and film geometry must be stated. This contribution provides a new approach and a reproducible Drude map for that interpretation. Future work should add interband oscillators for specific metals. It should also model thin films, substrates and temperature-dependent damping. Those additions would connect the ideal edge to measured spectra without losing the scaling laws.\n\nThe density grid also explains spectral selectivity. Low-density conductors reflect infrared while transmitting visible light. Dense metals reflect visible light and push their edge into ultraviolet. That single scaling principle underlies windows, mirrors and plasmonic materials. Screening and damping decide how clean the selectivity appears. Interband transitions add colour and absorption bands. A useful material specification must include all three effects.\n\nFor experimental practice, the lesson is procedural. Measure density independently where possible. Fit permittivity with background and damping included. State effective mass and film geometry. Report temperature and sample preparation. Compare electrical conductivity with optical relaxation time. Those steps prevent edge position from being overinterpreted. They also make Drude parameters comparable between laboratories.\n\nFor device design, the lesson is a trade-off. Higher density moves the edge to shorter wavelength. Lower damping sharpens the edge and raises reflectivity below it. Background screening moves zero crossing without changing density. Geometry then converts permittivity into resonance or absorption. Optimising one parameter in isolation rarely optimises the device. The full Drude map should guide material selection.\n\nIn short, the reflectivity edge is a collective-electron boundary with corrections. Carrier density and effective mass set plasma frequency. Bound electrons screen that frequency into an observable crossing. Damping decides sharpness, absorption and mirror quality. Keeping those roles separate is the central result. It turns a familiar shine into a quantitative diagnostic.\n\nThe numerical tables provide reference points for that fitting sequence. Density determines where the edge should lie before screening. Damping determines how reflective and sharp the edge should appear. Background determines where permittivity crosses zero. Reflectivity minimum identifies screened crossing in suitable geometry. Together, those diagnostics separate material parameters from measurement artefacts. They also show why one spectrum can support several wrong interpretations.\n\nFuture work should model specific materials with interband oscillators. Silver, gold, aluminium and doped zinc oxide would test different regimes. Thin-film stacks would connect bulk permittivity to measured reflectance. Temperature-dependent damping would link optics with transport. Gate-tunable density would show dynamic edge movement. Those extensions would preserve the Drude scaling map. They would also make it directly predictive for devices."
+    }
+  ],
+  "slug": "drude-plasma-frequency-metal-reflectivity-edge-carrier-density-damping",
+  "tables": [
+    {
+      "caption": "Drude plasma scale versus carrier density for free-electron effective mass",
+      "rows": [
+        [
+          "Carrier density (m^-3)",
+          "Plasma frequency (rad/s)",
+          "Plasma wavelength (nm)",
+          "Plasma energy (eV)"
+        ],
+        [
+          "1.00 x 10^26",
+          "5.64 x 10^14",
+          "3339",
+          "0.37"
+        ],
+        [
+          "1.00 x 10^27",
+          "1.78 x 10^15",
+          "1056",
+          "1.17"
+        ],
+        [
+          "1.00 x 10^28",
+          "5.64 x 10^15",
+          "334",
+          "3.71"
+        ],
+        [
+          "5.86 x 10^28",
+          "1.37 x 10^16",
+          "138",
+          "8.99"
+        ],
+        [
+          "1.00 x 10^29",
+          "1.78 x 10^16",
+          "106",
+          "11.74"
+        ]
+      ],
+      "source": "Calculated in this study from the plasma-frequency equation"
+    },
+    {
+      "caption": "Normal-incidence Drude reflectivity versus frequency ratio and damping ratio, without background screening",
+      "rows": [
+        [
+          "Frequency / plasma frequency",
+          "Reflectivity, damping 0.01",
+          "Reflectivity, damping 0.05",
+          "Reflectivity, damping 0.20"
+        ],
+        [
+          "0.20",
+          "0.980",
+          "0.904",
+          "0.689"
+        ],
+        [
+          "0.50",
+          "0.977",
+          "0.891",
+          "0.635"
+        ],
+        [
+          "0.80",
+          "0.967",
+          "0.847",
+          "0.521"
+        ],
+        [
+          "0.95",
+          "0.938",
+          "0.732",
+          "0.357"
+        ],
+        [
+          "1.00",
+          "0.753",
+          "0.529",
+          "0.272"
+        ],
+        [
+          "1.05",
+          "0.283",
+          "0.272",
+          "0.194"
+        ],
+        [
+          "1.20",
+          "0.083",
+          "0.082",
+          "0.075"
+        ],
+        [
+          "1.50",
+          "0.021",
+          "0.021",
+          "0.021"
+        ],
+        [
+          "2.00",
+          "0.005",
+          "0.005",
+          "0.005"
+        ]
+      ],
+      "source": "Calculated in this study from complex Drude permittivity and Fresnel reflectivity"
+    }
+  ],
+  "title": "Drude plasma frequency and the metal reflectivity edge: carrier density, effective mass and damping"
+}
