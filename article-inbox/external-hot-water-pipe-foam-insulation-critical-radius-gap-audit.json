@@ -1,0 +1,293 @@
+{
+  "title": "The Second Sleeve: Foam Insulation, Critical Radius and Bare Gaps on an External Hot-Water Pipe",
+  "slug": "external-hot-water-pipe-foam-insulation-critical-radius-gap-audit",
+  "discipline": "Physics",
+  "bncc": "EM13CNT102",
+  "journal": "Dragonfly Journal of Physics",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-27T02:07:56Z",
+  "article_type": "theoretical",
+  "abstract": "An external hot-water pipe wrapped in foam looks like a solved problem. The objective of this article is to audit three common claims about that wrapping. The claims are that thicker foam always saves in proportion, that small gaps hardly matter, and that insulation prevents freezing. The method is a transparent cylindrical heat-transfer analysis of a declared composite pipe. The pipe has an outer radius of eleven millimetres and carries water at sixty degrees Celsius. Ambient air is held at ten degrees, with still and windy surface conditions compared. Heat loss per metre is computed across foam thicknesses, bare-gap fractions, wet-foam conductivities and stagnant cooling times. The results show strong but diminishing returns, with loss falling from about twenty-eight watts per metre bare to about nine with twenty-five millimetres of foam. Doubling that thickness again saves only about one quarter more. A bare fraction of one tenth of the length raises the insulated loss by about twenty-two percent. Wet foam can erase most of the benefit of added thickness. Insulation also only delays cooling, roughly tripling the time to approach freezing in the stated case. The conclusion is that continuity, dryness and honest thickness accounting matter more than a simple thicker-is-better slogan.",
+  "keywords": [
+    "pipe insulation",
+    "critical radius",
+    "cylindrical conduction",
+    "heat loss",
+    "bare gaps",
+    "freeze delay"
+  ],
+  "classification": [
+    "Physics"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The pipe leaves the water heater through the outside wall. It runs along a shaded side passage toward a distant tap. Someone has wrapped most of it in grey foam sleeves. A few joints show bright metal where sleeves meet badly. One elbow remains bare because its shape resisted wrapping. The owner asks a reasonable question at the hardware shop. Would a second layer of foam halve the remaining heat loss. The shop answer often treats insulation like a flat blanket. Double the blanket, the argument goes, and halve the loss. A pipe is not a flat wall, however. Its outer surface grows as the foam becomes thicker. Each added millimetre wraps a larger circumference than the last. Heat therefore gains a wider path as it travels outward. That geometric fact changes the arithmetic of every extra layer [1][2].\n\nThree separate claims hide inside the simple shop answer. The first claim concerns steady heat loss while hot water flows. It says that each equal thickness step saves an equal amount. The second claim concerns imperfect installation along a real pipe. It says that short bare gaps are too small to matter. The third claim concerns a cold night with no water flowing. It says that foam insulation prevents the pipe from freezing. These claims sound similar because all involve warm water and foam. They are not the same physical question, though. One is about a temperature difference maintained by flow. One is about parallel paths along different lengths of pipe. One is about stored heat draining away over several hours. An audit that mixes them will produce a confident wrong answer.\n\nThis article separates the three claims and tests each one. The test object is a declared composite, not a measured house. Its dimensions and temperatures are stated before any result appears. Every number can therefore be checked with a hand calculator. The composite pipe has an outer radius of eleven millimetres. That size resembles a common small domestic hot-water line. The water inside is held at sixty degrees Celsius. The outside air is held at ten degrees Celsius. The temperature difference driving heat loss is fifty kelvin. The exposed run is twelve metres long in total. Foam sleeves of several thicknesses are compared on that run. Still air and windy air are treated as separate cases. A smaller pipe is also examined for one special effect. That effect is the critical radius of insulation [1][2].\n\nThe critical radius deserves an early warning for the reader. Adding insulation to a very thin cylinder can increase heat loss. The added material resists conduction through its own thickness. It also enlarges the surface that exchanges heat with air. For a sufficiently thin pipe, the second effect can win. Heat loss then rises before it eventually falls again. Domestic hot-water pipes are usually too thick for this reversal. Thin sensor lines and small tubes may not be, however. The audit therefore checks where the composite pipe sits. It also shows how close a smaller tube comes. This prevents a true textbook effect from becoming a false slogan. The effect is real, but its domain is narrow here.\n\nThe stakes are modest per metre and meaningful over a season. A bare pipe in the stated conditions loses substantial heat continuously. That loss is paid for by the water heater, hour after hour. It also cools water travelling slowly toward a distant tap. The user then waits longer and wastes more water. Insulation can reduce both penalties at once. The question is how much reduction each decision actually buys. Money spent on a second foam layer might buy little. The same effort spent sealing gaps might buy much more. Keeping foam dry might matter more than either choice. A clear ranking of these options is the practical goal.\n\nThe audit also respects what insulation cannot do. Foam contains no heat source of its own. It cannot hold water warm forever without energy input. On a freezing night, it only slows the approach to ambient. A pipe that would freeze in one hour might freeze in three. That delay can still save the pipe on a short frost. It cannot save the pipe through an endless cold spell. Drainage, circulation, heat tracing or relocation remain separate measures. Confusing delay with prevention is a costly category error. The numbers below make the size of that delay explicit.\n\nThe article proceeds in a deliberate order for checking. Theoretical background first states the cylindrical conduction model. It also explains surface exchange, parallel gaps and transient cooling. The approach section then fixes every input and assumption. Development and discussion present the computed comparisons in sequence. Thickness comes first, then wind, gaps, wet foam and cooling. A short decision procedure closes the discussion for practical use. The conclusion restates only what the calculations support. No real house is judged and no product is endorsed. The composite exists so that claims can be tested honestly.\n\nThe contribution of this audit is a single comparable account. It places thickness, gaps, wet foam, wind and cooling side by side. Earlier guidance usually treats each factor in a separate chapter. A homeowner, however, must rank them with one budget. This new framework ranks interventions by watts saved per metre. It also ranks them by hours of cooling delay bought. The original element is that shared ranking across unlike claims. Steady loss, parallel gaps and transient cooling rarely share one table. Putting them together exposes which slogan survives contact with arithmetic. The result is a decision order rather than another product claim. That order can be rechecked whenever local prices or conditions change."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Heat conduction through a cylindrical shell differs from a flat slab. In a slab, the area crossed by heat stays constant. In a pipe, that area grows in proportion to radius. Fourier's law applied to radial flow gives a logarithmic resistance. The resistance per metre is the logarithm of the radius ratio. That logarithm is divided by two pi times conductivity. Standard heat-transfer texts derive this result from first principles [1][2]. The logarithm is the mathematical signature of cylindrical geometry. It grows quickly at first and then ever more slowly. Equal thickness steps therefore add ever smaller resistance increments. This single fact already refutes proportional savings from thickness. The first sleeve does most of the work that foam can do.\n\nThe foam surface must also surrender heat to the surrounding air. Convection and radiation together are represented by a surface coefficient. That coefficient multiplies the outer surface area and temperature difference. The corresponding resistance per metre falls as outer radius grows. It equals one divided by two pi, the coefficient and radius. Conduction resistance rises with thickness while surface resistance falls. The two resistances act in series along the radial path. Total heat loss per metre is the temperature difference divided by their sum, with the two pi factor included consistently [1]. Neither resistance alone determines the outcome for a real pipe. Thin foam leaves surface exchange as a major bottleneck. Thick foam leaves conduction through foam as the bottleneck.\n\nMinimising total resistance with respect to outer radius gives a turning point. The derivative vanishes when outer radius equals conductivity over surface coefficient. That radius is the critical radius of insulation [1][2]. Below it, added material enlarges the surface faster than it resists conduction. Heat loss consequently increases as the layer grows toward that radius. Above it, added material reduces heat loss in the usual way. The critical radius depends only on material and surface conditions. It does not depend on the pipe radius or temperature difference. For foam in still air, it is only a few millimetres. Most domestic pipes already exceed it before any foam is added. Thin tubes, wires and sensor lines are the exposed cases.\n\nResearch on pipe insulation thickness confirms the diminishing-return pattern. Optimisation studies balance heat saved against material and installation cost. They consistently find a finite economic thickness rather than endless benefit [3][4]. Reviews of economic insulation thickness report the same structure across industries [5]. District-heating studies likewise model loss against diameter and thickness jointly [6]. Those systems are larger and hotter than a domestic pipe. Their geometry and resistance logic are nevertheless the same. Embodied energy and carbon also enter modern optimisation accounts [4]. A second layer must therefore justify itself against several costs. Heat saved alone is only one term in that ledger. The present audit isolates the heat term before any economics.\n\nSurface conditions change the balance between the two resistances. Wind raises the surface coefficient and strips the warm boundary layer. A bare pipe then loses heat far faster than in still air. Foam shields the metal from that direct stripping effect. The outer foam surface still exchanges more readily in wind. Its temperature, however, sits much closer to ambient air. The driving difference across the surface film is therefore smaller. Wind thus punishes bare pipe far more than insulated pipe. Design guidance for piping systems treats exposure as a primary variable [7]. A sheltered pipe and a wind-exposed pipe are different problems. Quoting one heat-loss number without exposure is incomplete reporting.\n\nGaps introduce a different circuit topology along the pipe length. Insulated lengths and bare lengths sit side by side thermally. Heat chooses both paths in parallel between water and air. Total loss is the length-weighted sum of the two rates. A short bare section contributes at the high bare rate. Its share of total loss exceeds its share of length. Elbows, valves, hangers and damaged sleeve ends create such sections. Practical studies of hot-water pipe insulation stress installation quality [8]. The mathematics needs no exotic assumption to show the effect. Parallel addition alone explains why small gaps punch above their length. Sealing continuity is therefore a thermal measure, not cosmetics.\n\nWater inside the foam changes the material itself. Dry foam insulates because trapped gas conducts heat poorly. Liquid water conducts heat far better than still gas. Wet or compressed foam consequently has higher effective conductivity. Outdoor sleeves need intact jackets, sealed seams and drainage awareness. Standards and handbooks treat moisture protection as part of insulation design [7]. A thicker but soaked sleeve can underperform a thinner dry one. Thickness printed on packaging assumes the material stays as manufactured. Field condition, not label thickness, sets the conductivity in service. This distinction matters most exactly where pipes run outdoors.\n\nStagnant cooling is a transient problem rather than a steady one. The water and metal store a finite amount of thermal energy. Heat loss drains that store through the same radial resistance. Temperature then decays exponentially toward ambient temperature. The time constant is thermal capacitance divided by loss coefficient. Insulation raises the time constant by lowering the loss coefficient. It does not change the final temperature, which remains ambient. Freeze-protection guidance therefore pairs insulation with other measures [7][9]. The relevant question is how many extra hours are bought. That number depends on starting temperature and ambient severity. It also depends on water volume per metre of pipe. A larger pipe stores more heat per unit surface. It consequently cools more slowly than a thin pipe.\n\nFlowing water adds one more consideration for the user. Heat lost along the run lowers the delivered water temperature. The drop equals total loss divided by mass flow and specific heat. Slow flow spends longer in the pipe and cools more. Fast flow arrives hotter but may waste water elsewhere. Insulation reduces the drop at every flow rate. The benefit is largest, in degrees, at the slowest flows. Those are also the flows where waiting time frustrates users. Energy accounting and comfort accounting therefore point the same way. Both reward the first continuous dry layer most strongly [10]."
+    },
+    {
+      "title": "Approach",
+      "text": "The audit uses one declared composite pipe throughout the calculations. Its metal outer radius is eleven millimetres exactly. Its inner water radius is taken as ten millimetres. The exposed length is twelve metres from heater to tap. Water temperature is sixty degrees Celsius at the pipe wall. Ambient air temperature is ten degrees Celsius in the main case. The driving difference is therefore fifty kelvin exactly. These values are illustrative inputs, not measurements from a building. Any reader may substitute local values into the same equations. The rankings, not the absolute watts, are the durable result.\n\nFoam conductivity is set at nought point nought three six watts per metre kelvin. That value is typical of dry closed-cell pipe insulation. Thicknesses compared are zero, three, six, nine and thirteen millimetres. Nineteen, twenty-five, thirty-eight, fifty and seventy-five millimetres complete the set. The set spans a thin wrap through an unusually thick double layer. Outer radius is pipe radius plus foam thickness in each case. Heat loss per metre follows the cylindrical series-resistance formula [1][2]. Results are rounded to two decimal places for presentation. Rounding never changes any ranking reported in the discussion.\n\nTwo surface conditions bracket the outdoor exposure question. Still air uses a combined surface coefficient of eight watts per square metre kelvin. Windy air uses twenty-five in the same units. The combined coefficient folds radiation into the surface term. That simplification is standard for a transparent audit of this kind. It avoids inventing a surface emissivity for an unnamed product. Sensitivity to the coefficient is shown explicitly instead. A reader with a measured coefficient can recompute directly. The critical radius is evaluated under both surface conditions. A four-millimetre-radius tube tests the small-pipe reversal separately.\n\nGap cases divide the twelve-metre run into two parallel lengths. A stated fraction of length is bare metal with no foam. The remaining fraction carries twenty-five millimetres of dry foam. Fractions compared are zero, one, two, five and ten percent. Total loss per average metre is the length-weighted sum. This model treats gaps as fully bare and fully exposed. Real gaps may be partly sheltered by neighbouring sleeves. The model therefore gives an upper-bound style estimate for gaps. Even a discounted version preserves the qualitative warning. Continuity work remains cheap relative to its thermal return.\n\nWet-foam cases vary conductivity at fixed twenty-five millimetre thickness. Conductivities compared are the dry value and three degraded values. Those values are nought point nought five, nought point nought seven two and nought point one zero. They represent damp, wet and severely compromised foam respectively. No claim is made that a specific product reaches these values. The point is sensitivity of loss to material condition. If loss doubles when conductivity doubles, condition dominates thickness. Thickness comparisons are then read against that sensitivity. Maintenance priority follows from whichever sensitivity is larger.\n\nCooling cases treat the water column as a lumped thermal store. Water mass per metre follows from the ten-millimetre inner radius. Specific heat capacity is taken as four thousand one hundred eighty-six joules per kilogram kelvin. Metal capacitance is neglected beside the water store. That omission slightly understates every cooling time equally. The loss coefficient per metre comes from the steady calculation. Dividing capacitance by that coefficient gives the time constant. Exponential decay then gives times between stated temperatures. A freezing case uses ambient air at minus five degrees. Starting water temperature there is fifteen degrees Celsius. The target is zero degrees, where ice formation begins. Latent heat of freezing is not credited in that timing. Reaching zero is therefore the warning point, not full solidification.\n\nFlow cases convert total loss into delivered temperature drop. Mass flow rates are nought point nought three, nought point nought eight and nought point one five kilograms per second. Those rates span a trickle, a modest tap and a strong draw. Total loss over twelve metres is divided by flow heat capacity rate. The result approximates cooling from heater to tap outlet. It neglects the small change in loss as water cools. That neglect is conservative and tiny at these drops. Energy cases multiply loss by stated hours of hot operation. Three hours per day and continuous operation bracket usage patterns. No tariff is assumed, so energy stays in kilowatt-hours. Readers can price those kilowatt-hours with their own local tariff.\n\nThe procedure follows five explicit steps for reproducibility. Step one fixes the composite geometry, temperatures and material data. Step two applies the cylindrical resistance method to each thickness. Step three compares wind, gap and wet-foam cases against that baseline. Step four converts steady loss into cooling and flow outcomes. Step five ranks interventions using the same watts-per-metre criteria. Selection of cases favoured values a reader can verify independently. Inclusion required a stated input and a closed-form calculation. Exclusion removed product-specific claims without published conductivity data. The source for each equation is the cited heat-transfer literature [1][2]. Analysis therefore stays inside declared assumptions at every stage. A review of arithmetic signs and units closed the protocol. Any disagreement can be located at one named step. That traceability is deliberate, not decorative, in an audit article.\n\nSensitivity checks guard against overreading any single input choice. A warmer ambient temperature scales every steady loss downward proportionally. A hotter water temperature scales every steady loss upward proportionally. Rankings among thickness, gaps and wet foam survive that scaling. A different dry conductivity shifts the thickness curve sideways. Better foam reaches a given loss at smaller thickness. Worse foam needs more thickness for the same target. The logarithmic shape remains unchanged under either substitution. A larger pipe radius reduces the relative penalty of gaps. Its bare loss per metre is larger in absolute terms. A smaller pipe radius raises the critical-radius question again. Each substitution is a one-line change in the stated equations. Readers should test the inputs nearest their own installation first. The composite is a starting point for that local audit. It is not a substitute for measuring the actual run."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The bare composite pipe loses twenty-seven point six five watts per metre in still air. Three millimetres of foam cut that figure to twenty point one zero. Six millimetres reach sixteen point one six watts per metre. Nine millimetres reach thirteen point seven four watts per metre. Thirteen millimetres, a common sleeve size, reach eleven point six nine. Nineteen millimetres reach nine point eight one watts per metre. Twenty-five millimetres reach eight point six three watts per metre. Thirty-eight millimetres reach seven point one three watts per metre. Fifty millimetres reach six point three three watts per metre. Seventy-five millimetres still lose five point three six watts per metre. No finite thickness in the set approaches zero loss. The logarithm guarantees that stubborn remainder at every step [1].\n\nThe savings pattern is the first verdict of the audit. The first thirteen millimetres save about sixteen watts per metre. The next twelve millimetres save only about three more. Doubling from twenty-five to fifty millimetres saves about two point three. That is roughly a twenty-seven percent further reduction, not a halving. Tripling from twenty-five to seventy-five millimetres saves about thirty-eight percent. Each equal step buys less than the step before it. Proportional saving is therefore false for cylindrical insulation. It would be false even with perfect installation and dry foam. Geometry alone imposes the diminishing return on every layer. Optimisation literature reaches the same shape from cost data [3][5]. A finite sensible thickness exists for any stated objective. Beyond it, material accumulates faster than benefit arrives.\n\nSurface temperature tells the same story from outside the foam. With six millimetres, the outer surface sits near twenty-eight point nine degrees. Ambient air in that case is ten degrees Celsius. A hand on that sleeve would clearly feel escaping heat. With thirteen millimetres, the surface falls to nineteen point seven degrees. With twenty-five millimetres, it falls to fourteen point eight degrees. With fifty millimetres, it reaches twelve point one degrees. The surface approaches ambient as thickness grows without limit. It never quite arrives there at any finite thickness. A cool-feeling sleeve is therefore evidence of reduced loss. It is not evidence that loss has stopped altogether. Touch is a useful screening test, not a meter.\n\nWind rewrites the bare-pipe figure completely. In windy air, the bare pipe loses eighty-six point three nine watts per metre. That is more than triple the still-air bare loss. Six millimetres of foam cut the windy loss to twenty-one point seven five. Thirteen millimetres cut it to thirteen point four six watts per metre. Twenty-five millimetres reach nine point two three watts per metre. Fifty millimetres reach six point five one watts per metre. Compare those figures with their still-air counterparts at each thickness. At twenty-five millimetres, wind adds only about seven percent. At thirteen millimetres, wind adds about fifteen percent. Bare metal suffers wind directly, while foam largely decouples it. Exposure assessment therefore matters most before insulation is fitted. After fitting, thickness and condition dominate the remaining loss [7].\n\nThe critical radius check clears the composite pipe itself. Foam conductivity divided by the still-air coefficient gives four point five millimetres. The pipe radius of eleven millimetres already exceeds that value. Every added layer therefore reduces loss from the first millimetre. No reversal threatens a pipe of this ordinary domestic size. The four-millimetre-radius tube behaves differently, as theory predicts. Bare, it loses ten point zero five watts per metre. One millimetre of foam raises loss to ten point zero seven. The increase is tiny because the tube sits near the turning point. Two millimetres bring loss down to nine point seven nine. Thicker layers then reduce loss in the normal direction. The reversal is real but narrow for foam in air. It matters for thin tubes, wires and instrument lines [1][2]. It should not be quoted against ordinary pipe insulation. Knowing the domain of an effect is part of using it.\n\nGaps now enter the account through parallel addition. The reference case is twenty-five millimetres of continuous dry foam. Its loss is eight point six three watts per average metre. Leaving one percent of length bare raises loss to eight point eight two. Two percent bare raises it to nine point zero one. Five percent bare raises it to nine point five eight. Ten percent bare raises it to ten point five three watts per metre. That last figure is about twenty-two percent above the continuous case. One tenth of the length contributes far more than one tenth of loss. The bare sections lose at the twenty-seven point six five rate. Their weight in the average is therefore triple their length share. A single bare elbow plus two bad joints can reach several percent. Continuity inspection is thus worth more than its humble appearance suggests [8].\n\nCompare gap repair with adding a second foam layer. Moving from twenty-five to fifty millimetres saves two point three watts per metre. Repairing a ten percent bare fraction saves one point nine watts per metre. Those two interventions are surprisingly close in thermal value. Repairing gaps usually costs tape, offcuts and an hour of attention. Doubling thickness costs a full second set of larger sleeves. The ranking reverses only when gaps are already very small. Below about two percent bare, extra thickness wins on watts alone. Cost and embodied material still favour repair in most cases [4]. The audit ranking is therefore repair first, then reconsider thickness. That order holds until continuity is demonstrably excellent along the run.\n\nWet foam produces the largest single deterioration in the audit. At twenty-five millimetres, dry foam loses eight point six three watts per metre. Damp foam at the first degraded conductivity loses eleven point five six. Wet foam at double the dry conductivity loses fifteen point seven six. Severely compromised foam loses twenty point five zero watts per metre. That last figure approaches the loss of a nearly bare pipe. It also exceeds thirteen millimetres of dry foam by a wide margin. Doubling conductivity roughly doubles loss once conduction dominates. Thickness cannot compensate cheaply for a doubled conductivity. Restoring dryness, jacket integrity and sealed seams comes first [7]. Outdoor foam without weather protection is a temporary measure. Its label thickness describes the day it was installed. Its service conductivity describes every rainy month after that.\n\nStagnant cooling converts the same resistances into bought time. The bare pipe time constant is nought point six six hours. Thirteen millimetres raise it to one point five six hours. Twenty-five millimetres raise it to two point one two hours. Fifty millimetres raise it to two point eight eight hours. Cooling from sixty to forty degrees shows the practical meaning. Bare pipe makes that fall in nought point three four hours. Twenty-five millimetres stretch the fall to one point zero eight hours. Fifty millimetres stretch it to one point four seven hours. Water left in the pipe stays usefully warm about three times longer. The next draw therefore wastes less cooled water at the tap. That comfort benefit accompanies the steady energy saving automatically.\n\nThe freezing case is stricter and less forgiving. Ambient air is minus five degrees and water starts at fifteen. Bare pipe reaches zero degrees in nought point nine two hours. Thirteen millimetres delay that arrival to two point one seven hours. Twenty-five millimetres delay it to two point nine three hours. Fifty millimetres delay it to four point zero zero hours. Insulation roughly triples or quadruples the warning time available. It does not remove the destination at ambient temperature. A short overnight frost may end inside the bought window. A long cold spell will not end inside any foam thickness. Freeze protection still needs drainage, circulation or heat input [7][9]. Recent network studies likewise treat insulation as loss reduction, not immunity [9]. Selling foam as freeze prevention overstates a genuine delay benefit.\n\nDelivered temperature during flow completes the user-facing picture. At a trickle flow, the bare twelve-metre run drops two point six four degrees. Thirteen millimetres reduce that drop to one point one two degrees. Twenty-five millimetres reduce it to nought point eight two degrees. At a modest tap flow, the bare drop is nought point nine nine degrees. Twenty-five millimetres reduce that drop to nought point three one degrees. Slow draws suffer most from an uninsulated external run. Those draws include hand washing and other brief uses. The heater must then be set hotter to compensate at the tap. That compensation raises loss everywhere else in the system too. Insulation breaks that small vicious circle at its source.\n\nEnergy totals translate watts per metre into seasonal quantities. The bare twelve-metre run loses about three hundred thirty-two watts while hot. Twenty-five millimetres of foam reduce that total to about one hundred four watts. Thirteen millimetres leave about one hundred forty watts of loss. At three hot hours daily, the twenty-five millimetre case uses about one hundred thirteen kilowatt-hours yearly. The thirteen millimetre case uses about one hundred fifty-four kilowatt-hours yearly. Continuous hot operation multiplies those figures roughly eightfold. A recirculation loop therefore justifies thicker insulation far sooner. Intermittent use justifies continuity and dryness before extra thickness. Usage pattern, not slogan, should set the chosen sleeve size [3][4]. Any tariff can price the kilowatt-hours stated here directly.\n\nA practical decision procedure follows from the four sensitivities. First, walk the whole run and list every bare section. Repair elbows, valves, hangers and damaged ends before buying thickness. Second, check jackets and seams for water entry paths. Replace soaked sleeves rather than covering them with more foam. Third, measure the existing thickness honestly at several points. Compressed or oval sleeves deliver less than their label promises. Fourth, ask how many hours daily the pipe stays hot. Continuous service rewards the step toward thirty-eight or fifty millimetres. Brief intermittent service rarely rewards beyond about twenty-five millimetres. Fifth, treat freezing as a separate design problem entirely. Foam buys hours there, while drainage or heat buys safety. Each step uses evidence gathered on the actual pipe. None requires believing a proportional-saving slogan from a shelf label.\n\nLimitations bound every number reported in this discussion. The model is one-dimensional, steady and deliberately transparent. Real pipes have bends, supports, valves and varying ambient conditions. Surface coefficients vary with wind direction, rain and nearby walls. Foam conductivity varies with temperature, age and compression. Water temperature falls along the run during slow flow. Those effects shift absolute watts without reversing the rankings. Diminishing returns follow from the logarithm in all cases. Gap dominance follows from parallel addition in all cases. Wet-foam dominance follows from conductivity in all cases. Cooling delay without prevention follows from finite stored energy. The audit claims those structural results, not universal wattages. Local substitution into the stated equations gives local numbers."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Foam insulation on an external hot-water pipe works, within limits. The first continuous dry layer delivers most of the saving. Later layers save progressively less, exactly as cylindrical geometry requires. Bare gaps and wet foam can each erase much of that saving. Wind mainly punishes bare metal, which foam largely shields. The critical radius does not threaten ordinary domestic pipe sizes. It remains a real caution for thin tubes and wires. Insulation delays stagnant cooling and freezing by a useful factor. It never prevents either outcome without energy input or drainage. The honest order of action is continuity, dryness, then thickness. Thickness choice should follow daily hot hours and exposure. That sequence respects both the physics and the household budget.\n\nThe objective was to audit three claims about foam wrapping. Those claims concerned proportional saving, small gaps and freeze prevention. The method was cylindrical heat-transfer analysis of a declared composite pipe. Still and windy surface conditions were compared throughout the calculations. Foam thicknesses, bare-gap fractions and wet conductivities were varied systematically. Stagnant cooling times and delivered temperature drops completed the evidence. The results showed loss falling from about twenty-eight watts per metre bare. Twenty-five millimetres of foam reduced loss to about nine watts per metre. Doubling thickness again saved only about one quarter more. A bare tenth of the length raised insulated loss by about twenty-two percent. Wet foam erased most of the benefit of added thickness. Insulation roughly tripled the time to approach freezing when stagnant. The conclusion therefore ranks continuity and dryness before extra thickness. Honest thickness accounting replaces the thicker-is-better slogan with checkable numbers. A second sleeve is sometimes worthwhile, especially under continuous hot service. It is worthwhile for computed reasons, not proportional ones. Repairing gaps and keeping foam dry usually deserve attention first. Freeze safety still requires drainage, circulation or heat input. Foam buys time in that emergency, and time can matter. It does not repeal ambient temperature on a long cold night. The composite numbers will shift with local pipe and climate. The ranking logic travels with the equations to those local cases."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Heat loss per metre for the composite pipe in still and windy air. Water is at sixty degrees and air at ten degrees Celsius.",
+      "source": "Computed from declared composite inputs; illustrative model, not a measurement.",
+      "rows": [
+        [
+          "Foam thickness (mm)",
+          "Still air (W/m)",
+          "Windy air (W/m)",
+          "Saving vs bare, still (%)"
+        ],
+        [
+          "0",
+          "27.65",
+          "86.39",
+          "0"
+        ],
+        [
+          "6",
+          "16.16",
+          "21.75",
+          "42"
+        ],
+        [
+          "13",
+          "11.69",
+          "13.46",
+          "58"
+        ],
+        [
+          "25",
+          "8.63",
+          "9.23",
+          "69"
+        ],
+        [
+          "38",
+          "7.13",
+          "7.42",
+          "74"
+        ],
+        [
+          "50",
+          "6.33",
+          "6.51",
+          "77"
+        ],
+        [
+          "75",
+          "5.36",
+          "5.46",
+          "81"
+        ]
+      ]
+    },
+    {
+      "caption": "Effect of bare-gap fraction and wet foam at twenty-five millimetres nominal thickness in still air.",
+      "source": "Computed from declared composite inputs; illustrative model, not a measurement.",
+      "rows": [
+        [
+          "Case",
+          "Heat loss (W/m)",
+          "Increase vs continuous dry (%)"
+        ],
+        [
+          "Continuous dry foam",
+          "8.63",
+          "0"
+        ],
+        [
+          "1 percent of length bare",
+          "8.82",
+          "2"
+        ],
+        [
+          "5 percent of length bare",
+          "9.58",
+          "11"
+        ],
+        [
+          "10 percent of length bare",
+          "10.53",
+          "22"
+        ],
+        [
+          "Damp foam, conductivity 0.050",
+          "11.56",
+          "34"
+        ],
+        [
+          "Wet foam, conductivity 0.072",
+          "15.76",
+          "83"
+        ],
+        [
+          "Compromised foam, conductivity 0.100",
+          "20.50",
+          "138"
+        ]
+      ]
+    },
+    {
+      "caption": "Stagnant cooling times for the composite pipe. The freezing case starts at fifteen degrees in minus five degree air.",
+      "source": "Computed from declared composite inputs; illustrative model, not a measurement.",
+      "rows": [
+        [
+          "Foam thickness (mm)",
+          "Time constant (h)",
+          "Sixty to forty degrees (h)",
+          "Fifteen to zero degrees (h)"
+        ],
+        [
+          "0",
+          "0.66",
+          "0.34",
+          "0.92"
+        ],
+        [
+          "13",
+          "1.56",
+          "0.80",
+          "2.17"
+        ],
+        [
+          "25",
+          "2.12",
+          "1.08",
+          "2.93"
+        ],
+        [
+          "50",
+          "2.88",
+          "1.47",
+          "4.00"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Heat loss per metre: q = 2*pi*(T_water - T_air) / (ln(r2/r1)/k + 1/(h*r2))",
+    "Critical radius for a cylinder: r_critical = k/h = 0.036/8 = 0.0045 m in still air",
+    "Bare-pipe loss per metre: q_bare = 2*pi*r1*h*(T_water - T_air)",
+    "Gap average: q_average = (1 - f)*q_insulated + f*q_bare, with f the bare length fraction",
+    "Cooling time constant: tau = C_per_metre / (q_per_metre / temperature_difference)",
+    "Delivered temperature drop: delta_T = q_total / (mass_flow * specific_heat)"
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved; the pipe, foam and conditions form a declared composite construction invented for illustration, and no real building or product is measured or judged.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be reproduced from the stated equations; no external dataset was used.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author reviewed and takes responsibility for its content.",
+    "license": "CC BY 4.0"
+  },
+  "references": [
+    {
+      "authors": "Incropera, F. P.; DeWitt, D. P.; Bergman, T. L.; Lavine, A. S.",
+      "year": 2007,
+      "title": "Fundamentals of Heat and Mass Transfer",
+      "source": "Wiley",
+      "database": "wiley",
+      "source_site": "https://www.wiley.com/",
+      "url": "https://www.wiley.com/"
+    },
+    {
+      "authors": "Cengel, Y. A.; Ghajar, A. J.",
+      "year": 2020,
+      "title": "Heat and Mass Transfer: Fundamentals and Applications",
+      "source": "McGraw Hill",
+      "database": "mcgraw hill",
+      "source_site": "https://www.mheducation.com/",
+      "url": "https://www.mheducation.com/"
+    },
+    {
+      "authors": "Terhan, M.",
+      "year": 2022,
+      "title": "Optimization insulation thickness and reduction of CO2 emissions for pipes in all generation district heating networks",
+      "source": "Science Progress, SAGE",
+      "database": "sage",
+      "source_site": "https://journals.sagepub.com/",
+      "url": "https://doi.org/10.1177/00368504221122287"
+    },
+    {
+      "authors": "De Rosa, M.; Bianco, V.",
+      "year": 2023,
+      "title": "Optimal insulation layer for heated water pipes under technical, economic and carbon emission constraints",
+      "source": "Energy, Elsevier",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "url": "https://doi.org/10.1016/j.energy.2023.126961"
+    },
+    {
+      "authors": "Kaynakli, O.",
+      "year": 2014,
+      "title": "Economic thermal insulation thickness for pipes and ducts: A review study",
+      "source": "Renewable and Sustainable Energy Reviews, Elsevier",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "url": "https://doi.org/10.1016/j.rser.2013.09.026"
+    },
+    {
+      "authors": "Chen, K.; Hu, J.; Yu, L.; Zheng, M.; Sun, S.; He, D.; Lin, J.",
+      "year": 2022,
+      "title": "A data-driven model of pipe diameter and insulation thickness optimization for district heating systems",
+      "source": "Journal of Physics: Conference Series, IOP Publishing",
+      "database": "iop publishing",
+      "source_site": "https://iopscience.iop.org/",
+      "url": "https://doi.org/10.1088/1742-6596/2166/1/012046"
+    },
+    {
+      "authors": "ASHRAE",
+      "year": 2021,
+      "title": "ASHRAE Handbook: Fundamentals",
+      "source": "ASHRAE",
+      "database": "ashrae",
+      "source_site": "https://www.ashrae.org/",
+      "url": "https://www.ashrae.org/"
+    },
+    {
+      "authors": "Kurekci, N. A.; Ozcan, M.",
+      "year": 2020,
+      "title": "A practical method for determination of economic insulation thickness of steel, plastic and copper hot water pipes",
+      "source": "Journal of Thermal Engineering",
+      "database": "journal of thermal engineering",
+      "source_site": "https://eds.yildiz.edu.tr/",
+      "url": "https://eds.yildiz.edu.tr/journal-of-thermal-engineering/AjaxTool/GetArticleByPublishedArticleId?PublishedArticleId=3990&PublishedArticleId=3990"
+    },
+    {
+      "authors": "Bossinov, D.; Ramazanova, G.",
+      "year": 2025,
+      "title": "Pipeline insulation optimization in district heating networks",
+      "source": "Energy, Elsevier",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "url": "https://doi.org/10.1016/j.energy.2025.139166"
+    },
+    {
+      "authors": "Bejan, A.",
+      "year": 1993,
+      "title": "Heat Transfer",
+      "source": "Wiley",
+      "database": "wiley",
+      "source_site": "https://www.wiley.com/",
+      "url": "https://www.wiley.com/"
+    }
+  ]
+}
