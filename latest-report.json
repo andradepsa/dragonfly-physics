@@ -1,35 +1,97 @@
 {
   "approved": [
     {
-      "slug": "pockels-effect-half-wave-voltage-bulk-crystal-thin-film-lithium-niobate-geometry",
-      "title": "Pockels effect half-wave voltage: bulk crystals versus thin-film lithium niobate geometry",
+      "slug": "doppler-voigt-spectral-line-profile-temperature-mass-pressure-broadening",
+      "title": "Doppler and Voigt spectral line profiles: temperature, mass and pressure broadening",
       "discipline": "Physics",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T22:44:06Z",
-      "published_long": "26 December 2026, 22:44 UTC (GMT)",
-      "abstract": "The objective of this study is to quantify Pockels effect half-wave voltage across bulk crystals and thin-film lithium niobate geometry. The method compares lithium niobate, potassium titanyl phosphate, beta barium borate and deuterated potassium dihydrogen phosphate at 1550 nanometres. Bulk transverse devices use a one-millimetre electrode gap and lengths of ten and twenty millimetres. Results show bulk lithium niobate requiring about 473 volts at ten millimetres and 236 volts at twenty millimetres. Other materials require higher voltage despite comparable coefficients in some cases. A thin-film estimate with five-micrometre gap and one-half modal overlap gives a voltage-length product near 1.53 volt-centimetres. Lumped capacitance and velocity mismatch separately limit bandwidth. The conclusion is that electrode gap, confinement, overlap and travelling-wave design explain low-voltage integrated modulators. Material coefficient alone is an incomplete metric. This contribution provides a transparent design ledger for electro-optic phase and Mach-Zehnder modulators. Bandwidth, loss, drift and reporting conventions are treated as inseparable parts of practical modulator performance.",
+      "published_at": "2026-12-26T23:01:28Z",
+      "published_long": "26 December 2026, 23:01 UTC (GMT)",
+      "abstract": "The objective of this study is to quantify how temperature, atomic mass and collisional broadening determine the width and shape of an isolated spectral line. The method evaluates the Maxwellian Doppler full width at half maximum for hydrogen, sodium, calcium and iron transitions between 300 and 6000 kelvin. It then combines Gaussian and Lorentzian widths through the Voigt approximation to map the transition from Doppler-dominated cores to pressure-broadened wings. The results show that hydrogen at 6000 kelvin has a Doppler width of 36.3 picometres at the Balmer alpha wavelength, while iron at 300 kelvin has a width of only 0.62 picometres near 372 nanometres. Equal Gaussian and Lorentzian widths produce a Voigt width 1.64 times either component. A Lorentzian width one tenth of the Gaussian width already raises the total width by 5.5 percent and dominates the far wings. The conclusion is that line width alone cannot determine temperature unless mass, pressure broadening and instrumental response are constrained independently. Profile shape, especially wing behaviour, provides the additional evidence needed for a defensible spectroscopic inference.",
       "keywords": [
-        "Pockels effect",
-        "half-wave voltage",
-        "lithium niobate",
-        "electro-optic modulator",
-        "thin-film photonics"
+        "Doppler broadening",
+        "Voigt profile",
+        "spectral line shape",
+        "pressure broadening",
+        "spectroscopy",
+        "line width"
       ],
-      "code": "fQgyIFYC1202"
+      "code": "B49OkoKNeS7a"
+    },
+    {
+      "slug": "harbour-tide-shallow-water-overtide-safe-window-asymmetry-audit",
+      "title": "The Late Opening: Shallow-Water Overtide Asymmetry and the Safe Window over a Harbour Sill",
+      "discipline": "Physics",
+      "bncc": "EM13CNT204",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T02:02:07Z",
+      "published_long": "27 December 2026, 02:02 UTC (GMT)",
+      "abstract": "A fishing boat that crosses a harbour sill needs enough water at the right hour, not merely a high tide sometime that day. The objective of this article is to audit how shallow-water tidal distortion changes that safe departure window. The method is a transparent harmonic analysis of a declared composite harbour. It compares a single semidiurnal cosine with the same tide plus a quarter-diurnal overtide. The required tide height is 2.60 metres, derived from draft, clearance, squat allowance and charted depth. Results show that the overtide delays the opening of the window by 36 minutes. It also delays the closing by only 18 minutes and shortens the window. A skipper using the symmetric cosine window would leave with 27 centimetres too little water. The error grows to 51 minutes at neap tide in this composite case. Pressure changes of 20 hectopascals shift the window by a comparable amount. The conclusion is that harbour guidance should publish opening and closing times separately. A single high-water time plus a symmetric rule is not a safe substitute. The contribution is a replicable audit that any small harbour can repeat with local harmonic constants.",
+      "keywords": [
+        "tidal overtide",
+        "shallow-water distortion",
+        "harbour sill",
+        "safe departure window",
+        "harmonic prediction",
+        "under-keel clearance"
+      ],
+      "code": "GeMZEHl27rUE"
+    },
+    {
+      "slug": "squid-critical-current-modulation-flux-period-loop-area-sensitivity",
+      "title": "DC SQUID critical-current modulation: flux period, loop area and field sensitivity",
+      "discipline": "Physics",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T23:01:28Z",
+      "published_long": "26 December 2026, 23:01 UTC (GMT)",
+      "abstract": "The objective of this study is to quantify how loop area, junction symmetry and flux bias determine the response of a direct-current superconducting quantum interference device. The method combines the Josephson current-phase relation with the fluxoid quantisation condition and evaluates the resulting critical-current modulation analytically and numerically. Loop areas from 1 to 10000 square micrometres and flux biases across half a flux quantum were examined. The results show that the field period falls from 2068 microtesla for a 1 square micrometre loop to 0.207 microtesla for a 10000 square micrometre loop. The ideal critical current falls to 95.1 percent of its maximum at one tenth of a flux quantum and to 70.7 percent at one quarter. Junction asymmetry prevents complete suppression at half a flux quantum and therefore limits modulation depth. The conclusion is that loop area sets field scale, while junction balance and loop inductance decide how much of the ideal modulation survives in a practical sensor. These relations provide a compact design ledger for magnetometry, gradiometry and superconducting qubit readout circuits.",
+      "keywords": [
+        "DC SQUID",
+        "flux quantum",
+        "Josephson junction",
+        "critical current modulation",
+        "magnetometry",
+        "superconductivity"
+      ],
+      "code": "f7LJVL4d1TkA"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "physics-circuits-friction-online-courses-assessment-and-feedback-287.json",
+      "reasons": [
+        "abstract too similar to published 'physics-conduction-magnetism-peer-mentoring-assessment-and-feedback-29' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "repeated series theme: title starts with 'circuits and' like 2 already published in this discipline ['physics-circuits-thermodynamics-rural-communities-equity-and-access-39', 'physics-circuits-quantum-public-lectures-language-and-representation-132']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: physics-circuits-friction-online-courses-assessment-and-feedback-287 | discipline: Physics | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'physics-conduction-magnetism-peer-mentoring-assessment-and-feedback-29' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n2. repeated series theme: title starts with 'circuits and' like 2 already published in this discipline ['physics-circuits-thermodynamics-rural-communities-equity-and-access-39', 'physics-circuits-quantum-public-lectures-language-and-representation-132']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "physics-magnetism-friction-blended-courses-assessment-and-feedback-286.json",
+      "reasons": [
+        "theme already published or too similar to published 'physics-conduction-magnetism-peer-mentoring-assessment-and-feedback-29' title 'Conduction and Magnetism in Peer Mentoring: Assessment And Feedback' (title word overlap 50%/33%, must be under 40%; shared words: ['assessment', 'feedback', 'magnetism']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'physics-conduction-magnetism-peer-mentoring-assessment-and-feedback-29' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: physics-magnetism-friction-blended-courses-assessment-and-feedback-286 | discipline: Physics | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'physics-conduction-magnetism-peer-mentoring-assessment-and-feedback-29' title 'Conduction and Magnetism in Peer Mentoring: Assessment And Feedback' (title word overlap 50%/33%, must be under 40%; shared words: ['assessment', 'feedback', 'magnetism']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'physics-conduction-magnetism-peer-mentoring-assessment-and-feedback-29' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48937,
+  "batch_inbox_bytes": 227710,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-fQgyIFYC1202"
+    "Dragonfly-B49OkoKNeS7a",
+    "Dragonfly-GeMZEHl27rUE",
+    "Dragonfly-f7LJVL4d1TkA"
   ]
 }
