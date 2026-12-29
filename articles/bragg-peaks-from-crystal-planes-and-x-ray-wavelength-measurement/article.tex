@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -66,7 +66,7 @@
 {\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
 \vspace{3pt}
 {\small\sffamily\color{dggray}Published: 22 December 2026, 14:00 UTC (GMT)\par}
-\vspace{3pt}{\small\color{dggray}BNCC EM13CNT106 · Physics, Review, BNCC EM13CNT106\par}
+\vspace{3pt}{\small\color{dggray}Physics, Review, BNCC EM13CNT106\par}
 \end{center}
 \vspace{8pt}
 \begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
@@ -81,7 +81,7 @@ This review has a clear objective: to explain bragg peaks from crystal planes an
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-V1Hb2lkCDyXo} (\url{https://d-fly.pages.dev/r/Dragonfly-V1Hb2lkCDyXo})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-V1Hb2lkCDyXo} (\url{https://andradepsa.github.io/dragonfly-physics/articles/bragg-peaks-from-crystal-planes-and-x-ray-wavelength-measurement/})\\[3pt]
 \textbf{Published:} 22 December 2026, 14:00 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Bragg peaks from crystal planes and X ray wavelength measurement. Dragonfly Journal of Physics. Published 22 December 2026, 14:00 UTC (GMT). \texttt{Dragonfly-V1Hb2lkCDyXo}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -178,7 +178,7 @@ With hindsight, a dilute change in angle range governs the value of angle range 
 
 The measured sample temperature feeds back into the meaning of Bragg law in practice for reasons tied to path difference matching wavelengths, with unit and amplitude noted in passing. For the crystallographer, the interface at X ray source feeds back into readings from temperature series runs without hiding the narrow uncertainty.
 
-\begin{table}[htbp]\centering\caption{Illustrative quantities for a crystal diffracting X rays in a diffractometer, with plane spacing and wavelength as nameplate variables. Source: Illustrative scenario ranges defined in this article; not measurements of a specific installation.}\begin{tabular}{lll}\toprule Quantity or aspect & Illustrative range or state & Why it matters \\ plane spacing & 0.1 to 1 nanometre & Sets the scale at which crystal sample begins to dominate Bragg diffraction \\ wavelength & 0.05 to 0.25 nanometres & Marks the threshold the crystallographer should monitor under load \\ angle range & 5 to 80 degrees & Controls how much headroom remains before symptoms appear \\ peak width & 0.01 to 0.5 degrees & Reveals linkage between X ray source and goniometer in duty \\ sample temperature & 100 to 1000 kelvin & Decides whether drift stays gradual or turns abrupt \\ failure signature & preferred orientation skewing intensities & Early warning here beats late repair of crystal sample \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Illustrative quantities for a crystal diffracting X rays in a diffractometer, with plane spacing and wavelength as nameplate variables. Source: Illustrative scenario ranges defined in this article; not measurements of a specific installation.}\begin{tabularx}{\linewidth}{>{\hsize=0.572\hsize\raggedright\arraybackslash}X>{\hsize=0.961\hsize\raggedright\arraybackslash}X>{\hsize=1.467\hsize\raggedright\arraybackslash}X}\toprule Quantity or aspect & Illustrative range or state & Why it matters \\ plane spacing & 0.1 to 1 nanometre & Sets the scale at which crystal sample begins to dominate Bragg diffraction \\ wavelength & 0.05 to 0.25 nanometres & Marks the threshold the crystallographer should monitor under load \\ angle range & 5 to 80 degrees & Controls how much headroom remains before symptoms appear \\ peak width & 0.01 to 0.5 degrees & Reveals linkage between X ray source and goniometer in duty \\ sample temperature & 100 to 1000 kelvin & Decides whether drift stays gradual or turns abrupt \\ failure signature & preferred orientation skewing intensities & Early warning here beats late repair of crystal sample \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}2 d \sin\theta = n \lambda\end{equation}
 \begin{equation}\beta = \tfrac{K \lambda}{L \cos\theta}\end{equation}
 
@@ -195,13 +195,13 @@ The measured sample temperature feeds back into the meaning of Bragg law in prac
 \renewcommand{\refname}{References}
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
-\bibitem{ref1} Cutnell, J. D.; Johnson, K. W. (2015). Physics. \textit{Wiley}. \url{https://www.wiley.com/}
+\bibitem{ref1} Pavkovic, S. (1972). X-ray diffraction by crystal planes in real space and reciprocal space. \textit{Journal of Chemical Education}. \href{https://doi.org/10.1021/ed049p237}{https://doi.org/10.1021/ed049p237}
 \bibitem{ref2} Ling, S. J.; Sanny, J.; Moebs, W. (2016). University Physics Volume 1. \textit{OpenStax}. \url{https://openstax.org/}
-\bibitem{ref3} Schneider, P. (2015). Extragalactic Astronomy and Cosmology. \textit{Springer}. \url{https://link.springer.com/}
-\bibitem{ref4} Prialnik, D. (2010). An Introduction to the Theory of Stellar Structure and Evolution. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
-\bibitem{ref5} Stein, S.; Wysession, M. (2003). An Introduction to Seismology, Earthquakes, and Earth Structure. \textit{Wiley}. \url{https://www.wiley.com/}
-\bibitem{ref6} Feynman, R. P.; Leighton, R. B.; Sands, M. (2011). The Feynman Lectures on Physics. \textit{Basic Books}. \url{https://www.basicbooks.com/}
-\bibitem{ref7} Griffiths, D. J.; Schroeter, D. F. (2018). Introduction to Quantum Mechanics. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
-\bibitem{ref8} Ryden, B.; Peterson, B. M. (2020). Foundations of Astrophysics. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
+\bibitem{ref3} Roshchupkin, D.; Irzhak, D.; Tucoulou, R.; Buzanov, O. (2003). X-ray Bragg diffraction from langasite crystal modulated by surface acoustic wave. \textit{Journal of Applied Physics}. \href{https://doi.org/10.1063/1.1619199}{https://doi.org/10.1063/1.1619199}
+\bibitem{ref4} Kohn, V.; Kazimirov, A. (2007). Simulations of Bragg diffraction of a focused x-ray beam by a single crystal with an epitaxial layer. \textit{Physical Review B}. \href{https://doi.org/10.1103/physrevb.75.224119}{https://doi.org/10.1103/physrevb.75.224119}
+\bibitem{ref5} Zahrt, J. (1982). X-Ray Polarization: Bragg Diffraction and X-Ray Flurorescence. \textit{Advances in X-ray Analysis}. \href{https://doi.org/10.1154/s0376030800012659}{https://doi.org/10.1154/s0376030800012659}
+\bibitem{ref6} Lehnert, U. (1996). Luminosity of Bragg Crystal Diffraction Spectrometers with Flat and Focusing Crystals. \textit{Journal of X-Ray Science and Technology}. \href{https://doi.org/10.1006/jxra.1996.0006}{https://doi.org/10.1006/jxra.1996.0006}
+\bibitem{ref7} Riley, R. (1970). Bragg's law for X-ray crystal diffraction. \textit{Physics Education}. \href{https://doi.org/10.1088/0031-9120/5/6/113}{https://doi.org/10.1088/0031-9120/5/6/113}
+\bibitem{ref8} Meurig Thomas, J. (2020). The Birth and Initial Exploitation of X-ray Diffraction. \textit{Architects of Structural Biology}. \href{https://doi.org/10.1093/oso/9780198854500.003.0002}{https://doi.org/10.1093/oso/9780198854500.003.0002}
 \end{thebibliography}
 \end{document}
