@@ -1,0 +1,299 @@
+{
+  "abstract": "Foam sleeves are usually sold with a monotone promise: some insulation helps, and more helps more. The objective of this article is to audit that promise for a thin outdoor hot-water pipe in sheltered air. The method is a declared theoretical model combining cylindrical conduction through foam with a surface film resistance. A pipe of 6 millimetre radius, foam conductivity 0.040 watts per metre kelvin, and a 40 kelvin temperature difference are swept across sleeve thicknesses and three exposures. The results show that in sheltered air the loss rises from 6.03 watts per metre bare to 6.65 under a 4 millimetre sleeve. Break-even requires about 12.5 millimetres of foam. In wind, by contrast, every thickness helps immediately and strongly. The conclusion is that exposure and pipe radius decide the sign of the thin-sleeve effect. This contribution offers a new approach for insulation claims: report the pipe radius, critical radius, and break-even radius together, and credit no saving before break-even.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the pipe, foam and exposures are a declared invented composite teaching scenario, and no real house was measured.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Critical radius: r_c = k / h = 0.040 / 4 = 0.010 m = 10 mm in sheltered air",
+    "Total resistance per metre: R' = ln(r2 / r1) / (2 pi k) + 1 / (2 pi r2 h)",
+    "Bare pipe: R' = 1 / (2 pi * 0.006 * 4) = 6.631 K m/W, so q' = 40 / 6.631 = 6.03 W/m",
+    "Worst sleeve: r2 = 0.010 m, R' = ln(10/6) / (2 pi * 0.040) + 1 / (2 pi * 0.010 * 4) = 6.011 K m/W, so q' = 6.65 W/m",
+    "Break-even: ln(r2 / 0.006) / (2 pi * 0.040) + 1 / (2 pi r2 * 4) = 6.631 gives r2 = 0.0185 m, about 12.5 mm of foam",
+    "Windy critical radius: r_c = 0.040 / 20 = 0.002 m = 2 mm, already inside the 6 mm pipe radius",
+    "Annual energy: E = q' * 10 m * 6 h/day * 365 days / 1000 = 132 kWh for the bare sheltered pipe"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "pipe insulation",
+    "critical radius",
+    "foam sleeve",
+    "heat loss",
+    "thermal resistance",
+    "hot water pipe"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T12:47:48Z",
+  "references": [
+    {
+      "authors": "Bergman, T. L.; Lavine, A. S.; Incropera, F. P.; DeWitt, D. P.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Fundamentals of Heat and Mass Transfer",
+      "url": "https://www.wiley.com/",
+      "year": 2011
+    },
+    {
+      "authors": "Çengel, Y. A.; Ghajar, A. J.",
+      "database": "mcgraw hill",
+      "source": "McGraw-Hill Education",
+      "source_site": "https://www.mheducation.com/",
+      "title": "Heat and Mass Transfer: Fundamentals and Applications",
+      "url": "https://www.mheducation.com/",
+      "year": 2020
+    },
+    {
+      "authors": "Sahin, A. Z.; Kalyon, M.",
+      "database": "springer",
+      "source": "Heat and Mass Transfer",
+      "source_site": "https://link.springer.com/",
+      "title": "The critical radius of insulation in thermal radiation environment",
+      "url": "https://doi.org/10.1007/s00231-003-0471-7",
+      "year": 2004
+    },
+    {
+      "authors": "Abdulack, S. A.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Ensino de Física",
+      "source_site": "https://www.scielo.br/",
+      "title": "Transferência de calor em geometria cilíndrica: uma abordagem interdisciplinar para um problema real",
+      "url": "https://doi.org/10.1590/1806-9126-RBEF-2024-0258",
+      "year": 2024
+    },
+    {
+      "authors": "Churchill, S. W.; Chu, H. H. S.",
+      "database": "elsevier",
+      "source": "International Journal of Heat and Mass Transfer",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Correlating equations for laminar and turbulent free convection from a horizontal cylinder",
+      "url": "https://doi.org/10.1016/0017-9310(75)90222-7",
+      "year": 1975
+    },
+    {
+      "authors": "Vakulenko, D.; Mileikovskyi, V.; Tkachenko, T.; Ujma, A.; Konovaliuk, V.",
+      "database": "crossref",
+      "source": "Engineering for Rural Development",
+      "source_site": "https://crossref.org/",
+      "title": "Analysis of critical radius of insulation for horizontal pipes",
+      "url": "https://doi.org/10.22616/ERDev.2023.22.TF178",
+      "year": 2023
+    },
+    {
+      "authors": "Porzuczek, J.",
+      "database": "pubmed",
+      "source": "Materials",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Comparative Study on Selected Insulating Materials for Industrial Piping",
+      "url": "https://doi.org/10.3390/ma17071601",
+      "year": 2024
+    },
+    {
+      "authors": "Hamburg, A.; Mikola, A.; Parts, T.-M.; Kalamees, T.",
+      "database": "crossref",
+      "source": "Energies",
+      "source_site": "https://crossref.org/",
+      "title": "Heat Loss Due to Domestic Hot Water Pipes",
+      "url": "https://doi.org/10.3390/en14206446",
+      "year": 2021
+    },
+    {
+      "authors": "De Rosa, M.; Bianco, V.",
+      "database": "elsevier",
+      "source": "Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Optimal insulation layer for heated water pipes under technical, economic and carbon emission constraints",
+      "url": "https://doi.org/10.1016/j.energy.2023.126961",
+      "year": 2023
+    },
+    {
+      "authors": "Zhelykh, V.; Kozak, K.; Piznak, B.; Furdas, Y.; Stadnyk, A.",
+      "database": "crossref",
+      "source": "Theory and Building Practice",
+      "source_site": "https://crossref.org/",
+      "title": "Experimental research of performance characteristics for polypropylene pre-insulated pipes",
+      "url": "https://doi.org/10.23939/jtbp2020.01.064",
+      "year": 2020
+    },
+    {
+      "authors": "Holman, J. P.",
+      "database": "mcgraw hill",
+      "source": "McGraw-Hill Education",
+      "source_site": "https://www.mheducation.com/",
+      "title": "Heat Transfer",
+      "url": "https://www.mheducation.com/",
+      "year": 2010
+    },
+    {
+      "authors": "Cieśliński, J. T.; Smoleń, S.; Sawicka, D.",
+      "database": "crossref",
+      "source": "Energies",
+      "source_site": "https://crossref.org/",
+      "title": "Free Convection Heat Transfer from Horizontal Cylinders",
+      "url": "https://doi.org/10.3390/en14030559",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A foam sleeve on an outdoor hot-water pipe looks like an unambiguous improvement. The material feels warm to the touch, it is sold for exactly this purpose, and thicker sleeves are usually marketed as better sleeves. For an ordinary pipe of a few centimetres in diameter, that intuition is sound. Heat must conduct through a poorly conducting layer before it can leave from the outer surface, and standard heat-transfer texts treat the added conduction resistance as the dominant effect [1]. The difficulty begins when the pipe is thin, the foam is only a few millimetres thick, and the surrounding air is sheltered rather than windy. Then a second effect, easy to miss in a shop, competes with the first. Wrapping the pipe makes the outside surface larger. A larger surface can shed heat more easily, even though the heat first has to cross the foam. Whether the sleeve helps or harms depends on which of those two changes wins.\n\nThis is the classical critical-radius problem, stated in textbooks with unusual bluntness. Adding insulation to a cylinder increases conduction resistance, but it also decreases the surface resistance because the outer area grows [2]. Below a certain outer radius, the area effect wins and the heat loss rises. Above that radius, the conduction effect wins and the loss falls. The turning point is not a property of the pipe alone. It is set by the ratio between the thermal conductivity of the insulation and the external heat-transfer coefficient. That simple ratio has been extended to environments where radiation acts beside convection, because a warm surface loses energy by both routes at once [3]. It has also been used as a teaching example of why cylindrical geometry cannot be treated as a flat wall with a curved label [4].\n\nThe practical question is narrower than the textbook paradox, and it is the question audited here. A householder wraps a thin external pipe, perhaps a 12 millimetre outside-diameter branch feeding an outdoor tap, a solar collector loop, or a small annex. The sleeve available at home is thin, say 4 or 6 millimetres. The pipe runs under eaves or behind a wall, where the air is still. Does that thin sleeve reduce the heat loss, leave it almost unchanged, or quietly increase it? A second question follows immediately. If the first millimetres can be counterproductive, how thick must the foam become before the wrapped pipe merely breaks even with the bare pipe? Those two questions are often collapsed into one, yet they have different answers. The worst thickness is not the break-even thickness, and confusing them leads to bad advice in both directions.\n\nThe distinction matters because the usual sales claim is monotone. It says that some insulation is good and more insulation is better. For a large pipe that claim is close enough for everyday decisions. For a thin tube in still air it can fail at the first step, then become true again once the sleeve is thick enough. An honest audit therefore needs three radii, not one slogan. The first is the radius of the bare pipe. The second is the critical radius, where the loss reaches its maximum. The third is the break-even radius, where the loss returns to the bare-pipe value. Only beyond that third radius does the sleeve begin to earn its keep. This contribution turns that observation into a new approach for checking insulation claims on thin pipes: report all three radii, state the assumed external coefficient, and refuse any saving claim for a sleeve that ends before break-even.\n\nThe setting is deliberately modest. The water inside the pipe is taken at 60 degrees Celsius and the outdoor air at 20 degrees, giving a temperature difference of 40 kelvin. The bare pipe has an outer radius of 6 millimetres. The foam conductivity is 0.040 watts per metre kelvin, a realistic value for inexpensive closed-cell foam rather than a premium product. Three external conditions are compared. Sheltered air is represented by a surface coefficient of 4 watts per square metre kelvin. Ordinary calm outdoor air uses 8, and a windy exposure uses 20. These are declared composite inputs for an audit, not measurements from a particular house. Their purpose is to expose the structure of the problem with arithmetic that any reader can repeat.\n\nThat structure turns out to be sharper than the familiar warning. In sheltered air the critical radius is 10 millimetres, so a 4 millimetre sleeve sits exactly at the worst point. The calculated loss rises from 6.03 watts per metre for the bare pipe to 6.65 watts per metre, an increase of about ten percent. Even a 9 millimetre sleeve still loses more heat than no sleeve at all. Break-even arrives only near an outer radius of 18.5 millimetres, which means roughly 12.5 millimetres of foam on this thin pipe. In wind the story reverses completely. The critical radius shrinks to 2 millimetres, already inside the bare pipe, so every added millimetre helps from the start. The same product is therefore a liability in one exposure and a clear asset in another.\n\nThis contrast is the heart of the article. Insulation advice that ignores exposure and pipe radius is incomplete in a way that can change the sign of the result. The following sections derive the resistance balance, state the audit method, compute the thickness sweep, and test how sensitive the conclusion is to foam quality and pipe size. The aim is not to discourage insulation. Thick foam on this pipe does help, and on larger pipes it helps immediately. The aim is to replace a monotone slogan with a checkable rule, so that a thin sleeve in still air is not credited with a saving it has not yet produced.\n\nThin external branches are more common than the paradox might suggest. A feed to a garden tap, a line to an outdoor shower, a condensate or collector loop, and a spur serving a small annex can all be narrower than the main hot-water pipe inside the house. Such branches are also the ones most likely to be insulated casually, with whatever sleeve remains from another job. The installer sees a bare pipe, fits the foam that is at hand, and records the task as an energy improvement. Nobody measures the result, because the loss is invisible and the sleeve feels like evidence enough. An audit that can be checked on paper is therefore the right instrument. It asks whether the improvement was ever physically available at that thickness and exposure, before questions of workmanship even arise [1][2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Heat leaving a long insulated pipe crosses two resistances in series. The first is conduction through the cylindrical foam shell. Fourier's law in radial coordinates gives a resistance per unit length that grows with the logarithm of the radius ratio, not with thickness itself [1]. That logarithm is the mathematical signature of cylindrical geometry. Each successive millimetre of foam is wrapped around a larger circumference, so it offers more area for conduction than the millimetre before it. The benefit of added thickness therefore grows slowly and with diminishing returns. A flat-wall intuition, in which doubling thickness doubles resistance, overstates what the outer layers of a thick sleeve can do.\n\nThe second resistance is the surface film where the outer face of the foam meets the air. Newton's law of cooling writes that loss as a coefficient times area times temperature difference [2]. Per unit length of pipe, the film resistance is inversely proportional to the outer radius. Here the geometry works in the opposite direction. A thicker sleeve presents a larger circumference to the air, so the film resistance falls as insulation is added. Total resistance is the sum of a rising logarithmic term and a falling reciprocal term. A sum of that shape need not rise monotonically. It can dip first and climb later, and the heat loss, which varies inversely with total resistance, can peak in between.\n\nDifferentiating the total resistance with respect to the outer radius locates the turning point exactly. The derivative vanishes when the outer radius equals the foam conductivity divided by the surface coefficient. That quotient is the critical radius [2]. Its simplicity is both its power and its danger. It contains no pipe radius, no temperature difference, and no pipe length. A reader who memorises the formula without its assumptions may apply it where the surface coefficient itself changes with diameter or surface temperature. The formula is exact only inside the model that produced it, namely steady radial conduction with constant conductivity and a constant external coefficient.\n\nRadiation complicates the surface term in a way that matters outdoors. A warm foam surface emits infrared radiation while it also convects, so the effective surface coefficient is really a sum of a convective part and a linearised radiative part [3]. Including radiation raises the effective coefficient, which shrinks the critical radius. A dark sleeve in view of a cold sky therefore reaches the helpful regime sooner than a shiny sleeve facing warm walls. Conversely, a sleeve tucked under eaves, facing surfaces near air temperature, has a weaker radiative escape route. The sheltered case in this audit, with its low effective coefficient, should be read in that spirit. It bundles weak convection and weak net radiation into one deliberately unfavourable number.\n\nCylindrical insulation has attracted attention in physics teaching precisely because these competing effects are visible in one compact model [4]. Students can plot total resistance against outer radius and watch the minimum appear. They can also see why the outer surface temperature behaves non-intuitively as thickness grows. The present audit borrows that clarity but aims it at a consumer claim rather than a classroom exercise. The question is not whether the minimum exists in principle. The question is where it falls relative to the sleeve thicknesses people actually buy, and how far beyond it one must go before any saving begins.\n\nThe external coefficient deserves separate scrutiny, because it is the least stable input in the model. For natural convection around a horizontal cylinder, the coefficient depends on diameter, temperature difference, and air properties through a Nusselt-number correlation [5]. As the sleeve thickens, the diameter grows and the surface cools, so the coefficient drifts rather than staying fixed. Recent analysis of horizontal pipes argues that this drift can remove the global extremum predicted by the constant-coefficient model, leaving at most a local one [6]. That critique does not rescue a thin sleeve by magic. It warns that the exact height and position of the loss peak are model-dependent, especially in still air where natural convection rules. The audit therefore treats the sheltered numbers as a bound and a warning, not as a promise about a particular wall.\n\nFoam conductivity is the other input that can betray a tidy calculation. Measurements of pipe lagging materials, including polyethylene and elastomeric foams, show that declared conductivity values are sometimes exceeded by more than ten percent in practice [7]. Conductivity also rises with mean temperature and with moisture uptake, and a compressed sleeve at a strap is thinner than its label claims. Each of those defects pushes the critical radius outward, because the critical radius is proportional to conductivity. Cheap, damp, or squashed foam is thus doubly disappointing on a thin pipe. It conducts more readily, and it extends the thickness range over which the area effect can dominate.\n\nAt the scale of a building, pipe heat loss is a recognised part of domestic hot-water energy demand, depending on insulation, pipe length, temperatures, and circulation strategy [8]. That context cuts both ways for the present result. A ten percent penalty on a short thin branch is small in absolute energy, a point quantified later. But the same sign error, repeated across many branches or embedded in software that assumes monotone savings, misstates where money and material should go. Physics audits earn their place by catching sign errors before they are scaled. A small wrong sign is still a wrong sign, and it points the remedy in exactly the wrong direction.\n\nThree radii organise the theory into a usable test. If the bare pipe radius already exceeds the critical radius, insulation helps from the first millimetre and the classic advice stands. If the bare radius is smaller, the loss first rises, peaks at the critical radius, then falls, crossing the bare-pipe value at the break-even radius. A sleeve ending between the pipe surface and break-even is worse than nothing, however virtuous it looks. A sleeve ending beyond break-even saves energy, with the saving growing slowly thereafter. Reporting those three radii, together with the assumed surface coefficient, converts a vague claim into a falsifiable statement. That reporting rule is the theoretical contribution carried into the calculations that follow.\n\nSurface temperature provides an independent way to see the same competition. As foam is added to a thin pipe, the outer surface generally cools because conduction resistance rises. A cooler surface sounds like proof of success, and installers often judge insulation by touch. Yet total loss is surface temperature difference multiplied by area and coefficient, so a cooler but larger surface can still lose more heat in total [1]. Touch is therefore a biased instrument on a thin pipe. It senses the falling temperature and misses the growing circumference. The resistance formulation avoids that bias by keeping both terms in view at once. It also explains why a photograph of a neatly sleeved pipe, however satisfying, carries no information about the sign of the saving."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared theoretical audit, not a field trial. No house was instrumented, no sleeve was purchased, and no temperature logger was attached to a real pipe. Instead, a composite thin pipe is defined with explicit inputs, and every result is recomputed from stated equations. This choice is appropriate for the question being asked. The issue is the sign and size of an effect inside a standard model, and a transparent calculation settles that issue more cleanly than a single noisy measurement. Optimisation studies of pipe insulation likewise begin from a thermal model and then layer economic or carbon criteria on top of it [9]. Here the layer added on top is an audit rule about claims, rather than a price.\n\nThe base case uses a bare outer radius of 6 millimetres, corresponding to a 12 millimetre outside-diameter tube. Water temperature is fixed at 60 degrees Celsius and air temperature at 20 degrees, so the driving difference is 40 kelvin throughout. Foam conductivity is 0.040 watts per metre kelvin. That value sits inside the range reported for closed-cell polyurethane and similar foams in pre-insulated pipe studies, where values around 0.032 to 0.040 are common [10]. Choosing the upper end is conservative for the audit, because poorer foam enlarges the critical radius. A sensitivity sweep later repeats the calculation with better and worse foam so that the conclusion does not rest on one conductivity.\n\nExternal exposure is represented by three constant surface coefficients. The sheltered value of 4 watts per square metre kelvin stands for still air under eaves with weak net radiation. The calm value of 8 represents ordinary outdoor stillness with a fuller radiative contribution. The windy value of 20 represents forced convection stripping the surface film. Textbook treatments of external flow show how strongly wind can raise the surface coefficient for a cylinder [11]. Holding each coefficient constant during a thickness sweep isolates the geometric competition between conduction and area. The limitation of that idealisation is real, and it is examined explicitly rather than hidden, because natural-convection coefficients drift with diameter and surface temperature [12].\n\nFor each sleeve thickness, the outer radius is the pipe radius plus the thickness. Total resistance per unit length is the sum of the logarithmic conduction term and the reciprocal film term. Heat loss per unit length is the temperature difference divided by that total resistance. The bare pipe is the limiting case with no conduction term, only the film resistance at the pipe radius. Thicknesses of 0, 2, 4, 6, 9, 12, 13, 19, and 25 millimetres are evaluated, covering the thin sleeves sold for small pipes and the thicker sleeves a careful installer might choose. Break-even is found by solving for the outer radius at which total resistance equals the bare-pipe resistance. That equation has the trivial solution at the pipe surface and, when the critical radius exceeds the pipe radius, a second solution that is the one of practical interest.\n\nSensitivity checks guard against a conclusion that exists only at one point in parameter space. Foam conductivity is varied from 0.030 to 0.050 watts per metre kelvin in sheltered air. Pipe radius is then increased to 14 millimetres, representing a 28 millimetre outside-diameter pipe, to confirm that the paradox retreats for ordinary plumbing sizes. An annual energy illustration converts watts per metre into kilowatt-hours for a 10 metre run held hot for six hours a day. That illustration is not a tariff calculation and no price is attached to it. Its sole purpose is to keep absolute size in view while percentages are discussed, since a large percentage of a small loss can mislead in the opposite direction.\n\nSeveral effects are deliberately excluded, and the exclusions are stated so that the audit cannot be over-read. Internal convection between water and pipe wall is neglected, which is reasonable when the water side coefficient is large compared with the foam and film resistances. Axial conduction along the pipe, fittings, valves, supports, and gaps at sleeve joints are omitted. Solar gain on a sunlit sleeve is omitted, although it could offset loss during the day and even reverse it. Transient warm-up after the tap opens is omitted, because the audit concerns steady loss from a pipe held hot. Each exclusion would matter in a design calculation for a specific installation. None of them changes the geometric competition that creates the critical radius, which is the object under audit.\n\nThe decision rule applied to the numbers is stated in advance. A sleeve is credited with a saving only if its outer radius exceeds the break-even radius for the stated exposure. A sleeve ending at or before break-even is recorded as providing no saving, and a sleeve near the critical radius is flagged as the worst choice. Any claim that omits exposure, pipe radius, or foam conductivity is treated as incomplete, because each of those inputs can move the break-even point by millimetres that matter at this scale. This rule is stricter than common marketing language, and deliberately so. It asks a claim to survive the least favourable plausible exposure before it is repeated as general advice.\n\nTwo internal checks were applied before the results were accepted. First, the thickness sweep was recomputed from the resistance formula at every tabulated radius, rather than interpolated between neighbouring rows. Second, the derivative condition was checked against the sweep, confirming that the maximum loss in sheltered air falls at the predicted 10 millimetre outer radius and not at a neighbouring thickness. The break-even radius was likewise verified by evaluating total resistance on both sides of 18.5 millimetres and confirming the sign change against the bare-pipe resistance. These checks are elementary, but they guard against the most common failure in audits of this kind, namely a table that drifts away from its own equations. A reader with a pocket calculator and the stated inputs should land on the same watts per metre, within rounding [2][11].\n\nThe audit also records what would count as evidence against its own warning. A careful measurement on a sheltered thin pipe, with surface temperatures and heat flux recorded before and after fitting a thin sleeve, could show a genuine saving where the constant-coefficient model predicts a penalty. That outcome would not refute the resistance algebra. It would show that the effective surface coefficient in that spot was higher than the sheltered value assumed here, or that it drifted with diameter strongly enough to move the break-even point inward [6][12]. Either finding would still support the reporting rule, because the saving would have been demonstrated for stated conditions rather than assumed from the product label. Falsifiability of that kind is what separates an audit from an opinion. The numbers are offered so that a better measurement can replace them, condition by condition."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The sheltered-air sweep delivers the central result without ambiguity. The bare thin pipe loses 6.03 watts per metre. A 2 millimetre sleeve raises the loss to 6.54 watts per metre, and a 4 millimetre sleeve, ending exactly at the 10 millimetre critical radius, raises it further to 6.65. That is the maximum, about ten percent above the bare pipe. Thicker foam then improves matters only slowly. At 6 millimetres the loss is 6.59 watts per metre, at 9 millimetres it is 6.35, and at 12 millimetres it is still 6.08, marginally worse than nothing. Only at 13 millimetres, with an outer radius of 19 millimetres, does the loss fall to 5.99 and begin to count as a saving. The break-even thickness is therefore about 12.5 millimetres, more than three times the thickness that produces the worst result.\n\nThat gap between worst and break-even is the finding most likely to surprise a buyer. Intuition suggests that if a thin sleeve is slightly harmful, a modestly thicker one should already help. The resistance curve says otherwise, because it recovers slowly from its minimum. The logarithmic conduction term grows gently, while the film term keeps shrinking as the surface expands. A long stretch of thicknesses is spent merely climbing back to the starting point. In practical terms, the common thin sleeves are not a partial step toward saving in sheltered air. They are a detour through a region of increased loss, and the journey back is longer than the journey in.\n\nWind transforms the same hardware into an obvious success. With a surface coefficient of 20, the critical radius is only 2 millimetres, well inside the bare pipe radius of 6. The bare pipe now loses 30.16 watts per metre, because the wind strips heat from the exposed surface. A 4 millimetre sleeve cuts that to 14.14, a 9 millimetre sleeve to 9.58, and a 25 millimetre sleeve to 5.89 watts per metre. Every thickness helps, and the first millimetres help most. Calm outdoor air, with a coefficient of 8, sits between the two stories. Its critical radius is 5 millimetres, just inside the pipe radius, so insulation helps from the start, though gently at first. The bare loss of 12.06 watts per metre falls to 11.01 with 2 millimetres of foam and to 7.10 with 13 millimetres.\n\nExposure is thus not a refinement to the answer. It decides the answer. A pipe under eaves and a pipe on a windy wall can carry identical sleeves and deserve opposite verdicts about the thin option. Advice printed on packaging cannot know the exposure, which is exactly why the three-radius report proposed here includes the assumed coefficient. Without that number, a saving claim for a thin sleeve on a thin pipe is not yet a physical statement. It is a hope wearing a unit.\n\nFoam quality shifts the boundaries in the expected direction and by a useful amount. With better foam at 0.030 watts per metre kelvin, the sheltered critical radius shrinks to 7.5 millimetres. A 6 millimetre sleeve then loses 5.72 watts per metre, already below the bare value, so the harmful region is narrow and shallow. With poorer foam at 0.050, the critical radius grows to 12.5 millimetres and a 6 millimetre sleeve loses 7.24 watts per metre, twenty percent above bare. Even 13 millimetres of that poor foam only reaches 6.94, still worse than no sleeve. The lesson is uncomfortable for bargain material. On a thin sheltered pipe, cheap foam must be applied much more thickly to achieve what good foam achieves quickly, and the thin cheap sleeve is the worst purchase of all.\n\nPipe size restores the familiar intuition. For a 28 millimetre outside-diameter pipe, with radius 14 millimetres, the sheltered critical radius of 10 millimetres is already inside the pipe. The bare loss is 14.07 watts per metre, falling to 11.74 with 6 millimetres of foam, 9.79 with 13, and 7.85 with 25. In wind the same pipe falls from 70.37 watts per metre bare to 22.01 with only 6 millimetres of foam. Ordinary plumbing therefore behaves as householders expect, and nothing in this audit argues against insulating it. The paradox is confined to thin tubes, weak surface transfer, and thin or poor foam acting together. Naming that confinement precisely is part of the contribution, because an overgeneralised warning would be as misleading as the slogan it replaces.\n\nAbsolute energy keeps the percentages honest. For a 10 metre thin run held hot six hours a day in sheltered air, the bare pipe loses about 132 kilowatt-hours a year. The worst 4 millimetre sleeve raises that to about 146, an extra 14 kilowatt-hours. A 25 millimetre sleeve lowers it to about 112, saving roughly 20 kilowatt-hours a year against bare. These are modest amounts beside a household energy bill, and no payback claim is made here. The value of the audit is not the size of this one branch. It is the correction of a sign error that, if built into guidance or software, would recommend the worst thickness with confidence and credit it with a saving.\n\nThe constant-coefficient assumption must now be faced squarely, because it is the strongest objection to the sheltered numbers. In real still air, the convective coefficient around a horizontal cylinder depends on diameter and surface temperature [12]. As foam thickens and the surface cools, that coefficient changes, and one careful analysis argues that the resulting resistance curve may rise monotonically, with no global minimum [6]. If so, the exact ten percent penalty computed here would shrink, perhaps substantially. Radiation pushes in the same softening direction by raising the effective surface coefficient above the convective part alone [3]. The audit therefore does not claim that every sheltered thin pipe will measurably lose ten percent more heat under a 4 millimetre sleeve. It claims something more defensible and still useful. Under a standard, widely taught model, the thin sleeve cannot be assumed to help, the burden of proof sits on the saving claim, and thickness well beyond break-even is the robust remedy under every variant of the model.\n\nThat robustness is the practical recommendation. Where a thin pipe must be insulated in a sheltered spot, choose a sleeve whose outer radius clears the break-even radius with margin, not one that merely reaches the critical radius. For the base case that means at least 13 millimetres of decent foam, and preferably 19 or 25, where the saving is clear under calm and windy assumptions alike. Where only a thin sleeve is available, the honest options are to fit it on a wind-exposed run, where it certainly helps, or to leave the sheltered thin pipe bare until thicker material arrives. Fitting the thin sleeve anyway, in the name of doing something, is the one choice the calculation refuses to endorse.\n\nFor teaching, the example offers a compact lesson in model auditing. Students can reproduce every number from two resistance terms, locate the minimum by differentiation, and then interrogate the assumptions that the differentiation cannot see [4]. They learn that a formula can be exact and still be misapplied, that a percentage needs an absolute companion, and that a claim about a product is incomplete without the conditions that decide its sign. Those habits transfer far beyond pipe foam. They are the same habits required whenever a monotone slogan meets a non-monotone curve, in energy advice, in health claims, and in any software that promises savings from a single input.\n\nReal installations add defects that mostly deepen the warning. Sleeve joints that gape, longitudinal slits left unsealed, and compression under cable ties all create local thin spots. On a large pipe those spots merely reduce a genuine saving. On a thin sheltered pipe they can hold parts of the run inside the harmful thickness range even when the nominal sleeve is thick enough. Moisture is worse, because wet foam conducts more readily and therefore pushes both the critical and break-even radii outward [7]. Ultraviolet degradation and bird damage thin the sleeve over seasons, moving a once-adequate installation back toward break-even. Maintenance advice follows naturally. Inspect thin sheltered runs for compression and gaps, replace degraded foam with a thicker sleeve rather than a like-for-like thin one, and do not judge the result by surface touch alone.\n\nSolar gain is the one omitted effect that can flatter a thin sleeve. A dark foam surface in direct sun absorbs radiation that offsets part of the conductive loss during daylight hours. That offset is real, but it is not insulation performance, and it vanishes at night when a hot pipe may still be held at temperature. Crediting the sleeve with sunshine would repeat the original error in a new form, namely assigning a saving to the product that belongs to the conditions. The three-radius report prevents that confusion by forcing conditions into the claim itself [3][8]. A sleeve that only wins at noon in summer has not been shown to win as insulation.\n\nSoftware that estimates insulation savings deserves the same discipline. A calculator that multiplies a monotone percentage saving by pipe length will credit the worst sleeve with a benefit and may rank it above doing nothing. Encoding the three radii is trivial by comparison. The program needs pipe radius, foam conductivity, and an exposure choice, and it can then refuse to print a saving when the chosen thickness ends before break-even. That refusal is not a failure of the software. It is the software doing the one job a slogan cannot do, namely saying that the proposed purchase does not yet work under the stated conditions [9]. Guidance, packaging, and calculators all become more trustworthy when they are allowed to return that answer."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A thin foam sleeve on a thin sheltered pipe can increase heat loss, and the increase is neither tiny nor brief. In the declared base case, a 12 millimetre pipe in still air loses 6.03 watts per metre bare, 6.65 under the worst 4 millimetre sleeve, and does not break even until about 12.5 millimetres of foam have been applied. In wind, the identical sleeve is immediately and strongly beneficial, because the critical radius collapses inside the pipe. Pipe size matters just as much. On a 28 millimetre pipe, insulation helps from the first millimetre in every exposure tested [1][2].\n\nThe contribution of this audit is a reporting rule rather than a new material. State the pipe radius, the critical radius, and the break-even radius, together with the assumed surface coefficient and foam conductivity [3][7]. Credit a saving only beyond break-even. Treat any claim that omits exposure as incomplete, since exposure decides the sign of the thin-sleeve effect [5][6]. This new approach replaces a monotone slogan with three checkable numbers.\n\nThe limits are plain. The model is steady, radial, and constant-coefficient, with declared composite inputs rather than measurements from a named house [9][12]. Real natural convection and radiation will soften the exact penalty, and fittings, joints, solar gain, and warm-up transients are excluded. Those limits weaken the precise percentage, not the decision rule. Thick foam beyond break-even helps under every assumption examined, and that is the recommendation the evidence supports.\n\nFor the householder, the rule compresses into one sentence. On a thin pipe in still air, fit foam thick enough to clear break-even with margin, or do not claim a saving for fitting it at all [2][9]."
+    }
+  ],
+  "slug": "foam-pipe-insulation-critical-radius-thin-tube-heat-loss-audit-physics",
+  "tables": [
+    {
+      "caption": "Heat loss per metre for a 12 millimetre outside-diameter pipe with foam sleeves, in sheltered air and in wind, at a 40 kelvin temperature difference.",
+      "rows": [
+        [
+          "Foam thickness (mm)",
+          "Outer radius (mm)",
+          "Sheltered loss (W/m)",
+          "Change vs bare (%)",
+          "Windy loss (W/m)"
+        ],
+        [
+          "0",
+          "6",
+          "6.03",
+          "0.0",
+          "30.16"
+        ],
+        [
+          "2",
+          "8",
+          "6.54",
+          "+8.5",
+          "18.70"
+        ],
+        [
+          "4",
+          "10",
+          "6.65",
+          "+10.3",
+          "14.14"
+        ],
+        [
+          "6",
+          "12",
+          "6.59",
+          "+9.2",
+          "11.69"
+        ],
+        [
+          "9",
+          "15",
+          "6.35",
+          "+5.3",
+          "9.58"
+        ],
+        [
+          "12",
+          "18",
+          "6.08",
+          "+0.8",
+          "8.31"
+        ],
+        [
+          "13",
+          "19",
+          "5.99",
+          "-0.7",
+          "7.99"
+        ],
+        [
+          "19",
+          "25",
+          "5.50",
+          "-8.8",
+          "6.67"
+        ],
+        [
+          "25",
+          "31",
+          "5.12",
+          "-15.2",
+          "5.89"
+        ]
+      ],
+      "source": "Computed from pipe radius 6 mm, foam conductivity 0.040 W/mK, surface coefficient 4 W/m2K sheltered and 20 W/m2K windy; declared composite case, no measured house."
+    },
+    {
+      "caption": "Sensitivity of the sheltered-air result to foam quality, pipe size and annual energy for a short hot run.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Values tested",
+          "Critical radius (mm)",
+          "Loss (W/m)",
+          "Reading"
+        ],
+        [
+          "Foam conductivity (W/mK)",
+          "0.030 / 0.040 / 0.050",
+          "7.5 / 10.0 / 12.5",
+          "5.72 / 6.59 / 7.24 at 6 mm foam",
+          "Poor foam widens the harmful range"
+        ],
+        [
+          "Larger pipe radius (mm)",
+          "14, sheltered",
+          "10.0",
+          "14.07 bare, 9.79 at 13 mm foam",
+          "Ordinary pipe helps from the start"
+        ],
+        [
+          "Surface coefficient (W/m2K)",
+          "4 / 8 / 20",
+          "10.0 / 5.0 / 2.0",
+          "6.03 / 12.06 / 30.16 bare",
+          "Exposure decides the sign"
+        ],
+        [
+          "Annual energy, 10 m run",
+          "bare / worst sleeve / 25 mm foam",
+          "not applicable",
+          "132 / 146 / 112 kWh per year",
+          "Percentage needs absolute size"
+        ],
+        [
+          "Break-even thickness (mm)",
+          "sheltered base case",
+          "10.0 critical",
+          "about 12.5 to break even",
+          "Worst and break-even differ"
+        ]
+      ],
+      "source": "Computed with the same resistance model; annual figures use a 10 m run held hot 6 hours per day for 365 days."
+    }
+  ],
+  "title": "The Sleeve That Warms the Yard: Critical Radius, Break-Even Thickness and Thin Foam on a Sheltered Hot-Water Pipe Audit"
+}
