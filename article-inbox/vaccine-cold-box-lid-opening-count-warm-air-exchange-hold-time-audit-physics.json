@@ -1,0 +1,274 @@
+{
+  "abstract": "Opening a vaccine cold box at every stop is often blamed for a warm arrival. The objective of this article is to audit that blame with a checkable thermal budget. The method is a declared invented composite model of a cardboard and newspaper box. The box carries 4 kilograms of ice through eight hours at 32 degrees Celsius. Results show a wall heat leak of 34.4 watts and 991 kilojoules over the road. That leak melts 2.97 kilograms of ice and gives a 10.8 hour latent hold time. One careful one minute opening admits only 2.71 kilojoules of warm air, moisture and exposed surface heat. Twelve such openings cost 32.5 kilojoules, equal to about 16 minutes of wall leakage. Twelve five minute openings cost 145 kilojoules, equal to about 70 minutes of leakage. Wet or thin insulation halves the hold time to 5.4 hours and breaks the journey. The conclusion is that opening duration matters, but wall quality and ice mass govern survival. This contribution offers a new framework for separating lid opening count from insulation failure in cold chain claims.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the vaccine box, road and stops are a declared invented composite teaching scenario, and no real vaccine or product was tested.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Wall conductance: UA = k * A / L = 0.060 * 0.85 / 0.040 = 1.275 W/K",
+    "Wall heat leak: Qdot = UA * deltaT = 1.275 * 27 = 34.4 W",
+    "Latent budget: E_ice = 4 * 334 = 1336 kJ",
+    "Hold time: t = 1336000 / 34.425 = 38810 s = 10.8 h",
+    "Eight hour leak: E_wall = 34.425 * 28800 = 991 kJ, melting 991 / 334 = 2.97 kg of ice",
+    "Air exchange: E_air = 0.00552 * 1005 * 27 = 150 J per opening",
+    "Condensation: E_cond = 0.0000861 * 2500000 = 215 J per opening",
+    "Exposed surface: E_surface = 1361 + 985 = 2346 J per open minute",
+    "One minute opening: E_open = 150 + 215 + 2346 = 2711 J = 2.71 kJ",
+    "Twelve brief openings: 12 * 2.71 = 32.5 kJ = 32.5 / 34.425 = 15.7 min of wall leak"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "vaccine cold box",
+    "lid opening",
+    "thermal insulation",
+    "cardboard newspaper",
+    "ice hold time",
+    "cold chain"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T01:42:53Z",
+  "references": [
+    {
+      "authors": "Ng, C. Z.; Lean, Y. L.; Yeoh, S. F.; Lean, Q. Y.; Lee, K. S.; Suleiman, A. K.; Liew, K. B.; Kassab, Y. W.; Al-Worafi, Y. M.; Ming, L. C.",
+      "database": "pubmed",
+      "source": "Clinical and Experimental Vaccine Research",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Cold chain time- and temperature-controlled transport of vaccines: a simulated experimental study",
+      "url": "https://doi.org/10.7774/cevr.2020.9.1.8",
+      "year": 2020
+    },
+    {
+      "authors": "Hanson, C. M.; George, A. M.; Sawadogo, A.; Schreiber, B.",
+      "database": "elsevier",
+      "source": "Vaccine",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Is freezing in the vaccine cold chain an ongoing issue? A literature review",
+      "url": "https://doi.org/10.1016/j.vaccine.2016.09.070",
+      "year": 2017
+    },
+    {
+      "authors": "Murhekar, M. V.; Dutta, S.; Kapoor, A. N.; Bitragunta, S.; Dodum, R.; Ghosh, P.; Swamy, K. K.; Mukhopadhyay, K.; Ningombam, S.; Parmar, K.; Ravishankar, D.; Singh, B.; Singh, V.; Sisodiya, R.; Subramanian, R.; Takum, T.",
+      "database": "scielo",
+      "source": "Bulletin of the World Health Organization",
+      "source_site": "https://scielosp.org/",
+      "title": "Frequent exposure to suboptimal temperatures in vaccine cold-chain system in India: results of temperature monitoring in 10 states",
+      "url": "https://doi.org/10.2471/BLT.13.119974",
+      "year": 2013
+    },
+    {
+      "authors": "Devrani, S.; Tiwari, R.; Khan, N.; Sankar, K.; Patil, S.; Sridhar, K.",
+      "database": "elsevier",
+      "source": "Journal of Energy Storage",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Enhancing the insulation capability of a vaccine carrier box: An engineering approach",
+      "url": "https://doi.org/10.1016/j.est.2020.102182",
+      "year": 2021
+    },
+    {
+      "authors": "Falcón, V. C.; Villalobos Porras, Y. V.; Gómez Altamirano, C. M.; Kartoglu, U.",
+      "database": "elsevier",
+      "source": "Vaccine",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "A vaccine cold chain temperature monitoring study in the United Mexican States",
+      "url": "https://doi.org/10.1016/j.vaccine.2020.06.014",
+      "year": 2020
+    },
+    {
+      "authors": "Leidner, A. J.; Fisun, H.; Trimble, S.; Lucas, P.; Noblit, C.; Stevenson, J. M.",
+      "database": "elsevier",
+      "source": "Vaccine",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Evaluation of temperature stability among different types and grades of vaccine storage units: Data from continuous temperature monitoring devices",
+      "url": "https://doi.org/10.1016/j.vaccine.2020.02.043",
+      "year": 2020
+    },
+    {
+      "authors": "Bergman, T. L.; Lavine, A. S.; Incropera, F. P.; DeWitt, D. P.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Fundamentals of Heat and Mass Transfer",
+      "url": "https://www.wiley.com/",
+      "year": 2011
+    },
+    {
+      "authors": "Čekon, M.; Struhala, K.; Slávik, R.",
+      "database": "scrivener publishing",
+      "source": "Journal of Renewable Materials",
+      "source_site": "https://www.scrivenerpublishing.com/",
+      "title": "Cardboard-Based Packaging Materials as Renewable Thermal Insulation of Buildings: Thermal and Life-Cycle Performance",
+      "url": "https://doi.org/10.7569/JRM.2017.634135",
+      "year": 2017
+    },
+    {
+      "authors": "Alsaffar, A. K. K.; Alquzweeni, S. S.; Al-Ameer, L. R.; Ali, A. H.; Mohamed, A.; Aldaihani, H. M.; Reham, A.; Al-Ansari, N.; Al-Hashimi, O.; Shubbar, A.; Khan, M. A.; Hashim, K. S.",
+      "database": "elsevier",
+      "source": "Heliyon",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Development of eco-friendly wall insulation layer utilising the wastes of the packing industry",
+      "url": "https://doi.org/10.1016/j.heliyon.2023.e21799",
+      "year": 2023
+    },
+    {
+      "authors": "Schroeder, D. V.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "An Introduction to Thermal Physics",
+      "url": "https://doi.org/10.1093/oso/9780192895547.001.0001",
+      "year": 2021
+    },
+    {
+      "authors": "Zhou, X.; Xu, X.; Huang, J.",
+      "database": "nature",
+      "source": "Nature Communications",
+      "source_site": "https://www.nature.com/",
+      "title": "Adaptive multi-temperature control for transport and storage containers enabled by phase-change materials",
+      "url": "https://doi.org/10.1038/s41467-023-40988-2",
+      "year": 2023
+    },
+    {
+      "authors": "Bhatt, T.; Jain, N.; Ng, E. Y. K.",
+      "database": "mdpi",
+      "source": "Fluids",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Sustaining Vaccine Potency in Cold Chain Logistics: Numerical Analysis of Extended Cooling Duration in Glycerol-Infused n-Tetradecane Phase-Change Materials",
+      "url": "https://doi.org/10.3390/fluids10020032",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A vaccine box opened at every stop invites an easy accusation. The lid lifted, warm air entered, and the vaccines suffered. That story feels obvious because the opening is visible. The slow heat leak through the walls is invisible. This article tests whether the visible act deserves the blame. It asks how much heat one opening really admits. It also asks how that heat compares with eight hours of leakage. The setting is a cardboard box lined with newspaper. Such a box travels a long road between small health posts. Ice packs inside must keep the payload between 2 and 8 degrees Celsius. That narrow band is the standard refrigerated vaccine range [1][2]. Leaving the band upward risks heat damage to sensitive products. Leaving it downward risks freezing damage, which is also well documented [2][3]. A passive box has no thermostat and no compressor. It only spends a stored budget of cold. Every joule entering the box spends part of that budget. The audit therefore belongs to energy accounting, not to impressions. Counting openings without timing them is incomplete accounting. A lid lifted for twenty seconds differs from a lid left open. A lid left open during a long conversation differs again. The number of stops alone cannot settle the question. Duration, exposed area and humidity must enter the account.\n\nWall thickness and dryness must enter it too. Ice mass sets the size of the budget itself. Ambient temperature sets the pressure driving heat inward. These variables interact in ways that slogans hide. Field studies show that container type and coolant number decide success [1]. Engineering studies show that geometry and insulation change retention time [4]. Monitoring studies show excursions at every level of real systems [3][5]. Those findings warn against single cause explanations. A warm arrival can come from too little ice. It can come from wet newspaper after rain or condensation. It can come from a box loaded warm in the first place. It can come from direct sun on a dark outer surface. It can also come from genuinely careless lid handling. The task is to rank these causes by size. Physics can rank them because each cause carries energy. Energy has units, and units can be compared honestly. This article builds one declared composite case and varies it. The case is invented, and that invention is stated openly. No real vaccine, patient or health post is described. The numbers are chosen to be ordinary rather than extreme. A 20 litre box is large enough for a rural round. Four kilograms of ice is a plausible load for such a box. Thirty two degrees is a hot but believable road temperature.\n\nEight hours is a long day without returning to a refrigerator. Twelve stops make the opening accusation as strong as reasonable. If twelve openings still look small, the accusation weakens. If long openings look large, handling guidance gains precision. Either result improves practice more than a vague warning. Workers need rules they can actually follow at a stop. \"Never open the box\" is not such a rule. Vaccines must leave the box to reach people. Records must be checked and vials must be counted. A useful rule limits open time and protects the walls. A useful rule also checks ice mass before departure. It checks that newspaper layers are dry and thick. It keeps the box shaded while the lid is open. The objective of this article is to quantify those priorities. The method is a transparent thermal budget with stated inputs. The results separate air exchange, moisture and exposed surface heat. The conclusion follows from the relative size of each term. Readers can recompute every number from the given equations. That recomputability is the point of the exercise. A claim about openings should survive arithmetic before it guides training. Training time is scarce in every health system. Spending it on the largest heat term is the rational choice. The contribution here is a ranking, not a new device. Rankings travel well because other boxes share the same physics.\n\nA foam box leaks less through its walls, so openings matter relatively more. A thin cardboard box leaks so much that openings fade in comparison. That contrast itself is a useful lesson for purchasers. Better insulation does not make handling irrelevant. It makes careful handling worth a larger share of the total. Conversely, scolding workers cannot rescue a bad box. No lid discipline compensates for half the needed ice. No quick hands compensate for soaked insulation layers. The audit keeps blame proportional to joules. Proportional blame is fairer and more effective. It directs money toward thickness, dryness and ice. It directs attention toward open minutes rather than stop counts. It also protects trust between supervisors and field teams. A team accused wrongly stops reporting problems early. Early reporting is exactly what a cold chain needs [5][6]. Temperature monitoring only helps when people act on it [6]. Acting well requires knowing which lever moves the outcome. This article therefore treats the lid as one lever among several. It measures that lever against the wall, the ice and the weather. The sections that follow build the measurement step by step. First comes the thermal theory behind each heat path. Then comes the declared composite case and its inputs. Then the budget is computed and stressed with variations. Finally the practical rules are stated with their limits.\n\nThe limits matter because a model is not a road. Stratification inside the box can hide warm corners. A logger near the lid reads differently from one near ice. Those measurement issues are real but separate [3][6]. Here the question is narrower and answerable. How many joules does an opening admit? How many joules do the walls admit all day? The ratio of those numbers is the heart of the audit. A further reason for care is the direction of accountability. Supervisors see the stops because stops leave records. They rarely see the lining because nobody photographs newspaper. Records therefore bias investigations toward visible behaviour. Energy accounting corrects that bias with a common unit. It gives the invisible wall the same standing as the visible lid. It also gives weather and ice load their proper standing. A fair investigation lists every term before naming a cause. That discipline is familiar in engineering failure analysis [4][7]. Cold chain practice deserves the same discipline. Vaccines are expensive, fragile and socially vital products [1][2]. Their protection should not depend on folklore about lids. Folklore sometimes contains a kernel of truth. Here the kernel is the long open lid. The audit preserves that kernel and discards the exaggeration. Precision of that kind helps training stay credible. Workers who know brief openings are cheap will trust other rules.\n\nWorkers told impossible rules learn to ignore all rules. Credibility is itself a cold chain asset."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Heat enters a cold box by conduction, convection and radiation. Conduction through the wall follows Fourier's law in steady form [7]. The heat rate equals conductivity times area times temperature difference. That product is divided by wall thickness. A compact form uses an overall conductance, written UA. The wall heat rate is then UA times the temperature difference. Cardboard and newspaper insulate mainly by trapping still air. Their effective conductivity depends on structure and moisture. Measured cardboard panels span roughly 0.05 to 0.12 watts per metre kelvin [8]. Recycled cardboard layers can reach about 0.039 in favourable dry forms [9]. Those values are worse than good polymer foams. They are still far better than a bare thin carton. Thickness therefore carries unusual weight in this design. Doubling thickness halves the conductive leak, other things equal. Wetting the layers replaces trapped air with water. Water conducts far better than still air. A soaked lining can plausibly double the effective conductivity. That single change can erase the whole safety margin. Ice provides the cold budget through latent heat. Melting one kilogram of ice absorbs about 334 kilojoules [10]. The temperature stays near zero while melting proceeds. Phase change materials exploit the same principle at chosen temperatures [11][12]. A melting point near 5 degrees suits refrigerated vaccines. Ice melts at zero, which creates a freezing risk nearby.\n\nConditioning and separation manage that risk in practice [2]. The latent budget divided by heat rate gives hold time. That quotient is the central design equation of passive transport. It explains why coolant number decides success in experiments [1]. It also explains why insulation redesign extends retention [4]. Opening the lid adds three distinct heat terms. The first term is sensible heat of exchanged air. Warm outside air replaces part of the cold inside air. Its energy is mass times specific heat times temperature difference. Air has a low density, so this term stays small. Even several litres of air weigh only a few grams. The second term is latent heat from condensation. Humid road air carries water vapour into the box. That vapour condenses on cold packs and vials. Condensation releases about 2500 kilojoules per kilogram of water [7]. The condensed mass is tiny, usually well under a gram. The term is therefore comparable to the sensible term. Neither term can rival hours of wall leakage. The third term is heat entering the exposed top surface. While the lid is open, cold surfaces face warm surroundings. Convection carries heat from moving air to those surfaces. Radiation carries heat from warm walls, ground and sky. Both flows scale with exposed area and open duration. This third term grows linearly with minutes open.\n\nIt is the only opening term that can become large. A forgotten open lid is thus a different event. It resembles removing one wall of the box entirely. The audit must separate count from duration for this reason. Twelve brief openings and twelve long openings differ greatly. A rule based only on count treats them as equal. Physics treats them as different by nearly an order of magnitude. Stratification complicates the picture inside the box. Cold air sinks and warm air pools near the lid. The payload near the top warms first during openings. A single average temperature hides that gradient. Logger placement studies and field monitoring show such effects [3][5]. The energy budget remains valid despite the gradient. Energy decides how much ice melts in total. Placement decides which vial feels the heat first. Both views are needed for safe practice. This article audits the energy view and flags the other. Solar radiation adds a further wall term outdoors. Sun on the outer surface raises its temperature above air temperature. The driving difference across the wall then grows. Shade is therefore a thermal intervention, not a comfort detail. A white or reflective cover reduces absorbed solar heat. The base case here assumes shade or a covered vehicle. That assumption is stated so readers can challenge it. Wind raises the outside convection coefficient.\n\nA box on an open motorcycle rack loses its boundary layer. The wall conduction usually remains the limiting resistance. Thick dry layers keep that resistance high. Thin wet layers surrender it quickly. Thermal mass of the payload adds a small buffer. Vials and liquid warm slowly once ice is gone. That buffer grants minutes, not hours, at these leak rates. It should never be counted as planned hold time. Planning must end while ice still remains. The remaining ice at arrival is the true safety margin. A box arriving with no ice has already spent its budget. Its temperature history then depends on luck and timing. Monitoring data show how often real systems approach that edge [3][6]. Purpose built equipment holds temperature better than improvised units [6]. Improvised boxes therefore need larger margins, not smaller ones. The theory also predicts diminishing returns from extra ice. Each added kilogram buys the same extra time at fixed leak. But it displaces payload volume and adds carrying weight. Insulation improvement multiplies the value of every kilogram. Halving UA doubles the time bought by the same ice. That multiplication is why wall quality dominates the ranking. Opening discipline, by contrast, subtracts a bounded amount. Its maximum saving is the opening term itself. Once openings are brief, further scolding saves almost nothing. The remaining risk sits in the walls and the weather.\n\nGood theory thus directs attention before any numbers appear. The numbers in later sections only size the effects. They confirm the ranking that the equations already suggest. They also locate thresholds where behaviour starts to matter. A threshold is more useful than a blanket prohibition. It tells a team how many open minutes the budget tolerates. It tells a supervisor when to investigate handling instead. It tells a purchaser when insulation spending beats training. These are the decisions the audit is built to serve. The same equations explain why precooling the box matters. A warm lining stores heat that ice must later remove. Cardboard and newspaper have modest heat capacity per layer. Several layers still hold a noticeable thermal charge. Loading ice into a sun warmed box wastes budget early. That waste resembles several long openings at once. Shade before loading is therefore part of the budget. So is loading quickly once packs leave the freezer. Frozen packs waiting on a bench melt without protecting vials. Their latent budget drains into the room instead. Timing the packout protects the same kilojoules. Phase change research pursues this budget logic with new materials [11][12]. Better materials raise stored kilojoules per kilogram. They do not change the accounting identity itself. Stored energy divided by leak rate remains the hold time. Every design, improvised or manufactured, obeys that identity.\n\nRecognising the identity prevents magical thinking about brands. It also prevents despair about improvised equipment. A thick dry lining can perform respectably for one day. Respectable is not the same as certified, however. Certification needs monitored evidence under stated conditions [1][6]. The model guides construction before such evidence exists."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows a fixed procedure with explicit selection criteria for every input. The composite sample, its data sources and the analysis protocol are declared step by step so readers can compare each choice against alternatives. The method is a declared invented composite model. No field measurement is claimed anywhere in this article. Every input is stated so the arithmetic can be checked. The box has an internal volume of 20 litres. Payload and ice packs occupy 12 litres of that volume. Free air inside therefore occupies 8 litres. The total wall area is 0.85 square metres. The lining is cardboard with layered newspaper. Its dry effective conductivity is 0.060 watts per metre kelvin. That value sits inside the measured cardboard range [8][9]. The lining thickness is 0.040 metres, or four centimetres. The overall conductance UA follows from those three inputs. It equals 0.060 times 0.85 divided by 0.040. The result is 1.275 watts per kelvin. Ambient temperature on the road is 32 degrees Celsius. Interior temperature is represented by 5 degrees Celsius. The driving difference is therefore 27 kelvin. The wall heat rate is 1.275 times 27. That product is 34.4 watts, rounded from 34.425. The ice load is 4 kilograms of frozen packs. Latent heat of melting is 334 kilojoules per kilogram [10]. The total latent budget is 1336 kilojoules.\n\nHold time is that budget divided by the heat rate. The quotient is 10.8 hours to ice exhaustion. The road journey lasts eight hours. Wall leakage over the journey is 991 kilojoules. That energy melts 2.97 kilograms of the ice. About 1.03 kilograms of ice remains at arrival. The remaining ice is the declared safety margin. Each lid opening is modelled in three parts. First, sixty percent of the free air is exchanged. The exchanged volume is 0.0048 cubic metres. Air density is taken as 1.15 kilograms per cubic metre. The exchanged air mass is 0.00552 kilograms. Its specific heat is 1005 joules per kilogram kelvin [7]. Sensible heat per opening is mass times specific heat times 27. The result is about 150 joules. Second, moisture condenses from the incoming air. Outside humidity ratio is taken as 0.021 kilograms per kilogram. Saturated inside air at 5 degrees holds about 0.0054. The difference is 0.0156 kilograms per kilogram of air. Condensed water per opening is about 86 milligrams. Latent heat of condensation is 2500 kilojoules per kilogram. The moisture term is therefore about 215 joules. Third, the exposed top surface gains heat while open. The exposed area is 0.12 square metres. The convection coefficient is 7 watts per square metre kelvin. Convective heat in sixty seconds is about 1361 joules. Radiative heat uses emissivity 0.9 and the Stefan Boltzmann law [7].\n\nSurroundings are at 305 kelvin and surfaces at 278 kelvin. Radiative heat in sixty seconds is about 985 joules. The exposed surface term totals about 2346 joules per minute. Adding air and moisture gives 2711 joules per opening. One careful one minute opening thus admits 2.71 kilojoules. Twelve such openings admit 32.5 kilojoules in total. That total is 3.3 percent of the eight hour wall leak. Divided by the wall rate, it equals 15.7 minutes. In other words, twelve brief openings cost a quarter hour. A five minute opening is computed the same way. Air and moisture terms occur once per opening. The surface term is multiplied by five minutes. One long opening admits about 12.1 kilojoules. Twelve long openings admit about 145 kilojoules. That equals about 70 minutes of wall leakage. Sensitivity cases vary one input at a time. Lining thickness is tested at two and six centimetres. Wet lining doubles conductivity to 0.120. Ambient temperature is tested at 27 and 38 degrees. Ice load is tested at 3 and 5 kilograms. Opening duration is tested at one and five minutes. Each case recomputes hold time or opening cost directly. No hidden fitting parameter enters any case. The endpoint is exhaustion of latent ice. Payload warming after that point is not counted as safe. This choice is conservative and easy to audit.\n\nIt matches the practical rule of arriving with ice remaining. Experimental cold box studies use temperature band compliance instead [1][4]. The two endpoints answer slightly different questions. Band compliance asks when the warmest vial crosses 8 degrees. Ice exhaustion asks when the cold budget runs out. The second question suits a blame ranking audit. It avoids inventing a detailed internal temperature field. Stratification is discussed as a limitation, not modelled. Solar heating of the outer wall is excluded from the base case. The box is assumed shaded or inside a covered vehicle. A sun exposed variant would raise the wall term further. That exclusion makes the opening share look larger, not smaller. The comparison is therefore generous to the opening accusation. Even under generous assumptions, brief openings stay small. That generosity strengthens the conclusion rather than weakening it. Rounding is kept to three significant figures at most. Small rounding differences cannot change the ranking. The largest term exceeds the opening term by a factor of thirty. No plausible rounding closes a factor of thirty. Input uncertainty is handled through the sensitivity cases. Conductivity uncertainty is the most important of these. The tested range covers the published cardboard span [8][9]. Humidity uncertainty changes only the small moisture term. Exchange fraction uncertainty changes only the small air term. Even total air exchange would keep both terms minor.\n\nThe surface term carries the real handling risk. Its coefficient could vary with wind and posture. Doubling it still leaves twelve brief openings near half an hour. The ranking survives that stress as well. These checks define the scope of the claim. The claim concerns energy ranking in a passive box. It does not certify any real box for vaccine transport. Real certification requires monitored trials with loggers [1][5]. The model instead tells teams where to look first. Two alternative endpoints were considered and rejected. The first was time for average payload to reach 8 degrees. That endpoint needs a payload heat capacity and mixing model. Each added assumption would invite dispute about details. The second was time for the warmest vial to cross 8 degrees. That endpoint needs a spatial temperature field inside the box. Inventing such a field would pretend to knowledge not possessed. Ice exhaustion needs only the budget and the leak. It is also the endpoint a field team can observe. Remaining ice can be seen, felt and weighed. A team can record it without any electronics. Where loggers exist, their traces add the spatial story [5][6]. The two records together are stronger than either alone. Logger spikes show openings and warm corners. Remaining ice shows the total energy verdict. Comparing them teaches teams how their box behaves.\n\nAfter several routes, local rules can replace generic ones. That learning loop is the long term value of the audit. It turns each journey into a small calibration experiment. Calibration improves ice loading for each specific route. It also reveals lining damage before a failure occurs."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base case budget is dominated by the walls. Eight hours of leakage admit 991 kilojoules. Twelve brief openings admit 32.5 kilojoules. The wall term is about thirty times larger. That ratio is the central result of the audit. It reframes the argument at the health post. The question stops being who opened the lid. The question becomes whether the lining was thick and dry. It becomes whether enough ice was loaded at dawn. It becomes whether the box rode in shade or sun. Those questions can be checked before departure. A checklist can verify ice mass with a simple scale. It can verify lining thickness with a ruler. It can verify dryness by touch and by smell. It can assign a shaded place in the vehicle. None of these checks requires new technology. They require treating the box as a thermal device. The opening term still deserves a precise rule. One minute openings are cheap, at 2.71 kilojoules each. Five minute openings cost 12.1 kilojoules each. The difference comes almost entirely from exposed surface heat. Air exchange contributes only 150 joules of the total. Moisture contributes only 215 joules more. Workers often imagine warm air rushing in as the danger. The arithmetic shows the exposed cold surface matters more. Keeping the lid ajar while talking is the costly habit.\n\nLifting it briefly to remove vials is not. Training should therefore target open minutes, not stop counts. A practical rule is to prepare before opening. Records, vials and diluent should be ready in hand. The lid opens, items move, and the lid closes. Conversation happens with the lid shut. That sequence costs almost nothing in thermal terms. It also reduces contamination and counting errors. The threshold calculation makes the rule concrete. Losing one full hour of hold time needs 124 kilojoules. That requires about 46 one minute openings. It requires only about 10 five minute openings. A team making twelve stops cannot reach 46 brief openings. It can easily reach ten long ones through carelessness. Duration discipline is thus the whole handling game. Sensitivity results sharpen the purchasing advice. Halving lining thickness to two centimetres doubles UA. Hold time falls from 10.8 to 5.4 hours. The eight hour journey then fails before arrival. Wet lining produces exactly the same failure. Doubling conductivity and halving thickness are equivalent. Rain protection is therefore insulation protection. A plastic outer cover is a thermal component. It keeps newspaper dry and preserves its trapped air. Increasing thickness to six centimetres raises hold time. The new value is 16.2 hours with the same ice. Extra newspaper is cheap compared with extra ice. It also adds no freezing risk near the vials.\n\nAmbient temperature moves the result substantially. At 27 degrees, hold time reaches 13.2 hours. At 38 degrees, it falls to 8.8 hours. A hotter day consumes most of the safety margin. Departure time becomes a thermal decision in summer. Early departure buys cooler hours for the longest leg. Ice load trades directly against journey length. Three kilograms give only 8.1 hours of hold. That leaves almost no margin for delays. Five kilograms give 13.5 hours of hold. The extra kilogram buys 2.7 hours at base leakage. Whether that trade is worth the weight depends on the route. On a motorcycle, weight and balance also matter. Insulation improvement avoids that trade entirely. It buys time without adding carrying mass. Phase change packs melting near 5 degrees offer another path [11][12]. They reduce freezing risk beside the payload. Their latent heat per kilogram is usually below ice. The budget equation still governs their value. Any pack must be judged by kilojoules stored. Marketing language cannot repeal that division. Experimental comparisons confirm the budget logic [1][4]. More coolant and better insulation extended compliance time. Monitoring studies confirm the operational context [3][5]. Excursions cluster where equipment and procedures are weakest. Freezing exposure is as common as heat exposure in places [2][3]. An audit focused only on warm openings misses that half. Ice packs touching vials can freeze them in a cold box.\n\nSeparation layers of newspaper serve two duties at once. They insulate the wall and shield vials from pack surfaces. Removing them to save space is doubly harmful. The composite case assumed separation without modelling freezing. That assumption should be explicit in any field guidance. Purpose built carriers reduce several risks simultaneously [4][6]. Where they exist, they should replace improvised boxes. Where they do not, the budget audit guides improvisation. It tells a team how thick to build the lining. It tells them how much ice the route demands. It tells them how long the lid may stay open. Those three numbers fit on a card taped to the lid. A card is more useful than a poster of warnings. It speaks in the units of the actual journey. Supervisors can audit the card against arrival ice. Arrival with ice remaining validates the whole chain. Arrival without ice triggers a structured investigation. The investigation checks lining, ice, shade and open minutes. It does not begin with an accusation about stops. That order protects both vaccines and morale. Limitations of the model must stay visible. Internal stratification is not resolved here. The top layer of vials warms faster than the average. A logger beside the lid would show spikes at openings. Those spikes do not contradict the energy ranking. They show where the admitted heat lands first.\n\nPayload arrangement should respect that geography. Heat sensitive vials belong away from the lid. Ice packs belong where they intercept incoming heat. Arrangement studies and carrier design work support this [4]. The model also assumes constant ambient temperature. Real roads alternate shade, sun and stops. A sun heated wall would raise the leakage term. That change would shrink the opening share further. Wind during open stops could raise surface convection. Even doubling that coefficient preserves the ranking. Humidity extremes change the moisture term modestly. Tropical air at higher humidity might double it. The term would still remain under half a kilojoule. No plausible variation promotes air exchange to dominance. The conclusion is robust because the gap is wide. A factor of thirty absorbs many modelling sins. Where insulation is excellent, the gap narrows. In a foam box with one quarter the leakage, openings matter more. Twelve brief openings would then equal about an hour. Handling discipline gains value as equipment improves. That interaction is the subtlest lesson of the audit. Good equipment and good handling are complements. Each raises the return on the other. Blame, however, must follow the local numbers. In a poor box, fix the box first. In a good box, train the hands as well. The framework transfers to other passive containers. Food boxes, blood transport and laboratory samples share the physics.\n\nTheir temperature bands and budgets differ. The ranking method remains identical. Compute the wall term over the journey. Compute the opening term per minute. Compare them before assigning cause. That simple discipline prevents expensive misdiagnosis. It also prevents cheap equipment from hiding behind worker blame. Cold chain failures carry real health costs [2][5]. Misdiagnosis wastes the scarce resources meant to prevent them. Energy accounting is a modest tool against that waste. It needs only a scale, a ruler and honest inputs. Route planning can use the budget in reverse. Start from the longest plausible journey time. Add a delay allowance for weather and vehicle trouble. Multiply total hours by the wall leak rate. Divide by latent heat to obtain required ice mass. Then check whether that mass fits beside the payload. If it does not fit, thicken the lining instead. If neither fits, split the route or add a resupply point. This reverse calculation is more honest than hope. It exposes impossible routes before vaccines are loaded. An impossible route discovered at dawn can be redesigned. The same route discovered at dusk only produces waste. Waste investigations after the fact cost more than planning. They also arrive too late for the children missed that day. Monitoring studies repeatedly show last mile fragility [3][5]. Planning arithmetic is a cheap defence for that mile.\n\nIt needs no connectivity, software or electricity. A printed card with three formulas is enough. Supervisors can check the card arithmetic in minutes. That checkability is a governance feature, not a detail. Opaque tools are hard to audit in remote settings. Transparent arithmetic travels anywhere a pencil travels."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The audit set out to test a familiar accusation. Opening the vaccine box at every stop was blamed for warm arrivals. The thermal budget does not support that blame in brief form. Twelve one minute openings admit 32.5 kilojoules. Eight hours of wall leakage admit 991 kilojoules. The wall term is about thirty times the opening term. Air exchange and condensation are minor parts of each opening. Exposed surface heat during open minutes is the real handling cost. Twelve five minute openings admit 145 kilojoules. The long opening penalty reaches roughly seventy minutes of leakage. Duration, not stop count, is the handling variable that matters. Losing one hour needs about 46 brief openings. It needs only about 10 long openings. Practical guidance follows directly from those numbers. Prepare everything before lifting the lid. Open, move the vials, and close the lid. Talk with the lid shut. Keep the lining thick, dry and protected from rain. Load ice for the route plus a margin for delay. Keep the box shaded during travel and stops. Check remaining ice at arrival as the safety signal. Thin or wet insulation halves hold time to 5.4 hours. That failure cannot be repaired by careful hands. Extra lining thickness raises hold time to 16.2 hours. Insulation spending therefore outranks opening scolding. In better boxes, handling discipline gains relative value.\n\nThe ranking must always be computed for the local box. This contribution offers a new framework for that computation. It separates lid opening count from insulation failure. It replaces blame with a checkable energy account. The model is a declared invented composite, not a field trial. Real boxes still require monitored validation before vaccine use [1][5]. Stratification and freezing risk need separate attention [2][3]. Within those limits, the conclusion is firm. Fix the walls and the ice first. Then keep open minutes short. A cold chain protected in that order wastes less money. It also treats field teams more fairly. Fairness and physics point in the same direction here. The final message can be written on the box itself. Thick dry walls, enough ice, shade, and short open minutes. Those five phrases summarise the whole thermal budget. They rank the defences in the order physics supports. They also give every team member the same mental model. A shared model coordinates behaviour without constant supervision. It explains why the plastic rain cover matters. It explains why conversation waits for a closed lid. It explains why arrival ice is recorded every time. Rules with reasons survive staff turnover better. Reasons also adapt when routes and seasons change. A hotter season demands more ice or thicker walls. A longer route demands the same recalculation.\n\nThe audit framework makes that adaptation routine. That routineness is the real contribution to practice. Cold chains fail at the margins of ordinary days. Ordinary arithmetic, applied before departure, guards those margins."
+    }
+  ],
+  "slug": "vaccine-cold-box-lid-opening-count-warm-air-exchange-hold-time-audit-physics",
+  "tables": [
+    {
+      "caption": "Base case thermal budget for the declared cardboard and newspaper vaccine cold box on an eight hour road journey.",
+      "rows": [
+        [
+          "Heat path",
+          "Rate or per opening",
+          "Eight hour or twelve opening total (kJ)",
+          "Share of wall leak (%)",
+          "Equivalent wall time"
+        ],
+        [
+          "Wall conduction leak",
+          "34.4 W",
+          "991",
+          "100",
+          "8.0 h"
+        ],
+        [
+          "Twelve one minute openings",
+          "2.71 kJ each",
+          "32.5",
+          "3.3",
+          "15.7 min"
+        ],
+        [
+          "Twelve five minute openings",
+          "12.1 kJ each",
+          "145",
+          "14.6",
+          "70 min"
+        ],
+        [
+          "Air exchange part only",
+          "0.150 kJ each",
+          "1.8",
+          "0.2",
+          "0.9 min"
+        ],
+        [
+          "Condensation part only",
+          "0.215 kJ each",
+          "2.6",
+          "0.3",
+          "1.3 min"
+        ]
+      ],
+      "source": "Computed from wall area 0.85 m2, conductivity 0.060 W/mK, thickness 0.040 m, ambient 32 C, interior 5 C, ice 4 kg and twelve lid openings."
+    },
+    {
+      "caption": "Sensitivity of latent hold time and opening cost to insulation, weather, ice load and open duration.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Values tested",
+          "Hold time or cost",
+          "Reading",
+          "Priority"
+        ],
+        [
+          "Lining thickness (cm)",
+          "2 / 4 / 6",
+          "5.4 / 10.8 / 16.2 h",
+          "Thickness decides survival",
+          "Highest"
+        ],
+        [
+          "Wet lining conductivity",
+          "0.060 to 0.120 W/mK",
+          "10.8 to 5.4 h",
+          "Rain protection is insulation",
+          "Highest"
+        ],
+        [
+          "Ambient temperature (C)",
+          "27 / 32 / 38",
+          "13.2 / 10.8 / 8.8 h",
+          "Hot days eat the margin",
+          "High"
+        ],
+        [
+          "Ice load (kg)",
+          "3 / 4 / 5",
+          "8.1 / 10.8 / 13.5 h",
+          "Each kilogram buys 2.7 h",
+          "High"
+        ],
+        [
+          "Twelve openings duration",
+          "1 min / 5 min each",
+          "32.5 / 145 kJ",
+          "Minutes matter, count does not",
+          "Medium"
+        ]
+      ],
+      "source": "Computed one change at a time from the declared base case; hold time ends at ice exhaustion."
+    }
+  ],
+  "title": "Opening the Vaccine Box at Every Stop: Lid-Opening Count, Warm-Air Exchange and Hold-Time Audit for a Cardboard and Newspaper Cold Box"
+}
