@@ -1,0 +1,264 @@
+{
+  "abstract": "A remote control that fails on a cold evening invites a simple verdict. The objective of this article is to audit why rechargeable cells can seem exhausted in winter. The method is a declared invented composite model separating average current, peak current and temperature. Two nickel-metal hydride cells of 800 milliampere hours supply a declared infrared transmitter. Results show one button press using only 0.00875 milliampere hours of charge. Forty presses a day therefore average about 17 microamperes including standby drain. Yet each press peaks at 0.30 ampere, so cold internal resistance controls the terminal voltage. At 5 degrees Celsius the declared voltage sag reaches 0.123 volt. A partly discharged pack then falls to 2.237 volts, below a 2.30 volt cutoff. Hand warming for five minutes raises the remote near 19 degrees Celsius. The same pack recovers to about 2.308 volts and works again without charging. The conclusion is that winter failure can be a peak voltage event, not an empty battery. This contribution offers a new framework linking duty cycle, cold soak and hand-warming time in everyday battery claims.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the remote control, cells and temperatures are a declared invented composite teaching scenario, and no real product was tested.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Charge per press: Q = (0.30 / 3 + 0.005) * 0.30 = 0.0315 C = 0.00875 mAh",
+    "Ideal press count: N = 800 / 0.00875 = 91429 presses",
+    "Daily average current: I_avg = (40 * 0.0315 + 0.000002 * 86400) / 86400 = 16.6 microA",
+    "Cell resistance: R_cell(T) = 0.040 * exp(0.0752 * (25 - T)) ohm, giving 0.180 ohm at 5 C",
+    "Terminal voltage: V_t = V_oc - I_peak * (2 * R_cell + 0.050) = 2.36 - 0.30 * 0.410 = 2.237 V at 5 C",
+    "Critical resistance: R_crit = (V_oc - V_cut) / I_peak = (2.36 - 2.30) / 0.30 = 0.200 ohm",
+    "Cooling time constant: tau = C / (h * A) = 110 / (6 * 0.018) = 1019 s = 17 min",
+    "Hand warming: T(5 min) = 5 + (27.8 - 5) * (1 - exp(-300 / 307)) = 19.2 C"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "nickel-metal hydride battery",
+    "remote control",
+    "voltage sag",
+    "internal resistance",
+    "duty cycle",
+    "cold temperature"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:46:04Z",
+  "references": [
+    {
+      "authors": "Fetcenko, M. A.; Ovshinsky, S. R.; Reichman, B.; Young, K.; Fierro, C.; Koch, J.; Zallen, A.; Mays, W.; Ouchi, T.",
+      "database": "elsevier",
+      "source": "Journal of Power Sources",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Recent advances in NiMH battery technology",
+      "url": "https://doi.org/10.1016/j.jpowsour.2006.10.036",
+      "year": 2007
+    },
+    {
+      "authors": "Stuart, T. A.; Hande, A.",
+      "database": "elsevier",
+      "source": "Journal of Power Sources",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "HEV battery heating using AC currents",
+      "url": "https://doi.org/10.1016/j.jpowsour.2003.10.014",
+      "year": 2004
+    },
+    {
+      "authors": "Reddy, T. B.; Linden, D.",
+      "database": "mcgraw hill",
+      "source": "McGraw Hill",
+      "source_site": "https://www.mheducation.com/",
+      "title": "Linden's Handbook of Batteries",
+      "url": "https://www.mheducation.com/",
+      "year": 2011
+    },
+    {
+      "authors": "Pierozynski, B.",
+      "database": "electrochemsci",
+      "source": "International Journal of Electrochemical Science",
+      "source_site": "http://www.electrochemsci.org/",
+      "title": "On the Low Temperature Performance of Nickel-Metal Hydride (NiMH) Batteries",
+      "url": "http://www.electrochemsci.org/",
+      "year": 2011
+    },
+    {
+      "authors": "Koch, J. M.; Young, K.; Nei, J.; Hu, C.; Reichman, B.",
+      "database": "mdpi",
+      "source": "Batteries",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Performance Comparison between AB5 and Superlattice Metal Hydride Alloys in Sealed Cells",
+      "url": "https://doi.org/10.3390/batteries3040035",
+      "year": 2017
+    },
+    {
+      "authors": "Wu, G.; Lu, R.; Zhu, C.; Chan, C. C.",
+      "database": "journal of asian electric vehicles",
+      "source": "Journal of Asian Electric Vehicles",
+      "source_site": "https://www.jstage.jst.go.jp/",
+      "title": "Apply a Piece-wise Peukert's Equation with Temperature Correction Factor to NiMH Battery State of Charge Estimation",
+      "url": "https://doi.org/10.4130/jaev.8.1419",
+      "year": 2010
+    },
+    {
+      "authors": "Urbano, A.; Scarminio, J.; Appoloni, C. R.; Floriano, R.; Melquiades, F. L.; dos Santos, A. de O.; de Oliveira, R. B.",
+      "database": "uel",
+      "source": "Semina: Ciencias Exatas e Tecnologicas",
+      "source_site": "https://ojs.uel.br/",
+      "title": "Electrical performance and chemical composition studies on original and falsified Ni-MH batteries",
+      "url": "https://doi.org/10.5433/1679-0375.2010v31n2p181",
+      "year": 2010
+    },
+    {
+      "authors": "Young, K.-H.",
+      "database": "mdpi",
+      "source": "Batteries",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Research in Nickel/Metal Hydride Batteries 2016",
+      "url": "https://doi.org/10.3390/batteries2040031",
+      "year": 2016
+    },
+    {
+      "authors": "Halliday, D.; Resnick, R.; Walker, J.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Fundamentals of Physics",
+      "url": "https://www.wiley.com/",
+      "year": 2021
+    },
+    {
+      "authors": "Bergman, T. L.; Lavine, A. S.; Incropera, F. P.; DeWitt, D. P.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Fundamentals of Heat and Mass Transfer",
+      "url": "https://www.wiley.com/",
+      "year": 2011
+    },
+    {
+      "authors": "Li, M. M.; Wang, C. C.; Yang, C. C.",
+      "database": "elsevier",
+      "source": "Journal of Power Sources",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Development of high-performance hydrogen storage alloys for applications in nickel-metal hydride batteries at ultra-low temperature",
+      "url": "https://doi.org/10.1016/j.jpowsour.2021.229585",
+      "year": 2021
+    },
+    {
+      "authors": "Young, H. D.; Freedman, R. A.",
+      "database": "pearson",
+      "source": "Pearson",
+      "source_site": "https://www.pearson.com/",
+      "title": "University Physics with Modern Physics",
+      "url": "https://www.pearson.com/",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A television remote left beside a cold window can refuse to work. The same remote may work again after being held in a warm hand. No charger has touched the cells during that short recovery. No new charge has entered the battery in those few minutes. Something other than stored charge must therefore explain the change. This article examines that familiar winter puzzle with declared numbers. The problem is that everyday language treats a battery as a tank. A tank is either full enough or nearly empty. Users then read every failure as proof of lost capacity. Rechargeable cells in a remote control behave less simply. Their average load is extremely small over a whole day. Their instantaneous load during a signal is comparatively large. Temperature acts mainly on that brief instant, not on the daily average. The distinction matters for diagnosis, teaching and honest product claims [1, 2].\n\nThe catalogue theme behind this audit is rechargeable cells lasting less in winter. A remote control is an unusually revealing device for that theme. It sleeps for almost the whole day. It wakes only to flash an infrared code toward a receiver. Each flash is short, coded and repeated in bursts. The user sees only success or silence at the television. Silence gives no direct reading of voltage, current or temperature. A weak optical signal and a reset controller look identical from the sofa. Physics must separate those possibilities before naming a cause. Nickel-metal hydride chemistry adds another layer to the scene. Its nominal cell voltage is about 1.2 volts [1, 3]. Two cells therefore give a nominal pack near 2.4 volts. Many remotes were designed around two alkaline cells near 3.0 volts. The rechargeable pack starts closer to the electronics cutoff. Cold resistance can then consume a margin that was never large [2, 4].\n\nThis contribution offers a new framework for that narrow margin. The framework keeps three clocks apart instead of merging them. The first clock counts charge over days and months. The second clock follows voltage during a millisecond-scale pulse. The third clock follows temperature while the remote cools or warms. Each clock has its own equation and its own failure mode. Charge accounting asks how many button presses the cells could supply. Pulse accounting asks whether voltage stays above cutoff during transmission. Thermal accounting asks how long cold soak or hand warming takes. Confusing these clocks produces the misleading phrase lasting less. A cell can retain most of its charge and still fail. It can also lose charge through self-discharge while passing a warm test. The audit therefore reports capacity, sag and recovery separately [5, 6].\n\nThe declared scenario uses two AAA-size nickel-metal hydride cells. Each cell carries a declared capacity of 800 milliampere hours. The remote draws a declared standby current of 2 microamperes. One press sends a declared envelope lasting 0.30 second. Inside that envelope, the infrared diode peaks at 0.30 ampere. A carrier duty cycle of one third reduces its mean current. The controller adds a declared 5 milliamperes during transmission. These values form an invented composite, not a measured product. Their purpose is transparent arithmetic that any reader can repeat. Real remotes differ in diode drive, code length and cutoff design. Those differences are treated later as sensitivity cases, not hidden constants. The base case is deliberately ordinary rather than extreme. Winter here means a cold room or window ledge, not polar exposure. Temperatures of 5 degrees and minus 5 degrees Celsius are tested. A partly discharged open-circuit pack voltage of 2.36 volts is also tested. That state represents weeks of use without a recent charge [7, 8].\n\nThree questions organise the investigation that follows. First, how small is the average current when duty cycle is counted? Second, how large must cold resistance become before cutoff is crossed? Third, how long does hand warming need to restore the margin? The answers turn out to point in opposite directions. Average current is tiny enough to suggest years of service. Peak voltage is fragile enough to fail on one cold evening. Hand warming needs minutes, not seconds, because plastic and cells store heat. This tension is the heart of the audit. It also explains why anecdotes about winter batteries conflict. One user reports a dead remote that revives in a pocket. Another reports cells that never recover after charging. Both stories can be true under different states of charge. Ageing, dirty contacts and self-discharge can imitate cold failure [7, 8]. A useful audit must state which mechanism its numbers support. It must also state which mechanisms remain possible outside the model.\n\nThe educational value extends beyond one household device. Students often meet electric current as a single steady number. A remote control shows current as a pattern in time. Students also meet internal resistance as a fixed textbook value. Cold cells show resistance changing with temperature and state. Heat transfer then enters through the plastic case and the hand. One small object therefore links circuits, electrochemistry and thermal physics. That link matches the curricular aim of predicting device behaviour. It also rewards careful units and order-of-magnitude reasoning. A milliampere hour is charge, not energy by itself. A volt sag during a pulse is not lost capacity. A warm hand is a heat source with a time constant. Keeping those meanings separate is scientific literacy in practice [9, 10].\n\nThe article proceeds from mechanism to arithmetic to judgement. Theoretical Background reviews cell voltage, resistance and pulsed loads. Approach declares every input and every equation before results appear. Development and Discussion tests cold, charge state and contact quality. It also examines what hand warming can and cannot repair. Conclusion returns to the three clocks and their practical reading. Throughout, invented composite data are declared as invented. No real remote, cell brand or household was measured. References support mechanisms and typical behaviour, not the invented values. That boundary keeps the audit honest and reproducible."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A nickel-metal hydride cell stores hydrogen in a metal alloy electrode. The positive electrode cycles between nickel hydroxide forms during use. Potassium hydroxide electrolyte carries hydroxide ions between the electrodes. Discharge converts stored chemical energy into electrical work in the load. The nominal voltage near 1.2 volts reflects that electrode pairing [1, 3]. Open-circuit voltage sits somewhat higher after a full charge. It falls as charge is withdrawn, slowly at first. Near exhaustion, the voltage curve bends downward more steeply. A remote control therefore sees a moving supply, not a fixed one. Two cells in series add their voltages and their resistances. Series connection also means the weaker cell limits the pair. One aged cell can dominate sag even when its partner is healthy. Matched cells matter because the pack is only as calm as its worst member [8, 3].\n\nInternal resistance is a compact name for several losses. Ohmic resistance arises in electrolyte, separators, grids and contacts. Charge-transfer resistance reflects reaction speed at electrode surfaces. Diffusion limits how fast hydrogen and ions reach reaction sites. Cold slows molecular motion and raises electrolyte viscosity. Reaction kinetics also slow as temperature falls. The combined effect is a larger voltage drop under load [2, 4]. Alloy design can improve low-temperature behaviour, as sealed-cell studies show. Superlattice alloys have shown lower internal resistance than standard alloys. The advantage persists, though changes in size, at minus 10 degrees [5]. Ultra-low-temperature alloy research pursues the same bottleneck from materials science [11]. None of that makes a household cell immune to cold. It means resistance is a material property with a temperature history. A single room-temperature resistance value cannot describe a winter evening.\n\nTerminal voltage follows a simple first model during a pulse. Open-circuit voltage minus current times total resistance gives terminal voltage. Total resistance includes both cells and the contact path. The equation is elementary, but its inputs are not constant. Current changes with the infrared carrier and code envelope. Resistance changes with temperature, age and state of charge. Open-circuit voltage changes as the cells discharge over weeks. Cutoff voltage belongs to the electronics, not the chemistry. A controller may reset, dim the diode or stop transmitting below it. The receiver may also miss a weak optical burst before reset occurs. Either way, the user observes failure at a threshold. Threshold behaviour makes small voltage changes look dramatic [6, 9]. A sag of 0.05 volt can be irrelevant or decisive. Its meaning depends entirely on the remaining margin.\n\nDuty cycle separates peak current from average current. An infrared remote does not shine continuously while a button is pressed. It emits bursts modulated at a carrier frequency near 38 kilohertz. Within each burst, the diode is on for only part of the cycle. Between code frames, there are further silent gaps. The diode peak can therefore reach hundreds of milliamperes. The mean current during a press is far smaller. The mean over a day is smaller still by orders of magnitude. Battery capacity in milliampere hours responds to the mean. Voltage sag responds to the peak at each instant. This is why charge arithmetic alone cannot predict winter failure. It is also why a multimeter average can hide the problem. Slow meters report something near the mean, not the pulse minimum. An oscilloscope across the pack would reveal the brief dip [9, 12].\n\nCapacity itself also depends on discharge conditions. Rated capacity is measured under specified current and temperature. Faster discharge usually delivers less usable charge before cutoff. Colder discharge usually does the same. Temperature-corrected models, including Peukert-style corrections, capture part of this behaviour [6]. For a remote, however, the average rate is extremely gentle. The pulse rate is brief rather than sustained. Usable capacity may remain high even while pulse voltage fails. That distinction separates trapped charge from absent charge. Warming releases access to charge that was already present. Charging adds charge, but also usually warms and rests the cells. Users may credit the charger for what temperature and rest achieved. A careful test warms first and charges only afterwards [2, 4].\n\nSelf-discharge runs on the slowest clock in the story. Nickel-metal hydride cells lose charge while sitting unused. Older standard cells can lose a substantial fraction each month. Low-self-discharge designs retain charge far better on the shelf. A remote used lightly may sit for months between charges. Winter may simply be when the accumulated loss crosses cutoff. Cold can even slow self-discharge while worsening pulse resistance. Season and state of charge are therefore confounded in anecdotes. The audit treats self-discharge as a separate sensitivity, not the base cause. Six months at declared monthly losses show how wide that effect can be. Real diagnosis needs a warm rest test before blaming temperature alone [7, 8].\n\nHeat transfer governs how fast the remote changes temperature. The plastic case, circuit board and two cells store thermal energy. Their combined heat capacity resists rapid temperature change. Heat leaks through the case surface to room air. Newton cooling describes that leak with a conductance and a time constant [10]. A remote near a cold window approaches window temperature over tens of minutes. A hand adds a warmer contact with its own conductance. Skin near 32 degrees Celsius does not instantly heat the cells. Heat must cross plastic, air gaps and cell wrappers. Recovery therefore takes minutes, matching everyday experience. Brief rubbing may warm the surface while cells stay cold. Holding the remote in a pocket works through the same slow path. The thermal clock explains delayed recovery without invoking new charge [10].\n\nContact resistance deserves separate attention in any audit. Springs and cell terminals can oxidise or collect dirt. A loose battery door can reduce contact pressure. Each extra tenth of an ohm matters at pulse current. At 0.30 ampere, 0.10 ohm costs 0.030 volt. That cost rivals the difference between warm and cool cells. Dirty contacts also worsen when the remote is knocked or chilled. Plastic contraction can slightly change spring geometry in the cold. The model therefore includes a declared clean contact resistance. Sensitivity cases then raise it to dirty values. Cleaning contacts is a legitimate repair, unlike warming alone. It removes a permanent resistance rather than masking it [3, 9].\n\nAgeing completes the theoretical picture. Capacity fades as active material degrades over cycles and years. Internal resistance tends to rise in aged cells. Voltage depression after repeated shallow use can also appear. A remote draws so little charge that shallow cycling is normal. Cells may spend years between deep discharges. Their behaviour in winter then reflects age as much as weather. Falsified or low-quality cells add another caution from Brazilian market research. Authentic and falsified AAA cells differed greatly in measured capacity [7]. A label capacity is therefore not a guarantee of stored charge. The composite model assumes honest cells in the base case. Sensitivity discussion returns to ageing and weak partners explicitly."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite model with checkable arithmetic. The procedure follows a fixed step sequence, with selection criteria, data sources and analysis rules stated before any comparison. No household, remote control or commercial cell was measured. Every numerical input is stated before it is used. Every result can be recomputed from the equations in this article. References support mechanisms, while numbers define the teaching scenario. This separation follows the audit rule for composite data. Invented values are never presented as laboratory observations. Sensitivity cases show how conclusions move when inputs change. A conclusion that survives only at one exact input is flagged. A conclusion that survives across cases earns stronger language.\n\nThe base pack contains two series nickel-metal hydride cells. Each cell has a declared capacity of 800 milliampere hours. Nominal pack voltage is 2.4 volts from two 1.2 volt cells. Stored energy is therefore about 1.92 watt hours. Two open-circuit states are examined in detail. The fresher state uses 2.50 volts for the pack. The partly discharged state uses 2.36 volts for the pack. The declared electronics cutoff is 2.30 volts. That cutoff is a modelling choice, not a universal remote standard. Sensitivity cases move it from 2.10 to 2.40 volts. A lower cutoff would forgive much more cold sag. A higher cutoff would make even warm rechargeable packs marginal.\n\nThe declared press lasts 0.30 second from first to last frame. Diode peak current is 0.30 ampere during carrier-on intervals. Carrier duty cycle is one third within the envelope. Controller current is 5 milliamperes throughout the press. Charge per press follows from mean current times duration. Mean diode current is 0.10 ampere after duty cycle. Adding the controller gives 0.105 ampere during the envelope. Multiplying by 0.30 second gives 0.0315 coulomb per press. Dividing by 3.6 converts coulombs to milliampere hours. The result is 0.00875 milliampere hours per press. Forty presses a day and 2 microamperes standby define daily use. Those choices represent a living-room remote in regular service.\n\nResistance is modelled as a function of cell temperature. At 25 degrees Celsius, each cell has 0.040 ohm. Resistance multiplies by 4.5 when temperature falls to 5 degrees. An exponential interpolation connects those declared anchor points. The exponent coefficient is the natural logarithm of 4.5 over 20. That coefficient equals about 0.0752 per degree Celsius. At minus 5 degrees, each cell reaches about 0.382 ohm. Clean contacts and springs add a declared 0.050 ohm. Total resistance is twice the cell value plus contacts. Voltage sag equals peak current times that total. Terminal voltage equals open-circuit voltage minus sag. The peak, not the duty-cycle mean, enters the sag equation. That choice is the methodological centre of the audit [2, 5].\n\nThermal behaviour uses a lumped heat capacity model. The remote and cells together store a declared 110 joules per kelvin. Case area is declared as 0.018 square metre. Natural convection coefficient is declared as 6 watts per square metre kelvin. Their product gives a room conductance near 0.108 watt per kelvin. Dividing heat capacity by conductance gives the cooling time constant. The result is about 1019 seconds, or 17 minutes. Cold soak starts at 22 degrees beside an 8 degree window zone. Newton cooling then predicts temperature after 15, 30 and 60 minutes [10]. Hand warming starts from a cold-soaked 5 degrees. Skin contact adds a declared conductance of 0.25 watt per kelvin. Room air during warming is declared at 18 degrees. Skin temperature is declared at 32 degrees Celsius. The weighted equilibrium and shorter time constant follow directly.\n\nFour families of sensitivity cases test robustness. Peak current varies from 0.15 to 0.60 ampere. Contact resistance varies from clean to badly dirty values. Cutoff voltage varies across plausible controller designs. Self-discharge varies across standard and low-loss cell behaviour. Each family changes one input at a time. That discipline keeps cause and effect readable. Combined worst cases are discussed only after single changes. The audit also checks internal consistency of units throughout. Coulombs, milliampere hours and watt hours are never interchanged silently. Resistance, sag and margin are reported in ohms and volts. Temperature always refers to cell temperature unless stated otherwise. Case surface temperature may differ during rapid warming.\n\nDecision rules are declared before results are interpreted. A press passes when terminal voltage stays at or above cutoff. A press fails when terminal voltage falls below cutoff. Margin is terminal voltage minus cutoff voltage. Positive margin means the declared remote should transmit. Negative margin means the declared remote should fail. Recovery means warming alone moves margin from negative to positive. Permanent fade means warm, clean and charged cells still fail. Those definitions prevent moving the goalposts after seeing numbers. They also mirror what a user can test at home. Warm the remote, clean the contacts, then charge if needed. Each step isolates one clock before the next intervention [8, 3].\n\nLimitations are part of the method, not an afterthought. Real resistance depends on pulse length and recent history. Polarisation grows during longer bursts and relaxes between frames. The lumped model ignores that relaxation detail. Real open-circuit voltage depends on rest time after charging. Real cutoff may be soft, with dimming before reset. Infrared range may shrink before total failure appears. The model predicts a threshold, not a viewing distance. Cell temperature may lag case temperature during hand warming. The lumped thermal model merges them for transparency. These limits affect exact minutes and millivolts. They do not erase the separation between average and peak. That separation is structural, not a fitting artefact.\nA worked consistency check closes the method. Charge per press, press count and daily average must agree. Multiplying 91,429 presses by 0.00875 milliampere hours returns 800. Multiplying forty presses by the same charge gives 0.350 daily. Adding standby gives 0.398 milliampere hours per day. Dividing 800 by that daily use gives about 2,010 days. That span already includes standby but not self-discharge. It remains far longer than any winter evening. The check confirms that failure cannot be charge exhaustion alone. Voltage margin must carry the explanation, as results will show. Thermal checks follow the same discipline. Conductances add when hand and room act together. Time constants shorten when total conductance rises. Equilibrium temperature is a conductance-weighted average, not skin temperature. Those identities prevent impossible warming claims. They also bound what a pocket or hand can achieve. No step in the method requires hidden software. A pocket calculator and the declared inputs suffice. That reproducibility is deliberate for classroom reuse. Students can change one input and defend the new verdict. Teachers can ask which clock each change belongs to. The exercise then tests reasoning, not memorised battery folklore [9, 10]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Charge accounting gives the first surprise of the audit. One press uses 0.00875 milliampere hours in the base case. An 800 milliampere hour cell could supply about 91,429 such presses. That count ignores self-discharge, standby drain and ageing. At forty presses a day, it spans about 2,286 days. The span exceeds six years of ordinary evening use. Standby drain adds 0.048 milliampere hours each day. Forty presses add 0.350 milliampere hours each day. Together they average about 16.6 microamperes over the day. Stored energy near 1.92 watt hours dwarfs one press. One press uses roughly 0.076 joule at pack voltage. By charge alone, winter failure looks almost impossible. That impossibility is exactly why peak voltage must be examined [1, 9].\n\nPulse accounting reverses the impression completely. At 25 degrees, total resistance is 0.130 ohm. Peak sag is 0.039 volt at 0.30 ampere. A partly discharged pack at 2.36 volts reaches 2.321 volts. It passes the 2.30 volt cutoff by 0.021 volt. The margin is positive but already thin. At 18 degrees, total resistance rises to about 0.185 ohm. Sag becomes about 0.056 volt. Terminal voltage falls to about 2.304 volts. The remote still passes, now by only 0.004 volt. A slightly weaker cell would erase that margin. A slightly dirtier contact would do the same. Room temperature is therefore not automatically safe. It is safe only while charge state and contacts cooperate [5, 4].\n\nAt 5 degrees Celsius, the verdict changes. Each cell contributes a declared 0.180 ohm. Total resistance reaches 0.410 ohm including clean contacts. Sag at peak current reaches 0.123 volt. The partly discharged pack falls to 2.237 volts. It misses cutoff by 0.063 volt and should fail. Yet its cells may still hold hundreds of milliampere hours. The charge is present but temporarily inaccessible at pulse rate. A fresher pack at 2.50 volts reaches 2.377 volts. It passes at the same cold temperature with room to spare. Cold alone does not doom every rechargeable remote. Cold plus partial discharge crosses the threshold in this model. That interaction explains inconsistent household reports. Fresh cells survive the window ledge, older charge does not [2, 11].\n\nAt minus 5 degrees, even the fresher pack fails. Cell resistance reaches about 0.382 ohm each. Total resistance reaches about 0.814 ohm. Sag grows to about 0.244 volt. The fresher pack falls to about 2.256 volts. The partly discharged pack falls to about 2.116 volts. Both sit below the declared 2.30 volt cutoff. Such cold is uncommon inside a heated Brazilian home. It is plausible in an unheated room, car or mountain house. It also bounds the model rather than defining daily life. The important threshold for many homes lies higher. In the base case it lies near ordinary room temperature. That nearness comes from the low nominal pack voltage. Alkaline cells would start with a larger voltage margin [3, 12].\n\nCritical resistance makes the threshold portable across scenarios. It equals open-circuit margin divided by peak current. For the fresher pack, margin above cutoff is 0.20 volt. Critical total resistance is therefore about 0.667 ohm. Cold cells at 5 degrees stay below that limit. Cells at minus 5 degrees exceed it. For the partly discharged pack, margin is only 0.06 volt. Critical total resistance falls to exactly 0.200 ohm. Clean warm cells at 0.130 ohm pass comfortably enough. Cool cells at 18 degrees approach the limit. Cold cells at 0.410 ohm exceed it by double. One number thus summarises charge state, cutoff and pulse design. Teachers can reuse it with any declared remote values. Designers can read it as a resistance budget [6, 9].\n\nCold soak explains how the remote reaches those temperatures. Starting at 22 degrees beside an 8 degree window zone, cooling is gradual. After 15 minutes, the lumped remote reaches about 13.8 degrees. After 30 minutes, it reaches about 10.4 degrees. After 60 minutes, it reaches about 8.4 degrees. The 17 minute time constant sets that pace. A remote forgotten on a windowsill during dinner can cold-soak fully. A remote held intermittently during a film stays warmer. Placement therefore matters as much as outdoor weather. The cells respond to their own temperature, not the forecast. A cold table, stone floor or air-conditioning stream can do similar work. Winter is a proxy for where the remote rests [10].\n\nHand warming reverses the soak on a similar clock. Skin contact raises total conductance to about 0.358 watt per kelvin. The warming time constant falls to about 307 seconds. Weighted equilibrium sits near 27.8 degrees Celsius. Starting from 5 degrees, one minute reaches about 9.0 degrees. Terminal voltage for the partly discharged pack is about 2.265 volts. It still fails after that brief hold. Two minutes reach about 12.4 degrees and 2.283 volts. Failure persists, though the gap narrows. Three minutes reach about 15.1 degrees and 2.294 volts. The remote remains just below cutoff. Five minutes reach about 19.2 degrees and 2.308 volts. Recovery finally occurs without any charging. Eight minutes reach about 23.0 degrees and 2.317 volts. The margin becomes modest but real. This matches the familiar advice to warm the remote in a pocket. It also warns against judging recovery after a few seconds [10].\n\nPeak current sensitivity shows why remote design matters. At 5 degrees, halving peak current to 0.15 ampere halves sag. Sag falls to about 0.061 volt. The partly discharged pack reaches about 2.298 volts. It sits essentially on the cutoff boundary. Doubling peak current to 0.60 ampere doubles sag. Sag rises to about 0.246 volt. Terminal voltage collapses to about 2.114 volts. Stronger infrared drive buys range at a voltage cost. Efficient diode optics can reduce the needed peak. Receiver sensitivity can also relax transmitter demand. Battery life claims that ignore peak design are incomplete. Two remotes using identical cells can age very differently. Their difference may be electronics, not chemistry [9, 12].\n\nContact sensitivity is equally instructive. At 18 degrees, clean contacts give 2.304 volts. Raising contact resistance to 0.15 ohm gives about 2.274 volts. The same remote now fails in a mild room. Raising contacts to 0.30 ohm gives about 2.229 volts. That equals a much colder clean remote. Oxidation can therefore masquerade as winter chemistry. Cleaning springs and terminals is a first repair step. Rotating cells in their compartment can reveal contact trouble. Intermittent success after tapping the remote points the same way. Warming may temporarily improve contact pressure as plastic expands. The user then credits temperature for a mechanical fix. A disciplined test cleans contacts before warming trials [3].\n\nCutoff sensitivity reframes blame between cells and electronics. With a 2.10 volt cutoff, critical resistance rises to 0.867 ohm. Even minus 5 degree cells would pass in the base model. With a 2.20 volt cutoff, critical resistance is 0.533 ohm. Cold cells at 5 degrees pass, severe cold still fails. With a 2.40 volt cutoff, the partly discharged pack cannot pass at all. Its open-circuit voltage already sits below that threshold. Such a remote is effectively designed for alkaline cells. Rechargeable cells will seem short-lived in it every season. Manufacturers could state minimum supply voltage more clearly. Users could choose low-self-discharge cells and charge them more often. Neither step changes the underlying voltage geometry [1, 8].\n\nSelf-discharge sensitivity guards against overclaiming the cold mechanism. Six months at 1.5 percent monthly loss leaves about 731 milliampere hours. Six months at 5 percent monthly loss leaves about 588. Six months at 15 percent monthly loss leaves about 302. The last case represents poor standard cells left unused. Open-circuit voltage would also fall in that scenario. Warming might then produce only brief or no recovery. Charging would restore service until the next long rest. Low-self-discharge cells suit remotes precisely because use is light. Their advantage is calendar retention, not pulse strength alone. A winter failure after months of neglect may be calendar failure. Season merely provides the evening when cutoff is crossed [7, 8].\n\nAgeing and weak partners form the final alternative explanation. One cell with double resistance adds its excess to the pack. At 18 degrees, that change can erase the thin margin. Capacity fade also lowers open-circuit voltage sooner after charging. Falsified cells can start with a fraction of labelled capacity [7]. Warming cannot repair lost active material. Cleaning cannot restore a faded electrode. Charging cannot fix a cell that self-discharges in days. The audit therefore recommends an ordered household test. First, warm the remote for five full minutes. Second, clean contacts and reseat both cells. Third, charge the pair together at room temperature. Fourth, test again after a warm rest. Recovery at step one supports cold sag. Recovery at step two supports contact resistance. Recovery only after charging supports charge loss. No recovery supports ageing or electronics faults.\n\nThe broader lesson concerns how battery life should be reported. Milliampere hours describe charge under stated conditions. They do not promise pulse voltage at every temperature. Average current describes energy use over a day. It does not describe the hardest millisecond of that day. A complete claim needs capacity, peak current and cutoff together. It also needs temperature and state of charge. Without those companions, lasting less is an ambiguous phrase. The three-clock framework supplies the missing companions. Charge, pulse and thermal clocks each answer a different question. Keeping them apart turns anecdote into testable physics. That is the practical contribution of this audit [2, 6]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The remote control fails in winter through a threshold, not a mystery. Its average current is only about 17 microamperes in the base case. One press uses 0.00875 milliampere hours of charge. Charge accounting therefore predicts years of service. Peak current tells a different story at 0.30 ampere. Cold internal resistance turns that peak into voltage sag. At 5 degrees, sag reaches 0.123 volt in the declared model. A partly discharged pack falls below the 2.30 volt cutoff. Hundreds of milliampere hours can remain trapped behind resistance. Lasting less here means losing access, not losing all charge [2, 4].\n\nTemperature history decides when that threshold is crossed. Cold soak beside a window acts over tens of minutes. The declared cooling time constant is about 17 minutes. Hand warming acts over a similar, slightly faster clock. Five minutes in a warm hand restores the base-case margin. One or two minutes are not enough in the model. That delay explains why quick rubbing often disappoints. It also gives users a fair test before charging. Warm first, clean contacts second, charge third. Each step isolates a different cause of failure [10].\n\nDesign choices share responsibility with chemistry. Lower peak current, better optics and lower cutoff all help. Clean contacts protect the small rechargeable voltage margin. Low-self-discharge cells protect calendar charge during light use. Matched, honest cells avoid a weak partner dominating sag. None of these steps requires exotic technology. They require reporting battery life with its conditions attached. Capacity, peak, cutoff, temperature and charge state belong together.\n\nThis contribution offers a new framework built on three clocks. The charge clock counts milliampere hours over months. The pulse clock checks volts during each infrared burst. The thermal clock tracks cooling and hand-warming minutes. Separating them resolves the apparent winter contradiction. A battery can be nearly full and still fail. It can recover in a pocket without gaining charge. It can also be genuinely faded and fail when warm. The framework tells those stories apart with checkable arithmetic. That clarity is the audit result worth keeping [1, 6].\nFor teaching, the remote control is a compact laboratory of ideas. It fits in a hand and needs no bench power supply. Its failure can be timed with a clock and a warm pocket. Its arithmetic fits on one page of a notebook. Yet it refuses single-cause explanations. Students must track charge, voltage and temperature together. They must also distinguish a label from a measurement. Capacity printed on a wrapper is a conditional promise. Cutoff hidden in electronics is another condition. Cold resistance is a third condition with its own history. Naming all three is the beginning of device literacy. The same habit transfers to phones, torches and medical devices. Each has a peak load hidden inside a gentle average. Each has a threshold where small sag becomes visible failure. Each rewards diagnosis in the right order. Warm, clean, charge and only then replace. That order saves money and prevents needless disposal. It also respects the physics of each clock. Rechargeable cells deserve that fair hearing in winter. Judged by average current, they look almost immortal. Judged by peak voltage, they look fragile. Judged by all three clocks, they look understandable. Understandable devices can be used well and taught honestly [5, 8]."
+    }
+  ],
+  "slug": "remote-control-rechargeable-cell-cold-soak-duty-cycle-hand-warming-audit-physics",
+  "tables": [
+    {
+      "caption": "Base case pulse voltage account for the declared remote control at four cell temperatures and two charge states.",
+      "rows": [
+        [
+          "Cell temperature (C)",
+          "Total resistance (ohm)",
+          "Peak sag (V)",
+          "Terminal at 2.50 V open circuit (V)",
+          "Terminal at 2.36 V open circuit (V)",
+          "Reading"
+        ],
+        [
+          "25",
+          "0.130",
+          "0.039",
+          "2.461",
+          "2.321",
+          "Both pass"
+        ],
+        [
+          "18",
+          "0.185",
+          "0.056",
+          "2.444",
+          "2.304",
+          "Partly discharged barely passes"
+        ],
+        [
+          "5",
+          "0.410",
+          "0.123",
+          "2.377",
+          "2.237",
+          "Partly discharged fails cold"
+        ],
+        [
+          "-5",
+          "0.814",
+          "0.244",
+          "2.256",
+          "2.116",
+          "Both fail in severe cold"
+        ]
+      ],
+      "source": "Computed from peak current 0.30 A, clean contacts 0.050 ohm, cell resistance 0.040 ohm at 25 C rising by factor 4.5 at 5 C, cutoff 2.30 V."
+    },
+    {
+      "caption": "Sensitivity of the cold remote verdict to peak current, contact resistance, cutoff voltage and self-discharge.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Values tested",
+          "Key result",
+          "Reading"
+        ],
+        [
+          "Peak current at 5 C (A)",
+          "0.15 / 0.30 / 0.60",
+          "Terminal 2.298 / 2.237 / 2.114 V",
+          "Stronger drive costs voltage margin"
+        ],
+        [
+          "Contact resistance at 18 C (ohm)",
+          "0.05 / 0.15 / 0.30",
+          "Terminal 2.304 / 2.274 / 2.229 V",
+          "Dirty contacts imitate cold cells"
+        ],
+        [
+          "Cutoff voltage (V)",
+          "2.10 / 2.20 / 2.30",
+          "Critical resistance 0.867 / 0.533 / 0.200 ohm",
+          "Electronics design shares the blame"
+        ],
+        [
+          "Hand warming from 5 C (min)",
+          "1 / 2 / 5 / 8",
+          "Terminal 2.265 / 2.283 / 2.308 / 2.317 V",
+          "Recovery needs minutes, not seconds"
+        ],
+        [
+          "Monthly self-discharge (%)",
+          "1.5 / 5 / 15",
+          "Remaining 731 / 588 / 302 mAh",
+          "Calendar loss can imitate winter failure"
+        ]
+      ],
+      "source": "Computed one change at a time from the declared base case; self-discharge rows show charge remaining after six unused months from 800 mAh."
+    }
+  ],
+  "title": "Tiny Average, Large Peak: Rechargeable Nickel-Metal Hydride Batteries in a Cold Remote Control and Hand-Warming Recovery Audit"
+}

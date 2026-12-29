@@ -1,0 +1,283 @@
+{
+  "abstract": "Doubling the rice in the same solar box cooker sounds like a free lunch. The objective of this article is to audit that claim for a foil-lined cardboard box cooking rice in a sunny backyard. The method is a declared invented composite energy balance with one glazed aperture, one heat-loss coefficient and four rice loads. Heating time, a fixed twenty-minute hold, absorbed solar energy and energy per serving are computed from stated inputs. The results show that heating from 30 to 95 degrees Celsius takes 31.9 minutes for 0.25 kilograms of dry rice and 61.4 minutes for 0.50 kilograms. Adding the same hold gives 51.9 and 81.4 minutes, so total clock time grows by a factor of 1.57, not two. Absorbed energy per 100 grams of dry rice falls from 210 to 164 kilojoules because the pot and the hold are shared. The conclusion is that a double batch is energetically cheaper per serving but demands a longer, earlier solar window. Aperture, not appetite, sets the power ceiling.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the cooker, rice and backyard are a declared invented composite teaching scenario, and no real product was tested.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Absorbed power: P = G * A * eta = 850 * 0.36 * 0.55 = 168.3 W",
+    "Stagnation rise: dT_max = P / UA = 168.3 / 1.8 = 93.5 K, ceiling 123.5 C at 30 C ambient",
+    "Single heat capacity: C = 0.50*4186 + 0.25*1800 + 0.40*900 = 2903 J/K",
+    "Double heat capacity: C = 1.00*4186 + 0.50*1800 + 0.55*900 = 5581 J/K",
+    "Heating time: t = -(C/UA) * ln(1 - 65/93.5); single 31.9 min, double 61.4 min",
+    "Total time: t_total = t_heat + 20 min; single 51.9 min, double 81.4 min, ratio 1.57",
+    "Energy per 100 g dry rice: single 524/2.5 = 210 kJ, double 822/5.0 = 164 kJ"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "solar box cooker",
+    "rice cooking",
+    "aperture",
+    "heating time",
+    "energy per serving",
+    "thermal mass"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:34:08Z",
+  "references": [
+    {
+      "authors": "Arunachala, U. C.; Kundapur, A.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Cost-effective solar cookers: A global review",
+      "url": "https://doi.org/10.1016/j.solener.2020.07.026",
+      "year": 2020
+    },
+    {
+      "authors": "Duffie, J. A.; Beckman, W. A.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Solar Engineering of Thermal Processes",
+      "url": "https://doi.org/10.1002/9781118671603",
+      "year": 2013
+    },
+    {
+      "authors": "Mullick, S. C.; Kandpal, T. C.; Saxena, A. K.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Thermal test procedure for box-type solar cookers",
+      "url": "https://doi.org/10.1016/S0038-092X(87)80021-X",
+      "year": 1987
+    },
+    {
+      "authors": "Bergman, T. L.; Lavine, A. S.; Incropera, F. P.; DeWitt, D. P.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Fundamentals of Heat and Mass Transfer",
+      "url": "https://www.wiley.com/",
+      "year": 2011
+    },
+    {
+      "authors": "Funk, P. A.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Evaluating the international standard procedure for testing solar cookers and reporting performance",
+      "url": "https://doi.org/10.1016/S0038-092X(99)00059-6",
+      "year": 2000
+    },
+    {
+      "authors": "Lahkar, P. J.; Samdarshi, S. K.",
+      "database": "elsevier",
+      "source": "Renewable and Sustainable Energy Reviews",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "A review of the thermal performance parameters of box type solar cookers and identification of their correlations",
+      "url": "https://doi.org/10.1016/j.rser.2010.02.009",
+      "year": 2010
+    },
+    {
+      "authors": "Collares-Pereira, M.; Cavaco, A.; Tavares, A.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Figures of merit and their relevance in the context of a standard testing and performance comparison methods for solar box-cookers",
+      "url": "https://doi.org/10.1016/j.solener.2018.03.040",
+      "year": 2018
+    },
+    {
+      "authors": "Guidara, Z.; Souissi, M.; Morgenstern, A.; Maalej, A.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Thermal performance of a solar box cooker with outer reflectors: Numerical study and experimental investigation",
+      "url": "https://doi.org/10.1016/j.solener.2017.09.054",
+      "year": 2017
+    },
+    {
+      "authors": "Ebersviller, S. M.; Jetter, J. J.",
+      "database": "pubmed",
+      "source": "Solar Energy",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Evaluation of performance of household solar cookers",
+      "url": "https://doi.org/10.1016/j.solener.2020.07.056",
+      "year": 2020
+    },
+    {
+      "authors": "Briffaz, A.; Mestres, C.; Matencio, F.; Pons, B.; Dornier, M.",
+      "database": "elsevier",
+      "source": "Journal of Cereal Science",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Modelling starch phase transitions and water uptake of rice kernels during cooking",
+      "url": "https://doi.org/10.1016/j.jcs.2013.08.001",
+      "year": 2013
+    },
+    {
+      "authors": "Wassie, H. M.; Getie, M. Z.; Alem, M. S.; Kotu, T. B.; Salehdress, Z. M.",
+      "database": "pubmed",
+      "source": "Heliyon",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Experimental investigation of the effect of reflectors on thermal performance of box type solar cooker",
+      "url": "https://doi.org/10.1016/j.heliyon.2022.e12324",
+      "year": 2022
+    },
+    {
+      "authors": "Sagade, A. A.; Samdarshi, S. K.; Lahkar, P. J.; Sagade, N. A.",
+      "database": "elsevier",
+      "source": "Renewable Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Experimental determination of the thermal performance of a solar box cooker with a modified cooking pot",
+      "url": "https://doi.org/10.1016/j.renene.2019.11.114",
+      "year": 2020
+    },
+    {
+      "authors": "Mawire, A.; Mahavar, S.",
+      "database": "ises",
+      "source": "ISES EuroSun 2024 Proceedings",
+      "source_site": "https://proceedings.ises.org/",
+      "title": "Thermal performance of a solar box cooker with forced convection heating and sensible heat storage",
+      "url": "https://doi.org/10.18086/eurosun.2024.09.06",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A cardboard box lined with aluminium foil can cook rice in a backyard. It has no flame, no plug and no fuel bill. A glass or clear plastic lid traps warm air above a dark pot. Sunlight enters through that lid, strikes the pot and the absorber floor, and becomes heat. The meal then cooks slowly while the household does something else. Cost-effective solar cookers of this family have been reviewed across many countries and designs [1]. Their appeal is obvious where fuel is expensive or smoke is a daily burden.\n\nThe practical question in a family kitchen is rarely whether the box works at all. It is how much food can go in before lunch becomes dinner. A cook who doubles the rice expects, reasonably, that the same sunshine will need more time. How much more time is the unknown that decides the menu. Does doubling the load double the wait, or does something soften that penalty? Does the bigger batch waste energy, or does it use the box more efficiently? Those questions form the problem audited here.\n\nThree different quantities are easily confused in casual advice. The first is heating time, the climb from ambient temperature to a cooking temperature near 95 degrees Celsius. The second is total clock time, which also includes the hold while grains absorb water and soften. The third is energy per serving, which divides absorbed solar energy by the amount of rice cooked. A batch can lose on one quantity and win on another. Any honest answer must keep the three ledgers separate.\n\nThis article therefore builds a small, transparent thermal model. One declared composite box is used for every load, so aperture never changes between cases. Only the rice, the water and the pot grow. That design isolates the effect of mass from the effect of a bigger cooker. It also mirrors the real temptation: the box already built is the box that must feed more people today.\n\nThe contribution is a scaling audit rather than a new cooker design. It shows where the factor of two survives, where it shrinks, and where it reverses. Heating time almost doubles, as a simple heat-capacity argument predicts. Total time grows much less, because the twenty-minute hold is shared by both batches. Energy per serving actually falls, because fixed overheads are spread over more rice. Each statement is novel only in combination, yet the combination is what a cook needs at ten in the morning.\n\nA warning belongs at the start. Solar cooking times quoted without irradiance, aperture and load mass are nearly meaningless. A claim of rice in forty minutes may describe a large reflector at noon in a dry season. The same box under thin cloud in winter may never pass 80 degrees Celsius. Standard test procedures exist precisely to stop such comparisons from floating free of conditions [1]. This audit therefore declares every input before presenting any result.\n\nThe backyard scene is deliberately ordinary. Ambient air sits at 30 degrees Celsius, a warm late morning in much of Brazil. Irradiance on the aperture is 850 watts per square metre, strong but not exceptional sunshine. The glazed opening measures 0.60 by 0.60 metres. A foil flap helps, yet its contribution is folded into one optical efficiency factor instead of being modelled ray by ray. Nothing in the scene requires a laboratory, which is the point of the exercise.\n\nRice is a forgiving but instructive load. It needs water in a fairly fixed proportion, so doubling rice also doubles most of the water. Water dominates the heat capacity of the pot. Consequently the thermal mass grows almost in proportion to servings. Unlike a soup that can be thinned, rice cannot be doubled by adding only dry grain. The water bill arrives with the grain, and sunshine must pay it.\n\nThere is also a deadline hidden in every solar meal. Sunshine is not a tap that stays open until the cook is satisfied. Irradiance rises toward noon and falls afterward, and clouds interrupt without apology. A batch that needs eighty minutes must start earlier than a batch that needs fifty. Starting earlier means weaker sun, which the constant-irradiance model will politely ignore. The discussion returns to that scheduling penalty, because it can erase the apparent bargain.\n\nFood safety adds a second deadline at the other end. Cooked rice held warm for hours is a known hazard in ordinary kitchens. A double batch cooked too early and left lukewarm is not a triumph of efficiency. The audit counts energy and minutes, but the recommendation must respect holding time. Efficiency per serving is worthless if the serving should not be eaten.\n\nA household example makes the stakes concrete. Suppose four people eat lunch at home on a clear Saturday. A single batch of 0.25 kilograms of dry rice gives roughly 62 grams per person before cooking. That portion suits a light meal with beans, salad and vegetables beside it. When two neighbours join, the cook faces a choice with no extra sunshine attached. Doubling the rice is the obvious move, yet the clock on the wall does not negotiate. Starting the bigger pot at the same hour as the smaller one invites a late, tense lunch. Starting it half an hour earlier costs nothing except foresight. The audit exists to convert that foresight from guesswork into a number.\n\nThe article proceeds in four steps. First, the theoretical background separates optical gain, heat loss and heat capacity. Second, the approach declares the composite box, the four loads and the endpoint rules. Third, the development computes heating times, energies and sensitivities. Finally, the conclusion converts the numbers into a decision rule for a cook with one box and a hungry household [1]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A solar box cooker is a small greenhouse with a meal inside. Short-wave sunlight passes through the glazing more easily than long-wave infrared escapes. The dark pot and absorber floor convert that radiation into heat. Insulated walls slow conduction outward, while the lid limits convective loss to the wind. Solar engineering texts treat this balance through optical efficiency and an overall heat-loss coefficient [2]. Those two parameters, plus thermal mass, govern almost everything that follows.\n\nAbsorbed power can be written as irradiance times aperture area times optical efficiency. Irradiance describes the sunshine arriving per square metre. Aperture describes how much of that sunshine the box intercepts. Optical efficiency collects glazing transmission, absorber absorptance, foil reflection and imperfect aiming into one factor. Raising any of the three raises the power ceiling of the cooker. Adding rice raises none of them, which is the heart of the scaling problem.\n\nHeat loss grows with the temperature difference between the load and ambient air. A compact description multiplies that difference by a loss coefficient, here written as UA in watts per kelvin. At the start, when the pot is at ambient temperature, loss is near zero and nearly all absorbed power heats food. Near 95 degrees Celsius in 30-degree air, the difference is 65 kelvin and loss consumes much of the input. Net heating power therefore shrinks as cooking proceeds. The temperature curve bends over, approaching a stagnation ceiling it never quite reaches.\n\nStagnation temperature is the point where absorbed power exactly balances loss. Above it, the box cannot push the load, however long the cook waits. Below it, waiting always helps, though with diminishing returns. Figures of merit for box cookers were designed to capture this ceiling from simple tests [3]. A cooker whose stagnation temperature barely exceeds the cooking target will crawl through the final degrees. A cooker with a generous margin heats briskly even with a heavy load.\n\nHeat capacity decides how much energy a degree of warming costs. Water needs about 4186 joules per kilogram per kelvin, an unusually large value. Dry rice needs far less per kilogram, roughly 1800 joules in the declared model. Aluminium pot metal needs about 900 joules per kilogram per kelvin. Because the recipe uses two kilograms of water per kilogram of dry rice, water supplies most of the thermal mass. Doubling the recipe therefore almost doubles the energy needed for the same temperature rise.\n\nThe lumped-capacitance model treats pot, water and rice as one uniform temperature. That simplification is defensible when convection stirs the water and the layer is shallow. It weakens as the pot deepens, because the bottom can be hotter than the surface. Heat-transfer references give criteria for when internal gradients may be neglected [4]. A double batch in a narrow pot strains those criteria more than a single batch does. The model result should thus be read as a best case for the deep pot.\n\nCooking power is the standard language for comparing solar cookers fairly. Funk evaluated an international procedure that reports power delivered to a water load under stated conditions [5]. The procedure normalises for irradiance and temperature difference so designs can be ranked. Its lesson for this audit is discipline: power belongs to the cooker and the sky, not to the recipe. The recipe only decides how long that power must be applied.\n\nLoad size has an optimum, and both extremes waste something. Lahkar and Samdarshi reviewed thermal performance parameters for box cookers and their correlations [6]. A tiny load heats fast but leaves collected energy unused and loses a larger share through the walls. An oversized load crawls, spends longer losing heat, and may miss the solar window. Between those extremes sits a practical band where the box is well used. Doubling a modest load often moves a cooker into that band rather than out of it.\n\nFigures of merit separate the optical story from the thermal story. Collares-Pereira, Cavaco and Tavares revisited those figures for standard testing of solar box cookers [7]. Their discussion warns that reflectors complicate definitions based on aperture alone. A foil flap effectively enlarges the collecting area without enlarging the box. In this audit the flap is constant across loads, so its exact accounting cancels in ratios. Absolute times would shift with a better flap, but the doubling penalty would remain similar.\n\nReflectors raise absorbed power, yet they also demand aiming. Guidara and colleagues modelled and tested a box cooker with four outer reflectors [8]. Their absorber temperatures rose markedly when reflectors were added. A household foil flap is cruder than that apparatus, but the direction is the same. More intercepted sunlight means a higher ceiling and faster heating. It does not repeal heat capacity; a double load still needs roughly double the stored energy.\n\nStandardised household tests give a sense of realistic power levels. Ebersviller and Jetter evaluated household solar cookers under the ASAE S580.1 procedure [9]. Their box-type cooker delivered standardised cooking power in the tens of watts at a 50-kelvin difference. That figure is net power into water, after losses, not raw sunshine on the lid. It reminds the reader that a few hundred watts of incident sunlight become a modest cooking flame. Patience is not a defect of the method; it is the method.\n\nRice itself imposes a temperature and time requirement, not merely an energy total. Starch gelatinisation in rice begins well below boiling, roughly in the 60 to 75 degree range. Briffaz and colleagues modelled starch phase transitions and water uptake during rice cooking [10]. Water must migrate into each kernel while the starch structure disorders. A pot that touches 95 degrees for one minute has not finished that migration. Hence the audit adds a fixed hold after the heating climb, shared by every batch size.\n\nEvaporation is the silent tax on an open or poorly lidded pot. Each gram of water boiled away carries about 2.26 kilojoules of latent heat. Thirty grams lost would consume roughly 68 kilojoules, comparable to a third of the sensible heating of a single batch. A tight lid returns most vapour as condensate and keeps the tax small. The model assumes that discipline and states it openly. Without a lid, the double batch, cooking longer, would pay more tax in absolute terms.\n\nThermal inertia cuts both ways during a passing cloud. A heavy load heats slowly under full sun, which feels like a penalty. Under cloud, the same mass cools slowly, which becomes protection. Temperature sag during a fifteen-minute interruption is therefore smaller for the double batch. Whether that protection matters depends on how often clouds cross the backyard. In a climate of brief cumulus, mass is insurance; under a clear sky, it is only delay."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite calculation, not a measurement campaign. No real box, pot or rice was tested for this article. Every numerical input is stated here so any reader can recompute each result. That transparency follows the spirit of standard cooker testing, where conditions accompany claims [5]. Invented inputs are labelled as such rather than dressed as observations.\n\nThe composite box has a glazed aperture of 0.36 square metres. Irradiance in the base case is 850 watts per square metre on that aperture. Optical efficiency is set to 0.55, covering glazing, absorptance, foil help and aiming error. Absorbed power is therefore 850 times 0.36 times 0.55, which equals 168.3 watts. That single number is the power ceiling input for every load.\n\nThe overall loss coefficient UA is 1.8 watts per kelvin. Ambient temperature is 30 degrees Celsius throughout the base case. Stagnation temperature rise is absorbed power divided by UA, namely 93.5 kelvin. The corresponding ceiling is 123.5 degrees Celsius, plausible for a decent foil-lined box. At the 95-degree target, loss is 1.8 times 65, or 117 watts. Net power there is only about 51 watts, which explains the slow final approach.\n\nFour loads share the same box and the same recipe proportions. The half batch uses 0.125 kilograms of dry rice and 0.25 kilograms of water. The single batch uses 0.25 kilograms of rice and 0.50 kilograms of water. The double batch uses 0.50 kilograms of rice and 1.00 kilogram of water. The triple batch, included as a stress case, uses 0.75 kilograms of rice and 1.50 kilograms of water. Pot mass grows gently with size, from 0.32 to 0.70 kilograms of aluminium.\n\nSpecific heats are fixed at 4186 joules per kilogram per kelvin for water. Dry rice is assigned 1800, and aluminium 900, in the same units. Heat capacity of each load is the sum of mass times specific heat over its parts. The single batch totals 2093 plus 450 plus 360, equalling 2903 joules per kelvin. The double batch totals 4186 plus 900 plus 495, equalling 5581 joules per kelvin. Their ratio is 1.92, slightly below two because the pot does not quite double.\n\nThe governing equation balances storage against gain and loss. Heat capacity times the rate of temperature change equals absorbed power minus UA times temperature difference. With constant inputs, that equation has a simple exponential solution. Temperature difference grows toward the stagnation rise with a time constant of heat capacity divided by UA. The single batch time constant is about 26.9 minutes. The double batch time constant is about 51.7 minutes, again in the ratio 1.92.\n\nThe endpoint rule has two parts. Heating ends when the load reaches 95 degrees Celsius from a 30-degree start. A fixed hold of twenty minutes then represents water uptake and softening at cooking temperature. Total clock time is heating time plus that hold. The hold is deliberately identical for all loads, because kernel-scale diffusion does not care how many neighbours a grain has. That single modelling choice drives the difference between heating ratio and total ratio.\n\nEnergy accounting follows the same clock. Absorbed solar energy during heating is absorbed power multiplied by heating time. During the hold, the box keeps absorbing, and that energy is counted too. Total absorbed energy divided by dry rice mass gives energy per kilogram. Dividing by ten converts that figure to energy per 100 grams of dry rice. Stored sensible energy and wall loss are separated as a check on the arithmetic.\n\nSensitivity cases vary one input at a time from the base case. Irradiance takes values of 700, 850 and 1000 watts per square metre. Loss coefficient takes 1.4, 1.8 and 2.2 watts per kelvin. Water ratio for the double batch takes 1.6, 2.0 and 2.5 kilograms per kilogram of rice. Starting temperature takes 30 and 50 degrees Celsius, representing cold and pre-warmed water. Each variation is applied to both single and double batches where the comparison matters.\n\nTwo structural alternatives are also costed. One enlarges the aperture while scaling loss coefficient in proportion, as a bigger box would. The other cooks two single batches sequentially in the original box. A cloud interruption case drops irradiance for fifteen minutes midway. These alternatives answer the natural follow-up questions a cook would ask. They are scenarios, not recommendations carved in stone.\n\nSelection criteria for references favoured standard procedures, reviews and experiments on box cookers. Rice gelatinisation modelling was included because the hold rule needs a physical basis. General heat-transfer and solar-engineering texts anchor the equations. Sources were checked for real titles, authors and digital object identifiers where available. No reference is asked to support the invented composite numbers themselves.\n\nExclusions are stated plainly. Wind gusts, lid opening, stirring, altitude and variable irradiance are outside the base model. Evaporation is assumed negligible under a tight lid. Gelatinisation enthalpy is neglected after an order-of-magnitude check in the discussion. Food texture is represented only by the hold rule, not predicted grain by grain. Each exclusion biases the result in a known direction, which the discussion identifies.\n\nA worked check illustrates the reproducibility claim. For the double batch, heat capacity divided by loss coefficient gives 5581 divided by 1.8, or 3101 seconds. The logarithmic factor for reaching a 65-kelvin rise toward a 93.5-kelvin ceiling is 1.187. Multiplying gives 3681 seconds, which is 61.4 minutes. Adding the twenty-minute hold gives the 81.4-minute total in the table. Any reader with a pocket calculator can repeat that chain in under a minute. The same chain with 2903 joules per kelvin returns the single-batch figures. No hidden simulation step separates the declared inputs from the reported outputs.\n\nThe analysis compares ratios as carefully as absolute minutes. Ratios survive modest errors in optical efficiency or loss coefficient. If the real box absorbs ten percent less power, both batches slow down together. Their heating-time ratio stays near the heat-capacity ratio of 1.92. Absolute promises to a hungry family need local calibration, but the scaling lesson travels. That distinction between portable ratios and local minutes is central to the audit."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base-case results confirm the heat-capacity intuition for the heating phase. The half batch reaches 95 degrees Celsius in 17.2 minutes. The single batch needs 31.9 minutes, and the double batch needs 61.4 minutes. The triple batch stretches to 90.9 minutes under the same sky. Heating time ratios track heat-capacity ratios almost exactly, as the exponential solution requires. Doubling the rice therefore multiplies heating time by 1.92, close enough to two for kitchen planning.\n\nTotal clock time tells a gentler story. Adding the shared twenty-minute hold gives 37.2 minutes for the half batch. The single batch totals 51.9 minutes, and the double batch totals 81.4 minutes. Their ratio is 1.57, far below the heating ratio. The triple batch totals 110.9 minutes, which already threatens a midday deadline. The shared hold is the reason a double batch feels less than twice as slow.\n\nEnergy per serving reverses the verdict entirely. Total absorbed energy is about 375 kilojoules for the half batch. It rises to 524 kilojoules for the single batch and 822 kilojoules for the double. Divided by dry rice mass, those totals give 3002, 2098 and 1644 kilojoules per kilogram. Per 100 grams of dry rice, the figures are 300, 210 and 164 kilojoules. The double batch uses about twenty-two percent less absorbed energy per serving than the single.\n\nThree overheads explain that saving. The pot is heated once for twice the rice, spreading its 360-to-495 joule-per-kelvin burden. The twenty-minute hold absorbs about 202 kilojoules regardless of batch size. Wall losses during heating grow with time, but not quite in proportion to mass. Together those effects reward the fuller box. This is the same optimum-load logic reported in the box-cooker literature [6].\n\nThe triple batch saves still more energy per serving, at 149 kilojoules per 100 grams. Yet its 110.9-minute total time consumes most of a reliable solar window. It also deepens the pot, straining the uniform-temperature assumption. A model that ignores gradients will flatter that deep load. Energy efficiency alone would choose the triple batch, while the clock and the texture argue against it. The audit therefore treats triple as a boundary case, not a recommendation.\n\nChecking the energy split guards against arithmetic fantasy. The single batch stores 189 kilojoules as sensible heat at 95 degrees. It absorbs 322 kilojoules during heating, so about 134 kilojoules escape through walls and lid. The double batch stores 363 kilojoules and absorbs 620 kilojoules during heating. Its heating loss is about 257 kilojoules, roughly double the single loss. Nothing vanishes; the saving per serving comes from sharing, not from magic.\n\nSensitivity to irradiance is strong and asymmetric. At 700 watts per square metre, absorbed power falls to 138.6 watts. Heating then takes 50.0 minutes for the single batch and 96.1 minutes for the double. At 1000 watts per square metre, absorbed power rises to 198 watts. Heating shrinks to 24.0 and 46.2 minutes respectively. Weak sun punishes the double batch disproportionately in absolute minutes, adding about 35 minutes over the base case.\n\nThe reason is the stagnation ceiling moving toward the target. At 700 watts per square metre, the ceiling rise is only 77 kelvin. The 65-kelvin target sits at eighty-four percent of that ceiling, deep into the slow tail. At 1000 watts, the ceiling rise is 110 kelvin and the target is comparatively easy. Cooks feel this as a box that stalls in the eighties on a hazy day. Reflector experiments show the same ceiling logic from the hardware side [8].\n\nLoss coefficient matters almost as much as sunshine. With UA at 1.4 watts per kelvin, heating takes 26.9 and 51.7 minutes. With UA at 2.2, heating stretches to 41.7 and 80.1 minutes. Better insulation and a tighter lid thus buy time for every batch size. They buy more absolute minutes for the double batch, about nineteen minutes across that range. Sealing gaps is cheaper than building a second box.\n\nWater ratio is a recipe lever with thermal consequences. Reducing double-batch water from 1.00 to 0.80 kilograms cuts heating to 52.2 minutes. Raising water to 1.25 kilograms stretches heating to 72.9 minutes. The swing is about twenty-one minutes for a plausible recipe range. Too little water risks hard cores and scorching at the pot floor. Too much water buys texture insurance with sunshine. Gelatinisation modelling shows why water availability and temperature jointly govern kernel softening [10].\n\nPre-warmed water is the cheapest accelerator in the audit. Starting the load at 50 instead of 30 degrees Celsius cuts single heating to 25.5 minutes. Double heating falls to 49.0 minutes, saving about twelve minutes. Warm tap water, a kettle rinse or a pot left in the sun can supply that head start. The energy is not free if a stove heated the water. It is free only when the warmth was otherwise wasted.\n\nEnlarging the box attacks the problem from the power side. An aperture of 0.54 square metres, with loss scaled in proportion, heats the double batch in 40.9 minutes. An aperture of 0.72 square metres, double the original, heats it in 30.7 minutes. That matches the single batch in the small box, as scaling symmetry expects. The cost is materials, storage space and a larger lid to seal. Reflectors offer part of that gain without a wholly new box [11].\n\nSequential single batches lose to one double batch on both clock and energy. Two single totals sum to 103.9 minutes, against 81.4 minutes for the double. They also absorb about 1049 kilojoules in total, against 822 kilojoules. The first batch must then wait, cooling, while the second cooks. That waiting creates the food-safety and texture problems noted earlier. Sequential cooking makes sense only when servings are needed at different times.\n\nTwo single pots side by side inside the same box fare no better thermally. Their combined heat capacity is about 5806 joules per kelvin, slightly above the double pot. Heating would take roughly 63.9 minutes under the same absorbed power. Shallower layers may cook more evenly, which is a genuine quality benefit. But the pots shade each other and complicate lid sealing. Evenness, not speed, is the argument for splitting the load.\n\nThe cloud case reveals the hidden virtue of mass. Suppose irradiance collapses for fifteen minutes when the load is at 80 degrees. The single batch sags to about 72.7 degrees Celsius. The double batch sags only to about 75.7 degrees. Both recover after the cloud, but the double batch spends less time below gelatinisation-friendly temperatures. In broken cumulus, the heavy pot is a flywheel. Wassie and colleagues likewise found reflector choice changed how reliably a box held cooking temperature [11].\n\nEvaporation could overturn the tidy ranking if the lid is poor. Losing 30 grams of water as steam costs about 68 kilojoules of latent heat. Near 95 degrees, net power is only about 51 watts, so replacing that energy takes roughly twenty-two minutes. The double batch, cooking longer, has more time to leak steam. A tight lid is therefore not a garnish on the method. It is a condition for the double-batch bargain to hold.\n\nGelatinisation enthalpy, by contrast, is a rounding error. Even assigning ten joules per gram of dry rice gives only 2.5 kilojoules for the single batch. That is near one percent of its stored sensible heat. Neglecting it in the model is justified. The hold rule, representing diffusion time rather than enthalpy, is the important rice-specific term. Briffaz and colleagues separate those phase-transition and water-uptake processes carefully [10].\n\nDepth remains the main physical caveat for the double batch. A single load in a 20-centimetre pot forms a layer only a few centimetres deep. The double load in the same pot roughly doubles that depth. Convection still stirs free water early in heating, but swollen rice later resists circulation. The bottom may soften while the top lags, especially without stirring. Opening the lid to stir costs heat and steam, trading one problem for another.\n\nA wider, shallower pot is the practical fix. Moving the double load to a 24-centimetre pot restores much of the surface-to-volume advantage. The wider pot also intercepts more radiation directly. Modified-pot experiments show that vessel design measurably changes box-cooker performance [12]. The audit kept pot mass growth modest, so a much heavier wide pot would add a few minutes. Geometry, in short, can rescue what mass endangers.\n\nRecent storage-oriented designs point beyond this simple box. Mawire and Mahavar tested a solar box cooker with forced convection and sensible heat storage [13]. Storage smooths clouds and extends cooking after peak sun. It also adds mass that must itself be heated, worsening the morning climb. For a household doubling rice at noon, storage solves a different problem. The plain box remains the right tool for the question asked.\n\nThe scheduling penalty deserves a final quantitative look. The base model holds irradiance at 850 watts per square metre for the whole cook. A double batch needing 81 minutes must start earlier, when irradiance may be nearer 700. At that level its heating alone takes 96 minutes, pushing the finish later still. Starting at the same time as a single batch is therefore not a fair plan. The cook must either start the double batch about half an hour earlier or accept a later lunch.\n\nThat penalty does not erase the energy saving, but it prices it in time-of-day. Energy per serving falls by twenty-two percent, while the required solar window grows by about thirty minutes. Households with flexible lunch hours should take the bargain. Households bound to a school or work schedule may not. Physics supplies the exchange rate; the family decides whether to pay.\n\nA simple decision rule follows. Double the rice when the sky is clear, the lid seals, the pot is wide and lunch can move. Keep the single batch when cloud is building, the deadline is fixed or the pot is deep and narrow. Pre-warm the water whenever waste heat allows it. Seal the box before enlarging it. Those rules use every number in the audit without requiring the cook to solve an exponential.\n\nLimitations bound the claim honestly. Constant irradiance, constant loss coefficient and uniform temperature are simplifications. Real foil flaps need re-aiming as the sun moves. Real rice varieties differ in water demand and softening time. Altitude lowers boiling temperature and changes the sensible target. None of those effects reverses the three-ledger pattern, but each moves the minutes. Local calibration with a thermometer would convert this audit into a household timetable."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Doubling the rice in the same solar box cooker does not double everything. The objective was to audit heating time, total clock time and energy per serving for one declared composite box. The method held aperture, irradiance and loss coefficient fixed while rice, water and pot mass grew. That isolation is what makes the comparison interpretable.\n\nThe results separate cleanly into three ledgers. Heating from 30 to 95 degrees Celsius grows from 31.9 to 61.4 minutes, a factor of 1.92. Total time with a shared twenty-minute hold grows from 51.9 to 81.4 minutes, a factor of 1.57. Absorbed energy per 100 grams of dry rice falls from 210 to 164 kilojoules. The double batch is slower, yet cheaper per serving.\n\nThe conclusion for practice is conditional, not automatic. A clear sky, a sealing lid, a wide pot and a flexible lunch hour favour the double batch. Building cloud, a fixed deadline or a deep narrow pot favour the single batch. Pre-warmed water and better sealing help every load size. Standard test discipline, as Funk argued for solar cookers generally, keeps such claims honest [5].\n\nThe wider lesson extends beyond rice and cardboard. Any batch process fed by a fixed power source obeys the same three ledgers. Heating time follows thermal mass, total time includes fixed process holds, and unit cost shares overheads. Solar water heaters, kilns and slow cookers all reward fuller loads within their time windows. They all punish overloads that miss the window or cook unevenly. Naming the three quantities separately prevents a single slogan from doing the work of an analysis. Twice the food, half the efficiency and free extra servings are all slogans that fail that test.\n\nFuture work could replace the composite inputs with a measured household box. A thermometer logging pot temperature every five minutes would calibrate optical efficiency and loss coefficient together. Repeating single and double batches on matched clear days would test the predicted ratio directly. Texture scoring by the family would check whether the twenty-minute hold is generous or tight. Such a campaign is cheap, educational and well suited to a school science project under BNCC EM13CNT102. It would also honour the standard-testing tradition by reporting irradiance beside every cooking time [5].\n\nAperture sets the power ceiling, and appetite cannot raise it. Mass decides how long that power must be applied, and sharing decides the cost per serving. The cook who understands those three sentences can size a solar meal without folklore. Sunshine will still have the final vote, but it will no longer be a surprise.\n\nOne final image summarises the audit for the backyard cook. The small pot is a sprinter that wastes the stadium lights. The double pot is a fuller bus that leaves earlier and carries each passenger more cheaply. The triple pot is a bus so full that it may miss the last road home. Choosing among them is not a matter of optimism about the sun. It is a matter of matching thermal mass to aperture, deadline and appetite. When those three agree, a cardboard box lined with foil feeds twice the people for well under twice the wait. That is a modest, measurable and genuinely useful piece of physics. It also respects the cook, whose real constraints are time, fuel and the people already seated. A model that speaks to those constraints earns its place beside the stove, even when the stove is only a foil-lined box under a bright sky, at noon, with lunch waiting and neighbours already pulling up their chairs."
+    }
+  ],
+  "slug": "solar-box-cooker-double-rice-mass-same-aperture-cooking-time-audit-physics",
+  "tables": [
+    {
+      "caption": "Base-case batch scaling for the declared solar box cooker at 850 W/m2, aperture 0.36 m2 and ambient 30 C.",
+      "rows": [
+        [
+          "Batch",
+          "Dry rice (kg)",
+          "Heat capacity (J/K)",
+          "Heating (min)",
+          "Total with hold (min)",
+          "Absorbed energy (kJ)",
+          "Energy per 100 g rice (kJ)"
+        ],
+        [
+          "Half",
+          "0.125",
+          "1560",
+          "17.2",
+          "37.2",
+          "375",
+          "300"
+        ],
+        [
+          "Single",
+          "0.250",
+          "2903",
+          "31.9",
+          "51.9",
+          "524",
+          "210"
+        ],
+        [
+          "Double",
+          "0.500",
+          "5581",
+          "61.4",
+          "81.4",
+          "822",
+          "164"
+        ],
+        [
+          "Triple",
+          "0.750",
+          "8259",
+          "90.9",
+          "110.9",
+          "1119",
+          "149"
+        ]
+      ],
+      "source": "Computed from absorbed power 168.3 W, loss coefficient 1.8 W/K, heating to 95 C plus a fixed 20-minute hold; invented composite inputs declared in Approach."
+    },
+    {
+      "caption": "Sensitivity of heating time to 95 C for single and double rice batches, one change at a time.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Values tested",
+          "Single heating (min)",
+          "Double heating (min)",
+          "Reading"
+        ],
+        [
+          "Irradiance (W/m2)",
+          "700 / 850 / 1000",
+          "50.0 / 31.9 / 24.0",
+          "96.1 / 61.4 / 46.2",
+          "Weak sun punishes the double batch most"
+        ],
+        [
+          "Loss coefficient UA (W/K)",
+          "1.4 / 1.8 / 2.2",
+          "26.9 / 31.9 / 41.7",
+          "51.7 / 61.4 / 80.1",
+          "Sealing buys more minutes for larger loads"
+        ],
+        [
+          "Double-batch water (kg)",
+          "0.80 / 1.00 / 1.25",
+          "-",
+          "52.2 / 61.4 / 72.9",
+          "Recipe water is a thermal decision"
+        ],
+        [
+          "Starting temperature (C)",
+          "30 / 50",
+          "31.9 / 25.5",
+          "61.4 / 49.0",
+          "Pre-warmed water is a cheap accelerator"
+        ],
+        [
+          "Aperture (m2), UA scaled",
+          "0.36 / 0.54 / 0.72",
+          "31.9 / - / -",
+          "61.4 / 40.9 / 30.7",
+          "Double aperture restores single-batch time"
+        ]
+      ],
+      "source": "Computed from the declared base case; water-ratio rows apply to the double batch, aperture rows scale the loss coefficient in proportion to area."
+    }
+  ],
+  "title": "Doubling the Rice in the Same Solar Box Cooker: Aperture, Heating Time and Energy per Serving Audit"
+}
