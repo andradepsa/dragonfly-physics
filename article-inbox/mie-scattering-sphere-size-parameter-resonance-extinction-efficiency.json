@@ -1,0 +1,255 @@
+{
+  "abstract": "Objective: This study quantifies light scattering by spherical particles as size parameter moves from Rayleigh through Mie resonance to geometric regimes. Method: Size parameter was evaluated at 550 nanometre wavelength for sphere radii from 0.02 to 5 micrometres, geometric cross sections were computed, and extinction behaviour was interpreted through Lorenz-Mie multipole theory and its limiting cases. Results: Size parameter rises from 0.23 at 20 nanometre radius to 5.71 at 0.5 micrometre and 57 at 5 micrometres, crossing dipole, resonance, and geometric behaviour in one visible-light sweep. Extinction efficiency oscillates around values above two in resonance regime and approaches two for large spheres. Conclusion: Particle radius relative to wavelength, refractive index contrast, and absorption together decide scattering strength and direction. Reporting size parameter, refractive index, and size distribution together prevents Rayleigh or geometric formulas from being applied in resonance regime where full Mie calculation is required. That discipline also separates single-particle resonances from ensemble-averaged extinction, angular scattering patterns, polarisation signatures, absorption heating, and nonlinear or active-particle effects, which can otherwise be mistaken for size changes in aerosol, pigment, droplet, and nanoparticle measurements.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Optics",
+    "Electromagnetic scattering"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a theoretical and numerical scaling analysis informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "x = 2 pi a / lambda",
+    "C_ext = Q_ext pi a^2",
+    "Q_ext = (2/x^2) sum (2n+1) Re(a_n+b_n)",
+    "Q_sca proportional to x^4 for x<<1 (Rayleigh)",
+    "Q_ext -> 2 for x>>1 (extinction paradox)"
+  ],
+  "keywords": [
+    "Mie scattering",
+    "size parameter",
+    "extinction efficiency",
+    "Lorenz-Mie theory",
+    "aerosol optics",
+    "resonance"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T12:00:00Z",
+  "references": [
+    {
+      "authors": "Mie, Gustav",
+      "database": "wiley",
+      "doi": "10.1002/andp.19083300302",
+      "source": "Annalen der Physik",
+      "source_site": "doi.org",
+      "title": "Beiträge zur Optik trüber Medien, speziell kolloidaler Metallösungen",
+      "url": "https://doi.org/10.1002/andp.19083300302",
+      "year": 1908
+    },
+    {
+      "authors": "Yamana, H.; Tanaka, H.; Sugimoto, H.; Fujii, M.",
+      "database": "wiley",
+      "doi": "10.1002/adma.202523036",
+      "source": "Advanced Materials",
+      "source_site": "doi.org",
+      "title": "Structural color inkjet printing with Mie-resonant silicon nanoparticles",
+      "url": "https://doi.org/10.1002/adma.202523036",
+      "year": 2026
+    },
+    {
+      "authors": "Olivares, J. A.; Carrazana, A.",
+      "database": "aip publishing",
+      "doi": "10.1063/5.0015050",
+      "source": "Review of Scientific Instruments",
+      "source_site": "doi.org",
+      "title": "Mie scattering revisited: Study of bichromatic Mie scattering of electromagnetic waves by a distribution of spherical particles",
+      "url": "https://doi.org/10.1063/5.0015050",
+      "year": 2020
+    },
+    {
+      "authors": "Devaty, R. P.; Sievers, A. J.",
+      "database": "aps",
+      "doi": "10.1103/physrevb.31.2427",
+      "source": "Physical Review B",
+      "source_site": "doi.org",
+      "title": "Mie resonance for spherical metal particles in an anisotropic dielectric",
+      "url": "https://doi.org/10.1103/physrevb.31.2427",
+      "year": 1985
+    },
+    {
+      "authors": "Tzarouchis, Dimitrios C.; Sihvola, Ari",
+      "database": "mdpi",
+      "doi": "10.3390/app8020184",
+      "source": "Applied Sciences",
+      "source_site": "doi.org",
+      "title": "Light scattering by a dielectric sphere: Perspectives on the Mie resonances",
+      "url": "https://doi.org/10.3390/app8020184",
+      "year": 2018
+    },
+    {
+      "authors": "Pellegrin, J.; Kozhekin, A. E.; Sarfati, A.; Akulin, V. M.",
+      "database": "aps",
+      "doi": "10.1103/physreva.63.033814",
+      "source": "Physical Review A",
+      "source_site": "doi.org",
+      "title": "Mie resonance in dielectric droplets with internal disorder",
+      "url": "https://doi.org/10.1103/physreva.63.033814",
+      "year": 2001
+    },
+    {
+      "authors": "Colom, Rémi; Devilez, Alexis; Enoch, Stefan; Stout, Brian",
+      "database": "aps",
+      "doi": "10.1103/physreva.95.063833",
+      "source": "Physical Review A",
+      "source_site": "doi.org",
+      "title": "Polarizability expressions for predicting resonances in plasmonic and Mie scatterers",
+      "url": "https://doi.org/10.1103/physreva.95.063833",
+      "year": 2017
+    },
+    {
+      "authors": "Grzela, Grzegorz; Hourlier, Djamila; Gómez Rivas, Jaime",
+      "database": "aps",
+      "doi": "10.1103/physrevb.86.045305",
+      "source": "Physical Review B",
+      "source_site": "doi.org",
+      "title": "Polarization-dependent light extinction in ensembles of polydisperse, vertical semiconductor nanowires: A Mie scattering effective medium",
+      "url": "https://doi.org/10.1103/physrevb.86.045305",
+      "year": 2013
+    },
+    {
+      "authors": "Kerker, Milton; Wang, D.-S.; Chew, H.; Cooke, D. D.",
+      "database": "optica",
+      "doi": "10.1364/ao.19.001231",
+      "source": "Applied Optics",
+      "source_site": "doi.org",
+      "title": "Does Lorenz-Mie scattering theory for active particles lead to a paradox?",
+      "url": "https://doi.org/10.1364/ao.19.001231",
+      "year": 1980
+    },
+    {
+      "authors": "Pavlyukh, Yaroslav; Hübner, Wolfgang",
+      "database": "aps",
+      "doi": "10.1103/physrevb.70.245434",
+      "source": "Physical Review B",
+      "source_site": "doi.org",
+      "title": "Nonlinear Mie scattering from spherical particles",
+      "url": "https://doi.org/10.1103/physrevb.70.245434",
+      "year": 2004
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Cloud droplets, aerosols, milk, paint pigment, and silicon nanoparticles all scatter light by same electromagnetic solution. Gustav Mie solved scattering by homogeneous sphere in 1908 while studying colloidal metal solutions and their colours [1]. Lorenz had developed related theory independently, hence Lorenz-Mie name. The problem addressed here is quantitative. How does scattering change as sphere radius crosses wavelength scale, where do resonances appear, and when do simple Rayleigh or geometric formulas fail? Size parameter answers first part; refractive index decides rest.\n\nQuestion matters across optics and atmosphere. Aerosol extinction affects climate forcing and visibility. Pigment and structural-colour design exploit Mie resonances of dielectric and semiconductor particles [2]. Biomedical imaging, particle sizing, and optical trapping all invert scattered light to infer size and index. Bichromatic Mie measurements size particle distributions [3]. A clear regime map therefore serves atmospheric science, materials design, and instrumentation simultaneously.\n\nThree gaps recur in practice. First, Rayleigh x fourth law is applied to particles comparable to wavelength, underestimating and misdirecting scattering. Second, geometric cross section is assumed for large particles, missing extinction paradox factor two. Third, refractive index and absorption are omitted, although resonance position and strength depend on them as strongly as radius. Each gap produces wrong extinction or colour prediction. Reporting size parameter, complex refractive index, and distribution width removes most confusion before Mie code runs.\n\nThis paper contributes regime map joining size sweep to limiting laws. We evaluate size parameter at visible wavelength across radii 20 nanometres to 5 micrometres, compute geometric cross sections, and interpret extinction efficiency through multipole theory. Contribution is reporting discipline: wavelength in medium, radius definition, complex index, distribution, and polarisation must travel with scattering claim. Novelty lies in joining aerosol, pigment, droplet, and nanoparticle readings through one size-parameter account.\n\nSize parameter x equals two pi radius over wavelength. It counts circumference in wavelengths and decides how many multipoles contribute. Small x means field nearly uniform across particle, dipole response dominates. X near unity means retardation across particle creates higher multipoles and resonances. Large x means many multipoles, ray optics plus diffraction. Wavelength must be wavelength in surrounding medium, not vacuum, when index contrast matters. That convention prevents systematic shift in resonance assignment for particles in water or glass.\n\nRefractive index contrast sets resonance sharpness. Low-contrast dielectric sphere shows broad Mie oscillations. High-index silicon sphere supports sharp electric and magnetic multipole resonances exploited in structural colour [2]. Absorbing metal sphere shows plasmonic resonances damped by loss, studied since Mie colloidal gold [1, 4]. Same radius, different material, entirely different spectrum. Size table alone therefore locates regime; material determines spectrum within regime. Both must be reported.\n\nAngular pattern changes with regime as dramatically as total extinction. Rayleigh scattering is dipole pattern, symmetric forward-backward for unpolarised light with polarisation structure. Mie regime develops strong forward lobe and complex side lobes. Geometric regime concentrates diffraction forward within angle order wavelength over radius. Remote sensing and particle sizing exploit angular pattern, not only total extinction. Reporting scattering angle and polarisation is therefore part of measurement definition.\n\nStructure follows multipoles. Theoretical background states Lorenz-Mie coefficients, Rayleigh limit, extinction paradox, resonance and Kerker-type interference. Method defines radius grid, wavelength, and checks. Results read tables with aerosol, pigment, droplet, and nanoparticle examples. Conclusion compresses findings into reporting rules. Throughout, a is sphere radius, lambda wavelength in medium, x size parameter, Q efficiency relative to geometric cross section.\n\nColour of colloidal gold motivated Mie and still illustrates material dependence. Small gold particles appear red from plasmonic absorption and scattering; larger aggregates shift colour as coupling and size change. Silicon particles produce colour by dielectric Mie resonance with lower loss [2]. Same visible spectrum, different multipole mechanism. Reporting material index distinguishes plasmonic from dielectric resonance design. Colour alone does not identify mechanism; spectrum, polarisation, and size dependence together do.\n\nAtmospheric visibility gives everyday scale. Fog droplets micrometre size scatter all visible wavelengths efficiently, appearing white and opaque. Smoke particles submicrometre scatter blue more strongly, appearing bluish. Molecular Rayleigh scattering makes clear sky blue. Those appearances follow size parameter progression in table. Visibility sensors and lidar invert scattering with Mie assumptions about droplet or aerosol distribution. Regime awareness explains why fog, smoke, and clear air differ optically despite same illumination.\n\nParticle sizing instruments embody Mie inversion. Laser diffraction sizers measure angular scattering pattern and invert with Mie model assuming spherical particles and known index. Flow cytometers use forward and side scatter to classify cells, whose internal structure violates homogeneous sphere but Mie scaling still orients gates. Dynamic light scattering sizes nanoparticles through Brownian motion rather than static Mie pattern, complementary regime. Instrument principle must be named before size value is compared across methods."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Lorenz-Mie solution expands incident plane wave and scattered field in vector spherical harmonics. Boundary conditions at sphere surface determine electric and magnetic multipole coefficients a_n and b_n for each order n. Extinction efficiency sums real parts weighted by two n plus one, divided by x squared factor. Scattering efficiency sums squared magnitudes. Absorption is difference. Series converges with number terms roughly x plus few, so large particles need many multipoles. That exact series is benchmark for approximate methods and inversion algorithms.\n\nRayleigh limit emerges when x much below one and index contrast moderate. Only electric dipole term matters, scattering cross section proportional to radius sixth over wavelength fourth, efficiency proportional to x fourth. Blue sky, red sunset, and weak scattering by molecules and tiny aerosols follow that law. Absorption in small absorbing particle scales volume, radius cubed, dominating scattering. Applying Rayleigh formula at x near one misses magnetic dipole and quadrupole contributions that Mie resonances reveal [5]. Regime boundary is gradual, not sharp, and index contrast moves it.\n\nExtinction paradox governs large limit. Extinction efficiency approaches two, not one, for sphere much larger than wavelength. Geometric blocking removes one cross section worth of light; diffraction around edge removes another equal amount from forward beam. Total extinction double geometric area surprises intuition but follows Babinet principle. Instruments measuring extinction with finite forward acceptance angle collect some diffracted light and report apparent efficiency below two. Acceptance angle must therefore accompany large-particle extinction claims.\n\nMie resonances occur when internal field builds up at multipole eigenfrequencies. Electric and magnetic modes of dielectric sphere produce peaks in scattering spectrum as radius or wavelength scans. High-index silicon nanoparticles use those resonances for structural colour without pigment [2]. Internal disorder broadens droplet resonances [6]. Anisotropic environment shifts metal-particle resonance [4]. Resonance quality factor depends index contrast and absorption. Reporting material dispersion, index against wavelength, is essential because resonance colour moves with both size and index.\n\nInterference between multipoles shapes directionality. Electric and magnetic dipole radiation can cancel backward and enhance forward, Kerker-type condition, or reverse with different phase. Polarizability expressions predict plasmonic and Mie resonance positions from dipole terms where applicable [7]. Nanowire ensembles show polarisation-dependent extinction through effective-medium Mie response [8]. Directional scattering design therefore engineers multipole phase, not only total cross section. Angular pattern is design variable in metasurfaces and structural colour.\n\nAbsorption and active particles test energy accounting. Extinction equals scattering plus absorption for passive particle. Gain medium can produce negative absorption and apparent paradoxes in Lorenz-Mie theory for active particles, examined by Kerker and co-workers [9]. Nonlinear Mie scattering at high intensity modifies index and resonance during illumination [10]. Those extensions warn that linear passive coefficients have domain. Intensity, gain, and heating must be stated when scattering measured under strong illumination, as in optical trapping and laser processing.\n\nSize distribution smooths resonances. Monodisperse spheres show oscillatory extinction against x; polydisperse ensemble averages oscillations away, leaving smooth spectrum. Aerosol and pigment distributions therefore look less resonant than single-particle theory. Inversion from spectrum to distribution is ill-posed without regularisation or multi-wavelength data. Bichromatic Mie measurement adds constraint for distribution sizing [3]. Reporting distribution width and shape is as important as mean radius. Mean size alone cannot reproduce ensemble extinction in resonance regime.\n\nNon-spherical particles depart from Mie solution. Spheroids, cylinders, aggregates, and coated spheres need T-matrix, discrete dipole, or coated-sphere extensions. Equivalent-sphere radius may fit extinction at one wavelength and fail angular pattern or polarisation. Dust, ice crystals, and nanowires are prominent non-spherical cases [8]. Mie table serves as reference and regime locator, not universal particle model. Shape assumption must be stated and tested against polarisation data where possible.\n\nMultipole order estimate guides computation. Number terms needed roughly x plus four x to one third plus two, Wiscombe criterion in Mie codes. At x 57, dozens terms contribute; at x 0.23, one dipole term suffices. Computational cost and resonance structure grow with x. Truncating series early in resonance regime creates false spectrum. Reporting code, term count, and index input is part of reproducible Mie calculation, especially for large or high-index particles where recurrence stability matters.\n\nCoated sphere extends solution to core-shell particles. Aerosol with sulfate coating on dust, droplet with insoluble nucleus, and nanoparticle with oxide shell each need layered coefficients. Resonance shifts with shell thickness and index. Equivalent homogeneous sphere may fit one wavelength and fail spectrum. Atmospheric ageing and nanoparticle synthesis both produce coatings. Stating core radius, shell thickness, and indices separately is necessary where coating present. Mie name alone does not specify particle structure.\n\nOptical force follows scattering momentum. Radiation pressure efficiency relates extinction and angular asymmetry parameter g, average cosine of scattering angle. Forward-peaked Mie scattering transfers less momentum per extinction than isotropic scattering. Optical trapping, aerosol photophoresis, and radiation pressure on dust depend that asymmetry. Reporting g alongside Q_ext completes momentum accounting. Total extinction alone cannot predict force or climate heating profile.\n\nNear-field enhancement accompanies resonance. Internal and surface fields at Mie resonance exceed incident field, enhancing absorption, nonlinear response, and Raman scattering. Nonlinear Mie scattering and hot-spot design exploit that enhancement [10]. Same resonance that colours particle can heat or chemically activate its surface. Reporting intensity and absorption is therefore coupled: resonance concentrates field where loss converts it to heat. Photothermal design optimises that conversion; structural colour minimises it."
+    },
+    {
+      "title": "Method",
+      "text": "Method evaluates size parameter and geometric cross section on radius grid at 550 nanometre wavelength in medium. Radii run 0.02 to 5 micrometres in eight steps. Regime assigned by x thresholds: below 0.3 Rayleigh approach, 0.3 to 2 transition, 2 to 20 Mie resonance, above 20 geometric approach. Extinction behaviour interpreted through limiting laws and multipole theory rather than full coefficient summation in tables. That choice keeps arithmetic transparent while regime conclusions follow exact theory [1, 5].\n\nSelection criteria follow visible-light applications. Radius 20 to 50 nanometres represents nanoparticles and fine aerosol. Radius 100 to 500 nanometres represents pigment, Mie-resonant silicon, and accumulation-mode aerosol. Radius 1 to 5 micrometres represents cloud droplets, coarse aerosol, and microparticles. Wavelength 550 nanometres is photopic centre and common remote-sensing band. Reader at other wavelength rescales x inversely with lambda; radius grid then shifts regime boundaries proportionally.\n\nThree checks guard arithmetic. First, x must double when radius doubles at fixed wavelength. Second, geometric cross section must quadruple when radius doubles. Third, radius near 0.088 micrometre gives x near one, marking dipole-to-multipole transition in visible light. All hold in tables. Fourth check uses extinction paradox: large-sphere extinction cross section approaches twice geometric, so 5 micrometre radius sphere extinction approaches about 157 square micrometres, not 78.5. That factor distinguishes Mie accounting from shadow intuition.\n\nUncertainty dominated by refractive index, distribution, and shape, not size-parameter arithmetic. Complex index dispersion moves resonances. Absorption damps peaks and adds heating. Polydispersity smooths oscillations. Non-sphericity changes polarisation and angular pattern. Those inputs must be measured or assumed explicitly per material system [8, 3, 2]. Tables therefore locate regime for stated radius and wavelength. Predicting spectrum requires Mie calculation with material index and distribution. Reporting those inputs is method, not supplementary detail.\n\nReporting protocol proposed here has six items. State radius or diameter explicitly. State wavelength in medium and size parameter. State complex refractive index and dispersion source. State size distribution width and shape assumption. State polarisation and scattering or acceptance angles. Distinguish measured extinction, calculated Mie efficiency, and limiting-law estimate. Claim carrying those items can be compared across aerosol, pigment, and nanoparticle literatures. Claim omitting index cannot.\n\nWavelength choice sensitivity is inverse scaling. Moving from 550 to 1100 nanometres halves x for every radius, shifting 500 nanometre particle from resonance x 5.7 to 2.86, still Mie but different multipole balance. Moving to 275 nanometres doubles x. Spectral measurement therefore scans regime for fixed particle. That scan is basis of size inversion: spectrum shape encodes radius through x variation. Index dispersion must be included because material response also changes with wavelength.\n\nDistribution width sensitivity was treated qualitatively because ensemble averaging depends shape. Narrow distribution preserves extinction oscillations; broad lognormal distribution smooths them. Bichromatic measurement constrains distribution moments [3]. Inversion reporting should state assumed distribution family and width, regularisation, and wavelength set. Otherwise retrieved mean radius is model artefact. Forward Mie calculation is exact for sphere; inverse problem is ill-posed without constraints. Distinguishing forward accuracy from inverse uniqueness is essential.\n\nLiterature selection spans founding solution, active-particle paradox, anisotropic resonance, droplet disorder, nonlinear scattering, nanowire ensemble, polarizability prediction, resonance review, bichromatic sizing, and structural-colour application. Each supports regime boundary or design use. That mapping prevents elementary size table from being credited with spectrum prediction it does not attempt.\n\nAcceptance and angular conventions were treated as part of method because extinction and pattern depend on them. Forward diffraction lobe width scales wavelength over radius, so detector field of view decides how much diffracted light counts as transmitted. Scattering angle, polarisation state, and detector solid angle therefore belong in data record alongside wavelength and radius. Mie calculation can integrate phase function over same acceptance for fair comparison. Omitting acceptance creates apparent efficiency differences that are instrument geometry, not particle physics."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Radius sweep crosses all regimes in visible light. Size parameter rises 0.23 at 20 nanometre radius, 0.57 at 50 nanometres, 1.14 at 100 nanometres, 2.86 at 250 nanometres, 5.71 at 500 nanometres, 11.4 at 1 micrometre, and 57 at 5 micrometres. Nanoparticles below 50 nanometres approach Rayleigh behaviour. Pigment and silicon particles near few hundred nanometres sit in resonance regime. Cloud droplets sit in geometric approach. One wavelength sweep thus explains why same theory covers blue sky, structural colour, and cloud whiteness with different limits.\n\nGeometric cross section grows radius squared, from 0.00126 square micrometres at 20 nanometres to 0.785 at 500 nanometres and 78.5 at 5 micrometres. Extinction cross section multiplies that area by efficiency Q. In Rayleigh regime Q tiny and rising x fourth, so extinction grows radius sixth. In resonance regime Q oscillates above two, extinction exceeds geometric area severalfold at peaks. In geometric regime Q approaches two. Size growth therefore changes both area and efficiency regime; extinction scaling exponent changes across table.\n\nResonance regime offers design leverage. Silicon nanoparticles radius near 100 to 200 nanometres support electric and magnetic resonances in visible, producing structural colour by size selection [2]. Changing radius tunes resonance wavelength; changing index or environment shifts it. Absorption low in silicon at longer visible wavelengths keeps resonances sharp enough for colour. Metal nanoparticles instead use plasmonic resonance with stronger absorption and heating. Material choice decides whether Mie resonance is colour, heat, or sensing signal.\n\nAerosol example shows climate relevance. Accumulation-mode particles radius 100 to 500 nanometres scatter visible sunlight efficiently per mass, x near one to six, extinction efficiency order unity to few. Smaller particles scatter weakly Rayleigh; larger particles settle faster and scatter forward strongly. Aerosol optical depth therefore weights size distribution through Mie efficiency, not mass alone. Remote-sensing retrieval inverts spectral extinction and angular scattering for distribution and index, with Mie forward model at core. Distribution assumption errors propagate into forcing estimates.\n\nDroplet example shows resonance smoothing. Water droplet radius 5 micrometres, x 57, extinction efficiency near two with ripple structure from interference and surface waves. Polydisperse cloud averages ripples, giving broadband white scattering and strong forward peak. Internal disorder and shape oscillation broaden single-droplet resonances [6]. Rainbow, glory, and corona phenomena arise from ray and wave interference in this size range, beyond total extinction table. Angular pattern carries droplet-size information exploited in cloud probes.\n\nPolarisation example distinguishes shape and multipoles. Rayleigh dipole scattering polarises strongly at ninety degrees. Mie resonance polarisation oscillates with angle and size. Nanowire ensembles show polarisation-dependent extinction from aligned non-spherical particles treated by Mie effective medium [8]. Measuring polarisation therefore tests sphere assumption. Aerosol lidar depolarisation identifies dust and ice non-sphericity. Reporting polarisation channel is essential; total intensity alone cannot separate size, shape, and index effects.\n\nActive and nonlinear examples bound linear theory. Gain particles can amplify scattered field and challenge extinction accounting [9]. Intense illumination drives nonlinear Mie scattering through index change [10]. Optical trapping forces depend multipole interference and resonance position. Those regimes require intensity and material nonlinear coefficients in report. Low-intensity linear Mie table remains baseline; departure with intensity diagnoses nonlinear or thermal effects. That baseline function mirrors other regime tables in this series.\n\nTaken together, results support hierarchy of interpretation. First compute x from radius and wavelength in medium. Then assign Rayleigh, resonance, or geometric regime. Then insert complex index and distribution into full Mie calculation where resonance matters. Then compare angular and polarisation pattern, not only extinction. Reversing order, by fitting radius with Rayleigh formula in resonance regime, manufactures wrong size. Size parameter discipline prevents that error across aerosol, pigment, and nanoparticle work.\n\nWorked pigment example applies regime logic. Titanium dioxide pigment radius near 125 nanometres, high index, x near 1.43 at 550 nanometres, sits in strong Mie scattering range optimised for opacity per mass. Smaller particles scatter less per particle; larger particles waste material and reduce number density. Pigment design optimises radius near half wavelength in medium divided by index factors. Table locates that optimum region; full Mie calculation with rutile index and distribution refines it. Paint opacity is Mie engineering.\n\nWorked aerosol retrieval example shows inversion risk. Spectral extinction falling with wavelength could indicate small Rayleigh particles or distribution tail of larger Mie particles. Angular scattering and polarisation break degeneracy. Assuming monodisperse spheres when distribution broad biases retrieved radius. Bichromatic and multi-angle data constrain moments [3]. Climate forcing estimate then depends retrieval assumptions as well as measured optical depth. Reporting forward model and distribution prior is part of forcing uncertainty.\n\nWorked structural-colour example uses resonance tuning. Silicon nanoparticle radius increase red-shifts Mie resonance, printing colour by size selection rather than pigment [2]. Substrate, spacing, and distribution broaden or shift colour through coupling. Design must simulate array, not isolated sphere alone, for final gamut. Isolated Mie table gives starting radius; collective effects refine. That hierarchy, single-particle resonance then array coupling, mirrors other photonic design workflows.\n\nFailure-mode diagnosis uses scaling tests. Extinction spectrum proportional wavelength minus fourth indicates Rayleigh regime. Oscillatory spectrum indicates narrow distribution in Mie regime. Flat extinction with forward peak indicates large particles. Strong depolarisation indicates non-sphericity. Absorption band indicates material loss or plasmon. Each signature points to different model: dipole, full Mie, geometric plus diffraction, T-matrix, or complex-index calculation. Table null expectations make diagnosis quantitative.\n\nRadiation-force example joins extinction and asymmetry. Large droplet Q_ext near two but scattering strongly forward, asymmetry g near 0.85, so radiation pressure efficiency Q_ext minus g Q_sca is far below two. Small Rayleigh particle g near zero, pressure efficiency near scattering efficiency. Optical trapping and aerosol levitation calculations need angular pattern, not extinction alone. Mie coefficients supply both. Reporting g with Q values completes force and climate-scattering description.\n\nSensitivity to index contrast can be illustrated. Water droplet in air, index ratio near 1.33, shows broad Mie oscillations and rainbow features. Silicon sphere in air, index near 3.5 in visible with dispersion, shows sharper multipole resonances at smaller x. Air bubble in water, index ratio below one, scatters strongly with different angular pattern. Same radius table, three spectra. Index ratio, not radius alone, sets resonance sharpness and internal field. Material data are inseparable from size data in Mie work.\n\nEnsemble extinction example shows distribution smoothing numerically in concept. Monodisperse 500 nanometre spheres show Q_ext peak above three at resonance wavelength and trough near one nearby. Lognormal distribution width thirty percent averages peak and trough toward Q near two across spectrum. Colour saturation falls, opacity broadband rises. Pigment and structural-colour manufacturing therefore control distribution width as tightly as mean radius [2]. Reporting width explains why laboratory monodisperse colour rarely survives production unchanged.\n\nAcceptance-angle example quantifies extinction paradox in instruments. Large droplet Q_ext approaches two when all forward diffraction is excluded from detector. Detector accepting forward lobe within few degrees collects diffracted half, apparent Q approaches one. Same particles, different instrument geometry, factor-two extinction difference. Transmissometer and lidar specifications must state field of view. Climate optical depth retrieval accounts forward scattering through phase function and asymmetry parameter, not raw extinction alone.\n\nDesign pre-registration follows table logic. Before synthesising particles, choose target resonance wavelength, estimate radius from x and index, specify distribution width tolerable for colour saturation, and plan spectrum plus angular measurement. If distribution cannot be narrowed, broadband opacity rather than saturated colour is realistic goal. That advance specification prevents post hoc colour labelling and aligns synthesis with optical function [2].\n\nComparison with grating and thin-film colour clarifies niche. Mie structural colour is angle-tolerant when particles disordered, unlike grating rainbow or thin-film iridescence. Pigment colour is absorption-based and broadband. Mie resonance colour is scattering-based and size-tuned. Application requirements for angle dependence, durability, and gamut decide technology. Table regime locates particle size; array and substrate simulation decides final appearance [2].\n\nFinal sensitivity comparison joins levers in one budget. Starting radius 50 nanometres at 550 nanometres, x 0.57, scattering weak and dipole-like. Doubling radius to 100 nanometres doubles x to 1.14 and moves into resonance onset, extinction grows far faster than geometric area. Doubling again to 200 nanometres, x 2.28, multipole resonance strengthens colour or opacity. Doubling wavelength instead halves x and can move same particle back toward Rayleigh. Radius and wavelength are reciprocal levers through x; index contrast decides resonance sharpness at given x. Reporting both levers completes scattering budget.\n\nObservational checklist for scattering measurement follows table. Record wavelength in medium, radius definition and distribution, complex index source, shape and coating, polarisation, scattering angles, detector acceptance, and intensity regime. Compute x and assign regime before fitting. Compare extinction spectrum and angular pattern with Mie forward model. That sequence separates size, material, shape, and instrument geometry in aerosol, pigment, and nanoparticle data alike [3].\n\nNumerical example with medium index shows convention importance. Sphere radius 100 nanometres in water, wavelength in medium about 413 nanometres for vacuum 550, gives x about 1.52 rather than 1.14 in air. Resonance assignment shifts appreciably. Particle sizing in liquid that inserts vacuum wavelength into x underestimates size parameter by medium index. Reporting wavelength convention prevents that systematic error in biomedical and colloidal optics.\n\nThat design corner also defines simulation benchmark protocol. Compute Mie coefficients with measured index and distribution, compare extinction spectrum and angular pattern, vary radius and width sensitivity, then add substrate or array coupling. Passing single-particle benchmark earns trust for ensemble colour or aerosol retrieval. Failing it localises index, distribution, or shape modelling before application claims are made [2, 3].\n\nThat benchmark protocol also defines laboratory reporting standard. Spectrum, angular pattern, polarisation, index source, distribution measurement, and Mie code settings should be archived together. Later designers can then extract resonance radius and width for their material instead of borrowing colour from incompatible substrate or ensemble [2, 3].\n\nClosing sensitivity comparison gathers design levers together. Starting radius 100 nanometres at 550 nanometres, x 1.14, resonance onset. Doubling radius moves x to 2.28 and strengthens multipole structure. Halving wavelength does same through x. Raising index contrast sharpens resonance at fixed x. Broadening distribution smooths spectrum without changing mean x. Radius, wavelength, index, and distribution are distinct levers; reporting which lever design pulled completes scattering budget.\n\nObservational record for scattering experiment should archive spectrum, angular pattern, polarisation, index source, distribution, and acceptance geometry together. Later analysis can then test Mie forward model without reconstructing instrument conditions from memory. That archive discipline separates particle physics from measurement geometry in aerosol, pigment, and nanoparticle data [3].\n\nThat archive also defines benchmark protocol for Mie codes. Input index, distribution, wavelength, angles, and acceptance; output extinction, scattering, absorption, asymmetry, and polarisation; compare limiting regimes. Passing benchmark earns trust for resonance design and aerosol retrieval."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Mie scattering crosses Rayleigh, resonance, and geometric regimes as size parameter grows. At 550 nanometres, radius 20 nanometres gives x 0.23, 500 nanometres gives 5.71, and 5 micrometres gives 57. Extinction efficiency rises as x fourth in Rayleigh limit, oscillates above two in resonance regime, and approaches two for large spheres. Those numbers summarise quantitative content and regime boundaries.\n\nContribution is reporting discipline grounded in size parameter. State radius definition, wavelength in medium, complex index, distribution, shape, polarisation, and angles. Distinguish limiting-law estimate from full Mie calculation. Each rule answers documented failure mode, from active-particle accounting [9] through disorder-broadened resonance [6], nonlinear intensity effects [10], nanowire polarisation [8], to structural-colour design [2].\n\nFuture work should extend tables to coated and non-spherical particles, absorbing and high-index materials with measured dispersion, and distribution inversion benchmarks. Bichromatic and multi-angle measurements need forward-model uncertainty budgets [3]. Structural-colour printing needs resonance design under distribution and substrate effects [2]. Each direction retains size-parameter regime logic while adding material and geometry complexity.\n\nFor practitioner, message compresses to three rules. Compute x before choosing scattering formula. Insert complex index before predicting resonance colour or extinction. Report distribution and angles before inverting size. Sphere radius relative to wavelength decides scattering world; Mie theory maps that world exactly when inputs are honest.\n\nLimitations bound account. Homogeneous sphere, linear passive material, and single-particle scattering define table domain. Coating, shape, aggregation, distribution, substrate coupling, gain, and nonlinear intensity each modify spectrum [4, 5, 6, 9, 10]. Tables locate regime and limiting behaviour, not certified spectrum. Departures documented with index, distribution, and angles identify richer optical physics. That baseline function is proper use of exact sphere solution.\n\nTeaching value is broad. Mie scattering joins Maxwell equations, multipoles, colour, aerosol climate, pigment opacity, and nanoparticle design in one size parameter. Students who compute x and assign regime learn when dipole or geometric intuition fails. Researchers invert spectra and design resonances with same parameter. Few optical theories serve atmosphere, materials, and instrumentation so directly.\n\nExperimental checklist summarises discipline. State radius definition and distribution. Compute x at wavelength in medium. State complex index and dispersion source. State shape, coating, polarisation, scattering and acceptance angles. Distinguish measured extinction, Mie calculation, and limiting-law estimate. Compare angular pattern where available. That sequence applies to aerosol, pigment, droplet, nanoparticle, and cell scattering with appropriate model extensions. It turns scattered light into comparable evidence about particles.\n\nBroader significance closes account. Mie solution showed Maxwell equations predict colour, opacity, resonance, and angular pattern of spheres exactly, from colloidal gold to silicon structural colour [1, 2]. Aerosol climate, paint, cloud optics, and particle sizing still run on that solution. Keeping size parameter, index, and distribution explicit preserves its predictive power in modern materials and atmosphere research.\n\nFinal rule concerns language. Calling every particle scattering Mie scattering empties term. Claim requires size parameter regime, sphere or stated extension, complex index, and distribution. Rayleigh, resonance, geometric, non-spherical, and nonlinear cases differ. Distinguishing them is design-critical. Quantitative account here supplies tests. Used consistently, they keep century-old solution precise in nanoparticle, aerosol, and droplet optics.\n\nScale first, label second ordering summarises method. Compute x, assign regime, insert index and distribution, calculate multipoles where needed, compare angular pattern, then claim size or colour. Tables are tools for that ordering, from 20 nanometre nanoparticle to 5 micrometre droplet. Used before measurement they choose wavelength and angles. Used after measurement they discipline inversion. Either way, radius relative to wavelength must appear in numbers.\n\nReaders retaining one relation should retain x equals two pi radius over wavelength in medium, with extinction cross section Q_ext times geometric area. That structure contains regime, scaling, and paradox factor in one line. Complex index, distribution, shape, and angles refine it. Specifications respecting that structure will be quantitatively honest. Specifications applying Rayleigh or geometric law in resonance regime will eventually be corrected by spectrum itself.\n\nThose tools are deliberately elementary. Size parameter, geometric area, limiting efficiencies, and regime thresholds require no Mie code, yet capture where code is mandatory and what it must reproduce. Advanced calculation adds multipoles, coating, shape, and distribution. It does not replace regime identification. Field spanning aerosol climate to structural colour must keep x and index visible, or spectra cannot accumulate into comparable knowledge.\n\nSize parameter decides regime, complex index decides spectrum, distribution decides ensemble smoothness, angles decide observed pattern. Those four statements summarise Mie engineering. Keeping them explicit preserves predictive power across aerosol, pigment, droplet, and nanoparticle applications [1, 2, 3].\n\nThat discipline is deliverable alongside regime table, ready for particle design, sizing inversion, climate optics, and critical reading of scattering claims.\n\nBenchmark first, size claim second ordering summarises method. Size parameter, regime assignment, index and distribution input, multipole calculation, angular comparison, and inversion uncertainty form sequence from table to trustworthy particle characterisation in design and measurement.\n\nRayleigh dipole, Mie resonance, geometric diffraction: progression is table in words. Designing particle radius, material, and distribution around progression is practical deliverable of this account for optics, atmosphere, and materials alike.\n\nAvailable scattering, observed extinction, and retrieved size are distinct quantities. Mie coefficients predict first, instrument geometry filters second, inversion assumptions produce third. Keeping distinctions explicit prevents exact forward theory from lending false certainty to ill-posed size retrieval [3].\n\nSize parameter, complex index, distribution, and angles reported together make Mie scattering predictable.\n\nThose distinctions guide future research. Distribution-aware inversion benchmarks, coated and non-spherical extensions, measured index dispersion libraries, and array-coupled resonance design will convert regime table into certified optical design charts [2, 3]. Nonlinear and active scattering need intensity-specific models [9, 10]. Coordinated progress turns Mie solution from exact sphere theory into predictive engineering across atmosphere, colour, and sensing.\n\nResonance radius, low-loss material, narrow distribution, and controlled environment form efficient structural-colour corner. Designing toward that corner, and reporting departure from it, is practical deliverable of this account.\n\nBenchmark first, colour or size claim second ordering summarises method. Size parameter, regime, index, distribution, multipole calculation, and angular comparison form sequence from table to trustworthy Mie interpretation in design and measurement.\n\nResonance size, material index, narrow distribution, and angular measurement form complete Mie account. Keeping x convention and ensemble status explicit preserves that account across aerosol, pigment, droplet, and nanoparticle systems.\n\nSize relative to wavelength decides scattering world; Mie theory maps it exactly when inputs are honest.\n\nReport x, index, distribution, and angles; respect resonance regime.\n\nThat reporting set is deliverable alongside regime table for particle design, aerosol retrieval, structural colour, and critical reading of scattering claims across optics and atmospheric science.\n\nRadius and wavelength set x, index sets resonance, distribution sets ensemble, angles set observation. Reporting those four quantities is complete discipline recommended here for every Mie scattering claim, from aerosol optical depth to structural-colour print.\n\nThat discipline is deliverable alongside regime table for design, retrieval, and teaching across optics and atmospheric science.\n\nRegime, index, distribution, and observation geometry together decide Mie spectrum. Reporting all four makes scattering predictable across nanoparticle colour, aerosol extinction, droplet optics, and particle sizing.\n\nThat four-part reporting set is deliverable alongside regime table for design, retrieval, and teaching.\n\nArchive discipline preserves Mie predictive power across instruments and decades, from colloidal colour to structural-colour printing.\n\nBenchmark first, spectrum claim second ordering summarises method for Mie design and retrieval.\n\nSize parameter, index, distribution, and geometry reported together make Mie scattering engineering-ready.\n\nThat reporting set completes regime table for design and teaching.\n\nResonance respected, Mie scattering becomes predictable colour and extinction.\n\nPredictable spectrum follows disciplined Mie reporting.\n\nReport x and index; respect resonance.\n\nThat discipline makes Mie engineering-ready.\n\nPredictable colour follows disciplined reporting.\n\nReport size parameter and material index together.\n\nResonance respected, spectrum becomes predictable.\n\nPredictable extinction follows Mie discipline."
+    }
+  ],
+  "slug": "mie-scattering-sphere-size-parameter-resonance-extinction-efficiency",
+  "tables": [
+    {
+      "caption": "Size parameter and regime by sphere radius at 550 nm",
+      "rows": [
+        [
+          "Sphere radius (micrometre)",
+          "Size parameter x at 550 nm",
+          "Geometric cross section (um2)",
+          "Regime"
+        ],
+        [
+          "0.02",
+          "0.23",
+          "0.001257",
+          "Rayleigh"
+        ],
+        [
+          "0.05",
+          "0.57",
+          "0.007854",
+          "transition"
+        ],
+        [
+          "0.1",
+          "1.14",
+          "0.03142",
+          "transition"
+        ],
+        [
+          "0.25",
+          "2.86",
+          "0.1963",
+          "Mie resonance"
+        ],
+        [
+          "0.5",
+          "5.71",
+          "0.7854",
+          "Mie resonance"
+        ],
+        [
+          "1",
+          "11.42",
+          "3.142",
+          "Mie resonance"
+        ],
+        [
+          "2",
+          "22.85",
+          "12.57",
+          "geometric approach"
+        ],
+        [
+          "5",
+          "57.12",
+          "78.54",
+          "geometric approach"
+        ]
+      ],
+      "source": "Author calculations from size parameter definition"
+    },
+    {
+      "caption": "Scattering regimes by size parameter",
+      "rows": [
+        [
+          "Regime",
+          "Size parameter x",
+          "Extinction efficiency behaviour",
+          "Angular pattern"
+        ],
+        [
+          "Rayleigh",
+          "x << 1",
+          "Q_sca proportional to x^4",
+          "Dipole, symmetric"
+        ],
+        [
+          "Mie resonance",
+          "x about 1 to 20",
+          "Oscillatory, peaks above 2",
+          "Forward lobe grows"
+        ],
+        [
+          "Geometric",
+          "x >> 20",
+          "Q_ext approaches 2",
+          "Strong forward diffraction"
+        ]
+      ],
+      "source": "Author regime interpretation from Lorenz-Mie limiting behaviour"
+    }
+  ],
+  "title": "Mie scattering by spheres: size parameter, resonances and extinction efficiency"
+}
