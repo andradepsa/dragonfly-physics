@@ -1,0 +1,290 @@
+{
+  "abstract": "A bottle dynamo pressed against a wet bicycle tyre can spin slower than the road speed suggests. The objective of this article is to audit how roller slip changes lamp power and mechanical drag. The method is a declared invented composite model of a permanent magnet bottle dynamo, a resistive lamp load and four slip states. Electromagnetic induction gives an electromotive force proportional to the effective roller speed. Inductive reactance also rises with that speed, so lamp current approaches a ceiling instead of growing without limit. Results show that severe slip of 30 percent cuts lamp power by 34 percent at 2.5 metres per second. The same severe slip cuts lamp power by only 9 percent at 8 metres per second. Mechanical drag behaves differently, rising from 6.05 watts to 6.96 watts at 5 metres per second under severe slip. Efficiency therefore falls from 55.1 percent to 39.3 percent at that cruising speed. The conclusion is that wet roller slip matters most on slow climbs, exactly where lamp power is already scarce. At cruising speed the rider mainly pays extra drag for a lamp that inductive saturation partly protects. Cleaning the roller, checking spring pressure and avoiding a polished tyre band follow directly from the audit.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the bicycle, dynamo, tyre and lamp are a declared invented composite teaching scenario, and no real product was tested.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Effective roller drive speed: u = v(1-s); at v=5 m/s, dry u=4.90 m/s and severe slip u=3.50 m/s",
+    "Induced electromotive force: E = 3.6u volts; dry cruising E=17.64 V, severe slip E=12.60 V",
+    "Electrical frequency and reactance: f = 63.66u hertz, X = 6.0u ohms, from L=15 millihenries and four pole pairs",
+    "Lamp current: I = E/sqrt(16^2+X^2); dry cruising I=17.64/sqrt(256+864.36)=0.527 A",
+    "Lamp power: P_lamp = 12I^2 = 3.33 W dry at 5 m/s, and 2.73 W under severe slip",
+    "Mechanical input: P_mech = (P_lamp+P_coil+P_core)/(0.80(1-s)) = (3.333+1.111+0.297)/0.784 = 6.05 W dry",
+    "Efficiency: eta = P_lamp/P_mech = 55.1 percent dry at 5 m/s, falling to 39.3 percent under severe slip",
+    "Current ceiling: I tends to 3.6/6.0 = 0.60 A at high speed, so lamp power tends to 12*0.60^2 = 4.32 W"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "bottle dynamo",
+    "roller slip",
+    "wet tyre friction",
+    "lamp power",
+    "electromagnetic induction",
+    "mechanical drag"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:57:32Z",
+  "references": [
+    {
+      "authors": "Denham, A.",
+      "database": "cyclingabout",
+      "source": "CyclingAbout",
+      "source_site": "https://www.cyclingabout.com/",
+      "title": "Dynamo Hub Power and Drag Testing: SON vs Shutter Precision vs Shimano",
+      "url": "https://www.cyclingabout.com/dynamo-hub-power-drag-testing-schmidt-son-shutter-precision-shimano/",
+      "year": 2025
+    },
+    {
+      "authors": "Griffiths, D. J.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Introduction to Electrodynamics",
+      "url": "https://doi.org/10.1017/9781009397735",
+      "year": 2024
+    },
+    {
+      "authors": "Pyrhönen, J.; Jokinen, T.; Hrabovcová, V.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Design of Rotating Electrical Machines",
+      "url": "https://doi.org/10.1002/9781118701591",
+      "year": 2014
+    },
+    {
+      "authors": "Wilson, D. G.; Papadopoulos, J.",
+      "database": "mit press",
+      "source": "MIT Press",
+      "source_site": "https://mitpress.mit.edu/",
+      "title": "Bicycling Science",
+      "url": "https://mitpress.mit.edu/",
+      "year": 2004
+    },
+    {
+      "authors": "Boldea, I.; Nasar, S. A.",
+      "database": "taylor francis",
+      "source": "CRC Press",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Electric Drives",
+      "url": "https://www.tandfonline.com/",
+      "year": 2010
+    },
+    {
+      "authors": "Kumar, S.; Pahuja, R.",
+      "database": "iieta",
+      "source": "Instrumentation Mesure Métrologie",
+      "source_site": "https://www.iieta.org/",
+      "title": "Eco-Friendly Power Generator Cum Fitness Analyzer",
+      "url": "https://doi.org/10.18280/i2m.190102",
+      "year": 2020
+    },
+    {
+      "authors": "Ahmed, N.; Araf, A. U.; Rakeen, S. M. A.",
+      "database": "majlesi journal of electrical engineering",
+      "source": "Majlesi Journal of Electrical Engineering",
+      "source_site": "https://mjee.isfahan.iau.ir/",
+      "title": "A Multi-Input Single-Ended Primary Inductor Converter (SEPIC): Performance Analysis for Hybrid Sources of Renewable Energy",
+      "url": "https://doi.org/10.30486/mjee.2024.1995734.1247",
+      "year": 2024
+    },
+    {
+      "authors": "Gieras, J. F.",
+      "database": "taylor francis",
+      "source": "CRC Press",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Permanent Magnet Motor Technology: Design and Applications",
+      "url": "https://www.tandfonline.com/",
+      "year": 2010
+    },
+    {
+      "authors": "Alexander, C. K.; Sadiku, M. N. O.",
+      "database": "mcgraw hill",
+      "source": "McGraw Hill",
+      "source_site": "https://www.mheducation.com/",
+      "title": "Fundamentals of Electric Circuits",
+      "url": "https://www.mheducation.com/",
+      "year": 2017
+    },
+    {
+      "authors": "Fitzgerald, A. E.; Kingsley, C.; Umans, S. D.",
+      "database": "mcgraw hill",
+      "source": "McGraw Hill",
+      "source_site": "https://www.mheducation.com/",
+      "title": "Electric Machinery",
+      "url": "https://www.mheducation.com/",
+      "year": 2014
+    },
+    {
+      "authors": "Chapman, S. J.",
+      "database": "mcgraw hill",
+      "source": "McGraw Hill",
+      "source_site": "https://www.mheducation.com/",
+      "title": "Electric Machinery Fundamentals",
+      "url": "https://www.mheducation.com/",
+      "year": 2012
+    },
+    {
+      "authors": "Pacejka, H. B.",
+      "database": "elsevier",
+      "source": "Butterworth-Heinemann",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Tire and Vehicle Dynamics",
+      "url": "https://www.sciencedirect.com/",
+      "year": 2012
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A bottle dynamo is a small generator with a rubber or knurled roller. A spring arm presses that roller against the sidewall of a bicycle tyre. When the wheel turns, friction spins the roller and the magnet inside. The lamp then brightens as the rider pedals faster [1]. On a dry road the arrangement feels almost direct. The roller seems locked to the tyre, and speed alone appears to set brightness. Rain breaks that simple picture. Water, road grit and a polished sidewall let the roller creep or skid. The bicycle may travel at one speed while the generator shaft turns at another. This article audits that gap between road speed and roller speed.\n\nThe problem is easy to state and harder to judge by eye. A rider in rain sees a dimmer lamp and naturally blames the wet contact. Yet a dynamo is not a fixed voltage battery. Its induced voltage rises with shaft speed, and its internal reactance rises too [2][3]. Those two rises partly cancel in the lamp circuit. A large percentage loss of roller speed may therefore cause a smaller percentage loss of lamp power. The opposite can happen at low speed, where reactance is still modest. There, losing roller speed moves the machine down the steep part of its output curve. The research question is where the crossover sits, and what the rider pays in drag while it happens.\n\nThat question matters for ordinary night riding rather than laboratory records. Bottle dynamos survive because they are cheap, repairable and independent of batteries. They also ask the tyre to act as a transmission belt. Every watt delivered to the lamp must cross a small, dirty contact patch [4]. If that patch slips, some mechanical work becomes heat and wear at the sidewall. The rider may then pedal harder for less light, which is the worst of both trades. Knowing whether the penalty appears as dimness, drag or both changes the remedy. More spring pressure helps one failure and can worsen tyre wear in another. A cleaner roller helps only if contamination, not saturation, is the binding limit.\n\nPublished dynamo testing usually reports hub machines under controlled loads [1][5]. Hub dynamos remove the tyre contact, so their drag curves cannot answer the wet roller question. Bench work on bicycle generators confirms the current source character of small permanent magnet machines [6][7]. Textbook treatments explain induction, reactance and rotating machines in general terms [2][3][8]. The gap is a transparent account that joins those pieces at the tyre surface. This article fills that gap with a declared composite model, not with a claim about one commercial product. Its contribution is a checkable slip audit that separates lamp power, coil loss, core loss and contact dissipation. The novel element is the speed dependent split between optical penalty and pedalling penalty.\n\nThe catalogue theme behind the audit is the bicycle dynamo headlamp brightening with pedalling. The angle chosen here is narrower and, for a rainy commute, more useful. Instead of asking why brightness rises with speed, the audit asks how much of that rise survives a wet sidewall. Four slip states are compared across five road speeds. Dry contact, damp contact, wet contact and severe slip are treated as declared scenarios. No scenario is presented as a measurement of a named tyre or roller. Each number can be recomputed from the equations and inputs stated in the Approach section. That discipline keeps the argument honest where real contact behaviour is messy.\n\nA first result can be previewed without spoiling the calculation. At a slow climbing speed, severe slip is mainly a lighting problem. Lamp power falls by about one third, from 1.98 watts to 1.30 watts. At a fast cruising speed, severe slip is mainly an efficiency problem. Lamp power falls by less than one tenth, while mechanical input rises by about one quarter. The lamp is protected by inductive saturation, but the legs are not protected at all. That asymmetry is the central finding of the audit. It also explains why riders can disagree about wet dynamos. A slow rider reports a lamp that nearly dies in rain. A fast rider reports a lamp that looks fine and legs that feel robbed. Both reports can be true on the same machine.\n\nThe article proceeds in the standard theoretical order. The Theoretical Background section sets out induction, reactance, contact creep and energy accounting. The Approach section declares every composite input and the order of calculation. Development and Discussion then reads the speed table, the sensitivity table and the practical remedies. The Conclusion restates the objective, method, results and conclusion in compact form. Citations follow each borrowed idea, while invented inputs are labelled as invented. Nothing in the model depends on a hidden spreadsheet or an unnamed product test.\n\nA short historical note explains why this transmission survived so long. Early bicycle lamps burned oil or acetylene and demanded constant attention [4]. Electric lighting removed the flame but needed a power source that never ran flat. The bottle dynamo answered that need with parts any village mechanic could service. Its weakness was accepted because the alternative, carrying charged batteries, was worse. Modern batteries and diode lamps have changed that trade for many riders [1]. Yet the bottle dynamo remains on school bicycles, utility bicycles and older touring machines. Understanding its wet weather behaviour is therefore not nostalgia. It is maintenance knowledge for machines still in daily service, often ridden by people with the smallest budgets. An audit that costs nothing and needs only arithmetic fits that reality well."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Faraday's law is the starting point for every dynamo, bottle or hub. The induced electromotive force equals the negative rate of change of magnetic flux linkage [2]. In a bottle dynamo, a permanent magnet rotor spins beside a fixed coil. Each passing pole pair reverses the flux through that coil. The output is therefore alternating current, not direct current. Its frequency is the roller rotation frequency multiplied by the number of pole pairs. Open circuit voltage amplitude grows approximately in proportion to that frequency [3][8]. Double the shaft speed and, before saturation of the iron, the induced voltage roughly doubles. That proportionality is the first half of the wet weather story.\n\nThe second half is the coil's own inductance. A changing current in the coil creates a flux that opposes the change, as Lenz's law requires [2][9]. In alternating current terms the coil presents inductive reactance, written X equals 2 pi f L. Reactance grows in direct proportion to frequency, and hence to shaft speed [9]. The lamp circuit therefore contains two speed dependent quantities pulling in opposite directions. Induced voltage rises with speed, which tends to raise current. Reactance also rises with speed, which tends to cap current. At high speed the ratio of the two approaches a constant. That constant is the short circuit current ceiling of the machine [3][10].\n\nThis behaviour makes a small dynamo resemble a current source more than a voltage source. Bench studies of bicycle generators repeatedly find output power flattening at higher speed [6][7]. A nominal rating such as 6 volts and 3 watts describes one operating point, not a promise at every speed [1]. Below that point the lamp is starved and brightness is very speed sensitive. Above that point extra speed buys little extra current through a fixed resistive load. It can still raise open circuit voltage sharply if the lamp disconnects. That is why overvoltage protection appears in some dynamo lighting systems [7]. For the present audit, the key point is the flattening itself. Flattening is what shields lamp power from moderate roller slip at cruising speed.\n\nRotating machine theory adds the loss terms that a simple circuit diagram hides. Coil resistance converts part of the generated power into heat in the winding [10][11]. Iron in the magnetic circuit adds hysteresis and eddy current loss, grouped here as core loss [3][8]. Bearings and the roller mounting absorb a further share before any electricity appears [4]. Permanent magnet machines avoid excitation loss, which suits a bicycle, but they cannot be switched off magnetically [8]. Even with the lamp disconnected, a spinning bottle dynamo keeps some magnetic and bearing drag. Published hub tests show the same ordering, with loaded drag several times the unloaded drag [1][5]. A credible audit must therefore track mechanical input, not only lamp watts.\n\nThe tyre contact is a friction transmission, and friction transmissions creep before they skid. Tyre mechanics distinguishes creep, where surface speeds differ slightly under load, from gross sliding [12]. A bottle dynamo roller is small, hard and pressed into a curved, deforming sidewall. Its contact patch is tiny compared with the patch that carries the rider. Water lowers the available friction and can also lubricate the knurling that should bite the rubber [12]. Grit can either restore grip or grind the sidewall, depending on particle size and pressure. Spring force, roller alignment and sidewall texture all move the slip fraction. Because those influences interact, this audit treats slip as a declared scenario variable. It does not pretend to predict slip from rainfall rate or tyre brand.\n\nSlip has a precise meaning in the model. The slip fraction s is the share of tyre surface speed lost at the contact. Effective roller drive speed u equals road speed v multiplied by one minus s. A dry scenario uses s equal to 0.02, representing ordinary creep. Damp contact uses 0.08, wet contact uses 0.18 and severe slip uses 0.30. Those values are invented composite bounds chosen to span plausible behaviour. They are not measurements, and the article never presents them as measurements. Their purpose is to show how sensitive lamp power and drag are if slip reaches each level. Sensitivity analysis of that kind is standard when a contact parameter is uncertain [4][12].\n\nEnergy accounting closes the theory. Mechanical power at the tyre must supply lamp power, coil heat, core loss, bearing loss and slip dissipation. Slip dissipation is the part destroyed at the contact because the two surfaces move at different speeds [12]. If shaft power is P and slip is s, the tyre must supply roughly P divided by one minus s. The difference is heat and wear at the sidewall. This term is why efficiency can fall even when lamp power barely moves. At cruising speed the generator still demands nearly the same shaft power. The contact then taxes that demand by the slip factor. The rider feels the tax, while the lamp, protected by saturation, shows little change. That mechanism, stated here in words, is quantified in the Development section.\n\nTwo limiting cases sanity check the theory before any table is trusted. At standstill, induced voltage is zero and the lamp is dark, whatever the slip fraction [2]. At very high shaft speed, current tends to the ceiling set by voltage constant over reactance constant [3][9]. Lamp power then tends to a fixed ceiling through a fixed load. Between those limits lies the useful riding range, roughly 2.5 to 8 metres per second. The audit concentrates there, where a commuter actually rides. It also keeps the load resistive, matching the classic filament lamp and the standard test resistor [1]. Modern light emitting diode lamps rectify and regulate, which changes details but not the slip mechanism. That boundary is declared openly rather than hidden in the numbers.\n\nA note on waveform keeps the circuit model honest. Real bottle dynamo output is not a perfect sine wave, because claw poles and slotted iron distort the flux [8][6]. Root mean square quantities absorb that distortion into the declared constants. The voltage constant and reactance constant are therefore effective values, not pure geometry. Saturation of the iron at high current bends both constants slightly downward. That bending strengthens the current ceiling rather than weakening it. Temperature acts in the opposite direction on the magnet, reducing flux as the machine warms. Copper resistance rises with temperature at the same time [9][11]. The sensitivity cases cover those drifts through the magnet and hot coil perturbations. No separate thermal model is needed for the slip question. What matters is that every drift is smaller than the saturation effect itself."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite model, built for audit rather than product ranking. One representative bottle dynamo, one bicycle and one resistive lamp load are specified completely. Every input is stated in this section, and every result follows from the listed equations. A reader with a hand calculator can reproduce each table entry. That reproducibility is the selection criterion for the model form. More elaborate magnetic finite element analysis would hide the slip mechanism behind geometry that nobody supplied [3][8]. The simple circuit model keeps cause and effect visible, which suits a theoretical audit. Where the model simplifies, the simplification is named in plain language.\n\nThe composite bicycle travels at road speeds of 2.5, 4, 5, 6 and 8 metres per second. Those speeds correspond to 9, 14.4, 18, 21.6 and 28.8 kilometres per hour. They span a slow climb, urban cruising and a fast descent on the flat. The dynamo roller has a radius of 0.01 metres and eight magnetic poles. Eight poles mean four pole pairs, a common bottle dynamo arrangement [6]. Effective drive speed u sets roller rotation, and frequency follows as 63.66 times u hertz. At u equal to 4.9 metres per second, frequency is about 312 hertz. That high frequency, compared with a hub dynamo, is a direct consequence of the small roller. It also explains why a modest inductance produces large reactance in this machine.\n\nElectrical inputs are chosen to reproduce the familiar nominal operating point. Open circuit electromotive force is E equals 3.6 times u volts, root mean square. Inductive reactance is X equals 6.0 times u ohms. That reactance corresponds to an inductance of 15 millihenries at the stated frequency relation [9]. Coil resistance is 4 ohms, representing a small wound stator. Lamp load resistance is 12 ohms, the standard resistor for a 6 volt, 3 watt system [1]. Total circuit resistance is therefore 16 ohms. Current is E divided by the square root of 16 squared plus X squared. Lamp power is 12 times current squared, and coil heat is 4 times current squared [10][11].\n\nThose constants place the nominal point where riders expect it. At a road speed of 4 metres per second with dry contact, u equals 3.92 metres per second. Current is 0.496 amperes and lamp voltage is 5.95 volts. Lamp power is 2.95 watts, essentially the nominal 3 watts. The model is therefore anchored to the rating printed on real dynamos [1][6]. It is not tuned to make slip look dramatic. If anything, the anchor is conservative, because many bottle dynamos reach nominal output later. A weaker machine would show larger low speed penalties than the ones reported here. That direction of bias is worth remembering when reading the slow speed rows.\n\nLoss inputs complete the mechanical side of the audit. Core loss is declared as 0.15 plus 0.03 times u watts. At cruising drive speed that gives about 0.30 watts, a modest iron loss for a small machine [3]. Bearing and mounting loss are represented by a shaft factor of 0.80. In words, the shaft must receive the electrical and core total divided by 0.80. Slip then taxes that shaft demand by one over one minus s, as tyre mechanics requires [12]. Mechanical input power is the final quotient. Drag force is mechanical power divided by road speed. Efficiency is lamp power divided by mechanical input power. Each definition is elementary, and together they prevent double counting [4][11].\n\nThe calculation procedure has five steps, applied identically to every scenario. Step one converts road speed and slip fraction into effective drive speed. Step two computes induced voltage and reactance from that drive speed. Step three computes current, lamp power and coil heat from the circuit equation. Step four adds core loss and applies the shaft and slip factors. Step five derives drag force, efficiency and percentage change against the dry case. The sample is the full grid of five speeds and four slip states. Inclusion and exclusion are simple: every grid cell is reported, and no cell is dropped for looking inconvenient. That protocol guards against cherry picking the speed that best suits a slogan.\n\nSensitivity analysis then perturbs one input at a time at 5 metres per second, dry contact. Inductance rises by 20 percent, coil resistance rises to a hot value of 5.2 ohms. Load resistance halves to 6 ohms and doubles to 24 ohms in separate cases. The voltage constant falls and rises by 10 percent, representing weaker and stronger magnets [8]. Each perturbation is compared with the base case on lamp power, mechanical input and efficiency. The purpose is to show which uncertainties could overturn the slip conclusion. If a plausible input change swamped the slip effect, the audit would have to say so. As the results show, magnet strength matters greatly, while hot coil resistance matters little. That ordering is itself a useful finding for anyone servicing an old dynamo.\n\nThree exclusions bound the claim. First, the lamp is resistive, so rectifier drops and regulator behaviour in diode lamps are outside the model [7]. Second, slip fractions are scenarios, not predictions from rain intensity or tyre compound [12]. Third, aerodynamic and rolling resistance of the whole bicycle are excluded. Drag here means only the extra mechanical power the dynamo system extracts. Comparing that figure with total rider power is done only as a rough scale, using 75 watts as a declared cruising reference. Within those bounds, the analysis is exact arithmetic. Outside them, the article offers mechanism and direction, not false precision.\n\nRounding policy is declared so that small mismatches do not look like errors. Intermediate values keep full precision inside the calculation. Table entries are rounded to two decimal places for watts and one decimal for percentages. A reader recomputing from rounded table entries may differ in the last digit. Recomputing from the stated equations and inputs reproduces the tables exactly. Percentage changes use the dry case at the same road speed as the denominator. Efficiency always divides lamp power by mechanical input at the tyre. Drag force always divides mechanical input by road speed, never by roller speed. Those conventions are elementary, but stating them prevents the most common audit disputes. The same conventions govern every scenario, including the sensitivity cases."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The headline result is the speed dependence of the lighting penalty. At 2.5 metres per second, dry lamp power is 1.98 watts. Damp slip lowers it to 1.84 watts, wet slip to 1.61 watts and severe slip to 1.30 watts. Severe slip therefore removes 34 percent of an already small lamp output. A rider climbing slowly in rain is exactly the rider who needs the lamp most. Junctions, parked cars and wet road markings all demand visibility at low speed. The model shows that the bottle dynamo is weakest precisely there. That finding matches the everyday complaint that dynamo lamps fade on wet climbs [4][1]. It also quantifies the fade instead of leaving it as folklore.\n\nAt 5 metres per second the picture changes in a way that surprises many riders. Dry lamp power is 3.33 watts, already above the nominal rating. Wet slip still delivers 3.04 watts, and even severe slip delivers 2.73 watts. The severe penalty is 18 percent, roughly half the slow speed penalty. At 8 metres per second, dry lamp power is 3.87 watts and severe slip still gives 3.52 watts. The penalty has shrunk to 9 percent. Inductive saturation is doing quiet protective work at these speeds [2][3]. Current is approaching its ceiling of 0.60 amperes, so losing roller speed moves along a flat curve. The lamp looks almost normal, and a rider could conclude that slip does not matter. That conclusion would be wrong, because the cost has moved elsewhere.\n\nThe cost appears in mechanical input and efficiency. At 5 metres per second, dry mechanical input is 6.05 watts for 3.33 watts of lamp power. Efficiency is 55.1 percent, respectable for a small friction driven machine [6][5]. Under severe slip, mechanical input rises to 6.96 watts while lamp power falls to 2.73 watts. Efficiency collapses to 39.3 percent. The rider supplies 15 percent more power and receives 18 percent less light. Drag force rises from 1.21 newtons to 1.39 newtons. Against a declared cruising reference of 75 watts, the dynamo tax grows from 8.1 percent to 9.3 percent of rider output. That is small in absolute terms and clearly perceptible over a long wet ride [4].\n\nAt 8 metres per second the efficiency story is sharper still. Dry mechanical input is 7.08 watts and efficiency is 54.7 percent. Severe slip raises mechanical input to 8.95 watts, an increase of 26 percent. Lamp power falls only from 3.87 watts to 3.52 watts. Efficiency drops to 39.3 percent, the same floor seen at cruising speed. The contact is converting the difference into heat and sidewall wear [12]. A fast rider who judges by brightness alone will miss this entirely. A rider with a power meter would see it at once. The audit therefore recommends judging wet dynamo health by drag and tyre wear, not brightness alone. Brightness is the variable that saturation protects, so it is the worst diagnostic.\n\nSlow speed reverses the diagnostic again. At 2.5 metres per second, dry mechanical input is 3.65 watts. Severe slip actually lowers mechanical input slightly, to 3.46 watts. The generator is turning so much slower that its total demand falls, even after the slip tax. Efficiency still drops, from 54.2 percent to 37.6 percent, because lamp power falls faster. But the legs feel no extra burden, and may feel a trivial relief. The entire penalty is optical. This crossover, near 4 metres per second in the model, is the most original result of the audit. Below it, slip steals light. Above it, slip steals effort and tyre rubber. One mechanism produces two different complaints at two different speeds.\n\nEnergy per kilometre makes the same point in units a commuter can feel. At 5 metres per second, dry riding spends 1209 joules of mechanical energy per kilometre on the dynamo. Severe slip spends 1393 joules per kilometre. Lamp energy delivered falls from 667 joules per kilometre to 547 joules per kilometre. Over a 10 kilometre wet commute, that is about 1.8 kilojoules of extra pedalling work. The figure is tiny beside total ride energy, and the article does not inflate it. Its importance is diagnostic rather than athletic. Extra work with less light signals a contact problem that will also chew the sidewall [12]. Tyre replacement costs more than the energy ever will. The audit's practical value lies in catching that wear early.\n\nSensitivity results show which other faults can mimic or mask slip. A 20 percent rise in inductance cuts lamp power at cruising speed to 2.49 watts. That is a larger optical penalty than severe slip at the same speed. A 10 percent weaker magnet cuts lamp power to 2.70 watts, similar to severe slip. A 10 percent stronger magnet raises lamp power to 4.03 watts and mechanical input to 7.24 watts. Magnet strength and inductance, both set at manufacture, dominate the cruising operating point [3][8]. Hot coil resistance, by contrast, moves lamp power only from 3.33 watts to 3.22 watts. A rider chasing a dim lamp should therefore check contact and alignment before blaming winding temperature. The winding is rarely the binding constraint in this class of machine [10][11].\n\nLoad choice matters as much as the generator. Halving load resistance to 6 ohms drops lamp power to 1.94 watts at cruising speed. Current rises, but voltage collapses, and coil heat claims a larger share. Doubling load resistance to 24 ohms raises delivered power to 4.53 watts at 10.43 volts. That case shows why suitable electronics can extract more than the nominal rating [7]. It also shows the danger for a filament lamp, which would see severe overvoltage. The standard 12 ohm load is a compromise between extraction and protection [1]. Modern diode lamps with regulation move along this load curve electronically. Their slip behaviour should be gentler than the resistive case, because the regulator can re-match the load. That prediction follows from the model and invites a follow-up audit with a regulated load.\n\nPractical remedies follow the mechanism, in order of cost. First, clean the roller and the tyre band it touches, since grit and oil films drive slip [12]. Second, check roller alignment, because a skewed roller scrubs sideways and slips sooner. Third, verify spring pressure against the maker's guidance, neither slack nor crushing. Excess pressure raises bearing load and sidewall wear without proportional grip once the knurling bites [4]. Fourth, inspect the sidewall for a polished or grooved band, the signature of chronic slip. A grooved band means the contact has been paying the slip tax for a long time. Fifth, on a bicycle used nightly in rain, consider a hub dynamo and remove the contact entirely [1][5]. That last step costs money, so the audit presents it as an option, not a command.\n\nLimitations must be stated as plainly as results. Slip fractions are declared scenarios, and real slip varies second by second with bumps and steering [12]. The resistive load understates what a regulated diode lamp can recover at low speed [7]. Core loss and the shaft factor are composite estimates, not measurements of a named unit. Magnet temperature, roller wear and tyre pressure would each move the numbers somewhat. None of those uncertainties reverses the central asymmetry, because it follows from saturation geometry [2][3]. Current must flatten at high speed in any machine of this type. Slip must tax mechanical input by the contact factor in any friction drive. The crossover between optical and effort penalties is therefore robust, even if its exact speed shifts. That robustness is the standard a theoretical audit should meet.\n\nOne further comparison places the numbers beside hub dynamo experience. Published hub tests find loaded drag of roughly 3 to 7 watts across common speeds [1][5]. The composite bottle dynamo demands 6.05 watts at cruising speed when dry. That sits at the heavy end of the hub range, which matches rider experience. Bottle machines pay for their cheapness with contact and bearing losses [4]. Under severe slip the demand rises to 6.96 watts, beyond most hub figures. The comparison is not a product ranking, because loads and speeds differ between tests. It is a plausibility fence around the composite model. A model demanding 1 watt or 20 watts would fail that fence at once. Demanding about 6 watts, with efficiency near 55 percent, passes it comfortably [6]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit how roller slip on a wet bicycle tyre changes bottle dynamo lamp power and mechanical drag. The method was a declared invented composite model with checkable circuit and contact equations. Electromagnetic induction supplied a voltage proportional to effective roller speed [2]. Inductive reactance supplied the opposing rise that caps lamp current [3][9]. Four slip states and five road speeds were compared on identical terms. Sensitivity cases tested inductance, coil resistance, load and magnet strength. Every input was stated, and no commercial product was measured or ranked.\n\nThe results show a clear split by speed. Severe slip of 30 percent cuts lamp power by 34 percent at 2.5 metres per second. The same slip cuts lamp power by only 9 percent at 8 metres per second. At 5 metres per second, mechanical drag rises from 6.05 watts to 6.96 watts under severe slip. Efficiency falls from 55.1 percent to 39.3 percent at that cruising speed. Below about 4 metres per second, slip mainly steals light. Above that speed, slip mainly steals effort and tyre rubber. Inductive saturation protects the lamp while the contact taxes the rider [1][12].\n\nThe conclusion for practice is direct. Judge a wet bottle dynamo by drag, roller condition and sidewall wear, not by brightness alone. Clean the contact, align the roller and set spring pressure correctly before replacing parts. Slow wet climbing is where lamp power needs the most protection. Fast wet cruising is where hidden drag and wear accumulate. A hub dynamo removes the contact problem entirely for riders who can justify the cost [5]. The contribution of this audit is the quantified crossover between those two penalties. It turns a familiar rainy complaint into arithmetic that any rider can check.\n\nThree sentences summarise the mechanism for a rider who reads nothing else. Rain lets the roller slip, so the generator turns slower than the road suggests. At low speed that lost turning comes straight out of lamp power. At high speed inductive saturation shields the lamp, and the loss moves into drag and tyre wear instead [2][12]. Checking the contact is therefore worthwhile even when the lamp still looks bright. A polished sidewall band is the machine confessing to months of hidden slip. Cleaning and alignment cost minutes and protect both light and tyre. That is the practical heart of the audit, and it needs no new equipment. The numbers in the tables exist to prove that the advice follows from physics. They also give any sceptical reader the means to test the claim independently.\n\nA final word concerns what this audit does not claim, because bounded claims travel further. It does not claim that every wet tyre slips by 18 percent, or that every roller reaches the severe state. Real slip depends on compound, pressure, alignment, grit and the rider's own speed choices. What the audit claims is conditional and therefore durable. If slip reaches a stated level, then lamp power, drag and efficiency follow by the stated equations. Any rider can insert a measured slip fraction into the same arithmetic. A simple road test can supply that fraction, comparing roller rotations against wheel rotations over a marked distance. Counting turns on a wet evening ride is well within school laboratory practice. That invitation to measure is deliberate, and it closes the loop between theory and the road. The composite model gives the prediction, and the bicycle itself can give the verdict. Few theoretical audits can offer so cheap an experimental check. For a machine built from a magnet, a coil and a rubber roller, that seems exactly right."
+    }
+  ],
+  "slug": "bottle-dynamo-wet-tyre-roller-slip-lamp-power-audit-physics",
+  "tables": [
+    {
+      "caption": "Lamp power and mechanical input by road speed and roller slip state for the declared composite bottle dynamo.",
+      "rows": [
+        [
+          "Road speed (m/s)",
+          "Dry lamp (W)",
+          "Wet lamp, s=0.18 (W)",
+          "Severe lamp, s=0.30 (W)",
+          "Dry mechanical (W)",
+          "Severe mechanical (W)",
+          "Severe lamp change"
+        ],
+        [
+          "2.5",
+          "1.98",
+          "1.61",
+          "1.30",
+          "3.65",
+          "3.46",
+          "-34 percent"
+        ],
+        [
+          "4.0",
+          "2.95",
+          "2.60",
+          "2.27",
+          "5.36",
+          "5.81",
+          "-23 percent"
+        ],
+        [
+          "5.0",
+          "3.33",
+          "3.04",
+          "2.73",
+          "6.05",
+          "6.96",
+          "-18 percent"
+        ],
+        [
+          "6.0",
+          "3.58",
+          "3.34",
+          "3.08",
+          "6.51",
+          "7.82",
+          "-14 percent"
+        ],
+        [
+          "8.0",
+          "3.87",
+          "3.71",
+          "3.52",
+          "7.08",
+          "8.95",
+          "-9 percent"
+        ]
+      ],
+      "source": "Computed from E=3.6u, X=6.0u, coil 4 ohms, lamp 12 ohms, core loss 0.15+0.03u watts, shaft factor 0.80 and slip tax 1/(1-s), with u=v(1-s)."
+    },
+    {
+      "caption": "Sensitivity of the cruising case at 5 metres per second with dry contact, one input changed at a time.",
+      "rows": [
+        [
+          "Case",
+          "Lamp power (W)",
+          "Mechanical input (W)",
+          "Efficiency"
+        ],
+        [
+          "Base case",
+          "3.33",
+          "6.05",
+          "55.1 percent"
+        ],
+        [
+          "Inductance plus 20 percent",
+          "2.49",
+          "4.61",
+          "54.0 percent"
+        ],
+        [
+          "Hot coil, 5.2 ohms",
+          "3.22",
+          "6.26",
+          "51.4 percent"
+        ],
+        [
+          "Load halved, 6 ohms",
+          "1.94",
+          "4.50",
+          "43.1 percent"
+        ],
+        [
+          "Load doubled, 24 ohms",
+          "4.53",
+          "7.12",
+          "63.6 percent"
+        ],
+        [
+          "Magnet 10 percent weaker",
+          "2.70",
+          "4.97",
+          "54.3 percent"
+        ],
+        [
+          "Magnet 10 percent stronger",
+          "4.03",
+          "7.24",
+          "55.7 percent"
+        ]
+      ],
+      "source": "Computed with the same declared composite equations as Table 1; base case E=17.64 V, X=29.4 ohms, current 0.527 A."
+    }
+  ],
+  "title": "The Wet Tyre and the Bottle Dynamo: Roller Slip, Lamp Power and Drag on a Bicycle"
+}
