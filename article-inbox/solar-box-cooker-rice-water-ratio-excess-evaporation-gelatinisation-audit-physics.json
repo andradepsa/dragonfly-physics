@@ -1,0 +1,293 @@
+{
+  "abstract": "Excess water is common in rice cooking, but a solar box cooker pays for it slowly. The objective of this article is to audit water ratio effects on backyard solar rice. The method is a declared invented composite model with checkable energy balances. Four ratios, 1.25, 1.50, 2.00 and 3.00 by mass, share 0.40 kilograms of dry rice. Net cooker power falls from 95 watts at ambient temperature to 39 watts at boiling. Results show time to 95 degrees rising from 51.0 to 99.4 minutes across the ratios. Degree-minutes above 75 degrees fall from 2674 to 1653 within 150 minutes. Evaporation of water beyond a declared absorption allowance costs 0 to 1580 kilojoules. At 39 watts, the wettest case needs about 11.3 hours to evaporate its excess. The conclusion is that excess water fails mainly through latent heat, not warm-up delay. Ratio 1.50 balances gelatinisation opportunity against a modest safety margin in this model. Measured absorption cooking, not flooding and boiling dry, suits solar box cookers.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the cooker, pot and rice are a declared invented composite teaching scenario, and no real product or food was tested.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Total heat capacity: C = m_water * 4186 + 0.40 * 1700 + 0.35 * 900 J/K",
+    "Ratio 1.50 capacity: C = 0.60 * 4186 + 680 + 315 = 3507 J/K",
+    "Net cooking power: P_net = 95 - 0.80 * (T - 30) W",
+    "Reference power: P_net at T = 80 C is 95 - 0.80 * 50 = 55 W",
+    "Heat-up time: t = (C / 0.80) * ln(95 / (95 - 0.80 * (T - 30))) seconds",
+    "Sensible energy to 95 C: Q = C * 65 J, giving 228 kJ at ratio 1.50",
+    "Evaporation energy: Q_evap = m_excess * 2257 kJ, giving 0.70 * 2257 = 1580 kJ at ratio 3.00",
+    "Evaporation time at boiling: t_evap = Q_evap / 39 W, giving 1580000 / 39 = 11.3 h at ratio 3.00"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "solar box cooker",
+    "rice water ratio",
+    "excess water",
+    "evaporation",
+    "gelatinisation",
+    "cooking power"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:59:46Z",
+  "references": [
+    {
+      "authors": "Funk, P. A.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Evaluating the international standard procedure for testing solar cookers and reporting performance",
+      "url": "https://doi.org/10.1016/S0038-092X(99)00059-6",
+      "year": 2000
+    },
+    {
+      "authors": "Saxena, A.; Varun; Pandey, S. P.; Srivastav, G.",
+      "database": "elsevier",
+      "source": "Renewable and Sustainable Energy Reviews",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "A thermodynamic review on solar box type cookers",
+      "url": "https://doi.org/10.1016/j.rser.2011.04.017",
+      "year": 2011
+    },
+    {
+      "authors": "Bergman, T. L.; Lavine, A. S.; Incropera, F. P.; DeWitt, D. P.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Fundamentals of Heat and Mass Transfer",
+      "url": "https://www.wiley.com/",
+      "year": 2011
+    },
+    {
+      "authors": "Linstrom, P. J.; Mallard, W. G.",
+      "database": "nist",
+      "source": "National Institute of Standards and Technology",
+      "source_site": "https://webbook.nist.gov/",
+      "title": "NIST Chemistry WebBook, NIST Standard Reference Database Number 69",
+      "url": "https://webbook.nist.gov/chemistry/",
+      "year": 2023
+    },
+    {
+      "authors": "Ebersviller, S. M.; Jetter, J. J.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Evaluation of performance of household solar cookers",
+      "url": "https://doi.org/10.1016/j.solener.2020.07.056",
+      "year": 2020
+    },
+    {
+      "authors": "Lahkar, P. J.; Samdarshi, S. K.",
+      "database": "elsevier",
+      "source": "Renewable and Sustainable Energy Reviews",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "A review of the thermal performance parameters of box type solar cookers and identification of their correlations",
+      "url": "https://doi.org/10.1016/j.rser.2010.02.009",
+      "year": 2010
+    },
+    {
+      "authors": "Misra, N.; Anand, A.; Pandey, S.; Kant, K.; Shukla, A.; Sharma, A.",
+      "database": "mdpi",
+      "source": "Energies",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Box-Type Solar Cookers: An Overview of Technological Advancement, Energy, Environmental, and Economic Benefits",
+      "url": "https://doi.org/10.3390/en16041697",
+      "year": 2023
+    },
+    {
+      "authors": "Duffie, J. A.; Beckman, W. A.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Solar Engineering of Thermal Processes",
+      "url": "https://www.wiley.com/",
+      "year": 2013
+    },
+    {
+      "authors": "Briffaz, A.; Mestres, C.; Matencio, F.; Pons, B.; Dornier, M.",
+      "database": "elsevier",
+      "source": "Journal of Cereal Science",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Modelling starch phase transitions and water uptake of rice kernels during cooking",
+      "url": "https://doi.org/10.1016/j.jcs.2013.08.001",
+      "year": 2013
+    },
+    {
+      "authors": "Kashaninejad, M.; Maghsoudlou, Y.; Rafiee, S.; Khomeiri, M.",
+      "database": "elsevier",
+      "source": "Journal of Food Engineering",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Study of hydration kinetics and density changes of rice (Tarom Mahali) during hydrothermal processing",
+      "url": "https://doi.org/10.1016/j.jfoodeng.2006.04.019",
+      "year": 2007
+    },
+    {
+      "authors": "Lund, D.; Lorenz, K. J.",
+      "database": "taylor francis",
+      "source": "CRC Critical Reviews in Food Science and Nutrition",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Influence of time, temperature, moisture, ingredients, and processing conditions on starch gelatinization",
+      "url": "https://doi.org/10.1080/10408398409527391",
+      "year": 1984
+    },
+    {
+      "authors": "Wani, A. A.; Singh, P.; Shah, M. A.; Schweiggert-Weisz, U.; Gul, K.; Wani, I. A.",
+      "database": "wiley",
+      "source": "Comprehensive Reviews in Food Science and Food Safety",
+      "source_site": "https://www.wiley.com/",
+      "title": "Rice starch diversity: effects on structural, morphological, thermal, and physicochemical properties - a review",
+      "url": "https://doi.org/10.1111/j.1541-4337.2012.00193.x",
+      "year": 2012
+    },
+    {
+      "authors": "Terres, H.; Lizardi, A.; Chávez, S.; López, R.; Vaca, M.",
+      "database": "iop",
+      "source": "Journal of Physics: Conference Series",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Evaluation of the cooking power in three different solar cookers box-type",
+      "url": "https://doi.org/10.1088/1742-6596/792/1/012013",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A solar box cooker in a backyard makes a quiet promise. Sunlight enters through a glazed lid. Aluminium foil reflects extra light toward a dark pot. Insulated walls slow the escape of heat. Rice and water inside slowly become a meal. No flame, gas ring or electric element is needed. The scene looks simple, almost forgiving. Yet one ordinary kitchen choice changes the physics greatly. That choice is how much water joins the rice. A cook may use a measured absorption ratio. Another cook may flood the pot, as for pasta. On a strong stove, extra water is mostly inconvenience. In a solar box cooker, extra water is a thermal debt. Every added kilogram must first be heated. Any water that must later evaporate charges far more. This article audits that difference with explicit numbers [1][2].\n\nThe objective is narrow and practical. It compares four water ratios for the same rice load. The ratios are 1.25, 1.50, 2.00 and 3.00 by mass. Each ratio means kilograms of water per kilogram of dry rice. The dry rice mass stays fixed at 0.40 kilograms. The pot, cooker, sunlight and starting temperature also stay fixed. Only the water mass changes between cases. This control isolates the cost of excess water. It also separates two costs that are often confused. The first cost is sensible heating toward cooking temperature. The second cost is latent evaporation of unwanted water. Sensible heating delays the start of gelatinisation. Evaporation can consume the whole useful solar window [3][4].\n\nSolar cooking performance is normally reported as cooking power. Funk evaluated a standard procedure built around that idea [1]. The standard normalises power for sunlight and temperature difference. Ebersviller and Jetter applied the later ASAE procedure to household cookers [5]. Their box cooker gave 65 watts, plus or minus 12 watts. That value referred to a 50 degree temperature difference. It is a useful scale for a backyard device. A box cooker is not a kilowatt stove. It delivers tens of watts to the load. At such power, recipe choices become energy decisions. Half a litre of spare water is not negligible. It can rival the entire energy stored in the meal [5][6].\n\nReviews of box cookers stress the same thermal structure. Optical gain brings energy through the glazing. Absorber and pot surfaces convert light into heat. Conduction, convection and radiation remove heat again [2][7]. The balance sets both heating rate and stagnation temperature. Lahkar and Samdarshi compared many performance parameters for box cookers [6]. Their discussion shows why one number cannot describe everything. A cooker may reach a high empty temperature. It may still heat a heavy wet load slowly. Load mass therefore belongs inside the audit. Water ratio changes load mass directly and predictably. It also changes what must happen after heating. That second effect is the centre of this article [6][8].\n\nRice adds a second physical system inside the pot. Dry grains must absorb water and soften. Starch granules swell as temperature rises in water. Gelatinisation disorders the native starch structure. Briffaz and colleagues modelled phase transitions and water uptake together [9]. Their work links temperature, water content and gelatinisation level. Kashaninejad and colleagues measured hydration kinetics in rice grains [10]. Uptake accelerated strongly as soaking temperature increased. Lund and Lorenz reviewed time, temperature and moisture effects [11]. Wani and colleagues reviewed rice starch diversity and thermal behaviour [12]. Together, these studies reject a single magic cooking instant. Rice needs enough water, enough heat and enough time. Too little water can leave hard centres. Too much water can delay or prevent drying [9][11].\n\nThe tension is therefore real, not rhetorical. A cautious cook adds water to protect texture. A solar cook must also protect the energy budget. Excess water gives grains a generous hydration environment. It also absorbs sunlight that could raise temperature. Worse, free water left at the end must go somewhere. It can be drained, served as soup or evaporated. Draining wastes the sensible heat already invested. Evaporating demands latent heat at a much larger rate. Serving wet rice may be acceptable for some dishes. It is not the dry, separate grain outcome usually intended. The audit therefore asks a conditional question. Which ratio protects gelatinisation without creating an impossible evaporation bill [2][9]?\n\nFour outcomes are tracked for each ratio. The first is time to reach 75 degrees Celsius. That threshold sits above typical gelatinisation onset ranges. The second is time to reach 95 degrees Celsius. That near-boiling point represents vigorous cooking conditions. The third is degree-minutes above 75 degrees in 150 minutes. That integral rewards early arrival and sustained heat. The fourth is evaporation energy for water beyond a declared allowance. That allowance covers absorption plus modest cooking loss. These outcomes expose different parts of the same story. A ratio can look acceptable by arrival time alone. The same ratio can fail badly by evaporation energy [1][9].\n\nThe declared scenario is invented and composite. No backyard cooker was built or tested for this article. No rice was cooked, tasted or weighed. The numbers form a transparent teaching model instead. Every input is stated before results are discussed. Every result can be recomputed from the equations. This honesty matters for a theoretical audit. The model should not masquerade as field evidence. Its value lies in order-of-magnitude discipline. It shows which term dominates and by how much. It also shows where a real experiment should measure next [7][13].\n\nThe headline result can be stated early. Moving from ratio 1.50 to ratio 3.00 doubles the water. Time to 95 degrees rises from 58 to 99 minutes. That delay alone is serious but not absurd. Evaporation energy rises far more dramatically. It grows from 226 kilojoules to 1580 kilojoules. At 39 watts of net power near boiling, that is huge. The larger amount would need about 11.3 hours to evaporate. The solar window in the model lasts only 2.5 hours. Excess water is therefore not mainly a heating problem. It is an evaporation problem wearing a recipe costume [3][4].\n\nThis distinction changes practical advice. A solar cook should not simply wait longer. Waiting cannot repay a latent heat debt of that size. The cook should measure water before closing the lid. A modest safety margin remains sensible. Ratio 1.50 provides that margin in the declared model. Ratio 1.25 is faster but leaves no spare water. Ratio 2.00 already creates a 677 kilojoule evaporation bill. Ratio 3.00 belongs to draining methods, not absorption cooking. Those conclusions are conditional on the stated absorption allowance. They are robust in direction across plausible cooker powers. The sections below derive and stress-test that claim [5][9].\n\nThe contribution of this article is a separation of terms. Earlier cooker studies usually report power, efficiency or temperature [1][5]. Recipe guidance usually reports ratio, texture or cooking time [9][11]. This audit joins those vocabularies in one balance sheet. It is a new approach to a familiar backyard decision. The novel element is not the cooker or the rice. It is the explicit pricing of excess water in kilojoules. That pricing turns vague advice into a checkable rule. A cook can see why one extra cup matters. A teacher can recompute the claim with school physics. A designer can see where insulation helps and where it cannot. The framework extends cooking power reporting toward final moisture. It fills the gap between reaching temperature and finishing the dish [2][6]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The first mechanism is sensible heat storage. Heating a material without phase change requires energy. The requirement is mass times specific heat capacity times temperature rise. Water has an unusually large specific heat capacity. A value of 4186 joules per kilogram per kelvin is standard. Rice and aluminium store less heat per kilogram. In the declared pot, water dominates total heat capacity. At ratio 1.50, water contributes 2512 joules per kelvin. Rice contributes 680 joules per kelvin. The pot contributes 315 joules per kelvin. Water therefore supplies about 72 percent of the total. At ratio 3.00, water supplies about 83 percent. Recipe water is the main thermal flywheel [8][3].\n\nThe second mechanism is the cooker power balance. Absorbed solar power pushes temperature upward. Heat losses grow as the pot warms above ambient air. Net power is therefore highest at the start. It falls steadily during heat-up. A linear loss model captures this behaviour simply. Net power equals gross absorbed power minus a loss coefficient. The loss term multiplies pot-to-ambient temperature difference. This is the lumped logic behind cooking power curves. Funk's standard procedure reports power against temperature difference [1]. Saxena and colleagues reviewed the thermodynamics of box cookers [2]. Misra and colleagues summarised components and heat transfer paths [7]. The linear model is simplified, but not arbitrary [1][2].\n\nCooking power gives the model an empirical anchor. Ebersviller and Jetter reported 65 watts for a box cooker [5]. Their uncertainty interval was plus or minus 12 watts. The reference difference was 50 degrees Celsius. Terres and colleagues evaluated three smaller box designs [13]. Their cooking powers were only a few watts. Size, aperture and construction clearly matter enormously. A single universal solar cooker power does not exist. The present model therefore declares its own power curve. It gives 55 watts at a 50 degree difference. That sits near the household box value above. It should be read as plausible, not measured [5][13].\n\nThe third mechanism is latent heat of evaporation. Turning liquid water into vapour requires much more energy. Near 100 degrees, the value is about 2257 kilojoules per kilogram. Heating one kilogram from 30 to 95 degrees needs 272 kilojoules. Evaporating that kilogram needs more than eight times as much. This ratio explains the whole audit in miniature. Extra water is moderately expensive to warm. Extra water is extremely expensive to remove by boiling. NIST thermophysical data underpin water property values [4]. Heat transfer textbooks treat the same phase-change accounting [3]. A covered pot also returns some condensed water. Net evaporation can therefore be slower than gross boiling. The energy bill still applies to water that truly leaves [3][4].\n\nGelatinisation supplies the food-side threshold. Rice starch granules absorb water and swell when heated. Crystalline order breaks down across a temperature range. Briffaz and colleagues found transitions depending on water content [9]. Gelatinisation in rice occurs broadly between 60 and 75 degrees. Amylose-lipid complex fusion occurs near 95 degrees at high moisture. Those ranges warn against treating 100 degrees as mandatory. Rice can gelatinise below boiling if time and water suffice. Equally, brief contact with hot water is not enough. Water must diffuse toward the grain centre. Temperature history and hydration history interact throughout cooking [9][12].\n\nHydration kinetics reinforce the time dimension. Kashaninejad and colleagues soaked rice from 25 to 70 degrees [10]. Water absorption increased with temperature. Soaking time needed for uptake fell correspondingly. Effective diffusivity rose across the studied range. Lund and Lorenz likewise emphasised moisture and processing conditions [11]. In an intact grain, diffusion can limit gelatinisation. Surface starch may soften while the centre remains hard. Excess external water does not instantly solve diffusion. It maintains a wet boundary around each grain. Internal transport still needs time at temperature. Flooding the pot is therefore a blunt tool [10][11].\n\nAbsorption capacity sets the useful water target. Cooked rice retains a finite amount of water. Water beyond retention and modest loss remains free. Free water makes the dish wet unless removed. The model declares absorption of 0.44 kilograms. That equals 1.10 kilograms per kilogram of dry rice. It also allows 0.06 kilograms of cooking loss. Together, the allowance is exactly 0.50 kilograms. Ratio 1.25 therefore meets the allowance with nothing spare. Ratio 1.50 leaves 0.10 kilograms beyond the allowance. Ratio 2.00 leaves 0.30 kilograms beyond it. Ratio 3.00 leaves 0.70 kilograms beyond it. These are declared values, not universal rice constants [9][12].\n\nVariety and preparation can move that allowance. Brown rice retains bran and hydrates differently. Aged rice, parboiled rice and broken grains behave differently. Rinsing and soaking preload some water into grains. Salt, oil and other ingredients change texture and uptake. Altitude lowers boiling temperature and changes evaporation. Wani and colleagues documented wide rice starch diversity [12]. A responsible audit must not hide such variation. It should instead test sensitivity to the allowance. If absorption were higher, excess amounts would shrink. If absorption were lower, every ratio would look worse. The ranking between ratios would remain unchanged. More water always means more sensible and latent cost [11][12].\n\nDegree-minutes offer a simple exposure measure. They integrate temperature above a chosen threshold over time. Here the threshold is 75 degrees Celsius. The window is 150 minutes from closing the lid. A load arriving early accumulates exposure quickly. A load arriving late cannot recover lost minutes. The measure is not a gelatinisation fraction. It does not model diffusion inside each grain. It does compare thermal opportunity fairly across ratios. Briffaz and colleagues modelled gelatinisation more mechanistically [9]. This audit uses degree-minutes only as a transparent proxy. Its limits are declared rather than disguised. Proxy measures are useful when their meaning stays modest [9][10].\n\nThe theory therefore predicts a nonlinear penalty. Sensible delay grows roughly with total heat capacity. Evaporation cost grows with water beyond the allowance. Latent heat per kilogram dwarfs sensible heat per kilogram. The evaporation term should dominate at high ratios. A modest margin above absorption may still be wise. It protects against uneven heating and small losses. A large flood should fail under solar power. Draining could rescue texture after excess-water cooking. Draining cannot recover the heating energy already spent. It also discards dissolved starch and heat. The best solar strategy is prevention by measurement [2][3].\n\nA final theoretical point concerns where evaporation happens. Water can evaporate from the rice surface into headspace air. It can condense on the cooler pot lid. Condensation returns latent heat to the lid metal. Some heat then returns to the pot by conduction. Some escapes through the cooker glazing instead. A tight lid therefore recycles part of the latent flow. It also keeps liquid water available to the grains. That is good for gelatinisation and bad for drying. Opening the lid vents vapour and dumps stored heat. Each opening trades moisture removal against temperature loss. The model assumes the lid stays closed throughout. Its evaporation bill counts only water that truly leaves. Internal condensation loops do not change the final accounting. Water retained in the dish never pays the full latent price. Water removed as vapour always does [3][4]."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit with declared composite data. No cooker, pot or rice sample was measured. No backyard trial took place during this study. The scenario combines plausible household-scale inputs. Each input is fixed before calculations begin. The method follows the spirit of cooking power reporting [1]. It also follows load-aware thermal modelling in reviews [2][7]. Transparency replaces field measurement in this design. Readers can change any input and recompute every result. That reproducibility is the method's main strength. Its weakness is equally clear. Real cookers and real rice will depart from the model [5][6].\n\nThe dry rice mass is 0.40 kilograms in every case. Water ratios are 1.25, 1.50, 2.00 and 3.00 by mass. Water masses are therefore 0.50, 0.60, 0.80 and 1.20 kilograms. The aluminium pot mass is 0.35 kilograms. Its specific heat capacity is 900 joules per kilogram per kelvin. Dry rice specific heat capacity is 1700 in the same units. Water specific heat capacity is 4186 in the same units. These values produce total heat capacities for each case. They range from 3088 to 6018 joules per kelvin. The pot and rice together contribute 995 joules per kelvin. Water contributes the remainder in each case [8][3].\n\nAmbient temperature is fixed at 30 degrees Celsius. The load also starts at 30 degrees Celsius. Gross absorbed solar power is fixed at 95 watts. The lumped loss coefficient is 0.80 watts per kelvin. Net power equals 95 minus 0.80 times temperature difference. At ambient temperature, net power is 95 watts. At 80 degrees, the difference is 50 degrees. Net power there is 55 watts. At 95 degrees, net power is 43 watts. At 100 degrees, net power is 39 watts. The 55 watt reference value anchors the scenario. It sits close to the measured household box value [5]. The model does not claim that every foil box matches it [1][5].\n\nHeat-up time uses the integrated lumped equation. Temperature approaches equilibrium exponentially under constant inputs. Time to a target follows a logarithmic formula. The formula divides heat capacity by loss coefficient. It multiplies the logarithm of initial over remaining net power. This exact integral avoids step-by-step simulation errors. It assumes uniform load temperature throughout heating. Real pots have gradients, especially without stirring. Grains at the bottom may heat faster than grains above. The lumped result is therefore an average-load statement. It cannot guarantee every grain crosses a threshold together. That limitation matters for texture, less for energy ranking [2][3].\n\nThree target temperatures structure the comparison. The first target is 75 degrees Celsius. It represents the upper end of common gelatinisation ranges. The second target is 90 degrees Celsius. It represents strong cooking without requiring boiling. The third target is 95 degrees Celsius. It approaches boiling and amylose-lipid transition territory. Times to all three targets are reported. Sensible energy to 95 degrees is also reported. That energy is heat capacity times 65 kelvin. It excludes evaporation during heat-up. A covered pot limits, but does not abolish, early loss. The declared cooking loss allowance covers modest escape [9][4].\n\nDegree-minutes above 75 degrees use a 150 minute window. Temperature follows the lumped curve until 100 degrees. It is then capped at 100 degrees. The cap represents boiling at ordinary pressure. Evaporation during the capped period is not subtracted from mass. This simplification favours high-water cases slightly. Their mass would fall slowly if vapour escaped. Their temperature would remain near boiling meanwhile. Degree-minutes therefore measure thermal exposure, not dryness. A wet pot can accumulate excellent exposure. It can still fail as absorption-cooked rice. Keeping exposure and dryness separate is deliberate [9][11].\n\nEvaporation accounting starts from the declared allowance. Rice absorbs 0.44 kilograms of water. Cooking loss accounts for another 0.06 kilograms. The useful allowance is thus 0.50 kilograms. Water beyond 0.50 kilograms is excess in this model. Excess masses are 0, 0.10, 0.30 and 0.70 kilograms. Each excess kilogram carries 2257 kilojoules of latent heat. Evaporation energies follow by direct multiplication. Evaporation time divides energy by 39 watts. That is net power at 100 degrees in the model. It assumes all net power drives evaporation. Real losses and condensation would lengthen the time. The estimate is therefore optimistic for excess water [3][4].\n\nSensitivity checks vary one input at a time. Gross solar power falls or rises by 20 percent. The loss coefficient becomes 0.60 or 1.00 watts per kelvin. A cloudy case cuts gross power to 60 watts. Starting temperature rises to 45 degrees in another check. These checks use ratio 1.50 as the reference load. They ask whether conclusions survive plausible variation. They do not create a statistical confidence interval. No probability is assigned to any scenario. Solar input in reality changes minute by minute. Wind, tracking and glazing condition also change losses. Sensitivity analysis shows direction and scale, not destiny [6][7].\n\nSeveral exclusions define the audit boundary. Reflector geometry is not modelled ray by ray. Foil condition and intercept factor are folded into gross power. Cloud transients are represented only by the cloudy case. Stirring and lid opening are excluded. Those actions would add losses and redistribute heat. Soaking before cooking is discussed but not credited. Pre-soaking changes where water sits, not total mass. It may shorten diffusion time inside grains. Salt, oil, vegetables and stock are excluded. Food safety holding time is also excluded. The audit concerns energy and gelatinisation opportunity only [7][10].\n\nQuality control is arithmetic and structural. Every table value comes from the stated equations. Units are checked at each multiplication and division. Times are converted from seconds to minutes explicitly. Energies are converted from joules to kilojoules explicitly. Citation numbers are checked against the reference list. Sentence length and section structure follow journal requirements. The composite nature of the data is declared repeatedly. No invented measurement is presented as observed fact. This discipline follows the theoretical article type. A model can be useful without pretending to be a trial [1][2].\n\nA worked example shows the arithmetic without hiding steps. Ratio 2.00 uses 0.80 kilograms of water. Its heat capacity is 0.80 times 4186, plus 995. That sum is 4344 joules per kelvin. Heating it by 65 kelvin needs 282 kilojoules. Its excess beyond the allowance is 0.30 kilograms. Evaporating that excess needs 0.30 times 2257 kilojoules. The product is 677 kilojoules, as tabled. Dividing by 39 watts gives 17360 seconds. That is 4.8 hours of boiling at net power. Every other row follows the identical sequence. No hidden fitting parameter adjusts the outcome. Readers who dispute the allowance can substitute their own. The equations accept any absorption value they prefer. Sensitivity to that choice is linear and obvious. Each extra 0.10 kilograms of allowance saves 226 kilojoules [3][9]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base case confirms the predicted split between costs. Ratio 1.25 reaches 75 degrees in 30.6 minutes. Ratio 1.50 reaches it in 34.8 minutes. Ratio 2.00 needs 43.1 minutes. Ratio 3.00 needs 59.7 minutes. The delay from leanest to wettest is 29.1 minutes. That is meaningful inside a midday solar window. It is not, by itself, a catastrophic failure. A cook starting early could absorb the delay. The same pattern appears at 95 degrees. Times are 51.0, 57.9, 71.7 and 99.4 minutes. Flooding the pot nearly doubles near-boiling arrival time [5][9].\n\nSensible energy tells the same moderate story. Heating to 95 degrees needs 201 kilojoules at ratio 1.25. It needs 228 kilojoules at ratio 1.50. It needs 282 kilojoules at ratio 2.00. It needs 391 kilojoules at ratio 3.00. The wettest case stores 190 kilojoules more than the leanest. That extra energy heated water destined to leave. If drained at 95 degrees, it is simply discarded. The waste equals about 53 watt-hours of heat. A solar box needs roughly an hour to replace it. Even draining is therefore not energetically free. Prevention beats rescue by a wide margin [8][3].\n\nEvaporation energy changes the scale completely. Ratio 1.25 has no excess beyond the allowance. Ratio 1.50 must evaporate 0.10 kilograms. That costs 226 kilojoules, almost its whole sensible budget. Ratio 2.00 must evaporate 0.30 kilograms. That costs 677 kilojoules, about 2.4 times its sensible budget. Ratio 3.00 must evaporate 0.70 kilograms. That costs 1580 kilojoules, about four times its sensible budget. At 39 watts, evaporation times are stark. They are 0, 1.6, 4.8 and 11.3 hours. No backyard lunch window survives the last two values [3][4].\n\nThis is the audit's central quantitative finding. Excess water fails by latent heat, not by warm-up. A cook watching only the thermometer would miss it. The wettest pot still reaches 95 degrees in 99 minutes. It looks successful by temperature alone. Yet it remains far from dry absorption rice. Temperature is necessary for gelatinisation. Temperature is not sufficient for the intended dish. Lahkar and Samdarshi warned against single-parameter judgements [6]. This scenario gives that warning a concrete recipe form. Cooking power, load mass and final moisture must travel together. Any one measure alone can mislead the cook [1][6].\n\nDegree-minutes add a subtler penalty. In 150 minutes, ratio 1.25 accumulates 2674 degree-minutes. Ratio 1.50 accumulates 2528 degree-minutes. Ratio 2.00 accumulates 2236 degree-minutes. Ratio 3.00 accumulates only 1653 degree-minutes. The wettest load loses 38 percent of thermal exposure. Its grains spend less time hot and hydrating. Diffusion toward grain centres has less opportunity. Briffaz and colleagues linked uptake to phase transition progress [9]. Kashaninejad and colleagues showed temperature-dependent hydration speed [10]. Late arrival therefore hurts twice. It delays gelatinisation and preserves excess free water [9][10].\n\nRatio 1.25 is fastest, but it is not automatically best. It exactly matches the declared allowance. Any extra evaporation creates a deficit. Uneven heating can dry the pot bottom first. Some grains may remain hard at the centre. A slightly thirstier rice variety would break the budget. The model gives this ratio no safety margin. Real cooking needs margin for measurement error. A cup measure can easily err by several percent. Pot geometry can trap water away from some grains. Ratio 1.25 is an efficiency bound, not a recommendation. It shows what perfect matching would achieve [11][12].\n\nRatio 1.50 emerges as the balanced choice here. It reaches 95 degrees in 57.9 minutes. It keeps 2528 degree-minutes of exposure. Its 0.10 kilogram margin protects hydration. That margin still carries a 226 kilojoule evaporation bill. In practice, some margin may be absorbed or retained. Cooked texture may accept slightly moister grains. The bill is an upper-bound drying cost. It assumes every excess gram must evaporate. Real absorption could claim part of the margin. Even so, the margin is not free. It should be chosen deliberately, not by habit [9][12].\n\nRatio 2.00 crosses into impractical absorption cooking. Arrival at 95 degrees takes 71.7 minutes. Exposure falls to 2236 degree-minutes. Evaporation would need another 4.8 hours at boiling. The cook must drain, serve wet or keep cooking. Draining wastes 82 kilojoules spent heating excess water. That figure counts only the 0.30 kilogram excess. It excludes heat carried away by drained starch liquid. Serving wet changes the dish into porridge or soup. That may be desirable for some recipes. It should not be mistaken for absorption rice. Ratio 2.00 needs a different cooking plan [2][3].\n\nRatio 3.00 is an excess-water method, full stop. It can gelatinise rice in abundant hot water. Pasta-style draining is its natural completion. Solar absorption cooking cannot evaporate its surplus. The 11.3 hour evaporation estimate exceeds daylight. It also assumes constant strong sun throughout. Real afternoon sunlight would fade long before completion. Food would sit warm for unsafe and unappetising hours. The model does not assess microbial risk. It does not need to reach that question. Energy alone disqualifies the ratio for this purpose. Measurement before cooking prevents the trap [5][4].\n\nSensitivity checks preserve the ranking. With 20 percent less gross power, ratio 1.50 slows. Time to 95 degrees rises from 57.9 to 84.2 minutes. With 20 percent more power, it falls to 44.5 minutes. Better insulation also helps materially. A loss coefficient of 0.60 gives 51.5 minutes. Worse insulation at 1.00 gives 67.4 minutes. The cloudy 60 watt case needs 147.2 minutes. It barely reaches 95 degrees inside the window. Under cloud, even balanced ratios struggle. Excess water then becomes still less defensible. Weather uncertainty argues for leaner measured loads [6][7].\n\nStarting temperature offers a smaller lever. Beginning at 45 degrees instead of 30 saves time. Ratio 1.50 reaches 95 degrees in 48.0 minutes. The saving is about 9.9 minutes. Warm tap water or preheating can therefore help. It cannot rescue a flooded pot's evaporation bill. Pre-soaking works on a different term. It preloads water into grains before heating. Hydration kinetics suggest diffusion time may fall [10]. Total water mass remains unchanged if measured correctly. Soaking plus measured absorption is a coherent strategy. Soaking plus flooding merely moves the problem earlier [10][11].\n\nCooker improvement also has limits. Doubling net power would halve evaporation times. Ratio 3.00 would still need about 5.6 hours. A much larger aperture could change the conclusion. Parabolic cookers deliver far higher cooking power [5]. Ebersviller and Jetter reported 198 watts for that type. Even then, evaporation remains expensive. Better insulation raises net power near boiling. It helps every ratio, including lean ones. Design improvement and recipe discipline are complements. Neither makes latent heat disappear. Physics keeps the bill; engineering only pays faster [5][7].\n\nThe practical rule is therefore simple to state. Measure rice and water by mass when possible. Start near the variety's absorption requirement. Add only a small, deliberate safety margin. Soak if the variety benefits from pre-hydration. Keep the lid closed to protect heat and moisture. Start early enough for slow gelatinisation. Judge success by texture and free water, not temperature alone. If excess water was added by mistake, drain early. Do not spend the afternoon trying to boil it away. These rules follow directly from the energy accounting [2][9].\n\nLimitations remain important and should bound the claim. Absorption allowance varies by variety and preparation. Heat capacities are treated as constants. Load temperature is treated as uniform. Solar power and losses are treated as constant. Condensation return is not modelled explicitly. Grain-scale diffusion is represented only by exposure proxy. Texture, flavour and food safety are not predicted. A field trial could measure mass loss and temperature together. It could also score grain centres after fixed exposure. Such data would refine the allowance and power curve. They would be unlikely to reverse the latent heat ranking [9][12].\n\nThe allowance sensitivity deserves one explicit check. Suppose the rice absorbs 0.54 kilograms instead of 0.44. The useful allowance then becomes 0.60 kilograms. Ratio 1.50 would have no excess at all. Ratio 2.00 excess would fall to 0.20 kilograms. Its evaporation bill would fall to 451 kilojoules. That still needs 3.2 hours at 39 watts. Ratio 3.00 excess would fall to 0.60 kilograms. Its bill would still be 1354 kilojoules. That still needs 9.6 hours of boiling. A thirstier variety softens the verdict only slightly. Suppose instead absorption is only 0.34 kilograms. The allowance becomes 0.40 kilograms in total. Even ratio 1.25 then carries 0.10 kilograms excess. Its bill becomes 226 kilojoules and 1.6 hours. The balanced ratio would shift downward accordingly. Variety matters for the exact optimum, not the ranking [11][12]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit water ratio in solar rice cooking. The method used a declared invented composite model. Four ratios shared one rice mass, pot and cooker. Results separate sensible delay from evaporation cost. Ratio 1.50 reached 95 degrees in 57.9 minutes. Ratio 3.00 needed 99.4 minutes for the same point. That delay matters, but evaporation matters far more. Excess evaporation cost 226 kilojoules at ratio 1.50. It cost 1580 kilojoules at ratio 3.00. At 39 watts, the larger bill needs 11.3 hours. A 150 minute solar window cannot pay it [5][4].\n\nThe conclusion is conditional and practical. Measure water for absorption cooking in a solar box cooker. Keep only a modest margin above absorption needs. In this model, ratio 1.50 balances hydration and energy. Ratio 1.25 is fastest but leaves no margin. Ratio 2.00 already demands draining or wet serving. Ratio 3.00 belongs to excess-water methods with draining. Gelatinisation needs water, heat and time together [9][11]. Flooding supplies water while stealing heat and time. The foil reflector cannot repeal latent heat. A measured pot lets sunlight cook rice instead of evaporating mistakes [2][3].\n\nThree practical implications follow for backyard cooking. First, weigh water rather than guessing by eye. A kitchen scale removes the largest avoidable error. Second, treat soaking and ratio as one decision. Soaked grains already hold part of their allowance. Adding full cooking water afterwards recreates excess. Third, plan the start time around gelatinisation exposure. Early loading buys degree-minutes that noon cannot replace. A lean, measured pot started early beats a flooded pot. It beats it on temperature, texture and finishing time. These implications need no new equipment or expense. They need only measurement discipline before the lid closes [7][10].\n\nFor teaching, the audit offers a compact energy lesson. Sensible heat, latent heat and power appear in one meal. Students can vary ratio and watch two costs diverge. They can test why boiling dry takes so long. They can compare cooker power with stove power honestly. The numbers are large enough to feel, not just calculate. A 1580 kilojoule bill means something beside lunch. It equals about 0.44 kilowatt-hours of heat. At solar box power, that is most of a day. The lesson generalises beyond rice and foil. Any low-power process must respect phase-change costs. Drying, distilling and reducing sauces obey the same accounting [3][4].\n\nFuture work should replace composite inputs with measurements. A real trial would log pot temperature every minute. It would weigh the pot before and after cooking. It would record sunlight, wind and ambient temperature together. Grain centres would be scored for hard cores. Free water would be drained and measured at the end. Several rice varieties would test the absorption allowance. Several ratios would map texture against evaporation cost. Such data would turn this audit into a calibrated rule. Until then, the conditional conclusion stands on arithmetic. Excess water is the most expensive ingredient in solar rice. Measure it, margin it slightly, and let the sun cook [5][9]."
+    }
+  ],
+  "slug": "solar-box-cooker-rice-water-ratio-excess-evaporation-gelatinisation-audit-physics",
+  "tables": [
+    {
+      "caption": "Base case water ratio account for 0.40 kg dry rice in the declared solar box cooker.",
+      "rows": [
+        [
+          "Water ratio",
+          "Water (kg)",
+          "Heat capacity (J/K)",
+          "Time to 95 C (min)",
+          "Degree-minutes above 75 C",
+          "Evaporation energy (kJ)"
+        ],
+        [
+          "1.25",
+          "0.50",
+          "3088",
+          "51.0",
+          "2674",
+          "0"
+        ],
+        [
+          "1.50",
+          "0.60",
+          "3507",
+          "57.9",
+          "2528",
+          "226"
+        ],
+        [
+          "2.00",
+          "0.80",
+          "4344",
+          "71.7",
+          "2236",
+          "677"
+        ],
+        [
+          "3.00",
+          "1.20",
+          "6018",
+          "99.4",
+          "1653",
+          "1580"
+        ]
+      ],
+      "source": "Computed from gross power 95 W, loss coefficient 0.80 W/K, ambient 30 C, absorption allowance 0.50 kg and latent heat 2257 kJ/kg."
+    },
+    {
+      "caption": "Sensitivity of the ratio 1.50 case to sunlight, insulation, cloud and starting temperature.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Gross power (W)",
+          "Loss coefficient (W/K)",
+          "Time to 75 C (min)",
+          "Time to 95 C (min)",
+          "Reference power (W)"
+        ],
+        [
+          "Base case",
+          "95",
+          "0.80",
+          "34.8",
+          "57.9",
+          "55"
+        ],
+        [
+          "Sunlight minus 20 percent",
+          "76",
+          "0.80",
+          "46.9",
+          "84.2",
+          "36"
+        ],
+        [
+          "Sunlight plus 20 percent",
+          "114",
+          "0.80",
+          "27.7",
+          "44.5",
+          "74"
+        ],
+        [
+          "Better insulation",
+          "95",
+          "0.60",
+          "32.6",
+          "51.5",
+          "65"
+        ],
+        [
+          "Worse insulation",
+          "95",
+          "1.00",
+          "37.5",
+          "67.4",
+          "45"
+        ],
+        [
+          "Cloudy case",
+          "60",
+          "0.80",
+          "66.9",
+          "147.2",
+          "20"
+        ]
+      ],
+      "source": "Computed one change at a time from the declared base case; reference power is net power at a 50 K temperature difference."
+    }
+  ],
+  "title": "Too Much Water for the Sun: Rice Water Ratio, Excess Evaporation and Gelatinisation Time in a Foil-Lined Solar Box Cooker Audit"
+}
