@@ -1,97 +1,28 @@
 {
-  "approved": [
-    {
-      "slug": "saffman-taylor-viscous-fingering-wavelength-gap-viscosity-contrast",
-      "title": "Fingers through oil: wavelength, gap and viscosity contrast in Saffman-Taylor instability",
-      "discipline": "Physics",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T01:50:00Z",
-      "published_long": "29 December 2026, 01:50 UTC (GMT)",
-      "abstract": "Objective: To determine how interface speed, gap thickness, and viscosity contrast govern finger wavelength in Saffman-Taylor viscous fingering, where a less viscous fluid displaces a more viscous one in a narrow gap. Method: Linear stability of a planar interface in a Hele-Shaw cell gave growth rate, most unstable wavenumber, and wavelength for silicone oil displaced by air. Results: At 1 millimetre gap and 1 millimetre per second speed, most unstable wavelength is about 14 millimetres and growth time about 4 seconds. Increasing speed tenfold shrinks wavelength by square root of ten and shortens growth time roughly thirtyfold. Wavelength scales linearly with gap thickness. Conclusion: Viscous pressure gradients destabilise long waves while surface tension stabilises short waves, and their balance selects finger scale, guiding porous-media displacement, coating, and Hele-Shaw pattern experiments in laboratories and subsurface engineering where displacement efficiency, pattern scale, and injection rate must be balanced quantitatively rather than guessed from appearance alone.",
-      "keywords": [
-        "Saffman-Taylor instability",
-        "viscous fingering",
-        "Hele-Shaw cell",
-        "surface tension",
-        "viscosity contrast",
-        "pattern formation"
-      ],
-      "code": "4v8sXOTmyEn7"
-    },
-    {
-      "slug": "stochastic-resonance-noise-intensity-kramers-rate-signal-matching",
-      "title": "Noise that helps: Kramers rate, signal matching and stochastic resonance",
-      "discipline": "Physics",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T01:48:00Z",
-      "published_long": "29 December 2026, 01:48 UTC (GMT)",
-      "abstract": "Objective: To determine how noise intensity governs signal detection in a bistable system driven by a weak periodic signal, the phenomenon called stochastic resonance. Method: A quartic double-well potential with barrier height 0.25 gave Kramers escape rates, residence times, and a signal-to-noise proxy across noise intensities, plus matching noise for several signal frequencies. Results: Escape rate rises monotonically with noise, but signal-to-noise proxy peaks near noise intensity 0.125, half the barrier height. At that optimum, mean residence time is about 33 time units. Matching noise grows from about 0.041 at signal frequency 0.001 to about 0.17 at frequency 0.1. Conclusion: Noise helps only when escape timescale matches signal period, so optimal noise is a timescale-matching condition rather than a universal amount, guiding sensors, neural models, and fault detection where weak periodic signals hide in noisy nonlinear systems where threshold, barrier height, and signal period jointly determine whether added noise improves or destroys detection performance.",
-      "keywords": [
-        "stochastic resonance",
-        "Kramers rate",
-        "bistable system",
-        "noise intensity",
-        "signal-to-noise ratio",
-        "double-well potential"
-      ],
-      "code": "MqToIx6L7l88"
-    },
-    {
-      "slug": "thermoacoustic-refrigerator-stack-position-penetration-depth-cop",
-      "title": "Cooling with sound: stack position, penetration depth and thermoacoustic refrigeration",
-      "discipline": "Physics",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T01:46:00Z",
-      "published_long": "29 December 2026, 01:46 UTC (GMT)",
-      "abstract": "Objective: To determine how stack position, acoustic frequency, and thermal penetration depth govern a standing-wave thermoacoustic refrigerator driven by sound. Method: Standing-wave pressure and velocity amplitudes gave normalised thermoacoustic coupling versus stack position, and thermal penetration depth in air was calculated for frequencies from 100 to 1600 hertz. Results: Coupling peaks when the stack centre sits one eighth of a wavelength from the pressure antinode, falling to zero at the velocity node a quarter wavelength away. Thermal penetration depth falls from about 267 micrometres at 100 hertz to 67 micrometres at 1600 hertz, setting stack plate spacing near two to three penetration depths. Conclusion: Thermoacoustic cooling is controlled by acoustic phase and thermal contact scale, so stack placement and spacing, not merely loudspeaker power, determine refrigerator performance in compact cooling, waste-heat recovery, and laboratory demonstration systems where sound, heat transfer, and acoustic phase must be engineered together rather than treated as separate subsystems in isolation.",
-      "keywords": [
-        "thermoacoustics",
-        "thermoacoustic refrigerator",
-        "stack position",
-        "thermal penetration depth",
-        "standing wave",
-        "acoustic heat engine"
-      ],
-      "code": "eNt17kYDJVUx"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "flicker-noise-inverse-frequency-spectra-model-assumptions-limiting-behaviour-and-empirical-tests.json",
+      "file": "friction-stir-welding-material-flow-patterns-data-analysis-systematic-effects-and-robustness-checks.json",
+      "reasons": [
+        "abstract too similar to published 'friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence' (abstract similarity 0.62, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: friction-stir-welding-material-flow-patterns-data-analysis-systematic-effects-and-robustness-checks | discipline: Physics | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence' (abstract similarity 0.62, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "halbach-array-permanent-magnet-field-concentration-energy-budgets-efficiency-losses-and-practical-co.json",
       "reasons": [
         "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
         "abstract too similar to published 'friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence' (abstract similarity 0.62, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: flicker-noise-inverse-frequency-spectra-model-assumptions-limiting-behaviour-and-empirical-tests | discipline: Physics | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. abstract too similar to published 'friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence' (abstract similarity 0.62, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "fourier-transform-infrared-spectrometer-apodisation-functions-model-assumptions-limiting-behaviour-a.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
-        "abstract too similar to published 'friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fourier-transform-infrared-spectrometer-apodisation-functions-model-assumptions-limiting-behaviour-a | discipline: Physics | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. abstract too similar to published 'friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: halbach-array-permanent-magnet-field-concentration-energy-budgets-efficiency-losses-and-practical-co | discipline: Physics | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. abstract too similar to published 'friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence' (abstract similarity 0.62, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 246278,
+  "batch_inbox_bytes": 103640,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-4v8sXOTmyEn7",
-    "Dragonfly-MqToIx6L7l88",
-    "Dragonfly-eNt17kYDJVUx"
-  ]
+  "code_check": []
 }
