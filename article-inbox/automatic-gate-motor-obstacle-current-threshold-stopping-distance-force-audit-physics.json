@@ -1,0 +1,256 @@
+{
+  "abstract": "An automatic gate motor is said to stop when it meets an obstacle. The objective of this article is to audit what that stopping really involves. The method is a declared invented composite model with checkable arithmetic. A sliding leaf runs at 0.15 metres per second with 1.8 amperes normal current. The trip threshold is 3.3 amperes, equal to 105 newtons of extra force. Results show soft contact travelling about 60 millimetres before stopping. Peak extra force there reaches about 240 newtons. Medium and rigid contacts travel 43 and 36 millimetres respectively. Both reach the 294 newton current limit cap during delay. Delay travel and braking dominate those stiffer cases after detection. Lower thresholds help soft contact most, while capped cases barely change. The conclusion is that thresholds must be reported with force and travel. This contribution offers a new approach based on a stopping distance budget. Sensitivity cases vary threshold, delay, and speed one at a time. Each case keeps the same declared conversion of 70 newtons per ampere.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the gate, motor and obstacle are a declared invented composite teaching scenario, and no real product was tested. This article is not installation or compliance guidance.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Threshold force: F_trip = 70 * (3.3 - 1.8) = 105 N",
+    "Detection compression: x_detect = F_trip / k = 105 / 4000 = 0.026 m = 26 mm (soft case)",
+    "Detection time: t_detect = x_detect / v = 0.026 / 0.15 = 0.18 s (soft case)",
+    "Delay travel: x_delay = v * t_delay = 0.15 * 0.15 = 0.023 m = 23 mm",
+    "Braking distance: x_brake = v^2 / (2 * a) = 0.0225 / 2.0 = 0.011 m = 11 mm",
+    "Total travel: x_total = 26 + 23 + 11 = 60 mm (soft case)",
+    "Peak extra force: F_peak = k * x_total = 4000 * 0.060 = 240 N (soft case)",
+    "Current limit cap: F_cap = 70 * (6.0 - 1.8) = 294 N",
+    "Leaf kinetic energy: E = 0.5 * 180 * 0.0225 = 2.0 J"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "automatic gate motor",
+    "obstacle detection",
+    "current threshold",
+    "stopping distance",
+    "direct current motor",
+    "force limitation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:15:50Z",
+  "references": [
+    {
+      "authors": "Door and Access Systems Manufacturers Association",
+      "database": "dasma",
+      "source": "DASMA",
+      "source_site": "https://www.dasma.com/",
+      "title": "Vehicular Gate Operators and the ANSI/CAN/UL 325 Standard, Technical Data Sheet 353",
+      "url": "https://www.dasma.com/wp-content/uploads/2025/05/TDS353-1.pdf",
+      "year": 2025
+    },
+    {
+      "authors": "British Standards Institution",
+      "database": "bsi",
+      "source": "BSI Standards",
+      "source_site": "https://www.bsigroup.com/",
+      "title": "Industrial, commercial and garage doors and gates. Safety in use of power operated doors. Requirements and test methods, BS EN 12453:2017+A1:2021",
+      "url": "https://www.bsigroup.com/en-GB/standards/",
+      "year": 2021
+    },
+    {
+      "authors": "Shiao, Y.; Gadde, P.; Liu, C.-Y.",
+      "database": "crossref",
+      "source": "Applied Sciences",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Wavelet-Based Analysis of Motor Current Signals for Detecting Obstacles in Train Doors",
+      "url": "https://doi.org/10.3390/app15010025",
+      "year": 2025
+    },
+    {
+      "authors": "Wibowo, W. K.; Jeong, S.-K.; You, S.-S.; Lee, J.",
+      "database": "crossref",
+      "source": "International Journal of Electrical and Computer Engineering",
+      "source_site": "https://ijece.iaescore.com/",
+      "title": "Automatic Threshold on Current based Anti-pinch Mechanism for Power Windows",
+      "url": "https://doi.org/10.11591/ijece.v8i4.pp2172-2179",
+      "year": 2018
+    },
+    {
+      "authors": "Hughes, A.; Drury, B.",
+      "database": "elsevier",
+      "source": "Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Electric Motors and Drives: Fundamentals, Types and Applications",
+      "url": "https://doi.org/10.1016/B978-0-08-102615-1.00001-5",
+      "year": 2019
+    },
+    {
+      "authors": "Umans, S. D.",
+      "database": "mcgraw hill",
+      "source": "McGraw Hill Education",
+      "source_site": "https://www.mheducation.com/",
+      "title": "Fitzgerald and Kingsley Electric Machinery",
+      "url": "https://www.mheducation.com/highered/product/fitzgerald-and-kingsleys-electric-machinery-umans.html",
+      "year": 2014
+    },
+    {
+      "authors": "Santos, L. I.; Palhares, R. M.; D'Angelo, M. F. S. V.; Mendes, J. B.; Veloso, R. R.; Ekel, P. Y.",
+      "database": "scielo",
+      "source": "Tendencias em Matematica Aplicada e Computacional",
+      "source_site": "https://www.scielo.br/",
+      "title": "A New Scheme for Fault Detection and Classification Applied to DC Motor",
+      "url": "https://doi.org/10.5540/tema.2018.019.02.0327",
+      "year": 2018
+    },
+    {
+      "authors": "Hsueh, P.-W.; Fazdi, M. F.",
+      "database": "wiley",
+      "source": "IET Electric Power Applications",
+      "source_site": "https://www.wiley.com/",
+      "title": "Metaheuristic Algorithm-Based Parameter Estimation for Permanent Magnet DC Motors",
+      "url": "https://doi.org/10.1049/elp2.70166",
+      "year": 2026
+    },
+    {
+      "authors": "Antic, S.; Rosic, M.; Koprivica, B.; Milovanovic-Lukovic, A.",
+      "database": "crossref",
+      "source": "Applied Sciences",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Detection, Isolation, and Identification of Multiplicative Faults in a DC Motor and Amplifier Using Parameter Estimation Techniques",
+      "url": "https://doi.org/10.3390/app15158322",
+      "year": 2025
+    },
+    {
+      "authors": "Cham, C.-L.; Samad, Z. B.",
+      "database": "crossref",
+      "source": "Journal of Electrical Engineering and Technology",
+      "source_site": "https://www.springer.com/",
+      "title": "Brushless DC Motor Electromagnetic Torque Estimation with Single-Phase Current Sensing",
+      "url": "https://doi.org/10.5370/JEET.2014.9.3.866",
+      "year": 2014
+    },
+    {
+      "authors": "Halliday, D.; Resnick, R.; Walker, J.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Fundamentals of Physics",
+      "url": "https://www.wiley.com/",
+      "year": 2021
+    },
+    {
+      "authors": "Dvorak, L.; Fojtasek, K.; Krajca, M.; Bova, M.",
+      "database": "crossref",
+      "source": "MM Science Journal",
+      "source_site": "https://www.mmscience.eu/",
+      "title": "Test of Doors Obstruction Detection Sensor",
+      "url": "https://doi.org/10.17973/MMSJ.2019_06_201881",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An automatic gate that meets an obstacle must stop, and it must also reverse. That short sentence hides a chain of physical events. A moving leaf first touches something in its path. The contact force then rises as the obstacle compresses. The motor feels extra load torque through the gearbox and the rack. Its speed falls a little, and its current rises in response. A controller compares that current with a stored threshold value. Only after filtering and decision time does the drive command change. The leaf still travels during that interval, and it travels farther while braking. This article audits each link in that chain with numbers. The setting is a declared invented composite sliding gate at a house entrance. No real gate, product, person, or installation was measured for this study. Every input value is stated openly, so each result can be recomputed by hand.\n\nThe problem addressed here is a common misunderstanding about obstacle sensing. Many explanations say that a current threshold protects whatever the leaf touches. That statement skips the distance travelled before the threshold is crossed. It also skips the extra travel during controller delay and braking. A soft obstacle must compress a long way before force rises enough. A rigid obstacle raises force quickly, but it may reach the current limit. The same threshold can therefore give very different contact histories. Safety guidance treats inherent sensing as only one protection layer [1]. European practice likewise limits force and the time spent above set levels [2]. A threshold value alone cannot describe that force and time behaviour. Travel after contact, peak force, and reversal time must be reported together.\n\nThe objective of this article is to quantify that combined behaviour. A base case uses a leaf speed of 0.15 metres per second. Normal running current is 1.8 amperes in the declared composite model. The trip threshold is 3.3 amperes, giving 1.5 amperes of headroom. Each extra ampere is taken to add 70 newtons at the leaf edge. The threshold therefore corresponds to 105 newtons of extra contact force. Three obstacle stiffness values represent soft, medium, and rigid contact. Controller delay after threshold crossing is 0.15 seconds in the base case. Braking then removes speed at 1.0 metre per second squared. These choices are simple, explicit, and deliberately open to challenge.\n\nThe contribution of this article is a stopping distance audit for current sensing. It separates compression before detection from travel during delay and braking. That separation is the new approach proposed here for reading threshold claims. A single trip current is converted into millimetres and newtons. The conversion exposes which stage dominates for each obstacle type. For a soft obstacle, compression before detection is the largest early term. For a rigid obstacle, delay and braking dominate the travel budget. Peak force behaves in the opposite way across the same cases. This contrast is the central physical lesson of the audit. It also explains why one bench test cannot certify every contact.\n\nRelated work on powered doors shows the same electromechanical principle clearly. Train door research detects obstacles from changes in direct current motor current [3]. That work reports detection of forces between 100 and 200 newtons. It also reports detection within 0.3 seconds under its test conditions [3]. Power window research uses an automatic current threshold for anti-pinch protection [4]. Those systems move lighter panels, yet the sensing logic is closely related. A gate leaf is heavier and slower, with different gearing and hazards. The transfer of ideas is useful, but the numbers must be rebuilt. This article rebuilds them for a residential sliding gate scenario.\n\nThe audit also asks why thresholds cannot simply be set very low. Normal current is not a fixed constant during real gate travel. Dirty tracks, wind load, slope, and stiff rollers all raise running current. Starting current is higher still, before back electromotive force builds up. A threshold placed too close to normal current invites nuisance reversals. A threshold placed too high allows larger force before detection begins. The useful setting sits between those two failure modes. That window can be narrow when track condition changes with weather. Position aware limits and adaptive baselines can widen the window somewhat. They still cannot replace photocells or a pressure sensitive edge [1][2].\n\nFour questions guide the analysis that follows in this article. First, how far does the leaf travel before current reaches threshold? Second, how much farther does it travel during delay and braking? Third, what peak extra force follows for each obstacle stiffness? Fourth, how do threshold, delay, and speed change those answers? The answers are presented as an upper bound travel audit. Constant speed is assumed until braking begins, which overstates travel somewhat. That conservative choice is declared rather than hidden inside a simulation. A reader who prefers a coupled dynamic model can refine it later. The ordering of effects is robust even under that refinement.\n\nThe article is organised in the standard theoretical format of this journal. The next section explains motor current, torque, gearing, and force limits. The Approach section declares every composite input and equation used. Development and Discussion then works through base and sensitivity cases. The Conclusion states what a threshold claim should report instead. Readers who only need the headline can use the abstract values. Readers who want to test the claim can recompute every table entry. That reproducibility is part of the contribution claimed here. A safety related number should never depend on an unstated assumption.\n\nOne boundary must be clear before any calculation begins here. This article is not installation guidance for a real automatic gate. It does not certify compliance with any safety standard or regulation. Real installations need competent design, tested devices, and measured force curves. The composite numbers here teach how the physics scales. They show why detection time and stopping distance belong beside thresholds. They also show why layered protection remains necessary in practice [1][2]. With that boundary stated, the audit can proceed honestly.\n\nA classroom reading of this scenario connects several physics topics at once. Electric current, magnetic torque, gearing, springs, and kinematics meet in one device. Students can predict the effect of each setting before computing it. They can then check whether intuition matched the arithmetic outcome. That exercise fits the spirit of predicting device behaviour from principles. It also teaches that a sensor threshold is not a physical guarantee. The guarantee, such as it is, lives in the whole event sequence. Engineering safety begins when that sequence is made explicit [1][2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A direct current motor converts electrical input into shaft torque. In a permanent magnet machine, flux is approximately constant during operation. Torque is then proportional to armature current through a torque constant [5]. The same constant links back electromotive force with shaft speed [5][6]. Those two relations explain why current witnesses mechanical load so well. When load torque rises, the shaft slows slightly at first. Back electromotive force falls with that small speed reduction. The supply then drives more current through the armature resistance. Extra current creates extra torque until balance returns or protection acts. Standard machine theory develops this behaviour in full detail [6].\n\nThe armature voltage equation states the balance in compact form. Applied voltage equals back electromotive force plus resistive and inductive drops. At standstill, back electromotive force is exactly zero by definition. Starting current is therefore limited mainly by armature resistance [5][6]. Controllers usually limit that current with pulse width modulation. During steady running, back electromotive force approaches the applied voltage. Only a small voltage difference remains to drive running current. A modest speed fall can thus produce a large current rise. That sensitivity is helpful for obstacle detection at the leaf. It is also why starting and acceleration need special threshold handling.\n\nGearing transforms motor torque into force at the gate leaf. A reduction gearbox multiplies torque while dividing shaft speed. A pinion then converts output torque into rack force at its radius. Efficiency losses reduce the force delivered for a given current. In the composite model, the combined conversion is 70 newtons per ampere. That single coefficient bundles torque constant, gear ratio, efficiency, and pinion radius. It is an incremental coefficient above normal running conditions. Normal current already overcomes rolling resistance and gearbox friction. Extra current above normal is what pushes against the obstacle. This incremental reading keeps the audit algebra transparent and checkable.\n\nObstacle contact can be modelled as a spring for first estimates. Force equals stiffness multiplied by compression distance from first touch. A soft pad or vegetation has low stiffness in newtons per metre. A timber post or masonry edge has much higher effective stiffness. Human tissue behaviour is complex and is not modelled as a spring here. The three stiffness values are teaching cases, not injury predictions. They span more than one order of magnitude in compliance. That span is enough to reveal the governing trade off clearly. Force rises slowly with travel for the soft case. Force rises abruptly with travel for the rigid case.\n\nDetection begins only when extra force reaches the threshold equivalent. Compression needed for detection equals threshold force divided by stiffness. Travel time before detection equals that compression divided by leaf speed. Both relations assume speed stays near its running value. In reality, the leaf slows as contact force grows. The constant speed estimate therefore gives an upper bound on early travel. It gives a lower bound on time to reach a given force. Those directions of error are stated so readers can judge conservatism. A full model would couple leaf inertia, motor torque, and spring force. The audit keeps the simpler bound because every step stays visible.\n\nController delay adds a second travel term after threshold crossing. Current sensing needs sampling, filtering, and noise rejection before a decision. Filtering suppresses brush noise and short mechanical disturbances on the track. Each filter stage, however, postpones the reversal command by some milliseconds. Relay or semiconductor switching adds a further small interval. Reversal also needs current to fall and then build in reverse. During the whole delay, the leaf keeps moving toward the obstacle. Delay travel equals leaf speed multiplied by total decision delay. At 0.15 metres per second, each tenth of a second costs 15 millimetres. That simple product is often missing from threshold discussions.\n\nBraking adds the third travel term after drive removal. Leaf kinetic energy must be absorbed by friction, braking, and the obstacle. Stopping distance under constant deceleration equals speed squared over twice deceleration. The quadratic form means speed matters more than intuition suggests. Doubling speed quadruples braking distance at the same deceleration. It also doubles delay travel and halves detection time. Peak force, however, depends on compression and current limiting together. A current limit caps extra force even against a rigid obstacle. In the base model, the limit is 6.0 amperes total current. Extra force at that limit is 294 newtons above normal running.\n\nForce limits in standards are expressed with time as well as magnitude. European guidance summarises a 400 newton dynamic limit at crushing points [2]. Force above 150 newtons must fall within 0.75 seconds there [2]. Residual force must later drop to a much lower level [2]. North American guidance requires two independent entrapment protection means [1]. Inherent sensing is one recognised type among several protection types [1]. Photocells prevent contact by detecting presence before the leaf arrives. A sensitive edge detects contact at small compression of the edge itself. Current sensing detects contact only after force reaches its threshold. The three layers act at different points in the event sequence.\n\nObserver based methods try to detect abnormal load earlier and more selectively. Fault detection research estimates expected current from a motor model [7]. A residual between measured and estimated current then signals abnormal behaviour. Parameter estimation studies show how sensitive such models are to constants [8]. Current signal analysis can also separate obstacle signatures from normal variation [3]. Adaptive thresholds in power windows pursue the same goal [4]. These methods improve discrimination, but they do not remove travel physics. Even perfect detection at first touch leaves delay and braking travel. Better sensing shrinks the first term, not the whole stopping distance.\n\nNuisance reversal is the opposing failure mode in threshold design. Track dirt can add tens of newtons of extra resistance. Wind pressure on a large leaf can add a similar load. A slight slope adds a gravity component along the travel direction. Cold lubricant raises gearbox friction on winter mornings. Each effect raises normal current toward a fixed threshold. A margin of 1.5 amperes equals 105 newtons in this model. That margin absorbs moderate disturbances without reversing the gate. It also sets the force that an obstacle must reach before detection. Sensitivity and robustness are therefore the same dial turned opposite ways. The audit makes that dial readable in newtons and millimetres."
+    },
+    {
+      "title": "Approach",
+      "text": "The procedure follows a declared invented composite model with checkable arithmetic. The analysis protocol uses explicit selection criteria for every input value. Each step of the method can be traced from source assumption to result. Inclusion and exclusion choices for physical effects are stated below. A reader can compare alternative data choices against the same equations. No measurements were taken from any real gate or motor. The scenario represents a residential sliding leaf with rack drive. Leaf mass is 180 kilograms, although mass enters only the energy check. Running speed is 0.15 metres per second in the base case. Normal running current is 1.8 amperes at that speed. The trip threshold is 3.3 amperes, and the current limit is 6.0 amperes. Extra force per extra ampere is 70 newtons per ampere. Controller delay after threshold crossing is 0.15 seconds. Braking deceleration is 1.0 metre per second squared after drive removal.\n\nThree obstacle stiffness values define the contact cases studied here. The soft case uses 4000 newtons per metre of stiffness. The medium case uses 12000 newtons per metre of stiffness. The rigid case uses 40000 newtons per metre of stiffness. These values are illustrative teaching inputs, not measured material properties. They were chosen to span compliant vegetation to a stiff post. A reader can substitute other stiffness values in the same equations. Results scale in the transparent ways shown in the sensitivity table. No hidden calibration factor appears anywhere in the calculations. Every table entry follows from the inputs listed in this section.\n\nThe first equation converts current headroom into threshold force. Threshold force equals 70 multiplied by threshold minus normal current. With the base values, that product is 105 newtons exactly. The second equation converts threshold force into detection compression. Compression equals threshold force divided by obstacle stiffness. The third equation converts compression into detection time at running speed. Time equals compression divided by 0.15 metres per second. The fourth equation gives delay travel as speed multiplied by delay. The fifth equation gives braking distance from speed and deceleration. Total travel is the sum of compression, delay travel, and braking distance.\n\nPeak extra force is estimated from total compression and stiffness. That product is then capped at the current limit equivalent. The cap equals 70 multiplied by limit minus normal current. With base values, the cap is 294 newtons of extra force. The cap matters most for medium and rigid obstacles. Without a cap, the spring product would exceed any plausible drive force. Real drives also slip, flex, or stall before such forces develop. The cap is therefore a necessary part of the audit model. It represents controller current limiting in the composite scenario. A clutch or torque limiter would play an analogous capping role.\n\nThe constant speed assumption is the main simplification to note. The leaf is treated as moving at running speed until braking. In reality, contact force decelerates the leaf during compression. Motor torque also rises as current increases toward the limit. Those two effects partly offset each other during early contact. The net error in travel is modest for the soft case. For rigid contact, the force cap dominates the peak estimate anyway. The audit therefore reports an upper bound travel figure. It should not be read as a precise trajectory prediction. Its purpose is comparison across thresholds, delays, and stiffness values.\n\nSensitivity cases vary one input at a time from the base. Threshold current takes values of 2.8, 3.3, and 3.8 amperes. Controller delay takes values of 0.05, 0.15, 0.30, and 0.50 seconds. Leaf speed takes values of 0.10, 0.15, 0.20, and 0.25 metres per second. Obstacle stiffness keeps the three declared contact cases throughout. One factor at a time variation keeps cause and effect readable. Interaction effects are discussed qualitatively where they matter most. Speed and delay interact through their product in delay travel. Threshold and stiffness interact through division in detection compression. Those interactions follow directly from the stated equations.\n\nTwo consistency checks guard against arithmetic or modelling slips. First, kinetic energy at base speed is about 2.0 joules. That small value confirms that inertia alone is not the hazard. Motor work during delay can exceed stored kinetic energy quickly. Second, electrical values are checked against a plausible motor operating point. A torque constant of 0.09 newton metres per ampere is assumed. Gear ratio is 45, efficiency is 0.75, and pinion radius is 0.045 metres. Those values give about 68 newtons per ampere at the leaf. The rounded audit coefficient of 70 is therefore consistent. Motor speed at base leaf speed is about 150 radians per second.\n\nBack electromotive force at that speed is about 13.5 volts. Armature resistance of 0.8 ohms drops about 1.4 volts at normal current. The required average voltage is therefore near 15 volts. A 24 volt supply with pulse width modulation can provide that average. Duty ratio near 62 percent follows from those declared values. At stall with the same duty, current would try to reach high values. The 6.0 ampere controller limit prevents that excursion in the model. This electrical check uses standard direct current machine relations [5][6]. It shows the composite inputs describe a coherent operating point. No input was tuned merely to force a preferred conclusion.\n\nThe audit deliberately excludes several effects from its headline numbers. Leaf flexure and rack backlash would add small extra travel terms. Photocell action would prevent contact entirely when the beam is broken. A sensitive edge would trip at its own small compression distance. Reversal travel after stopping is not counted in stopping distance. Force during reversal is assumed to fall once motion reverses. Temperature effects on resistance and magnet strength are also excluded. Each exclusion is conservative or neutral for the comparison purpose. Including them would complicate the audit without changing its ordering. The stated contribution is the travel budget separation itself.\n\nResults are reported in millimetres, seconds, and newtons throughout. Millimetres suit the scale of compression and stopping travel here. Newtons suit comparison with force limits summarised in guidance [2]. Amperes remain visible because installers set thresholds in current units. The conversion between amperes and newtons is the audit bridge. Without that bridge, a threshold setting has no direct force meaning. With it, each setting can be judged against contact cases. That judgement is what the next section performs in detail."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base case begins with 105 newtons of threshold force. A soft obstacle must compress 26 millimetres to reach that force. At running speed, that compression takes about 0.18 seconds. Delay travel then adds 23 millimetres before braking starts. Braking distance adds a further 11 millimetres at base speed. Total travel after first contact is therefore about 60 millimetres. Peak extra force reaches about 240 newtons in this case. That peak stays below the 400 newton dynamic summary limit [2]. It still exceeds 150 newtons for part of the event. Reversal must therefore follow promptly after the stop [1][2].\n\nThe medium obstacle tells a different story with the same threshold. Detection compression is only about 9 millimetres before trip. Detection time falls to roughly 0.06 seconds at running speed. Delay and braking travel remain 23 and 11 millimetres. Total travel is about 43 millimetres after first contact. The spring product would imply about 510 newtons without limiting. Current limiting caps extra force at 294 newtons instead. The cap is reached during delay travel in this case. Peak force is then set by the controller, not the obstacle. That result shows why current limit settings deserve equal attention.\n\nThe rigid obstacle compresses only about 3 millimetres before detection. Detection time is roughly 0.02 seconds in the audit model. Total travel is still about 36 millimetres after contact. Almost all of that travel occurs after the threshold crossing. Delay contributes 23 millimetres and braking contributes 11 millimetres. Extra force again reaches the 294 newton current limit cap. Faster detection did not produce a proportionally smaller stopping distance. It mainly changed which stage dominated the travel budget. This is the clearest evidence for the new approach claimed here. Reporting detection time alone would flatter the rigid case badly.\n\nComparing the three cases exposes an instructive inversion of risks. The soft case travels farthest, at about 60 millimetres total. The rigid case travels least, at about 36 millimetres total. Yet peak force is highest where travel is shortest. Soft contact is a distance problem before it is a force problem. Rigid contact is a force problem before it is a distance problem. A test with only one obstacle type cannot reveal both behaviours. Standards based force testing uses defined gaps and measuring devices [2]. The audit complements that practice with a transparent travel budget. Both views are needed for an honest threshold claim.\n\nLowering the threshold to 2.8 amperes reduces threshold force to 70 newtons. Soft detection compression falls from 26 to about 18 millimetres. Total soft travel falls from 60 to about 51 millimetres. Peak soft extra force falls from 240 to about 205 newtons. Medium and rigid peaks remain capped at 294 newtons. Their total travel falls by only a few millimetres each. Threshold reduction therefore helps most where stiffness is low. It does little where the current limit already governs peak force. The cost is a smaller margin above normal running current. Headroom shrinks from 1.5 to 1.0 ampere in that setting.\n\nRaising the threshold to 3.8 amperes reverses those soft case gains. Threshold force rises to 140 newtons above normal running. Soft detection compression grows to 35 millimetres before trip. Total soft travel reaches about 69 millimetres after contact. Peak soft extra force rises to about 275 newtons. Medium and rigid cases again stay at the force cap. Their travel grows only slightly, by about 3 millimetres. A high threshold mainly punishes compliant contact scenarios. It buys robustness against dirty tracks and wind disturbances. Whether that trade is acceptable depends on the protected hazard. The audit numbers make the price of robustness explicit.\n\nController delay is the most underreported term in the budget. At 0.05 seconds delay, delay travel is only about 8 millimetres. Soft total travel then falls to roughly 45 millimetres. At 0.30 seconds delay, delay travel grows to 45 millimetres. Soft total travel rises to about 83 millimetres after contact. Peak soft force then approaches the 294 newton cap. At 0.50 seconds delay, delay travel alone is 75 millimetres. Even the soft case reaches the current limit cap then. Filtering choices therefore carry direct force consequences at the leaf. Signal processing research aims to shorten this decision interval [3][7].\n\nLeaf speed acts on every term of the travel budget. At 0.10 metres per second, delay travel is 15 millimetres. Braking distance falls to 5 millimetres at that speed. Soft total travel is about 46 millimetres with base threshold. At 0.20 metres per second, delay travel is 30 millimetres. Braking distance rises to 20 millimetres at that speed. Soft total travel reaches about 76 millimetres after contact. At 0.25 metres per second, soft travel approaches 95 millimetres. Peak soft force then nears 380 newtons before any cap. Speed reduction is thus a powerful and simple safety lever.\n\nKinetic energy alone does not explain those force values. At base speed, leaf kinetic energy is only about 2.0 joules. A spring absorbing that energy would compress far less. The motor keeps doing work during detection and delay instead. Drive force near the cap multiplied by travel gives tens of joules. That continued energy input is the real source of peak force. Removing drive quickly matters more than leaf mass in this regime. Reversal then actively unloads the obstacle after the stop. Guidance requiring prompt reversal reflects exactly this energy logic [1]. A stop without reversal would leave residual force on the obstacle.\n\nNuisance margin calculations complete the threshold trade off picture. Extra resistance of 30 newtons raises current by about 0.43 ampere. Extra resistance of 60 newtons raises current by about 0.86 ampere. Extra resistance of 90 newtons raises current by about 1.29 amperes. The base headroom of 1.5 amperes absorbs all three disturbances. The low threshold headroom of 1.0 ampere fails at 90 newtons. A gust, slope, and dirty track can plausibly combine toward that level. Adaptive baselines learn normal current along the travel path [4][7]. Position aware thresholds can also allow higher force near end stops. Both techniques defend sensitivity without inviting constant reversals.\n\nLayered protection changes the event before current sensing even starts. A photocell beam broken by an obstacle prevents contact altogether [1]. A sensitive edge trips after a few millimetres of edge compression [1]. Current sensing then becomes a backup rather than the first defence. That ordering matches the two independent means requirement in guidance [1]. It also matches the force and time structure summarised for Europe [2]. The audit should therefore never be read as endorsing current sensing alone. Its numbers show what the backup layer can and cannot do. Backup performance still matters when other layers are bypassed or fail. Honest backup numbers support better system level decisions.\n\nModel based detection could shrink the compression term in principle. Observer residuals can flag abnormal load before a fixed threshold crossing [7]. Wavelet analysis of current can detect door obstacles within 0.3 seconds [3]. Automatic threshold methods adapt to changing window friction conditions [4]. Parameter estimation quality limits how far such methods can go [8]. Fault classification research shows residuals carry rich diagnostic information [9]. Torque estimation from current sensing is itself an active research topic [10]. None of those advances repeal delay travel or braking distance. They improve the first term of the budget, which still helps. The budget framework shows where each improvement actually lands.\n\nSeveral limitations bound the claims made in this section. The spring model ignores damping, hysteresis, and obstacle movement. The constant speed assumption overstates travel during early compression. Gear backlash and leaf flexure would add travel in the other direction. Current to force conversion is treated as a single constant. Temperature, supply voltage, and brush condition would shift that constant. Swing gates add geometry that this sliding model does not capture. Force at a swing leaf edge depends on contact position along the leaf. Those limits argue for measured force curves on real installations [2]. They do not undermine the comparative ordering found here. Basic mechanics of energy and stopping distance follows standard physics treatment [11]. Door obstruction sensor testing shows similar limits in transport systems [12].\n\nThe practical reading of the audit is therefore threefold. First, report threshold settings together with their force equivalents. Second, report detection, delay, and braking travel as separate terms. Third, test or calculate across soft, medium, and rigid contacts. A claim covering only one contact type is incomplete by construction. A claim covering only detection time is incomplete in the same way. The contribution of this article is that reporting discipline, with numbers. The new approach is the travel budget audit behind that discipline. It turns a dial setting into a physical event description. That description can be checked, challenged, and improved by others."
+    },
+    {
+      "title": "Conclusion",
+      "text": "An automatic gate motor stops on an obstacle through a physical chain. Contact force must first rise enough to lift motor current. The controller must then filter, decide, and remove or reverse drive. The leaf travels during every stage of that sequence. This article audited that travel with a declared composite model. The base threshold of 3.3 amperes equals 105 newtons of extra force. Soft contact travels about 60 millimetres and peaks near 240 newtons. Medium contact travels about 43 millimetres and reaches the force cap. Rigid contact travels about 36 millimetres and also reaches the cap. Detection speed alone therefore misdescribes the protection actually delivered.\n\nThe contribution of this article is a reproducible stopping distance audit. It separates compression, delay travel, and braking distance in millimetres. The new approach converts a current threshold into force and travel. That conversion reveals opposite risks for soft and rigid obstacles. Soft contact is dominated by compression before detection begins. Rigid contact is dominated by delay and braking after detection. Peak force follows the reverse ordering across those cases. Threshold changes help soft contact most and capped cases least. Delay and speed changes move every case in the budget. Those orderings are the durable results of the analysis [3][4].\n\nLayered protection remains essential beyond any threshold setting [1][2]. Photocells prevent contact, and sensitive edges detect it early. Current sensing provides an inherent backup when contact still occurs. Standards summarise force and time limits for that contact [2]. Guidance also requires independent protection means at entrapment zones [1]. Model based detection can improve the first budget term [7][9]. It cannot remove delay travel or braking distance from physics. Real installations still need competent design and measured force testing. This composite audit teaches scaling, not compliance for any product.\n\nFuture work could couple leaf inertia with motor and spring dynamics. Measured current traces from test rigs would replace declared inputs. Swing gate geometry would add contact position as a variable. Adaptive threshold algorithms could be scored inside the same budget [4][7]. Each extension would keep the reporting discipline proposed here. Threshold, force equivalent, travel terms, and peak force belong together. With those four numbers stated, a stopping claim can be judged. Without them, a threshold value is only a dial position. The gate stops, in the end, through distance as much as current.\n\nThe audit also gives teachers a compact numerical story for discussion. One dial setting becomes force, distance, and time through three equations. Changing any input shows its consequence without new apparatus or risk. Students can argue about acceptable margins using shared computed evidence. They can also see why backup layers remain necessary in design [1]. That pedagogical value supports the theoretical purpose of this article. It keeps everyday technology connected to fundamental physical reasoning [11]. The numbers stay modest, checkable, and open to revision by readers.\n\nOne final caution concerns the difference between stopping and reversing. Stopping removes motion, but contact force can remain on the obstacle. Reversal actively withdraws the leaf and releases that stored compression. Guidance therefore asks for reversal after obstruction sensing, not merely a halt [1]. The travel budget in this article ends at the stop. A complete event description would continue through reversal and release. That continuation would add time, yet it would reduce sustained force. Both halves of the event deserve reporting in any serious claim."
+    }
+  ],
+  "slug": "automatic-gate-motor-obstacle-current-threshold-stopping-distance-force-audit-physics",
+  "tables": [
+    {
+      "caption": "Base case stopping budget for the declared composite sliding gate at three obstacle stiffness values.",
+      "rows": [
+        [
+          "Obstacle case",
+          "Stiffness (N/m)",
+          "Detection compression (mm)",
+          "Delay plus braking (mm)",
+          "Total travel (mm)",
+          "Peak extra force (N)"
+        ],
+        [
+          "Soft",
+          "4000",
+          "26",
+          "34",
+          "60",
+          "240"
+        ],
+        [
+          "Medium",
+          "12000",
+          "9",
+          "34",
+          "43",
+          "294 (capped)"
+        ],
+        [
+          "Rigid",
+          "40000",
+          "3",
+          "34",
+          "36",
+          "294 (capped)"
+        ]
+      ],
+      "source": "Computed from threshold force 105 N, speed 0.15 m/s, delay 0.15 s, braking deceleration 1.0 m/s2 and extra force cap 294 N."
+    },
+    {
+      "caption": "Sensitivity of soft obstacle travel and peak extra force to threshold, delay and leaf speed, one change at a time.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Values tested",
+          "Total travel (mm)",
+          "Peak extra force (N)",
+          "Reading"
+        ],
+        [
+          "Threshold current (A)",
+          "2.8 / 3.3 / 3.8",
+          "51 / 60 / 69",
+          "205 / 240 / 275",
+          "Lower threshold helps soft contact"
+        ],
+        [
+          "Controller delay (s)",
+          "0.05 / 0.15 / 0.30",
+          "45 / 60 / 83",
+          "180 / 240 / 294 (capped)",
+          "Delay travel dominates quickly"
+        ],
+        [
+          "Leaf speed (m/s)",
+          "0.10 / 0.15 / 0.20",
+          "46 / 60 / 76",
+          "185 / 240 / 294 (capped)",
+          "Speed acts on every term"
+        ],
+        [
+          "Extra track resistance (N)",
+          "30 / 60 / 90",
+          "Current rise 0.43 / 0.86 / 1.29 A",
+          "Headroom 1.5 A absorbs all three",
+          "Robustness margin in amperes"
+        ]
+      ],
+      "source": "Computed from the declared base case with soft stiffness 4000 N/m; peak force capped at 294 N where the current limit governs."
+    }
+  ],
+  "title": "The Gate That Stops Late by Millimetres: Current Threshold, Controller Delay and Stopping Distance Audit for an Automatic Gate Motor"
+}
