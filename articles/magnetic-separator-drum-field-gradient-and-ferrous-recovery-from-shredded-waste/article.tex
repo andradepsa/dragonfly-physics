@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -66,7 +66,7 @@
 {\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
 \vspace{3pt}
 {\small\sffamily\color{dggray}Published: 22 December 2026, 13:45 UTC (GMT)\par}
-\vspace{3pt}{\small\color{dggray}BNCC EM13CNT106 · Physics, Review, BNCC EM13CNT106\par}
+\vspace{3pt}{\small\color{dggray}Physics, Review, BNCC EM13CNT106\par}
 \end{center}
 \vspace{8pt}
 \begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
@@ -81,7 +81,7 @@ The objective of this review is to explain magnetic separator drum field gradien
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-69QwrDvpGkIJ} (\url{https://d-fly.pages.dev/r/Dragonfly-69QwrDvpGkIJ})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-69QwrDvpGkIJ} (\url{https://andradepsa.github.io/dragonfly-physics/articles/magnetic-separator-drum-field-gradient-and-ferrous-recovery-from-shredded-waste/})\\[3pt]
 \textbf{Published:} 22 December 2026, 13:45 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Magnetic separator drum field gradient and ferrous recovery from shredded waste. Dragonfly Journal of Physics. Published 22 December 2026, 13:45 UTC (GMT). \texttt{Dragonfly-69QwrDvpGkIJ}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -202,7 +202,7 @@ Confidence is highest inside 5 to 150 millimetres for particle size and falls qu
 
 Fouling on stationary magnet arc sharpens the measurement confidence During seasonal extremes \cite{ref1}. Particle size under continued load protects the observed response When recovery rate approaches 97. Transport and retention damage to feed conveyor belt commonly masquerades as an installation fault. Transport and retention damage to splitter plate commonly masquerades as an installation fault. Shredded waste in everyday practice amplifies the safety reserve As soon as recovery rate leaves its comfortable band. Reliability centred maintenance examines what rotating drum shell fault does, not just its rate \cite{ref2}. Fatigue cracks start at stress concentrations near rotating drum shell fasteners.
 
-\begin{table}[htbp]\centering\caption{Illustrative quantities for a magnetic drum separator recovering steel from shredded waste, with recovery rate and particle size as nameplate variables. Source: Illustrative scenario ranges defined in this article; not measurements of a specific installation.}\begin{tabular}{lll}\toprule Quantity or aspect & Illustrative range or state & Why it matters \\ surface field & 0.1 to 0.4 tesla & Sets the scale at which splitter plate begins to outweigh ferrous recovery \\ drum speed & 20 to 60 revolutions per minute & Marks the threshold a recycling plant operator should watch under load \\ recovery rate & 80 to 98 percent & Controls how much reserve remains prior to symptoms appear \\ feed rate & 5 to 40 tonnes per hour & Reveals interaction between stationary magnet arc and splitter plate in duty \\ particle size & 5 to 150 millimetres & Decides whether creep stays creeping or turns abrupt \\ failure signature & steel cans report to the residue stream when feed layers too thick & Early warning here beats late repair of stationary magnet arc \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Illustrative quantities for a magnetic drum separator recovering steel from shredded waste, with recovery rate and particle size as nameplate variables. Source: Illustrative scenario ranges defined in this article; not measurements of a specific installation.}\begin{tabularx}{\linewidth}{>{\hsize=0.505\hsize\raggedright\arraybackslash}X>{\hsize=1.186\hsize\raggedright\arraybackslash}X>{\hsize=1.309\hsize\raggedright\arraybackslash}X}\toprule Quantity or aspect & Illustrative range or state & Why it matters \\ surface field & 0.1 to 0.4 tesla & Sets the scale at which splitter plate begins to outweigh ferrous recovery \\ drum speed & 20 to 60 revolutions per minute & Marks the threshold a recycling plant operator should watch under load \\ recovery rate & 80 to 98 percent & Controls how much reserve remains prior to symptoms appear \\ feed rate & 5 to 40 tonnes per hour & Reveals interaction between stationary magnet arc and splitter plate in duty \\ particle size & 5 to 150 millimetres & Decides whether creep stays creeping or turns abrupt \\ failure signature & steel cans report to the residue stream when feed layers too thick & Early warning here beats late repair of stationary magnet arc \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}F = \nabla (m \cdot B)\end{equation}
 \begin{equation}B = \mu_0 \, H\end{equation}
 
@@ -219,14 +219,14 @@ Fouling on stationary magnet arc sharpens the measurement confidence During seas
 \renewcommand{\refname}{References}
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
-\bibitem{ref1} Alexander, C. K.; Sadiku, M. N. O. (2021). Fundamentals of Electric Circuits. \textit{McGraw Hill}. \url{https://www.mheducation.com/}
-\bibitem{ref2} Jackson, J. D. (1999). Classical Electrodynamics. \textit{Wiley}. \url{https://www.wiley.com/}
+\bibitem{ref1} Yuferov, V. (2002). High-gradient magnetic superconducting separator for feebly magnetic compounds. \textit{AIP Conference Proceedings}. \href{https://doi.org/10.1063/1.1472038}{https://doi.org/10.1063/1.1472038}
+\bibitem{ref2} Ingalls, R. (1964). Electric-Field Gradient Tensor in Ferrous Compounds. \textit{Physical Review}. \href{https://doi.org/10.1103/physrev.133.a787}{https://doi.org/10.1103/physrev.133.a787}
 \bibitem{ref3} Young, H. D.; Freedman, R. A. (2020). University Physics with Modern Physics. \textit{Pearson}. \url{https://www.pearson.com/}
-\bibitem{ref4} Griffiths, D. J. (2017). Introduction to Electrodynamics. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
-\bibitem{ref5} Theraja, B. L.; Theraja, A. K. (2005). A Textbook of Electrical Technology. \textit{S. Chand}. \url{https://www.schandpublishing.com/}
+\bibitem{ref4} Baik, S.; Ha, D.; Ko, R.; Kwon, J. (2012). Magnetic field analysis of high gradient magnetic separator via finite element analysis. \textit{Physica C: Superconductivity}. \href{https://doi.org/10.1016/j.physc.2012.04.036}{https://doi.org/10.1016/j.physc.2012.04.036}
+\bibitem{ref5} Lee, K.; Li, M. (2016). Magnetic Tensor Sensor for Gradient-Based Localization of Ferrous Object in Geomagnetic Field. \textit{IEEE Transactions on Magnetics}. \href{https://doi.org/10.1109/tmag.2016.2535307}{https://doi.org/10.1109/tmag.2016.2535307}
 \bibitem{ref6} Halliday, D.; Resnick, R.; Walker, J. (2014). Fundamentals of Physics. \textit{Wiley}. \url{https://www.wiley.com/}
-\bibitem{ref7} Hughes, E. (2016). Hughes Electrical and Electronic Technology. \textit{Pearson}. \url{https://www.pearson.com/}
+\bibitem{ref7} Drew, Z.; Jones, J.; MD, L. (2018). Magnetic field gradient. \textit{Radiopaedia.org}. \href{https://doi.org/10.53347/rid-60746}{https://doi.org/10.53347/rid-60746}
 \bibitem{ref8} Purcell, E. M.; Morin, D. J. (2013). Electricity and Magnetism. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
-\bibitem{ref9} Edminister, J. A.; Nahvi, M. (2014). Schaum Outline of Electric Circuits. \textit{McGraw Hill}. \url{https://www.mheducation.com/}
+\bibitem{ref9} Zagirnyak, M. (2018). A SIMPLIFIED CALCULATION OF MAGNETIC FIELD STRENGTH OVER THE MIDDLE OF THE GAP OF DOUBLE-POLE MAGNETIC IRON SEPARATOR. \textit{Tekhnichna Elektrodynamika}. \href{https://doi.org/10.15407/techned2018.05.100}{https://doi.org/10.15407/techned2018.05.100}
 \end{thebibliography}
 \end{document}
