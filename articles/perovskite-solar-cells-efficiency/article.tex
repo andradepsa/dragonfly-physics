@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -81,7 +81,7 @@ This article examines perovskite Solar Cells: Rapid Efficiency Gains and the Sta
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-IQ2uyEjeXwxW} (\url{https://d-fly.pages.dev/r/Dragonfly-IQ2uyEjeXwxW})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-IQ2uyEjeXwxW} (\url{https://andradepsa.github.io/dragonfly-physics/articles/perovskite-solar-cells-efficiency/})\\[3pt]
 \textbf{Published:} 21 December 2026, 12:00 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Perovskite Solar Cells: Rapid Efficiency Gains and the Stability Challenge. Dragonfly Journal of Physics. Published 21 December 2026, 12:00 UTC (GMT). \texttt{Dragonfly-IQ2uyEjeXwxW}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -111,7 +111,7 @@ When interface passivation strategies is applied to indoor light harvesting, the
 
 A useful mental picture treats perovskite-silicon tandem as the response of a system whose defect tolerance has been pushed away from equilibrium. Approximations enter through lead toxicity: idealize it too aggressively and hysteresis loses contact with experiment, wherever renewable electricity generation supplies a sufficiently clean test. The scale set by absorption coefficient, namely 1e5 per cm thin films suffice, tells the reader which approximations around defect tolerance are honest, whenever measurements of first perovskite cell efficiency are compared like with like. Approximations enter through band gap tuning: idealize it too aggressively and encapsulation loses contact with experiment.
 
-Approximations enter through halide perovskite: idealize it too aggressively and band gap tuning loses contact with experiment. A useful mental picture treats lead toxicity as the response of a system whose Shockley-Queisser limit has been pushed away from equilibrium. Specialists also invoke surface energy, domain wall and flux noise when delimiting where Shockley-Queisser limit applies and where it silently fails. Uncertainty in absorption coefficient propagates into every downstream claim about indoor light harvesting, which is why calibration dominates the literature. The concept of perovskite-silicon tandem earns its keep by predicting where Shockley-Queisser limit should saturate, diverge, or change sign \cite{ref5}. Readers arriving from disorder robustness should note the difference: here Shockley-Queisser limit is single-junction detailed-balance bound, and the distinction carries quantitative weight.
+Approximations enter through halide perovskite: idealize it too aggressively and band gap tuning loses contact with experiment. A useful mental picture treats lead toxicity as the response of a system whose Shockley-Queisser limit has been pushed away from equilibrium. Specialists also invoke surface energy, domain wall and flux noise when delimiting where Shockley-Queisser limit applies and where it silently fails. Uncertainty in absorption coefficient propagates into every downstream claim about indoor light harvesting, which is why calibration dominates the literature. Research addressing halide Perovskite Tandem Solar Cells helps to ground the discussion of perovskite solar cells \cite{ref5}. Readers arriving from disorder robustness should note the difference: here Shockley-Queisser limit is single-junction detailed-balance bound, and the distinction carries quantitative weight.
 
 Approximations enter through power conversion efficiency: idealize it too aggressively and halide perovskite loses contact with experiment, whenever measurements of stability target are compared like with like. The scale set by first perovskite cell efficiency, namely 3.8 percent Kojima 2009, tells the reader which approximations around tandem cell are honest. The scale set by stability target, namely 25 years silicon benchmark, tells the reader which approximations around hysteresis are honest. The concept of band gap tuning earns its keep by predicting where encapsulation should saturate, diverge, or change sign.
 
@@ -190,7 +190,7 @@ The novel element is not a new equation but a disciplined way of connecting pero
 
 Neighbouring ideas such as strain energy density, where stored work per unit volume, illuminate band gap tuning by contrast rather than by analogy, unless a hidden variable is doing the real work.
 
-\begin{table}[htbp]\centering\caption{Representative scales and benchmark values for the solution-processed semiconductors rivalling silicon photovoltaics. Source: Values compiled from the cited literature and standard references discussed in the text.}\begin{tabular}{lll}\toprule Quantity & Representative value & Context \\ single-junction efficiency & above 26 percent & certified records \\ tandem efficiency & above 33 percent & perovskite-silicon \\ Shockley-Queisser limit & about 33.7 percent & single junction AM1.5 \\ absorption coefficient & 1e5 per cm & thin films suffice \\ carrier diffusion length & micrometres & solution-processed films \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Representative scales and benchmark values for the solution-processed semiconductors rivalling silicon photovoltaics. Source: Values compiled from the cited literature and standard references discussed in the text.}\begin{tabularx}{\linewidth}{>{\hsize=1.080\hsize\raggedright\arraybackslash}X>{\hsize=0.899\hsize\raggedright\arraybackslash}X>{\hsize=1.021\hsize\raggedright\arraybackslash}X}\toprule Quantity & Representative value & Context \\ single-junction efficiency & above 26 percent & certified records \\ tandem efficiency & above 33 percent & perovskite-silicon \\ Shockley-Queisser limit & about 33.7 percent & single junction AM1.5 \\ absorption coefficient & 1e5 per cm & thin films suffice \\ carrier diffusion length & micrometres & solution-processed films \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}\eta=\frac{V_{oc}J_{sc}FF}{P_{in}}\end{equation}
 \begin{equation}J_{sc}=q\int EQE(\lambda)\Phi(\lambda)d\lambda\end{equation}
 \begin{equation}V_{oc}\approx\frac{E_g}{q}-\Delta V_{loss}\end{equation}
@@ -209,12 +209,12 @@ Neighbouring ideas such as strain energy density, where stored work per unit vol
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
 \bibitem{ref1} Kojima, A.; Teshima, K.; Shirai, Y.; Miyasaka, T. (2009). Organometal Halide Perovskites as Visible-Light Sensitizers for Photovoltaic Cells. \textit{Journal of the American Chemical Society}. \href{https://doi.org/10.1021/ja809598r}{https://doi.org/10.1021/ja809598r}
-\bibitem{ref2} Ashcroft, N. W.; Mermin, N. D. (1976). Solid State Physics. \textit{Holt, Rinehart and Winston}. \url{https://www.elsevier.com/books/solid-state-physics/ashcroft/978-0-03-083993-1}
-\bibitem{ref3} Kittel, C. (2005). Introduction to Solid State Physics. \textit{Wiley}. \url{https://www.wiley.com/en-us/Introduction+to+Solid+State+Physics%2C+8th+Edition-p-9780471415268}
-\bibitem{ref4} Bloch, F. (1929). Über die Quantenmechanik der Elektronen in Kristallgittern. \textit{Zeitschrift für Physik}. \href{https://doi.org/10.1007/BF01339455}{https://doi.org/10.1007/BF01339455}
-\bibitem{ref5} Shockley, W. (1949). The Theory of p-n Junctions in Semiconductors and p-n Junction Transistors. \textit{Bell System Technical Journal}. \href{https://doi.org/10.1002/j.1538-7305.1949.tb03645.x}{https://doi.org/10.1002/j.1538-7305.1949.tb03645.x}
-\bibitem{ref6} Novoselov, K. S.; Geim, A. K.; Morozov, S. V.; Jiang, D.; Zhang, Y.; Dubonos, S. V.; Grigorieva, I. V.; Firsov, A. A. (2004). Electric Field Effect in Atomically Thin Carbon Films. \textit{Science}. \href{https://doi.org/10.1126/science.1102896}{https://doi.org/10.1126/science.1102896}
-\bibitem{ref7} IPCC (2021). Climate Change 2021: The Physical Science Basis. \textit{Cambridge University Press}. \url{https://www.ipcc.ch/report/ar6/wg1/}
-\bibitem{ref8} Tiesinga, E.; Mohr, P. J.; Newell, D. B.; Taylor, B. N. (2021). CODATA Recommended Values of the Fundamental Physical Constants: 2018. \textit{Reviews of Modern Physics}. \href{https://doi.org/10.1103/RevModPhys.93.025010}{https://doi.org/10.1103/RevModPhys.93.025010}
+\bibitem{ref2} Zhang, L.; Liu, X.; Li, J.; McKechnie, S. (2018). Interactions between molecules and perovskites in halide perovskite solar cells. \textit{Solar Energy Materials and Solar Cells}. \href{https://doi.org/10.1016/j.solmat.2017.09.038}{https://doi.org/10.1016/j.solmat.2017.09.038}
+\bibitem{ref3} Park, N. (2016). High Efficiency Mesoscopic Organometal Halide Perovskite Solar Cells. \textit{Unconventional Thin Film Photovoltaics}. \href{https://doi.org/10.1039/9781782624066-00001}{https://doi.org/10.1039/9781782624066-00001}
+\bibitem{ref4} Bisquert, J.; Garcia-Belmonte, G.; Guerrero, A. (2016). Impedance Characteristics of Hybrid Organometal Halide Perovskite Solar Cells. \textit{Organic-Inorganic Halide Perovskite Photovoltaics}. \href{https://doi.org/10.1007/978-3-319-35114-8\_7}{https://doi.org/10.1007/978-3-319-35114-8\_7}
+\bibitem{ref5} Todorov, T.; Gunawan, O.; Guha, S. (2018). Halide Perovskite Tandem Solar Cells. \textit{Halide Perovskites}. \href{https://doi.org/10.1002/9783527800766.ch2\_05}{https://doi.org/10.1002/9783527800766.ch2\_05}
+\bibitem{ref6} Stewart, A. (2022). Electronic Doping in Halide Perovskite Solar Cells. \textit{Proceedings of the Sustainable Metal-halide perovskites for photovoltaics, optoelectronics and photonics}. \href{https://doi.org/10.29363/nanoge.sus-mhp.2022.001}{https://doi.org/10.29363/nanoge.sus-mhp.2022.001}
+\bibitem{ref7} Raj, V. (2018). Heterojunction Perovskite Solar Cells. \textit{Perovskite Photovoltaics}. \href{https://doi.org/10.1016/b978-0-12-812915-9.00010-1}{https://doi.org/10.1016/b978-0-12-812915-9.00010-1}
+\bibitem{ref8} Park, N. (2014). Perovskite Solar Cells. \textit{Advanced Concepts in Photovoltaics}. \href{https://doi.org/10.1039/9781849739955-00242}{https://doi.org/10.1039/9781849739955-00242}
 \end{thebibliography}
 \end{document}
