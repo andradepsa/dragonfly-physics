@@ -1,0 +1,265 @@
+{
+  "abstract": "Timing a falling ball with a phone stopwatch looks like a direct measurement of gravity. The objective of this article is to audit that appearance and test a two-height remedy. The method is a declared invented composite model with four drop heights. A constant net finger delay of forty milliseconds is added to every true fall time. The results show single-height estimates rising from 8.21 to 8.95 metres per second squared. The same delay cancels exactly in a difference between two heights. A straight line against square root of height also separates delay from gravity. Its intercept estimates the delay and its slope estimates gravitational acceleration. Cancellation fails when the delay drifts between heights through learning or anticipation. A ten millisecond drift already moves the inferred value by about five percent. Random scatter, height definition, release motion, sound travel and air drag are also budgeted. The conclusion is that repeated finger timing can teach uncertainty honestly. It should not be sold as a precise measurement of gravity. Interleaved heights, one operator and a reported intercept make the claim checkable.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the operator, ball, phone and timings are a declared invented composite teaching scenario, and no real product or class was tested.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Ideal fall: h = (1/2) * g * t_true^2",
+    "True time: t_true = sqrt(2 * h / g)",
+    "Recorded time: T = t_true + delta_stop - delta_start = t_true + delta_net",
+    "Single-height gravity: g_single = 2 * h / T^2 = 2 * 0.90 / 0.468^2 = 8.21 m/s2",
+    "Two-height gravity: g = 2 * (sqrt(3.60) - sqrt(0.90))^2 / (0.897 - 0.468)^2 = 9.81 m/s2",
+    "Linear form: T = delta_net + sqrt(2 / g) * sqrt(h)",
+    "Invented fit: slope = 0.4490 s per root metre, intercept = 0.0440 s, g = 2 / 0.4490^2 = 9.92 m/s2",
+    "Mean uncertainty: standard error = 0.030 / sqrt(20) = 0.0067 s; difference standard error = 0.0095 s"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "free fall",
+    "phone stopwatch",
+    "reaction delay",
+    "measurement uncertainty",
+    "gravitational acceleration",
+    "two-height method"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:54:50Z",
+  "references": [
+    {
+      "authors": "Halliday, D.; Resnick, R.; Walker, J.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Fundamentals of Physics",
+      "url": "https://www.wiley.com/",
+      "year": 2021
+    },
+    {
+      "authors": "Woods, D. L.; Wyma, J. M.; Yund, E. W.; Herron, T. J.; Reed, B.",
+      "database": "frontiers",
+      "source": "Frontiers in Human Neuroscience",
+      "source_site": "https://www.frontiersin.org/",
+      "title": "Factors influencing the latency of simple reaction time",
+      "url": "https://doi.org/10.3389/fnhum.2015.00131",
+      "year": 2015
+    },
+    {
+      "authors": "Amano, K.; Goda, N.; Nishida, S.; Ejima, Y.; Takeda, T.; Ohtani, Y.",
+      "database": "pubmed",
+      "source": "Journal of Neuroscience",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Estimation of the timing of human visual perception from magnetoencephalography",
+      "url": "https://doi.org/10.1523/JNEUROSCI.4343-05.2006",
+      "year": 2006
+    },
+    {
+      "authors": "Joint Committee for Guides in Metrology",
+      "database": "bipm",
+      "source": "BIPM",
+      "source_site": "https://www.bipm.org/",
+      "title": "Evaluation of measurement data: Guide to the expression of uncertainty in measurement",
+      "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+      "year": 2008
+    },
+    {
+      "authors": "Taylor, J. R.",
+      "database": "university science books",
+      "source": "University Science Books",
+      "source_site": "https://books.google.com/books?id=giFQcZub80oC",
+      "title": "An Introduction to Error Analysis: The Study of Uncertainties in Physical Measurements",
+      "url": "https://books.google.com/books?id=giFQcZub80oC",
+      "year": 1997
+    },
+    {
+      "authors": "Vogt, P.; Kuhn, J.",
+      "database": "aip publishing",
+      "source": "The Physics Teacher",
+      "source_site": "https://pubs.aip.org/",
+      "title": "Analyzing free fall with a smartphone acceleration sensor",
+      "url": "https://doi.org/10.1119/1.3685123",
+      "year": 2012
+    },
+    {
+      "authors": "Schwarz, O.; Vogt, P.; Kuhn, J.",
+      "database": "aip publishing",
+      "source": "The Physics Teacher",
+      "source_site": "https://pubs.aip.org/",
+      "title": "Acoustic measurements of bouncing balls and the determination of gravitational acceleration",
+      "url": "https://doi.org/10.1119/1.4801369",
+      "year": 2013
+    },
+    {
+      "authors": "Staacks, S.; Hütz, S.; Heinke, H.; Stampfer, C.",
+      "database": "iop publishing",
+      "source": "Physics Education",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Advanced tools for smartphone-based experiments: phyphox",
+      "url": "https://doi.org/10.1088/1361-6552/aac05e",
+      "year": 2018
+    },
+    {
+      "authors": "Harnsoongnoen, S.; Srisai, S.; Kongkeaw, P.; Rakdee, T.",
+      "database": "mdpi",
+      "source": "Applied Sciences",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Improved accuracy in determining the acceleration due to gravity in free fall experiments using smartphones and mechanical switches",
+      "url": "https://doi.org/10.3390/app14062632",
+      "year": 2024
+    },
+    {
+      "authors": "Monteiro, M.; Stari, C.; Martí, A. C.",
+      "database": "iop publishing",
+      "source": "Journal of Physics: Conference Series",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "A home-lab to study uncertainties using smartphone sensors and determine the optimal number of measurements",
+      "url": "https://doi.org/10.1088/1742-6596/2750/1/012032",
+      "year": 2024
+    },
+    {
+      "authors": "Monteiro, M.; Cabeza, C.; Martí, A. C.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Ensino de Física",
+      "source_site": "https://www.scielo.br/",
+      "title": "Acceleration measurements using smartphone sensors: dealing with the equivalence principle",
+      "url": "https://doi.org/10.1590/S1806-11173711639",
+      "year": 2015
+    },
+    {
+      "authors": "Kuhn, J.; Vogt, P.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Smartphones as Mobile Minilabs in Physics",
+      "url": "https://doi.org/10.1007/978-3-030-94044-7",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A ball falls, a finger taps, and a phone displays hundredths of a second. The scene feels modern, exact and almost free of doubt. Yet the displayed digits describe the phone clock, not the whole measurement. Between release and impact there are eyes, nerves, muscles and expectations. Those human links can move the result far more than the clock resolution. This article audits that hidden part of a familiar school experiment.\n\nThe basic physics is not in dispute. A dense ball released from rest accelerates downward under gravity. When air resistance is small, height grows with the square of time. Introductory mechanics therefore turns one height and one time into an acceleration estimate [1]. The difficulty is that the measured time is not automatically the fall time. It is the interval between two human decisions to tap a screen.\n\nThat distinction matters because a classroom fall is brief. A drop of 0.90 metres lasts about 0.428 seconds in the model below. A drop of 3.60 metres lasts about 0.857 seconds. Even a net timing offset of 0.040 seconds is large beside those intervals. It is about nine percent of the shorter fall. Because acceleration depends on time squared, its effect roughly doubles.\n\nHuman reaction time is often quoted as a single number. Large calibrated studies show a more useful picture. Simple visual reaction averaged about 213 milliseconds after hardware correction in one study [2]. That figure does not mean every stopwatch interval is wrong by 213 milliseconds. A stopwatch interval contains two reactions, one at each end. Starting late shortens the recorded interval, while stopping late lengthens it.\n\nThe two reactions also need not be psychologically identical. Release may be seen as a sudden change in a held ball. Impact may be anticipated because the trajectory becomes predictable. Visual perception itself takes time before a manual response begins [3]. Anticipation can therefore make the second tap earlier than a pure reaction. The relevant quantity is the net delay, not either delay alone.\n\nThis article defines net delay as stop delay minus start delay. A positive net delay means the recorded interval is too long. A negative net delay means anticipation or a slow start dominates. Either sign biases a single-height estimate of gravity. The sign can differ between operators, days and instructions. Treating reaction time as a fixed correction is therefore unsafe.\n\nThe audit asks whether experimental design can remove that bias. The proposed answer uses several heights rather than one heroic drop. If net delay stays constant, it shifts every recorded time equally. A difference between heights then cancels the shared shift. Equivalently, recorded time plotted against square root of height should be straight. Its intercept estimates net delay, and its slope carries gravity.\n\nThis is an old measurement idea in a school-sized form. Shared offsets are handled by differencing, calibration or fitting an intercept. Uncertainty guidance insists that the measurement model be stated before numbers are combined [4]. Here the model must include the finger explicitly. Without that term, repetition can produce a precise but biased answer. With that term, the same data become a lesson in design.\n\nThis new approach makes a contribution that is deliberately narrow and checkable. No real class, phone or ball was measured for this article. Every numerical case is a declared invented composite teaching scenario. The inputs are stated so that each result can be recomputed. The question is not whether one imaginary operator behaved exactly this way. The question is what follows if the stated delays and scatter occur.\n\nFour heights are used because they expose the pattern cleanly. Their square roots are equally spaced, which simplifies the arithmetic. The heights are 0.90, 1.60, 2.50 and 3.60 metres. True fall times then increase in nearly equal steps. A constant delay preserves those steps while shifting all times upward. Single-height gravity estimates nevertheless climb with height, revealing the bias.\n\nThat climbing pattern is the diagnostic heart of the audit. Random scatter alone would not be expected to order the estimates so neatly. A shared positive delay hurts short falls proportionally more than long falls. The estimates therefore approach the model value from below as height grows. A negative delay would produce the opposite ordering. The pattern can warn students before any sophisticated statistics are introduced.\n\nThe remedy has limits, and those limits are part of the result. Cancellation requires the same net delay at the compared heights. Learning, fatigue, anticipation and changing viewing geometry can break that condition. A drift of only ten milliseconds has a surprisingly large effect. The audit therefore separates exact algebra from plausible human behaviour. Algebra cancels a constant; it does not promise that humans supply one.\n\nSmartphone sensors and acoustic timing can do much better than a finger. They are discussed as comparisons, not as the method being audited. The educational value here lies in seeing why they are better. A microphone, camera or accelerometer changes where the timing decision occurs. The phone stopwatch leaves that decision inside the operator. Naming that fact is more honest than blaming students for imperfect tapping.\n\nThe article proceeds from theory to a declared model and then to sensitivities. It budgets random scatter separately from shared bias. It also examines height definition, release velocity, sound travel and air drag. Each effect is converted into milliseconds or percent where possible. That common currency prevents a long list of vague error sources. The final protocol is modest, inexpensive and explicit about its ceiling.\n\nA useful audit must also say what success would look like. Success is not a gravity value that happens to match a textbook. Success is a stated model, a visible intercept and an uncertainty that survives scrutiny. If the intercept changes between operators, that change is reported rather than averaged away. If residuals bend with height, the cancellation claim is weakened in public. Those rules protect students from learning that agreement with an expected answer excuses weak design. They also give the teacher a fair basis for comparing groups that obtained different values."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "For a ball released from rest, the ideal fall model is simple. Height equals one half of gravitational acceleration times time squared [1]. Solving for time gives the square root of twice height over gravity. Solving for gravity gives twice height divided by time squared. The second form explains the sensitivity to timing error. A small fractional time error produces about twice that fractional gravity error.\n\nThe model assumes a vertical drop and negligible air resistance. It also assumes that height means distance travelled by a defined point. The bottom of the ball and the floor surface give one clear definition. Measuring to the centre introduces a constant offset unless it is corrected. A constant height offset does not behave like a constant time offset. It must be handled in the height budget, not hidden in the intercept.\n\nLet true fall time be denoted by the ideal model value. Let start delay be the time from release to the starting tap. Let stop delay be the time from impact to the stopping tap. Recorded time equals true time plus stop delay minus start delay. Their difference is the net delay used throughout this article. Only that difference enters the recorded interval.\n\nThis equation already corrects a common classroom statement. Students are sometimes told that reaction time always makes times too long. That is true only when the stop reaction exceeds the start reaction. If both delays were equal, the interval would be unbiased. If anticipation makes the stop tap early, the interval can be too short. The sign is an empirical property of the protocol.\n\nReaction research supports treating delay as variable rather than magical. Woods and colleagues found age and foreperiod effects in simple reaction time [2]. They also corrected for hardware delays before interpreting human latency. Amano and colleagues related manual responses to the timing of visual perception [3]. Neither study measures this exact ball-drop task. Both warn against borrowing one universal reaction constant.\n\nAnticipation deserves separate attention from reaction. A falling ball gives continuous visual information before impact. The operator can predict the endpoint and prepare the tap. That prediction may improve with repeated drops from one height. It may also improve more at greater heights because viewing time is longer. Such height-dependent anticipation is exactly what breaks cancellation.\n\nRandom and systematic components must not be merged carelessly. Trial-to-trial jitter scatters recorded times around their mean. Averaging many trials reduces the uncertainty of that mean. A shared net delay does not average away within one height. Error analysis texts draw this distinction because remedies differ [5]. More repetitions help jitter; better design or calibration helps bias.\n\nThe uncertainty framework used here follows the same separation. A measurement model identifies inputs, corrections and sensitivity coefficients [4]. Type A evaluation uses scatter observed in repeated readings. Type B evaluation uses other information, such as resolution or bounds. The present composite declares both kinds of input explicitly. It does not pretend that invented scatter is laboratory evidence.\n\nFor one height, sensitivity to net delay is severe. Differentiating gravity with respect to recorded time gives a negative factor. The factor is twice gravity divided by recorded time, approximately. At a recorded time near 0.47 seconds, ten milliseconds matter greatly. They change inferred gravity by roughly four percent. At 0.90 seconds, the same ten milliseconds change it by about two percent.\n\nFor two heights, the algebra changes in an instructive way. Recorded times at the greater and lesser heights share the net delay. Subtracting them removes that shared term completely. The remaining difference equals the difference of true fall times. Gravity can then be recovered from the difference of square roots of height. The denominator is the squared time difference.\n\nThe two-height formula rewards a wide separation between heights. A larger true time difference dilutes random timing scatter. It also dilutes any drift in net delay between heights. The price is practical rather than algebraic. Greater heights need stairs, a balcony or a safe drop zone. Safety and access therefore limit how far the mathematical advice can go.\n\nUsing more than two heights adds a visual and statistical check. Recorded time should be linear in square root of height. The slope equals the square root of twice the reciprocal of gravity. The intercept equals net delay under the stated model. Curvature or patterned residuals suggest that delay changes with height. A single pair of heights cannot reveal that pattern as clearly.\n\nLeast squares fitting is not a cure for a wrong model. It estimates slope and intercept under assumptions about residual scatter [5]. If operators improve during the session, trial order enters the model. If all short drops precede all long drops, learning mimics height dependence. Randomising or interleaving heights protects the comparison. Design again matters before computation begins.\n\nSmartphone experiments show several ways to move timing away from the finger. Vogt and Kuhn used a phone acceleration sensor during free fall [6]. Schwarz and colleagues timed bouncing balls acoustically [7]. Staacks and colleagues described phyphox tools for smartphone experiments [8]. Those methods still have thresholds, sampling limits and calibration questions. Their advantage is that events are recorded in a trace.\n\nA recorded trace can be inspected after the event. Release and impact markers can be challenged, refined or rejected. A finger tap leaves only the final interval. That missing trace is why protocol discipline matters so much here. The operator, viewing position and instructions become part of the instrument. Changing any of them can change the intercept.\n\nAir drag is a physical correction, not a timing correction. It lengthens the fall, especially for a light ball with large area. A dense steel ball keeps the effect small over classroom heights. A tennis ball can produce a much larger delay. Mixing ball types between heights would corrupt the comparison. The same ball should therefore be used throughout a session.\n\nRelease motion can also enter the intercept. A small downward push shortens every fall by roughly push speed over gravity. If that push is constant, differencing still cancels its time shift. If the push grows when reaching from a higher platform, it does not cancel. A mechanical release would reduce this concern. Careful hand release and interleaving reduce it less completely.\n\nSound travel creates another possible asymmetry. An operator may start by sight and stop by hearing impact. Sound from three metres away takes about nine milliseconds. That delay adds directly to net delay if uncorrected. Standing at different distances for different heights changes it. Fixed geometry is therefore part of the measurement model.\n\nThe theory thus makes a conditional promise. Constant net delay cancels exactly, however large it may be. Variable net delay does not cancel merely because heights are compared. Random jitter remains and is amplified by the squared denominator. The approach section puts numbers on each part of that promise. It also states which numbers are invented for teaching."
+    },
+    {
+      "title": "Approach",
+      "text": "The audit uses a declared invented composite scenario. No students were timed and no phone was tested. The model gravity is 9.81 metres per second squared. The ball is a steel sphere of diameter 0.025 metres. Its mass is taken as 0.064 kilograms. Those choices make air drag small but not identically zero.\n\nFour drop heights define the base case. They are 0.90, 1.60, 2.50 and 3.60 metres. Height is measured from the bottom of the ball to the floor. The square roots are 0.949, 1.265, 1.581 and 1.897 root metres. Equal spacing in square root simplifies differences and fitting. It also makes patterned residuals easier to see.\n\nTrue fall times follow from the ideal model. They are 0.428, 0.571, 0.714 and 0.857 seconds after rounding. Each step adds about 0.143 seconds. That regularity is intentional in the composite design. Real heights chosen from furniture would rarely be so tidy. Tidiness is acceptable here because the arithmetic is the object of study.\n\nThe base net delay is plus 0.040 seconds. One possible decomposition is a 0.180 second start delay. The corresponding stop delay would be 0.220 seconds. Those component values are illustrative, not measured human constants. Only their difference affects the recorded interval. A different pair with the same difference gives identical results.\n\nRecorded mean times in the exact base case are therefore shifted upward. They are 0.468, 0.611, 0.754 and 0.897 seconds. Single-height gravity estimates use twice height over recorded time squared. The audit compares those estimates with the two-height difference. It also fits recorded time against square root of height. All three routes use exactly the same base times.\n\nA second composite layer adds small mean deviations. The invented observed means are 0.472, 0.608, 0.756 and 0.896 seconds. Their deviations from the exact shifted model are only a few milliseconds. These means represent the outcome after twenty trials at each height. They are not presented as data from a real operator. They show how modest residual scatter moves slope and intercept.\n\nIndividual trial scatter is declared separately. The standard deviation of one recorded interval is 0.030 seconds. With twenty trials, the standard error of a mean is 0.0067 seconds. That value follows from dividing by the square root of twenty. It describes uncertainty of the mean, not the spread of single taps. Confusing those two quantities would overstate or understate precision.\n\nSensitivity cases then vary one assumption at a time. Net delay drift between low and high heights is varied by milliseconds. Trial count is varied to show the value of repetition. Height recording errors of five millimetres are tested. Display rounding, camera frame interval and sound travel are converted to time. Air drag is estimated for steel and tennis balls.\n\nRecent smartphone work provides a useful contrast in method. Harnsoongnoen and colleagues combined mechanical switches with phone audio timing [9]. Their design attacks the event-marking problem directly. The present audit asks what can be salvaged without extra apparatus. It does not claim parity with a switch, microphone trace or photogate. The comparison sets an honest ceiling for finger timing.\n\nSmartphone uncertainty teaching also supports the structure of the audit. Monteiro and colleagues used phone sensors to teach fluctuations and confidence intervals [10]. Here the fluctuation is human rather than electronic. The pedagogical sequence remains similar. Students first see scatter, then model it, then ask what averaging cannot fix. The intercept gives that discussion a concrete target.\n\nThe recommended protocol begins with one operator and one phone. The operator stands in a fixed position for every height. A second person releases the ball without a verbal countdown. Heights are interleaved in a prewritten random order. Twenty trials per height form the base teaching design. Every trial is recorded, including obvious mistakes flagged at once.\n\nInterleaving is not administrative decoration. It prevents learning from aligning with height. If all low drops come first, later anticipation can imitate a slope change. Random order spreads learning across heights more evenly. It does not remove learning, but it weakens its confounding. Trial order should still be retained for inspection.\n\nThe release should be as passive as the setting allows. Fingers open without pushing the ball downward. The ball falls beside a vertical scale or marked wall. The landing zone is clear and the floor surface is consistent. Greater heights require a safe platform and supervision. No timing gain justifies leaning over a stairwell.\n\nHeight measurement needs a written convention before trials begin. The bottom of the held ball is aligned with each mark. The floor contact surface is the lower reference. A tape is checked for verticality and sag. Five millimetres of error are budgeted in the sensitivity analysis. Larger errors would need a larger allowance.\n\nAnalysis proceeds in three passes. First, single-height estimates are computed and inspected for ordering. Second, the extreme-height difference gives a cancellation estimate. Third, all four means are fitted against square root of height. Slope, intercept and residuals are reported together. Reporting gravity without the intercept would hide the main diagnostic.\n\nOutlier handling must be declared before looking at gravity. A tap on the wrong button is a protocol failure, not data. A merely slow tap is part of human scatter. Removing slow trials because they spoil the answer biases the mean. Robust summaries can be shown beside the mean for teaching. The base audit uses means because its algebra is transparent.\n\nThe audit also checks whether more trials are worth the effort. Standard error falls with the square root of trial count. Quadrupling trials only halves random uncertainty. Fatigue may increase scatter or drift during a long session. A shorter interleaved session can therefore beat a marathon. The optimum is practical, not purely statistical.\n\nFinally, the audit states its own limits plainly. Invented means cannot validate human behaviour. They can reveal sensitivity and test whether formulas behave as claimed. Real classroom use would need its own recorded trials. Those trials would estimate delay for that operator and protocol. They would not establish a universal correction for other classes.\n\nThe composite also fixes the order of analysis before results are known. Single-height estimates are examined first because their ordering is the simplest diagnostic. The extreme difference is computed second, without selecting a more flattering pair afterwards. The four-height fit is computed third and reported with residuals. Sensitivity cases are then applied to that declared analysis, not used to search for a preferred answer. This ordering mirrors good laboratory practice. It prevents the analyst from quietly choosing whichever route lands closest to 9.81."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base case shows why one height is fragile. With a net delay of forty milliseconds, estimates rise with height. They are 8.21, 8.57, 8.80 and 8.95 metres per second squared. Every estimate lies below the model value of 9.81. The shortfall shrinks because the same delay is diluted. Nothing about the ball or gravity changed between heights.\n\nThat ordered climb is more informative than any single estimate. A student seeing only the lowest height might report gravity near 8.2. A student seeing only the highest might report about 9.0. Both used the same operator and the same delay. Their disagreement is a design signal, not a contradiction. Comparing heights turns the bias into visible structure.\n\nThe extreme-height difference removes the base delay exactly. Recorded times at 3.60 and 0.90 metres differ by 0.428 seconds. That equals the true time difference in the model. The square-root height difference is 0.949 root metres. Twice its square divided by the squared time difference gives 9.81. The forty millisecond shift has vanished from the calculation.\n\nThe four-height fit tells the same story with more evidence. Exact shifted times lie on a straight line against square root of height. The slope is 0.4515 seconds per root metre. Twice the reciprocal of slope squared returns 9.81. The intercept is 0.040 seconds, exactly the declared net delay. Slope and intercept separate gravity from the finger.\n\nInvented observed means move the fit modestly. Their fitted slope is 0.4490 seconds per root metre. The fitted intercept is 0.0440 seconds. Gravity from the slope is 9.92 metres per second squared. That is about one percent above the model value. Residuals are plus two, minus four, plus two and zero milliseconds.\n\nThose residuals are small beside individual trial scatter. They are means after twenty trials, so some averaging has occurred. Their pattern does not show strong curvature. A curved pattern would suggest delay changing with height. Even then, four points could not identify every cause. Residual inspection is a warning system, not a proof of purity.\n\nUsing only the invented extreme means gives a slightly different answer. Their time difference is 0.424 seconds rather than 0.428 seconds. The two-height formula then gives 10.01 metres per second squared. The four-point fit gives 9.92 because middle heights contribute information. Neither value should be quoted without uncertainty. Their difference already hints at the random component.\n\nRandom scatter sets the first honest limit. One trial has a declared standard deviation of thirty milliseconds. Twenty trials reduce the mean standard error to 6.7 milliseconds. A difference of two independent means has standard error 9.5 milliseconds. Beside a 428 millisecond difference, that is about 2.2 percent. Gravity uncertainty is therefore about 4.4 percent at one standard error.\n\nIn absolute terms, that random component is about 0.43 metres per second squared. It dwarfs the tidy one percent deviation of the invented fit. A lucky fit can land near the model value by chance. The uncertainty statement must describe the procedure, not the luck. This is why a single classroom result near 9.81 proves little. It may reflect cancellation, chance or both.\n\nMore trials help, but with diminishing returns. Fifty trials per height reduce the mean standard error to 4.2 milliseconds. The corresponding gravity uncertainty falls to roughly 2.7 percent. One hundred trials per height bring it to roughly 1.9 percent. Those sessions require four hundred drops across four heights. Fatigue and drift may then become the dominant problem.\n\nDrift is the second and more dangerous limit. Suppose net delay at the high height is ten milliseconds smaller. Anticipation has improved because the fall lasts longer. The recorded difference becomes 0.418 seconds. Inferred gravity rises to 10.29 metres per second squared. A ten millisecond behavioural change creates about five percent error.\n\nThe opposite drift is equally instructive. If net delay at the high height is ten milliseconds larger, difference grows. The recorded difference becomes 0.438 seconds. Inferred gravity falls to 9.37 metres per second squared. The error is about minus four and a half percent. Sign matters, but magnitude is the main warning.\n\nA twenty millisecond drift is not implausible across a poorly designed session. It would move the estimate to about 10.79 or 8.95, depending on sign. Those values bracket the single-height results in a sobering way. Differencing does not create immunity from human change. It only removes the part that stays constant. Protocol discipline protects the assumption that algebra needs.\n\nInterleaving heights is therefore the central practical defence. Learning then affects low and high drops across the same period. Fatigue is likewise spread across conditions. A time trend can be inspected because trial order is known. Blocking all trials by height invites confounding. The cheapest improvement is ordering, not equipment.\n\nHeight errors are smaller in the declared budget. Recording the low height five millimetres too high lowers gravity slightly. The two-height estimate becomes about 9.76. Recording the high height five millimetres too high gives about 9.84. Opposite five millimetre errors give about 9.73. These are below one percent, unlike delay drift.\n\nThat ranking could change with sloppy height definition. Measuring to the ball centre adds 12.5 millimetres at every height. If uncorrected, the square-root difference is distorted. The effect is larger at the low height proportionally. A clear bottom-of-ball convention avoids the issue. Photographing the held ball beside the scale can help audit alignment.\n\nDisplay resolution is not the main problem. A hundredth-second display rounds each interval to ten milliseconds. Uniform rounding has standard deviation about 2.9 milliseconds per trial. Averaging twenty trials reduces its mean effect below one millisecond. Human jitter of thirty milliseconds dominates it. Extra displayed digits would not fix the finger.\n\nCamera timing changes the event-marking process. At 240 frames per second, frame spacing is about 4.2 milliseconds. At 30 frames per second, spacing is about 33 milliseconds. Slow-motion video can therefore rival or beat finger timing. It also leaves frames that others can inspect. Motion blur and release identification still require judgement.\n\nAcoustic timing has a similar advantage when impacts are sharp. Schwarz and colleagues exploited bounce sounds to infer gravity [7]. A microphone trace marks events without a reaction tap. Sound travel and threshold choice still need attention. Harnsoongnoen and colleagues used switches and audio to improve accuracy [9]. Their reported precision is far beyond the finger protocol audited here.\n\nSmartphone acceleration sensing changes the object being timed. Vogt and Kuhn analysed free fall with a phone acceleration sensor [6]. Monteiro and colleagues explained corrections for apparent acceleration [11]. Those methods raise safety and sensor questions of their own. Dropping a phone is not equivalent to dropping a steel ball. The comparison is about event marking, not identical apparatus.\n\nPhyphox and related tools lower the barrier to recorded traces. Staacks and colleagues designed phyphox for smartphone-based experiments [8]. Kuhn and Vogt collected many phone experiments in an edited volume [12]. A class with phones can compare finger, audio and video timing. That comparison may teach more than any one gravity value. Students see the instrument change while the physics stays fixed.\n\nAir drag ranks below delay for the steel ball. At impact from 3.60 metres, speed is about 8.4 metres per second. Estimated drag deceleration at that instant is about 0.15 metres per second squared. Averaged over the fall, it is roughly one third as large. Fall time increases by only a few milliseconds. The effect is smaller than declared mean scatter.\n\nA tennis ball would tell a different story. Its larger area and similar mass produce much stronger drag. Estimated impact drag deceleration exceeds one metre per second squared. Fall time could lengthen by roughly twenty milliseconds at the greatest height. That lengthening grows with height and distorts slope. Ball choice is therefore part of the model, not a detail.\n\nRelease push can masquerade as net delay. A downward push of 0.10 metres per second shortens fall time. The shortening is about ten milliseconds, roughly independent of height. Constant push cancels in differences and enters the intercept. Variable push does not cancel. A release mechanism or careful passive opening is preferable.\n\nSound travel can also masquerade as delay. If impact is heard from three metres, sound adds about nine milliseconds. If distance changes with height, the addition changes too. Starting by sight and stopping by sound mixes channels. Fixed operator position keeps the term nearer constant. Better still, both events should be judged in the same channel.\n\nViewing geometry may affect anticipation. From below, a high drop may be harder to judge near impact. From the side, the ball crosses a visible floor line. Parallax can shift the perceived contact moment. These effects are not captured by a universal reaction constant. They argue for fixed geometry and interleaved heights.\n\nThe intercept should be reported as a result, not treated as waste. A positive intercept says stopping lag exceeded starting lag. A negative intercept suggests anticipation or slow starting dominated. A near-zero intercept may mean cancellation, not superhuman reactions. Comparing intercepts between operators is scientifically interesting. It also prevents false claims that the finger was instantaneous.\n\nResiduals should accompany the intercept. Patterned residuals warn that one intercept may not suffice. A bend across heights suggests anticipation or drag changing with height. A trend across trial order suggests learning or fatigue. Four heights give limited power, but they beat one height. More heights would help if safety and time allowed.\n\nThe audit therefore supports a modest classroom claim. Finger timing at several heights can estimate gravity within several percent. It can also estimate net delay and expose bias. It should not claim one percent accuracy from twenty trials per height. Such a claim would ignore random scatter and possible drift. Honest uncertainty is the successful outcome."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The phone stopwatch is not the whole instrument in a ball-drop experiment. The operator eyes, expectations and finger complete the timing chain [2]. A constant net delay biases every single-height gravity estimate. In the declared model, forty milliseconds produced estimates from 8.21 to 8.95. The climb with height exposed the shared bias clearly.\n\nComparing heights removes a constant delay exactly. The extreme-height difference recovered 9.81 in the exact base case. Fitting time against square root of height separated slope from intercept [5]. Invented observed means gave gravity of 9.92 and intercept of 44 milliseconds. Those values are illustrations, not evidence from a real class.\n\nRandom scatter still limits the method. Twenty trials per height left about 4.4 percent gravity uncertainty. More trials help slowly and may invite fatigue. Delay drift is even more consequential. Ten milliseconds of drift moved gravity by about five percent. Interleaving heights is therefore essential, not optional.\n\nHeight definition, release push, sound travel and drag also belong in the budget. For a steel ball and careful marks, they rank below human timing. For a tennis ball or changing geometry, they can matter greatly. Uncertainty guidance requires those model terms to be named [4]. Naming them lets students attack the largest term first.\n\nRecorded traces from audio, video or sensors remain superior for precision [8]. They move event marking out of the reacting finger. Finger timing retains value as a transparent teaching instrument. Its intercept makes bias visible instead of hiding it. That visibility is the strongest reason to keep the experiment.\n\nAssessment should reward that honesty. Students can be asked to predict the ordering of single-height estimates. They can explain why the intercept is not gravity. They can propose a design change and state which term it attacks. Those questions test measurement reasoning directly. A lucky numerical answer near 9.81 tests much less.\n\nThere is also an equity argument for the protocol. It needs a ball, tape, phone and safe vertical space. No specialised timer is required for the basic lesson. Schools with better equipment can extend the comparison. Schools without it can still teach bias, scatter and design. Low cost does not excuse overstated precision, however.\n\nThe main risk is rhetorical rather than mathematical. Calling the phone a stopwatch can make the human part invisible. Calling the result a measurement of gravity can hide the intercept. The audit language should stay explicit. This is finger timing of falls, analysed by height differencing. That phrase keeps the instrument and method in view.\n\nThe recommended claim is deliberately modest. Use one operator, fixed geometry, interleaved heights and reported residuals. Report gravity with uncertainty and report net delay beside it. Do not present hundredths on a screen as hundredths of knowledge. The finger is part of the instrument, and the design must say so.\n\nA classroom can test the central prediction without new equipment. Groups using different operators should obtain different intercepts. Their single-height estimates should order differently when net delay differs in sign. Their height-differenced estimates should agree better than their single-height estimates, within stated uncertainty. If that pattern fails, drift or geometry deserves investigation before gravity is blamed. The experiment then becomes a genuine test of a measurement model. That is a richer outcome than reproducing a known constant by luck. It teaches that instruments include people, procedures and assumptions, not only devices with screens."
+    }
+  ],
+  "slug": "phone-stopwatch-ball-drop-two-height-delay-cancellation-audit-physics",
+  "tables": [
+    {
+      "caption": "Declared composite ball-drop model with a constant net finger delay of 0.040 seconds.",
+      "rows": [
+        [
+          "Height (m)",
+          "Square root of height",
+          "True time (s)",
+          "Recorded time (s)",
+          "Single-height gravity (m/s2)"
+        ],
+        [
+          "0.90",
+          "0.949",
+          "0.428",
+          "0.468",
+          "8.21"
+        ],
+        [
+          "1.60",
+          "1.265",
+          "0.571",
+          "0.611",
+          "8.57"
+        ],
+        [
+          "2.50",
+          "1.581",
+          "0.714",
+          "0.754",
+          "8.80"
+        ],
+        [
+          "3.60",
+          "1.897",
+          "0.857",
+          "0.897",
+          "8.95"
+        ]
+      ],
+      "source": "Computed from model gravity 9.81 metres per second squared, heights 0.90 to 3.60 metres and recorded time equal to true time plus 0.040 seconds."
+    },
+    {
+      "caption": "Sensitivity of the two-height gravity estimate to declared timing and height perturbations.",
+      "rows": [
+        [
+          "Perturbation",
+          "Time difference (s)",
+          "Gravity estimate (m/s2)",
+          "Approximate change"
+        ],
+        [
+          "No drift",
+          "0.428",
+          "9.81",
+          "0 percent"
+        ],
+        [
+          "High-height delay 10 ms smaller",
+          "0.418",
+          "10.29",
+          "plus 5 percent"
+        ],
+        [
+          "High-height delay 10 ms larger",
+          "0.438",
+          "9.37",
+          "minus 4.5 percent"
+        ],
+        [
+          "High-height delay 20 ms smaller",
+          "0.408",
+          "10.79",
+          "plus 10 percent"
+        ],
+        [
+          "Opposite height errors of 5 mm",
+          "0.428",
+          "9.73",
+          "minus 0.8 percent"
+        ],
+        [
+          "Twenty trials, random scatter only",
+          "0.428 plus or minus 0.010",
+          "9.81 plus or minus 0.43",
+          "4.4 percent one standard error"
+        ]
+      ],
+      "source": "Computed from extreme heights 0.90 and 3.60 metres, true time difference 0.428 seconds and the perturbations stated in each row."
+    }
+  ],
+  "title": "The Finger in the Stopwatch: Two-Height Cancellation of Net Delay in Phone-Timed Ball Drops"
+}
