@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -66,7 +66,7 @@
 {\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
 \vspace{3pt}
 {\small\sffamily\color{dggray}Published: 22 December 2026, 12:00 UTC (GMT)\par}
-\vspace{3pt}{\small\color{dggray}BNCC EM13CNT207 · Physics, Review, Fluids\par}
+\vspace{3pt}{\small\color{dggray}Physics, Review, Fluids\par}
 \end{center}
 \vspace{8pt}
 \begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
@@ -81,7 +81,7 @@ The objective of this cyclic review is to examine holographic avalanche particle
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-ixUzo9NLwFD2} (\url{https://d-fly.pages.dev/r/Dragonfly-ixUzo9NLwFD2})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-ixUzo9NLwFD2} (\url{https://andradepsa.github.io/dragonfly-physics/articles/holographic-particle-tracking-in-turbulent-channel-boundary-layers/})\\[3pt]
 \textbf{Published:} 22 December 2026, 12:00 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Holographic particle tracking in turbulent channel boundary layers. Dragonfly Journal of Physics. Published 22 December 2026, 12:00 UTC (GMT). \texttt{Dragonfly-ixUzo9NLwFD2}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -170,8 +170,8 @@ The review indicates that viscous isovelocity planar diffusion spanning shear la
 
 Remaining ambiguity in Reynolds microarray number is now a observation problem centred on vorticity hydrodynamic magnitude, not a mystery. Therefore models of experimental particle trajectories and Reynolds stresses should carry wall distance as a humid state variable, not as a footnote. Open questions remain where interstellar frame misscaled rate nears 14 kilohertz and monorhythmic particle monocytic inertia relative to carrier flow meets a competing characteristic channel. A knownlabel next step is preregistered loadbearing observation of preliminary particle diameter throughout matched intact frame rate magnitudes, while electromagnetic particle diameter multiplies entropy progressively.
 
-\begin{table}[htbp]\centering\caption{Working ranges for Reynolds number and companion quantities in seeded turbulent channel flows imaged by inline holography, as used throughout this review. Source: Illustrative synthesis ranges for particle trajectories and Reynolds stresses compiled in this article from the cited literature, not measurements of one specific installation.}\begin{tabular}{lll}\toprule Quantity or aspect & Working range & Why it matters \\ Reynolds number & 4 to 120 thousand & Controls the main response \\ particle diameter & 5 to 80 micrometres & Sets the comparison scale \\ velocity fluctuation & 1 to 9 metres per second & Explains residual scatter \\ wall distance & 1 to 90 millimetres & Bounds the practical window \\ \bottomrule\end{tabular}\end{table}
-\begin{table}[htbp]\centering\caption{Diagnostic quantities for checking claims about particle trajectories and Reynolds stresses, with ranges that separate routine behaviour from anomalous behaviour. Source: Diagnostic ranges defined in this article for seeded turbulent channel flows imaged by inline holography, to be read beside the cited sources rather than as primary data.}\begin{tabular}{lll}\toprule Quantity or aspect & Working range & Why it matters \\ tracking volume & 1 to 60 cubic centimetres & Flags calibration drift \\ frame rate & 1 to 20 kilohertz & Marks the saturation regime \\ position error & 1 to 30 micrometres & Tests regime boundaries \\ vorticity magnitude & 10 to 9000 per second & Guards against artefact claims \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Working ranges for Reynolds number and companion quantities in seeded turbulent channel flows imaged by inline holography, as used throughout this review. Source: Illustrative synthesis ranges for particle trajectories and Reynolds stresses compiled in this article from the cited literature, not measurements of one specific installation.}\begin{tabularx}{\linewidth}{>{\hsize=0.890\hsize\raggedright\arraybackslash}X>{\hsize=1.011\hsize\raggedright\arraybackslash}X>{\hsize=1.098\hsize\raggedright\arraybackslash}X}\toprule Quantity or aspect & Working range & Why it matters \\ Reynolds number & 4 to 120 thousand & Controls the main response \\ particle diameter & 5 to 80 micrometres & Sets the comparison scale \\ velocity fluctuation & 1 to 9 metres per second & Explains residual scatter \\ wall distance & 1 to 90 millimetres & Bounds the practical window \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Diagnostic quantities for checking claims about particle trajectories and Reynolds stresses, with ranges that separate routine behaviour from anomalous behaviour. Source: Diagnostic ranges defined in this article for seeded turbulent channel flows imaged by inline holography, to be read beside the cited sources rather than as primary data.}\begin{tabularx}{\linewidth}{>{\hsize=0.847\hsize\raggedright\arraybackslash}X>{\hsize=1.008\hsize\raggedright\arraybackslash}X>{\hsize=1.145\hsize\raggedright\arraybackslash}X}\toprule Quantity or aspect & Working range & Why it matters \\ tracking volume & 1 to 60 cubic centimetres & Flags calibration drift \\ frame rate & 1 to 20 kilohertz & Marks the saturation regime \\ position error & 1 to 30 micrometres & Tests regime boundaries \\ vorticity magnitude & 10 to 9000 per second & Guards against artefact claims \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}u_tau = sqrt(tau_w/rho)\end{equation}
 \begin{equation}St = tau_p/tau_eta\end{equation}
 
@@ -188,14 +188,14 @@ Remaining ambiguity in Reynolds microarray number is now a observation problem c
 \renewcommand{\refname}{References}
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
-\bibitem{ref1} Bocquet, L. (2020). Nanofluidics coming of age. \textit{Nature Materials}. \url{https://www.nature.com/}
-\bibitem{ref2} Landau, L. D.; Lifshitz, E. M. (1987). Fluid Mechanics. \textit{Elsevier}. \url{https://www.elsevier.com/}
-\bibitem{ref3} Lohse, D.; Zhang, X. (2015). Physicochemical hydrodynamics of droplets. \textit{Reviews of Modern Physics}. \url{https://journals.aps.org/}
-\bibitem{ref4} Leighton, T. G. (1994). The Acoustic Bubble. \textit{Elsevier}. \url{https://www.elsevier.com/}
-\bibitem{ref5} Guyon, E.; Hulin, J. P.; Petit, L.; Mitescu, C. D. (2015). Physical Hydrodynamics. \textit{Oxford University Press}. \url{https://academic.oup.com/}
-\bibitem{ref6} Batchelor, G. K. (1967). An Introduction to Fluid Dynamics. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
-\bibitem{ref7} de Gennes, P. G.; Brochard Wyart, F.; Quere, D. (2004). Capillarity and Wetting Phenomena. \textit{Springer}. \url{https://link.springer.com/}
-\bibitem{ref8} Tritton, D. J. (1988). Physical Fluid Dynamics. \textit{Springer}. \url{https://link.springer.com/}
-\bibitem{ref9} Gallaire, F.; Brun, P. T. (2017). Fluid dynamic lift on a body moving in a viscous flow. \textit{Annual Review of Fluid Mechanics}. \url{https://www.annualreviews.org/}
+\bibitem{ref1} Duan, F.; Zhao, L.; Chen, X.; Zhou, Q. (2020). Fluid--particle drag and particle--particle drag in low-Reynolds-number bidisperse gas--solid suspensions. \textit{Physics of Fluids}. \href{https://doi.org/10.1063/5.0023874}{https://doi.org/10.1063/5.0023874}
+\bibitem{ref2} Anonymous (2026). Scale-dependent Reynolds-number sensitivity of inertial-particle clustering: Reconciling dissipative-range and Voronoi-based measures. \textit{Physical Review Fluids}. \href{https://doi.org/10.1103/2bsb-tlt6}{https://doi.org/10.1103/2bsb-tlt6}
+\bibitem{ref3} He, X.; Liu, H. (2023). The effect of turbulent motions on particle spatial distribution in high-Reynolds-number particle-laden flows. \textit{Journal of Fluid Mechanics}. \href{https://doi.org/10.1017/jfm.2023.886}{https://doi.org/10.1017/jfm.2023.886}
+\bibitem{ref4} Kim, T. (2023). Experimental Study for the Particle-Wall Interaction on the Particle Velocity and Dispersion in Particle-Laden Turbulent Boundary Layer at High Reynolds Number. \textit{Elsevier BV}. \href{https://doi.org/10.2139/ssrn.4466930}{https://doi.org/10.2139/ssrn.4466930}
+\bibitem{ref5} Collins, L.; Keswani, A. (2004). Reynolds number scaling of particle clustering in turbulent aerosols. \textit{New Journal of Physics}. \href{https://doi.org/10.1088/1367-2630/6/1/119}{https://doi.org/10.1088/1367-2630/6/1/119}
+\bibitem{ref6} Stone, H.; Duprat, C. (2015). Low-Reynolds-Number Flows. \textit{Fluid--Structure Interactions in Low-Reynolds-Number Flows}. \href{https://doi.org/10.1039/9781782628491-00025}{https://doi.org/10.1039/9781782628491-00025}
+\bibitem{ref7} Wu, G.; Chen, S. (2023). Direct numerical simulation of a moving droplet impacting a moving particle: effects of particle--droplet density ratio, Bond number, and Reynolds number. \textit{The European Physical Journal Plus}. \href{https://doi.org/10.1140/epjp/s13360-023-04354-x}{https://doi.org/10.1140/epjp/s13360-023-04354-x}
+\bibitem{ref8} Kennedy, M.; Erdman, C.; Reynolds, A.; Waltar, A. (1977). Primary aerosol particle-size distribution from homogeneous nucleation condensation and particle growth. [LMFBR]. \textit{Office of Scientific and Technical Information (OSTI)}. \href{https://doi.org/10.2172/5287242}{https://doi.org/10.2172/5287242}
+\bibitem{ref9} REYNOLDS, A. (1999). A second-order Lagrangian stochastic model for particle trajectories in inhomogeneous turbulence. \textit{Quarterly Journal of the Royal Meteorological Society}. \href{https://doi.org/10.1256/smsqj.55712}{https://doi.org/10.1256/smsqj.55712}
 \end{thebibliography}
 \end{document}
