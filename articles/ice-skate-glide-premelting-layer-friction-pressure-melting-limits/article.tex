@@ -34,7 +34,7 @@
 \usepackage{fancyhdr}
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHYSICS}
-\fancyhead[R]{\small\sffamily\color{dggray}Educational}
+\fancyhead[R]{\small\sffamily\color{dggray}Review}
 \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008}
 \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
 \renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -57,7 +57,7 @@
 \begin{center}
 {\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHYSICS\par}
 \vspace{2pt}
-{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Educational\par}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Review\par}
 \vspace{6pt}
 {\color{dggold}\rule{\linewidth}{1.6pt}\par}
 \vspace{14pt}
@@ -66,7 +66,7 @@
 {\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
 \vspace{3pt}
 {\small\sffamily\color{dggray}Published: 22 December 2026, 20:50 UTC (GMT)\par}
-\vspace{3pt}{\small\color{dggray}BNCC EM13CNT101 · Thermodynamics, Tribology, Surface physics\par}
+\vspace{3pt}{\small\color{dggray}Thermodynamics, Tribology, Surface physics\par}
 \end{center}
 \vspace{8pt}
 \begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
@@ -81,7 +81,7 @@ A skate blade glides because the contact with ice is not the dry, fully solid co
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-yvz9qzkYdJOL} (\url{https://d-fly.pages.dev/r/Dragonfly-yvz9qzkYdJOL})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-yvz9qzkYdJOL} (\url{https://andradepsa.github.io/dragonfly-physics/articles/ice-skate-glide-premelting-layer-friction-pressure-melting-limits/})\\[3pt]
 \textbf{Published:} 22 December 2026, 20:50 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Why Skates Glide on Ice: The Premelting Layer, Friction, and the Limits of Pressure Melting. Dragonfly Journal of Physics. Published 22 December 2026, 20:50 UTC (GMT). \texttt{Dragonfly-yvz9qzkYdJOL}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -115,7 +115,7 @@ Molecular measurements make the word mobile concrete. Weber and co-workers combi
 
 Once sliding starts, frictional heating modifies the interface. The dissipated power is the product of friction force and speed, P = mu N v. With mu = 0.005, N = 687 N, and v = 10 m/s, P is about 34 W. Spread over the nominal contact area used above, that is a heat flux near 2.1 x 10\textasciicircum{}5 W/m\textasciicircum{}2, which sounds large. But a given patch of ice is under the blade only for the contact length divided by the speed, about 0.015 s. If every joule went into melting ice at the surface, the melted thickness during one pass would be of order ten micrometres. In practice much of the heat conducts into the ice and blade, warms material below the melting point, and is carried away in debris and displaced water. The calculation is therefore an upper bound, not a prediction of a ten-micrometre film. It nevertheless shows that frictional heating can replenish and thicken an interfacial layer at skating speeds, especially because the starting surface is already premelted and needs only a small temperature rise to become much more mobile.
 
-The film that results is not necessarily simple water. Canale and co-workers used a millimetric glass bead on a sensitive force sensor to measure friction and the mechanical response of the interfacial film during gliding. They inferred a film only hundreds of nanometres thick with viscoelastic behaviour and an effective viscosity up to two orders of magnitude larger than that of bulk water \cite{ref8}. A viscous, slush-like layer may sound like a poor lubricant, but thickness matters as much as viscosity. For simple Couette shear, the shear stress is eta v / h. With the viscosity of water at 0 °C, about 1.78 mPa s, a speed of 10 m/s, and a film thickness of 1 micrometre, the stress is about 17.8 kPa. Over 1.65 x 10\textasciicircum{}-4 m\textasciicircum{}2 that gives 2.9 N, close to the observed friction force. Reduce the thickness to 100 nm while keeping the same viscosity and area, and the predicted force rises tenfold. Increase the viscosity a hundredfold and it rises far more. Real contacts avoid that catastrophe through some combination of partial contact, slip at the boundaries, shear localisation, a nonuniform film, and a smaller truly load-bearing area. The lesson is that quoting a film thickness without its rheology, or a viscosity without the contact geometry, cannot predict friction.
+The film that results are not necessarily simple water. Canale and co-workers used a millimetric glass bead on a sensitive force sensor to measure friction and the mechanical response of the interfacial film during gliding. They inferred a film only hundreds of nanometres thick with viscoelastic behaviour and an effective viscosity up to two orders of magnitude larger than that of bulk water \cite{ref8}. A viscous, slush-like layer may sound like a poor lubricant, but thickness matters as much as viscosity. For simple Couette shear, the shear stress is eta v / h. With the viscosity of water at 0 °C, about 1.78 mPa s, a speed of 10 m/s, and a film thickness of 1 micrometre, the stress is about 17.8 kPa. Over 1.65 x 10\textasciicircum{}-4 m\textasciicircum{}2 that gives 2.9 N, close to the observed friction force. Reduce the thickness to 100 nm while keeping the same viscosity and area, and the predicted force rises tenfold. Increase the viscosity a hundredfold and it rises far more. Real contacts avoid that catastrophe through some combination of partial contact, slip at the boundaries, shear localisation, a nonuniform film, and a smaller truly load-bearing area. The lesson is that quoting a film thickness without its rheology, or a viscosity without the contact geometry, cannot predict friction.
 
 Finally, the blade does mechanical work on the ice even if the interface is perfectly lubricated. It indents the surface, opens microcracks, compacts or ejects debris, and ploughs a groove. These losses grow when the ice is warm and soft or when the blade is tilted onto an edge. They also depend on speed because ice hardness and fracture are rate dependent. Marmo, Blackford and Jeffree \cite{ref9} mapped wear features over temperature and velocity and found regimes dominated by liquid lubrication, plastic deformation, and fracture rather than a single universal mechanism. A complete theory of skate friction must therefore add at least three terms: shear of the mobile interfacial layer, ploughing and fracture of the ice, and any capillary or adhesion forces at the contact. The observed friction coefficient is the small sum of those terms divided by the normal load, and its minimum reflects a compromise rather than the complete disappearance of resistance.
 
@@ -168,7 +168,7 @@ The same scales explain the practical choices made by skaters and rink operators
 
 For further work, the most informative measurement is not another demonstration that ice is slippery, but a map of friction force over temperature, speed, load, and runner geometry on freshly prepared ice, with groove depth and debris recorded alongside the force. Such a map would show where premelting dominates, where frictional heating takes over, and where ploughing reverses the trend, and it would test the thresholds calculated here directly. Until then, the defensible conclusion is the regime statement above: premelting makes the glide possible, frictional heating sustains and modifies it, pressure melting assists only near melting or locally, and mechanical deformation sets the limit when the ice becomes too warm or the edge too aggressive.
 
-\begin{table}[htbp]\centering\caption{Pressure required for equilibrium pressure melting of ice, from a melting-point slope of -0.074 K/MPa. The reference nominal blade pressure is about 4.2 MPa, so pressure melting alone falls far short at ordinary rink temperatures; local edge pressures are higher but limited by indentation, fracture, and ploughing of the ice. Source: Calculated by the author from the Clausius-Clapeyron slope stated in the caption.}\begin{tabular}{llll}\toprule -1 & 1 & 13.5 & Possible locally at edges and asperities \\ -3 & 3 & 40.5 & Requires strong local concentration \\ -5 & 5 & 67.6 & Far above nominal blade pressure \\ -7 & 7 & 94.6 & Near speed-skating optimum; not blade-wide \\ -10 & 10 & 135.1 & Incompatible with a floating uniform film \\ -20 & 20 & 270.3 & Simple extrapolation; other ice phases intervene \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Pressure required for equilibrium pressure melting of ice, from a melting-point slope of -0.074 K/MPa. The reference nominal blade pressure is about 4.2 MPa, so pressure melting alone falls far short at ordinary rink temperatures; local edge pressures are higher but limited by indentation, fracture, and ploughing of the ice. Source: Calculated by the author from the Clausius-Clapeyron slope stated in the caption.}\begin{tabularx}{\linewidth}{>{\hsize=0.820\hsize\raggedright\arraybackslash}X>{\hsize=0.820\hsize\raggedright\arraybackslash}X>{\hsize=0.820\hsize\raggedright\arraybackslash}X>{\hsize=1.540\hsize\raggedright\arraybackslash}X}\toprule -1 & 1 & 13.5 & Possible locally at edges and asperities \\ -3 & 3 & 40.5 & Requires strong local concentration \\ -5 & 5 & 67.6 & Far above nominal blade pressure \\ -7 & 7 & 94.6 & Near speed-skating optimum; not blade-wide \\ -10 & 10 & 135.1 & Incompatible with a floating uniform film \\ -20 & 20 & 270.3 & Simple extrapolation; other ice phases intervene \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}\frac{dT_m}{dp} = \frac{T_m\,(v_{\mathrm{liquid}}-v_{\mathrm{ice}})}{L_f} \approx -7.4\times10^{-8}\ \mathrm{K/Pa} = -0.074\ \mathrm{K/MPa}\end{equation}
 \begin{equation}p_{\mathrm{nominal}} = \frac{N}{A} \approx \frac{687\ \mathrm{N}}{0.15\ \mathrm{m}\times1.1\times10^{-3}\ \mathrm{m}} \approx 4.2\ \mathrm{MPa}, \qquad \Delta T_m \approx -0.31\ \mathrm{K}\end{equation}
 \begin{equation}P_{\mathrm{friction}} = \mu N v, \qquad F_{\mathrm{friction}} = \mu N \approx 0.005\times687\ \mathrm{N} \approx 3.4\ \mathrm{N}\end{equation}
