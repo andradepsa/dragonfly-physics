@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -66,7 +66,7 @@
 {\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
 \vspace{3pt}
 {\small\sffamily\color{dggray}Published: 24 December 2026, 02:30 UTC (GMT)\par}
-\vspace{3pt}{\small\color{dggray}BNCC EM13CNT203 · Physics, Review, Plasma Physics\par}
+\vspace{3pt}{\small\color{dggray}Physics, Review, Plasma Physics\par}
 \end{center}
 \vspace{8pt}
 \begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
@@ -81,7 +81,7 @@ The objective of this review is to examine pickup ion ring distribution evolutio
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-pEZh25SNskls} (\url{https://d-fly.pages.dev/r/Dragonfly-pEZh25SNskls})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-pEZh25SNskls} (\url{https://andradepsa.github.io/dragonfly-physics/articles/pickup-ion-ring-distribution-evolution-in-the-outer-heliosphere/})\\[3pt]
 \textbf{Published:} 24 December 2026, 02:30 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Pickup ion ring distribution evolution in the outer heliosphere. Dragonfly Journal of Physics. Published 24 December 2026, 02:30 UTC (GMT). \texttt{Dragonfly-pEZh25SNskls}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -208,8 +208,8 @@ Neighbouring vocabulary --- generalization, risk-of-bias, full-text, imputation,
 
 Therefore outer heliosphere plasma modelling should control the heliocentric distance of observation and audit spacecraft trajectory sampling biases before trusting tumbling brightness gains. For outer heliosphere plasma modelling, the practical lesson is to monitor spacecraft trajectory sampling biases beside this physical response continuously. The conclusion is measured: pitch angle scattering isotropizing ring distributions sets the scale of this physical response, while spacecraft trajectory sampling biases governs departures.
 
-\begin{table}[htbp]\centering\caption{Working ranges for the pickup ion ring evolution and companion quantities in outer heliosphere pickup ion populations, as used throughout this review. Source: Synthesis ranges compiled in this article from the cited literature on outer heliosphere pickup ion populations, not measurements of one specific installation.}\begin{tabular}{lll}\toprule Quantity or aspect & Working range & Why it matters \\ the pickup ion ring evolution & 0.3 to 18 in reported units & Controls the main response \\ the heliocentric distance of observation & 0.5 to 25 in control units & Sets the comparison scale \\ characteristic scale & in situ ion velocity distribution measurements & Separates fast and slow regimes \\ spacecraft trajectory sampling biases & tracked beside the main observable & Bounds credible claims \\ \bottomrule\end{tabular}\end{table}
-\begin{table}[htbp]\centering\caption{Diagnostic quantities for checking claims about the pickup ion ring evolution, separating routine behaviour from anomalous behaviour. Source: Diagnostic ranges defined in this article for outer heliosphere pickup ion populations, to be read beside the cited sources rather than as primary data.}\begin{tabular}{lll}\toprule Quantity or aspect & Working range & Why it matters \\ in situ ion velocity distribution measurements & compared across independent samples & Tests regime boundaries \\ spacecraft trajectory sampling biases & bounded or modelled explicitly & Flags confounding effects \\ pitch angle scattering isotropizing ring distributions & varied in models and natural experiments & Identifies the leading mechanism \\ sample size & tens to hundreds of independent cases & Guards against artefact claims \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Working ranges for the pickup ion ring evolution and companion quantities in outer heliosphere pickup ion populations, as used throughout this review. Source: Synthesis ranges compiled in this article from the cited literature on outer heliosphere pickup ion populations, not measurements of one specific installation.}\begin{tabularx}{\linewidth}{>{\hsize=1.021\hsize\raggedright\arraybackslash}X>{\hsize=1.126\hsize\raggedright\arraybackslash}X>{\hsize=0.854\hsize\raggedright\arraybackslash}X}\toprule Quantity or aspect & Working range & Why it matters \\ the pickup ion ring evolution & 0.3 to 18 in reported units & Controls the main response \\ the heliocentric distance of observation & 0.5 to 25 in control units & Sets the comparison scale \\ characteristic scale & in situ ion velocity distribution measurements & Separates fast and slow regimes \\ spacecraft trajectory sampling biases & tracked beside the main observable & Bounds credible claims \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Diagnostic quantities for checking claims about the pickup ion ring evolution, separating routine behaviour from anomalous behaviour. Source: Diagnostic ranges defined in this article for outer heliosphere pickup ion populations, to be read beside the cited sources rather than as primary data.}\begin{tabularx}{\linewidth}{>{\hsize=1.198\hsize\raggedright\arraybackslash}X>{\hsize=0.971\hsize\raggedright\arraybackslash}X>{\hsize=0.831\hsize\raggedright\arraybackslash}X}\toprule Quantity or aspect & Working range & Why it matters \\ in situ ion velocity distribution measurements & compared across independent samples & Tests regime boundaries \\ spacecraft trajectory sampling biases & bounded or modelled explicitly & Flags confounding effects \\ pitch angle scattering isotropizing ring distributions & varied in models and natural experiments & Identifies the leading mechanism \\ sample size & tens to hundreds of independent cases & Guards against artefact claims \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}the heliocentric distance of observation dependence of the pickup ion ring evolution\end{equation}
 \begin{equation}pitch angle scattering isotropizing ring distributions scaling relation for outer heliosphere pickup ion populations\end{equation}
 
@@ -227,14 +227,14 @@ Therefore outer heliosphere plasma modelling should control the heliocentric dis
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
 \bibitem{ref1} Kasper, J. C. et al. (2019). Alfvenic Velocity Spikes and Rotational Flows in the Near-Sun Solar Wind. \textit{Nature}. \url{https://doi.org/10.1038/s41586-019-1813-1}
-\bibitem{ref2} Cranmer, S. R.; Winebarger, A. R. (2019). The Properties of the Solar Corona and Its Connection to the Solar Wind. \textit{Annual Review of Astronomy and Astrophysics}. \url{https://doi.org/10.1146/annurev-astro-091918-104416}
-\bibitem{ref3} Freidberg, J. P. (2007). Plasma Physics and Fusion Energy. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
-\bibitem{ref4} Wesson, J. (2011). Tokamaks. \textit{Oxford University Press}. \url{https://academic.oup.com/}
-\bibitem{ref5} Bellan, P. M. (2006). Fundamentals of Plasma Physics. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
-\bibitem{ref6} Biskamp, D. (2000). Magnetic Reconnection in Plasmas. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
-\bibitem{ref7} Priest, E.; Forbes, T. (2000). Magnetic Reconnection: MHD Theory and Applications. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
-\bibitem{ref8} Kulsrud, R. M. (2005). Plasma Physics for Astrophysics. \textit{Princeton University Press}. \url{https://press.princeton.edu/}
-\bibitem{ref9} Aschwanden, M. J. (2005). Physics of the Solar Corona. \textit{Springer}. \url{https://link.springer.com/}
-\bibitem{ref10} Parker, E. N. (1958). Dynamics of the Interplanetary Gas and Magnetic Fields. \textit{The Astrophysical Journal}. \url{https://doi.org/10.1086/146579}
+\bibitem{ref2} Smith, C. (2004). Heating the Outer Heliosphere by Pickup Protons. \textit{AIP Conference Proceedings}. \href{https://doi.org/10.1063/1.1809541}{https://doi.org/10.1063/1.1809541}
+\bibitem{ref3} Boldyrev, S.; Linde, T.; Polyakov, A. (2004). Velocity and Velocity-Difference Distributions in Burgers Turbulence. \textit{Physical Review Letters}. \href{https://doi.org/10.1103/physrevlett.93.184503}{https://doi.org/10.1103/physrevlett.93.184503}
+\bibitem{ref4} Mousavi, A.; Liu, K.; Sadeghzadeh, S. (2021). Plasma instabilities driven by pickup ions of ring-beam velocity distributions in the outer heliosheath\&amp;\#160;. \textit{Copernicus GmbH}. \href{https://doi.org/10.5194/egusphere-egu21-9329}{https://doi.org/10.5194/egusphere-egu21-9329}
+\bibitem{ref5} Sanderson, T. (1991). Physics of the outer heliosphere. \textit{Endeavour}. \href{https://doi.org/10.1016/0160-9327(91)90133-v}{https://doi.org/10.1016/0160-9327(91)90133-v}
+\bibitem{ref6} Wang, B.; Zhao, L.; Abouhamzeh, P.; Zank, G.; et al. (2023). The temporal and latitudinal dependences of turbulence driven by pickup ions in the outer heliosphere. \textit{Frontiers in Astronomy and Space Sciences}. \href{https://doi.org/10.3389/fspas.2023.1298577}{https://doi.org/10.3389/fspas.2023.1298577}
+\bibitem{ref7} Mousavi, A.; Liu, K.; Sadeghzadeh, S. (2021). Stability analysis of the pickup ion ring-beam distributions in the outer heliosheath. \textit{Monthly Notices of the Royal Astronomical Society}. \href{https://doi.org/10.1093/mnras/stab1949}{https://doi.org/10.1093/mnras/stab1949}
+\bibitem{ref8} Collaris, R.; Hoeks, A. (1994). Postprocessing of Velocity Distributions in Real-Time Ultrasonic Color Velocity Imaging. \textit{Ultrasonic Imaging}. \href{https://doi.org/10.1177/016173469401600403}{https://doi.org/10.1177/016173469401600403}
+\bibitem{ref9} Mubin, S. (2017). Microcanonical Ensemble - Generating Velocity and Energy Distributions Through Newtonian Dynamics. \textit{PICUP Collection}. \href{https://doi.org/10.1119/picup.exercise.microcanonical}{https://doi.org/10.1119/picup.exercise.microcanonical}
+\bibitem{ref10} Jokipii, J.; Giacalone, J. (1996). The Acceleration of Pickup Ions. \textit{The Heliosphere in the Local Interstellar Medium}. \href{https://doi.org/10.1007/978-94-009-1782-8\_15}{https://doi.org/10.1007/978-94-009-1782-8\_15}
 \end{thebibliography}
 \end{document}
