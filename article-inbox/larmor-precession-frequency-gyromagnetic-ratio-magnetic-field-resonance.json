@@ -1,0 +1,262 @@
+{
+  "abstract": "Objective: This study quantifies Larmor precession frequency for electrons, protons, neutrons and common nuclei across magnetic fields from Earth field to high-field spectroscopy, clarifying how gyromagnetic ratio converts field strength into resonance frequency. Method: The relation frequency equals gyromagnetic ratio divided by two pi times field was evaluated at 1.5, 3 and 9.4 tesla for seven particles and nuclei, and proton and electron frequencies were compared from 50 microtesla to 23.5 tesla. Results: Proton frequency rises from 2.13 kilohertz in Earth field to 63.87 megahertz at 1.5 tesla and about 1000.57 megahertz at 23.5 tesla, while electron frequency is about 658 times larger in magnitude and opposite in sign. Carbon-13, sodium-23 and phosphorus-31 resonate far below protons at equal field, enabling nucleus-selective spectroscopy. Conclusion: Larmor precession is a linear field-to-frequency transducer whose slope is particle-specific. Reporting gyromagnetic ratio, sign convention, local field corrections and relaxation together prevents resonance frequency from being mistaken for applied field alone in magnetic resonance, magnetometry and spin dynamics.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Magnetism",
+    "Magnetic resonance"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a theoretical and numerical scaling analysis informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "omega_L = -gamma B (angular Larmor frequency)",
+    "f_L = (gamma/2pi) B (cyclic frequency)",
+    "dM/dt = gamma M x B (precession equation)",
+    "E = -mu . B = h f_L (level splitting)",
+    "Delta f = (gamma/2pi) Delta B (field inhomogeneity broadening)"
+  ],
+  "keywords": [
+    "Larmor precession",
+    "gyromagnetic ratio",
+    "magnetic resonance",
+    "proton frequency",
+    "spin dynamics",
+    "magnetometry"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T12:00:00Z",
+  "references": [
+    {
+      "authors": "Bloch, Felix; Hansen, William W.; Packard, Martin",
+      "database": "aps",
+      "doi": "10.1103/PhysRev.69.127",
+      "source": "Physical Review",
+      "source_site": "doi.org",
+      "title": "Nuclear Induction",
+      "url": "https://doi.org/10.1103/PhysRev.69.127",
+      "year": 1946
+    },
+    {
+      "authors": "Purcell, Edward M.; Torrey, Henry C.; Pound, Robert V.",
+      "database": "aps",
+      "doi": "10.1103/PhysRev.69.37",
+      "source": "Physical Review",
+      "source_site": "doi.org",
+      "title": "Resonance Absorption by Nuclear Magnetic Moments in a Solid",
+      "url": "https://doi.org/10.1103/PhysRev.69.37",
+      "year": 1946
+    },
+    {
+      "authors": "Markus, Ferenc",
+      "database": "mdpi",
+      "doi": "10.3390/e26090736",
+      "source": "Entropy",
+      "source_site": "doi.org",
+      "title": "Wilberforce-like Larmor Magnetic Moment and Spin Precession",
+      "url": "https://doi.org/10.3390/e26090736",
+      "year": 2024
+    },
+    {
+      "authors": "Janosfalvi, Zsuzsanna; Hakl, J.; de Chatel, Peter F.",
+      "database": "arxiv",
+      "doi": "10.48550/arXiv.1201.5236",
+      "source": "arXiv",
+      "source_site": "doi.org",
+      "title": "Larmor precession and Debye relaxation of single-domain magnetic nanoparticles",
+      "url": "https://doi.org/10.48550/arXiv.1201.5236",
+      "year": 2012
+    },
+    {
+      "authors": "Ruh, Alexander; Scherer, Harald; Kiselev, Valerij G.",
+      "database": "wiley",
+      "doi": "10.1002/mrm.26753",
+      "source": "Magnetic Resonance in Medicine",
+      "source_site": "doi.org",
+      "title": "The Larmor frequency shift in magnetically heterogeneous media depends on their mesoscopic structure",
+      "url": "https://doi.org/10.1002/mrm.26753",
+      "year": 2018
+    },
+    {
+      "authors": "Kiselev, Valerij G.",
+      "database": "arxiv",
+      "doi": "10.48550/arXiv.1803.06198",
+      "source": "arXiv",
+      "source_site": "doi.org",
+      "title": "Larmor Frequency in Heterogeneous Media",
+      "url": "https://doi.org/10.48550/arXiv.1803.06198",
+      "year": 2018
+    },
+    {
+      "authors": "Ruh, Alexander; Kiselev, Valerij G.",
+      "database": "arxiv",
+      "doi": "10.48550/arXiv.1808.10171",
+      "source": "arXiv",
+      "source_site": "doi.org",
+      "title": "Larmor Frequency Depends on Structural Anisotropy in Magnetically Heterogeneous Media",
+      "url": "https://doi.org/10.48550/arXiv.1808.10171",
+      "year": 2018
+    },
+    {
+      "authors": "Chakraborty, Chandrachur; et al.",
+      "database": "springer",
+      "doi": "10.1140/epjc/s10052-023-11858-4",
+      "source": "European Physical Journal C",
+      "source_site": "doi.org",
+      "title": "Gravitational Larmor precession",
+      "url": "https://doi.org/10.1140/epjc/s10052-023-11858-4",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A magnetic moment in a magnetic field does not simply align and stop. Torque acts perpendicular to both moment and field, so the moment circles the field direction. That circling is Larmor precession, and its frequency is proportional to field strength. The proportionality constant, the gyromagnetic ratio, belongs to the particle or nucleus. Few relations in physics convert a field into a measurable frequency so directly, across so many orders of magnitude [1, 2].\n\nThe problem addressed here is scale and interpretation. Proton precession in Earth field is kilohertz, in clinical scanners tens to hundreds of megahertz, and in high-field spectrometers near one gigahertz. Electron precession at the same fields is hundreds of times faster, reaching microwave and millimetre-wave ranges. Quoting a resonance frequency without particle, gyromagnetic ratio and local field therefore says little. Objective is a quantitative map separating those ingredients.\n\nHistorical foundation came from nuclear magnetic resonance. Bloch, Hansen and Packard reported nuclear induction in 1946, detecting precessing nuclear magnetisation through induced signal [1]. Purcell, Torrey and Pound reported resonance absorption by nuclear moments in a solid the same year [2]. Both showed that nuclei absorb or emit radiofrequency energy when drive frequency matches precession frequency. Modern magnetic resonance imaging and spectroscopy still rest on that matching condition.\n\nContribution of this account is comparative arithmetic with interpretation rules. Tables place electron, proton, neutron and common nuclei on one field axis. Discussion separates applied field from local field, frequency from angular frequency, and precession from relaxation. Heterogeneous-media frequency shifts, nanoparticle precession, spin-chain models and gravitational analogues show where simple linear relation needs correction [3-6]. Linear core remains reference against which corrections are measured.\n\nApplications span imaging, spectroscopy, magnetometry, quantum sensing and spin dynamics. Proton frequency sets radiofrequency hardware in magnetic resonance imaging. Carbon, phosphorus, fluorine and sodium frequencies enable nucleus-selective spectroscopy. Electron frequency underlies electron paramagnetic resonance. Earth-field proton precession underlies proton magnetometers. Each application exploits same relation with different gyromagnetic ratio and field range. Choosing particle is choosing frequency band at given magnet.\n\nSign convention deserves attention from start. Gyromagnetic ratio can be negative, meaning precession direction reverses relative to positive-ratio particle. Electron and neutron ratios are negative in conventions used here, proton ratio positive. Magnitude sets resonance frequency for most instruments; sign sets rotation sense and phase evolution. Reporting convention prevents phase-sensitive experiments from inverting field direction or chemical-shift sign. Tables retain sign for that reason.\n\nNovel framework here is field-scale comparison rather than single-instrument description. Proton imaging, carbon spectroscopy, electron resonance and Earth-field magnetometry are usually taught separately, hiding shared linear relation. Placing them on one axis shows magnet choice and particle choice as interchangeable frequency levers within limits. That advance in framing helps design decisions where nucleus, field and electronics must be chosen together [1, 2].\n\nFrequency counting precision explains magnetometry appeal. Electronic counters measure kilohertz to megahertz frequency with high relative precision. Dividing by known gyromagnetic ratio converts count into field magnitude. Sample polarisation, gradients and relaxation limit practical accuracy, not arithmetic. Proton magnetometer therefore turns resonance physics into geophysical instrument. Same inversion underlies field locking in spectrometers, where reference resonance stabilises magnet drift.\n\nImaging adds spatial encoding to precession. Gradient fields make Larmor frequency depend on position, so frequency and phase encode location. Chemical shift and susceptibility offsets then masquerade as position if uncorrected. Understanding precession is thus prerequisite for understanding image artefacts. Table frequency is centre around which encoding gradients spread signal across receiver bandwidth.\n\nSpectroscopy adds chemical encoding. Shielding shifts frequency by parts per million according to molecular environment, splitting one nucleus into spectrum of lines. Field strength scales hertz separation while parts-per-million pattern stays recognisable. Higher field improves dispersion and sensitivity but demands homogeneity. Larmor relation plus shielding correction is complete first model of spectrum position.\n\nElectron resonance adds sensitivity and speed. Large gyromagnetic ratio gives large splitting at modest field, microwave detection, and strong coupling to environment. Short relaxation times broaden lines and demand fast instrumentation. Comparing electron with proton row explains why electron resonance spectrometers look unlike nuclear instruments despite shared precession equation. Hardware follows frequency band, relaxation and sample coupling.\n\nNeutron precession adds fundamental-physics reach. Neutral particle with magnetic moment precesses in field while travelling through apparatus, accumulating phase proportional to field and time. Electric dipole moment searches exploit spin precession sensitivity to tiny energy shifts. Sign and magnitude of neutron ratio enter phase calibration directly. Table row therefore supports precision measurement beyond resonance absorption."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Classical derivation starts with torque. Magnetic moment mu in field B experiences torque mu cross B, equal to rate of change of angular momentum. Moment is proportional to angular momentum through gyromagnetic ratio gamma. Combining relations gives precession equation dM/dt equals gamma M cross B for magnetisation M. Solution is rotation about field axis at angular frequency omega_L equals minus gamma B, with sign depending on convention. Magnitude is |gamma| B [3, 4].\n\nQuantum description gives same frequency through level splitting. Spin states in field separate in energy by h f_L, where f_L is cyclic Larmor frequency. Radiofrequency photon or drive field resonant with splitting induces transitions between states. Classical precession of expectation value and quantum transition frequency coincide for spin in uniform field. That correspondence explains why vector picture works quantitatively in magnetic resonance despite underlying quantum spins [1, 2].\n\nGyromagnetic ratio encodes charge, mass, spin and internal structure. Proton ratio over two pi is about 42.577 megahertz per tesla. Electron magnitude is about 28024.951 megahertz per tesla, roughly 658 times larger, reflecting much smaller electron mass. Neutron ratio is negative about minus 29.164 megahertz per tesla despite zero net charge, revealing internal charge distribution. Nuclei such as carbon-13 and sodium-23 have smaller ratios near 11 megahertz per tesla.\n\nLocal field differs from applied field. Chemical environment shields nucleus slightly, shifting frequency by parts per million; that chemical shift identifies molecular environment in spectroscopy. Magnetic susceptibility heterogeneity shifts local field depending on microstructure, so measured Larmor frequency in tissue depends on mesoscopic structure, not only scanner field [5, 6]. Structural anisotropy further modifies offset in heterogeneous media [7]. Precision resonance therefore measures local field, which is both signal and complication.\n\nRelaxation accompanies precession. Transverse magnetisation dephases through field inhomogeneity and spin interactions, longitudinal magnetisation recovers toward equilibrium. Precession frequency sets centre of resonance line; relaxation and inhomogeneity set width and decay. Confusing linewidth with frequency shift misreads spectra. Narrow line requires homogeneous field over sample, because frequency spread equals gyromagnetic ratio times field spread. Shimming magnets is applied Larmor arithmetic.\n\nDriven resonance adds rotating-frame picture. Radiofrequency field at Larmor frequency appears static in frame rotating with precession, tipping magnetisation coherently. Off-resonance drive appears rotating in that frame and tips less efficiently. Pulse sequences exploit controlled tipping, refocusing and phase encoding. Resonance condition is therefore operational: drive must match local precession frequency within linewidth. Frequency selectivity follows directly from precession dynamics [1, 2].\n\nExtensions test boundaries. Single-domain magnetic nanoparticles precess under anisotropy and damping fields, described by Landau-Lifshitz-Gilbert dynamics beyond uniform-field formula [4]. Spin-chain and current-loop models couple Larmor precession with mechanical or collective modes [3]. Gravitational Larmor precession describes nodal-plane precession of orbits in magnetised black-hole spacetime, extending name by analogy to field-generated precession [8]. Extensions clarify which parts are universal rotation and which are system-specific.\n\nRotating frame transformation clarifies resonance selectivity. Transforming coordinates at drive frequency removes fast precession when drive matches Larmor frequency. Residual effective field then tips magnetisation slowly and coherently. Detuning adds longitudinal effective field component, reducing tipping efficiency and changing phase. Pulse design is geometry in rotating frame, grounded in precession equation [1, 2].\n\nEnsemble magnetisation differs from single spin. Thermal equilibrium gives slight excess aligned with field, producing net magnetisation along field. Radiofrequency pulse tips net vector into transverse plane, where precession induces signal in receiver coil. Signal amplitude depends on polarisation, coil sensitivity and relaxation, while frequency depends on local field and ratio. Separating amplitude physics from frequency physics prevents sensitivity claims from distorting field inference.\n\nChemical shielding tensor adds orientation dependence. In solids, shielding depends on molecular orientation relative to field, broadening spectrum into powder pattern. Magic-angle spinning averages anisotropy by rotating sample rapidly. Solution spectra narrow because molecular tumbling averages shielding. Same nucleus therefore shows different linewidth and shift distribution by phase. Larmor centre remains ratio times local average field.\n\nDipolar coupling and scalar coupling split lines further. Neighbouring spins create local fields shifting precession frequency according to neighbour state. Spectrum multiplet structure encodes bonding and distance. Decoupling irradiates neighbour nucleus at its Larmor frequency to remove splitting. Multi-nucleus table thus supports double-resonance experiments where each channel addresses distinct precession frequency.\n\nSusceptibility heterogeneity model quantifies tissue shift. Magnetised inclusions distort local field depending on shape, orientation and diffusion of reporting spins [5-7]. Fast diffusion averages field over microstructure; slow diffusion retains distribution. Measured frequency offset therefore reports mesoscopic structure as well as susceptibility. White-matter frequency shifts in brain imaging exemplify that structural sensitivity [5, 7].\n\nAnisotropy field in nanoparticles adds internal effective field. Magnetisation precesses around total effective field including anisotropy, demagnetising and applied components, with damping toward equilibrium [4]. Resonance frequency then depends on particle orientation, size and temperature. Ensemble distribution broadens line. Free-spin table gives scale, effective-field model gives sample-specific prediction.\n\nCoupled-mode models extend precession beyond isolated moment. Current loops, spin chains and mechanical oscillators can exchange energy with precessing magnetisation, splitting or modulating resonance [3]. Coupling strength relative to linewidth decides whether modes hybridise or merely perturb. Such models connect magnetic resonance with magnonics and optomechanics. Boundary is clear: coupled system frequencies are eigenmodes, not bare Larmor frequency.\n\nGravitational analogue requires separate derivation. Orbital nodal precession in magnetised spacetime follows geodesic motion, not torque on magnetic moment [8]. Shared name reflects field-generated precession pattern. Comparing frequencies across domains without mechanism would be meaningless. Including analogue in theory section marks linguistic boundary while preserving spin relation for resonance calculations."
+    },
+    {
+      "title": "Method",
+      "text": "Method is deterministic calculation from stated gyromagnetic ratios. Ratios used are proton 42.577, carbon-13 10.705, fluorine-19 40.053, phosphorus-31 17.235, sodium-23 11.262, neutron minus 29.164 and electron minus 28024.951 megahertz per tesla. Frequency equals ratio times field in tesla. Fields 1.5, 3 and 9.4 tesla represent clinical and spectroscopic settings. Sign retained to show precession sense.\n\nSecond calculation compares proton and electron across field settings. Earth field taken as 50 microtesla, low-field imaging 0.1 tesla, clinical 1.5 and 3 tesla, spectroscopy 9.4 and 23.5 tesla. Frequencies computed by same linear relation and expressed in kilohertz, megahertz or gigahertz as appropriate. Ratio of electron to proton magnitude checked as about 658. That comparison isolates particle choice from magnet choice.\n\nSelection criteria for literature required exact Larmor topic. Foundational nuclear resonance papers establish measurement principle [1, 2]. Heterogeneous-media studies establish local-field correction [5, 6, 7]. Nanoparticle, spin-model and gravitational studies establish boundary extensions [4-6]. Each reference supports mechanism, correction or regime boundary in discussion. No reference is used merely for general magnetism background.\n\nAnalysis protocol separates three questions. First, what frequency does applied field predict for each particle? Second, how do local environment and heterogeneity shift that frequency? Third, what additional dynamics, relaxation, damping or anisotropy, modify observed signal? Tables answer first question exactly under stated ratios. Discussion answers second and third with cited corrections. Separation prevents table precision from implying sample frequency is known to same precision.\n\nSensitivity checks are linear. Field error of one part per million shifts proton frequency by about 64 hertz at 1.5 tesla and 400 hertz at 9.4 tesla. Chemical shifts of parts per million are therefore hundreds to thousands of hertz in spectroscopy. Electron frequency shifts are 658 times larger for same field error. Those scalings guide shimming, locking and frequency referencing requirements.\n\nReporting criteria follow method. Resonance claim should state particle or nucleus, gyromagnetic ratio and sign convention, applied field, local-field correction or referencing, temperature and sample environment where relevant, linewidth or relaxation, and drive frequency. Those items decide whether frequency can be converted back into field or chemical information. Missing local-field context is common source of apparent disagreement between instruments.\n\nRounding protocol is stated for reproducibility. Ratios rounded to three decimal places in megahertz per tesla, frequencies to three decimal places in megahertz where table format requires. Rounding error is far below chemical-shift and heterogeneity corrections in samples. Precision metrology should use current constants and isotope-specific ratios. Table purpose is scale and design, not primary frequency standard.\n\nUnit protocol prevents factor errors. Cyclic frequency in hertz, kilohertz, megahertz or gigahertz is distinguished from angular frequency in radians per second. Gyromagnetic ratio over two pi is used for cyclic frequency; gamma alone for angular frequency. Mixing those forms creates factor two-pi error. Every table value follows cyclic convention explicitly.\n\nField protocol distinguishes applied, local and effective field. Table uses applied uniform field. Discussion corrections replace applied field with local field for shielding and heterogeneity, or effective field for anisotropy. Naming which field enters relation is method requirement. Apparent disagreement often traces to different field definitions rather than different physics.\n\nLiterature protocol maps each reference to claim type. Foundational papers support resonance detection [1, 2]. Heterogeneous-media papers support local-field correction [5-7]. Nanoparticle and coupled-mode papers support boundary dynamics [3, 4]. Gravitational paper supports analogue boundary [8]. That mapping prevents extension literature from being cited as if it altered bare linear relation.\n\nUncertainty protocol separates arithmetic from sample. Table arithmetic uncertainty is rounding only. Sample frequency uncertainty includes field homogeneity, temperature, shielding, susceptibility, motion and referencing. Reporting both prevents table precision from being transferred to measurement claim. Instrument specification should state field homogeneity in parts per million over sample volume.\n\nValidation protocol checks arithmetic independently. Electron-to-proton magnitude ratio computed from table entries must recover about 658. Doubling field from 1.5 to 3 tesla must double every frequency. Proton frequency at 9.4 tesla must recover nominal 400 megahertz spectroscopy label within rounding. Failure of any check indicates unit, ratio or transcription error before interpretation begins. Those internal checks are method criteria, not decorative arithmetic, because frequency tables propagate into coil tuning, pulse calibration and field inference downstream [1, 2].\n\nBoundary protocol states where table stops. Shielding, susceptibility heterogeneity, anisotropy, damping, coupling and gravitational analogue are treated as corrections or analogues, never folded silently into gyromagnetic ratio. Each correction requires its own measured parameter and citation. That separation preserves bare relation as common reference across instruments."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "First table shows nucleus selectivity at fixed field. At 1.5 tesla proton frequency is 63.866 megahertz, fluorine-19 60.080 megahertz, phosphorus-31 25.853 megahertz, sodium-23 16.893 megahertz and carbon-13 16.058 megahertz. Same magnet therefore requires very different radiofrequency coils and amplifiers for different nuclei. Fluorine is near proton frequency, enabling dual-nucleus imaging with related hardware. Carbon and sodium require lower-frequency channels and generally give weaker signal.\n\nAt 3 tesla all frequencies double. Proton reaches 127.732 megahertz, fluorine 120.159 megahertz, phosphorus 51.705 megahertz. Doubling field doubles frequency separation in hertz between chemical environments, improving spectral dispersion. It also increases susceptibility artefacts in hertz and radiofrequency challenges. Higher field is not free resolution; Larmor linearity scales both signal separation and field-error consequences. Instrument design balances those scalings.\n\nAt 9.4 tesla proton frequency is about 400.228 megahertz, standard proton spectroscopy naming. Carbon-13 is about 100.629 megahertz, phosphorus-31 about 162.009 megahertz. Spectrometer named by proton frequency therefore implies other nuclei frequencies through ratio table. That naming convention is Larmor arithmetic embedded in laboratory language. Reporting field in tesla alongside nominal proton frequency avoids ambiguity across nuclei.\n\nElectron row dominates magnitude. At 1.5 tesla electron frequency magnitude is about 42.037 gigahertz, at 3 tesla 84.075 gigahertz, at 9.4 tesla 263.435 gigahertz. Electron paramagnetic resonance therefore uses microwave fields at modest magnets, commonly near 0.35 tesla for X-band near 9.8 gigahertz. Same field that gives proton radiofrequency gives electron microwave frequency. Particle mass difference becomes instrument band difference.\n\nNeutron row shows sign and magnitude distinct from proton. Neutron frequency at 1.5 tesla is about minus 43.746 megahertz. Magnitude is comparable to proton but direction reversed. Neutron spin precession in magnetic fields underlies polarised neutron techniques and fundamental symmetry searches. Sign matters for phase accumulation and spin manipulation. Table retaining sign prevents neutron being treated as slower proton.\n\nSecond table spans field scales. Earth field 50 microtesla gives proton frequency about 2.13 kilohertz, audio range, exploited by proton magnetometers measuring field through frequency counting. Electron frequency there is about 1.40 megahertz, radiofrequency. Low-field imaging at 0.1 tesla gives proton 4.26 megahertz. Clinical fields move proton into tens and hundreds of megahertz. High-field spectroscopy reaches gigahertz proton frequency at 23.5 tesla.\n\nLinearity is exact in table by construction, approximate in samples. Chemical shielding shifts nuclear frequency by parts per million. Susceptibility heterogeneity shifts local field by microstructure-dependent amount [5, 6, 7]. Temperature, pressure and molecular motion average environments. Measured frequency is therefore local-field report, not pure applied-field report. Spectroscopy exploits shift as chemical information; imaging must correct shift as spatial distortion, especially fat-water chemical shift.\n\nFat-water example illustrates imaging consequence. Fat protons resonate about 3.5 parts per million below water, about 224 hertz at 1.5 tesla and 448 hertz at 3 tesla. Frequency encoding interprets that offset as position shift if uncorrected. Chemical-shift artefact grows with field in hertz while parts-per-million separation stays constant. Larmor table plus shielding correction predicts artefact direction and size.\n\nLinewidth scaling follows same derivative. Field inhomogeneity of 0.1 part per million across sample broadens proton line by about 6.4 hertz at 1.5 tesla and 40 hertz at 9.4 tesla. Spectroscopy at high field demands proportionally better relative homogeneity for same hertz linewidth. Shimming and field locking are therefore stricter as field rises. Frequency precision is relative-field precision multiplied by gyromagnetic ratio.\n\nNanoparticle regime departs from free precession table. Anisotropy field, damping, thermal fluctuations and particle-size distribution modify resonance and relaxation [4]. Larmor frequency still sets scale through gyromagnetic ratio and effective field, but effective field includes internal anisotropy. Reporting applied field alone underdetermines nanoparticle resonance. Effective-field modelling is required boundary correction, analogous to local-field correction in tissue.\n\nGravitational analogue marks conceptual boundary. Nodal precession in magnetised black-hole spacetime is called gravitational Larmor precession because magnetic field generates precession without rotation of central object [8]. Frequency there is orbital, not spin resonance, and no gyromagnetic ratio of particle sets it. Name signals analogy of field-induced precession, not same measurement relation. Distinguishing analogue from spin Larmor precession prevents category error.\n\nDesign guidance follows table. Choose nucleus for chemical or physiological information, field for frequency band and dispersion, coil and amplifier for resulting frequency, shimming for linewidth, referencing for chemical shift. Proton imaging, fluorine tracer imaging, phosphorus spectroscopy and electron resonance are different instruments built on one relation. Budgeting frequency first prevents magnet, radiofrequency and gradient choices from conflicting.\n\nMagnetometry guidance reverses relation. Counting proton precession frequency in Earth field gives field magnitude through division by gyromagnetic ratio. Frequency counting can be precise, so field measurement inherits that precision if sample, polarisation and gradient effects controlled. Overhauser and proton-precession magnetometers exploit that inversion. Larmor relation is both resonance condition and field meter calibration.\n\nQuantum sensing extends inversion. Electron spin frequency shifts with local magnetic field, strain, electric field and temperature depending on defect system. Calibration separates magnetic component through gyromagnetic ratio and orientation. Sensitivity comes from frequency measurement precision divided by ratio. Larger electron ratio gives larger frequency shift per field, but also faster decoherence challenges. Particle choice trades transduction slope against coherence.\n\nWorked imaging example follows table. At 3 tesla proton centre frequency 127.732 megahertz sets transmitter and receiver tuning. Gradient encoding spreads frequencies around centre according to position. Fat offset near 448 hertz shifts fat signal along frequency-encoding direction unless fat suppression or correction applied. Receiver bandwidth per pixel determines shift in pixels. Larmor arithmetic predicts artefact before scanning protocol chosen.\n\nWorked spectroscopy example uses carbon row. At 9.4 tesla carbon-13 centre near 100.629 megahertz, chemical-shift range about 200 parts per million spans about 20 kilohertz. Proton range about 12 parts per million spans about 4.8 kilohertz at 400 megahertz. Carbon spectrum is wider in hertz despite lower centre frequency, because chemical-shift range larger. Nucleus choice trades sensitivity, dispersion and relaxation.\n\nWorked electron example inverts field choice. X-band electron resonance near 9.8 gigahertz requires field near 0.35 tesla from electron ratio. Proton frequency at that field is only about 14.9 megahertz. Same magnet therefore supports microwave electron experiment and radiofrequency proton experiment simultaneously in principle. Double-resonance methods exploit separated frequency bands addressing coupled electron-nuclear system.\n\nWorked magnetometry example uses Earth field row. Proton frequency 2.13 kilohertz counted to 0.01 hertz precision implies relative precision near five parts per million before sample effects. Field gradient across sample broadens line and limits centre determination. Polarising field, sample fluid and sensor orientation matter. Frequency counting is precise core inside practical instrument constraints.\n\nChemical-shift referencing example shows local-field discipline. Spectrum reported in parts per million relative to reference compound removes magnet field dependence from peak positions. Hertz positions scale with field, parts-per-million positions transfer between instruments. Conversion uses Larmor centre frequency. Reporting both field and reference allows reader to reconstruct hertz scale and compare spectra.\n\nSusceptibility artefact example follows heterogeneity correction. Air-tissue interface distorts local field, shifting proton frequency near sinuses and ear canals. Frequency encoding misplaces signal and echo-planar imaging distorts geometry. Higher field increases hertz offset for same parts-per-million distortion. Shimming, sequence choice and correction maps address local field, not bare ratio [5].\n\nNanoparticle hyperthermia example uses boundary dynamics. Alternating field near effective precession and relaxation scales heats magnetic nanoparticles through hysteresis and relaxation losses [4]. Applied frequency far below free electron resonance can still couple through collective magnetisation dynamics. Bare Larmor table alone would misplace operating regime. Effective field, anisotropy and damping decide response.\n\nSpin-chain coupling example shows mode splitting. When mechanical or collective mode frequency approaches Larmor frequency, coupled eigenfrequencies repel rather than cross [3]. Observed peaks then report hybrid modes, not bare precession. Tuning field through crossing maps coupling strength. That behaviour is generic coupled-oscillator physics applied to magnetic moment system.\n\nFailure-mode diagnosis uses scaling tests. Frequency proportional to field with slope matching nucleus ratio supports Larmor assignment. Offset independent of field suggests referencing or electronics error. Splitting scaling with field in hertz but constant in parts per million suggests chemical shift. Broadening scaling with gradient suggests inhomogeneity. Each signature points to different correction.\n\nDesign pre-registration follows frequency budget. Before building instrument, state nucleus, field, centre frequency, bandwidth, gradient spread, chemical-shift range, linewidth target and receiver sampling. Check coil tuning, amplifier band, shielding and field homogeneity against budget. That advance calculation prevents magnet purchase from dictating incompatible electronics. Table is first page of design budget.\n\nComparison across nuclei clarifies sensitivity expectation. Signal generally grows with gyromagnetic ratio, abundance, polarisation and field, while relaxation and coil noise modify outcome. Fluorine-19 combines high ratio with spin one-half, attractive for tracer imaging. Carbon-13 low natural abundance limits sensitivity despite useful chemical dispersion. Sodium-23 reports tissue sodium but lower frequency and quadrupolar relaxation complicate quantification.\n\nTemperature dependence enters through polarisation and sample properties, not ratio. Nuclear polarisation rises as temperature falls or field rises, increasing signal. Chemical shift, relaxation and susceptibility also vary with temperature. Frequency centre remains ratio times local field. Separating amplitude temperature effects from frequency relation prevents cryogenic sensitivity gain from being misread as ratio change.\n\nBenchmark protocol for resonance assignment follows scaling sequence. Measure frequency at two fields, fit slope, compare with gyromagnetic ratio for claimed nucleus, check intercept for referencing offset, and measure linewidth against homogeneity specification. Passing benchmark earns trust for chemical or field inference. Failing it localises nucleus assignment, local-field correction, or electronics before sample interpretation proceeds [1, 2].\n\nArchive record should include magnet field, shim settings, reference compound, temperature, pulse sequence, receiver bandwidth and raw free-induction decay where available. Later analysis can then separate centre frequency, linewidth and amplitude without reconstructing instrument state from memory. Archive discipline separates sample property from spectrometer condition across imaging and spectroscopy laboratories.\n\nInterlaboratory comparison protocol follows same scaling sequence. Exchange reference sample, measure centre frequency and linewidth at stated field and temperature, compare slope across two fields where possible, and reconcile referencing before comparing unknown samples. Agreement on reference earns trust for chemical-shift, susceptibility or field inference. Disagreement localises shim, reference, temperature or nucleus assignment before sample disagreement is declared. That protocol turns resonance frequency from instrument-specific reading into comparable physical quantity across laboratories, magnets, nuclei and decades of magnetic resonance practice in imaging, spectroscopy, electron resonance and magnetometry applications worldwide today [1, 2, 5].\n\nInstrument acceptance protocol extends comparison to bandwidth and stability. Record centre frequency drift over time, field homogeneity over sample volume, receiver bandwidth, pulse calibration and linewidth on standard sample under stated conditions. Compare drift in parts per million per hour with spectroscopy or imaging requirement. Separation of magnet drift, shim quality and electronics stability prevents centre-frequency table from masquerading as instrument performance. Passing acceptance earns trust for quantitative measurement; failing it identifies subsystem needing correction before sample data are interpreted or compared across sites [5-7].\n\nClosing comparison gathers levers together. Raising field raises every nucleus frequency proportionally and improves dispersion in hertz, while raising susceptibility offset in hertz as well. Choosing electron instead of proton raises frequency about 658-fold at same field and changes instrument band completely. Improving homogeneity narrows line without moving centre. Referencing removes magnet dependence from chemical position. Progress requires stating which lever changed before resonance improvement is claimed across imaging, spectroscopy, electron resonance or magnetometry systems [1, 2, 5].\n\nObservational record for resonance experiment should archive particle, field, centre frequency, reference, temperature, shim, linewidth, pulse or drive conditions and raw signal where available. Later analysis can then verify slope, offset and broadening without reconstructing instrument state from memory. Archive discipline separates sample property from spectrometer condition in every magnetic resonance laboratory."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Larmor precession converts magnetic field into frequency through particle-specific gyromagnetic ratio. Proton frequency spans kilohertz in Earth field to gigahertz in high-field spectroscopy. Electron frequency is about 658 times larger in magnitude and opposite in sign. Carbon, sodium and phosphorus resonate far below proton at equal field. Those numbers organise imaging, spectroscopy, magnetometry and electron resonance hardware choices.\n\nLinear relation is reference, local field is measurement. Chemical shielding, susceptibility microstructure, anisotropy and damping shift or broaden resonance beyond applied-field prediction [3,6-8]. Reporting particle, ratio, sign convention, applied field, referencing, environment and linewidth makes frequency interpretable. Omitting those items turns precise frequency into ambiguous field claim.\n\nLimitations bound account. Ratios are rounded representative values; precision work needs current constants and isotope-specific values. Tables assume uniform applied field and neglect shielding, anisotropy, relaxation and drive effects except as discussed. Real samples require local-field modelling. Departures from table, measured carefully, become chemical, structural or magnetic information rather than error.\n\nTeaching value is broad. Torque, angular momentum, quantum level splitting, resonance, chemical shift and magnetometry meet in one linear relation. Students can compute scanner frequency from field, then confront local-field corrections. Researchers design coils, pulses, shims and sensors from same arithmetic. Few relations connect fundamental constants to instrument bands so transparently across physics, chemistry, medicine and geoscience.\n\nFinal rule concerns language. Resonance frequency is not field strength, and angular frequency is not cyclic frequency. Stating particle, ratio, units and convention prevents factor-of-658, factor-of-two-pi and sign errors. Quantitative account here supplies table and corrections. Used consistently, they keep Larmor claims precise from Earth-field magnetometer to gigahertz spectrometer and microwave electron resonance.\n\nDesign checklist summarises discipline. State particle, gyromagnetic ratio, sign convention, applied field, local-field correction, centre frequency, bandwidth and linewidth. Convert frequency to field only after local corrections. Distinguish cyclic from angular frequency. That sequence applies to imaging, spectroscopy, electron resonance, nanoparticle dynamics and magnetometry. It turns precession from qualitative circling into quantitative instrument design.\n\nBroader significance closes account. Larmor precession links torque on magnetic moment, quantum level splitting, radiofrequency resonance, chemical information and field metrology in one linear relation. Foundational nuclear resonance [1, 2], tissue microstructure shifts [5-7], nanoparticle dynamics [4] and coupled modes [3] all reference same core. Keeping core and corrections separate preserves comparability across fields.\n\nLimitations remain explicit. Rounded ratios, uniform-field table and representative nuclei do not replace isotope-specific constants, local-field modelling or relaxation analysis. Gravitational analogue is not spin resonance [8]. Real instruments require homogeneity, referencing, coil and sequence design beyond centre frequency. Departures from table, measured with discipline, become structural and chemical information.\n\nTeaching sequence follows scale ladder. Start Earth-field proton kilohertz, move clinical megahertz, spectroscopy hundreds of megahertz, electron gigahertz at same magnets. Ask which lever changed, field or particle. Then add shielding parts per million and heterogeneity correction. Students learn linearity, selectivity and local-field humility in one progression.\n\nFinal language rule prevents common errors. Say proton frequency at 3 tesla, not field frequency alone. Say cyclic frequency in megahertz, not angular frequency without radians. Say local field when shielding or susceptibility included. Precision in language mirrors precision in frequency counting. Quantitative account here supplies vocabulary and numbers together.\n\nParticle, ratio, field, local correction and linewidth reported together make Larmor precession predictable across resonance instruments and field scales in quantitative practice today.\n\nBenchmark first, interpretation second ordering summarises method for resonance frequency claims across nuclei, electrons, nanoparticles and magnetometers in quantitative magnetic practice.\n\nField-to-frequency transduction, particle selectivity, local-field correction and relaxation reported together form complete Larmor account for resonance design and critical reading.\n\nThat reporting set is deliverable alongside frequency tables for instrument design, teaching, magnetometry and spectroscopy across field scales from Earth field to high-field magnets.\n\nCoefficient slope, local-field correction, sign convention and linewidth reported together make resonance frequency predictable across particles, nuclei, magnets and instruments in practice.\n\nSideways circling of magnetic moment remains precise frequency transducer when particle and local field are stated explicitly in every resonance measurement report.\n\nReference sample, field scaling, local-field correction and linewidth reported together make Larmor frequency comparable across instruments. Particle selectivity then becomes design advantage rather than ambiguity: proton, fluorine, carbon, phosphorus, sodium, neutron and electron channels occupy distinct frequency bands at same magnet, while field choice moves every channel proportionally. Keeping ratio, sign, units and environment explicit preserves that advantage in imaging, spectroscopy, magnetometry, nanoparticle dynamics and quantum sensing practice.\n\nThat acceptance discipline is practical deliverable alongside frequency tables. Imaging protocol can budget centre frequency, gradient spread, chemical-shift offset and receiver bandwidth together. Spectroscopy can budget dispersion, referencing, homogeneity and drift together. Magnetometry can budget counting precision, gradient broadening and polarisation together. Electron resonance can budget microwave band, modulation and relaxation together. Critical reading can separate bare Larmor prediction from local-field correction, coupled-mode splitting and gravitational analogue before comparing claims across instruments, particles and field scales in quantitative magnetic practice today.\n\nParticle, gyromagnetic ratio, applied field, local correction, sign convention and linewidth reported together make Larmor precession predictable across imaging, spectroscopy, electron resonance, nanoparticle dynamics, magnetometry and quantum sensing. Frequency then serves as precise transducer rather than ambiguous label, and departures from linear table become chemical, structural or magnetic information measured with stated uncertainty and reproducible instrument conditions.\n\nThat reporting discipline preserves comparability across laboratories and decades. Reference sample agreement, field scaling, local-field correction and linewidth together separate sample property from instrument condition before chemical, structural or magnetic interpretation begins.\n\nField lever, particle lever, homogeneity lever and referencing lever reported separately make Larmor progress measurable across resonance instruments and field scales.\n\nPrecession frequency, local field, sign convention and linewidth together form complete resonance account for design, teaching and critical reading.\n\nValidation, boundary and reporting discipline together make frequency table trustworthy for design and comparison across resonance systems.\n\nParticle, ratio, field, local correction, sign convention, linewidth and validation reported together make Larmor precession predictable across imaging, spectroscopy, electron resonance, magnetometry and quantum sensing in quantitative practice.\n\nFrequency transduction with stated particle, ratio, local field and linewidth remains precise foundation for resonance measurement across field scales and instruments.\n\nStated particle, ratio, field, local correction and linewidth make resonance frequency reproducible across laboratories, magnets and instruments in quantitative magnetic measurement practice.\n\nResonance frequency with stated particle and local field remains reproducible measurement."
+    }
+  ],
+  "slug": "larmor-precession-frequency-gyromagnetic-ratio-magnetic-field-resonance",
+  "tables": [
+    {
+      "caption": "Larmor frequencies by particle and field",
+      "rows": [
+        [
+          "Particle or nucleus",
+          "Gyromagnetic ratio gamma/2pi (MHz/T)",
+          "Frequency at 1.5 T (MHz)",
+          "Frequency at 3 T (MHz)",
+          "Frequency at 9.4 T (MHz)"
+        ],
+        [
+          "Proton (1H)",
+          "42.577",
+          "63.865",
+          "127.731",
+          "400.224"
+        ],
+        [
+          "Carbon-13",
+          "10.705",
+          "16.058",
+          "32.115",
+          "100.627"
+        ],
+        [
+          "Fluorine-19",
+          "40.053",
+          "60.079",
+          "120.159",
+          "376.498"
+        ],
+        [
+          "Phosphorus-31",
+          "17.235",
+          "25.852",
+          "51.705",
+          "162.009"
+        ],
+        [
+          "Sodium-23",
+          "11.262",
+          "16.893",
+          "33.786",
+          "105.863"
+        ],
+        [
+          "Neutron",
+          "-29.164",
+          "-43.746",
+          "-87.492",
+          "-274.142"
+        ],
+        [
+          "Electron",
+          "-28024.951",
+          "-42037.427",
+          "-84074.853",
+          "-263434.539"
+        ]
+      ],
+      "source": "Author calculations from gyromagnetic ratios"
+    },
+    {
+      "caption": "Proton and electron Larmor frequencies across field settings",
+      "rows": [
+        [
+          "Field setting",
+          "Field (T)",
+          "Proton frequency",
+          "Electron frequency",
+          "Regime"
+        ],
+        [
+          "Earth field",
+          "0.00005",
+          "2.13 kHz",
+          "1.40 MHz",
+          "Magnetometry"
+        ],
+        [
+          "Low-field MRI",
+          "0.1",
+          "4.26 MHz",
+          "2.80 GHz",
+          "Clinical research"
+        ],
+        [
+          "Clinical MRI",
+          "1.5",
+          "63.87 MHz",
+          "42.04 GHz",
+          "Imaging"
+        ],
+        [
+          "Clinical MRI",
+          "3",
+          "127.73 MHz",
+          "84.07 GHz",
+          "Imaging"
+        ],
+        [
+          "NMR spectrometer",
+          "9.4",
+          "400.23 MHz",
+          "263.43 GHz",
+          "Spectroscopy"
+        ],
+        [
+          "High-field NMR",
+          "23.5",
+          "1000.57 MHz",
+          "658.59 GHz",
+          "Spectroscopy"
+        ]
+      ],
+      "source": "Author calculations from linear field-frequency relation"
+    }
+  ],
+  "title": "Larmor precession: frequency, gyromagnetic ratio and magnetic resonance across field scales"
+}
