@@ -1,0 +1,281 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Physics (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-sZDI4aLam4o1
+% Published: 29 December 2026, 17:00 UTC (GMT) (2026-12-29T17:00:22Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHYSICS}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Parked over One Equatorial Point, Pulled Sideways: Geostationary Longitude Drift, Equatorial Ellipticity and the Deadband Manoeuvre Cycle Audit},pdfauthor={Dragonfly Journal of Physics},
+  pdfsubject={Dragonfly Journal of Physics},pdfkeywords={geostationary satellite, longitude drift, equatorial ellipticity, station keeping deadband, east-west manoeuvre, delta-v budget}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHYSICS\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Parked over One Equatorial Point, Pulled Sideways: Geostationary Longitude Drift, Equatorial Ellipticity and the Deadband Manoeuvre Cycle Audit\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 17:00 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}Physics\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+A geostationary satellite parked over one equatorial point is not resting in a perfectly round gravitational field. The objective of this article is to audit how equatorial ellipticity pulls its longitude sideways and sets the east-west manoeuvre cycle inside a station keeping deadband. The method is a declared invented composite calculation with a sinusoidal longitude acceleration, a symmetric deadband crossing and a tangential delta-v conversion. Results show that a slot thirty degrees from a stable longitude needs a correction about every twenty-three days in a plus or minus 0.05 degree box. Each correction costs roughly 0.097 metres per second, giving about 1.53 metres per second per year for longitude control alone. Widening the deadband fourfold doubles the interval between burns yet also doubles each burn, so the annual delta-v stays almost unchanged. The conclusion is that deadband width buys scheduling calm and pointing tolerance, not propellant, while slot longitude decides the real east-west bill. Therefore honest claims about a parked satellite must state slot position, deadband width, manoeuvre cadence and annual delta-v together.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} geostationary satellite, longitude drift, equatorial ellipticity, station keeping deadband, east-west manoeuvre, delta-v budget}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-sZDI4aLam4o1} (\url{https://andradepsa.github.io/dragonfly-physics/articles/geostationary-satellite-earth-ellipticity-longitude-drift-deadband-cycle-audit-physics/})\\[3pt]
+\textbf{Published:} 29 December 2026, 17:00 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Parked over One Equatorial Point, Pulled Sideways: Geostationary Longitude Drift, Equatorial Ellipticity and the Deadband Manoeuvre Cycle Audit. Dragonfly Journal of Physics. Published 29 December 2026, 17:00 UTC (GMT). \texttt{Dragonfly-sZDI4aLam4o1}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A communication satellite that stays over the same equatorial point looks motionless from a rooftop dish. That stillness is an achievement, not a natural resting state. The spacecraft circles Earth once per sidereal day at roughly 3.07 kilometres per second. Its longitude only appears fixed because Earth rotates beneath it at the matching rate. Small gravitational irregularities therefore act on the same geometry day after day. Unlike a low orbit satellite, it never samples every longitude and averages the bumps away.
+
+The problem examined here is the sideways pull created by equatorial ellipticity. Earth is slightly oval around its equator, so the gravity field contains a longitude dependent term. That term creates two stable longitudes and two unstable longitudes along the geostationary ring \cite{ref1}. A satellite assigned anywhere else feels a persistent along-track acceleration toward the nearer stable point. Operators answer with periodic east-west manoeuvres that reverse the accumulated longitude drift \cite{ref1}.
+
+This article asks a narrow audit question with practical consequences. How much of the east-west bill is set by the assigned slot longitude, and how much can be saved by widening the allowed deadband? The distinction matters because a wider box is often described as cheaper flying. A wider box certainly means fewer manoeuvres and calmer scheduling. Whether it means less propellant over a year is a separate claim that deserves arithmetic.
+
+Station keeping practice already separates longitude control from latitude control. North-south corrections fight lunisolar tilting of the orbital plane and dominate the total budget. East-west corrections fight the equatorial ellipticity term and usually cost only a few metres per second yearly \cite{ref2}. That smaller share still decides how often ground teams must plan, upload and verify a burn. It also decides how long a spacecraft survives inside its window if ground control is lost \cite{ref2}.
+
+Uncontrolled objects reveal the same physics without any operator smoothing the story. Abandoned geostationary satellites drift in longitude, librate around stable points or circulate around the ring \cite{ref3}. Their motion shows that the assigned slot is a controlled truce with a longitude dependent potential. Once control stops, the potential resumes command of the trajectory \cite{ref3}. A teaching model should preserve that insight while remaining simple enough to check by hand.
+
+The contribution of this audit is a transparent separation of three quantities that are often blurred together. First, slot offset from a stable longitude fixes the local longitude acceleration. Second, deadband width fixes the time needed to cross the allowed box. Third, the drift reversal at each burn fixes the delta-v charged per manoeuvre. Multiplying cadence by burn size then exposes an invariance that intuition easily misses.
+
+A novel feature of the presentation is the explicit deadband invariance test. The same slot is flown through boxes of five different widths under identical acceleration. Cadence, drift rate, burn size and annual delta-v are reported side by side for every width. That comparison prevents a common bookkeeping error in popular explanations. Counting fewer burns without enlarging each burn understates the yearly propellant charge.
+
+The scope is deliberately limited to the longitude component of east-west control. Eccentricity control, solar radiation pressure and north-south inclination control are named as excluded terms. Their exclusion is not a claim that they are small in every mission. It is a boundary that keeps the audit attributable to one mechanism. Readers can add mission specific terms later without mixing them into the ellipticity account.
+
+For school physics, the satellite offers a clean bridge between gravitation and everyday communication. Kepler's third law sets the orbital radius, while the rotating Earth sets the apparent stillness. A tiny equatorial ovalness then explains why stillness must be maintained by fuel. The numbers are large in distance yet tiny in acceleration. That contrast makes the example memorable without requiring advanced celestial mechanics at the first step.
+
+The article proceeds from the resonance geometry to the deadband algebra. It then compares slot offsets, tests deadband widths and discusses operational meaning. Every numerical input is declared before results are presented. The composite satellite is invented, so no real operator, spacecraft or slot is being judged. What can be judged is whether the arithmetic connecting slot, box and burn is honest.
+
+Ground antennas make the deadband visible in everyday terms. A fixed dish points at one patch of sky and expects the satellite inside its beam. Longitude motion of a tenth of a degree is small for a wide beam. It is not small for narrow beams, shared slots or precise ranging services. The box therefore encodes a service promise, not merely an orbital preference. Auditing its cost connects orbital mechanics to the quality of a broadcast or data link.
+
+There is also a fairness question hidden inside slot geography. Two operators with identical spacecraft can face different east-west bills purely from assigned longitude. One rents a quiet address near a gravitational well. Another rents a steep slope halfway toward an unstable point. Comparing their propellant use without naming slot offset would misread geography as engineering quality. The audit supplies the missing geographic correction in simple numbers \cite{ref1}.
+
+Weather satellites sharpen the stakes of that service promise. A geostationary imager stares at the same hemisphere to watch storms evolve. Longitude wander would shift coastlines inside successive images. Operators therefore treat the assigned box as part of the instrument calibration. The east-west burn schedule quietly protects image registration as well as communications pointing. Few users of a forecast map ever see that orbital bookkeeping behind the picture.
+
+\section{Theoretical Background}
+A geostationary orbit is a one-to-one resonance between orbital motion and Earth rotation. The orbital period equals one sidereal day, about 86164 seconds. Kepler's third law then places the semi-major axis near 42164 kilometres from Earth's centre. Subtracting the equatorial radius leaves an altitude near 35786 kilometres. A circular equatorial orbit at that radius has a speed near 3.075 kilometres per second. Those familiar numbers hide the resonance condition that makes longitude perturbations accumulate.
+
+Equilibrium positions for twenty-four hour satellites were analysed classically by Blitzer \cite{ref4}. His treatment showed that longitude dependent gravity creates preferred positions rather than a neutral ring. Two equilibria are stable, so small displacements oscillate around them. Two equilibria are unstable, so small displacements grow away from them. Modern values place the stable points near 75 degrees east and 105 degrees west \cite{ref1}. The unstable points lie roughly ninety degrees away from those longitudes.
+
+The physical source is the sectorial harmonic usually labelled J22 in geopotential expansions. It describes an equatorial cross-section that is slightly elliptical rather than circular. The difference between equatorial axes is only tens of metres. At geostationary distance that small ovalness still produces a systematic tangential pull. Resonance prevents the pull from averaging out over successive revolutions. Celletti and Gales treat this one-to-one resonance as a structured dynamical region, not as noise \cite{ref5}.
+
+A useful reduced model writes longitude acceleration as a sine of twice the offset from stability. The factor two reflects the two stable and two unstable points around the ring. Acceleration vanishes exactly at every equilibrium longitude. It reaches maximum magnitude halfway between a stable and an unstable point. Near a stable point the sign restores the satellite toward equilibrium. Near an unstable point the same magnitude has the opposite, diverging sign \cite{ref6}.
+
+That sign difference is operationally important even when magnitudes match. A slot five degrees from stability is gently pulled back toward the well. A slot five degrees from instability is gently pushed away from the hilltop. Both slots need similar burn sizes in a symmetric deadband model. Their tolerance to navigation error, missed burns and modelling error is not similar. Flores and colleagues show that uncontrolled motion near an unstable point can become irregular over long horizons \cite{ref6}.
+
+Longitude drift is controlled indirectly through orbital energy. A small tangential burn changes the semi-major axis by a modest amount. The changed axis changes the mean motion, hence the drift rate relative to Earth. Emma and Pernicka coupled longitude control with eccentricity control in an autonomous algorithm \cite{ref7}. Their formulation predicts future longitude with a quadratic drift model between corrections. The present audit uses the same quadratic idea in its simplest symmetric form.
+
+The relation between drift rate and semi-major axis is steep enough to matter at metre scale. A drift of about 0.017 degrees per day corresponds to an axis offset near 1.3 kilometres. That offset is tiny beside the 42164 kilometre orbital radius. Yet it moves the sub-satellite point across a tenth of a degree in weeks. East-west control is therefore a game of kilometre level axis placement. Precision orbit determination is not decoration; it is the steering wheel \cite{ref7}.
+
+Deadband control turns continuous drift into a repeating sawtooth in longitude. After a burn, the satellite drifts one way across the assigned box. The persistent acceleration slowly brakes that drift and then reverses its direction. Ideally the satellite reaches the far edge just as its drift rate changes sign. Another burn then sends it back across the box with the opposite drift. Borissov and colleagues describe this cyclic correction pattern for east-west station keeping \cite{ref1}.
+
+Two different costs must not be confused inside that cycle. The first cost is operational tempo, measured in burns per year and ground contacts. The second cost is propellant, measured in accumulated delta-v per year. A wider deadband clearly reduces tempo because crossings take longer. Its effect on accumulated delta-v depends on how burn size grows with crossing time. The algebra in the Approach section shows that those two effects cancel in the constant acceleration limit.
+
+Eccentricity adds a daily east-west oscillation on top of the slow drift. Solar radiation pressure can pump eccentricity, shifting the apparent longitude through each day. Real east-west strategies therefore control longitude and eccentricity together \cite{ref7}. Excluding eccentricity here isolates the secular ellipticity term for audit purposes. The reported annual delta-v is thus a component, not a complete mission budget. Comparing it directly with a full operator budget would be a category error.
+
+Latitude control belongs to a different perturbation family altogether. Lunar and solar gravity tilt the orbital plane, producing inclination growth near 0.85 degrees yearly. Correcting that tilt requires plane change burns costing tens of metres per second annually \cite{ref2}. Those burns dwarf the longitude component computed here. Keeping the families separate explains why end-of-life inclined operation saves so much fuel. Operators may abandon north-south control while still paying the smaller east-west bill.
+
+The theoretical picture is therefore a pendulum-like longitude potential with controlled sawtooth motion. Slot position sets the local slope of that potential. Deadband width sets how far the satellite may slide before correction. Burn size sets how sharply its drift is reversed at the edge. Annual cost is the product of reversal size and reversal frequency. Each factor is simple, but their product behaves less intuitively than any factor alone.
+
+The pendulum analogy helps, provided its limits are stated plainly. A pendulum bob displaced from equilibrium accelerates back toward the bottom. Longitude displacement from a stable point behaves similarly for small angles. Large displacements follow the sine law rather than a linear restoring rule. Circulation around the whole ring becomes possible when drift energy is high enough \cite{ref5}. Deadband control keeps the satellite far from that circulation regime by construction.
+
+Energy language clarifies why a forward burn can produce backward drift. Raising the orbit slightly lengthens the period, so Earth rotates ahead of the satellite. The sub-satellite longitude then moves westward relative to the ground. Lowering the orbit shortens the period and produces eastward drift instead. East-west steering is therefore counterintuitive at first sight. That counterintuition is exactly why the drift reversal formula deserves explicit statement \cite{ref7}.
+
+The stable longitudes also explain a curious feature of the debris environment. Objects abandoned without disposal do not spread uniformly around the ring. They gather preferentially where the potential wells collect slow librators \cite{ref3}. Active slots near those wells share neighbourhoods with accumulated derelicts. Cheap longitude control and crowded surroundings can therefore arrive together. Geography gives with one hand and complicates with the other.
+
+\section{Approach}
+The method is a declared invented composite calculation, not a measurement campaign. No real satellite, operator, thruster or assigned slot was tested. The composite exists so that every number can be recomputed from stated inputs. This choice follows the audit purpose of separating mechanism from mission specifics. A transparent model with named assumptions serves that purpose better than an opaque simulation.
+
+The composite satellite flies a circular equatorial orbit with semi-major axis 42164 kilometres. Its orbital speed is 3.075 kilometres per second and its period is one sidereal day. The stable longitude is placed at 75 degrees east for concreteness. Slot offsets of 5, 15, 30, 45, 60, 75 and 85 degrees are examined. Offset means angular distance from the nearest stable longitude along the ring. Results depend on offset magnitude, while stability sign is discussed separately.
+
+Longitude acceleration follows a sinusoidal law with declared maximum 0.00170 degrees per day squared. The acceleration at offset theta is the maximum multiplied by sine of twice theta. This amplitude gives a small oscillation libration period near 816 days around stability. That period is consistent with the slow multi-year libration reported for uncontrolled objects \cite{ref3}. The amplitude is a composite parameter, not a fitted value for a named spacecraft. Sensitivity to amplitude is tested through the scaling laws rather than hidden.
+
+The standard deadband is plus or minus 0.05 degrees in longitude, giving total width 0.10 degrees. At geostationary radius that half width spans roughly 37 kilometres along the ring. Wider and narrower boxes are tested later with total widths from 0.02 to 0.40 degrees. Latitude limits are not modelled because inclination control is outside the audit boundary. The box is treated as a hard longitude window for the mean longitude. Daily eccentricity oscillation is excluded by the same boundary.
+
+Inside one crossing, longitude acceleration is treated as constant at the slot value. That approximation is excellent because the box width is tiny beside the ninety degree potential scale. The satellite starts at one edge with drift rate chosen for a symmetric crossing. It reaches the opposite edge with drift rate of equal magnitude and opposite sign. A burn at the edge reverses the drift again for the return crossing. This symmetric cycle is the cleanest form of deadband control \cite{ref1}.
+
+The crossing algebra has three steps that any reader can verify. First, crossing time equals the square root of eight times width divided by acceleration. Second, initial drift magnitude equals acceleration multiplied by crossing time and divided by two. Third, the burn must reverse drift from negative to positive, so it changes drift by twice that magnitude. Wei and colleagues likewise treat holding period and annual control count as linked east-west strategy variables \cite{ref8}. Their error analysis motivates reporting cadence and burn size together, as done here.
+
+Drift reversal is converted to tangential delta-v through the mean motion relation. A tangential impulse changes mean motion by minus three times impulse divided by semi-major axis. Inverting that relation gives impulse from the required drift change. Angles are converted from degrees per day to radians per second before substitution. The resulting burn sizes are centimetres to decimetres per second. Such small impulses explain why east-west control is cheap beside plane change manoeuvres.
+
+Annual delta-v is burn size multiplied by burns per year. Burns per year is 365.25 divided by crossing time in days. No leap year refinement or manoeuvre failure allowance is included. Propellant mass is not computed because spacecraft mass and specific impulse would add invented detail. Delta-v is the portable currency that operators can convert with their own propulsion data. Gazzino and colleagues optimise long-term station keeping directly in fuel terms for electric propulsion \cite{ref9}.
+
+Selection criteria for the reported cases were fixed before computing outcomes. Offsets were chosen to span near-stable, mid-slope, maximum acceleration and near-unstable slots. Deadband widths were chosen as doublings around the standard tenth of a degree. No case was dropped because its result looked inconvenient. The near-unstable case is retained precisely because its calm magnitude hides diverging sign. That retention is part of the audit honesty requirement.
+
+Comparison logic uses ratios as well as absolute values. Ratio thinking reveals whether widening the box truly saves propellant or merely reschedules it. It also shows how slot choice compares with box choice as a design lever. A factor of four in width and a factor of several in acceleration are placed on equal footing. The reader can then see which lever moves annual delta-v and which moves only tempo. This protocol guards against selective reporting of burn count alone.
+
+Limitations are declared before results so that conclusions cannot outgrow them. Real longitude acceleration varies slightly across the box and with higher harmonics. Solar radiation pressure and eccentricity coupling add daily and seasonal terms \cite{ref7}. Thruster calibration error and orbit determination error perturb every real burn \cite{ref8}. North-south manoeuvres can also disturb semi-major axis through misalignment. None of those effects is denied; each is excluded from the isolated ellipticity account.
+
+Reproducibility requires only the inputs listed in this section. A hand calculator can reproduce every table entry from the three crossing steps. Rounding is applied after computation, so last digits may differ by one unit. The composite nature of the satellite must accompany any reuse of the numbers. Quoting the annual delta-v without slot offset and deadband width would repeat the error this article audits.
+
+Uncertainty handling in this composite is algebraic rather than statistical. Each input enters through a stated power law, so error propagation is visible. Acceleration uncertainty enters annual delta-v through a square root. Width uncertainty cancels from annual delta-v but enters cadence through a square root. Axis uncertainty enters burn size almost proportionally, yet axis is known precisely. Readers can therefore rank which measurement would most improve a real estimate \cite{ref8}.
+
+A worked miniature example guards against unit mistakes. Ten degrees per day would be an enormous drift, while hundredths of a degree are routine here. Converting degrees to radians divides by about fifty-seven. Converting days to seconds divides by eighty-six thousand four hundred. Those two conversions explain why drift reversal costs centimetres per second, not metres. Skipping either conversion is the fastest route to a false budget.
+
+A final protocol choice concerns sign conventions, stated here to prevent silent flips. Eastward drift is positive, and offset east of a stable point is positive. Acceleration then carries a negative sign because it pulls the satellite back westward. Tables report magnitudes, while the text discusses sign where stability matters. Keeping magnitude tables separate from sign discussion avoids clutter without hiding physics. Any reuse should preserve that distinction explicitly.
+
+\section{Development and Discussion}
+The slot offset results show a clear slope effect on the east-west bill. Five degrees from stability, acceleration is only 0.000295 degrees per day squared. The standard box then takes about 52 days to cross. Burns occur about seven times per year and cost roughly 0.044 metres per second each. Annual longitude delta-v is therefore near 0.31 metres per second. A near-stable slot is genuinely cheap in both tempo and propellant.
+
+Moving to fifteen degrees offset almost triples the acceleration to 0.000850 degrees per day squared. Crossing time falls to about 31 days, with roughly twelve burns yearly. Each burn grows to about 0.074 metres per second. Annual delta-v rises to about 0.88 metres per second. The increase is faster than the offset increase because cadence and burn size grow together. That compounding is the first result that a burn count alone would hide.
+
+At thirty degrees offset the acceleration reaches 0.001472 degrees per day squared. The satellite crosses the standard box in about 23 days. It needs roughly sixteen burns per year of about 0.097 metres per second each. Annual longitude delta-v is about 1.53 metres per second. This case anchors the abstract because it sits on the steep part of the potential. Many real slots live on such slopes rather than beside a stable point \cite{ref1}.
+
+Maximum acceleration occurs at forty-five degrees offset, halfway to instability. Acceleration there is the full declared 0.00170 degrees per day squared. Crossing time shortens only modestly to about 22 days. Annual delta-v peaks near 1.76 metres per second in this composite. The peak is broad, so slots between thirty and sixty degrees pay similar longitude bills. Slot negotiation inside that broad region buys little east-west relief.
+
+Beyond forty-five degrees the acceleration magnitude declines toward the unstable point. At seventy-five degrees offset the numbers mirror the fifteen degree case. At eighty-five degrees they mirror the five degree case in magnitude. That symmetry is mathematically neat and operationally misleading. Near instability the acceleration pushes errors away instead of restoring them \cite{ref6}. Equal annual delta-v therefore does not mean equal operational risk.
+
+This sign asymmetry deserves emphasis in any slot comparison. A missed or undersized burn near stability leaves a satellite oscillating in a shallow well. The same error near instability starts a departure that accelerates away from the slot. Recovery then costs extra drift reversal beyond the nominal cycle. Woo and Buckwalter show that window survival after ground control loss depends on such margins \cite{ref2}. Their robustness framing complements the nominal arithmetic presented here.
+
+The deadband width test holds the slot at thirty degrees offset. A total width of 0.02 degrees gives crossings every ten days or so. Burns are small, about 0.044 metres per second, but occur about thirty-five times yearly. Annual delta-v remains about 1.53 metres per second. Tight boxes therefore buy precise longitude at the price of operational tempo. They do not buy propellant savings in this isolated model.
+
+Doubling width to 0.05 degrees stretches crossings to about sixteen days. Burn size rises to roughly 0.069 metres per second and cadence falls to about twenty-two yearly. Annual delta-v again stays near 1.53 metres per second. The standard 0.10 degree width gives twenty-three day crossings and sixteen burns yearly. Its annual total matches the narrower boxes to within rounding. The pattern is already visible before the widest cases are considered.
+
+A 0.20 degree box doubles the standard width and stretches crossings to about thirty-three days. Each burn grows to roughly 0.138 metres per second, with about eleven burns yearly. Annual delta-v still remains near 1.53 metres per second. A 0.40 degree box reaches forty-seven day crossings and fewer than eight burns yearly. Its burns cost about 0.195 metres per second each, preserving the same annual total. Width changes scheduling profoundly while leaving propellant almost untouched.
+
+The invariance has a simple algebraic explanation. Crossing time grows with the square root of width. Drift magnitude at the edge grows with crossing time, hence also with square root of width. Burn size therefore grows with square root of width. Cadence falls with the same square root factor. Multiplying burn size by cadence cancels width exactly in the constant acceleration limit. Evidence for the claim is thus both numerical and analytical.
+
+Real missions will break the exact cancellation in both directions. Wider boxes may allow combined longitude and eccentricity corrections with fewer separate burns \cite{ref7}. They may also increase interference risk with neighbouring slots and collocated spacecraft \cite{ref10}. Narrower boxes may force burns at awkward times or below minimum impulse limits. Electric propulsion changes the picture further by spreading thrust over long arcs \cite{ref9}. The invariance should be read as the baseline that real effects perturb, not as a universal law.
+
+Model predictive approaches illustrate how operators handle those coupled real effects. Weiss and colleagues coordinate station keeping with momentum management for low-thrust satellites \cite{ref11}. Li and colleagues apply feedforward and predictive control to an electric propulsion geostationary satellite \cite{ref12}. Such controllers optimise trajectories inside windows rather than following a simple sawtooth. Their existence does not invalidate the audit baseline. It shows where engineering effort goes once the baseline bill is understood.
+
+Collocation adds another reason to keep boxes narrow despite propellant invariance. Several spacecraft may share one nominal slot with coordinated relative motion \cite{ref10}. Beigelman and Gurfil optimise relative orbital element corrections for that shared geometry. A wider individual deadband consumes separation margin that neighbours also need. Spectrum coordination and antenna pointing impose similar practical limits. The cheapest box on paper may be the most expensive box in a crowded neighbourhood.
+
+Comparing levers, slot offset moves annual delta-v by a factor near six across the tested range. Deadband width moves annual delta-v by less than one percent across a twentyfold width range. Width instead moves cadence by a factor above four. Design discussions should therefore name which currency is being saved. Saving ground operations tempo is valuable, but it is not saving propellant. Confusing the two currencies leads to false lifetime claims.
+
+The absolute annual values also need careful placement beside published budgets. Literature east-west totals of a few metres per second include eccentricity and radiation pressure terms \cite{ref2}. The present longitude-only component peaks near 1.76 metres per second. That ordering is plausible because excluded terms add to the ellipticity component. A reader who finds a larger operator total has not found a contradiction. They have found the other line items that this audit deliberately separated.
+
+Sensitivity to the declared acceleration amplitude follows a square root law. Doubling maximum acceleration would raise annual delta-v by about forty-one percent. Crossing times would fall by about twenty-nine percent at every offset. The width invariance would survive unchanged because it does not depend on amplitude. Slot ranking would also survive because sine shape fixes relative accelerations. Conclusions are therefore sturdier than the single composite amplitude suggests.
+
+For teaching, the sawtooth cycle turns an invisible pull into countable events. Students can compute crossing time from width and acceleration with one square root. They can then discover the cancellation by doubling width themselves. That discovery teaches a general audit habit beyond orbital mechanics. Whenever fewer interventions are promised, ask whether each intervention grew. The satellite is an elegant carrier for that transferable scepticism.
+
+Operational honesty follows the same habit at mission scale. A claim of reduced manoeuvre frequency should state the new burn size. A claim of propellant saving should state slot offset and included perturbation terms. A claim of longer life should separate north-south, east-west and eccentricity accounts. Without those qualifiers, a parked satellite sounds free to keep parked. The arithmetic shows that stillness is rented, and the rent depends on address.
+
+Electric propulsion changes tempo more than the underlying geography. Low thrust arcs can be spread across many days instead of delivered as impulses \cite{ref9}. That spreading may merge longitude correction with momentum unloading and eccentricity control \cite{ref11}. The annual impulse integral still must oppose the same longitude acceleration. Propellant mass falls because specific impulse rises, not because the potential weakens. Slot offset remains the geographic driver under either propulsion choice \cite{ref12}.
+
+End-of-life planning inherits the same longitude map. A retired satellite raised to a graveyard orbit still feels resonant longitude structure. Uncontrolled objects accumulate preferentially near stable longitudes over long horizons \cite{ref3}. Disposal design must therefore consider where abandoned hardware will wander. The audit of an active slot and the stewardship of a dead one share one potential. Ignoring that shared map merely postpones the encounter problem.
+
+Insurance and lifetime accounting translate these numbers into money. A satellite whose east-west account is underestimated reaches propellant limits early. Early retirement wastes payload value that dwarfs the cost of careful modelling. Conversely, an overestimated account may retire a healthy spacecraft prematurely. The square root sensitivities shown here help bound both errors. Honest geography is thus part of asset management, not only astrodynamics \cite{ref2}.
+
+\section{Conclusion}
+A geostationary satellite parked over one equatorial point is pulled sideways by equatorial ellipticity. The objective of this audit was to separate slot longitude, deadband width, manoeuvre cadence and annual delta-v. The method used a declared invented composite with sinusoidal longitude acceleration and symmetric deadband crossings. That separation produced the central result in checkable form. Slot offset sets the east-west bill, while deadband width mainly reschedules it.
+
+Results show that thirty degrees from stability, the standard box needs correction about every twenty-three days. Each burn costs roughly 0.097 metres per second, totalling about 1.53 metres per second yearly. Near stability the annual longitude cost falls to about 0.31 metres per second. At maximum slope it rises to about 1.76 metres per second. Address on the ring therefore matters more than box width for propellant.
+
+Widening the deadband fourfold doubled the interval between burns in the test. It also doubled each burn, leaving annual delta-v almost unchanged. The conclusion is that a wider box buys scheduling calm and pointing tolerance, not fuel. Therefore lifetime claims based only on fewer manoeuvres should be treated as incomplete. Honest reporting must state cadence and burn size together \cite{ref1}.
+
+Near an unstable longitude the same magnitudes carry opposite risk. Errors grow away from the hilltop instead of oscillating in a well \cite{ref6}. Equal annual delta-v must never be read as equal operational safety. Robustness after missed burns or lost ground control belongs in slot assessment \cite{ref2}. The composite model names that limit instead of hiding it inside symmetric tables.
+
+The excluded terms remain part of every real mission budget. Eccentricity control, solar radiation pressure and north-south inclination control add their own charges. Published east-west totals larger than the values here include those extra line items. The contribution of this article is the isolated ellipticity account and its invariance test. That account gives readers a baseline for judging fuller budgets without double counting.
+
+For students, the parked satellite becomes a lesson in rented stillness. Kepler's law sets the radius, resonance makes small pulls accumulate, and fuel pays the rent. Doubling the allowed box feels like relief until each correction is priced. The same audit habit applies wherever fewer interventions are promised as savings. Ask whether each intervention quietly grew, and the arithmetic will answer.
+
+The practical recommendation is a reporting standard rather than a new controller. Every east-west claim should carry slot offset, deadband width, cadence and burn size. Annual delta-v should name which perturbation terms are included. Robustness claims should state distance from the nearest unstable longitude. With those four qualifiers, operators, students and reviewers can compare like with like. Without them, stillness sounds free and geography disappears from the account.
+
+Future work could add eccentricity coupling and solar radiation pressure to the same transparent frame. A seasonal term would show when the daily oscillation eats into deadband margin. Thruster minimum impulse limits would show where narrow boxes become impractical. Collocation geometry would show where wide boxes become antisocial. Each extension should preserve the baseline separation achieved here. Added realism must not reblur the currencies that this audit separated.
+
+The parked satellite thus ends as a parable of maintained equilibrium. Nothing about its stillness is passive, free or independent of address. A seventy metre equatorial ovalness, amplified by resonance, writes a yearly fuel bill. Operators pay that bill in small burns spaced by the width of an invisible box. Understanding the bill requires only gravitation, a square root and honest bookkeeping. That combination is the real payload of this article.
+
+One sentence can carry the whole audit for a busy reader. The satellite is not parked on a shelf; it is balanced on a slope. Slope steepness is set by slot longitude, while box width sets visit frequency. Annual propellant follows the slope, not the visiting schedule. Remembering that sentence prevents the most common misreading of station keeping. It also honours the quiet engineering that keeps a fixed point fixed.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{East-west longitude cycle by slot offset from a stable longitude for a plus or minus 0.05 degree deadband in the declared invented composite. Source: Computed from the declared invented composite: maximum longitude acceleration 0.00170 deg/day2, deadband width 0.10 deg, semi-major axis 42164 km.}\begin{tabularx}{\linewidth}{>{\hsize=0.961\hsize\raggedright\arraybackslash}X>{\hsize=1.078\hsize\raggedright\arraybackslash}X>{\hsize=0.978\hsize\raggedright\arraybackslash}X>{\hsize=0.961\hsize\raggedright\arraybackslash}X>{\hsize=1.045\hsize\raggedright\arraybackslash}X>{\hsize=0.978\hsize\raggedright\arraybackslash}X}\toprule Slot offset (deg) & Acceleration (deg/day2) & Crossing time (days) & Burns per year & Delta-v per burn (m/s) & Annual delta-v (m/s) \\ 5 & 0.000295 & 52.1 & 7.0 & 0.044 & 0.31 \\ 15 & 0.000850 & 30.7 & 11.9 & 0.074 & 0.88 \\ 30 & 0.001472 & 23.3 & 15.7 & 0.097 & 1.53 \\ 45 & 0.001700 & 21.7 & 16.8 & 0.105 & 1.76 \\ 60 & 0.001472 & 23.3 & 15.7 & 0.097 & 1.53 \\ 75 & 0.000850 & 30.7 & 11.9 & 0.074 & 0.88 \\ 85 & 0.000295 & 52.1 & 7.0 & 0.044 & 0.31 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Deadband width test at thirty degrees slot offset showing cadence and burn size cancelling in annual delta-v. Source: Computed from the declared invented composite at 30 deg offset: longitude acceleration 0.001472 deg/day2, semi-major axis 42164 km.}\begin{tabularx}{\linewidth}{>{\hsize=0.975\hsize\raggedright\arraybackslash}X>{\hsize=0.975\hsize\raggedright\arraybackslash}X>{\hsize=1.075\hsize\raggedright\arraybackslash}X>{\hsize=0.958\hsize\raggedright\arraybackslash}X>{\hsize=1.042\hsize\raggedright\arraybackslash}X>{\hsize=0.975\hsize\raggedright\arraybackslash}X}\toprule Deadband width (deg) & Crossing time (days) & Drift at edge (deg/day) & Burns per year & Delta-v per burn (m/s) & Annual delta-v (m/s) \\ 0.02 & 10.4 & 0.00767 & 35.0 & 0.044 & 1.53 \\ 0.05 & 16.5 & 0.01213 & 22.2 & 0.069 & 1.53 \\ 0.10 & 23.3 & 0.01716 & 15.7 & 0.097 & 1.53 \\ 0.20 & 33.0 & 0.02427 & 11.1 & 0.138 & 1.53 \\ 0.40 & 46.6 & 0.03432 & 7.8 & 0.195 & 1.53 \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Geostationary radius: a = (mu / omega^2)^(1/3) = 42164 km for omega = 2*pi / 86164 s\end{equation}
+\begin{equation}Longitude acceleration: lambda_ddot = -0.00170 * sin(2 * theta) deg/day2, theta = offset from stable longitude\end{equation}
+\begin{equation}At 30 deg offset: lambda_ddot magnitude = 0.00170 * sin(60 deg) = 0.001472 deg/day2\end{equation}
+\begin{equation}Deadband crossing time: T = sqrt(8 * W / |lambda_ddot|) = sqrt(8 * 0.10 / 0.001472) = 23.3 days\end{equation}
+\begin{equation}Drift magnitude at edge: v = |lambda_ddot| * T / 2 = 0.001472 * 23.3 / 2 = 0.01716 deg/day\end{equation}
+\begin{equation}Burn drift reversal: delta_lambda_dot = 2 * v = 0.03432 deg/day = 6.93e-9 rad/s\end{equation}
+\begin{equation}Tangential burn: delta_v = a * delta_lambda_dot / 3 = 42164000 * 6.93e-9 / 3 = 0.097 m/s\end{equation}
+\begin{equation}Annual charge: 0.097 * (365.25 / 23.3) = 0.097 * 15.7 = 1.53 m/s per year\end{equation}
+\begin{equation}Width invariance: T proportional to sqrt(W), burn proportional to sqrt(W), cadence proportional to 1/sqrt(W), annual delta-v constant\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved; the satellite, slot and deadband are a declared invented composite teaching scenario, and no real spacecraft or operator was tested.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.
+\paragraph{Author Contributions} The author conceived the audit, performed the calculations and wrote the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Borissov, S.; Wu, Y.; Mortari, D. (2015). East-West GEO Satellite Station-Keeping with Degraded Thruster Response. \textit{Aerospace}. \url{https://doi.org/10.3390/aerospace2040581}
+\bibitem{ref2} Woo, H. J.; Buckwalter, B. (2021). Geostationary Satellite Station Keeping Robustness to Loss of Ground Control. \textit{Journal of Astronomy and Space Sciences}. \url{https://doi.org/10.5140/JASS.2021.38.1.65}
+\bibitem{ref3} Proietti, S.; Flores, R.; Fantino, E.; Pontani, M. (2021). Long-Term Orbit Dynamics of Decommissioned Geostationary Satellites. \textit{Acta Astronautica}. \url{https://doi.org/10.1016/j.actaastro.2020.12.017}
+\bibitem{ref4} Blitzer, L. (1965). Equilibrium Positions and Stability of 24-Hour Satellite Orbits. \textit{Journal of Geophysical Research}. \url{https://doi.org/10.1029/JZ070i016p03987}
+\bibitem{ref5} Celletti, A.; Gales, C. (2014). On the Dynamics of Space Debris: 1:1 and 2:1 Resonances. \textit{Journal of Nonlinear Science}. \url{https://doi.org/10.1007/s00332-014-9217-6}
+\bibitem{ref6} Flores, R.; Pontani, M.; Fantino, E. (2023). Statistical Study of Uncontrolled Geostationary Satellites Near an Unstable Equilibrium Point. \textit{Journal of Guidance, Control, and Dynamics}. \url{https://doi.org/10.2514/1.G007467}
+\bibitem{ref7} Emma, B. P.; Pernicka, H. J. (2003). Algorithm for Autonomous Longitude and Eccentricity Control for Geostationary Spacecraft. \textit{Journal of Guidance, Control, and Dynamics}. \url{https://doi.org/10.2514/2.5071}
+\bibitem{ref8} Wei, X.; Shi, L.; Li, Q.; Wang, L.; Li, D. (2020). Error Analysis and Strategy Optimization of East-West Control for BEIDOU GEO Satellite. \textit{China Satellite Navigation Conference Proceedings}. \url{https://doi.org/10.1007/978-981-15-3711-0_10}
+\bibitem{ref9} Gazzino, C.; Arzelier, D.; Louembet, C.; Cerri, L.; Pittet, C.; Losa, D. (2019). Long-Term Electric-Propulsion Geostationary Station-Keeping via Integer Programming. \textit{Journal of Guidance, Control, and Dynamics}. \url{https://doi.org/10.2514/1.G003644}
+\bibitem{ref10} Beigelman, I.; Gurfil, P. (2009). Optimal Geostationary Satellite Collocation Using Relative Orbital Element Corrections. \textit{Journal of Spacecraft and Rockets}. \url{https://doi.org/10.2514/1.35160}
+\bibitem{ref11} Weiss, A.; Kalabic, U. V.; Di Cairano, S. (2018). Station Keeping and Momentum Management of Low-Thrust Satellites Using MPC. \textit{Aerospace Science and Technology}. \url{https://doi.org/10.1016/j.ast.2018.02.014}
+\bibitem{ref12} Li, C.; Xu, B.; Zhou, W.; Peng, Q. (2022). Geostationary Station-Keeping of Electric-Propulsion Satellite Equipped with Robotic Arms. \textit{Aerospace}. \url{https://doi.org/10.3390/aerospace9040182}
+\end{thebibliography}
+\end{document}

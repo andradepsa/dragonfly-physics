@@ -1,0 +1,250 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Physics (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-KIKToA51vhxF
+% Published: 29 December 2026, 17:14 UTC (GMT) (2026-12-29T17:14:02Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHYSICS}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Dust on the Bottles: PET Bottle Solar Heater Soiling, Transmittance Loss and Cleaning Interval Audit},pdfauthor={Dragonfly Journal of Physics},
+  pdfsubject={Dragonfly Journal of Physics},pdfkeywords={PET bottle solar heater, dust soiling, transmittance, cleaning interval, solar water heating, thermal audit}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHYSICS\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Dust on the Bottles: PET Bottle Solar Heater Soiling, Transmittance Loss and Cleaning Interval Audit\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 17:14 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}Physics\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+Dust on the clear bottles of a PET bottle solar heater quietly steals shower temperature. The objective of this article is to audit that loss and price a cleaning interval. The method is a declared invented composite model with checkable energy balances. A 1.2 square metre collector receives 18 megajoules per square metre on a reference day. At 48 percent net efficiency it delivers 10.37 megajoules to a 100 kilogram tank. That energy raises water from 24 degrees Celsius to 48.8 degrees Celsius. Dust soiling is modelled as a transmittance factor falling 0.4 percent per dry day. After 14 dry days the factor is 0.944 and the tank reaches only 47.4 degrees. After 30 dry days the factor is 0.880 and the tank reaches 45.8 degrees. Results show cumulative lost energy grows with the square of the interval. A 30 day interval loses 18.66 megajoules against daily cleaning. Cleaning then recovers about 17.42 megajoules over the next fortnight. The conclusion is therefore conditional rather than calendrical. Clean near a 5 to 10 percent transmittance loss, sooner beside dusty roads. Rain that removes most dust can safely reset the clock.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} PET bottle solar heater, dust soiling, transmittance, cleaning interval, solar water heating, thermal audit}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-KIKToA51vhxF} (\url{https://andradepsa.github.io/dragonfly-physics/articles/pet-bottle-solar-heater-dust-soiling-transmittance-cleaning-interval-audit-physics/})\\[3pt]
+\textbf{Published:} 29 December 2026, 17:14 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Dust on the Bottles: PET Bottle Solar Heater Soiling, Transmittance Loss and Cleaning Interval Audit. Dragonfly Journal of Physics. Published 29 December 2026, 17:14 UTC (GMT). \texttt{Dragonfly-KIKToA51vhxF}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A PET bottle solar heater looks almost too simple to audit. Clear two litre bottles sit in rows above blackened cartons. Water circulates through pipes inside the bottles. Sunlight passes through the plastic and warms the dark absorber. A Brazilian alternative heater used sixty transparent PET bottles. It also used milk cartons, PVC pipe and matte black paint \cite{ref1}. Laboratory prototypes made from reused plastic bottles have also been simulated and tested \cite{ref2}. Recycled bottle heat exchangers have reported useful temperature rises under sunlight \cite{ref3}. Those studies establish that the device can work. They do not settle how a household should maintain it.
+
+The practical problem begins after installation day. Dust settles on curved bottle surfaces facing the sky. Road traffic, dry soil, pollen and roof debris add a film. The film scatters and absorbs part of the incoming radiation. Less radiation reaches the black surface inside each bottle. The shower then feels cooler even on a bright afternoon. Families may blame clouds, tank size or a blocked pipe. Yet the first optical surface may simply be dirty. This article asks a narrower maintenance question. How much temperature does dust remove, and when is cleaning worth the effort?
+
+That question contains a genuine gap for low cost heaters. Photovoltaic soiling research is extensive and increasingly quantitative. Solar thermal guidance often treats cover transmittance as a design property. A household PET collector sits between those literatures. Its cover is curved, replaceable and far from laboratory glass. Its owner usually has a hose, a cloth and limited spare time. A cleaning rule copied from a power plant would be absurd. A rule based only on visible dirt may also arrive too late. The unknown is the interval at which small daily losses become consequential.
+
+The contribution here is a transparent audit rather than a field claim. Every input is declared as an invented composite scenario. No real roof, family or product was measured. The arithmetic can be checked with a pocket calculator. That modesty is deliberate and useful for teaching. Students can replace each assumption with local observations. They can also see why a percentage loss is not yet a decision. Temperature, cumulative energy, cleaning water and effort must enter together. A novel element is the square law for cumulative loss. Waiting twice as long loses roughly four times as much energy.
+
+The reference system is intentionally ordinary. Its collector aperture is 1.2 square metres. Its insulated tank holds 100 kilograms of water. Morning water starts at 24 degrees Celsius. The reference day supplies 18 megajoules per square metre. That equals 5.0 kilowatt hours per square metre. Net clean efficiency is set at 48 percent. The clean tank therefore reaches about 48.8 degrees Celsius. Those values describe a plausible warm shower, not a promise. Colder mornings and weaker sun shift every result downward.
+
+Dust is represented by one soiling factor. The factor starts at 1.000 just after cleaning. It falls by 0.004 for each dry day in the base case. After 25 dry days it reaches 0.900. In plain language, one tenth of useful gain has vanished. The model does not claim that every roof soils at that rate. Sensitivity cases use half and double that rate. Rain, dew, wind and bottle ageing receive separate discussion. The aim is to expose the structure of the decision. Local calibration can then replace the illustrative rate.
+
+Three audiences can use the audit differently. A household can choose a simple inspection threshold. A teacher can turn the equations into a measurement project. A builder can compare cleaning access with a larger collector. Each audience needs the same warning about evidence. Composite numbers cannot certify a particular installation. They can prevent two common errors. The first error is cleaning obsessively for a negligible gain. The second is waiting until lost heat exceeds several sunny days. Between those errors lies a defensible interval.
+
+The article proceeds from physics to decision. Theoretical Background explains transmittance, collector gain and soiling. Approach declares the composite inputs and calculation steps. Development and Discussion reports temperatures and cumulative losses. It also tests rain resets, cleaning recovery and sensitivity. Conclusion converts the findings into a conditional rule. Throughout, dust means an optical loss before absorption. It does not mean sediment inside pipes or tank. That distinction matters because cleaning bottles cannot cure internal scaling. A good audit separates the surface problem from plumbing faults.
+
+The setting matters because low cost does not mean low stakes. A family without an electric shower depends on stored solar heat. A cool tank can mean heating water on a stove. That fallback consumes gas, wood or electricity. It also consumes time during the evening routine. Dust therefore has a welfare cost beyond physics. The cost is largest during dry months with little rain. Those same months often bring the strongest sunshine. Neglect can waste precisely the season of greatest abundance. A maintenance rule should protect that seasonal gift.
+
+Visibility can mislead the household in both directions. A thin grey film may look dramatic against clear plastic. Its energy loss may still be only a few percent. Conversely, fine pale dust may be hard to see. It can scatter strongly under low morning sun. Judging by appearance alone is therefore unreliable. Counting dry days gives a first quantitative proxy. Noting nearby roadworks or harvest dust improves that proxy. A dated notebook turns impressions into a local rate. The audit supplies the arithmetic for that notebook.
+
+Equity also belongs in the discussion. Commercial collectors often include service contracts and warranties. A PET bottle heater is maintained by its owner. Advice must respect limited tools, water and physical ability. It must not assume a pressure washer or roof walkway. It should favour inspection from safe ground where possible. Long handled soft brushes may reach some installations. Others need a ladder and a second person nearby. If safe access is impossible, design should change. Ground level collectors or removable panels deserve consideration. Energy savings never justify a preventable fall.
+
+The article also serves a curricular purpose. Sustainable thermal systems require variables, not slogans. Students can identify aperture, irradiation, efficiency and storage mass. They can separate optical, thermal and behavioural losses. They can test how a conclusion changes with assumptions. That is stronger science education than copying a recipe. The PET heater becomes a system for reasoning. Dust becomes a measurable state variable. Cleaning becomes an intervention with costs and benefits. The same framework transfers to greenhouses and solar cookers.
+
+\section{Theoretical Background}
+Solar thermal collectors convert radiation into useful heat through an optical chain. Radiation first crosses a transparent cover. It then reaches an absorber with high solar absorptance. Heat moves from absorber to water by conduction and convection. Losses leave by radiation, convection and conduction through insulation. Standard collector theory summarises the balance with efficiency curves \cite{ref4}. Collector types differ, but the optical entrance remains decisive \cite{ref5}. Flat plate systems are widely reviewed for residential water heating \cite{ref6}\cite{ref7}. A PET bottle collector is an improvised relative of that family. Its bottles act as individual transparent covers. The black carton and pipe form the absorbing region.
+
+Transmittance is the fraction of incident radiation crossing a surface. Clean PET already reflects and absorbs some sunlight. Curvature changes incidence angles across each bottle. Seams, labels removed imperfectly and scratches add local losses. Dust adds another attenuating layer above the plastic. Particles scatter light in many directions. Dark particles also absorb radiation and warm slightly. Some scattered light still reaches the absorber. Therefore dust mass alone does not determine useful loss. The relevant quantity is effective transmittance for the whole collector. This audit folds that complexity into one factor.
+
+Soiling research on photovoltaic modules clarifies the mechanism. Deposition, removal and accumulation depend on wind and surface properties \cite{ref8}. Reviews model dust effects through optical attenuation and performance ratios \cite{ref9}. Cleaning methods range from water washing to brushes and coatings \cite{ref10}. Those results cannot be transferred numerically without caution. Photovoltaic glass is flat, hard and spectrally selective. PET is curved, softer and exposed to ultraviolet ageing. Thermal gain also depends on tank temperature and heat losses. Nevertheless, the direction of the effect is secure. A dirty transparent cover admits less useful radiation.
+
+Spectral effects add a further caution. Dust does not attenuate every wavelength equally. Measurements on concentrator systems show wavelength dependent transmittance loss \cite{ref11}. A black thermal absorber uses a broad solar spectrum. It is less sensitive to spectral mismatch than a multijunction cell. Still, blue rich morning light may be attenuated differently. The single factor used here is a daily energy average. It should not be read as a spectrophotometer result. That simplification is acceptable for interval arithmetic. It would be unacceptable for coating certification.
+
+Superhydrophilic coatings illustrate another maintenance route. Water films can carry dust away from treated glass. Experiments report higher transmittance after spraying coated samples \cite{ref12}. A household PET bottle is not coated solar glass. Applying unknown chemicals could cloud or damage the plastic. Abrasive scrubbing can create permanent scratches. Those scratches scatter light even after dust is gone. Gentle washing therefore matters as much as frequency. The cheapest collector can be ruined by enthusiastic cleaning. Soft cloth, low pressure water and shade during washing are prudent.
+
+Collector efficiency is not a fixed material constant. It falls as water temperature rises above ambient temperature. Wind increases convective loss from exposed bottles. Tank and pipe insulation determine overnight retention. Thermosiphon flow depends on height difference and pipe resistance. The composite model compresses those effects into net efficiency. That choice isolates the dust question. It also limits the claim to comparative accounting. If clean efficiency is lower, absolute dust losses shrink. The percentage loss and interval logic remain similar. Sensitivity analysis must show that distinction clearly.
+
+Thermal storage translates energy into shower experience. One hundred kilograms of water store 418.6 kilojoules per kelvin. A loss of 1.04 megajoules therefore costs about 2.5 kelvin. That is noticeable when the tank begins near comfort threshold. The same loss matters less in a very hot tank. It matters more when children shower early in the morning. Temperature at the tap also depends on stratification. Hot water drawn from the top may exceed the mixed average. The audit uses mixed tank temperature for transparency. Real comfort can be better or worse than that average.
+
+Ageing must not be confused with soiling. Ultraviolet exposure gradually yellows and embrittles PET. Microcracks increase scattering and weaken the bottle. Cleaning cannot reverse polymer degradation. Replacement eventually becomes necessary for safety and performance. Dust, by contrast, is at least partly reversible. A simple test separates the two mechanisms. Wash one bottle row and leave a neighbouring row dirty. Compare appearance against the sky after drying. Persistent milkiness suggests ageing rather than removable dust. That observation can guide replacement before leaks occur.
+
+Rain is a partial and uneven cleaner. Droplets remove loose particles from exposed crowns. Dust can remain in valleys between bottles. Muddy rain may deposit new material while removing old dust. Light drizzle can cement particles into spots. Heavy rain on a tilted collector usually helps more. The audit therefore treats rain as a fractional reset. It does not assume that any rainfall restores a clean surface. This is another reason calendar rules fail. Thirty dry days differ from thirty days with two storms. The state variable is accumulated optical loss, not date alone.
+
+Incidence angle modifies every optical step. At noon in summer, rays may strike bottles near normal incidence. Early and late rays cross more plastic and dust. Curved bottles present a range of local angles simultaneously. Some facets reflect strongly while others transmit well. Daily irradiation already integrates changing solar position. The soiling factor is therefore an energy weighted average. It may vary between summer and winter geometry. A fixed tilt favours one season over another. Dust on the upper crown intercepts noon rays first. Dust in side valleys matters more at low sun. Uniform washing avoids leaving the optically important crown dirty.
+
+Heat removal interacts with optical input. Stronger radiation raises absorber temperature quickly. Warmer water then circulates faster by thermosiphon action. Faster circulation can improve heat transfer to the tank. It can also raise pipe losses during transport. Weaker radiation from dust slows that circulation. The system may lose a little more than the optical fraction. Conversely, lower tank temperature reduces thermal losses. That feedback partly compensates for reduced input. Net efficiency in the model absorbs these second order effects. A detailed simulation would need flow and temperature profiles. The audit keeps the comparison at daily energy level.
+
+Water quality inside the collector is a separate pathway. Hard water can deposit scale on hot pipe walls. Scale adds thermal resistance between pipe and water. Biofilm can grow in warm stagnant sections. Those internal layers are invisible from outside. They can mimic dust by reducing delivered heat. Flushing and inspection address them, not bottle washing. Mixing the two diagnoses wastes effort. A clean exterior with poor performance points inward. A dirty exterior with normal flow points to optics. Systematic elimination is part of thermal auditing.
+
+Materials ageing also changes absorptance. Black paint can fade, crack or peel from cartons. Wet cardboard loses shape and insulation value. Bottle plastic can become brittle around cut edges. Ultraviolet stabilisers differ among beverage bottles. Reused bottles arrive with unknown exposure histories. Two apparently identical collectors may age differently. Maintenance visits should inspect absorber and supports. Replacing a failed carton may recover more heat than washing. The dust interval is thus also an inspection interval. Bundling tasks reduces roof visits and total effort.
+
+\section{Approach}
+The method is a declared invented composite audit. It combines a reference collector, tank and solar day. No measurements from a real household are presented. Inputs were selected to be round, plausible and checkable. The collector aperture is 1.2 square metres. Daily irradiation on the tilted aperture is 18 megajoules per square metre. Clean net efficiency is 0.48. Tank mass is 100 kilograms. Initial water temperature is 24 degrees Celsius. Specific heat capacity of water is 4186 joules per kilogram kelvin. Those six numbers generate the clean reference case.
+
+Step one calculates clean useful energy. Aperture times irradiation gives 21.6 megajoules incident energy. Multiplying by 0.48 gives 10.368 megajoules useful energy. Step two converts energy into temperature rise. Tank heat capacity is 418600 joules per kelvin. Division gives a rise of 24.8 kelvin. Adding the starting temperature gives 48.8 degrees Celsius. Rounding is kept to one decimal place for temperature. Energy is reported to two or three significant figures. Small rounding differences do not affect the decision. Every table entry follows the same sequence.
+
+Step three introduces the soiling factor. The factor equals one minus rate times dry days. The base rate is 0.004 per day. Sensitivity rates are 0.002 and 0.008 per day. Useful energy on a given day is clean energy times factor. Tank temperature follows from that reduced energy. The linear factor is used only up to sixty days. At the fastest rate it would reach 0.52 by then. Real deposition may saturate, accelerate or reset with weather. The audit does not extrapolate to a season without cleaning. Its purpose is interval comparison over practical horizons.
+
+Step four integrates loss over a cleaning interval. Daily fractional loss grows linearly from zero. Average fractional loss is therefore half the final loss. Cumulative lost energy equals clean daily energy times rate times interval squared, divided by two. That square term is the central accounting result. It explains why postponement becomes expensive quietly. A short delay early in the cycle costs little. The same delay after a month costs much more. Cleaning resets the factor to one in the base model. Imperfect cleaning is examined as a residual loss.
+
+Step five compares cleaning recovery with cleaning inputs. The reference wash uses 10 litres of water. It takes about twenty minutes of household effort. Heating 10 kilograms of water by 25 kelvin requires 1.05 megajoules. That figure is only an energy yardstick, not a cost claim. Wash water is usually cold and may water plants afterwards. Labour value varies too much for a universal price. The audit therefore reports megajoules and minutes separately. Readers can apply their own value of time. Safety on a roof can outweigh every energy figure. No interval justifies climbing onto a fragile surface.
+
+Criteria for a recommended interval are stated before results. A 5 percent final loss is a cautious inspection threshold. A 10 percent final loss is a firmer cleaning threshold. Cumulative loss is compared with one clean day of gain. Recovery over the following fortnight is also calculated. Rain is modelled as removing 70 percent of accumulated loss. Residual dirt after washing is tested at 2 percent. Sensitivity cases vary irradiation, efficiency and tank mass. Selection of cases favours transparent contrasts over exhaustive simulation. Exclusion of internal scaling and leaks is explicit. Those faults need plumbing inspection, not surface washing.
+
+Data sources for mechanisms are the cited literature. Collector theory follows standard solar engineering treatment \cite{ref4}\cite{ref5}. Residential flat plate context follows recent reviews \cite{ref6}\cite{ref7}. Dust deposition and cleaning evidence follows soiling studies \cite{ref8}\cite{ref9}\cite{ref10}. Spectral caution follows concentrator soiling measurements \cite{ref11}. Coating discussion follows superhydrophilic glass experiments \cite{ref12}. PET collector plausibility follows prototype studies \cite{ref1}\cite{ref2}\cite{ref3}. None of those sources supplies the composite rate. The rate is an assumption to be replaced locally. That separation protects the audit from false precision.
+
+A household can calibrate the rate without instruments. Photograph the bottles against the same sky each week. Record dry days, rain and shower temperature impressions. Wash half the collector after a chosen interval. Compare the washed and unwashed rows visually. A thermometer under the tap adds useful evidence. Measurements should use the same draw volume each time. Morning temperature and cloud cover must be noted. Several cycles reveal whether dust is truly the bottleneck. If washing changes nothing, inspect shading and circulation instead.
+
+Rounding and units were checked at each step. Megajoules are used because daily heat is large. Kilowatt hours appear only for familiar comparison. One kilowatt hour equals 3.6 megajoules exactly. Temperature differences are reported in kelvin or degrees Celsius. Those increments have identical size. Absolute tank temperatures use degrees Celsius. Percentages refer to clean useful energy unless stated otherwise. A 10 percent loss means factor 0.900. It does not mean efficiency falls by ten percentage points. That distinction prevents a common reporting error. Clean efficiency 48 percent becomes 43.2 percent at factor 0.900.
+
+The model treats each reference day as identical. Real irradiation varies with clouds and season. Identical days isolate the maintenance variable. They also make cumulative loss easy to audit. A weather series would add realism but obscure the square law. Readers can scale results by local irradiation. If daily irradiation halves, megajoule losses roughly halve. Threshold days remain unchanged under the fractional model. Comfort consequences grow because the tank starts cooler. That is why sensitivity tables report both energy and temperature. Neither metric alone tells the whole story.
+
+Uncertainty is handled by scenarios rather than error bars. No measured distribution exists for the invented roof. Inventing a standard deviation would be false precision. Slow, base and fast rates span a factor of four. Irradiation and efficiency cases span plausible operating ranges. Rain removal is tested at a single illustrative fraction. Residual dirt after washing is tested separately. The recommendation is robust if threshold logic survives those cases. It does, because every scenario penalises postponement quadratically. Only the calendar date moves. That robustness is the main methodological claim.
+
+A field version would need a stricter protocol. Two matched collectors would share tank and exposure. One would be washed and the other left dirty. Inlet and outlet temperatures would be logged hourly. Flow rate and irradiation would be recorded simultaneously. Bottle transmittance samples would be measured before washing. Rain, wind and nearby dust events would be noted. The trial would repeat across dry and wet seasons. Such evidence could calibrate rate by neighbourhood. Until then, composite arithmetic should guide inspection, not guarantee savings. Honest labelling keeps the teaching model useful.
+
+\section{Development and Discussion}
+The clean reference day delivers 10.37 megajoules. It raises the tank from 24.0 to 48.8 degrees Celsius. That result is the denominator for every dust comparison. After seven dry days the soiling factor is 0.972. Useful energy falls to 10.08 megajoules. Tank temperature reaches 48.1 degrees Celsius. The loss is only 0.7 kelvin at the tank. Most households would not notice that difference. Cleaning every week would therefore chase a small gain. It could still suit a dusty roadside roof. The base rate, however, does not justify weekly effort.
+
+After fourteen dry days the factor is 0.944. Useful energy is 9.79 megajoules. Tank temperature reaches 47.4 degrees Celsius. The shortfall against clean operation is 1.4 kelvin. That difference may matter at a comfort threshold. It remains smaller than normal weather variation. A cloudy day can remove far more energy. Dust should not be blamed for every cool shower. Yet the loss is now systematic rather than random. It repeats on every subsequent sunny day. Inspection at two weeks is reasonable in the base case. Washing can wait if rain is forecast soon.
+
+After twenty one dry days the factor is 0.916. Tank temperature reaches 46.7 degrees Celsius. The clean shortfall grows to 2.1 kelvin. After thirty dry days the factor is 0.880. Useful energy falls to 9.12 megajoules. Tank temperature reaches 45.8 degrees Celsius. The shortfall is 3.0 kelvin. Many users would feel that difference in a shower. They might compensate with an electric booster. That compensation converts optical neglect into purchased energy. The audit does not price electricity without a tariff. It shows the thermal quantity that a booster must replace.
+
+Longer neglect becomes progressively harder to excuse. At forty five dry days the factor is 0.820. Tank temperature reaches 44.3 degrees Celsius. At sixty dry days the factor is 0.760. Tank temperature reaches 42.8 degrees Celsius. The shortfall is then 6.0 kelvin. A system designed for warm showers becomes merely tepid. The linear model may overstate loss if deposition saturates. It may understate loss during dust storms or construction work. Either way, two dry months is not a maintenance plan. Bottle ageing and leaks also need inspection by then.
+
+Cumulative accounting reveals the stronger argument. Over fourteen days, average fractional loss is 2.8 percent. Cumulative lost energy is 4.06 megajoules. That equals about 0.39 clean days of useful gain. Over thirty days, average loss is 6.0 percent. Cumulative lost energy reaches 18.66 megajoules. That equals about 1.8 clean days of gain. Doubling the interval more than quadruples cumulative loss. The square law in the integral explains the jump. Waiting feels harmless because each day changes little. The ledger nevertheless grows faster than intuition suggests.
+
+Cleaning at thirty days produces a clear recovery. Over the next fourteen days, a cleaned collector averages factor 0.972. An uncleaned collector averages factor 0.852 over the same period. The difference is 0.120 of clean daily energy. Multiplied by fourteen days, recovery is 17.42 megajoules. That is about 4.84 kilowatt hours of heat. The wash itself uses roughly 10 litres of water. Heating that water by 25 kelvin would need 1.05 megajoules. Recovered heat is therefore about seventeen times that yardstick. Labour and roof safety remain separate considerations. Energetically, the wash is overwhelmingly worthwhile at that point.
+
+Earlier cleaning has a smaller but still positive return. Cleaning at fourteen days prevents the next fortnight of deeper loss. The avoided loss is about 8.13 megajoules. That calculation compares cleaning with continued accumulation. It does not compare cleaning with waiting for rain. If heavy rain arrives tomorrow, manual washing may be wasted. If the dry season has settled, earlier cleaning protects comfort. The decision therefore depends on forecast and access. A collector reachable from a ladder invites shorter intervals. A steep fragile roof demands professional judgement. Energy arithmetic never overrides fall risk.
+
+Rate sensitivity changes the calendar, not the threshold logic. At 0.002 per day, a 5 percent loss needs twenty five days. A 10 percent loss needs fifty days. At the base rate, those thresholds arrive at 12.5 and 25 days. At 0.008 per day, they arrive at about 6 and 13 days. A roadside collector in dry wind may need fortnightly washing. A sheltered collector in a rainy district may need monthly inspection. Publishing one universal interval would hide that variation. The transferable result is the loss threshold. Local dust rate converts threshold into dates.
+
+Cumulative sensitivity is equally instructive. With the slow rate, thirty days lose 9.33 megajoules. With the base rate, the loss is 18.66 megajoules. With the fast rate, it reaches 37.32 megajoules. That fast case sacrifices about 3.6 clean days in a month. It also ends with a 24 percent daily loss. Such a site needs design changes, not only washing. A windbreak, different tilt or smoother cover may help. Relocating the collector away from road dust may help more. Maintenance cannot fully compensate for a hostile microenvironment.
+
+Rain can reset much of the clock. Suppose thirty dry days produce a factor of 0.880. A storm removing 70 percent of accumulated loss leaves 3.6 percent loss. The factor becomes 0.964. That resembles nine dry days in the base model. Manual cleaning immediately after such rain adds little. The household should inspect rather than automatically wash. Muddy spots and cemented dust are exceptions. Light drizzle may leave factor almost unchanged. It can also create droplet marks that scatter light. Observation after drying is more reliable than rainfall totals alone.
+
+Imperfect cleaning leaves a residual penalty. If washing restores factor only to 0.980, daily loss remains 2 percent. Over fourteen days that residual costs about 2.90 megajoules. Gentle thorough washing is therefore valuable. Abrasive cleaning that scratches PET could cost more permanently. The optimum is a soft cloth and enough water. Detergent should be used sparingly and rinsed fully. Residue can attract dust and reduce transmittance. Cleaning in cool shade avoids thermal shock and rapid drying spots. Those practical details align with soiling literature \cite{ref10}\cite{ref12}. They also protect the low cost material that makes the system attractive.
+
+Solar resource sensitivity scales absolute losses. At 12 megajoules per square metre, clean gain is 6.91 megajoules. Tank temperature reaches only 40.5 degrees Celsius. Dust then threatens an already marginal shower. At 24 megajoules per square metre, clean gain is 13.82 megajoules. Tank temperature reaches 57.0 degrees Celsius. The same percentage dust loss costs more megajoules. Comfort may nevertheless remain adequate for longer. Percentage thresholds should therefore be read with tank temperature. A hot system can tolerate delay that a marginal system cannot. Winter cleaning may matter more than summer cleaning.
+
+Efficiency sensitivity tells a similar story. At 35 percent net efficiency, clean gain is 7.56 megajoules. Tank temperature reaches 42.1 degrees Celsius. At 60 percent efficiency, gain is 12.96 megajoules. Tank temperature reaches 55.0 degrees Celsius. Dust removes the same fraction in each case. The household consequence differs because starting comfort differs. Improving insulation may beat more frequent washing. Sealing tank losses protects heat through the night. Cleaning protects optical input during the day. A balanced audit compares both sides of the balance. Collector theory keeps those mechanisms distinct \cite{ref4}\cite{ref5}.
+
+Tank size changes temperature visibility. A 50 kilogram tank would rise far more per megajoule. The same collector could then overheat or stratify strongly. A 200 kilogram tank would rise only half as much. Its temperature would reach about 36.4 degrees in the reference day. Dust loss would appear smaller in kelvin. Total lost energy would remain the same. Judging dust only by thermometer can therefore mislead. Large tanks hide optical loss in temperature terms. They do not abolish the missing megajoules. Energy accounting is the fairer maintenance metric.
+
+Several failure modes sit outside the model. Shading from a new tree can dwarf dust loss. Air locks can stop thermosiphon circulation entirely. Leaks reduce stored volume and waste heated water. Broken bottles expose absorber cartons to rain. Sediment can insulate pipe walls from inside. Each fault produces symptoms that washing cannot cure. The audit should trigger inspection, not blind repetition. If temperature stays low after cleaning, investigate circulation. If one row is milky, consider bottle replacement. If pressure drops, search for leaks before blaming dust.
+
+The findings support a simple household protocol. Inspect the bottles every two dry weeks. Wash when estimated loss approaches 5 to 10 percent. In the base case that means roughly every two to four weeks. Beside dusty roads, shorten the interval. After effective rain, restart the dry day count cautiously. Record date, weather and shower temperature in a notebook. Replace yellowed or cracked bottles during the same visit. Keep access safe and cleaning gentle. That protocol respects both physics and household time. It also turns maintenance into observable evidence.
+
+\section{Conclusion}
+The objective was to audit dust soiling on a PET bottle solar heater. The method used a declared invented composite collector and tank. Clean operation delivered 10.37 megajoules on the reference day. It raised 100 kilograms of water to 48.8 degrees Celsius. Dust reduced transmittance by 0.4 percent per dry day. After fourteen days the tank reached 47.4 degrees. After thirty days it reached only 45.8 degrees. Results show that cumulative loss grows with interval squared. Thirty days of waiting lost 18.66 megajoules. Cleaning then recovered about 17.42 megajoules in a fortnight.
+
+The conclusion is a threshold rule, not a fixed calendar. Inspect every two dry weeks in ordinary conditions. Clean near a 5 to 10 percent transmittance loss. That corresponds to about 13 to 25 dry days in the base case. Dusty roads justify the shorter end of that range. Effective rain can reset the clock and postpone washing. Gentle cleaning protects PET from permanent scratches. Roof safety always outranks recovered heat. Soiling evidence from solar surfaces supports the mechanism \cite{ref8}\cite{ref9}\cite{ref10}. Collector theory supports the energy accounting \cite{ref4}\cite{ref5}.
+
+This audit contributes a checkable maintenance ledger. It separates optical loss from tank size and weather. It also shows why small daily losses deserve attention. A household can replace the assumed rate with local records. Teachers can repeat the calculation with measured temperatures. Builders can compare washing access with insulation improvements. The composite numbers must not be quoted as field performance. Their value lies in transparent comparison and decision structure. Dust will return after every wash. The rational response is timely, gentle and evidence based cleaning.
+
+Three practical numbers summarise the audit. Two dry weeks cost about 1.4 kelvin at the tank. One dry month costs about 3.0 kelvin. Cumulative loss over that month equals 1.8 clean days. Those numbers are large enough to notice and small enough to prevent. They justify inspection without demanding obsessive washing. They also expose the cost of postponing a simple task. A soft cloth and a bucket can recover days of sunshine. Few household interventions offer such a direct energy return. The return remains conditional on safe access.
+
+Future work should measure local soiling rates directly. Matched washed and unwashed bottle rows would provide evidence. Simple temperature logging could separate dust from weather. Neighbourhoods near unpaved roads deserve particular attention. Bottle ageing should be tracked alongside removable dust. Better data would convert thresholds into local calendars. Until such data exist, transparent assumptions are preferable. They invite correction instead of hiding uncertainty. That is the spirit of this theoretical audit. Clean bottles, honestly counted, keep solar heat available.
+
+The final advice fits on a notebook page. Write the washing date where the household can see it. Count dry days and mark effective rain. Inspect after two weeks and wash before loss deepens. Record whether the next shower feels warmer. That small record improves every later decision. It turns maintenance from memory into evidence. It also respects the ingenuity of the original low cost heater.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Tank temperature and useful energy as dust soiling accumulates on the declared PET bottle solar heater. Source: Computed from aperture 1.2 m2, irradiation 18 MJ/m2, clean net efficiency 0.48, tank 100 kg from 24 C and soiling factor 1 - 0.004 per dry day.}\begin{tabularx}{\linewidth}{>{\hsize=0.996\hsize\raggedright\arraybackslash}X>{\hsize=0.996\hsize\raggedright\arraybackslash}X>{\hsize=0.996\hsize\raggedright\arraybackslash}X>{\hsize=1.014\hsize\raggedright\arraybackslash}X>{\hsize=0.996\hsize\raggedright\arraybackslash}X}\toprule Dry days & Soiling factor & Useful energy (MJ) & Tank temperature (C) & Shortfall (K) \\ 0 & 1.000 & 10.37 & 48.8 & 0.0 \\ 7 & 0.972 & 10.08 & 48.1 & 0.7 \\ 14 & 0.944 & 9.79 & 47.4 & 1.4 \\ 21 & 0.916 & 9.50 & 46.7 & 2.1 \\ 30 & 0.880 & 9.12 & 45.8 & 3.0 \\ 45 & 0.820 & 8.50 & 44.3 & 4.5 \\ 60 & 0.760 & 7.88 & 42.8 & 6.0 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Sensitivity of cleaning thresholds and cumulative lost energy to the dust soiling rate. Source: Computed from clean useful energy 10.37 MJ per day; cumulative loss equals Q0 times rate times interval squared divided by two.}\begin{tabularx}{\linewidth}{>{\hsize=0.967\hsize\raggedright\arraybackslash}X>{\hsize=1.033\hsize\raggedright\arraybackslash}X>{\hsize=1.066\hsize\raggedright\arraybackslash}X>{\hsize=0.967\hsize\raggedright\arraybackslash}X>{\hsize=0.967\hsize\raggedright\arraybackslash}X}\toprule Soiling rate per day & Days to 5 percent loss & Days to 10 percent loss & Lost in 14 days (MJ) & Lost in 30 days (MJ) \\ 0.002 & 25.0 & 50.0 & 2.03 & 9.33 \\ 0.004 & 12.5 & 25.0 & 4.06 & 18.66 \\ 0.008 & 6.3 & 12.5 & 8.13 & 37.32 \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Incident energy: E_in = A * H = 1.2 * 18 = 21.6 MJ\end{equation}
+\begin{equation}Clean useful energy: Q0 = eta * E_in = 0.48 * 21.6 = 10.37 MJ\end{equation}
+\begin{equation}Tank heat capacity: C = m * cp = 100 * 4186 = 418600 J/K\end{equation}
+\begin{equation}Clean temperature: T = 24 + 10368000 / 418600 = 48.8 C\end{equation}
+\begin{equation}Soiling factor: f(d) = 1 - r * d = 1 - 0.004 * d\end{equation}
+\begin{equation}Soiled energy and temperature: Q(d) = Q0 * f(d); T(d) = 24 + Q(d) * 1000000 / 418600\end{equation}
+\begin{equation}Cumulative loss: L(T) = Q0 * r * T^2 / 2 = 10.37 * 0.004 * 30^2 / 2 = 18.66 MJ\end{equation}
+\begin{equation}Cleaning recovery: R = 0.120 * 10.37 * 14 = 17.42 MJ = 4.84 kWh\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved; the heater, roof and household are a declared invented composite teaching scenario, and no real product was tested.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.
+\paragraph{Author Contributions} The author conceived the audit, performed the calculations and wrote the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Damasceno, F. A.; Oliveira, C. E. A.; Saraz, J. A. O.; Schiassi, L.; Oliveira, J. L. (2018). Validation of a heating system in the farrowing house using a CFD approach. \textit{Engenharia Agricola}. \url{https://doi.org/10.1590/1809-4430-eng.agric.v38n4p471-477/2018}
+\bibitem{ref2} Alfaro Ayala, J. A.; Crespo Quintanilla, J. A. (2019). Thermal-fluid dynamic study of a laboratory level prototype of a solar water heater that reuses plastic bottles. \textit{Acta Universitaria}. \url{https://doi.org/10.15174/au.2019.2147}
+\bibitem{ref3} Chekchek, B.; Salmi, M.; Boursas, A.; Lorenzini, G.; Ahmad, H.; Menni, Y.; Ameur, H.; Merrah, M.; Fridja, D. (2021). Experimental study of the efficiency of a solar water heater construction from recycled plastic bottles. \textit{International Journal of Design \& Nature and Ecodynamics}. \url{https://doi.org/10.18280/ijdne.160201}
+\bibitem{ref4} Duffie, J. A.; Beckman, W. A. (2013). Solar Engineering of Thermal Processes. \textit{Wiley}. \url{https://www.wiley.com/}
+\bibitem{ref5} Kalogirou, S. A. (2004). Solar thermal collectors and applications. \textit{Progress in Energy and Combustion Science}. \url{https://doi.org/10.1016/j.pecs.2004.02.001}
+\bibitem{ref6} Jaisankar, S.; Ananth, J.; Thulasi, S.; Jayasuthakar, S. T.; Sheeba, K. N. (2011). A comprehensive review on solar water heaters. \textit{Renewable and Sustainable Energy Reviews}. \url{https://doi.org/10.1016/j.rser.2011.03.009}
+\bibitem{ref7} Silva Junior, O. E.; Lima, J. A.; Abrahao, R.; Lima, M. H. A.; Santos Junior, E. P.; Coelho Junior, L. M. (2022). Solar heating with flat-plate collectors in residential buildings: a review. \textit{Energies}. \url{https://doi.org/10.3390/en15176130}
+\bibitem{ref8} Goossens, D. (2018). Wind tunnel protocol to study the effects of anti-soiling and anti-reflective coatings on deposition, removal, and accumulation of dust on photovoltaic surfaces and consequences for optical transmittance. \textit{Solar Energy}. \url{https://doi.org/10.1016/j.solener.2018.01.088}
+\bibitem{ref9} Younis, A.; Alhorr, Y. (2021). Modeling of dust soiling effects on solar photovoltaic performance: a review. \textit{Solar Energy}. \url{https://doi.org/10.1016/j.solener.2021.04.011}
+\bibitem{ref10} He, B.; Lu, H.; Zheng, C.; Wang, Y. (2023). Characteristics and cleaning methods of dust deposition on solar photovoltaic modules: a review. \textit{Energy}. \url{https://doi.org/10.1016/j.energy.2022.126083}
+\bibitem{ref11} Fernandez, E. F.; Chemisana, D.; Micheli, L.; Almonacid, F. (2021). Spectral nature of soiling and its impact on multi-junction based concentrator systems. \textit{arXiv}. \url{https://arxiv.org/abs/2103.01873}
+\bibitem{ref12} Zhao, W.; Lu, H. (2021). Self-cleaning performance of super-hydrophilic coatings for dust deposition reduction on solar photovoltaic cells. \textit{Coatings}. \url{https://doi.org/10.3390/coatings11091059}
+\end{thebibliography}
+\end{document}
