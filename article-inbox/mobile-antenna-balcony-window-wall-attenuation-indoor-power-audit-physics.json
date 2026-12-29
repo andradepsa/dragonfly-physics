@@ -1,0 +1,261 @@
+{
+  "abstract": "A neighbouring mobile antenna can produce full signal bars on a balcony and weak reception two rooms indoors. The objective of this article is to audit that contrast through window glass and walls. The method is a declared invented composite link budget at 1800 megahertz. Effective radiated power toward an 80 metre balcony is 30 dBm. Results give minus 45.6 dBm at the balcony reference position. Plain glass lowers received power to minus 49.6 dBm. One exterior wall lowers it to minus 63.6 dBm. Two walls lower it to minus 81.6 dBm. Glass therefore beats wall by 14 decibels, about twenty-fivefold. Balcony power density is 12.4 microwatts per square metre. That equals about 0.000138 percent of a 9 watt comparator. The conclusion is that façade path, not distance alone, governs indoor reception. This contribution offers a new framework for separating signal strength from exposure scale. Sensitivity cases confirm that materials outweigh plausible distance changes in this scenario.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the antenna, apartment and positions are a declared invented composite teaching scenario, and no real installation was measured.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Wavelength: lambda = 299792458 / 1800000000 = 0.1666 m",
+    "Free-space path loss: L = 20*log10(4*pi*80/0.1666) = 75.6 dB",
+    "Balcony received power: Pr = 30 - 75.6 = -45.6 dBm",
+    "Balcony power density: S = 1/(4*pi*80^2) = 12.4 uW/m2",
+    "Isotropic aperture: Ae = 0.1666^2/(4*pi) = 0.00221 m2",
+    "Glass position: Pr = -45.6 - 4 = -49.6 dBm",
+    "Wall position: Pr = -45.6 - 18 = -63.6 dBm",
+    "Two-wall position: Pr = -45.6 - 36 = -81.6 dBm",
+    "Glass-wall ratio: 10^(14/10) = 25.1",
+    "Comparator fraction: 12.4e-6/9*100 = 0.000138 percent"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "mobile antenna",
+    "building penetration loss",
+    "received power",
+    "window glass",
+    "wall attenuation",
+    "radiofrequency exposure"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:18:34Z",
+  "references": [
+    {
+      "authors": "Friis, H. T.",
+      "database": "ieee",
+      "source": "Proceedings of the IRE",
+      "source_site": "https://ieeexplore.ieee.org/",
+      "title": "A note on a simple transmission formula",
+      "url": "https://doi.org/10.1109/JRPROC.1946.234568",
+      "year": 1946
+    },
+    {
+      "authors": "Balanis, C. A.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Antenna Theory: Analysis and Design",
+      "url": "https://www.wiley.com/",
+      "year": 2016
+    },
+    {
+      "authors": "Rappaport, T. S.",
+      "database": "prentice hall",
+      "source": "Prentice Hall",
+      "source_site": "https://www.pearson.com/",
+      "title": "Wireless Communications: Principles and Practice",
+      "url": "https://www.pearson.com/",
+      "year": 2002
+    },
+    {
+      "authors": "Hashemi, H.",
+      "database": "ieee",
+      "source": "Proceedings of the IEEE",
+      "source_site": "https://ieeexplore.ieee.org/",
+      "title": "The indoor radio propagation channel",
+      "url": "https://doi.org/10.1109/5.231342",
+      "year": 1993
+    },
+    {
+      "authors": "Gonsioroski, L. H.; da Silva Mello, L.",
+      "database": "hindawi",
+      "source": "International Journal of Antennas and Propagation",
+      "source_site": "https://www.hindawi.com/",
+      "title": "Measurements of Building Transmission Loss and Delay Spread at 2.5 GHz",
+      "url": "https://doi.org/10.1155/2015/683941",
+      "year": 2015
+    },
+    {
+      "authors": "Rodriguez Larrad, I.; Nguyen, H. C.; Jorgensen, N. T. K.; Sorensen, T. B.; Mogensen, P.",
+      "database": "ieee",
+      "source": "IEEE Vehicular Technology Conference (VTC Fall)",
+      "source_site": "https://ieeexplore.ieee.org/",
+      "title": "Radio Propagation into Modern Buildings: Attenuation Measurements in the Range from 800 MHz to 18 GHz",
+      "url": "https://doi.org/10.1109/VTCFall.2014.6966147",
+      "year": 2014
+    },
+    {
+      "authors": "Owens, D.; Ansari, S.; Cruickshank, H.; Tafazolli, R.; Imran, M. A.",
+      "database": "frontiers",
+      "source": "Frontiers in Communications and Networks",
+      "source_site": "https://www.frontiersin.org/",
+      "title": "Building penetration loss measurements and modelling in the 900 and 2100 MHz band for smart meter installation",
+      "url": "https://doi.org/10.3389/frcmn.2022.1011754",
+      "year": 2022
+    },
+    {
+      "authors": "Fagiani, A.; Vogel, M.; Cerqueira, A. S.",
+      "database": "scielo",
+      "source": "Journal of Microwaves, Optoelectronics and Electromagnetic Applications",
+      "source_site": "https://www.scielo.br/",
+      "title": "Material Characterization and Propagation Analysis of mm-Waves Indoor Networks",
+      "url": "https://doi.org/10.1590/2179-10742018v17i41548",
+      "year": 2018
+    },
+    {
+      "authors": "Zhang, G.; Saito, K.; Fan, W.; Cai, X.; Hanpinitsak, P.; Takada, J.; Pedersen, G. F.",
+      "database": "ieee",
+      "source": "IEEE Access",
+      "source_site": "https://ieeexplore.ieee.org/",
+      "title": "Experimental Characterization of Millimeter-Wave Indoor Propagation Channels at 28 GHz",
+      "url": "https://doi.org/10.1109/ACCESS.2018.2882644",
+      "year": 2018
+    },
+    {
+      "authors": "Seidel, S. Y.; Rappaport, T. S.",
+      "database": "ieee",
+      "source": "IEEE Transactions on Antennas and Propagation",
+      "source_site": "https://ieeexplore.ieee.org/",
+      "title": "914 MHz path loss prediction models for indoor wireless communications in multifloored buildings",
+      "url": "https://doi.org/10.1109/8.127405",
+      "year": 1992
+    },
+    {
+      "authors": "International Commission on Non-Ionizing Radiation Protection",
+      "database": "icnirp",
+      "source": "Health Physics",
+      "source_site": "https://www.icnirp.org/",
+      "title": "Guidelines for Limiting Exposure to Electromagnetic Fields (100 kHz to 300 GHz)",
+      "url": "https://doi.org/10.1097/HP.0000000000001210",
+      "year": 2020
+    },
+    {
+      "authors": "World Health Organization",
+      "database": "who",
+      "source": "World Health Organization",
+      "source_site": "https://www.who.int/",
+      "title": "Electromagnetic fields and public health: Base stations and wireless technologies",
+      "url": "https://www.who.int/",
+      "year": 2006
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A mobile antenna on the neighbouring building invites two different worries. One worry concerns the signal bars inside the apartment. The other concerns radiofrequency power reaching the people there. Residents often merge those questions into a single impression. A strong signal near the balcony can feel like strong exposure. A weak signal in the bedroom can feel reassuring. This article separates reception from exposure with one transparent audit. The catalogue theme is the neighbouring antenna and received apartment power. The new angle is the path through window glass and wall. That path, rather than distance alone, decides most indoor contrast.\n\nThe objective is to quantify three indoor positions against one balcony reference. The first position sits just inside plain window glass. The second sits behind a brick and concrete exterior wall. The third sits deeper indoors, behind two such walls. Each position receives the same declared outdoor wave in the model. Only the building entry loss changes between those positions. This design isolates attenuation from antenna power and street geometry. It also shows why one apartment can contain several radio climates. A phone may work beautifully beside the window. The same phone may struggle two rooms away from it.\n\nFree-space spreading supplies the outdoor starting point for the audit. Friis expressed received power through antenna gains, wavelength and separation [1]. Antenna theory adds pattern direction, polarisation and effective aperture to that account [2]. Wireless textbooks then layer buildings, reflections and shadowing over the ideal link [3]. Those layers are not decorative corrections in an apartment. They can exceed the effect of doubling the outdoor distance. Doubling distance costs about 6 decibels in free space. One substantial wall can cost three times that amount. The comparison frames the whole investigation from the start.\n\nA declared invented composite scenario carries every numerical result here. No real antenna, building, resident or phone was measured. The carrier frequency is 1800 megahertz throughout the base case. The balcony lies 80 metres from the antenna phase centre. Effective radiated power toward the balcony is 30 dBm. That value equals one watt of equivalent isotropic power. It already folds transmitter power and pattern offset into one number. The receiving reference antenna has 0 dBi gain. These round inputs favour checking over false precision. Any reader can recompute each line with a pocket calculator.\n\nThree research questions organise the calculations that follow. First, what power density and received power reach the balcony? Second, how much do glass and wall paths reduce them indoors? Third, how large are those indoor values beside exposure reference levels? A fourth question tests robustness across distance and frequency. Sensitivity cases vary separation, carrier band and wall loss. They reveal which conclusions survive plausible input changes. They also reveal which conclusions depend on one fragile assumption. That distinction matters for honest communication with worried residents.\n\nThe headline result is a steep indoor gradient over a few metres. The balcony reference receives minus 45.6 dBm in the model. Plain glass lowers the value to minus 49.6 dBm. Behind one exterior wall, the model value is minus 63.6 dBm. Two walls lower it to minus 81.6 dBm. The wall path therefore trails the glass path by 14 decibels. Fourteen decibels mean about twenty-five times less received power. Two walls mean almost four thousand times less than the balcony. Few domestic changes alter a radio link so sharply.\n\nExposure tells a calmer story than signal strength does. Balcony power density is only 12.4 microwatts per square metre. That equals about 0.000138 percent of a 9 watt benchmark. The benchmark is used here only as an order-of-magnitude comparator. It is not a compliance verdict for any real installation. Indoor wall positions reduce the density by further large factors. Thus weak bedroom reception and low exposure can coexist easily. Strong balcony reception also need not imply high exposure. Decibel drama and biological scale are different languages.\n\nSeveral misconceptions deserve correction before the equations arrive. Signal bars report a receiver outcome, not a dose. Distance on a map ignores antenna height and beam direction. A wall is not a uniform shield at every frequency. Glass is not always the transparent path people imagine. Metal-coated low-emissivity glass can attenuate radio waves strongly. Open windows can bypass much of the façade loss. Furniture, bodies and reflections create local peaks and nulls. A single phone reading cannot summarise a whole apartment.\n\nThe educational value lies in making invisible quantities comparable. Students can convert decibels into power ratios without advanced mathematics. They can test whether moving rooms beats moving buildings. They can also separate non-ionising radio waves from ionising radiation. That separation belongs to radiation literacy in secondary physics. The audit supports prediction, evaluation and evidence-based discussion. It avoids both alarmist and dismissive shortcuts. Numbers carry the argument, while assumptions stay visible. Uncertainty is treated as information, not embarrassment.\n\nThe article proceeds from propagation mechanisms to a declared method. Theoretical Background explains spreading, aperture, penetration and multipath. Approach lists every input, equation, position and exclusion. Development and Discussion reports the base case and sensitivities. It also examines coated glass, open windows and phone behaviour. Conclusion restates the objective, method, results and practical reading. References ground the mechanisms in propagation and exposure literature. The invented dataset remains labelled from beginning to end. Nothing numerical depends on a hidden field measurement.\n\nA concrete domestic scene helps anchor the abstraction. A resident takes a call beside the balcony door. The voice remains clear and the data connection feels instant. Walking to an interior bedroom changes the experience within seconds. The call may thin, pause or drop to a lower band. Nothing about the neighbouring antenna changed during that walk. Only the wave's route into the building changed. That everyday observation motivates the audit's controlled comparison. It also warns against judging coverage from one favourite chair. Apartments contain gradients that a single reading cannot represent.\n\nThe stakes extend beyond one resident's phone call. Housing design now balances thermal insulation against wireless access. Energy-efficient envelopes can unintentionally weaken indoor mobile coverage. Operators respond with lower bands, repeaters or indoor systems. Each response carries cost, energy and governance questions. A transparent audit helps non-specialists join that discussion. It identifies which physical step creates the problem. It also prevents expensive remedies aimed at the wrong step. Physics literacy therefore has practical housing consequences. The apartment becomes a small laboratory for wave behaviour."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Radio waves carry energy through oscillating electric and magnetic fields. In the far field, those fields travel together through space. Power density measures watts crossing each square metre of wavefront. An isotropic radiator spreads power over a sphere surface. Sphere area grows with the square of distance. Density therefore falls with the inverse square of distance. Friis turned that geometry into a complete link equation [1]. Real antennas reshape the sphere into directional patterns [2]. Gain concentrates power toward some directions and away from others.\n\nWavelength links frequency to antenna behaviour and material interaction. At 1800 megahertz, wavelength is about 0.167 metres. A phone antenna is therefore comparable to a fraction of wavelength. Small movements can shift a receiver between interference states. Reflections from walls arrive with different phases and delays. Constructive addition can raise local power noticeably. Destructive addition can carve deep narrow nulls. Indoor propagation research has long emphasised this multipath structure [4]. A room average and a point reading may disagree strongly.\n\nEffective aperture translates power density into received power. For an isotropic reference antenna, aperture equals wavelength squared over four pi. At the base frequency, that area is 0.00221 square metres. Multiplying density by aperture gives watts at the receiver terminals. The same result follows directly from the Friis equation [1]. Antenna gain and aperture are two views of one property [2]. A phone antenna rarely behaves like the isotropic reference. Hand position, body proximity and orientation change its efficiency. The audit therefore reports a reference power, not a handset promise.\n\nDecibels compress enormous ratios into manageable additive steps. Ten decibels mean ten times more or less power. Twenty decibels mean one hundred times more or less. Three decibels approximately double or halve the power. Link budgets add gains and subtract losses in decibels [3]. That arithmetic is convenient but psychologically deceptive. A 36 decibel indoor drop sounds merely moderate. It actually means a factor near four thousand. Converting back to ratios keeps intuition honest. Every major result below receives both representations.\n\nBuilding penetration loss describes attenuation through the façade. It depends on material, thickness, moisture, angle and frequency. Brick, concrete and reinforced structures differ from light partitions. Measurements through urban buildings confirm substantial transmission loss [5]. Modern energy-efficient buildings can attenuate far more than older ones [6]. Smart-meter studies likewise treat penetration as a major link term [7]. No single wall number deserves universal status. The audit uses 18 decibels as a declared middle scenario. Sensitivity cases then test 10 and 28 decibels.\n\nWindow glass occupies a special place in the façade. Plain uncoated glass often attenuates much less than masonry. A window can therefore act as a radio doorway. Brazilian material measurements include glazing among common building elements [8]. Their millimetre-wave setting differs from the present carrier. The qualitative lesson still transfers with caution. Material identity matters as much as material thickness. Metallic low-emissivity coatings can reverse the usual expectation. Coated glass may rival or exceed a wall in loss. The audit tests that reversal explicitly later.\n\nFrequency changes both spreading loss and material response. Higher frequencies have shorter wavelengths and smaller isotropic apertures. Free-space loss rises by 20 log of the frequency ratio. Moving from 900 to 1800 megahertz adds about 6 decibels. Moving from 1800 to 3500 megahertz adds about 5.8 decibels. Penetration loss often grows with frequency as well. Millimetre-wave indoor channels show especially strong material effects [9]. Lower bands consequently reach deep indoor positions more easily. Network design balances that reach against available capacity.\n\nIndoor path-loss models add wall and floor attenuation factors. Seidel and Rappaport built such models from building measurements [10]. Their work showed that layout cannot be reduced to distance. Partition type and number of obstructions both matter. Later models refine those ideas with site-specific geometry. The present audit deliberately stays simpler than ray tracing. One façade step and one extra wall step are enough. Simplicity exposes the dominant contrast without hiding it. Complexity would add parameters faster than insight here.\n\nExposure assessment uses different quantities from link design. Power density describes the incident field in free space. Specific absorption rate describes power absorbed per tissue mass. Reference levels provide practical screening values for exposure. ICNIRP guidelines cover radiofrequency fields up to 300 gigahertz [11]. Their framework rests on preventing excessive tissue heating. A phone's received power is not an absorbed dose. Antenna aperture and body absorption must not be conflated. Keeping those quantities apart prevents category errors.\n\nPublic-health reviews place base-station exposure in broader context. The World Health Organization summarised base-station and wireless exposure evidence [12]. Surveys cited there found levels far below international guideline values. That statement concerns typical surveyed environments, not every rooftop. Restricted areas near antennas require separate professional assessment. This audit addresses an apartment across the street instead. It does not certify any installation or predict health outcomes. Its contribution is narrower and more mechanical. It shows how façade paths reshape received power indoors.\n\nPolarisation and orientation add another layer of variability. Base-station antennas commonly radiate defined polarisation states. A rotated phone may couple less efficiently to that state. Multipath reflections scramble polarisation inside rooms. The mismatch therefore varies with position and grip. A few decibels can appear or vanish during ordinary handling. Such variation does not overturn the façade contrast. Fourteen decibels between glass and wall remains larger. Still, point comparisons should average several orientations. The method section states that exclusion clearly.\n\nTime variation also separates a model from a lived apartment. Network load changes transmitted power on traffic channels. Beamforming systems can steer energy toward active users. Doors open, curtains move and occupants cross the path. Rain wets exterior surfaces and changes material properties. Neighbouring networks add interference without adding desired signal. A phone may switch bands when indoor loss grows. Each effect can move a reading by several decibels. None requires abandoning the basic attenuation account. They argue for ranges rather than single-point certainty.\n\nDiffraction and indirect paths soften idealised shadow boundaries. Waves bend around building edges and enter through side openings. Reflections from opposite façades can illuminate otherwise shaded rooms. Those contributions depend strongly on street geometry. They may raise a wall position above the simple prediction. They rarely restore balcony-level power deep indoors. Indoor channel models therefore combine deterministic and statistical terms [3][4]. The present audit keeps the direct façade step dominant. Indirect paths belong in the uncertainty discussion. Naming them prevents the model from sounding more exact than it is.\n\nShadowing describes slower spatial variation around the average trend. Buildings, terrain and large structures obstruct direct paths. Log-normal models often represent that variability statistically [3]. Fast fading then rides on top of the shadowed mean. The façade step in this audit resembles a deliberate shadow. Its size is declared rather than drawn from a distribution. That choice suits a single-apartment teaching scenario. Population studies would need distributions across many buildings. Confusing those two designs would weaken both. Scope discipline is part of theoretical honesty."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite calculation, not fieldwork. Every input was chosen before computing the indoor positions. The scenario represents a plausible apartment facing a neighbouring antenna. It does not reproduce a named building or operator. No spectrum analyser, phone application or resident survey was used. That declaration protects readers from mistaking arithmetic for measurement. It also makes the study fully reproducible from the page. Changing one input and recomputing is straightforward. The sensitivity table performs exactly that exercise systematically.\n\nThe base carrier frequency is 1800 megahertz. Wavelength follows from dividing light speed by frequency. The result is 0.1666 metres, rounded to 0.167 metres. Antenna-to-balcony separation is 80 metres in three dimensions. Effective isotropic radiated power toward the balcony is 30 dBm. One watt corresponds to that logarithmic value. The figure already includes any pattern offset toward the apartment. It should not be read as total transmitter power. Sector antennas distribute power unevenly across directions [2].\n\nFree-space path loss uses the standard Friis formulation [1]. The equation is 20 log of four pi distance over wavelength. Substituting 80 metres and 0.1666 metres gives 75.6 decibels. Balcony received power equals 30 minus 75.6 dBm. The result is minus 45.6 dBm for the reference antenna. Power density uses one watt over four pi times distance squared. That gives 12.4 microwatts per square metre at the balcony. Both routes describe the same incident wave consistently.\n\nFour receiver positions define the indoor comparison. Position A is the outdoor balcony reference point. Position B sits just inside plain uncoated window glass. Its declared façade loss is 4 decibels. Position C sits behind one brick and concrete exterior wall. Its declared façade loss is 18 decibels. Position D sits deeper indoors behind two such walls. Its combined declared loss is 36 decibels. Extra indoor distance is neglected in the base case. That choice isolates entry loss from additional spreading.\n\nReceived power at each position subtracts façade loss from balcony power. Glass therefore gives minus 49.6 dBm. One wall gives minus 63.6 dBm. Two walls give minus 81.6 dBm. Power ratios follow from ten raised to decibels over ten. Four decibels correspond to a factor of 2.51. Eighteen decibels correspond to a factor of 63.1. Thirty-six decibels correspond to a factor of 3981. Power density divides by the same factors indoors. The table reports both decibel and density accounts.\n\nThe exposure comparator is 9 watts per square metre. It represents the familiar public reference scale near this band. ICNIRP guidance supplies the underlying protection framework [11]. The audit uses the comparator only for magnitude intuition. Formal compliance requires frequency-specific averaging and professional methods. Multiple sources, duty cycles and spatial peaks also matter. None of those compliance elements is simulated here. Percentages below therefore carry an explicit caution. They compare one declared carrier with one benchmark value. They do not certify safety or danger for anyone.\n\nSensitivity analysis varies one factor at a time. Distance takes values of 40, 80 and 160 metres. Frequency takes values of 900, 1800 and 3500 megahertz. Wall loss takes values of 10, 18 and 28 decibels. Glass loss contrasts plain glass with coated glass. Effective radiated power also rises by 30 decibels once. That extreme case tests whether conclusions depend on modest power. Each variation recomputes received power from the same equations. Results appear in the second table for inspection.\n\nSeveral real effects are deliberately excluded from the base model. Multipath fading is represented only through discussion and ranges. Body shadowing and hand grip are not assigned numbers. Phone antenna gain is fixed at the isotropic reference. Interference from other cells is outside the calculation. Uplink power from the phone is not modelled. That exclusion matters because handsets adapt transmit power. A weak downlink may provoke a stronger uplink. Exposure near the handset is a separate question [12].\n\nInclusion rules keep the audit focused on its stated angle. Only one neighbouring antenna and one carrier are considered. Only façade entry and one extra interior wall are counted. Only far-field spreading is used outdoors. The 80 metre separation comfortably exceeds antenna dimensions. Near-field rooftop exposure is therefore out of scope. Ionising radiation plays no role in the scenario. Radiofrequency photons at this band cannot ionise molecules. That physical distinction underlies the exposure framework [11].\n\nQuality checks were applied to every numerical claim. Decibel differences were converted back into power ratios. Density and received power were cross-checked through aperture. Distance doubling was checked against the expected 6 decibels. Frequency doubling received the same independent check. Table entries were recomputed from inputs, not copied between rows. Rounding is limited to one decimal place for decibels. Percentages retain enough digits to show their smallness. Any residual mismatch is rounding, not hidden adjustment.\n\nThe approach also defines what would count as a better study. A field version would log power at matched indoor positions. It would record band, cell identity and time stamps. It would repeat readings across orientations and occupancy states. Calibrated equipment would replace phone signal indicators. Façade materials and window coatings would be documented. Outdoor reference readings would accompany every indoor sweep. Such a study could test the composite predictions directly. Until then, the model remains an audit, not evidence.\n\nRounding and unit conventions were fixed before calculation. Decibel values carry one decimal place throughout the article. Densities use microwatts per square metre for readability. The deepest position also receives a nanowatt equivalent. Percentages use the 9 watt comparator as denominator. Ratios are stated as factors rather than vague multiples. Frequency is expressed in megahertz, following network practice. Distance is the three-dimensional antenna-to-balcony separation. Effective radiated power is directional, not total transmitter output. These conventions keep every table entry traceable to its inputs.\n\nA final methodological note concerns significant figures and false precision. Inputs such as 18 decibels are scenario choices, not constants of nature. Outputs inherit that status even when arithmetic looks exact. Reporting minus 63.6 dBm does not claim tenth-decibel knowledge of a real room. It merely preserves the calculation trail for checking. Readers should interpret the last digit as bookkeeping. The robust findings are the large steps between positions. Those steps survive generous changes in every declared input. Precision in arithmetic and uncertainty in the world can coexist."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The balcony result establishes a strong but physically modest wave. Received reference power is minus 45.6 dBm. In linear terms, that is about 27.5 nanowatts. The number sounds tiny beside household electrical power. Receivers nevertheless detect far weaker signals routinely. Sensitivity near minus 100 dBm is common in cellular systems. A minus 45.6 dBm reference therefore leaves large link margin. Signal bars would likely appear full at the balcony. That impression says little about absorbed energy. Aperture collection and tissue absorption remain distinct processes.\n\nPower density sharpens the exposure side of the story. The balcony value is 12.4 microwatts per square metre. One square metre of wavefront carries only that power. The 9 watt comparator is about 724000 times larger. Expressed as a percentage, the balcony reaches 0.000138 percent. Such tiny percentages are hard to visualise directly. The ratio form may communicate scale more honestly. Even multiplying radiated power by one thousand changes little. That extreme case reaches only about 0.138 percent. Distance and façade losses then reduce it further indoors.\n\nPlain glass preserves most of the balcony link. Four decibels reduce power by a factor of 2.51. Received power becomes minus 49.6 dBm just indoors. Density becomes about 4.9 microwatts per square metre. A phone beside that window should retain excellent margin. Residents may notice little difference from the balcony. Curtains and insect screens could add small extra losses. Open window sashes could remove much of the glass loss. The window thus behaves as the apartment's radio doorway. Furniture placement near it can transform connectivity.\n\nOne exterior wall changes the link character completely. Eighteen decibels reduce power by a factor of 63.1. Received power falls to minus 63.6 dBm behind the wall. Density falls to about 0.20 microwatts per square metre. The signal remains usable in many cellular contexts. Margin, however, has shrunk by a factor of sixty-three. Interference and fading now matter much more. A position that works at noon may falter at night. Network load and band selection can tip the outcome. The wall converts abundance into adequacy.\n\nThe glass-versus-wall contrast is the audit's central finding. Both positions share nearly the same outdoor geometry. Their received powers differ by 14 decibels. That is a factor of about 25.1. Moving a desk from wall shadow to window line matters. It can outperform moving the whole apartment closer. Halving outdoor distance gains only about 6 decibels. The window move gains more than twice that improvement. Interior layout is therefore a genuine radio variable. It costs nothing and requires no equipment purchase.\n\nTwo walls produce the deep-indoor position. Combined loss reaches 36 decibels in the base case. Received power falls to minus 81.6 dBm. Density falls to about 0.0031 microwatts per square metre. That density equals 3.1 nanowatts per square metre. The link may still function, especially on lower bands. Margin against fading is nevertheless much thinner. Video calls and uploads usually suffer before messaging does. The phone may also raise its own transmit power. Indoor weakness can thus increase handset emission nearby.\n\nDistance sensitivity confirms the façade's dominance. At 40 metres, balcony power rises to minus 39.6 dBm. At 160 metres, it falls to minus 51.6 dBm. The full fourfold distance range spans 12 decibels. One wall alone imposes 18 decibels in the base case. Two walls impose 36 decibels, triple that span. A resident two streets away beside a window may receive more. A resident across the street behind masonry may receive less. Map distance alone is a poor predictor indoors. Façade path deserves equal billing in explanations.\n\nFrequency sensitivity tells a similar story across bands. At 900 megahertz, balcony power is minus 39.6 dBm. At 3500 megahertz, balcony power is minus 51.4 dBm. The difference is 11.8 decibels before any wall. Penetration losses often widen that gap further indoors. Lower bands therefore serve deep rooms more reliably. Higher bands offer capacity where coverage already exists. A phone switching bands indoors is behaving rationally. Bars may jump without any change in antenna power. Band identity must accompany any serious indoor reading.\n\nWall-loss uncertainty does not overturn the qualitative result. A light 10 decibel wall gives minus 55.6 dBm. A heavy 28 decibel wall gives minus 73.6 dBm. Even the light wall trails plain glass by 6 decibels. The heavy wall trails glass by 24 decibels. Building measurements support wide material-dependent ranges [5][6]. Modern insulated façades can sit at the heavy end. Older masonry may sit closer to the middle. Reporting a range is more honest than one universal number.\n\nCoated glass supplies the important exception to the window rule. Low-emissivity coatings contain thin metallic layers for heat control. Those layers can attenuate radio waves very effectively. A declared 24 decibel coated-glass loss gives minus 69.6 dBm. That is worse than the base exterior wall position. Energy-efficient buildings may therefore feel radio-opaque indoors [6]. Residents may blame the distant antenna for weak signal. The actual culprit may be their own high-performance windows. Opening one sash can test that hypothesis quickly.\n\nMultipath explains why neighbouring spots can disagree. Reflections from walls, floors and appliances interfere locally. At 0.167 metre wavelength, nulls can be centimetres apart. Moving a phone across a desk may gain several decibels. Rotating it may gain or lose a few more. Body position can shadow the arriving wave significantly. These effects blur each table entry into a range. They do not erase the 14 decibel façade contrast. Averaging over a small grid would reveal the underlying step. Single readings should never carry strong conclusions alone.\n\nPhone behaviour adds a feedback loop worth discussing. When downlink margin shrinks, the handset may transmit harder. Uplink power control tries to close the return link. The strongest nearby radio source may become the phone itself. WHO material distinguishes handset exposure from base-station exposure [12]. That distinction surprises many residents. Improving indoor reception can reduce handset transmit demand. A window-side desk may therefore serve two purposes. It strengthens the link and eases the phone's effort. Exposure discussions ignoring the handset are incomplete.\n\nSeveral practical readings follow for residents and teachers. First, test reception beside windows before buying equipment. Second, compare rooms before blaming antenna distance. Third, note the band shown by diagnostic applications. Fourth, repeat readings at different times and orientations. Fifth, check whether coated glass explains a dead zone. None of these steps measures exposure compliance. Professional assessment remains necessary for formal questions. The audit's role is to guide better questions. It replaces vague impressions with checkable magnitudes.\n\nLimitations bound every conclusion in this section. The scenario is invented and uses one carrier. Real antennas have complex patterns and multiple bands. Real façades mix glass, masonry, frames and openings. Diffraction around edges can feed shadowed positions. Reflections from neighbouring buildings can add indirect paths. Those paths may soften the calculated indoor gradient. Conversely, reinforced concrete may deepen it considerably. The numbers are therefore scenario results, not universal constants. Their ratios illustrate mechanisms that measurements can test.\n\nThe contribution is an accounting framework for apartment radio claims. It separates spreading, façade entry and interior obstruction. Each account has a distinct remedy and magnitude. Distance problems respond to network placement. Wall problems respond to layout and band choice. Coated-glass problems respond to openings or indoor repeaters. Exposure questions respond to density and reference levels. Mixing those accounts produces confused public debate. Keeping them apart produces calmer, testable conversation. That separation is the paper's main offering.\n\nA classroom replication could test the gradient without specialised equipment. Students would log phone-reported power along a marked indoor path. Positions would include balcony, window, wall and deep room. Each reading would note band, orientation and time. Repeated trials would expose multipath variability honestly. Class discussion could then compare medians rather than single values. Safety and privacy rules would govern any real building visit. No resident data would be needed for the physics lesson. The exercise teaches measurement discipline alongside propagation. It also shows why invented models need empirical follow-up.\n\nEquity considerations also hide inside the attenuation gradient. Residents in deep interior rooms may depend on mobile data. Students may study where reception is weakest and rent is cheapest. Remote workers may lose calls behind energy-efficient façades. Building-level connectivity is becoming basic infrastructure. Audits like this one can inform retrofit priorities. A window-side workspace is a zero-cost first intervention. Shared indoor coverage is a collective second option. Neither requires exaggerating exposure concerns. Good policy needs the same separation of accounts."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit received power inside one apartment. The neighbouring antenna supplied a single declared outdoor wave. Window glass, one wall and two walls defined the indoor paths. The method combined Friis spreading with declared façade losses. Sensitivity cases varied distance, frequency, materials and radiated power. Every number came from an invented composite scenario. No real building or resident was measured. That transparency allows full recomputation by any reader. It also prevents scenario values from masquerading as field evidence.\n\nResults show a steep gradient across a few indoor metres. Balcony reference power was minus 45.6 dBm. Plain glass reduced it to minus 49.6 dBm. Behind masonry, the value reached minus 63.6 dBm instead. Two walls reduced it to minus 81.6 dBm. Glass beat wall by 14 decibels, about twenty-fivefold. Two walls trailed the balcony by nearly four thousandfold. Façade path outweighed plausible distance changes in this scenario. Interior layout emerged as a first-order radio variable.\n\nExposure magnitudes remained far below the chosen comparator. Balcony density was 12.4 microwatts per square metre. That is about 0.000138 percent of 9 watts per square metre. Indoor positions reduced density by further large factors. Even a thousandfold radiated-power increase stayed near 0.138 percent. These percentages are magnitude illustrations, not compliance findings. Formal assessment needs professional, frequency-specific methods [11]. Typical base-station surveys likewise report small guideline fractions [12]. Signal strength and exposure scale must stay conceptually separate.\n\nSensitivity analysis strengthened the central interpretation. Fourfold distance change spanned only 12 decibels. Band change from 900 to 3500 megahertz spanned 11.8 decibels. One base wall imposed 18 decibels by itself. Coated glass could reverse the usual window advantage. Light walls softened but did not erase the contrast. Heavy modern façades deepened indoor shadowing substantially. Multipath and grip explain local variation around each value. They do not replace the façade account.\n\nPractical guidance follows without overstating the model. Try window-adjacent positions before purchasing signal equipment. Compare rooms and bands before blaming antenna distance. Repeat readings across time, orientation and occupancy. Suspect coated glass when a bright room has poor reception. Remember that weak downlink can raise handset transmit power. Treat formal exposure questions as professional measurement tasks. Use decibel ratios, not bars, when comparing positions. Those habits convert anxiety into structured observation.\n\nFuture work should replace composite inputs with matched measurements. Calibrated logging at balcony, window and wall positions would help. Band, cell identity and timestamp should accompany every reading. Façade construction and glass coating should be documented carefully. Repeated grids would average multipath nulls and peaks. Several buildings would test the generality of the gradient. Such evidence could refine the declared loss values. Until then, the audit stands as a transparent teaching model. Its lesson is simple: the wall, not just the distance, decides.\n\nThe audit finally offers a calmer vocabulary for a common worry. Balcony strength, bedroom weakness and exposure scale are separate facts. Glass and masonry explain much of their apparent contradiction. Distance matters, but the façade often matters more. Coated windows deserve attention in modern energy-efficient homes. Handset behaviour completes the picture that antenna distance starts. Readers can recompute every claim from the declared inputs. That reproducibility is the standard this article sets for itself.\n\nOne final caution concerns technological change. New bands, beamforming and indoor systems will shift specific values. Façade materials will continue evolving for thermal performance. The accounting framework should survive those changes intact. Spreading, entry loss and interior obstruction remain distinct steps. Updating inputs is easier than rebuilding intuition. That durability is why the audit emphasises mechanisms over headlines. Numbers will age, but the separation of questions should not."
+    }
+  ],
+  "slug": "mobile-antenna-balcony-window-wall-attenuation-indoor-power-audit-physics",
+  "tables": [
+    {
+      "caption": "Base case received power and power density at balcony, glass, wall and deep indoor positions.",
+      "rows": [
+        [
+          "Position",
+          "Facade loss (dB)",
+          "Received power (dBm)",
+          "Power density (uW/m2)",
+          "Ratio to balcony"
+        ],
+        [
+          "Balcony reference",
+          "0",
+          "-45.6",
+          "12.4",
+          "1"
+        ],
+        [
+          "Inside plain glass",
+          "4",
+          "-49.6",
+          "4.9",
+          "1/2.51"
+        ],
+        [
+          "Behind one exterior wall",
+          "18",
+          "-63.6",
+          "0.20",
+          "1/63.1"
+        ],
+        [
+          "Behind two walls",
+          "36",
+          "-81.6",
+          "0.0031",
+          "1/3981"
+        ]
+      ],
+      "source": "Computed from 1800 MHz, 80 m separation, 30 dBm effective radiated power toward the balcony, 0 dBi reference antenna and declared facade losses of 4, 18 and 36 dB."
+    },
+    {
+      "caption": "Sensitivity of received power to distance, frequency, wall loss, coated glass and radiated power.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Values tested",
+          "Received power (dBm)",
+          "Reading"
+        ],
+        [
+          "Distance (m)",
+          "40 / 80 / 160",
+          "-39.6 / -45.6 / -51.6",
+          "Fourfold range spans 12 dB"
+        ],
+        [
+          "Frequency (MHz)",
+          "900 / 1800 / 3500",
+          "-39.6 / -45.6 / -51.4",
+          "Lower bands reach indoors better"
+        ],
+        [
+          "Wall loss (dB)",
+          "10 / 18 / 28",
+          "-55.6 / -63.6 / -73.6",
+          "Material range stays decisive"
+        ],
+        [
+          "Coated glass loss (dB)",
+          "24",
+          "-69.6",
+          "Window advantage reverses"
+        ],
+        [
+          "Radiated power (dBm)",
+          "30 / 60",
+          "-45.6 / -15.6",
+          "Density still 0.138 percent of comparator"
+        ]
+      ],
+      "source": "Computed one change at a time from the declared base case using Friis spreading and the stated facade losses."
+    }
+  ],
+  "title": "The Window Is the Doorway: Balcony, Glass and Wall Attenuation of a Neighbouring Mobile Antenna in an Apartment Power Audit"
+}
