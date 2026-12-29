@@ -1,0 +1,278 @@
+{
+  "abstract": "A cardboard and newspaper vaccine cold box can arrive with ice still visible inside it. That sight is often read as proof that the journey had a comfortable safety margin. The objective of this article is to audit that reading through latent heat accounting. The method is a declared invented composite calculation for an eight hour road journey. It combines wall conduction, solar loading, payload cooling, pack conditioning and phase change reserve. The results show a base heat leak of 15.12 watts and a journey load of 435 kilojoules. Two kilograms of ice therefore melt by 1.30 kilograms and keep a 34.8 percent reserve. Compression of the newspaper, strong sun or a two hour delay can erase most of that margin. A wet wall can even leave the payload below eight degrees with no ice reserve remaining. The conclusion is that remaining ice is a reserve measurement, not a temperature certificate. Arrival checks should estimate melt fraction, delay tolerance and freeze exposure together. That combined reading protects vaccines better than a reassuring glance into a cold box.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the vaccine cold box, road journey and payload are a declared invented composite teaching scenario, and no real product or shipment was tested.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Wall conductance: UA = k * A / L = 0.045 * 0.60 / 0.050 = 0.54 W/K",
+    "Base heat leak: Qdot = UA * (32 - 4) = 0.54 * 28 = 15.12 W",
+    "Journey energy: Q = 15.12 * 28800 = 435456 J = 435 kJ",
+    "Ice melted: m_melt = 435456 / 334000 = 1.30 kg",
+    "Reserve fraction: R = (2.00 - 1.30) / 2.00 = 0.348 = 34.8 percent",
+    "Reserve time: t_res = 0.70 * 334000 / 15.12 = 15463 s = 4.3 h",
+    "Warm payload cost: Q_payload = 0.80 * 3000 * 20 = 48000 J = 48 kJ",
+    "Unconditioned pack sensible store: Q_sens = 2.00 * 2100 * 18 = 75600 J = 75.6 kJ"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "vaccine cold box",
+    "cardboard and newspaper insulation",
+    "latent heat reserve",
+    "ice melt fraction",
+    "thermal conduction",
+    "cold chain audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:23:00Z",
+  "references": [
+    {
+      "authors": "Fahrni, M. L.; Ismail, I. A.-N.; Refi, D. M.; Almeman, A.; Yaakob, N. C.; Saman, K. M.; Mansor, N. F.; Noordin, N.; Babar, Z.-U.-D.",
+      "database": "biomed central",
+      "source": "Journal of Pharmaceutical Policy and Practice",
+      "source_site": "https://jpharmhealthservres.biomedcentral.com/",
+      "title": "Management of COVID-19 vaccines cold chain logistics: a scoping review",
+      "url": "https://doi.org/10.1186/s40545-022-00411-5",
+      "year": 2022
+    },
+    {
+      "authors": "Matthias, D. M.; Robertson, J.; Garrison, M. M.; Newland, S.; Nelson, C.",
+      "database": "elsevier",
+      "source": "Vaccine",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Freezing temperatures in the vaccine cold chain: a systematic literature review",
+      "url": "https://doi.org/10.1016/j.vaccine.2007.02.052",
+      "year": 2007
+    },
+    {
+      "authors": "Hanson, C. M.; George, A. M.; Sawadogo, A.; Schreiber, B.",
+      "database": "elsevier",
+      "source": "Vaccine",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Is freezing in the vaccine cold chain an ongoing issue? A literature review",
+      "url": "https://doi.org/10.1016/j.vaccine.2016.09.070",
+      "year": 2017
+    },
+    {
+      "authors": "Devrani, S.; Tiwari, R.; Khan, N.; Sankar, K.; Patil, S.; Sridhar, K.",
+      "database": "elsevier",
+      "source": "Journal of Energy Storage",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Enhancing the insulation capability of a vaccine carrier box: an engineering approach",
+      "url": "https://doi.org/10.1016/j.est.2020.102182",
+      "year": 2021
+    },
+    {
+      "authors": "Bergman, T. L.; Lavine, A. S.; Incropera, F. P.; DeWitt, D. P.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Fundamentals of Heat and Mass Transfer",
+      "url": "https://www.wiley.com/",
+      "year": 2011
+    },
+    {
+      "authors": "Schroeder, D. V.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "An Introduction to Thermal Physics",
+      "url": "https://doi.org/10.1093/oso/9780192895547.001.0001",
+      "year": 2021
+    },
+    {
+      "authors": "Liu, L.; Zhang, X.; Xu, X.; Lin, X.; Zhao, Y.; Zou, L.; Wu, Y.; Zheng, H.",
+      "database": "elsevier",
+      "source": "Renewable Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Development of low-temperature eutectic phase change material with expanded graphite for vaccine cold chain logistics",
+      "url": "https://doi.org/10.1016/j.renene.2021.07.096",
+      "year": 2021
+    },
+    {
+      "authors": "Zhou, X.; Xu, X.; Huang, J.",
+      "database": "nature communications",
+      "source": "Nature Communications",
+      "source_site": "https://www.nature.com/",
+      "title": "Adaptive multi-temperature control for transport and storage containers enabled by phase-change materials",
+      "url": "https://doi.org/10.1038/s41467-023-40988-2",
+      "year": 2023
+    },
+    {
+      "authors": "Bhatt, T.; Jain, N.; Ng, E. Y. K.",
+      "database": "mdpi",
+      "source": "Fluids",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Sustaining vaccine potency in cold chain logistics: numerical analysis of extended cooling duration in glycerol-infused n-tetradecane phase-change materials",
+      "url": "https://doi.org/10.3390/fluids10020032",
+      "year": 2025
+    },
+    {
+      "authors": "Seaman, C. P.; Kahn, A. L.; Kristensen, D.; Steinglass, R.; Spasenoska, D.; Scott, N.; Morgan, C.",
+      "database": "world health organization",
+      "source": "Bulletin of the World Health Organization",
+      "source_site": "https://www.who.int/",
+      "title": "Controlled temperature chain for vaccination in low- and middle-income countries: a realist evidence synthesis",
+      "url": "https://doi.org/10.2471/BLT.21.287696",
+      "year": 2022
+    },
+    {
+      "authors": "Ashok, A.; Brison, M.; LeTallec, Y.",
+      "database": "elsevier",
+      "source": "Vaccine",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Improving cold chain systems: challenges and solutions",
+      "url": "https://doi.org/10.1016/j.vaccine.2016.08.045",
+      "year": 2017
+    },
+    {
+      "authors": "Zhang, X.; Shi, Q.; Luo, L.; Fan, Y.; Wang, Q.; Jia, G.",
+      "database": "mdpi",
+      "source": "Energies",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Research progress on the phase change materials for cold thermal energy storage",
+      "url": "https://doi.org/10.3390/en14248233",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A cardboard box lined with newspaper looks too humble for a vaccine journey. It has no compressor, no thermostat and no display on its outer wall. Yet on a long road, such a box may be the only cold space available. Inside it, frozen water packs quietly absorb the heat that leaks through the walls. At arrival, somebody lifts the lid and sees ice still present. Relief follows almost automatically, because solid ice feels like evidence of success. This article asks whether that relief is physically justified. Ice remaining does show that latent reserve was not exhausted. It does not, by itself, show how much reserve remained. Nor does it prove that every vial stayed inside its allowed temperature band. The gap between those two statements is the problem examined here. Cold chain reviews repeatedly stress that transport is a chain of custody and temperature together [1]. A box can therefore pass a casual visual check while hiding a thin physical margin.\n\nThe distinction matters because vaccine damage is not always visible after the event. Heat exposure can reduce potency without changing the appearance of a vial. Freezing can also damage freeze sensitive products, especially adsorbed formulations. Systematic reviews found accidental freezing across many segments of distribution [2]. A later review concluded that exposure below recommended ranges remained a continuing issue [3]. Those findings warn against treating colder as automatically safer. A pack taken straight from a deep freezer carries extra sensible cold. That extra cold can help the energy account while threatening nearby vials. Conditioning packs near zero degrees sacrifices some reserve for safety. Any honest audit must therefore count both sides of the ledger. It must ask how much ice melted, and also where the coldest surfaces were. It must ask how warm the top layer became, and also how long the box could have waited.\n\nEngineering studies of vaccine carriers show that insulation geometry changes retention time materially [4]. Better walls slow heat entry, but they do not create cold. The cold itself is stored mainly as latent heat in the frozen packs. While ice and water coexist, much of the incoming energy melts ice instead of raising temperature. That plateau is the physical reason a passive box can work for hours. It is also the reason arrival temperature can look calm near the end of reserve. A payload may still read seven degrees shortly before the last ice disappears. After that point, the same heat leak warms water, vials and packaging directly. Temperature then climbs on a time constant set by heat capacity and wall conductance. The transition is not a gentle continuation of the plateau. It is a change of regime, and audits should name it clearly.\n\nThis article develops that idea into a simple reserve audit. The scenario is invented and composite, and no real vaccine shipment is described. A cardboard and newspaper cold box travels for eight hours on a warm road. The ambient temperature is thirty two degrees Celsius in the base case. Two kilograms of conditioned ice protect a modest payload of vials and packaging. The wall is represented by one effective area, thickness and thermal conductivity. That simplification is deliberate, because the aim is a checkable account rather than a simulation portrait. Every input is declared, and every result can be recomputed by hand. Sensitivity cases then compress the newspaper, wet it, add sunlight or delay arrival. Each case asks the same question in a different physical costume. How much latent reserve survives, and how much extra time would that reserve buy?\n\nThe contribution claimed here is a change of arrival question. Instead of asking only whether ice remains, the audit asks for a melt fraction. It also asks for reserve time at the arrival heat leak rate. A box with thirty five percent reserve can tolerate a meaningful delay. A box with five percent reserve may have arrived cold by luck and timing. Both boxes contain ice, but they do not deserve the same operational confidence. The novel element is not the heat equation, which is classical. The new approach is to report passive transport performance as reserve, delay tolerance and freeze exposure together. That triple report fits the physics of a melting pack better than a single temperature reading. It also fits the practical moment when a driver opens the lid at a clinic door.\n\nSeveral cautions frame the argument from the start. This is a theoretical audit, not a packing instruction for real vaccines. Real products have labels, validated shippers, monitors and local procedures that govern practice. Nothing here should override manufacturer guidance or immunisation programme rules. The invented box is a teaching model for sustainable thermal systems. It connects a familiar material, newspaper, with conduction and phase change. It also shows why improvised insulation deserves respect and suspicion at once. Newspaper traps air and slows conduction when dry and lofted. The same newspaper loses much of that virtue when compressed or wet. Cardboard gives shape and some resistance, but seams and lids leak heat and air. Averages hide those local paths, so the model must be read as an account with declared uncertainty. With those limits stated, the numbers can still teach a sharp lesson.\n\nA classroom can use this box to make thermodynamics visible without expensive equipment. Students can weigh packs before and after a simulated journey. They can compare dry newspaper with compressed or damp newspaper under the same lamp. They can plot melt fraction against time instead of guessing from touch. Such exercises connect sustainable materials with measurement discipline. They also teach that a successful endpoint can hide a weak process. That lesson travels well beyond vaccine transport. Food delivery, medicine storage and emergency relief all face the same reserve question. In each setting, the buffer that remains at arrival predicts tolerance for the next delay. Naming that buffer in kilograms, percent and hours gives a team a shared language. It replaces vague reassurance with quantities that can be improved deliberately."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Heat conduction through a flat wall follows a compact and unforgiving rule. The heat rate grows with area and temperature difference, and falls with thickness. Thermal conductivity summarises how readily the wall material carries energy. Standard heat transfer texts derive this relation from Fourier conduction and surface resistances [5]. For a composite wall, each layer adds thermal resistance in series. Cardboard, trapped air, newspaper sheets and boundary films all contribute something. A single effective conductivity is therefore a modelling choice, not a material constant. It is useful when the goal is comparing scenarios under declared assumptions. It becomes misleading when quoted as if newspaper had one universal value. Moisture, compression, air gaps and ageing can move the effective value substantially. The audit keeps that warning attached to every sensitivity result that follows.\n\nThermal physics explains why melting ice is such a generous energy store [6]. At the melting point, added energy changes molecular arrangement rather than average kinetic energy. Water has a latent heat of fusion near 334 kilojoules per kilogram. Warming liquid water by one degree needs only about 4.186 kilojoules per kilogram. Melting one kilogram of ice therefore absorbs roughly eighty times that amount. This ratio is the quiet engine of every passive cold box. It also explains why a small loss of ice mass can represent a large energy flow. A pack that loses three hundred grams of ice has absorbed about one hundred kilojoules. Judging that loss by eye is difficult, especially inside an opaque sealed pack. Weighing, marking or logger data would tell a firmer story than appearance.\n\nPhase change materials designed for vaccine temperatures try to improve on plain ice. One eutectic composite was reported with a transition near 2.08 degrees Celsius [7]. Its latent heat was about 189 kilojoules per kilogram in that study. Such a material melts inside the desired band instead of at zero degrees. That placement can reduce freeze risk near vials. The trade off is lower latent heat per kilogram than water ice. More mass may therefore be needed for the same journey energy. Adaptive containers using phase transitions show the same design tension in another form [8]. Temperature placement, latent capacity, conductivity and mass must be optimised together. A material that melts at the perfect temperature can still run out too soon. Reserve accounting catches that failure mode before a journey begins.\n\nNumerical cold box studies make the end of melting especially visible. In one vaccine logistics model, air temperature crossed eight degrees shortly after full melting [9]. That behaviour matches the regime change described in the introduction. While phase change continues, temperature is buffered by latent absorption. Once the buffer is gone, sensible warming takes over with much smaller heat capacity. The exact crossing time depends on geometry, pack placement and internal convection. Still, the qualitative cliff is robust across passive designs. This is why reserve fraction deserves reporting alongside arrival temperature. Two shipments can share an arrival reading and face very different delay risks. The one with unmelted phase change material still owns a buffer. The other is already spending sensible heat capacity on a warming slope.\n\nInternal temperature is not uniform inside a real box. Cold air sinks, warm air collects near the lid, and packs create local cold zones. Vials touching a frozen pack can be far colder than vials near the top. A single sensor therefore samples a position, not the whole payload. Reviews of freezing exposure emphasise that distribution segments differ in risk [2]. Transport adds vibration, tilting, sunlight on one face and repeated handling. Those effects move packs and change contact paths during the journey. A lumped model cannot resolve that spatial story. It can still bound the total energy that entered the box. Energy accounting and spatial monitoring answer different questions, and both are needed. Confusing one for the other is a recurring cold chain error.\n\nSurface effects add another path that simple conduction can miss. Sunlight warms the outer cardboard above ambient air temperature. The wall then sees a larger effective temperature difference than a weather report suggests. Shade, reflective covering and vehicle placement can matter as much as extra newspaper. Wind can cool a hot outer surface or strip heat from a cold one, depending on conditions. Rain can wet cardboard and raise conductivity while adding evaporative effects. These are not decorative details in a long road journey. They enter the same energy ledger as wall conduction. The audit represents strong sun as an added six watt load. That number is declared and composite, not a universal solar constant for boxes. Its purpose is to show how a modest extra power consumes reserve over hours.\n\nFinally, time itself must be integrated rather than guessed from a single ambient reading. Heat leak depends on the temperature difference at each moment. A cool morning and a hot afternoon do not cancel in a simple visual memory. Degree hours give a cleaner account of exposure. Multiplying wall conductance by integrated temperature difference yields journey energy. Delays are dangerous because they add degree hours at whatever ambient then prevails. A two hour delay in shade differs from two hours on hot tarmac. Reserve time should therefore be quoted at a stated arrival condition. Without that condition, extra hours are an incomplete promise. The approach section now turns these principles into a declared calculation protocol.\n\nThermal resistance also explains why seams deserve disproportionate attention. A narrow gap at the lid can bypass much of the wall insulation. Warm air entering through that gap carries sensible heat and moisture together. Moisture condensing inside cold newspaper releases latent heat of condensation. That release warms the wall while also wetting the fibres. Wet fibres then conduct better, inviting still more heat entry. The feedback is modest in a single journey but directionally unfriendly. Tape, overlapping flaps and a tight inner liner can interrupt that path. Those details rarely appear in a simple conductance calculation. They appear instead as a higher effective conductivity than the material alone would suggest. Sensitivity cases are the honest way to carry such imperfections in a lumped audit. They show how much reserve a plausible defect can consume before anyone notices."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit using a declared invented composite dataset. No vaccine, box, road or clinic was measured for this article. No temperature logger was deployed, and no shipment was followed. The data are chosen to be plausible, round and easy to recompute. That choice follows the article type and keeps the arithmetic transparent. The method has five steps, each stated before results are discussed. First, the base box geometry and wall properties are fixed. Second, the steady heat leak is computed from conductance and temperature difference. Third, journey energy is integrated over eight hours. Fourth, that energy is converted into melted ice mass and reserve fraction. Fifth, sensitivity cases vary one condition at a time. Criteria for concern are declared as audit proposals, not official standards.\n\nThe base box has an effective wall area of 0.60 square metres. Its insulation thickness is 0.050 metres of lofted newspaper and cardboard. The effective thermal conductivity is 0.045 watts per metre kelvin when dry. These values give a wall conductance of 0.54 watts per kelvin. Ambient temperature is thirty two degrees Celsius in the base journey. Mean interior temperature for the leak calculation is four degrees Celsius. The difference is therefore twenty eight kelvin. Multiplying conductance by that difference gives 15.12 watts. That power seems small beside a household appliance. Over eight hours, however, it delivers about 435 kilojoules into the box. Small powers become large energies when a road journey lasts all day. This multiplication is the first discipline the audit imposes.\n\nThe cold store is two kilograms of water ice in sealed packs. Packs are conditioned, meaning their surfaces are near zero degrees at loading. Latent heat is taken as 334 kilojoules per kilogram. Total latent capacity is therefore 668 kilojoules. Payload mass is 0.80 kilograms of vials, cartons and cushioning. Its effective specific heat is taken as 3.0 kilojoules per kilogram kelvin. In the base case the payload enters already cold at five degrees. A separate case loads it warm at twenty five degrees. That contrast shows why precooling belongs in the energy account. Cooling the payload inside the box spends ice that the road was supposed to spend. Good preparation moves that cost to a refrigerator before departure.\n\nReserve fraction is defined as unmelted latent capacity divided by initial latent capacity. Melted mass is journey energy divided by latent heat per kilogram. Reserve time is remaining latent energy divided by heat leak at arrival conditions. These definitions are simple enough for a notebook margin. They also force the reporter to state ambient temperature and wall condition. A reserve of thirty five percent means different hours in shade and in sun. The audit therefore reports fraction and time together. As a proposed teaching criterion, reserve below twenty five percent is called thin. Reserve below ten percent is called fragile, even if ice remains visible. These thresholds are not programme rules and must not be quoted as such. They are explicit audit flags chosen to start a conversation before failure.\n\nSensitivity cases were selected to represent ordinary road insults. Compression reduces insulation thickness from five centimetres to three. Wetting raises effective conductivity by sixty percent. Strong sun adds six watts to the base leak. A hotter day raises ambient temperature to thirty eight degrees. A delay adds two hours at thirty four degrees after the planned arrival. Half ice tests the common temptation to save weight or freezer space. Extra newspaper raises thickness to seven centimetres. A phase change pack melting near five degrees tests temperature placement against capacity. Unconditioned packs from minus eighteen degrees test the freeze safety trade off. Each case changes one declared input while holding the others at base values.\n\nComparison with published work is used only for plausibility, not calibration. Carrier design studies report retention improvements when insulation and phase change placement improve [4]. Cold chain logistics reviews describe monitoring, handling and equipment as joint determinants [1]. Controlled temperature chain evidence likewise depends on product, procedure and context [10]. Improving a cold chain system is therefore broader than choosing a thicker wall [11]. Phase change reviews for cold storage confirm the central role of latent capacity [12]. Those sources keep the invented scenario honest about what a model cannot prove. They do not validate the specific newspaper conductivity chosen here. That value remains a declared assumption with sensitivity cases around it. Readers who dislike the value can substitute their own and repeat the account.\n\nUncertainty is handled by ranges rather than false precision. Conductivity, area and interior mean temperature are the least certain inputs. A twenty percent error in conductance changes journey energy by about eighty seven kilojoules. That error alone moves melted ice by roughly 0.26 kilograms. Reserve fraction would shift by about thirteen percentage points. The audit therefore avoids claiming that thirty five percent is a measured fact. It is the result of stated inputs, useful for comparing cases consistently. Relative ordering is more robust than the exact percentage. Compression, wetting, sun and delay all consume reserve in the same direction. Extra dry thickness and more ice restore reserve in the opposite direction. That ordering survives reasonable changes in the base assumptions.\n\nExclusion rules also belong in the protocol. The model excludes chemical degradation kinetics for any specific vaccine. It excludes vial breakage, theft, vehicle breakdown and human error beyond delay. It excludes detailed airflow, radiation exchange inside the box and pack geometry. Those exclusions are not claims that such effects are small in practice. They mark the boundary of what this energy audit can say. A result inside the boundary should not be stretched outside it. In particular, reserve fraction cannot certify potency. It can only show whether the thermal buffer was nearly exhausted. Temperature records and product guidance remain necessary for disposition decisions. With that boundary clear, the development section can discuss the numbers without overclaiming.\n\nA final protocol choice concerns rounding and reporting precision. Inputs are given to two or three significant figures at most. Results are reported to a similar precision, never to spurious exactness. Reserve fraction is quoted to one decimal place for comparison between cases. That decimal should not be read as measurement accuracy. It is arithmetic consistency under shared assumptions. When cases are compared, the same rounding rule applies to all of them. Differences larger than a few percentage points are treated as meaningful. Smaller differences are treated as ties within model uncertainty. This convention prevents overreading tiny changes in thickness or ambient temperature. It also keeps attention on interventions that move reserve by hours, not minutes."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base result is reassuring, but only within its declared conditions. Heat leak is 15.12 watts for eight hours, giving 435 kilojoules of incoming energy. That energy melts 1.30 kilograms of the two kilogram ice store. Remaining ice is 0.70 kilograms, or 34.8 percent of the initial latent capacity. At the same leak rate, that reserve buys about 4.3 additional hours. A driver arriving on schedule therefore has a real margin, not merely a cold feeling. The box could wait through a clinic queue or a modest detour. It could not wait indefinitely, and the margin is smaller than the full ice store suggests. Almost two thirds of the buffer was spent doing the planned journey. Reporting only that ice remained would hide how much work the ice had done.\n\nWarm payload loading spends reserve before the wheels turn. Cooling 0.80 kilograms of payload from twenty five to five degrees needs 48 kilojoules. That is equivalent to melting another 0.14 kilograms of ice. Reserve falls from 34.8 percent to about 27.6 percent. The journey still succeeds in the model, but delay tolerance shrinks by nearly an hour. This result shows why preparation is part of transport physics. A refrigerator at the depot can pay the cooling cost with electricity. If it does not, the ice pays instead, silently and in advance. The same logic applies to a warm box interior and warm cushioning. Precooling the empty box is not fussiness. It is reserve protection measured in tenths of a kilogram of ice.\n\nSunlight is a quieter thief than a hot afternoon. Adding six watts of solar load raises total leak to 21.12 watts. Journey energy becomes about 608 kilojoules over eight hours. Melted ice rises to 1.82 kilograms, leaving only 0.18 kilograms. Reserve fraction collapses to about 8.9 percent, inside the fragile band. Yet the lid would still open on visible ice. That contrast is the central warning of this audit. A shaded box and a sun baked box can both arrive with ice present. Their remaining delay tolerance differs by several hours. Vehicle placement, a light coloured cover and parking shade are therefore thermal interventions. They cost little compared with replacing a shipment or repeating a vaccination session.\n\nA hotter ambient day is serious but less dramatic than direct sun in this model. At thirty eight degrees, temperature difference rises to thirty four kelvin. Heat leak becomes 18.36 watts and journey energy about 529 kilojoules. Melted ice is 1.58 kilograms, leaving a reserve near 20.8 percent. That reserve buys roughly 2.1 hours at the same hot condition. The audit flag would call this thin rather than fragile. Operationally, it argues for earlier departure, more ice or better shade. It does not argue for panic if arrival is on time and records are sound. Numbers allow proportionate responses instead of binary comfort or alarm. That proportionality is one reason to compute reserve rather than merely observe ice.\n\nCompression attacks the wall where newspaper is weakest. Reducing thickness to three centimetres raises conductance to 0.90 watts per kelvin. Heat leak becomes 25.2 watts at the base temperature difference. The full latent store is exhausted after about 7.36 hours. The box then spends roughly thirty eight minutes in sensible warming before arrival. Using meltwater and payload heat capacity, arrival temperature is estimated near 9.7 degrees. That estimate is approximate, because internal gradients are not resolved. Its message is still clear enough for an audit. Sitting on the box, strapping it tightly or packing it under luggage can erase the margin. Loft is not wasted space in fibrous insulation. Loft is the trapped air that makes newspaper useful at all.\n\nWetting produces a subtler and more instructive failure. Raising conductivity by sixty percent gives a conductance of 0.864 watts per kelvin. Heat leak becomes about 24.2 watts, and ice is exhausted near 7.67 hours. Only about twenty minutes of sensible warming remain before the eight hour arrival. Estimated payload temperature is then near 7.5 degrees, still below eight. A temperature check at arrival could therefore look acceptable. Reserve, however, is exactly zero, and any further delay warms the payload directly. This case separates temperature success from margin success. It also warns against judging insulation by a single endpoint reading. Rain, condensation or a leaking pack can prepare a failure that arrival timing barely conceals.\n\nDelay converts reserve into a clock that everyone can understand. Two extra hours at thirty four degrees add about 117 kilojoules of heat. That melts another 0.35 kilograms of ice beyond the base journey. Reserve falls from 0.70 to about 0.35 kilograms, near 17.3 percent. The shipment still has ice, but its remaining tolerance is roughly halved. If the same delay occurred in strong sun, reserve would nearly vanish. Planning should therefore state delay tolerance at a named condition. Saying the box lasts twelve hours is incomplete without ambient and shade assumptions. The base hold time to full melting is about 12.3 hours. That headline number flatters the journey if the last hours are hotter than the first. Degree hours keep the promise honest.\n\nExtra dry newspaper is the cheapest repair in the sensitivity set. Increasing thickness to seven centimetres lowers conductance to about 0.386 watts per kelvin. Heat leak falls to 10.8 watts, and journey energy to about 311 kilojoules. Melted ice is 0.93 kilograms, leaving a reserve near 53.5 percent. Hold time to full melting rises to about 17.2 hours at base conditions. The cost is bulk, and bulk can invite compression in a crowded vehicle. Design must protect loft with a rigid outer shell or spacer. Otherwise the added layers may be squeezed back to the base case. Sustainable materials still need mechanical respect. A humble material performs only when its structure survives the road.\n\nHalf ice shows why saving weight can be false economy. One kilogram of ice holds 334 kilojoules of latent capacity. At the base leak it melts completely after about 6.14 hours. Nearly two hours of sensible warming follow before arrival. Estimated payload temperature reaches roughly sixteen degrees in the lumped model. Real gradients would make some vials warmer and others cooler. No plausible gradient rescues the shipment as a whole. The energy simply is not there to absorb the journey load. This case also exposes a reporting trap in short tests. A half ice box may look excellent after three hours. Extrapolating that early calm to eight hours ignores the coming regime change. Reserve accounting prevents that extrapolation error.\n\nPhase change packs melting near five degrees offer elegance with a capacity bill. Suppose such a pack stores 180 kilojoules per kilogram, below water ice. Two kilograms then hold only 360 kilojoules of latent capacity. With interior near five degrees, heat leak is about 14.58 watts. Full melting arrives after roughly 6.86 hours, before the journey ends. Matching the eight hour load would need about 2.33 kilograms with zero reserve. Keeping a thirty five percent reserve would need about 3.59 kilograms. Those masses may still be worthwhile if freeze risk falls sharply. The point is that temperature placement does not repeal energy conservation. Published eutectic materials show the same trade between transition point and latent heat [7]. Designers must buy both placement and capacity.\n\nUnconditioned packs present the opposite temptation. Ice at minus eighteen degrees must warm to zero before melting begins. Two kilograms warming through eighteen kelvin absorb about 75.6 kilojoules. That sensible store equals about eleven percent of the latent capacity. It could extend hold time by roughly 1.4 hours at base leak. The cost is a surface far below freezing next to the payload. Freeze sensitive vaccines can be damaged by exactly that contact [3]. Conditioning packs is therefore not wasted cold. It is a deliberate purchase of spatial safety with energy currency. Audits should record pack conditioning as part of the thermal design. A longer hold time bought by freezing risk is not an improvement.\n\nLid openings, by contrast, are smaller in this account than folklore suggests. Exchanging half the internal air might add only about a kilojoule of sensible heat. Condensing a fraction of a gram of moisture adds a similar amount. Ten brief openings might melt roughly 0.04 kilograms of ice. That is not negligible, but it is minor beside sun or compression. Long openings are different, because they expose cold surfaces and invite warm air circulation. Handling vials with warm hands also adds local heat not counted here. The lesson is proportion, not permission to leave the lid open. Brief, planned access is less dangerous than a crushed or sunlit wall. Audits should spend attention where the joules actually are.\n\nThe results support a three part arrival report. First, estimate melt fraction from pack mass, marked fill lines or a simple scale where feasible. Second, convert remaining reserve into delay time at the arrival ambient and shade condition. Third, record freeze exposure evidence, including pack conditioning and any freeze indicator. Temperature logger data remain the record of what vials experienced. Reserve data explain how close the system came to losing its buffer. Together they distinguish a robust arrival from a lucky one. That distinction can guide the next journey rather than merely judge the last. More ice, thicker dry loft, shade or earlier departure can be chosen by cost per reserve hour. Physics thus becomes a planning tool instead of a post hoc excuse.\n\nThese findings align with carrier studies where retention improved through geometry and insulation rather than wishful loading [4]. They also echo numerical work showing rapid warming once phase change is exhausted [9]. Logistics reviews add the organisational half of the same story [1]. A reserve report gives that organisation a number to act on before departure. If reserve is thin, the team can add ice, improve shade or split the load. If reserve is fragile, postponing departure may protect more doses than hurrying. Decisions made with reserve visible are calmer than decisions made after a warm arrival. The audit therefore serves planning, training and review with one shared account. It does not replace validated equipment where such equipment is available. It explains, in joules and hours, why validated equipment earns its cost."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this audit was to test a familiar arrival judgement. Ice still visible in a cardboard and newspaper vaccine cold box does not prove a comfortable margin. The method used declared composite inputs and latent heat accounting over eight hours. Results gave a base reserve of 34.8 percent and about 4.3 extra hours. Sun, compression, wetting, warm loading and delay each consumed that reserve in measurable ways. A wet wall could even arrive below eight degrees with no reserve left. The conclusion is therefore practical as well as physical. Report melt fraction, reserve time and freeze exposure together at arrival. That triple report turns a reassuring glance into evidence for the next journey. It also respects the real physics of melting ice, where calm temperature can hide a nearly spent buffer. Sustainable thermal design begins with that honesty, whether the insulation is newspaper or an engineered panel.\n\nThe cardboard and newspaper box also carries a sustainability lesson. Local, recyclable insulation can perform respectably when it stays dry, lofted and shaded. Its weakness is variability, because handmade walls differ from journey to journey. Reserve accounting makes that variability visible instead of romanticising it. A team can keep the material and still demand a measured margin. That combination respects both resource limits and vaccine safety. It refuses the false choice between improvisation and rigour. Where better shippers exist, they should be used and monitored. Where they do not, physics still offers a disciplined way to judge risk. Melt fraction, reserve time and freeze exposure form that discipline in miniature. They ask what the ice spent, what it kept and what it threatened.\n\nFuture work could test these predictions with water filled dummy vials and temperature loggers. Such a test would measure effective conductivity for real newspaper assemblies. It would also map top to bottom gradients during sun and compression cases. Pack weighing before and after travel would validate melt fraction directly. Those measurements would turn this composite audit into a calibrated local tool. Until then, the declared calculation stands as a transparent teaching model. Its central claim does not depend on one exact conductivity value. Remaining ice must be quantified before it can reassure anyone. A cold box earns trust by the reserve it still holds at arrival, not by the cold it merely feels like when the lid is lifted.\n\nOne sentence can carry the whole audit into daily practice. Do not ask only whether the box is still cold, ask how much cold it has left. That question respects the ice as a finite store rather than a symbol. It prompts shade before departure, dry loft during packing and honest timing on the road. It also prompts humility when reserve is thin, because luck is not a cold chain. Vaccines deserve the margin that arithmetic can defend. Newspaper and cardboard can contribute to that margin when their limits are counted. Latent heat does the quiet work, and reserve accounting makes that work visible. Arrival then becomes a measurement moment, not merely a moment of relief. The next journey can then start from evidence rather than hope. Extra ice, thicker dry newspaper, a shaded corner of the vehicle or an earlier departure each buys reserve at a known price. Choosing among them becomes planning, not guessing. That is the modest but real contribution of counting melted ice. Reserve, honestly counted, is the margin that protects every vial inside."
+    }
+  ],
+  "slug": "cardboard-newspaper-vaccine-cold-box-ice-reserve-arrival-margin-audit-physics",
+  "tables": [
+    {
+      "caption": "Base case energy account for the declared cardboard and newspaper vaccine cold box over eight hours.",
+      "rows": [
+        [
+          "Quantity",
+          "Value",
+          "Meaning"
+        ],
+        [
+          "Wall conductance",
+          "0.54 W/K",
+          "Heat leak per kelvin of difference"
+        ],
+        [
+          "Base heat leak",
+          "15.12 W",
+          "Power entering through the wall"
+        ],
+        [
+          "Journey energy",
+          "435 kJ",
+          "Energy absorbed during eight hours"
+        ],
+        [
+          "Ice melted",
+          "1.30 kg",
+          "Latent store spent on the journey"
+        ],
+        [
+          "Ice remaining",
+          "0.70 kg",
+          "Reserve still solid at arrival"
+        ],
+        [
+          "Reserve fraction",
+          "34.8 percent",
+          "Share of latent capacity unspent"
+        ],
+        [
+          "Extra time at base leak",
+          "4.3 h",
+          "Delay tolerance before full melting"
+        ]
+      ],
+      "source": "Computed from area 0.60 m2, thickness 0.050 m, conductivity 0.045 W/mK, ambient 32 C, interior 4 C, ice 2.00 kg and latent heat 334 kJ/kg."
+    },
+    {
+      "caption": "Sensitivity of ice reserve to one changed condition at a time in the declared composite journey.",
+      "rows": [
+        [
+          "Scenario",
+          "Ice remaining",
+          "Reserve reading"
+        ],
+        [
+          "Base case",
+          "0.70 kg",
+          "34.8 percent reserve"
+        ],
+        [
+          "Warm payload loading",
+          "0.55 kg",
+          "27.6 percent reserve"
+        ],
+        [
+          "Strong sun, plus 6 W",
+          "0.18 kg",
+          "8.9 percent, fragile"
+        ],
+        [
+          "Ambient 38 C",
+          "0.42 kg",
+          "20.8 percent, thin"
+        ],
+        [
+          "Two hour delay at 34 C",
+          "0.35 kg",
+          "17.3 percent, thin"
+        ],
+        [
+          "Extra newspaper, 7 cm",
+          "1.07 kg",
+          "53.5 percent reserve"
+        ],
+        [
+          "Compressed wall, 3 cm",
+          "0 kg",
+          "Melted at 7.36 h, near 9.7 C at arrival"
+        ],
+        [
+          "Wet wall, conductivity plus 60 percent",
+          "0 kg",
+          "Melted at 7.67 h, near 7.5 C at arrival"
+        ],
+        [
+          "Half ice, 1.00 kg",
+          "0 kg",
+          "Melted at 6.14 h, near 16 C at arrival"
+        ]
+      ],
+      "source": "Computed one change at a time from the base case; negative reserve is reported as full melting time and estimated arrival temperature."
+    }
+  ],
+  "title": "Ice Still in the Box Is Not a Margin: Latent-Heat Reserve in a Cardboard and Newspaper Vaccine Cold Box"
+}

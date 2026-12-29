@@ -1,0 +1,264 @@
+{
+  "abstract": "A backyard solar box cooker often carries one aluminium foil reflector flap. Cooks are told to face the shiny side toward the sun. The objective of this article is to audit that advice for rice. The method is a declared invented composite energy balance. It separates total foil reflectivity from intercepted reflected power. Both foil sides keep total reflectivity 0.86 in the base case. The shiny side sends a larger specular share toward the aperture. The dull side scatters more reflected light away from the box. Results show absorbed power of 119.4 W with the shiny side out. The dull side gives 109.2 W under identical sunlight. Rice and water reach 95 C in 39.9 minutes in the first case. They need 45.2 minutes in the second case. The 5.3 minute gap equals a 13.3 percent longer wait. Cloud, wind loss and load mass can each outweigh that gap. The conclusion is narrow and practical for school and home cookers. Shiny side out helps through direction, not through extra total reflection. Flat, clean, well aimed foil matters more than the label alone.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the cooker, foil, rice and backyard are a declared invented composite teaching scenario, and no real product was tested.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Direct absorbed power: P_direct = 850 * 0.30 * 0.80 * 0.45 = 91.8 W",
+    "Shiny reflected power: P_ref = 850 * 0.30 * 0.86 * 0.35 * 0.80 * 0.45 = 27.6 W",
+    "Dull reflected power: P_ref = 850 * 0.30 * 0.86 * 0.22 * 0.80 * 0.45 = 17.4 W",
+    "Total absorbed power: P_abs = 91.8 + 27.6 = 119.4 W shiny; 91.8 + 17.4 = 109.2 W dull",
+    "Load heat capacity: C = 2512 + 608 + 300 = 3420 J/K; energy to 95 C: Q = 3420 * 63 = 215460 J",
+    "Heat loss at 95 C: P_loss = 0.85 * 63 = 53.6 W; net power 65.9 W shiny and 55.6 W dull",
+    "Time to target: t = -(3420 / 0.85) * ln(1 - 0.85 * 63 / P_abs) = 39.9 min shiny and 45.2 min dull"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "solar box cooker",
+    "aluminium foil reflector",
+    "specular reflection",
+    "diffuse reflection",
+    "rice cooking",
+    "cooking power"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:22:07Z",
+  "references": [
+    {
+      "authors": "Pozzobon, V.; Levasseur, W.",
+      "database": "pmc",
+      "source": "Biotechnology Reports",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Household aluminum foil matte and bright side reflectivity measurements: Application to a photobioreactor light concentrator design",
+      "url": "https://doi.org/10.1016/j.btre.2019.e00399",
+      "year": 2020
+    },
+    {
+      "authors": "Wassie, H. M.; Getie, M. Z.; Alem, M. S.; Kotu, T. B.; Salehdress, Z. M.",
+      "database": "pubmed",
+      "source": "Heliyon",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Experimental investigation of the effect of reflectors on thermal performance of box type solar cooker",
+      "url": "https://doi.org/10.1016/j.heliyon.2022.e12324",
+      "year": 2022
+    },
+    {
+      "authors": "Duffie, J. A.; Beckman, W. A.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Solar Engineering of Thermal Processes",
+      "url": "https://www.wiley.com/",
+      "year": 2013
+    },
+    {
+      "authors": "Bergman, T. L.; Lavine, A. S.; Incropera, F. P.; DeWitt, D. P.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Fundamentals of Heat and Mass Transfer",
+      "url": "https://www.wiley.com/",
+      "year": 2011
+    },
+    {
+      "authors": "Funk, P. A.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Evaluating the international standard procedure for testing solar cookers and reporting performance",
+      "url": "https://doi.org/10.1016/S0038-092X(99)00059-6",
+      "year": 2000
+    },
+    {
+      "authors": "Mullick, S. C.; Kandpal, T. C.; Saxena, A. K.",
+      "database": "crossref",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Thermal test procedure for box-type solar cookers",
+      "url": "https://doi.org/10.1016/S0038-092X(87)80021-X",
+      "year": 1987
+    },
+    {
+      "authors": "Panwar, N. L.; Kaushik, S. C.; Kothari, S.",
+      "database": "crossref",
+      "source": "Renewable and Sustainable Energy Reviews",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "State of the art of solar cooking: An overview",
+      "url": "https://doi.org/10.1016/j.rser.2012.03.026",
+      "year": 2012
+    },
+    {
+      "authors": "Guidara, Z.; Souissi, M.; Morgenstern, A.; Maalej, A.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Thermal performance of a solar box cooker with outer reflectors: Numerical study and experimental investigation",
+      "url": "https://doi.org/10.1016/j.solener.2017.09.054",
+      "year": 2017
+    },
+    {
+      "authors": "Lahkar, P. J.; Samdarshi, S. K.",
+      "database": "crossref",
+      "source": "Renewable and Sustainable Energy Reviews",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "A review of the thermal performance parameters of box type solar cookers and identification of their correlations",
+      "url": "https://doi.org/10.1016/j.rser.2010.02.009",
+      "year": 2010
+    },
+    {
+      "authors": "Briffaz, A.; Mestres, C.; Matencio, F.; Pons, B.; Dornier, M.",
+      "database": "elsevier",
+      "source": "Journal of Cereal Science",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Modelling starch phase transitions and water uptake of rice kernels during cooking",
+      "url": "https://doi.org/10.1016/j.jcs.2013.08.001",
+      "year": 2013
+    },
+    {
+      "authors": "Halliday, D.; Resnick, R.; Walker, J.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Fundamentals of Physics",
+      "url": "https://www.wiley.com/",
+      "year": 2021
+    },
+    {
+      "authors": "Schroeder, D. V.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "An Introduction to Thermal Physics",
+      "url": "https://doi.org/10.1093/oso/9780192895547.001.0001",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A solar box cooker in a backyard looks almost too simple. Cardboard, insulation, glass and one black pot do the work. A foil covered flap leans beside the glazed opening. That flap is meant to throw extra sunlight inside. Rice sits in the pot with its cooking water. The cook waits, watches shadows and resists opening the lid. One small question appears before the box is even placed. Which side of the aluminium foil should face the sun? Kitchen advice usually answers without hesitation. The shiny side must face outward, people say. The dull side is treated as the wrong side. This article audits that advice with numbers. It asks how much time the choice can change. It also asks why any difference should exist at all.\n\nThe obvious explanation turns out to be incomplete. Household foil does not reflect more light from its bright face. Measurements with an integrating sphere found equal total reflectivity. Both sides reflected about 86 percent in visible light [1]. The bright side produced the stronger specular component [1]. The matte side produced the stronger diffuse component [1]. That distinction is the heart of the present audit. A cooker aperture is a limited target. Reflected light helps only when geometry sends it there. A mirror like beam can be aimed at that opening. A scattered fan of light partly misses the box. Equal total reflection can therefore give unequal cooking power.\n\nReflectors themselves are known to matter greatly. Experiments compared box cookers with foil and mirror reflectors [2]. Mirror glass reflectors raised efficiency strongly in that study [2]. Rice cooking also finished much sooner with mirror glass [2]. Those results do not settle the foil side question. A mirror differs from foil in flatness and reflectivity. Two faces of one foil sheet differ mainly in direction. The comparison here is therefore deliberately narrower. Sunlight, box, pot, rice and reflector angle stay fixed. Only the outward foil face changes between cases. Any time gap must come from intercepted reflected power.\n\nSolar thermal engineering treats that interception explicitly. Radiation exchange depends on geometry as well as surface properties [3]. A reflector can have excellent reflectivity and poor delivery. Its reflected beam may strike ground, wall or sky. It may also overshoot a small glazed aperture. Conversely, diffuse reflection is not automatically wasted. Some scattered rays still enter a wide opening. Others hit the black interior after one more bounce. The audit therefore uses an intercept fraction. That fraction states how much reflected power reaches the aperture. It is declared, varied and never hidden inside reflectivity.\n\nThe problem addressed here is a common category error. People compare shiny and dull as if they were two materials. They are two finishes of the same aluminium sheet. The contribution of this article is a checkable separation. Total reflectivity stays equal in both base cases. Specular interception changes, and cooking time follows. Sensitivity cases then test how fragile the gap is. Weak sunlight, heat loss and load size receive equal attention. A five minute advantage means little during passing cloud. It may matter when lunch must finish before shade arrives.\n\nThe declared scene is a composite, not a field trial. No real cooker, rice batch or backyard was measured. Every numerical input is stated in the Approach section. Readers can recompute each result from the equations. The target temperature is 95 C for the rice mixture. That target sits below vigorous boiling at sea level. It represents hot, gelatinising rice rather than finished texture. Holding time after reaching 95 C is discussed separately. Food safety and taste need more than one temperature crossing.\n\nThree questions organise the audit from here. First, how much absorbed power does each foil face deliver? Second, how many minutes separate the two rice loads? Third, which ordinary disturbances can erase that separation? The answers are 119.4 W against 109.2 W. The corresponding times are 39.9 and 45.2 minutes. Cloud and wind can each produce larger delays. Those headline values depend on declared intercept fractions. The shiny face intercepts 0.35 of reflected power. The dull face intercepts 0.22 in the base case. Later sections vary both fractions across wide ranges.\n\nThis framing also protects against exaggerated claims. The shiny side does not create energy from appearance. It merely directs a larger share toward the target. A creased shiny sheet can lose that advantage. A carefully aimed dull sheet can recover part of it. Cleanliness, flatness and angle remain practical variables. The audit ranks them beside the familiar shiny rule. Its final advice is therefore conditional, not magical. Face the bright side out, keep it flat, and aim it well.\n\nThe backyard setting matters for how advice travels. A solar cooker is often built from scrap materials. Its reflector may be kitchen foil glued to cardboard. The builder chooses a face in one second. That choice then stays fixed for many lunches. A wrong explanation can survive for years unchallenged. Neighbours copy the visible shiny surface without asking why. Students copy it into school projects the same way. Auditing the reason therefore has teaching value beyond rice. It shows how a correct habit can carry a false theory. The habit says shiny side out [1]. The false theory says shiny reflects more in total [1]. Separating habit from theory is the original contribution here. A novel reading of familiar advice follows from that separation. Direction, not total reflection, does the useful work.\n\nRice is a demanding test load for a small cooker. It needs sustained heat, not a brief temperature spike. Water must enter the grains while starch changes. A pot that reaches 80 C and stalls cooks poorly. Reflector experiments therefore report rice times explicitly [2]. Mirror reflectors finished rice far sooner than foil [2]. That spread warns against treating all reflectors as equal. Surface finish, flatness and aim form one optical chain [3]. Breaking any link weakens delivery to the aperture. The present audit isolates one link in that chain. It holds every other link constant by declaration."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Heat transfer in a box cooker has two linked halves. Optical gains deliver power through the glazing. Thermal losses remove power through walls and cover [4]. The pot contents store the difference as sensible heat. Temperature rises while absorbed power exceeds loss. It levels off when gain and loss become equal. That balance explains both cooking and stagnation. It also explains why small power gaps grow with time. Near the target temperature, net power is already modest. A missing 10 W is then a large fraction. The same 10 W matters less at the cold start.\n\nAbsorbed solar power begins with irradiance and area. The aperture intercepts direct sunlight over its projected area. Glazing transmits only part of that radiation. The pot and black interior absorb only part again. Solar collector theory combines these steps into optical efficiency [3]. Reflectors add a second optical path. Sunlight strikes the flap before reaching the aperture. Reflectivity sets how much power leaves the foil. Geometry sets how much of that power arrives. Transmittance and absorptance then act once more. Multiplying the chain keeps each loss visible.\n\nSpecular and diffuse reflection describe direction after impact. Specular reflection preserves a beam like pattern. The outgoing angle mirrors the incoming angle. Diffuse reflection spreads power over many directions. Real foil shows a mixture of both behaviours. Rolling marks make one face brighter than the other. Integrating sphere measurements separated those components carefully [1]. Total reflectivity was the same for both faces [1]. Specular reflectivity was higher for the bright face [1]. Diffuse reflectivity was higher for the matte face [1]. A cooker audit must respect that measured distinction.\n\nThe intercept fraction translates direction into delivered power. Imagine reflected rays leaving a tilted flap. Some cross the glazed rectangle and enter the box. Others pass beside it or strike the frame. The intercepted share depends on sun position. It also depends on flap angle, size and distance. Creases split one beam into several smaller beams. Each crease facet aims at a slightly different place. Dust and grease reduce reflectivity before geometry acts. Wind can move a light cardboard flap. All these effects sit outside total reflectivity alone.\n\nCooking power is the standard language for comparing cookers. Funk evaluated an international procedure for reporting performance [5]. That procedure expresses performance through cooking power in watts [5]. Standardisation lets different days and places be compared. Mullick and coauthors proposed thermal test procedures earlier [6]. Their figures of merit separated optical gain from heat loss [6]. Reviews still use those ideas to compare box cookers [7]. The present lumped model follows the same separation. Absorbed power plays the optical gain role. The loss coefficient plays the heat loss role.\n\nOuter reflectors can transform a weak box cooker. Guidara and coauthors modelled and tested four outer reflectors [8]. Their first figure of merit doubled with reflectors fitted [8]. Absorber temperature rose from 81.3 C to 133.6 C [8]. Rice cooked in 72 minutes in their experiments [8]. Wassie and coauthors likewise found strong reflector effects [2]. Mirror reflectors boiled 1.5 kg of water in 51 minutes [2]. Foil reflectors performed between none and mirror glass [2]. Those studies justify studying reflector delivery carefully. They do not prove that one foil face reflects more.\n\nHeat loss deserves the same respect as optical gain. Conduction crosses insulation toward the cooler exterior [4]. Convection carries heat from glazing and outer walls [4]. Radiation leaves hot surfaces toward cooler surroundings [4]. A single loss coefficient can summarise these paths. The summary is useful only over a limited range. Wind raises external convection and bends light flaps. Wet insulation conducts more than dry insulation. Gaps around the lid leak warm air directly. Each fault raises the effective loss coefficient. Sensitivity analysis must therefore vary that coefficient.\n\nThe rice load is not plain water in a pot. Grains absorb water while starch gelatinises. Gelatinisation in rice occurs broadly between 60 C and 75 C [9]. Water uptake continues as temperature and time increase [9]. Reaching 95 C does not instantly finish every grain. It marks entry into a hot holding stage. Texture still depends on water ratio and resting. The audit uses temperature crossing as a timing marker. That marker is objective and easy to recompute. It is not a promise of perfect rice.\n\nThermal mass links energy to waiting time. Water dominates the heat capacity of the load. Rice and the steel pot add smaller shares. Heating from 32 C to 95 C needs 215.5 kJ here. Average net power decides how long that takes. Losses grow as the load warms above ambient air. Early minutes therefore heat faster than later minutes. A simple average would hide that curvature. The exponential solution in the Approach keeps it. It also shows why the final degrees are slow. The dull side penalty accumulates mostly near the target.\n\nThree rival explanations can now be stated cleanly. The first says shiny foil reflects more total sunlight. Measurement contradicts that claim for household foil [1]. The second says foil face cannot matter at all. Geometry contradicts that claim for a limited aperture. The third says direction changes intercepted power only. That explanation matches both optics and cooking physics. It predicts a modest, conditional time advantage. It also predicts that aiming can rival face choice. The calculations below test those predictions numerically.\n\nGlazing adds a spectral filter to the optical chain. Glass transmits much visible and near infrared sunlight. It blocks part of the longer wave thermal radiation. That asymmetry helps trap heat inside the box [3]. Reflected sunlight crosses the same glazing as direct sunlight. Its angle of arrival may differ, however. Steep rays reflect more strongly from glass surfaces. A badly aimed flap can lose power at the cover. Intercept fraction in this audit is net of such effects. It counts only power that finally enters usefully. Real design would separate angle losses from scattering losses. The lumped factor keeps the comparison readable.\n\nInsulation and glazing pull in opposite design directions. Thick walls cut conduction but shrink the cooking chamber. Large glazing admits sunlight but loses heat readily [4]. Double glazing reduces loss while trimming transmission slightly. Reflectors compensate by feeding the aperture more power [8]. Reviews treat these as coupled design variables [7]. A foil face change is tiny beside those choices. Yet it is free, instant and reversible. Free improvements deserve accurate sizing, not dismissal. Five minutes saved daily becomes hours across a season. It can also decide whether rice finishes before shade."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite calculation. No cooker was built and no rice was cooked. Inputs represent one plausible sunny backyard scene. Each value is stated before any result appears. Changing an input changes the result transparently. The model is theoretical and intentionally lumped. One temperature describes rice, water and pot together. That simplification suits a timing audit. It cannot resolve hot spots inside the pot. It also cannot resolve temperature layers in the box.\n\nThe aperture area is 0.30 square metres. The foil reflector has the same area. Solar irradiance is 850 W per square metre. Ambient temperature and starting load temperature are 32 C. Glazing transmittance is declared as 0.80. Effective absorptance is declared as 0.45. That effective value covers pot and interior coupling. It is lower than black paint absorptance alone. Some transmitted light strikes insulation and frame. Some absorbed heat never reaches the rice quickly. The audit folds those paths into one factor.\n\nDirect absorbed power follows from four multiplied factors. Irradiance times aperture gives 255 W incident. Transmittance and effective absorptance reduce it further. The result is 91.8 W without any reflector. That value anchors both foil cases. The reflector adds power through a second chain. Incident power on the flap is also 255 W. Total foil reflectivity is 0.86 for both faces. The intercept fraction then separates the cases. Shiny foil intercepts 0.35 of reflected power. Dull foil intercepts 0.22 of reflected power. Glazing and absorption factors apply after interception.\n\nThose intercept fractions are assumptions, not measurements. They encode the specular and diffuse distinction [1]. A flat bright sheet keeps more beam coherence. A matte sheet spreads more power outside the aperture. The chosen gap is large enough to test. Sensitivity cases later narrow and widen it. Readers who distrust 0.35 and 0.22 can substitute values. Equations below show exactly where they enter. No conclusion rests on hiding that choice. The conclusion is stated per unit intercept difference.\n\nReflected absorbed power is 27.6 W for shiny foil. It is 17.4 W for dull foil. Total absorbed power becomes 119.4 W and 109.2 W. The difference is 10.3 W before heat loss. That is 8.6 percent of the shiny total. It is not a doubling of cooker power. Direct sunlight still supplies most absorbed energy. The reflector supplies roughly one quarter at best. Face choice modifies only part of that quarter. Modest expectations are therefore appropriate from the start.\n\nThe load contains 0.25 kg of dry rice. It also contains 0.60 kg of water. The steel pot has a mass of 0.60 kg. Effective heat capacity is declared as 3420 J/K. Water contributes about 2512 J/K of that total. Rice contributes about 608 J/K effectively. The pot contributes about 300 J/K. Their sum rounds to the declared 3420 J/K. Heating through 63 K needs 215.5 kJ. That energy figure ignores evaporation losses. A closed lid makes that omission reasonable here.\n\nHeat loss uses one overall coefficient, UA. Its base value is 0.85 W/K. Loss equals UA times temperature above ambient. At 95 C, the excess temperature is 63 K. Heat loss then reaches 53.6 W. Net power falls to 65.9 W with shiny foil. It falls to 55.6 W with dull foil. The 10.3 W optical gap survives unchanged. Its relative weight grows as net power shrinks. That growth explains the noticeable time difference.\n\nThe temperature equation balances storage, gain and loss. Heat capacity times temperature rate equals net power. Constant irradiance and ambient temperature are assumed. The solution is an exponential approach to stagnation. Time to target follows from inverting that solution. Lahkar and Samdarshi used reference time to 95 C [10]. Their parameter characterised rate of heat supply [10]. This audit adopts the same 95 C marker. It suits rice because gelatinisation starts far below it [9]. Holding after 95 C remains a separate stage.\n\nCooking power is also reported at 50 K excess. Funk standardised cooking power for fair comparison [5]. Mullick figures of merit informed the gain loss split [6]. At 850 W per square metre, net powers are 76.9 W and 66.7 W. Scaling irradiance to 700 gives 63.4 W and 54.9 W. Those scaled values follow the standardisation idea [5]. They are model outputs, not certified test results. No thirty observation regression was performed. The distinction matters for honest reporting.\n\nBasic thermodynamics supports the storage calculation. Heat capacity converts temperature rise into stored energy [11]. Thermal physics likewise links energy, temperature and equilibrium [12]. Radiation, conduction and convection set the loss paths [4]. Solar geometry sets the intercepted optical paths [3]. The audit combines textbook relations with cooker literature. It does not claim a new physical law. Its value lies in separating two confused effects. Total reflectivity and intercepted power receive separate symbols. That separation is the replicable core of the method.\n\nSensitivity cases vary one input at a time. Irradiance takes 600, 700, 850 and 1000 values. Loss coefficient takes 0.60, 0.85 and 1.20 W/K. Heat capacity takes 2600, 3420 and 4300 J/K. Intercept fraction spans 0.18 to 0.40. Reflectivity spans 0.80 to 0.92 for both faces. Target temperature spans 85 C to 100 C. Each case keeps the other base inputs fixed. Tables report shiny and dull times side by side. Differences, not single times, carry the conclusion.\n\nThe procedure followed five explicit steps. Step one selected the catalogue scene and fixed geometry. Step two set selection criteria for every numerical input. Each input needed a declared value and a sensitivity range. Step three compared shiny and dull cases under identical conditions. Step four varied one parameter at a time for analysis. Step five checked every table value against the equations. The sample is one composite cooker, not a field sample. Its data are invented and labelled as such throughout. Source values for reflectivity came from measured foil spectra [1]. Source values for cooking power came from standard procedures [5]. This protocol keeps measurement, assumption and invention separate. Inclusion required a stated physical role for each factor. Exclusion removed evaporation, texture and taste from scope. A final review compared results with reflector experiments [2]. That review checked direction and scale, not exact minutes. The method is therefore replicable with a hand calculator."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base result is clear and modest. Shiny foil delivers 119.4 W of absorbed power. Dull foil delivers 109.2 W under the same sun. Rice reaches 95 C in 39.9 minutes with shiny foil. It reaches 95 C in 45.2 minutes with dull foil. The gap is 5.3 minutes of waiting. Relative to the shiny case, dull foil takes 13.3 percent longer. That percentage sounds larger than the power gap. Net power near the target explains the amplification. Losses consume 53.6 W at 95 C in both cases. Remaining net power is only 65.9 W or 55.6 W.\n\nRemoving the reflector shows its total contribution. Direct absorption alone gives 91.8 W. The rice then needs 58.7 minutes to reach 95 C. Shiny foil saves 18.8 minutes against no reflector. Dull foil still saves 13.5 minutes. Face choice decides only part of the reflector benefit. A dull flap is far better than no flap. Advice should never tell cooks to discard dull foil. It should tell them to flip it when possible. It should also tell them to aim it carefully.\n\nA mirror comparison puts foil in perspective. Suppose reflectivity rises to 0.92 with a mirror. Suppose interception also rises to 0.45. Absorbed power then reaches about 129.8 W. Time to 95 C falls to about 35.7 minutes. That matches the direction of reflector experiments [2]. Mirror glass beat aluminium foil in those tests [2]. Flatness and reflectivity both favoured the mirror. Foil face choice is a smaller, cheaper adjustment. It costs nothing and needs no new material. Its five minute gain is still worth taking.\n\nIntermediate temperatures show where time accumulates. The load reaches 60 C in 14.9 or 16.5 minutes. It reaches 75 C in 24.5 or 27.3 minutes. It reaches 85 C in 31.8 or 35.7 minutes. Gaps grow from 1.6 to 3.9 minutes across those marks. Gelatinisation begins within that warming interval [9]. Grains therefore start changing before the final gap forms. A cook checking texture early sees similar progress. The difference becomes obvious only near serving time. That pattern can make the shiny rule feel exaggerated. Early similarity hides late divergence in net power.\n\nIrradiance changes the gap more than face choice alone. At 600 W per square metre, times are 67.6 and 79.6 minutes. The dull penalty grows to 12.0 minutes. At 700, times are 52.7 and 60.7 minutes. The penalty is 8.0 minutes there. At 1000, times fall to 32.2 and 36.2 minutes. The penalty shrinks to 4.0 minutes. Weak sun makes every intercepted watt precious. It also stretches exposure to passing cloud. Starting earlier protects lunch more than flipping foil. Still, flipping foil helps most exactly then.\n\nHeat loss has a similar amplifying effect. With UA at 0.60 W/K, times are 36.2 and 40.4 minutes. The gap is 4.2 minutes in a tight box. With UA at 1.20 W/K, times are 47.6 and 56.0 minutes. The gap grows to 8.4 minutes. Wind, lid gaps and thin insulation raise UA. Sealing the box therefore protects the reflector gain. Guidara reflectors raised optical efficiency markedly [8]. Poor insulation can waste part of that improvement. Optical and thermal design must advance together [7].\n\nLoad size scales both times almost proportionally. A lighter load at 2600 J/K needs 30.3 or 34.4 minutes. The gap is 4.1 minutes for that small pot. A heavier load at 4300 J/K needs 50.2 or 56.9 minutes. The gap grows to 6.7 minutes. More rice makes the foil decision more visible. It does not change the underlying power difference. Cooking for a family magnifies small efficiencies. Cooking one portion hides them in daily variation. Reports should state load mass beside any time claim. Funk standardisation exists for exactly that reason [5].\n\nIntercept fraction is the most uncertain input. If dull interception rises to 0.26, time falls to 43.4 minutes. The gap against shiny foil shrinks to 3.5 minutes. If dull interception falls to 0.18, time rises to 47.2 minutes. The gap grows to 7.3 minutes. If shiny interception reaches 0.40, time falls to 38.2 minutes. Careful aiming can therefore beat face choice alone. A creased shiny sheet may intercept only 0.26. It would then match a well aimed dull sheet. Flatness is not cosmetic in this system. It is an optical specification written in cardboard.\n\nTotal reflectivity uncertainty matters less than direction. At reflectivity 0.80, times are 40.8 and 46.0 minutes. At reflectivity 0.92, times are 39.0 and 44.5 minutes. Both faces move together across that range. Their gap stays near five minutes throughout. That stability supports the central interpretation. The audit does not need reflectivity to differ by face. Measured equality of total reflectivity is respected [1]. Only the angular distribution changes between cases. Dust that lowers reflectivity hurts both faces equally. Cleaning the foil remains worthwhile either way.\n\nReflector size offers another comparison. Doubling reflector area doubles reflected absorbed power. Times would fall to 30.4 and 36.9 minutes. The face gap would grow to 6.5 minutes. A half size increase gives 34.5 and 40.6 minutes. Larger flaps also catch more wind. They need stronger supports and careful aiming. Cardboard cost rises while portability falls. For a school prototype, one flap is enough. Its face and angle teach the optical lesson. Extra panels can follow after measurement.\n\nTarget temperature changes the reported penalty. Reaching 85 C takes 31.8 or 35.7 minutes. Reaching 100 C takes 44.4 or 50.6 minutes. The gap grows from 3.9 to 6.2 minutes. Boiling claims therefore magnify small power differences. Rice does not need a rolling boil throughout. Gelatinisation and water uptake proceed below boiling [9]. A 95 C marker balances realism and comparability [10]. Holding near that temperature finishes the grains. Opening the lid to check resets part of the gain. Patience protects both foil cases equally.\n\nAmbient temperature shifts the whole schedule. Starting at 38 C, times fall to 34.9 and 39.3 minutes. Starting at 25 C, times rise to 46.2 and 52.8 minutes. The gap ranges from 4.4 to 6.6 minutes. Hot afternoons forgive optical mistakes. Cool mornings punish them more severely. Seasonal advice should mention starting time. A cooker placed before peak sun gains margin. That margin can exceed the foil face effect. Planning beats perfection in backyard cooking.\n\nSeveral limitations bound these conclusions firmly. Intercept fractions were declared, not ray traced. Real values depend on flap angle and sun path. Irradiance was held constant during each run. Real sunlight changes with hour and cloud. The loss coefficient was held constant too. Wind gusts and lid leaks would raise it. One lumped temperature hid pot gradients. Evaporation and condensation were omitted. Rice variety and water ratio were fixed. Texture, taste and safety were not modelled. None of these limits reverses the optical distinction. They limit how literally the minutes transfer outdoors.\n\nA field test could measure the intercept difference directly. Two identical boxes would cook side by side. Foil faces would swap between boxes on alternate days. Irradiance, ambient temperature and wind would be logged. Pot temperatures would be recorded every minute. Cooking power would follow the standard procedure [5]. Figures of merit would separate gain from loss [6]. Such a test would replace assumed fractions with data. Until then, the audit remains a transparent estimate. Its equations invite that better measurement.\n\nPassing cloud deserves a separate numerical illustration. Suppose irradiance falls from 850 to 400 for fifteen minutes. Absorbed power drops roughly in proportion to sunlight. Shiny absorption falls from 119.4 W to about 56.2 W. Dull absorption falls from 109.2 W to about 51.4 W. Near 80 C, heat loss is already about 40.8 W. Net heating almost stalls in both cases then. Fifteen cloudy minutes can add ten minutes of waiting. That delay dwarfs the 5.3 minute foil face gap. Weather forecasting therefore beats foil perfection. Starting under a clear morning sky matters most. The foil choice remains a free secondary gain.\n\nShade arrival creates a similar hard deadline. A wall shadow can cut direct sunlight within minutes. The reflector may still catch light after the box shades. Aiming then becomes more valuable than face finish. Specular reflection can redirect a beam around the shadow edge [1]. Diffuse reflection spreads that rescue power too thinly. This is where bright foil earns its keep outdoors. The advantage is geometric before it is thermal. Cooks who watch the bright patch understand it instantly. The patch must land on glass, not on grass. That visual check costs nothing and teaches optics."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The shiny side rule survives this audit, with corrected reasoning. Bright foil does not reflect more total sunlight. Measured total reflectivity is equal for both faces [1]. The bright face reflects more specularly instead [1]. That direction sends more power through a limited aperture. In the declared base case, absorption rises by 10.3 W. Rice reaches 95 C in 39.9 rather than 45.2 minutes. The saving is 5.3 minutes, or 13.3 percent. It is useful, conditional and far from magical.\n\nReflectors matter much more than foil face alone. No reflector needs 58.7 minutes in this model. Dull foil already saves 13.5 of those minutes. Experiments likewise show large reflector benefits [2]. Mirror surfaces can outperform foil substantially [2]. Cooks should therefore keep any reflector they have. Flipping it shiny side out is a free improvement. Flattening creases and aiming it are equally important. Sealing lid gaps protects the optical gain. Starting before peak sun adds further margin.\n\nWeak sunlight and high heat loss amplify the penalty. At 600 W per square metre, dull foil loses 12.0 minutes. With a leaky box, it loses 8.4 minutes. Heavy loads also stretch the gap. Strong sun and tight insulation shrink it. Advice that ignores weather overstates the rule. Advice that ignores direction understates it. The balanced statement fits on one line. Shiny side out, flat, clean and well aimed.\n\nFor teaching, the cooker separates two optical ideas. Reflectivity asks how much light leaves a surface. Interception asks where that light goes next. Students can test both ideas with one foil sheet. They can also recompute every number in this article. Standard cooking power gives their results a shared language [5]. The rice pot then becomes a physics instrument. Lunch is the reward for careful geometry.\n\nThe audit also leaves a clear measurement agenda. Builders can photograph the reflected patch on the glazing. Its size and brightness would estimate interception directly. Two foil faces can alternate on the same flap. Rice mass, water mass and starting temperature stay fixed. Temperature logging every minute would trace both curves. Cooking power can then be reported in standard form [5]. Such data would replace the assumed intercept fractions. They would also test whether creases dominate face choice. A creased shiny sheet may scatter like a dull one. A smooth dull sheet may aim surprisingly well. Either result would refine, not embarrass, this analysis. The model states its assumptions so data can correct them.\n\nFor the cook standing in the yard today, action is simple. Turn the bright face toward the sun [1]. Smooth the foil against its cardboard backing. Aim the reflected patch onto the glazed opening. Seal the lid and start before peak sunlight. Then leave the pot closed while rice gelatinises. Those steps cost nothing and respect the physics. They also replace a superstition with an explanation. Shiny foil wins by sending light to the right place. That is reason enough to keep the old advice."
+    }
+  ],
+  "slug": "solar-box-cooker-foil-shiny-dull-side-specular-intercept-rice-audit-physics",
+  "tables": [
+    {
+      "caption": "Base case power and rice heating account for shiny and dull foil faces at equal total reflectivity.",
+      "rows": [
+        [
+          "Case",
+          "Reflected absorbed (W)",
+          "Total absorbed (W)",
+          "Net at 95 C (W)",
+          "Time to 95 C (min)"
+        ],
+        [
+          "No reflector",
+          "0.0",
+          "91.8",
+          "38.2",
+          "58.7"
+        ],
+        [
+          "Shiny side out",
+          "27.6",
+          "119.4",
+          "65.9",
+          "39.9"
+        ],
+        [
+          "Dull side out",
+          "17.4",
+          "109.2",
+          "55.6",
+          "45.2"
+        ],
+        [
+          "Mirror comparison",
+          "38.0",
+          "129.8",
+          "76.2",
+          "35.7"
+        ]
+      ],
+      "source": "Computed from irradiance 850 W/m2, aperture and reflector 0.30 m2 each, transmittance 0.80, effective absorptance 0.45, reflectivity 0.86, intercept 0.35 or 0.22, heat capacity 3420 J/K and UA 0.85 W/K."
+    },
+    {
+      "caption": "Sensitivity of shiny and dull foil rice heating times to sunlight, heat loss, load and interception.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Values tested",
+          "Shiny time (min)",
+          "Dull time (min)",
+          "Gap (min)"
+        ],
+        [
+          "Irradiance (W/m2)",
+          "600 / 850 / 1000",
+          "67.6 / 39.9 / 32.2",
+          "79.6 / 45.2 / 36.2",
+          "12.0 / 5.3 / 4.0"
+        ],
+        [
+          "Loss UA (W/K)",
+          "0.60 / 0.85 / 1.20",
+          "36.2 / 39.9 / 47.6",
+          "40.4 / 45.2 / 56.0",
+          "4.2 / 5.3 / 8.4"
+        ],
+        [
+          "Heat capacity (J/K)",
+          "2600 / 3420 / 4300",
+          "30.3 / 39.9 / 50.2",
+          "34.4 / 45.2 / 56.9",
+          "4.1 / 5.3 / 6.7"
+        ],
+        [
+          "Dull intercept fraction",
+          "0.18 / 0.22 / 0.26",
+          "39.9",
+          "47.2 / 45.2 / 43.4",
+          "7.3 / 5.3 / 3.5"
+        ],
+        [
+          "Target temperature (C)",
+          "85 / 95 / 100",
+          "31.8 / 39.9 / 44.4",
+          "35.7 / 45.2 / 50.6",
+          "3.9 / 5.3 / 6.2"
+        ]
+      ],
+      "source": "Computed one change at a time from the declared base case; times are minutes from 32 C to 95 C unless the row states otherwise."
+    }
+  ],
+  "title": "Shiny Side Up in the Backyard: Foil Reflector Specular Interception and Rice Heating in a Solar Box Cooker Audit"
+}
