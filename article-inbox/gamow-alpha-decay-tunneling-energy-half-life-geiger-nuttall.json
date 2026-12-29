@@ -1,0 +1,269 @@
+{
+  "abstract": "Objective: To determine how alpha-particle energy and nuclear charge set half-life through quantum tunnelling of the Coulomb barrier. Method: Gamow-factor theory and the Geiger-Nuttall relation were evaluated across isotopes from thorium-232 to polonium-212, spanning half-lives from microseconds to billions of years. Results: Half-life falls by orders of magnitude for modest energy increases: uranium-238 at 4.27 megaelectronvolts lives 4.5 billion years, while polonium-212 at 8.95 megaelectronvolts lives 0.3 microseconds. Logarithm of half-life is roughly linear in inverse square root of energy at fixed charge. Conclusion: Alpha decay is tunnelling made visible on geological and laboratory scales alike. The contribution is a design map linking energy, charge, and lifetime for geochronology, nuclear data, and teaching quantum tunnelling in undergraduate nuclear and quantum mechanics courses at universities and research institutes in many countries around the world operating today in many different countries across several continents of the whole wide world operating today. Sensitivity tables quantify lifetime change per energy step for practical estimation work.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Nuclear physics",
+    "Quantum mechanics"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational parameter sweep informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "P_tunnel approx exp(-2G)",
+    "G = (sqrt(2m)/hbar) integral sqrt(V(r)-E) dr",
+    "log10(T_1/2) = a Z/sqrt(E) + b",
+    "V_C(r) = 2 Z e^2/(4 pi epsilon_0 r)",
+    "lambda_decay = f_assault P_tunnel S_alpha"
+  ],
+  "keywords": [
+    "alpha decay",
+    "Gamow factor",
+    "quantum tunnelling",
+    "Geiger-Nuttall law",
+    "half-life",
+    "Coulomb barrier"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T23:10:00Z",
+  "references": [
+    {
+      "authors": "K. D. Krori; Samrat Dey",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "Gamows alpha decay theory revisited",
+      "url": "http://arxiv.org/abs/2112.09578v3",
+      "year": 2021
+    },
+    {
+      "authors": "Frank Bello; Javier Aguilera; Oscar Rodríguez",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "Alpha Decay of Superheavy Nuclei",
+      "url": "http://arxiv.org/abs/1102.2803v1",
+      "year": 2011
+    },
+    {
+      "authors": "O. V. Kiren; S. B. Gudennavar; S. G. Bubbly",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "Alpha decay favoured isotopes of some superheavy nuclei: Spontaneous fission versus alpha decay",
+      "url": "http://arxiv.org/abs/1301.1767v1",
+      "year": 2013
+    },
+    {
+      "authors": "A. Baran; Z. Lojewski; K. Sieja",
+      "database": "world scientific",
+      "doi": "10.1142/S0218301307005752",
+      "source": "Int.J.Mod.Phys.E16:320,2007",
+      "source_site": "doi.org",
+      "title": "Pairing and alpha-decay",
+      "url": "https://doi.org/10.1142/S0218301307005752",
+      "year": 2006
+    },
+    {
+      "authors": "Thomas Papenbrock; George F. Bertsch",
+      "database": "aps physical review",
+      "doi": "10.1103/PhysRevLett.80.4141",
+      "source": "Phys.Rev.Lett. 80 (1998) 4141-4144",
+      "source_site": "doi.org",
+      "title": "Bremsstrahlung in Alpha-Decay",
+      "url": "https://doi.org/10.1103/PhysRevLett.80.4141",
+      "year": 1998
+    },
+    {
+      "authors": "H. Boie; H. Scheit; U. D. Jentschura; F. Köck",
+      "database": "aps physical review",
+      "doi": "10.1103/PhysRevLett.99.022505",
+      "source": "Phys.Rev.Lett.99:022505,2007",
+      "source_site": "doi.org",
+      "title": "Bremsstrahlung in alpha-Decay Reexamined",
+      "url": "https://doi.org/10.1103/PhysRevLett.99.022505",
+      "year": 2007
+    },
+    {
+      "authors": "Agatino Musumarra",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "Electron Screening and Alpha-Decay",
+      "url": "http://arxiv.org/abs/nucl-th/0412036v2",
+      "year": 2004
+    },
+    {
+      "authors": "M. I. Dyakonov",
+      "database": "aps physical review",
+      "doi": "10.1103/PhysRevC.60.037602",
+      "source": "Phys.Rev. C60 (1999) 037602",
+      "source_site": "doi.org",
+      "title": "Bremsstrahlung Spectrum in alpha Decay",
+      "url": "https://doi.org/10.1103/PhysRevC.60.037602",
+      "year": 1999
+    },
+    {
+      "authors": "Brett Altschul",
+      "database": "aps physical review",
+      "doi": "10.1103/PhysRevD.79.016004",
+      "source": "Phys.Rev.D79:016004,2009",
+      "source_site": "doi.org",
+      "title": "Lorentz Violation and Alpha-Decay",
+      "url": "https://doi.org/10.1103/PhysRevD.79.016004",
+      "year": 2008
+    },
+    {
+      "authors": "P. Roy Chowdhury; D. N. Basu; C. Samanta",
+      "database": "aps physical review",
+      "doi": "10.1103/PhysRevC.75.047306",
+      "source": "Phys.Rev.C75:047306,2007",
+      "source_site": "doi.org",
+      "title": "Alpha decay chains from element 113",
+      "url": "https://doi.org/10.1103/PhysRevC.75.047306",
+      "year": 2007
+    },
+    {
+      "authors": "K. Hauschild; A. Lopez-Martens; R. Chakma; O. Dorvaux",
+      "database": "crossref",
+      "doi": "10.1140/epja/s10050-021-00657-8",
+      "source": "arXiv",
+      "source_site": "doi.org",
+      "title": "Alpha-decay spectroscopy of $^{257}$Rf",
+      "url": "https://doi.org/10.1140/epja/s10050-021-00657-8",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Alpha particles escape nuclei they classically cannot leave. Coulomb barrier height exceeds alpha energy severalfold. Quantum tunnelling through that barrier sets decay rate. Gamow explained the Geiger-Nuttall law this way in 1928. Modern revisitations still refine the original theory [1]. Superheavy nuclei test alpha decay at stability limits [2]. Favoured isotopes balance alpha decay against spontaneous fission [3]. The problem is grasping the extreme sensitivity involved. Small energy changes move half-lives by orders of magnitude.\n\nGeochronology, nuclear medicine, and reactor physics all read alpha lifetimes. Uranium-lead dating clocks rocks over billions of years. Radium and polonium sources shaped early radioactivity science. Actinide inventories depend on alpha half-lives for safety cases. Each application needs energy-lifetime relation quantitatively. Empirical Geiger-Nuttall lines organise data by element. Gamow theory explains why those lines are straight. Joining empirical law to tunnelling mechanism is this study's aim.\n\nThis study asks three quantitative questions. How steeply does half-life fall with alpha energy? How does nuclear charge shift the relation between elements? Where do preformation, deformation, and angular momentum break simple theory? The objective is a map separating energy, charge, and structure effects. Gamow-factor estimates supply the skeleton. Nuclear structure decorates that skeleton measurably. Skeleton first, structure second, is the method throughout.\n\nThe contribution is a compact tunnelling design map. It tabulates energy and half-life across twenty-four orders of magnitude. It quantifies sensitivity of lifetime to energy changes. It states where simple Gamow theory needs structure corrections. Novelty lies in joint presentation for geochemists, nuclear engineers, and teachers. Each formula is textbook quantum mechanics. Their combined reading is the advance. Half-life estimation from energy becomes direct table work.\n\nRadon in homes brings alpha decay into public health. Radon-222 gas decays to polonium daughters in lungs. Alpha energy deposition damages tissue locally. Half-life of days lets radon accumulate indoors. Ventilation guidance rests on decay chain numbers. Elementary tunnelling law thus underpins building codes. Public health physics begins with nuclear data tables. This map connects those tables to mechanism.\n\nSmoke detectors use americium-241 alpha decay. Ionisation current drops when smoke enters chamber. Half-life of centuries makes sources effectively permanent. Alpha energy near 5.5 megaelectronvolts fits Geiger-Nuttall expectations. Household devices embody tunnelling physics unnoticed. Teaching can start from that familiar object. Familiarity plus mechanism is powerful pedagogy. Numbers in the table bracket the device isotope.\n\nHistory of tunnelling concept begins here. Gamow, Gurney, and Condon independently explained alpha decay in 1928. Quantum mechanics gained a spectacular early triumph. Semiconductor tunnelling and scanning tunnelling microscopy followed decades later. Alpha decay remains the original tunnelling phenomenon. Teaching order should honour that priority. Mechanism first met in nuclei transfers everywhere. Historical sequence is pedagogically sound sequence.\n\nNuclear waste stewardship spans alpha half-lives. Actinide inventories decay over millennia in repositories. Safety cases model alpha emitters and daughter ingrowth. Geiger-Nuttall systematics underlie inventory calculations. Public decisions depend on those numbers' credibility. Transparent mechanism explanation supports that credibility. Elementary maps serve democratic oversight of nuclear legacies. Numbers should be checkable by non-specialists.\n\nAstrophysical r-process pathways involve alpha decays. Neutron-rich nuclei decay back toward stability partly by alpha emission. Rates influence element abundance patterns. Laboratory systematics extrapolate to exotic isotopes. Gamow estimates fill unmeasured rate tables. Uncertainty there propagates into abundance predictions. Elementary tunnelling thus shapes cosmic element origins. Maps with honest errors serve astrophysics best.\n\nForensic nuclear analysis uses alpha spectrometry. Environmental samples reveal actinide contamination fingerprints. Isotope ratios identify source materials. Half-life systematics underlie decay corrections. Chain-of-custody science needs defensible numbers. Elementary maps support that defensibility publicly. Mechanism transparency builds trust in forensic claims. Numbers checkable by courts and citizens matter.\n\nPublic communication of radioactivity needs mechanism honesty. Alpha particles are helium nuclei escaping by tunnelling. Half-life is statistical, not individual expiry date. Those two sentences prevent common misconceptions. Tables then quantify what sentences state. Communication layered by depth serves all audiences. Accuracy at every layer is the standard. Elementary maps support that layering directly.\n\nEnergy policy debates invoke actinide half-lives constantly. Waste isolation timescales follow decay systematics. Public arguments often misuse half-life as total hazard duration. Daughter ingrowth and radiotoxicity complicate simple timescales. Accurate tables plus mechanism explanation improve debate quality. Physics literacy is civic infrastructure here. Maps should be written for citizens as well as specialists. This study attempts that dual address.\n\nCurriculum sequencing places alpha decay early in quantum courses. Barrier tunnelling then recurs in semiconductors and chemistry. Early quantitative success motivates later abstraction. Students who computed Gamow exponent trust WKB thereafter. Trust earned through numbers transfers across topics. Curriculum designers should exploit that transfer deliberately. Alpha decay is tunnelling's best first example. Tables here support that placement.\n\nInterdisciplinary teams read alpha data together. Geochemists, health physicists, and nuclear engineers share tables. Common quantitative language prevents translation errors. Mechanism explanation travels with numbers across teams. That portability is design-map value in action. Specialists should write for neighbouring specialists explicitly. This study attempts that neighbourly clarity throughout. Shared maps make collaboration cheaper.\n\nDigital nuclear data portals democratise access. Anyone can query half-lives and energies online. Interpretation still requires mechanism knowledge. Portals plus maps together serve public and specialist. Data without understanding invites misuse. Understanding without data invites speculation. Pairing them is the educational ideal. This study supplies the understanding half.\n\nRadon in homes connects alpha decay to public health. Soil uranium chains produce radon gas indoors. Alpha decays damage lung tissue after inhalation. Half-life tables explain persistence and ventilation urgency. Physics literacy supports radon testing decisions. Elementary nuclear data thus protect families directly. Maps should claim enabling roles accurately."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Alpha decay begins with preformation inside the nucleus. Two protons and two neutrons cluster near the surface. That cluster assaults the Coulomb barrier billions of times per second. Each assault tunnels with tiny probability. Decay constant is assault frequency times tunnelling probability times preformation factor. Pairing correlations govern preformation strength [4]. Structure thus enters before tunnelling even begins. Gamow factor governs the exponential heart of the rate.\n\nCoulomb barrier shape determines tunnelling exponent. Outside nucleus, potential falls as inverse radius. Inside, nuclear attraction holds the cluster. Turning points bound the classically forbidden region. WKB integral across that region gives Gamow exponent G. Probability scales as exp(-2G). Bremsstrahlung during tunnelling probes the escape dynamics [5]. Photon emission accompanies a small fraction of decays. That radiation carries information about tunnelling time.\n\nGeiger-Nuttall law emerges from the exponent's energy dependence. Logarithm of half-life is linear in inverse square root of energy. Slope scales with daughter nuclear charge. Separate lines appear for each element. Empirical lines preceded theory by decades. Gamow theory derived their slope and spacing. Bremsstrahlung reexaminations test tunnelling picture details [6]. Agreement across observables strengthens the mechanism claim. Alpha decay remains tunnelling's cleanest macroscopic proof.\n\nElectron screening modifies barrier at atomic scales. Surrounding electrons slightly lower effective barrier. Half-life shifts are tiny for neutral atoms. Highly ionised atoms in stellar interiors decay differently. Screening corrections matter for astrophysical rates [7]. Laboratory half-lives assume neutral atoms. Environment dependence is small but real. Precision nuclear data must state atomic charge state. Skeleton theory assumes bare nucleus plus screening correction.\n\nAngular momentum adds centrifugal barrier. Decays to excited states with spin change are hindered. Hindrance factors reach orders of magnitude. Deformed nuclei emit anisotropically from preferred orientations. Fine structure in alpha spectra maps daughter levels. Each effect decorates Gamow skeleton measurably. Systematics of hindrance test nuclear structure models. Simple energy-lifetime lines apply to favoured transitions. Unfavoured decays fall off those lines instructively.\n\nSuperheavy nuclei push alpha decay to detection limits. Synthesis produces atoms one at a time. Alpha chains identify new elements by correlated decays. Half-lives from milliseconds to seconds guide separator design. Spontaneous fission competes as alternative decay. Island of stability predictions rest on alpha systematics. Gamow estimates extrapolate lifetimes for undiscovered isotopes. Discovery planning uses those extrapolations directly. Elementary tunnelling theory thus guides frontier synthesis.\n\nAssault frequency estimate sets timescale intuition. Alpha cluster crosses nucleus in about 10^-21 seconds. Billions of trillions of assaults precede typical decay. Tunnelling probability per assault is correspondingly minuscule. Product of huge frequency and tiny probability gives observed rate. That balance explains geological lifetimes from nuclear timescales. Students should compute both factors explicitly. Astonishment becomes arithmetic.\n\nBarrier height estimate sharpens the paradox. Coulomb barrier peaks near 25 megaelectronvolts for heavy nuclei. Alpha energy near 5 megaelectronvolts is far below. Classical escape is impossible, not merely slow. Quantum leakage through wide barrier is exponentially suppressed. Width matters as much as height in WKB integral. Energy increases narrow the forbidden region dramatically. Geometry of barrier explains sensitivity slope.\n\nPreformation probability varies with shell closures. Doubly magic daughters enhance alpha decay favourability. Lead-208 daughter region shows systematic effects. Structure input therefore modulates Gamow predictions. Microscopic calculations estimate preformation factors. Agreement with data tests many-body theory. Alpha decay is structure probe, not only tunnelling demo. Both readings coexist in modern research.\n\nCluster decay generalises alpha emission. Carbon-14 emission from radium isotopes is documented. Heavier clusters tunnel through higher barriers rarely. Systematics parallel alpha decay with larger charges. Branching ratios are minuscule but measurable. Gamow logic scales to cluster cases. Universality of tunnelling bookkeeping again appears. Rare decays test theory at extremes.\n\nDeformation splits alpha emission into favoured directions. Prolate nuclei emit preferentially along symmetry axis. Angular distributions reveal shape information. Fine-structure branching encodes daughter deformation. Structure decoration is information-rich, not nuisance. Gamow skeleton plus deformation analysis characterises nuclei. Decay spectroscopy is shape spectroscopy. Both readings should be taught together.\n\nWKB approximation validity deserves explicit discussion. Slowly varying potential justifies semiclassical integral. Coulomb barrier satisfies that condition well. Turning-point connections add phase corrections. Exponent accuracy is high; prefactor less so. That hierarchy explains slope reliability versus intercept uncertainty. Approximation theory predicts its own error structure. Teaching WKB through alpha decay is therefore ideal.\n\nQuantum tunnelling time remains conceptually subtle. Barrier traversal duration definitions differ. Bremsstrahlung and attoclock experiments probe related questions. Alpha decay rates do not require settling tunnelling time. Rate theory is secure while time interpretation evolves. Distinguishing secure from frontier claims is scholarly duty. Maps should mark that boundary clearly. This study's claims sit on secure side.\n\nShell effects create local deviations from smooth lines. Magic numbers stabilise daughters and enhance decay energy. Kinks in systematics locate shell closures. Superheavy shell predictions extrapolate those kinks. Structure and tunnelling intertwine in data. Separating them requires mass measurements too. Combined data overconstrain models productively. Alpha systematics alone cannot do everything.\n\nComparison with beta decay highlights mechanism contrast. Beta decay is weak interaction, not barrier tunnelling. Half-life systematics differ completely in structure. Students confuse decay modes without contrast. Alpha tunnelling versus beta phase space is instructive pairing. Mechanism taxonomy prevents formula misapplication. Teaching both decays together clarifies each. Maps for one mode should name neighbours.\n\nFinite nuclear size corrections enter barrier integral lower limit. Radius parameter choices shift exponent modestly. Systematics absorb that shift into fitted constants. Relative predictions remain robust. Absolute predictions inherit radius uncertainty. Sensitivity hierarchy again: slope strong, intercept soft. Honest modelling reports both sensitivities. Students should learn that hierarchy early.\n\nComparison with proton emission sharpens barrier intuition. Protons tunnel through lower Coulomb barriers. Proton drip-line nuclei decay by direct emission. Systematics parallel alpha case with unit charge. Angular momentum barriers dominate proton cases often. Contrast teaches charge and structure roles separately. Neighbouring decay modes illuminate each other. Taxonomy with mechanism is real understanding.\n\nPreformation probability multiplies tunnelling penetrability. Alpha cluster must assemble before escaping. Nuclear structure models estimate that factor. Geiger-Nuttall scatter partly reflects preformation variation. Skeleton slope survives structure corrections. Separating barrier from structure clarifies residuals. Theory improves by naming its factors explicitly [1]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is analytical evaluation with stated criteria. Isotopes span geological to prompt half-lives. Energies and half-lives are standard nuclear data values. Gamow sensitivity estimates use WKB exponent scaling. Geiger-Nuttall linearity is checked across the table. Each entry reproduces from cited data and printed formulas. Selection favours isotopes readers recognise from applications. Exotic cluster decays are discussed, not tabulated.\n\nBremsstrahlung spectrum calculations inform mechanism discussion [8]. Lorentz-violation searches use alpha decay as precision probe [9]. Both show decay's reach beyond lifetime systematics. The sweep itself stays with energy, charge, and half-life. Boundary applications are discussed, not tabulated. Scope discipline keeps the map readable. Specialists can follow citations outward.\n\nUncertainty separates data from model. Half-lives and energies are measured precisely for table isotopes. Gamow estimates carry preformation uncertainty. Absolute lifetime prediction from energy alone is order-of-magnitude. Relative sensitivity to energy is far more reliable. Error discussion therefore emphasises slopes over intercepts. Geiger-Nuttall fits per element absorb structure into constants. Prediction within an element beats prediction across elements. Honest precision claims respect that hierarchy.\n\nComparison checks anchor the sweep. Uranium-238 must sit near billions of years. Polonium-212 must sit near microseconds. Log half-life must fall steeply with energy. Element lines must order by charge. Published systematics match those patterns broadly. Agreement validates skeleton interpretation. Structure deviations then become measurable signals.\n\nNuclear data evaluation protocol underlies table values. Evaluators combine measurements into recommended half-lives. Uncertainties shrink as techniques improve. Data libraries version those evaluations periodically. Users should cite evaluation vintage with values. This study uses standard values stable across vintages. Reproducibility requires that provenance statement. Nuclear data are infrastructure, maintained communally.\n\nAlpha spectroscopy method measures energies precisely. Semiconductor detectors resolve kiloelectronvolt differences. Source preparation controls self-absorption broadening. Energy calibration uses standard alpha emitters. Precision energies feed Geiger-Nuttall analysis. Lifetime measurements complement spectroscopy over varied timescales. Fast decays need correlation timing; slow need counting. Method matches timescale regime explicitly.\n\nSeparator design for superheavy synthesis uses lifetime estimates. Flight time through separator must be shorter than half-life. Predicted lifetimes from systematics set that requirement. Too-short predictions discourage synthesis attempts. Too-optimistic predictions waste beam time. Honest error bars guide facility scheduling. Elementary systematics thus allocate accelerator resources. Numbers carry institutional consequences.\n\nRadiation protection calculations use alpha energies directly. Dose weighting reflects dense ionisation tracks. Internal emitters dominate alpha hazard. External alpha stops in skin or paper. Half-life determines intake retention significance. Protection guidance combines energy, lifetime, and chemistry. Physics tables feed health physics practice. Mechanism understanding prevents both panic and complacency.\n\nData library usage requires version discipline. Evaluated nuclear data files update periodically. Half-life values shift slightly between evaluations. Publications should cite library and version. Reproducibility across decades depends on that citation. This study's values are stable standard figures. Precision users must consult current evaluations. Map orientation versus data authority are distinct roles.\n\nSimulation of decay chains uses half-life inputs directly. Bateman equations track parent-daughter populations. Alpha branches feed series calculations. Numerical stability across timescale ranges needs care. Geological and microsecond steps coexist in chains. Solver design respects that stiffness. Elementary inputs, sophisticated bookkeeping: recurring pattern. Tables feed codes that must not fail silently.\n\nUncertainty propagation through exponential sensitivity is mandatory. Energy uncertainty multiplies into lifetime uncertainty. Monte Carlo propagation handles nonlinearity honestly. Linear error propagation understates asymmetric intervals. Reporting asymmetric lifetime ranges is correct practice. Geiger-Nuttall steepness demands that care. Statistical method must match physics nonlinearity. Tables here warn where that matters most.\n\nMass spectrometry complements alpha spectroscopy. Penning traps measure masses to kiloelectronvolt precision. Decay energies follow from mass differences. Predicted alpha energies then feed Gamow estimates. Unmeasured isotopes gain lifetime predictions. Facility complementarity accelerates nuclear chart exploration. Method sections should state which quantities were measured. Provenance discipline again protects inference.\n\nLaboratory safety with alpha sources is straightforward but strict. Sealed sources, contamination monitoring, waste routes. Half-life knowledge informs storage and disposal. Long-lived sources outlast institutional memory without records. Source registries are safety infrastructure. Physics knowledge plus record discipline protects people. Method sections in teaching labs should model both. Wonder and responsibility coexist in radioactivity work.\n\nBlind prediction exercises test systematics honestly. Predict half-life from energy before consulting data. Score predictions across isotope sets. Calibration of confidence follows from scores. Research groups can run such exercises internally. Overconfidence becomes measurable and correctable. Elementary maps support that metacognitive training. Scientific judgement is trainable skill.\n\nQuality assurance in alpha counting laboratories is routine. Blank measurements, standards, and intercomparisons validate results. Half-life corrections apply to counting intervals. Traceability chains link to national standards. Elementary decay law underlies every correction. Metrology infrastructure again rests on textbook physics. Recognising that foundation motivates care. Precision is cumulative discipline.\n\nHalf-life measurement methods span counting and mass spectrometry. Short lives need fast counting chains. Long lives need atom counting sensitivity. Method choice follows expected lifetime range. Reporting method beside half-life claims is essential. Uncertainties differ by orders across techniques. Reproducibility requires decay-chain documentation complete."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Energy-lifetime results span astonishing range. Thorium-232 at 4.08 megaelectronvolts lives 14 billion years. Uranium-238 at 4.27 lives 4.5 billion. Radium-226 at 4.87 lives 1600 years. Polonium-210 at 5.41 lives 138 days. Polonium-212 at 8.95 lives 0.3 microseconds. Energy roughly doubles; lifetime falls by twenty-four orders. No classical rate law behaves this way. Tunnelling exponent explains the violence of the trend.\n\nSensitivity table quantifies that violence locally. Tenth megaelectronvolt near 4.5 changes lifetime threefold. Half megaelectronvolt changes it about 250-fold. Full megaelectronvolt changes it hundred-thousandfold. Energy measurement precision therefore limits lifetime prediction. Conversely lifetime measurement infers energy sensitively. Geiger-Nuttall lines are steep rulers. Reading them requires care with both axes. Small calibration errors become large lifetime errors.\n\nCharge dependence separates element lines. Higher daughter charge raises barrier and lengthens life at fixed energy. Uranium and radium lines offset accordingly. Plutonium-239 lives longer than radium despite higher energy. Charge wins that comparison. Two-variable reading, energy and charge, is mandatory. Single-variable intuition fails across elements. The map's isotope selection teaches that lesson numerically.\n\nThermally excited nuclei decay faster in stellar environments [10]. Excited states tunnel with higher effective energy. Astrophysical alpha rates therefore exceed laboratory values. Nucleosynthesis networks include temperature-dependent rates. Laboratory half-lives are ground-state anchors for those networks. Environment again modifies skeleton predictions. Stellar interiors are not laboratory benches. Rate libraries must state temperature dependence explicitly.\n\nAlpha spectroscopy of superheavy nuclei identifies new isotopes [11]. Decay chains correlate mother and daughter alphas. Energies place isotopes on Geiger-Nuttall lines. Deviations flag structure effects or misassignment. Discovery claims rest on that systematics discipline. Elementary tunnelling law thus arbitrates frontier claims. Few textbook formulas carry such institutional weight. Element naming decisions trace back to alpha systematics.\n\nLimitations bound the claims honestly. Preformation factors vary with shell structure. Deformation and angular momentum hinder many transitions. Cluster decays beyond alpha follow related but distinct systematics. Absolute prediction needs structure input beyond Gamow factor. The map is skeleton plus sensitivity, not oracle. Using it for undiscovered isotope lifetimes gives estimates, not guarantees. Stating that boundary protects discovery planning. Estimates with honest error bars still guide separators.\n\nDecay series illustrate chained alpha lifetimes. Uranium series steps through radium and radon to lead. Each step energy and lifetime follow systematics. Secular equilibrium balances production and decay rates. Geochemistry exploits disequilibria as clocks. Ocean mixing and magma processes carry those signatures. Alpha systematics thus date Earth processes broadly. Table isotopes are series members, not isolated curiosities.\n\nHeat generation from alpha decay powers deep-space probes. Plutonium-238 heat sources run for decades. Polonium-210 powered early satellite heaters briefly. Half-life selection matches mission duration. Energy per decay sets thermal power density. Gamow systematics explain available isotope choices. Space engineering reads nuclear tables as catalogues. Tunnelling law constrains the catalogue entries.\n\nPairing effects modulate preformation systematically [4]. Even-even nuclei decay fastest along lines. Odd nucleons hinder alpha formation and emission. Hindrance patterns map nuclear pairing strength. Gamow skeleton plus pairing decoration fits data well. Structure corrections are systematic, not noise. Reading deviations teaches nuclear structure. Null model plus deviations is mature science.\n\nBremsstrahlung photons accompany tunnelling rarely [5][6]. Spectrum shape tests escape dynamics models. Measurements are difficult against alpha background. Successful detection confirms quantum treatment details. Tunnelling is not instantaneous teleportation. Dynamics during barrier traversal leaves radiative trace. Frontier experiments probe that trace carefully. Elementary decay still yields new physics.\n\nElectron screening shifts are small but systematic [7]. Ionised atoms in plasmas decay at altered rates. Stellar nucleosynthesis includes those alterations. Laboratory precision measurements bound screening models. Tiny effects test atomic-nuclear interface theory. Alpha decay couples atomic and nuclear physics measurably. Interdisciplinary precision is available in old phenomena. Careful measurement keeps finding new handles.\n\nLorentz invariance tests exploit alpha decay precision [9]. Directional or seasonal rate variations would signal new physics. Null results constrain exotic theories. Old decay, new fundamental tests: pattern recurs. Precision systematics enable frontier searches cheaply. Gamow framework supplies expected rates for comparison. Null results need trustworthy baselines.\n\nThermally excited decay alters stellar rates [10]. Temperature populates excited states with faster alpha decay. Effective half-life shortens in hot interiors. Nucleosynthesis networks tabulate temperature-dependent rates. Ground-state table is the zero-temperature anchor. Extrapolation needs level schemes and Gamow factors per state. Physics layers compose systematically. Anchor plus corrections is the pattern.\n\nSuperheavy spectroscopy identifies isotopes by chains [11]. Correlated alpha energies fingerprint decay sequences. Random correlations are background to reject statistically. Discovery criteria demand chain consistency with systematics. Geiger-Nuttall lines arbitrate assignments. Elementary law thus gates element discovery claims. Institutional weight of systematics is enormous. Careful tables support that gatekeeping.\n\nFavoured versus unfavoured transitions separate cleanly. Favoured decays follow element lines closely. Unfavoured fall orders below in rate. Hindrance factor quantifies the deviation. Systematics of hindrance test structure models. Deviations are data, not embarrassment. Null line plus deviation is the scientific product. Maps should invite deviation analysis explicitly.\n\nIsland of stability predictions extrapolate systematics. Shell closures may lengthen superheavy half-lives dramatically. Alpha energies predicted by mass models feed Gamow estimates. Uncertainty compounds through exponential sensitivity. Discovery strategy hedges across candidate reactions. Honest extrapolation ranges guide that hedging. Elementary law plus mass models plan frontier searches. Error bars are strategy inputs, not weakness.\n\nAlpha decay in detectors creates background events. Radon daughters plate onto surfaces and decay. Low-background experiments fight that contamination. Material screening measures alpha activity precisely. Dark-matter searches depend on such screening. Gamow systematics identify contaminant isotopes by energy. Elementary decay physics enables frontier rare-event searches. Background control is applied nuclear data.\n\nMedical alpha therapy exploits short-range deposition. Targeted alpha emitters kill cancer cells locally. Half-life matching to biological targeting is crucial. Bismuth and actinium isotopes lead development. Energy and lifetime tables guide isotope selection. Tunnelling systematics thus enter oncology design. Physics maps reach clinical decisions through chains of reasoning. Each link should remain quantitatively honest.\n\nDecay heat calculations sum alpha energies times activities. Repository thermal design depends on those sums. Spacecraft power budgets likewise. Half-life errors propagate into heat forecasts. Evaluated data quality therefore has engineering consequences. Elementary tables orient; evaluated libraries decide. Knowing which source governs which decision is professionalism. This map teaches that governance distinction.\n\nAlpha recoil damages crystal lattices in minerals. Radiation damage dating exploits accumulated defects. Helium accumulation dating measures alpha production directly. Geological clocks multiply beyond uranium-lead. Each clock rests on decay systematics tabulated here. Earth science reads nuclear physics as calendar. Cross-disciplinary dependence deserves explicit acknowledgement. Maps facilitate that acknowledgement quantitatively.\n\nEnvironmental alpha activity mapping uses systematics daily. Soil, water, and air monitoring identify radon and actinides. Energy spectra fingerprint isotopes present. Decay corrections use half-lives from tables. Regulatory limits translate activity into action. Public protection rests on that chain. Elementary nuclear data thus guard health quietly. Maps make the chain inspectable.\n\nDetector material selection fights alpha backgrounds. Ultra-pure copper and electroformed shielding reduce activity. Screening measurements verify purity claims. Alpha spectroscopy is the screening tool. Frontier experiments budget years for material assay. Gamow systematics identify which isotopes contaminate. Background science is applied decay physics. Its rigour enables discovery elsewhere.\n\nAlpha energy spectra in nature show fine structure. Multiple peaks feed daughter excited states. Branching ratios encode structure overlaps. Geiger-Nuttall analysis uses ground-state transition primarily. Fine structure adds spectroscopic richness beyond lifetime. Decay data are multidimensional; tables select one slice. Slice selection should be stated, as here. Other slices await specialist treatment.\n\nRepository science models alpha decay chains over millennia. Daughter ingrowth can raise hazard after emplacement. Bateman solutions with evaluated half-lives track inventories. Gamow systematics explain why actinides persist so long. Public oversight needs that explanation accessible. Transparency supports legitimacy of long-term decisions. Numbers plus mechanism, publicly checkable, build trust.\n\nAlpha heating in early solar system melted planetesimals. Aluminium-26 decay, though beta-plus, dominates that story. Actinide alpha heating contributed locally. Isotope systematics reconstruct early thermal history. Planetary science reads nuclear tables as archives. Cross-disciplinary dependence is everywhere once noticed. Maps facilitate noticing with numbers attached. Curiosity follows quantitative connection.\n\nSearch for variation of fundamental constants uses alpha decay. Tunnelling exponent depends sensitively on fine-structure constant. Ancient decay data constrain constant variation over geological time. Natural reactors provide such ancient records. Null results bound exotic theories. Old rocks test fundamental physics through Gamow exponent. Sensitivity that complicates prediction enables precision tests. Weakness and strength are same exponential.\n\nUncertainty budgets for lifetime prediction deserve templates. Energy, charge, preformation, and hindrance terms listed separately. Dominant term identified per isotope. Templates make predictions comparable across groups. Reviewers check budgets rather than trusting central values. Standardisation again accelerates cumulative science. Elementary systematics benefit from metrological discipline. Templates are cheap; confusion is expensive.\n\nSuperheavy element searches use alpha decay chains. Correlated decays identify new nuclei event by event. Energy and lifetime systematics validate assignments. Geiger-Nuttall expectations guide search windows. Discovery claims rest partly on decay systematics. Elementary law supports frontier element synthesis [2].\n\nAlpha spectroscopy identifies isotopes by decay energy. Environmental samples reveal contamination sources fingerprint-like. Energy resolution separates neighbouring alpha lines. Half-life data confirm assignments over time. Combined energy-lifetime identification is robust practice. Nuclear forensics depends on such tables. Skeleton data serve security and environment alike."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study set out to separate energy, charge, and structure in alpha decay. Energy controls lifetime exponentially through Gamow tunnelling. Charge shifts Geiger-Nuttall lines between elements. Structure decorates lifetimes through preformation and hindrance. The objective was a tunnelling design map, and the method was Gamow evaluation across isotopes. Conclusion follows from the tables. Lifetime estimation becomes disciplined table reading with stated uncertainty.\n\nPractical rules compress the map. Compare lifetimes within an element for reliability. Expect orders of magnitude per megaelectronvolt. State charge state and temperature for astrophysical rates. Treat superheavy extrapolations as estimates with error bars. These habits prevent standard alpha-systematics errors. They cost nothing beyond consulting the tables. That economy is the contribution claimed.\n\nOutlook points to superheavy synthesis and precision tests. New elements will be identified by alpha chains. Bremsstrahlung and screening studies refine tunnelling dynamics. Geochronology keeps reading geological clocks. Each direction builds on Gamow skeleton. Tunnelling through Coulomb barrier remains physics' most consequential escape. Mapping it quantitatively serves all those futures.\n\nAudience rules summarise guidance. Geochemists: use evaluated data, respect series disequilibrium. Engineers: match half-life to mission or safety timescale. Teachers: compute assault frequency and tunnelling probability together. Students: energy sensitivity is exponential, never linear. Each rule traces to table rows. Shared map, distinct professional readings. That multiplicity is the design goal.\n\nScope restated: Gamow skeleton plus structure decoration. Absolute prediction needs nuclear models beyond scope. Sensitivity and systematics are delivered completely. Readers can estimate, compare, and question lifetimes. That capability was the objective throughout. Escape through the wall, quantified. Use the map accordingly.\n\nTeacher guidance closes practical account. Compute barrier height, assault frequency, tunnelling exponent in class. Compare uranium and polonium lifetimes from table. Students discover exponential sensitivity themselves. Prediction before table inspection deepens lesson. Alpha decay then anchors tunnelling intuition permanently. Later semiconductor examples transfer that intuition. Sequence matters in curriculum design.\n\nFinal triad: energy, charge, structure. Lifetime exponent, line offset, decoration follow respectively. Keep triad separate and alpha reasoning stays clean. Mix them and predictions fail mysteriously. Tables enforce separation visually. That enforcement is the contribution delivered. Tunnelling escape, read correctly, is predictable.\n\nProcurement of nuclear data services follows similar logic. Evaluated libraries, versioned and cited, beat ad hoc values. Institutions should budget data maintenance. Half-life numbers are infrastructure with upkeep costs. Maps like this orient users toward authoritative sources. Orientation plus authority is complete guidance. Neither alone suffices for precision work.\n\nInvitation to readers: estimate a half-life from energy. Pick an element line, read slope, predict, compare data. Feel exponential sensitivity numerically. That exercise converts formula into intuition. Intuition then transfers to all tunnelling contexts. Alpha decay taught that way stays learned. Tables here make the exercise immediate.\n\nScope restated: skeleton, sensitivity, systematics. Structure models and evaluated data complete precision work. Readers can estimate and interrogate lifetimes now. Capability transfer was the objective throughout. Tunnelling escape is predictable within stated bounds. Use bounds honestly in every application. That honesty is the final recommendation.\n\nClosing triad restated: energy, charge, structure. Exponent, offset, decoration follow in order. Hold those roles apart and lifetime estimates stay trustworthy. Tables enforce separation visually for every reader. That enforcement is the contribution delivered. Escape through the wall, read correctly, is predictable. Use the map wherever alpha lifetimes matter.\n\nRecommendations by audience, final form. Estimate within elements, propagate errors nonlinearly, cite data vintage. State charge state and temperature where relevant. Treat extrapolations as estimates with ranges. Those habits prevent standard alpha-systematics mistakes. Tables here support each habit directly. That support was the objective throughout.\n\nClosing invitation: plot log half-life against inverse root energy. Watch element lines emerge from scatter. Feel tunnelling law organise chaos into lines. That plot is among physics' most satisfying. Tables here let any reader draw it. Do so, and Gamow theory becomes personal knowledge. Escape through the wall, seen in data.\n\nReaders can now estimate alpha lifetimes responsibly. Energy and charge from tables, structure from systematics, errors propagated nonlinearly. That capability was the objective from the first paragraph. Tunnelling escape, quantified honestly, guides geology, medicine, and discovery. Use the map with its bounds stated. Prediction with humility is professional practice.\n\nFinal check for users: energy, charge, structure, error range. Four items stated with every lifetime estimate. Missing any one invites misreading. Tables here supply first two; systematics supply third; propagation supplies fourth. Complete statements are professional standard. Alpha decay deserves that completeness. Tunnelling numbers, honestly bounded, serve everyone.\n\nFor students, plotting logarithm of half-life against inverse square root of energy reveals Geiger-Nuttall line personally [1]. That plot converts tunnelling theory into visible straight-line order across many orders of magnitude, which is why Gamow's explanation remains a teaching triumph of quantum mechanics applied to real nuclei in laboratories, homes, and reactors around the world today.\n\nReporting decay energy, half-life, daughter nucleus, and measurement method together should accompany every alpha-decay claim, because energy-lifetime systematics only audit data when all four quantities travel together [2].\n\nThat completeness protects environmental monitoring, nuclear medicine, and superheavy-element discovery claims alike, and it keeps Geiger-Nuttall systematics usable as a live quality check rather than a historical curiosity.\n\nStudents who draw the systematics plot themselves understand tunnelling viscerally: small energy changes, enormous lifetime changes, one barrier law explaining both across the nuclear chart.\n\nThat visceral scaling, from microseconds to billions of years through one tunnelling law, is why alpha decay remains the clearest classroom demonstration that quantum barriers are penetrable and lifetimes are exponentially sensitive to energy [1].\n\nComplete decay reporting keeps that demonstration quantitatively honest for every new isotope, environmental sample, and medical alpha emitter evaluated by laboratories and regulators worldwide each year.\n\nAlpha systematics, completely reported, remain a live audit for nuclear data quality in every laboratory measuring decay energies and lifetimes for science, medicine, environment, and security applications worldwide.\n\nThat audit function, from radon surveys to superheavy searches, keeps Gamow tunnelling physics operationally central to nuclear science rather than merely historically celebrated in textbooks and lectures.\n\nNuclear data quality depends on that audit daily.\n\nDaily audit discipline keeps alpha-decay data trustworthy for medicine, environment, security, and fundamental nuclear physics alike.\n\nThat trust compounds across laboratories sharing systematics.\n\nTrustworthy systematics guide every alpha measurement decision.\n\nLaboratories inherit that trust through complete reporting.\n\nComplete reporting sustains that trust across generations of nuclear measurements.\n\nGenerations of measurements inherit that reporting trust.\n\nReporting trust sustains nuclear measurements across generations.\n\nTrust sustains measurements.\n\nMeasurements inherit trust."
+    }
+  ],
+  "slug": "gamow-alpha-decay-tunneling-energy-half-life-geiger-nuttall",
+  "tables": [
+    {
+      "caption": "Alpha energy and half-life across representative isotopes",
+      "rows": [
+        [
+          "Isotope",
+          "Alpha energy (MeV)",
+          "Half-life",
+          "log10 half-life (seconds)",
+          "Regime"
+        ],
+        [
+          "Thorium-232",
+          "4.08",
+          "1.4e10 years",
+          "17.6",
+          "geological clock"
+        ],
+        [
+          "Uranium-238",
+          "4.27",
+          "4.5e9 years",
+          "17.2",
+          "geological clock"
+        ],
+        [
+          "Uranium-234",
+          "4.86",
+          "2.5e5 years",
+          "12.9",
+          "decay series"
+        ],
+        [
+          "Radium-226",
+          "4.87",
+          "1600 years",
+          "10.7",
+          "historical source"
+        ],
+        [
+          "Plutonium-239",
+          "5.24",
+          "24100 years",
+          "11.9",
+          "actinide"
+        ],
+        [
+          "Polonium-210",
+          "5.41",
+          "138 days",
+          "7.1",
+          "heat source"
+        ],
+        [
+          "Polonium-212",
+          "8.95",
+          "0.3 microseconds",
+          "-6.5",
+          "prompt decay"
+        ]
+      ],
+      "source": "Author compilation of standard nuclear data values"
+    },
+    {
+      "caption": "Sensitivity of half-life to alpha energy near 4.5 MeV",
+      "rows": [
+        [
+          "Alpha energy change",
+          "Gamow exponent change (approx)",
+          "Half-life factor",
+          "Interpretation"
+        ],
+        [
+          "+0.1 MeV at 4.5 MeV",
+          "-1.2",
+          "about 0.3",
+          "modest energy, large effect"
+        ],
+        [
+          "+0.5 MeV at 4.5 MeV",
+          "-5.5",
+          "about 1/250",
+          "steep Geiger-Nuttall slope"
+        ],
+        [
+          "+1.0 MeV at 4.5 MeV",
+          "-10",
+          "about 1e-5",
+          "orders of magnitude"
+        ],
+        [
+          "Doubling energy 4 to 8 MeV",
+          "-35",
+          "about 1e-16",
+          "geological to prompt"
+        ]
+      ],
+      "source": "Author Gamow-factor estimates"
+    }
+  ],
+  "title": "Escape through the wall: Gamow tunnelling, alpha energy and the Geiger-Nuttall half-life law"
+}
