@@ -1,0 +1,283 @@
+{
+  "abstract": "Three mobile operators can share one neighbouring building while an apartment faces all three antennas. The objective of this article is to audit the combined radiofrequency exposure quotient in that apartment. The method is a declared invented composite model with checkable power density calculations. Three bands at 900, 1800 and 3500 megahertz receive separate limits, pattern factors and busy-hour duty cycles. Each band contributes a quotient before any total is formed. The results show a busy-hour total of 0.161 percent of the combined reference level. The night total falls to 0.037 percent, while the theoretical maximum reaches 0.253 percent. Adding power densities first and dividing by one limit gives the wrong answer. That shortcut overstates the busy-hour quotient by about fifty-five percent. Averaging the three quotients understates the same total by a factor of three. Distance, antenna pattern and traffic therefore matter more than the operator count alone. The conclusion is that a defensible multi-operator audit must keep frequency, duty cycle and geometry separate. Only after those separations may the quotients be summed into one apartment verdict.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the apartment, operators and rooftop are a declared invented composite teaching scenario, and no real building was assessed.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Gain factor: G = 10^(gain_dBi/10); 15 dBi = 31.6, 17 dBi = 50.1, 24 dBi = 251.2",
+    "Directional EIRP: EIRP_dir = P_tx * G * pattern factor",
+    "Operator A: EIRP_dir = 20 * 31.6 * 0.10 = 63.2 W; S_max = 63.2 / (4*pi*30^2) = 5.59 mW/m2",
+    "Operator B: EIRP_dir = 20 * 50.1 * 0.06 = 60.1 W; S_max = 60.1 / (4*pi*32^2) = 4.67 mW/m2",
+    "Operator C: EIRP_dir = 30 * 251.2 * 0.01 = 75.4 W; S_max = 75.4 / (4*pi*28^2) = 7.65 mW/m2",
+    "Busy-hour quotient: Q = 3.63/4500 + 3.74/9000 + 3.82/10000 = 0.00161 = 0.161 percent",
+    "Combined field: E_total = sqrt(377 * 0.01120) = 2.05 V/m, not 1.17 + 1.19 + 1.20 = 3.56 V/m",
+    "Wall attenuation: Q_indoor = 0.161 percent * 10^(-8/10) = 0.025 percent"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "mobile antenna",
+    "neighbouring building",
+    "exposure quotient",
+    "radiofrequency power density",
+    "busy-hour duty cycle",
+    "multi-operator audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:41:57Z",
+  "references": [
+    {
+      "authors": "International Commission on Non-Ionizing Radiation Protection",
+      "database": "crossref",
+      "source": "Health Physics",
+      "source_site": "https://crossref.org/",
+      "title": "Guidelines for Limiting Exposure to Electromagnetic Fields (100 kHz to 300 GHz)",
+      "url": "https://doi.org/10.1097/HP.0000000000001210",
+      "year": 2020
+    },
+    {
+      "authors": "World Health Organization",
+      "database": "world health organization",
+      "source": "World Health Organization",
+      "source_site": "https://www.who.int/",
+      "title": "Electromagnetic fields and public health: mobile phones",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/electromagnetic-fields-and-public-health-mobile-phones",
+      "year": 2014
+    },
+    {
+      "authors": "Agência Nacional de Telecomunicações",
+      "database": "anatel",
+      "source": "Agência Nacional de Telecomunicações",
+      "source_site": "https://informacoes.anatel.gov.br/",
+      "title": "Resolução nº 700, de 28 de setembro de 2018",
+      "url": "https://informacoes.anatel.gov.br/legislacao/resolucoes/2018/1161-resolucao-700",
+      "year": 2018
+    },
+    {
+      "authors": "Diniz, A. B. F.; Souza Jr., V. A.; Rodrigues, M. E. C.; Mendonça, H. B.; Silva, G. S.; Pinheiro, F. S. R.",
+      "database": "scielo",
+      "source": "Journal of Microwaves, Optoelectronics and Electromagnetic Applications",
+      "source_site": "https://www.scielo.br/",
+      "title": "Non-Ionizing Radiation Analysis in Close Proximity to Antenna Tower: A Case Study in Northeast Brazil",
+      "url": "https://doi.org/10.1590/2179-10742021v20i1833",
+      "year": 2021
+    },
+    {
+      "authors": "Institute of Electrical and Electronics Engineers",
+      "database": "ieee",
+      "source": "IEEE",
+      "source_site": "https://ieeexplore.ieee.org/",
+      "title": "IEEE Standard for Safety Levels with Respect to Human Exposure to Electric, Magnetic, and Electromagnetic Fields, 0 Hz to 300 GHz",
+      "url": "https://doi.org/10.1109/IEEESTD.2019.8859679",
+      "year": 2019
+    },
+    {
+      "authors": "Colombi, D.; Joshi, P.; Xu, B.; Ghasemifard, F.; Narasaraju, V.; Törnevik, C.",
+      "database": "semantic scholar",
+      "source": "Applied Sciences",
+      "source_site": "https://www.semanticscholar.org/",
+      "title": "Analysis of the Actual Power and EMF Exposure from Base Stations in a Commercial 5G Network",
+      "url": "https://doi.org/10.3390/app10155280",
+      "year": 2020
+    },
+    {
+      "authors": "Koppel, T.; Ahonen, M.; Carlberg, M.; Hedendahl, L. K.; Hardell, L.",
+      "database": "pubmed central",
+      "source": "Oncology Letters",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Radiofrequency radiation from nearby mobile phone base stations-a case comparison of one low and one high exposure apartment",
+      "url": "https://doi.org/10.3892/ol.2019.10899",
+      "year": 2019
+    },
+    {
+      "authors": "Viel, J. F.; Clerc, S.; Barrera, C.; Rymzhanova, R.; Moissonnier, M.; Hours, M.; Cardis, E.",
+      "database": "bmj",
+      "source": "Occupational and Environmental Medicine",
+      "source_site": "https://oem.bmj.com/",
+      "title": "Residential exposure to radiofrequency fields from mobile phone base stations, and broadcast transmitters: a population-based survey with personal meter",
+      "url": "https://doi.org/10.1136/oem.2008.044180",
+      "year": 2009
+    },
+    {
+      "authors": "Gajšek, P.; Ravazzani, P.; Wiart, J.; Grellier, J.; Samaras, T.; Thuróczy, G.",
+      "database": "nature",
+      "source": "Journal of Exposure Science and Environmental Epidemiology",
+      "source_site": "https://www.nature.com/",
+      "title": "Electromagnetic field exposure assessment in Europe radiofrequency fields (10 MHz-6 GHz)",
+      "url": "https://doi.org/10.1038/jes.2013.40",
+      "year": 2015
+    },
+    {
+      "authors": "Xu, B.; Anguiano Sanjurjo, D.; Colombi, D.; Törnevik, C.",
+      "database": "frontiers",
+      "source": "Frontiers in Public Health",
+      "source_site": "https://www.frontiersin.org/",
+      "title": "A Monte Carlo Analysis of Actual Maximum Exposure From a 5G Millimeter-Wave Base Station Antenna for EMF Compliance Assessments",
+      "url": "https://doi.org/10.3389/fpubh.2021.777759",
+      "year": 2022
+    },
+    {
+      "authors": "Bushberg, J. T.; Butcher, M. J.",
+      "database": "pubmed",
+      "source": "Health Physics",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Measurement of Ambient Millimeter Wave Exposure Levels around Small Base Stations",
+      "url": "https://doi.org/10.1097/HP.0000000000001935",
+      "year": 2025
+    },
+    {
+      "authors": "Balanis, C. A.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Antenna Theory: Analysis and Design",
+      "url": "https://www.wiley.com/",
+      "year": 2016
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A mobile antenna on the neighbouring building is easy to see and hard to interpret. Residents can count the panels from a balcony. They cannot see which operator owns each panel. They also cannot see the frequency, the beam direction or the traffic load. Yet public discussion often treats the visible count as the exposure. Three operators then sound three times worse than one. This article tests that intuition with arithmetic. The problem is not whether radio waves carry power. The problem is how separate powers should be combined. A wrong combination rule can mislead even careful readers. [1][2]\n\nThe question becomes sharper in a dense Brazilian street. One rooftop may host several carriers and several bands. A nearby apartment may face the rooftop at almost the same height. Another apartment may sit below the main beams. Both addresses share a similar distance on a map. Their received power densities can still differ greatly. Antenna pattern and building shielding explain much of that difference. Brazilian regulation also requires exposure assessment for transmitting stations. The applicable regulatory text must always be checked in its current version. [3][4]\n\nInternational guidance separates basic restrictions from reference levels. Basic restrictions concern quantities inside the body. Reference levels concern external electric fields and power density. The second set is easier to measure outside a person. It is also designed to be conservative for ordinary situations. Exceeding a reference level does not automatically prove harm. It triggers a deeper dosimetric assessment instead. Staying below it supports compliance under the stated conditions. This distinction matters before any percentage is quoted. [1][5]\n\nThe objective here is narrow and practical. This article audits one composite apartment facing three operators. Each operator uses a different frequency band. Each band has its own reference level. Each transmitter also has a different busy-hour duty cycle. The audit asks what total quotient follows from those facts. It also asks which common shortcuts distort the answer. The contribution is a transparent multi-operator accounting method. The method is novel in its apartment-level presentation, not in basic physics. It extends single-band reasoning to a shared rooftop. [1][6]\n\nEarlier apartment measurements show why geometry cannot be ignored. Koppel and colleagues compared low and high exposure apartments in Stockholm. Indoor fields varied strongly with floor and line of sight. A balcony near antenna height recorded the highest outdoor field. Walls toward the building centre reduced the field markedly. Those observations warn against distance-only verdicts. They also show that one room cannot represent a whole home. A balcony, a window and a bedroom need separate statements. [7]\n\nPopulation surveys add a second warning. Viel and colleagues used personal meters with two hundred participants. Exposure from some mobile bands first rose with distance. It peaked where the main beam reached the ground. Only then did it fall farther away. That pattern contradicts a simple nearest-is-worst rule. Beam tilt can move the maximum away from the building base. A resident below an antenna may receive less than a pedestrian farther off. Geometry therefore belongs inside the calculation, not beside it. [8]\n\nEuropean reviews report similarly wide variation. Gajsek and colleagues summarised spot and long-term measurements across Europe. Most mean electric field strengths stayed below one volt per metre. A small fraction exceeded six volts per metre. No surveyed level exceeded the cited European recommendations. Wireless telecommunications nevertheless contributed most of the total exposure. The lesson is distributional rather than dramatic. Typical values and upper-tail values answer different questions. An audit must say which one it is computing. [9]\n\nBrazilian field work gives a local anchor for method. Diniz and colleagues monitored locations near an antenna site in Natal. Their campaign covered four points over twenty-four hours each. They compared non-ionising radiation levels with national and international rules. Time of day mattered because network use changed. That design supports the duty-cycle treatment used here. A single midday reading cannot describe a whole day. A night reading cannot describe the busy hour either. [4]\n\nTraffic dependence is now central to exposure assessment. Colombi and colleagues monitored base stations in a commercial fifth-generation network. Time-averaged power per beam stayed well below the theoretical maximum. Assuming constant peak power in one direction was unrealistic. Xu and colleagues reached a related conclusion with Monte Carlo analysis. Actual maximum exposure fell below the theoretical maximum. Power reduction factors captured part of that difference. These studies justify separating installed power from delivered average power. [6][10]\n\nRecent millimetre-wave measurements reinforce the averaging point. Bushberg and Butcher measured ambient levels around small base stations. Thirty-minute averages were far below public maximum permissible exposure. A device attracting a beam produced a much higher instant value. That instant value still remained below the public limit. Peak, average and theoretical maximum are therefore different quantities. Confusing them creates artificial alarm or artificial comfort. The present audit keeps all three apart. [11]\n\nThis article does not assess health outcomes directly. It does not diagnose symptoms or certify a real building. Its composite apartment is invented and declared as such. No resident, operator or rooftop was measured. The value lies in reproducible accounting. Every input is stated before the result appears. Every quotient can be recomputed with a pocket calculator. Readers can replace the inputs with surveyed values later. The structure survives that replacement unchanged. [1][3]\n\nA shared rooftop also creates a governance problem. Each operator may hold a valid individual report. Those reports may use different dates, points and load assumptions. Adding their headline percentages without checking denominators repeats the error studied here. A building-level summary should align the assessment points first. It should also align averaging windows and traffic states. Only then does a combined quotient describe one place at one time. Fragmented paperwork can be individually correct and jointly misleading. [3][4]\n\nResidents reasonably ask a simpler question. They want to know whether the apartment is below the limit. That question deserves a direct numerical answer. It also deserves the conditions attached to that answer. Balcony or bedroom, busy hour or night, sidelobe or main beam: each condition changes the number. A responsible answer names the condition before the percentage. Brevity without conditions is not clarity. It is merely a shorter ambiguity. [2][7]"
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Radiofrequency fields at mobile frequencies are non-ionising. Their photon energy is far below chemical bond energies. The established interaction mechanism at high intensity is tissue heating. Guidance therefore limits absorbed power and temperature rise. The World Health Organization summarises that evidence base for the public. It also notes the separate classification by the cancer agency. Classification and exposure magnitude must not be merged. A hazard category alone does not give a dose. [2][1]\n\nICNIRP published revised guidelines in 2020. They cover frequencies from one hundred kilohertz to three hundred gigahertz. Whole-body average specific absorption rate is restricted for the public. Local restrictions protect the head, torso and limbs. Reference levels translate those restrictions into external quantities. For whole-body exposure, averaging extends over thirty minutes. That averaging window explains why duty cycle matters. A brief peak and a sustained level are not equivalent. [1]\n\nReference levels depend on frequency in the mobile range. At nine hundred megahertz, the public power density level is 4.5 watts per square metre. At eighteen hundred megahertz, the corresponding level is nine. At and above two gigahertz, the level reaches ten. These values follow the familiar frequency-dependent pattern. They also match the table reproduced in Brazilian technical material. Equal power densities therefore carry unequal quotients. One milliwatt at nine hundred megahertz counts twice one at eighteen hundred. [1][3]\n\nThe exposure quotient is a dimensionless ratio. It divides a band power density by that band reference level. A quotient of one means equality with the reference level. A quotient of 0.01 means one percent of it. For several frequencies, the quotients are summed. This summation rule is the heart of the present audit. It prevents a low-frequency band from hiding inside a high limit. It also prevents double counting through field addition. [1][5]\n\nElectric field strength requires different handling. In the far field, power density equals field squared over free-space impedance. The impedance of free space is about three hundred seventy-seven ohms. Fields from independent bands do not add as simple scalars. Their powers add when frequencies and phases are uncorrelated. The correct combined field is a root-sum-square value. Adding three field readings directly overstates the combined field. Squaring that inflated field then overstates power even more. [12][5]\n\nAntenna gain describes directional concentration, not power creation. A sector antenna sends more power toward its intended service area. It sends less power above, behind and far to the sides. Gain is usually quoted in decibels relative to an isotropic radiator. Fifteen decibels correspond to a factor of about thirty-two. Twenty-four decibels correspond to a factor of about two hundred fifty-one. Those factors apply only in the favoured direction. A pattern factor must discount them elsewhere. [12]\n\nEquivalent isotropically radiated power combines transmitter power and gain. Multiplying by a pattern factor gives directional equivalent power. Dividing by four pi times distance squared gives power density. This is the standard far-field spreading relation. It assumes a point source and unobstructed propagation. Reflections, diffraction and shielding can modify the result. The formula remains useful as an auditable first model. Its assumptions must be named rather than hidden. [12]\n\nDistance enters through an inverse-square law. Doubling distance quarters the power density, other things equal. Halving distance multiplies it by four. That sensitivity is large but not unlimited. A resident cannot infer exposure from metres alone. Pattern factor can change by orders of magnitude with angle. A close apartment above the beam may receive a sidelobe. A farther apartment inside the beam may receive more. [7][8]\n\nDuty cycle converts configured power into time-averaged power. A control channel may transmit continuously at low level. Traffic channels rise and fall with user demand. Beamforming directs energy toward active users in changing directions. The thirty-minute average therefore sits below the configured maximum. Colombi and colleagues observed that behaviour in a live network. Their maximum time-averaged beam power stayed well below theory. A realistic audit needs an explicit load assumption. [6]\n\nActual maximum assessment formalises that realism. It asks what exposure can occur under realistic worst conditions. It does not assume every beam points one way forever. Monte Carlo methods sample user positions and traffic states. Xu and colleagues applied that logic to millimetre-wave arrays. Their actual maximum remained well below the theoretical maximum. The same distinction helps at lower mobile frequencies. Installed capacity is an upper bound, not a daily average. [10]\n\nBuilding materials add another frequency-dependent layer. Concrete, brick, coated glass and metal frames attenuate signals. Ordinary clear glass usually attenuates much less. Open windows remove part of that protection. Indoor exposure can therefore differ by room and façade. Koppel and colleagues observed shielding toward a building centre. A balcony value should not be assigned to a bedroom. Each location needs its own attenuation statement. [7][9]\n\nMeasurement method also shapes the reported number. Broadband meters sum power across a wide frequency range. Frequency-selective instruments separate operators and bands. Only the second approach supports a quotient sum directly. Broadband readings remain useful for screening and upper bounds. They cannot assign responsibility among three operators. Personal meters add mobility but complicate location control. Survey design must match the question being asked. [8][9][4]\n\nUncertainty belongs in the final statement. Antenna data sheets may not match installed tilt or azimuth. Transmitter power settings can change after maintenance. Reflections from neighbouring façades can raise local values. Meter calibration and body shielding add further spread. A factor-of-four uncertainty band is not unusual in screening models. Reporting three decimal places without that band misleads. Precision in arithmetic is not accuracy in the field. [4][11]\n\nDecibels compress wide ratios into manageable numbers. A three-decibel change doubles or halves power. Ten decibels mean a factor of ten. Twenty decibels mean a factor of one hundred. Antenna gain, wall loss and uncertainty all use this scale. Mixing decibel and linear quantities causes frequent mistakes. Every decibel value here is converted before multiplication. That discipline keeps the arithmetic transparent. [12]\n\nPolarisation adds a further subtlety. Sector antennas often use slant polarisation for diversity. A receiving point may capture both components unequally. Frequency-selective instruments with suitable probes handle this correctly. A single-axis reading can miss part of the field. Isotropic probes reduce that orientation error. The composite model assumes total power density at the point. It does not simulate polarisation mismatch. [12][9]\n\nNear-field behaviour limits the spreading formula close to panels. Reactive fields dominate very near an antenna structure. Radiating near-field patterns can oscillate with distance. The balcony distances here exceed typical panel dimensions many times. Far-field treatment is therefore a reasonable screening choice. Rooftop workers near panels need a different assessment. Occupational boundaries should never be inferred from this apartment model. Separate rules protect people on the roof itself. [5][12]"
+    },
+    {
+      "title": "Approach",
+      "text": "The approach uses a declared invented composite apartment. Its balcony faces a neighbouring rooftop at similar height. Three operators transmit from that rooftop toward the street. The apartment sits outside each main beam. It receives sidelobe radiation through open air. No wall attenuation applies to the balcony point. Indoor points are treated later as sensitivity cases. This ordering keeps the base case conservative and clear. [7][4]\n\nOperator A uses nine hundred megahertz. Its transmitter power is twenty watts per sector. Antenna gain is fifteen decibels relative to isotropic. The pattern factor toward the balcony is 0.10. Distance from antenna to balcony is thirty metres. Busy-hour duty cycle is sixty-five percent. Night duty cycle falls to fifteen percent. The reference level is 4.5 watts per square metre. [1][12]\n\nOperator B uses eighteen hundred megahertz. Its transmitter power is also twenty watts. Antenna gain is seventeen decibels relative to isotropic. Toward the balcony, its pattern factor is six hundredths. Distance is thirty-two metres. Busy-hour duty cycle reaches eighty percent. Night duty cycle falls to twenty percent. The reference level is nine watts per square metre. [1][12]\n\nOperator C uses thirty-five hundred megahertz. Its configured transmitter power is thirty watts. Antenna gain is twenty-four decibels relative to isotropic. The pattern factor toward the balcony is only 0.01. Distance is twenty-eight metres. Busy-hour duty cycle is fifty percent. Night duty cycle is ten percent. The reference level is ten watts per square metre. [1][6][10]\n\nThese inputs are plausible teaching values, not site records. They were chosen to make the accounting visible. Similar power densities emerge from very different configurations. That similarity is deliberate and instructive. It exposes the error of dividing a summed density by one limit. It also shows why operator count alone predicts little. A real audit would replace every input with documents and measurements. The equations would remain the same. [4][12]\n\nThe first step converts gain from decibels to a factor. Fifteen decibels become about thirty-one point six. Seventeen decibels become about fifty point one. Twenty-four decibels become about two hundred fifty-one. The second step multiplies power, gain and pattern factor. That product is directional equivalent isotropically radiated power. The third step spreads it over a sphere. Division by four pi distance squared gives maximum power density. [12]\n\nThe fourth step applies the duty cycle. Maximum density multiplied by duty cycle gives time-averaged density. This step represents the thirty-minute averaging idea. It does not claim traffic is constant within the window. It only states the average delivered fraction. Busy hour and night receive separate fractions. Theoretical maximum keeps the fraction at one. Three time states therefore come from one geometry. [1][6]\n\nThe fifth step forms one quotient per band. Time-averaged density is divided by the band reference level. The sixth step sums the three quotients. That sum is the combined exposure quotient. Percentages are obtained by multiplying by one hundred. No averaging across operators is permitted at this stage. Each band keeps its own denominator until the sum. This order of operations is the method. [1][5]\n\nSelection criteria for references favoured primary guidance and measurements. Inclusion required a direct link to exposure, antennas or assessment. Exclusion removed opinion pieces without data or method. Sources were checked across scholarly and institutional databases. Digital object identifiers were recorded where available. Brazilian regulation was included for local context. Textbook material supports antenna definitions only. Health claims were not used as calculation inputs. [2][3][12]\n\nData sources for the composite case are the declared inputs above. No external dataset was downloaded or reused. No personal data appear anywhere in the model. The sample is one balcony point and two indoor sensitivity points. Comparison cases vary distance, pattern and uncertainty. Analysis proceeds by direct substitution into stated equations. A second pass recomputes totals from rounded table values. Small rounding differences are reported rather than concealed. [4]\n\nThree wrong methods are computed for contrast. The first sums densities and divides by the lowest limit. The second sums densities and divides by the highest limit. The third averages the three correct quotients. A fourth error adds electric fields as scalars. Each error is plausible in a public meeting. Each produces a different distortion. Naming them helps residents audit future claims. [1][12]\n\nSensitivity analysis then stresses the base case. Distance is halved while pattern stays fixed. Pattern factor is raised to the main-beam value. Wall attenuation of eight decibels is applied indoors. Window attenuation of two decibels is applied separately. Uncertainty factors of plus six and plus ten decibels follow. These cases are not predictions for the composite home. They map which assumptions control the verdict. [7][11]\n\nRounding was handled after the main calculations. Densities are shown to two decimal places in milliwatts. Quotients are shown to three decimal places in percent. Recomputing from rounded densities reproduces the totals closely. The busy-hour sum remains 0.161 percent. The night sum remains 0.037 percent. That stability matters for readers checking by hand. Hidden precision should not change the verdict. [1]\n\nA counterfactual single-operator case clarifies accumulation. Removing operator A leaves a busy quotient of 0.080 percent. Removing operator C leaves 0.123 percent. The strictest-limit band is therefore the largest contributor. Counting operators would rank all removals equally. Quotient shares rank them correctly for this geometry. Mitigation budgets should follow those shares. [1][3]\n\nThe protocol can be reused with measured inputs. Surveyors would record coordinates, heights, azimuths and tilts. Operators would supply band powers and traffic counters. Instruments would separate each carrier during busy and quiet windows. Analysts would then apply the same six steps. Disagreement would focus on inputs rather than hidden formulas. That separation is the main methodological safeguard. [4][6]\n\nVersion control completes the protocol. Each audit run should freeze its inputs, equations and reference levels. Later runs should state exactly which term changed and why. That habit prevents silent drift between operator reports. It also lets residents compare busy-hour claims across years. A changed percentage then has an identifiable cause. [7][9]"
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base calculation gives similar densities from unlike systems. Operator A reaches 5.59 milliwatts per square metre at maximum. Operator B reaches 4.67 milliwatts per square metre. Operator C reaches 7.65 milliwatts per square metre. The highest density comes from the highest frequency. Its large antenna gain is mostly discounted by pattern. Only one percent of its favoured-direction power reaches the balcony. Configuration alone would have suggested a far larger gap. [12][10]\n\nBusy-hour averaging narrows those values further. Operator A contributes 3.63 milliwatts per square metre. Operator B contributes 3.74 milliwatts per square metre. Operator C contributes 3.82 milliwatts per square metre. Their summed density is 11.20 milliwatts per square metre. That sum is useful as a physical total. It is not yet a compliance quotient. Different denominators still wait for each component. [1][6]\n\nThe quotients separate the three contributions clearly. Operator A gives 0.081 percent of its reference level. Operator B gives 0.042 percent of its level. Operator C gives 0.038 percent of its level. The combined busy-hour quotient is 0.161 percent. Operator A supplies about half of that total. It does so despite the lowest busy-hour density. Its stricter reference level explains the ranking. [1][3]\n\nNight operation lowers the combined quotient to 0.037 percent. Operator A contributes 0.019 percent at night. Operator B contributes 0.010 percent. Operator C contributes 0.008 percent. The busy-to-night ratio is about four point four. A resident measuring only after midnight would miss the busy state. A regulator extrapolating only from noon could miss the night state. Both states belong in a complete report. [4][6]\n\nThe theoretical maximum reaches 0.253 percent. That case assumes every transmitter at full configured power. It also keeps the sidelobe pattern factors unchanged. Even then, the balcony remains far below the reference sum. This bound is useful because it removes traffic debate. If the bound already satisfies the criterion, load data matter less. If it failed, actual-maximum analysis would become essential. [10][5]\n\nThe first wrong method overstates the busy-hour result. Summed density divided by 4.5 gives 0.249 percent. That treats every band as if it were nine hundred megahertz. The overstatement relative to 0.161 percent is about fifty-five percent. The error is conservative in this instance. Conservatism is not the same as correctness. It can misdirect mitigation toward the wrong operator. [1]\n\nThe second wrong method understates the result. Summed density divided by ten gives 0.112 percent. That treats every band as if it enjoyed the highest limit. The understatement is about thirty percent. A presenter choosing denominators after seeing densities could steer conclusions. Fixing denominators by frequency prevents that manipulation. The rule must be stated before numbers appear. [1][5]\n\nAveraging quotients creates a larger understatement. The mean of the three busy-hour quotients is 0.054 percent. That value is exactly one third of the correct sum. Averaging would make each added operator look harmless. In the limit, many operators could hide inside a mean. Exposure accounting does not work that way. Contributions accumulate even when ownership differs. [1]\n\nScalar field addition creates the opposite distortion. Busy-hour fields are about 1.17, 1.19 and 1.20 volts per metre. Their scalar sum is about 3.56 volts per metre. The correct root-sum-square field is about 2.05 volts per metre. Scalar addition overstates field by about seventy-three percent. Squaring it would triple the inferred power density. Broadband instruments avoid this error by measuring power. [12][9]\n\nIndoor attenuation lowers the quotient substantially. Eight decibels of wall loss multiply power by about 0.158. The busy-hour indoor quotient becomes 0.025 percent. Two decibels of window loss multiply power by about 0.631. The window quotient becomes 0.101 percent. Room choice therefore changes the result by a factor of four. A single apartment number hides that internal geography. [7]\n\nDistance sensitivity is stronger than traffic sensitivity here. Halving every distance multiplies each density by four. The busy-hour quotient rises to 0.642 percent. That remains below one percent of the reference sum. Moving the point into every main beam is more dramatic. Pattern factors of one give a quotient of 5.32 percent. Operator C then dominates through its large gain. Beam alignment matters more than the operator count. [12][8]\n\nUncertainty does not overturn the base verdict. Plus six decibels multiply the quotient by about four. The busy-hour value becomes 0.639 percent. Plus ten decibels multiply it by ten. The value becomes 1.606 percent. Even that stressed case stays far below one hundred percent. The margin is therefore robust within the stated geometry. A different geometry would need a fresh audit. [11][4]\n\nSpot measurement extrapolation needs the same care. At ten percent duty cycle for every band, density totals 1.79 milliwatts. Scaling that reading by one factor cannot recover three duty cycles. Each band must be extrapolated by its own load ratio. Frequency-selective measurement makes that possible. Broadband measurement leaves the allocation unknown. Colombi and colleagues show why network counters help. Traffic data and field data answer complementary questions. [6][9]\n\nThese findings align with published measurement ranges. European mean fields were mostly below one volt per metre. The composite balcony field of 2.05 volts per metre is higher. It represents a close, same-height, busy-hour point. Stockholm balcony values reached six volts per metre outdoors. Personal survey maxima stayed below 1.5 volts per metre. Different points and instruments explain much of the spread. Comparison requires matching location and averaging. [9][7][8]\n\nThe Brazilian context adds a procedural lesson. Diniz and colleagues monitored near an antenna site for full days. Their work linked levels to national and international criteria. A shared rooftop should receive the same time-aware treatment. Each operator should declare bands, power, gain, tilt and azimuth. The building manager should keep those declarations together. Residents should receive quotients, not only raw densities. Raw densities without denominators invite misreading. [4][3]\n\nMitigation priorities follow from quotient shares. Operator A deserves first attention in the base case. Its share is largest because its limit is strictest. Reducing its sidelobe toward the balcony helps most per milliwatt. Operator C becomes the priority only under beam alignment. Blanket demands against all three operators waste effort. Targeted pattern or tilt changes can outperform removal rhetoric. Evidence should rank the interventions. [1][12]\n\nSeveral limits bound this analysis. Far-field spreading ignores reflections and near-field structure. Pattern factors are declared constants, not measured cuts. Duty cycles are scenarios, not network counters. Wall attenuation varies with material and incidence angle. The model excludes handsets, Wi-Fi and broadcast transmitters. Those sources can matter in a full home inventory. The audit answers the rooftop question only. [9][11]\n\nHealth interpretation also needs restraint. A quotient below one supports reference-level compliance. It does not prove that every biological question is closed. A quotient above one would require deeper assessment. It would not by itself prove injury. Guidance documents maintain that distinction carefully. Public communication should preserve it as well. Percentages describe exposure accounting, not personal risk. [1][2][5]\n\nThe practical contribution is a reporting template. State the point, height, distance and line of sight. List each operator, band and configured power. Give gain, pattern factor and duty cycle. Show density, reference level and quotient per band. Sum quotients only at the end. Add night, busy-hour and theoretical-maximum states. Finish with uncertainty and indoor sensitivity. That template makes disagreement productive. [3][4][6]\n\nShare analysis also guards against symbolic mitigation. Painting panels or moving a small sign changes nothing physical. Reducing sidelobe level toward homes changes the quotient directly. Increasing electrical downtilt may help one façade and hurt another. Every intervention should be modelled at the affected points. A change that helps the street may shift energy elsewhere. Antenna patterns redistribute power; they do not destroy it. [12][8]\n\nFuture band additions should enter through the same ledger. A new carrier adds a new quotient term. It does not reset the existing terms to zero. Refarming an old band may change its limit and duty cycle. The building summary should be versioned after each change. Dates matter because networks evolve faster than buildings. A five-year-old report may describe retired equipment. Current declarations should accompany current percentages. [3][6]\n\nHandset exposure deserves a separate conversation. A phone near the body can dominate personal exposure. That fact does not erase the rooftop question. Residents did not choose the neighbouring installation. Voluntary and involuntary exposures raise different governance issues. Physics can quantify both without ranking their legitimacy. Communication fails when one source is used to dismiss another. Each source needs its own quotient and context. [2][9]\n\nEquity considerations follow from room geography. Corner units and top floors may face stronger sidelobes. Interior units may receive far less through walls. A building average would hide that distribution. Reports should identify the most exposed dwelling explicitly. They should also avoid naming residents or revealing private routines. Point labels can describe façades without identifying families. Privacy and precision can coexist in the template. [7][8]\n\nUncertainty communication should use factors, not false decimals. Saying plus six decibels is clearer than inventing extra digits. Residents can grasp a fourfold stress case. Engineers can trace that factor through every term. The base quotient and stressed quotient should travel together. A single percentage invites overconfidence. A bounded range invites informed judgement. [11][4]"
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit three operators on one neighbouring building. The method kept frequency, pattern, distance and duty cycle separate. Each mobile band received its own reference level. Only the resulting quotients were summed for the apartment. That order of operations is the central safeguard. It prevents denominator shopping and false averaging. It also assigns each operator a visible share. [1][3]\n\nThe results are clear for the declared composite balcony. Busy-hour exposure reaches 0.161 percent of the combined reference level. Night exposure falls to 0.037 percent. The theoretical maximum reaches 0.253 percent. Indoor wall attenuation lowers the busy value to 0.025 percent. Beam alignment would raise it to 5.32 percent. Geometry therefore controls the verdict more than operator count. [7][12]\n\nWrong shortcuts distort those results in predictable directions. One denominator overstates or understates the total. Averaging quotients hides accumulation across operators. Adding fields as scalars inflates inferred power. A defensible report must reject all three shortcuts. It must show density and quotient side by side. Readers can then verify every step. [1][5]\n\nThe conclusion is therefore procedural as well as numerical. Multi-operator exposure should be audited band by band. Busy-hour duty cycle belongs beside configured power. Antenna pattern belongs beside distance. Uncertainty belongs beside the final percentage. With those elements present, residents and operators share one arithmetic. Without them, the same rooftop can support contradictory claims. [4][6][10]\n\nThis contribution extends single-antenna reasoning to shared rooftops. It offers a new model for apartment-level reporting. Future work should replace composite inputs with surveyed geometry. Frequency-selective measurements should run across full days. Network counters should supply band-specific duty cycles. Indoor points should be mapped room by room. The quotient template can absorb those better data unchanged. [9][11]\n\nThe apartment verdict also depends on honest location labels. Balcony, window and bedroom values differed by design. Future summaries should never merge those points silently. The most exposed point should lead the report. Typical indoor points should follow with their attenuation stated. That ordering protects residents without exaggerating ordinary rooms. [7]\n\nShared infrastructure can be assessed without shared confusion. Three operators, three bands and three duty cycles fit one ledger. The ledger is short enough for a public meeting. It is also strict enough for engineering review. That combination is the practical promise of quotient accounting. [3][4]\n\nA final caution concerns time. Networks change antennas, bands, software and traffic patterns. Buildings change windows, façades and neighbouring structures. A quotient computed today is a dated statement, not a permanent property. The ledger should therefore carry a version date and input sources. When an operator refarms spectrum or replaces panels, the terms should be refreshed. When residents report a new installation, the building summary should be reopened. That routine prevents old arithmetic from governing new hardware. It also gives every party a predictable moment to update evidence. [7][9]\n\nThe same ledger can support proportionate decisions. If a stressed quotient remains far below one, monitoring can stay periodic. If beam alignment pushes a dwelling upward, targeted measurement becomes urgent. If one operator dominates the share, mitigation can focus there first. If several shares grow together, a coordinated rooftop review is justified. Numbers do not remove judgement from those choices. They make the judgement traceable, contestable and revisable. That is the standard a shared building deserves. [1][8]"
+    }
+  ],
+  "slug": "mobile-antenna-multi-operator-exposure-quotient-busy-hour-duty-cycle-audit-physics",
+  "tables": [
+    {
+      "caption": "Declared composite balcony account by operator, band, duty cycle and exposure quotient.",
+      "rows": [
+        [
+          "Operator and band",
+          "Maximum density (mW/m2)",
+          "Busy density (mW/m2)",
+          "Busy quotient (percent)",
+          "Night quotient (percent)"
+        ],
+        [
+          "A, 900 MHz",
+          "5.59",
+          "3.63",
+          "0.081",
+          "0.019"
+        ],
+        [
+          "B, 1800 MHz",
+          "4.67",
+          "3.74",
+          "0.042",
+          "0.010"
+        ],
+        [
+          "C, 3500 MHz",
+          "7.65",
+          "3.82",
+          "0.038",
+          "0.008"
+        ],
+        [
+          "Combined quotient",
+          "17.91 summed density",
+          "11.20 summed density",
+          "0.161",
+          "0.037"
+        ]
+      ],
+      "source": "Computed from declared invented inputs: distances 30, 32 and 28 m; pattern factors 0.10, 0.06 and 0.01; reference levels 4.5, 9 and 10 W/m2."
+    },
+    {
+      "caption": "Sensitivity and error checks for the combined busy-hour exposure quotient.",
+      "rows": [
+        [
+          "Case",
+          "Combined quotient (percent)",
+          "Ratio to base",
+          "Reading"
+        ],
+        [
+          "Base busy hour",
+          "0.161",
+          "1.0",
+          "Correct quotient sum"
+        ],
+        [
+          "Night duty cycles",
+          "0.037",
+          "0.23",
+          "Traffic state matters"
+        ],
+        [
+          "Theoretical maximum",
+          "0.253",
+          "1.57",
+          "Full configured power"
+        ],
+        [
+          "Wrong single low limit",
+          "0.249",
+          "1.55",
+          "Overstates the total"
+        ],
+        [
+          "Wrong single high limit",
+          "0.112",
+          "0.70",
+          "Understates the total"
+        ],
+        [
+          "Wrong quotient average",
+          "0.054",
+          "0.33",
+          "Hides accumulation"
+        ],
+        [
+          "Indoor wall, 8 dB loss",
+          "0.025",
+          "0.16",
+          "Room geography matters"
+        ],
+        [
+          "Half distance",
+          "0.642",
+          "4.0",
+          "Inverse-square effect"
+        ],
+        [
+          "Main beam alignment",
+          "5.32",
+          "33.1",
+          "Pattern dominates"
+        ]
+      ],
+      "source": "Computed one change at a time from the declared composite base case; percentages use each band reference level before summation unless an error case states otherwise."
+    }
+  ],
+  "title": "Three Operators on the Neighbouring Building: A Multi-Operator Exposure Quotient and Busy-Hour Duty Cycle Audit of Mobile Antenna Power Density in an Apartment"
+}

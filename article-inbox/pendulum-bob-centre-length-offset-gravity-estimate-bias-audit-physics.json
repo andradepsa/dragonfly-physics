@@ -1,0 +1,251 @@
+{
+  "abstract": "Timing a simple pendulum ten times usually draws attention to the scatter of the stopwatch totals. The objective of this article is to audit a quieter fault: measuring the length to the top of the bob instead of its centre. The method is a declared invented composite calculation with a 0.030 m radius bob, a 1.000 m centre length and ten invented totals for ten swings averaging 20.06 s. The results show that the top-of-bob reading lowers inferred gravity from 9.81 to 9.52 metres per second squared, a bias of minus 3.0 percent. Timing scatter after averaging contributes only about 0.35 percent, and an eight-degree release about 0.24 percent. Sensitivity cases show the bias growing for larger bobs and shorter pendulums, reaching six percent at a half-metre centre length. A graph of period squared against string length also recovers the missing radius from its intercept. The conclusion is that centre correction, an intercept fit, or a length-change design must come before extra repetitions.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the pendulum, bob and timings are a declared invented composite teaching scenario, and no real class or product was measured.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Small-angle period: T = 2*pi*sqrt(L/g) = 2*pi*sqrt(1.000/9.81) = 2.006 s",
+    "Inverted gravity: g = 4*pi^2*L/T^2 = 39.478*1.000/4.024 = 9.81 m/s2",
+    "Top-of-bob length: L_top = L - r = 1.000 - 0.030 = 0.970 m",
+    "Radius bias: g_top/g = 1 - r/L = 1 - 0.030/1.000 = 0.970, so g_top = 9.52 m/s2",
+    "Timing standard error: SEM = 0.11/sqrt(10) = 0.035 s, giving 0.35 percent in g",
+    "Combined random uncertainty: sqrt(0.35^2 + 0.20^2) = 0.40 percent, about 0.04 m/s2",
+    "Solid-sphere effective length: L_eff = L + 2*r^2/(5*L) = 1.00036 m",
+    "Graph intercept check: intercept/slope = 0.121/4.024 = 0.030 m = r"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "simple pendulum",
+    "centre length",
+    "systematic bias",
+    "gravity measurement",
+    "uncertainty budget",
+    "bob radius"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:45:29Z",
+  "references": [
+    {
+      "authors": "Halliday, D.; Resnick, R.; Walker, J.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Fundamentals of Physics",
+      "url": "https://www.wiley.com/",
+      "year": 2021
+    },
+    {
+      "authors": "Taylor, J. R.",
+      "database": "google books",
+      "source": "University Science Books",
+      "source_site": "https://books.google.com/",
+      "title": "An Introduction to Error Analysis: The Study of Uncertainties in Physical Measurements",
+      "url": "https://books.google.com/books?id=giFQcZub80oC",
+      "year": 1997
+    },
+    {
+      "authors": "Joint Committee for Guides in Metrology",
+      "database": "bipm",
+      "source": "Bureau International des Poids et Mesures",
+      "source_site": "https://www.bipm.org/",
+      "title": "Evaluation of measurement data: Guide to the expression of uncertainty in measurement (JCGM 100:2008)",
+      "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+      "year": 2008
+    },
+    {
+      "authors": "Oliveira, V.",
+      "database": "iop publishing",
+      "source": "Physics Education",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Measuring g with a classroom pendulum using changes in the pendulum string length",
+      "url": "https://doi.org/10.1088/0031-9120/51/6/063007",
+      "year": 2016
+    },
+    {
+      "authors": "Lima, F. M. S.; Arun, P.",
+      "database": "aip publishing",
+      "source": "American Journal of Physics",
+      "source_site": "https://pubs.aip.org/",
+      "title": "An accurate formula for the period of a simple pendulum oscillating beyond the small-angle regime",
+      "url": "https://doi.org/10.1119/1.2215616",
+      "year": 2006
+    },
+    {
+      "authors": "Kidd, R. B.; Fogg, S. L.",
+      "database": "aip publishing",
+      "source": "The Physics Teacher",
+      "source_site": "https://pubs.aip.org/",
+      "title": "A simple formula for the large-angle pendulum period",
+      "url": "https://doi.org/10.1119/1.1457310",
+      "year": 2002
+    },
+    {
+      "authors": "Gatland, I. R.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/",
+      "title": "Systematic approximations for the period of a finite amplitude pendulum",
+      "url": "https://doi.org/10.48550/arXiv.0707.1029",
+      "year": 2007
+    },
+    {
+      "authors": "Xue, D.-S.; Zhao, Z.; Mei-Zhen, G.",
+      "database": "iop publishing",
+      "source": "Chinese Physics Letters",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Accurate Period Approximation for Any Simple Pendulum Amplitude",
+      "url": "https://doi.org/10.1088/0256-307X/29/4/044601",
+      "year": 2012
+    },
+    {
+      "authors": "Chachiyo, T.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/",
+      "title": "Simple and accurate nonlinear pendulum motion for the full range of amplitudes",
+      "url": "https://doi.org/10.48550/arXiv.2504.16816",
+      "year": 2025
+    },
+    {
+      "authors": "Romero Castellanos, A. R.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Ensino de Fisica",
+      "source_site": "https://www.scielo.br/",
+      "title": "Testing discrepancies in the measurement of the acceleration of gravity in a physical pendulum experiment",
+      "url": "https://doi.org/10.1590/1806-9126-RBEF-2019-0154",
+      "year": 2020
+    },
+    {
+      "authors": "Erol, M.; Ogur, M.",
+      "database": "iop publishing",
+      "source": "Physics Education",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Teaching large angle pendulum via Arduino based STEM education material",
+      "url": "https://doi.org/10.1088/1361-6552/accef4",
+      "year": 2023
+    },
+    {
+      "authors": "Azizahwati, A.; Rahmad, M.; Zamri, R.",
+      "database": "iop publishing",
+      "source": "Journal of Physics: Conference Series",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Development of Digital Simple Pendulum Learning Media",
+      "url": "https://doi.org/10.1088/1742-6596/2049/1/012065",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A simple pendulum timed ten times is a familiar school scene. The bob swings, a phone stopwatch starts and stops, and ten totals refuse to agree exactly. That scatter is usually the first thing students notice. It looks like the whole measurement problem. This article argues that the scatter can hide a quieter and larger fault. The fault sits in the ruler reading, not in the thumb. If the length is measured to the top of the bob, every timing inherits the same offset. Repetition then polishes a biased answer instead of correcting it [1][2].\n\nThe distinction matters because random spread and systematic offset behave differently. Averaging ten runs shrinks the uncertainty of the mean period. It does nothing to a length that is short by one bob radius in every run. A class can therefore report a tight cluster of values for the acceleration of gravity. The cluster can still sit several percent below the local value. Precision on the page would then disguise inaccuracy in the apparatus [2][3].\n\nThe objective of this article is to audit that centre-length offset. The audit asks how large the gravity bias becomes for a realistic classroom bob. It also asks how the bias compares with timing scatter, ruler resolution and finite release angle. A declared invented composite dataset supplies the numbers. No real class, school or product was measured. Every input is stated so that any reader can recompute each result.\n\nThe base case is deliberately ordinary. A spherical bob of radius 0.030 m hangs so that its centre is 1.000 m from the pivot. The visible string, measured to the top of the sphere, is therefore 0.970 m long. Ten invented timings of ten complete swings average 20.06 s. Their standard deviation is 0.11 s. Those figures resemble careful hand timing without pretending to be field data.\n\nThree length readings are then compared. The first stops at the top of the bob. The second reaches the centre, as the pendulum model requires. The third continues to the bottom of the sphere. The same mean period feeds all three calculations. Only the length changes, so any difference in gravity is pure bookkeeping. That isolation is the point of an audit rather than a demonstration.\n\nThe headline result is simple enough to state early. Measuring to the top lowers the inferred gravity by exactly the radius fraction, here 3.0 percent. The estimate falls from 9.81 to 9.52 metres per second squared. Once the ten runs are averaged, stopwatch scatter shrinks to roughly a third of one percent. The offset is therefore roughly nine times the standard error contribution. More repetitions cannot close a gap of that kind.\n\nThis finding speaks directly to uncertainty teaching. Students often meet error as a single percentage attached at the end. The pendulum shows why that habit is too coarse. One component shrinks with repetition, another shrinks with better geometry, and a third shrinks with smaller release angle. Each remedy targets a different term. Naming the terms separately is already half of the experimental design [3][4].\n\nThe article also examines remedies that cost nothing. Adding half the measured bob diameter to the string length removes the offset. Plotting period squared against string length turns the radius into a graph intercept. Measuring changes in string length, rather than total length, cancels a constant offset altogether [4]. The cheapest fix is a sentence in the laboratory script. It must say where the ruler reading ends.\n\nThe scope is narrow by design. Air drag, string mass, pivot friction and elliptical motion receive bounded discussion, not full modelling. The bob is treated first as a point at its centre. A solid-sphere correction is then estimated and shown to be tiny beside the radius offset. Finite amplitude is audited as a separate sensitivity. Keeping the terms apart prevents one correction from excusing another.\n\nWhat follows is organised as an audit trail. The theoretical background separates period, effective length and uncertainty propagation. The approach declares the composite inputs and the exact arithmetic. The development compares bias sizes, tests sensitivity to radius and length, and proposes a classroom protocol. The conclusion states a decision rule that a teacher can apply before the first swing.\n\nA concrete classroom image clarifies the stakes. Two groups share the same bench, the same bob and the same stopwatch application. One group records the string length printed by its ruler placement. The other adds half the bob diameter before calculating. Their periods agree within scatter, yet their gravity values differ by three percent. A teacher marking only the final number would call one group careless. The audit shows that the difference is definitional, and therefore teachable in one minute.\n\nThe question also matters beyond school benches. Pendulum timing underlies historical gravimetry, clock regulation and many sensor calibrations. In each setting, the effective length is a modelled quantity, not merely a visible cord. Modern instruments hide that modelling inside software and mounting drawings. The school pendulum exposes it with string and a sphere. Few experiments make a systematic offset so visible once it is named [1][4].\n\nThree audit questions organise the investigation. How large is the bias for plausible bob sizes and pendulum lengths? How does it rank against timing scatter, ruler resolution, amplitude and bob shape? Which remedy removes it with the least equipment and the clearest learning gain? Answering all three prevents a common overreaction. The point is not to ban large bobs or demand photogates. The point is to measure the length the formula actually uses.\n\nOne further clarification prevents misreading. This article does not claim that every class measures to the top of the bob. Many scripts already specify the centre, and many teachers demonstrate it. The audit prices the mistake where it occurs and supplies a check where it might. A conditional warning with a quantified cost is more useful than an accusation. It lets each teacher verify local practice in seconds."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The small-angle period of an ideal simple pendulum depends on length and gravity alone. In symbols, the period equals two pi times the square root of length over gravity [1]. The length in that relation is not the visible string by itself. It is the distance from the pivot to the centre of mass of the bob. Textbooks state the definition, yet bench practice often shortens it. The audit begins in that gap between definition and habit.\n\nInverting the period relation gives gravity as four pi squared times length over period squared. Gravity is therefore directly proportional to the length inserted. A length short by three percent returns gravity short by three percent. No square root softens the mistake after inversion. The period depends on the square root of length, but the inferred gravity does not. This asymmetry surprises students and deserves explicit emphasis [1][2].\n\nThe radius offset has a clean algebraic form. Let the centre distance be L and the bob radius be r. The string reading to the top of the sphere is L minus r. Using that reading multiplies the true gravity estimate by one minus r over L. The fractional bias is simply minus r over L. For r equal to 0.030 m and L equal to 1.000 m, the bias is minus 0.030. Percentages follow immediately.\n\nThe same algebra explains why short pendulums suffer more. A 0.030 m radius is six percent of a 0.500 m centre distance. It is only two percent of a 1.500 m centre distance. Enlarging the bob for visibility therefore carries a hidden cost. A big, easy-to-see sphere demands more careful length bookkeeping. Visibility and accuracy pull in opposite directions unless the centre is used.\n\nA real spherical bob is not exactly a point mass. For a solid sphere, the moment of inertia about the pivot adds a small term. The effective length becomes L plus two r squared over five L. With the base values, that addition is only 0.00036 m. The period rises by about 0.018 percent. Ignoring the term biases gravity downward by roughly 0.036 percent. It is real physics, but it is nearly one hundred times smaller than the top-of-bob offset.\n\nFinite release angle is a separate correction. The exact period grows with amplitude, as the elliptic-integral solution and its approximations show [5][6][7]. A useful series adds theta squared over sixteen to the small-angle factor, with theta in radians. At eight degrees, the period is longer by about 0.122 percent. Gravity inferred without the correction is then low by about 0.24 percent. That is worth recording, yet it remains far below the three percent radius bias.\n\nLarger releases change the ranking. At twenty degrees, the amplitude effect on inferred gravity reaches about minus 1.52 percent. At still larger angles it can rival or exceed the radius offset [5][8][9]. The audit therefore keeps the base release modest. Eight degrees is large enough to see clearly and small enough to time safely. The comparison stays honest because each effect is priced at the same operating point.\n\nTiming uncertainty propagates with a factor of two. Because gravity varies as the inverse square of period, a fractional period error doubles in gravity. The standard error of the mean total time is the standard deviation divided by the square root of the number of runs. Ten runs reduce that component by a factor near 3.16. This is the part of the budget that repetition genuinely improves [2][3]. It is also the only part improved by pressing the stopwatch more often.\n\nLength reading uncertainty enters once, not twice. A two millimetre reading uncertainty on a one metre length is 0.20 percent. It contributes the same fraction to gravity. Combining independent standard uncertainties in quadrature follows the usual propagation law [3]. The radius offset must not be folded into that random budget. A known or knowable offset is corrected, not averaged into an uncertainty interval [3].\n\nGraphical methods expose the offset elegantly. Period squared is proportional to centre length, with slope four pi squared over gravity. If the horizontal axis uses string length to the top of the bob, the line shifts sideways. Its intercept equals the slope multiplied by the radius. Dividing intercept by slope recovers the missing radius. A class can thus diagnose its own ruler habit from its graph [4].\n\nDifference methods offer another escape. Oliveira described measuring gravity from changes in string length rather than absolute length [4]. If the same bob is kept, the radius offset is constant and cancels in each change. The slope still carries the gravity information. This design converts a systematic weakness into a non-issue. It also teaches that clever differencing can beat careful absolute reading.\n\nTeaching-laboratory studies repeatedly find that apparatus details dominate naive expectations. Romero Castellanos traced a persistent gravity discrepancy in a physical pendulum laboratory to instrument calibration [10]. Digital and Arduino-based pendulum sets likewise shift the limiting factor from reaction time to setup geometry [11][12]. The lesson generalises beyond any one device. Once timing improves, definitions and offsets become the frontier. The centre of the bob is exactly such a frontier.\n\nThe centre-of-mass definition deserves a slower look. Gravity acts on every part of the bob, yet the resultant torque matches a point mass at the mass centre for small oscillations. That equivalence is why the centre distance enters the period formula. The top of the sphere has no dynamical privilege. It is merely the place where the string happens to attach. Confusing an attachment point with a dynamical point is the conceptual root of the bias [1].\n\nHook and eyelet hardware complicate the picture slightly. Many school bobs carry a small loop above the sphere. The string then ends above the geometric top, sometimes by several millimetres. A ruler reading to the knot can overshoot or undershoot depending on convention. The safe procedure measures from pivot to mass centre directly, or sums declared segments. Segment bookkeeping turns hidden hardware into listed lengths.\n\nUncertainty language also needs discipline. The Guide to the expression of uncertainty in measurement separates correction of known effects from evaluation of remaining dispersion [3]. A radius that can be measured with the same ruler is a known effect. Leaving it uncorrected and widening the interval instead would misstate both centre and width. Students should hear that distinction explicitly. It is the difference between honesty about ignorance and tolerance of a fixable mistake.\n\nReaction time has its own structure worth naming. Starting and stopping delays partly cancel when the same observer performs both actions. The residual scatter reflects anticipation, attention and the sharpness of the timing marker. Timing at the lowest point, where speed is greatest, sharpens the crossing judgement. Timing many swings divides the residual by the swing count. These are genuine improvements, and the audit does not dismiss them [2][11].\n\nCounting integrity sits outside the statistical budget. Timing nine or eleven swings while dividing by ten creates a ten percent blunder. No uncertainty formula should absorb such mistakes. A spoken count beginning at zero, with a partner checking, prevents them. The audit assumes correct counting so that subtler terms can be ranked. In a real laboratory, blunder prevention precedes bias correction in the checklist.\n\nLocal gravity itself is not a universal constant. It varies with latitude, altitude and geology by tenths of a percent. A school result within half a percent of a reference value may already be excellent. That context makes a three percent definitional bias even more conspicuous. It is an order of magnitude larger than the geographic variation students might discuss. Chasing local gravity while ignoring the bob radius puts refinement before correctness [10]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite calculation. It combines a plausible classroom geometry with invented timing totals. No student was observed and no apparatus was handled. The word composite signals that the numbers were assembled for audit purposes. They are chosen to be internally consistent and easy to check. Any teacher can replace them with local values and repeat the arithmetic.\n\nThe base geometry uses a centre length of 1.000 m. The bob is a solid sphere of radius 0.030 m and diameter 0.060 m. The string length from pivot to the top of the sphere is 0.970 m. The distance from pivot to the bottom of the sphere is 1.030 m. The reference gravity for generating the central period is 9.81 metres per second squared. The small-angle period is then 2.006 s for one complete swing.\n\nTen invented totals for ten complete swings form the timing set. In seconds, they are 19.94, 20.18, 20.02, 20.11 and 19.89. The remaining five are 20.24, 20.07, 19.97, 20.15 and 20.03. Their mean is exactly 20.06 s by construction. The sample standard deviation is 0.11 s when rounded to two decimal places. The range runs from 19.89 s to 20.24 s, a spread of 0.35 s.\n\nThe mean period is the mean total divided by ten swings. That gives 2.006 s, matching the generating value to the displayed precision. Gravity is computed three times from that single period. The three inserted lengths are 0.970 m, 1.000 m and 1.030 m. Holding the period fixed isolates the length definition. No timing luck can contaminate the comparison.\n\nUncertainty components are evaluated as standard uncertainties. The timing component uses the standard error of the mean total. It equals 0.11 s divided by the square root of ten, about 0.035 s. Relative to the 20.06 s mean, that is 0.175 percent in period. Doubling for the inverse-square law gives 0.35 percent in gravity. The length-reading component assumes a standard uncertainty of 0.002 m, or 0.20 percent.\n\nIndependent random components are combined in quadrature. The square root of 0.35 squared plus 0.20 squared is about 0.40 percent. On a gravity value near 9.81, that corresponds to roughly 0.04 metres per second squared. The radius offset is reported separately as a bias. Mixing a correctable bias into the random interval would hide the remedy [3]. The audit keeps the ledger columns distinct.\n\nSensitivity cases vary one input at a time. Bob radius takes values of 0.010, 0.020, 0.030 and 0.040 m. Centre length takes values of 0.500, 0.750, 1.000 and 1.500 m. The bias formula minus r over L prices every combination. Release angle is varied separately at five, eight, ten, fifteen and twenty degrees. The amplitude series prices those cases without changing the timing set.\n\nTwo modelling boundaries are declared in advance. First, the invented timings are centred on the small-angle centre-length period. Amplitude and solid-sphere effects are audited as perturbations, not embedded in the totals. Second, the string is treated as massless and inextensible in the base case. Stretch, hook length and pivot definition enter the discussion as additional offsets. Declaring the boundaries prevents double counting.\n\nA graph-based check is specified for classroom use. Students record period squared at several string lengths with one unchanged bob. A straight-line fit returns slope and intercept. Gravity comes from four pi squared divided by the slope. The intercept divided by the slope estimates the radius offset. Agreement with half the measured diameter closes the audit loop [4].\n\nThe decision criterion is practical rather than ceremonial. A bias is called dominant when it exceeds the combined random standard uncertainty. It is called negligible when it falls below one tenth of that uncertainty. Between those bounds it is reported and corrected where possible. These thresholds are audit conventions, stated openly. They are not physical constants and no conclusion depends delicately on them.\n\nThe invented totals were centred deliberately on the generating period. Their mean equals 20.06 s, so the centre-length calculation returns the reference gravity. This construction isolates the offset from sampling luck. A real dataset would land slightly above or below the reference by chance. The bias ratios would remain the same, because they depend only on r over L. Centring the composite data keeps the demonstration arithmetically transparent.\n\nRounding follows a fixed convention throughout. Lengths are quoted to the nearest millimetre, times to the nearest hundredth of a second. Gravity values carry two decimal places, and percentages two significant figures. Intermediate values keep extra digits during calculation. This prevents rounding from masquerading as a physical effect. Readers recomputing with rounded inputs may differ in the last displayed digit.\n\nThe sensitivity grid is intentionally coarse. Radii from one to four centimetres span small drilled balls to large demonstration spheres. Centre lengths from half a metre to one and a half metres span bench to doorway setups. Finer grids would add rows without changing the linear law. The table therefore shows the pattern at teaching scale. Any intermediate case follows from the same ratio.\n\nA reproducibility note completes the method. Every number in the results derives from the declared inputs by the eight listed equations. No hidden simulation, proprietary software or external dataset intervenes. A spreadsheet or pocket calculator suffices for verification. That openness is part of the audit standard. A claim about classroom measurement should itself be checkable in a classroom [3].\n\nThe audit also records what was not varied. Bob mass does not enter the ideal period, so no mass sensitivity is tabulated. Changing mass while keeping radius and centre length fixed would leave every result unchanged. In practice a heavier bob resists air drag and string disturbance better. Those are stability benefits, not period corrections. Listing mass as a non-factor protects students from a persistent misconception.\n\nThe analysis protocol follows a fixed procedure at each step. Case selection uses the declared sample of ten totals, with inclusion of every run and no exclusion. The comparison criteria were set before the sensitivity grid was computed."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base comparison delivers the central verdict immediately. With the centre length, the mean period returns gravity of 9.81 metres per second squared. With the string length to the top of the bob, the same period returns 9.52. With the length to the bottom, it returns 10.10. The three answers differ by exactly three percent steps. Nothing about the swinging changed. Only the endpoint of the ruler moved.\n\nThe timing scatter looks dramatic beside those tidy steps. Individual totals wander across a 0.35 s range. A single run carries a gravity standard deviation near 1.11 percent. That figure explains why students blame their thumbs. Yet the mean of ten runs cuts the timing contribution to 0.35 percent. The radius bias remains three percent after the same averaging. The visible problem shrinks; the invisible one does not.\n\nAn uncertainty statement built only from scatter would therefore mislead. The combined random standard uncertainty is about 0.40 percent, or 0.04 units of gravity. A report of 9.52 plus or minus 0.04 looks precise and confident. It is also centred almost eight random uncertainties away from 9.81. The interval fails not because the statistics were sloppy. It fails because a systematic term was never admitted to the ledger [2][3].\n\nSensitivity to radius is linear and unforgiving. At a one metre centre length, radii of one, two, three and four centimetres bias gravity by minus one, two, three and four percent. The corresponding estimates are 9.71, 9.61, 9.52 and 9.42. A teacher choosing a larger bob for visibility buys bias at a fixed exchange rate. The remedy is not a smaller bob. The remedy is measuring to the centre that the formula actually names [1].\n\nSensitivity to pendulum length runs the other way. The same three centimetre radius biases a half-metre pendulum by minus six percent. Gravity falls to about 9.22 in that configuration. At 1.500 m the bias softens to minus two percent and gravity reads 9.61. Longer pendulums forgive the offset, but classrooms rarely offer unlimited height. Even the longest case here keeps a bias five times the random uncertainty.\n\nCombining the smaller corrections does not rescue the top-of-bob reading. An eight-degree release lowers inferred gravity by about 0.24 percent. The solid-sphere term lowers it by about 0.036 percent. Together with the radius offset, the estimate sinks to roughly 9.49. The total shortfall is about 3.27 percent. Correcting only the fashionable amplitude term while ignoring the radius would recover less than one tenth of the gap.\n\nThe ranking reverses only at large release angles. Near twenty degrees, amplitude bias reaches about 1.52 percent. Beyond roughly twenty-eight degrees it would rival the three percent radius term. Such releases also invite elliptical motion and pivot disturbance. Laboratory guidance already discourages them for gravity measurement [5][6]. Within sane operating limits, geometry beats amplitude as the first correction. That ordering is the audit's practical gift to lesson planning.\n\nThe graph method turns the flaw into a measurement. Plotting period squared against string length gives a slope near 4.024 seconds squared per metre. The intercept is about 0.121 seconds squared. Dividing intercept by slope returns 0.030 m, the bob radius. Students discover the missing centimetres from their own line. Few systematic errors confess so cleanly, and the confession teaches regression with a purpose [4].\n\nThe difference method avoids the confession altogether. Shortening or lengthening the string by measured amounts keeps the same bob attached. Each change in centre length equals the change in string length. The radius cancels before it can bias the slope. Oliveira's classroom design exploits exactly this cancellation [4]. It is the strongest option when bob diameter is awkward to measure. It also rewards planning over after-the-fact correction.\n\nA minimal protocol follows from the numbers. First, measure the bob diameter across its widest part. Second, add half that diameter to the string reading. Third, state the centre length and its reading uncertainty in the notebook. Fourth, release below ten degrees and time at least ten swings. Fifth, repeat enough runs that the timing term falls below the length term. Each step is cheap, and together they demote the dominant bias to a rounding issue.\n\nNon-spherical bobs need one extra thought. A drilled ball, a hook or an eyelet shifts the centre of mass away from the geometric centre. The added offset is usually millimetres rather than centimetres. At one metre, five millimetres still cost half a percent. Hanging the bob from two points or balancing it can locate the mass centre. The audit principle survives even when the sphere idealisation does not.\n\nString behaviour adds smaller entries to the same ledger. A cord that stretches under load lengthens the pendulum during the swing. Measuring the unloaded string on a bench understates the working length. The pivot point can also wander if the cord wraps around a rod. Each effect is an offset with a sign, not random noise. Recording the loaded, hanging geometry is the consistent defence [10][12].\n\nThe educational payoff exceeds the gravity value itself. Students learn that averaging is not a universal solvent. They learn to ask whether an error changes sign between runs or keeps its sign. They learn that a formula carries definitions that must be honoured at the bench. Those habits transfer to every later laboratory. The pendulum is merely the cheapest place to acquire them [2][11].\n\nLimitations bound the claim honestly. The dataset is invented, so the exact scatter illustrates rather than proves classroom behaviour. Real reaction-time distributions may be skewed, and counting errors can dwarf every term priced here. Air drag decays the amplitude during ten swings, slightly reducing the amplitude correction. None of these caveats touches the algebraic core. A length short by r over L always returns gravity short by r over L.\n\nFuture classroom work could test the prediction directly. Groups using bobs of different radii at one centre length should obtain biases proportional to radius. A photogate would suppress timing scatter and expose the offset starkly [11][12]. Video tracking could locate the centre of mass frame by frame. The prediction is sharp enough to fail, which is what makes it a good student investigation.\n\nConsider how the bias would appear in a typical class report. The group lists ten totals, a mean period and a gravity value of 9.52. The discussion blames reaction time and air resistance. Both explanations sound plausible and neither is quantified. The audit replaces that narrative with a ranked ledger. Once the radius term is priced at three percent, the discussion changes character. Students stop apologising for scatter and start inspecting definitions.\n\nAssessment design can reward that inspection. A marking rubric might credit a stated length definition separately from arithmetic accuracy. It might ask which uncertainty component repetition can reduce. It might present two groups with different bobs and ask why their gravity values differ. Such questions test experimental reasoning rather than formula recall. The pendulum then assesses the competency that the curriculum actually names: interpreting results with probability, uncertainty and model limits.\n\nEquipment purchasing looks different under the same ledger. A photogate can cut timing scatter by orders of magnitude [11][12]. It cannot know where the bob centre is. A class that buys timing precision while measuring to the top of the bob obtains a very precise wrong answer. The audit therefore sequences spending: first definitions, then geometry, then electronics. That ordering protects modest budgets from impressive but misdirected upgrades.\n\nThe intercept method deserves a place in ordinary teaching, not only in audits. Fitting a line to period squared against string length uses data students already collect. The slope yields gravity without needing the radius at all. The intercept then measures the radius as a bonus consistency check. Regression stops being a black box and becomes a diagnostic instrument. Few school graphs repay their plotting time so completely [4].\n\nThere is also a fairness argument for naming the endpoint in instructions. Students who happen to know the centre convention outperform peers who follow the visible string. The difference reflects prior exposure, not reasoning quality. A script that states the endpoint levels that field. It also models scientific writing, where operational definitions are stated rather than assumed. Clarity here is both pedagogy and equity.\n\nThe audit generalises to neighbouring experiments. A spring extension measured to the bottom of a hanging mass hanger repeats the same pattern. A lens focal length measured to the holder edge rather than the optical centre does likewise. In each case an attachment or housing point substitutes for a dynamical point. Teaching the pendulum case gives students a template for spotting the substitution elsewhere. The transfer value may exceed the gravity value itself.\n\nTaken together, the findings indicate a clear correction order. The evidence demonstrates that geometry outranks timing refinement at classroom scale."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Ten scattered timings invite attention to the stopwatch. This audit shows that the ruler endpoint deserves attention first. Measuring pendulum length to the top of a three centimetre radius bob biases gravity by minus three percent. The estimate falls from 9.81 to 9.52 metres per second squared. Averaging the ten runs leaves that bias untouched. Repetition cures scatter, not geometry [1][2].\n\nThe comparison of terms is the durable result. After averaging, the stopwatch scatter accounts for roughly 0.35 percent. Length reading contributes about 0.20 percent. An eight-degree release contributes about 0.24 percent, and the solid-sphere term about 0.036 percent. The radius offset, at three percent, exceeds their combination many times over. Correction priority should follow that ranking [3][5].\n\nThree remedies cost nothing but attention. Add half the bob diameter to the string length. Or fit period squared against string length and read the radius from the intercept. Or measure changes in length with one bob so the offset cancels [4]. Any of the three restores the centre length that the period formula requires. The laboratory script should name the endpoint explicitly.\n\nThe decision rule for teachers is short. If the bob radius exceeds half a percent of the centre length, centre correction is mandatory. That condition covers almost every visible classroom bob. Below it, the offset may be reported and set aside. Above it, no amount of repeated timing can substitute for the missing radius. The rule turns an invisible bias into a one-line check.\n\nThe wider lesson concerns how uncertainty is taught. Random and systematic terms need separate names, separate remedies and separate lines in the budget. A tight cluster of values does not prove accuracy. It is evidence only of repeatability under one fixed procedure. The pendulum, timed ten times and measured once to the wrong point, makes that distinction unforgettable.\n\nFor the teacher preparing tomorrow's lesson, the actions fit on one slide. Measure the bob diameter. Add its half to the string reading. Release below ten degrees. Time ten swings, repeat, and report random and systematic terms separately. That sequence converts a three percent hidden bias into a visible, correctable quantity. It also gives students a story about why definitions matter.\n\nThe final judgement is therefore constructive rather than scolding. Scattered timings are not a failure; they are data about the observer. A length measured to the wrong point is not a mystery; it is a correctable offset. Separating those two verdicts is the essence of experimental maturity. The simple pendulum, audited honestly, teaches it with string, sphere and stopwatch.\n\nA last word concerns reporting. A gravity result should travel with its length definition, release angle, swing count and uncertainty ledger. Without those companions, the number cannot be audited by anyone else. With them, even a value three percent low becomes useful evidence about procedure. Science advances through such traceable reports, in school laboratories as much as in research ones [3][10]. The check takes less than a minute and should precede any discussion of reaction time, air resistance or local gravity variation."
+    }
+  ],
+  "slug": "pendulum-bob-centre-length-offset-gravity-estimate-bias-audit-physics",
+  "tables": [
+    {
+      "caption": "Gravity inferred from one mean period under three ruler endpoints, with the declared composite pendulum.",
+      "rows": [
+        [
+          "Ruler endpoint",
+          "Length inserted (m)",
+          "Inferred g (m/s2)",
+          "Bias (%)",
+          "Reading"
+        ],
+        [
+          "Top of bob",
+          "0.970",
+          "9.52",
+          "-3.0",
+          "String reading only"
+        ],
+        [
+          "Centre of bob",
+          "1.000",
+          "9.81",
+          "0.0",
+          "Model definition"
+        ],
+        [
+          "Bottom of bob",
+          "1.030",
+          "10.10",
+          "+3.0",
+          "Overshoot by one radius"
+        ]
+      ],
+      "source": "Computed from mean total 20.06 s for ten swings, period 2.006 s, bob radius 0.030 m and centre length 1.000 m."
+    },
+    {
+      "caption": "Sensitivity of the top-of-bob gravity bias to bob radius and centre length.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Values tested",
+          "Bias (%)",
+          "Inferred g (m/s2)",
+          "Reading"
+        ],
+        [
+          "Bob radius (m) at L = 1.000 m",
+          "0.010 / 0.020 / 0.030 / 0.040",
+          "-1.0 / -2.0 / -3.0 / -4.0",
+          "9.71 / 9.61 / 9.52 / 9.42",
+          "Linear in radius"
+        ],
+        [
+          "Centre length (m) at r = 0.030 m",
+          "0.500 / 0.750 / 1.000 / 1.500",
+          "-6.0 / -4.0 / -3.0 / -2.0",
+          "9.22 / 9.42 / 9.52 / 9.61",
+          "Short pendulums suffer most"
+        ],
+        [
+          "Release angle (degrees)",
+          "5 / 8 / 10 / 15 / 20",
+          "-0.10 / -0.24 / -0.38 / -0.85 / -1.52",
+          "9.80 / 9.79 / 9.77 / 9.73 / 9.66",
+          "Separate amplitude term"
+        ],
+        [
+          "Timing scatter, mean of ten",
+          "SD 0.11 s, SEM 0.035 s",
+          "0.35 random",
+          "plus or minus 0.03",
+          "Shrinks with repetition"
+        ]
+      ],
+      "source": "Computed from bias = -r/L with reference gravity 9.81 m/s2; one input changed at a time from the base case."
+    }
+  ],
+  "title": "Measuring to the Top of the Bob: Centre-Length Offset, Ten Scattered Timings and the Gravity Estimate Bias Audit"
+}

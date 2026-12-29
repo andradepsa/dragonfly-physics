@@ -1,0 +1,280 @@
+{
+  "abstract": "A cardboard vaccine box lined with newspaper faces two opposite dangers on a long road. The objective of this article is to audit whether the coldest ice pack is also the safest pack. The method combines a declared invented composite energy account with a local thermal divider for one vial. Four water packs totalling 2.4 kilograms supply latent cold inside a box leaking heat at 24.5 watts. Unconditioned packs at minus 20 degrees Celsius give a calculated hold time of 10.0 hours. Conditioned packs at zero degrees, with three percent of the ice melted, give 8.6 hours. The result is a conditioning cost of about 1.4 hours, or fourteen percent of the unconditioned hold time. Yet a vial behind ten millimetres of newspaper approaches minus 5.0 degrees beside an unconditioned pack. The same vial approaches 3.0 degrees beside a conditioned pack, inside the recommended two to eight degree range. It crosses zero after roughly twenty six minutes in the unconditioned case. The conclusion is that conditioning buys freeze safety at a real but bounded hold time price. A thin newspaper barrier alone cannot replace conditioning, because about sixty millimetres would be needed instead.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the box, packs, vial and road journey are a declared invented composite teaching scenario, and no real vaccine or product was tested.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Wall conductance: UA = k A / L = 0.055 * 0.66 / 0.040 = 0.91 W/K",
+    "Heat leakage: Q_dot = UA * (32 - 5) = 0.91 * 27 = 24.5 W",
+    "Latent reserve: E_latent = m * L_f = 2.4 * 334 = 801.6 kJ",
+    "Subzero sensible reserve: E_sub = m * c_ice * 20 = 2.4 * 2.1 * 20 = 100.8 kJ",
+    "Pull down charge: E_pull = 0.60 * 1.4 * 27 = 22.7 kJ",
+    "Conditioned hold time: t = (801.6 * 0.97 - 22.7) * 1000 / 24.5 / 3600 = 8.6 h",
+    "Barrier resistance at 10 mm: R = x / (k A) = 0.010 / (0.05 * 0.002) = 100 K/W",
+    "Vial divider beside unconditioned pack: T_vial = (-20/100 + 5/67) / (1/100 + 1/67) = -5.0 C",
+    "Vial time constant: tau = C / G = 57 / 0.025 = 2280 s = 38 min"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "vaccine cold box",
+    "ice pack conditioning",
+    "freeze risk",
+    "hold time",
+    "cardboard insulation",
+    "latent heat"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:36:09Z",
+  "references": [
+    {
+      "authors": "World Health Organization",
+      "database": "who",
+      "source": "WHO Vaccine Management Handbook",
+      "source_site": "https://www.who.int/",
+      "title": "How to use passive containers and coolant-packs for vaccine transport and outreach operations",
+      "url": "https://www.who.int/",
+      "year": 2015
+    },
+    {
+      "authors": "Matthias, D. M.; Robertson, J.; Garrison, M. M.; Newland, S.; Nelson, C.",
+      "database": "elsevier",
+      "source": "Vaccine",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Freezing temperatures in the vaccine cold chain: a systematic literature review",
+      "url": "https://doi.org/10.1016/j.vaccine.2007.02.052",
+      "year": 2007
+    },
+    {
+      "authors": "Hanson, C. M.; George, A. M.; Sawadogo, A.; Schreiber, B.",
+      "database": "pubmed",
+      "source": "Vaccine",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/28364920/",
+      "title": "Is freezing in the vaccine cold chain an ongoing issue? A literature review",
+      "url": "https://doi.org/10.1016/j.vaccine.2016.09.070",
+      "year": 2017
+    },
+    {
+      "authors": "Kartoglu, U.; Milstien, J.",
+      "database": "taylor francis",
+      "source": "Expert Review of Vaccines",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Tools and approaches to ensure quality of vaccines throughout the cold chain",
+      "url": "https://doi.org/10.1586/14760584.2014.923761",
+      "year": 2014
+    },
+    {
+      "authors": "PATH",
+      "database": "path",
+      "source": "PATH Technology Solutions for Global Health",
+      "source_site": "https://www.path.org/",
+      "title": "Freeze-Preventive Vaccine Carriers",
+      "url": "https://media.path.org/documents/DT_Freeze_Prev_Vacc_Carrier_Technology_Updates_Feb_2018.pdf",
+      "year": 2018
+    },
+    {
+      "authors": "Fortpied, J.; Wauters, F.; Rochart, C.; Hermand, P.; Hoet, B.; Moniotte, N.; Vojtek, I.",
+      "database": "taylor francis",
+      "source": "Human Vaccines and Immunotherapeutics",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Stability of an aluminum salt-adjuvanted protein D-conjugated pneumococcal vaccine after exposure to subzero temperatures",
+      "url": "https://doi.org/10.1080/21645515.2017.1421878",
+      "year": 2018
+    },
+    {
+      "authors": "Bergman, T. L.; Lavine, A. S.; Incropera, F. P.; DeWitt, D. P.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Fundamentals of Heat and Mass Transfer",
+      "url": "https://www.wiley.com/",
+      "year": 2011
+    },
+    {
+      "authors": "Devrani, S.; Tiwari, R.; Khan, N.; Sankar, K.; Patil, S.; Sridhar, K.",
+      "database": "elsevier",
+      "source": "Journal of Energy Storage",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Enhancing the insulation capability of a vaccine carrier box: An engineering approach",
+      "url": "https://doi.org/10.1016/j.est.2020.102182",
+      "year": 2021
+    },
+    {
+      "authors": "Gan, Q.; Zhang, Y.; Zhang, Z.; Chen, M.; Zhao, J.; Wang, X.",
+      "database": "elsevier",
+      "source": "Journal of Energy Storage",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Influencing factors of cooling performance of portable cold storage box for vaccine supply chain: An experimental study",
+      "url": "https://doi.org/10.1016/j.est.2023.108212",
+      "year": 2023
+    },
+    {
+      "authors": "Du, J.; Nie, B.; Zhang, Y.; Du, Z.; Wang, L.; Ding, Y.",
+      "database": "elsevier",
+      "source": "Journal of Energy Storage",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Cooling performance of a thermal energy storage-based portable box for cold chain applications",
+      "url": "https://doi.org/10.1016/j.est.2020.101238",
+      "year": 2020
+    },
+    {
+      "authors": "Bhatt, T.; Jain, N.; Ng, E. Y. K.",
+      "database": "mdpi",
+      "source": "Fluids",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Sustaining Vaccine Potency in Cold Chain Logistics: Numerical Analysis of Extended Cooling Duration in Glycerol-Infused n-Tetradecane Phase-Change Materials",
+      "url": "https://doi.org/10.3390/fluids10020032",
+      "year": 2025
+    },
+    {
+      "authors": "Patine, F. S.; Lourenção, L. G.; Wysocki, A. D.; Santos, M. L. S. G.; Rodrigues, I. C.; Vendramini, S. H. F.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Enfermagem",
+      "source_site": "https://www.scielo.br/",
+      "title": "Analysis of vaccine loss due to temperature change",
+      "url": "https://doi.org/10.1590/0034-7167-2019-0762",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A cardboard box lined with newspaper looks like a humble object. It has no compressor, no thermostat and no display. Yet on a long road it may carry vaccines that must stay between 2 and 8 degrees Celsius. The box only slows the entry of heat. The cold itself comes from packs placed around the vials. This simple division of labour hides a problem. A pack can be too warm to protect the load for the whole journey. It can also be too cold for the vials touching it. The central question of this article follows directly. Is the coldest pack really the safest pack?\n\nWorld Health Organization guidance treats passive containers and coolant packs as a matched system [1]. The container, the pack type, the pack temperature and the packing arrangement all matter together. Frozen packs, conditioned packs, cool water packs and warm water packs serve different situations [1]. Guidance therefore never reduces safety to maximum coldness. That distinction is easy to lose under time pressure. A worker facing a hot road may reason that colder must mean safer. The reasoning sounds prudent. It also ignores the lower edge of the recommended range.\n\nFreezing exposure in vaccine transport is not a rare curiosity. A systematic review found freezing temperatures in 14 to 35 percent of refrigerators or transport shipments [2]. Studies following shipments through every distribution segment found exposure in 75 to 100 percent of shipments [2]. A later literature review reached a similar conclusion about continuing exposure below recommended ranges [3]. During storage, exposure below the range appeared in about one third of reviewed settings [3]. These numbers do not prove that every exposed vial was damaged. They do prove that overcooling deserves the same audit attention as warming.\n\nThe gap addressed here is narrower than the global cold chain problem. Many discussions praise insulation, ice mass or long hold time. Fewer accounts price the act of conditioning in hours. Conditioning means letting a frozen pack warm until its surface reaches about zero degrees. Some ice may also melt during that waiting period. The procedure removes the subzero boundary beside the vials. It also spends part of the cold reserve before departure. A decision maker needs both sides of that exchange in the same units.\n\nThis article makes a novel contribution by joining two accounts that are often separated. The first account is global and energetic. It asks how long the whole box can resist heat leaking through cardboard and newspaper. The second account is local and positional. It asks what temperature one vial approaches beside one pack. The contribution is not a new container design. It is an audit framework that exposes a trade between duration and freeze risk. That framework extends ordinary hold time thinking with a lower temperature boundary.\n\nThe declared scenario is invented and composite. It is not a field trial and it does not describe a real shipment. A box with a 0.40 by 0.30 by 0.30 metre cavity carries four water packs. Each pack has a mass of 0.60 kilograms, giving 2.4 kilograms in total. The wall is a 40 millimetre composite of cardboard and newspaper layers. Ambient temperature is 32 degrees Celsius on the road. The mean interior temperature used for heat leakage is 5 degrees. These choices represent a poor but plausible improvised container, not a qualified cold box.\n\nTwo pack preparations are compared throughout the article. In the first preparation, packs enter the box directly from a freezer at minus 20 degrees. In the second preparation, packs are conditioned to zero degrees before packing. Conditioning is assumed to melt three percent of the ice in the base case. A harsher case melts eight percent, and an extreme case melts fifteen percent. The comparison therefore avoids pretending that conditioning is free. It also avoids assuming that careless conditioning destroys the whole reserve.\n\nThe local vial calculation adds a second discipline to the argument. A vial near the centre of the box may remain comfortable. A vial pressed near a pack lives in a different thermal neighbourhood. Average box temperature can hide that neighbourhood completely. Kartoglu and Milstien emphasise that freeze sensitivity reshaped cold chain thinking [4]. Tools for quality must therefore detect both heat exposure and freezing exposure [4]. A single thermometer reading near the lid cannot settle the local question.\n\nThree findings organise the rest of the article. First, conditioning costs about 1.4 hours of calculated hold time in the base case. Second, a ten millimetre newspaper barrier still lets a neighbouring vial approach minus 5.0 degrees beside an unconditioned pack. Third, replacing conditioning with barrier thickness alone would need roughly sixty millimetres of uncompressed newspaper. That thickness is unrealistic inside a small box. It would also compress under stacking and road vibration. The practical conclusion is not that duration is irrelevant. It is that duration bought with a subzero boundary carries a hidden liability.\n\nThe article also speaks to classroom physics. Sustainable thermal systems are often taught through heating examples. A vaccine box reverses the direction of the same ideas. Conduction, latent heat, sensible heat and thermal resistance still govern the result. Students can recompute every number from declared inputs. They can also debate why a single optimum temperature does not exist. The safe region is a band, not a point. That band makes the problem richer than a simple race for maximum cold.\n\nNo real vaccine should be transported by copying this composite scenario. Qualified containers, manufacturer instructions and programme guidance govern real shipments [1]. The value here is analytical. The audit shows which quantities must be measured before a claim of safety is credible. Pack temperature at packing is one such quantity. Melt fraction after conditioning is another. Barrier thickness after compression is a third. Hold time alone is not enough.\n\nThe road itself deserves a sentence of description. It is long enough that departure and arrival belong to different parts of the day. Morning shade gives way to afternoon heat inside a vehicle. Stops for fuel, food or other deliveries interrupt the journey. Each stop tempts someone to open the lid and check the load. The composite model excludes those openings for clarity. Exclusion does not mean openings are harmless. It means the conditioning comparison is made before operational losses enter. A real route audit would add opening losses on top of wall leakage. Those losses would shorten both scenarios. They would not erase the local freeze difference between them.\n\nThere is also a human asymmetry in how failures appear. A warm box announces itself through a logger alarm or melted packs. A frozen vial may look completely normal after thawing. The damage, when it occurs, hides inside potency rather than appearance. That invisibility explains why freeze exposure survived so long as a neglected problem [2][3]. It also explains why a written conditioning step matters. Memory and good intention are weak controls at dawn before departure. A checklist entry forces the pack temperature question into the open. The physics in this article gives that checklist entry a quantitative reason."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Passive vaccine transport rests on a simple energy bargain. Heat leaks inward through the container wall. A coolant absorbs that heat while warming or melting. The load stays acceptable only while absorption keeps pace with leakage. Guidance for passive containers distinguishes frozen, conditioned, cool and warm water packs [1]. Each option changes both the starting temperature and the available reserve. Freeze preventive carriers were developed partly because conditioning is difficult to perform exactly [5]. Such carriers protect vials even when packs enter fully frozen [5]. An improvised cardboard box has no engineered freeze prevention barrier.\n\nFreeze sensitivity gives the lower boundary its force. Some liquid vaccines contain aluminium based adjuvants. Freezing can alter the adjuvant structure and reduce potency. Fortpied and colleagues studied an aluminium salt adjuvanted pneumococcal vaccine below zero [6]. Their samples froze at mean temperatures near minus 17 to minus 18 degrees during excursions [6]. Vibration promoted freezing at constant subzero temperatures in that study [6]. Those laboratory details warn against a simplistic threshold story. A vial at minus 2 degrees may not freeze instantly. It is nevertheless outside its recommended range and at risk.\n\nHeat transfer theory separates three storage mechanisms. Sensible storage changes temperature without changing phase. Latent storage absorbs energy during melting at nearly constant temperature. Conduction moves energy through materials along a temperature gradient. Standard heat transfer references treat these mechanisms with energy balances and thermal resistances [7]. Ice is attractive because its latent heat of fusion is large. Each kilogram absorbs about 334 kilojoules while melting. Warming ice from minus 20 degrees to zero absorbs much less per kilogram. The specific heat of ice is about 2.1 kilojoules per kilogram per kelvin. Twenty kelvin of subzero warming therefore stores about 42 kilojoules per kilogram. That is roughly one eighth of the latent reserve.\n\nThis ratio frames the conditioning trade before any box geometry enters. Removing the subzero sensible reserve cannot erase the latent reserve. It can only remove a minority share of the total cold. Conditioning may also melt some ice at the surface. That melt fraction is the more dangerous cost because it spends latent reserve directly. Careful conditioning limits melting to a surface layer. Careless waiting in hot sun can melt far more. The audit therefore treats melt fraction as an explicit variable. It does not hide conditioning quality inside a vague adjective.\n\nInsulation research on vaccine carriers shows why wall performance dominates duration. Devrani and colleagues improved a carrier through geometry, tray arrangement and phase change material [8]. Their fabricated design improved thermal resistance by about sixteen percent [8]. Retention time improved by about seventeen percent in the same work [8]. A cardboard and newspaper wall sits far below such engineered carriers. Its value in this article is transparency, not performance. Every layer can be described with thickness, area and effective conductivity. Students can see how quickly a modest conductivity becomes a large heat leak.\n\nPack placement matters as much as pack mass. Gan and colleagues tested portable vaccine boxes with phase change bottles in several layouts [9]. Placing bottles on all six walls performed best in their experiments [9]. Ambient temperature affected cooling performance more strongly than vaccine loading [9]. Their result supports the local viewpoint adopted here. Cold sources create a temperature field, not a uniform bath. A vial beside a pack and a vial near the lid inhabit different positions in that field. Layout can protect or endanger the nearest vials.\n\nThermal energy storage boxes add another comparison. Du and colleagues modelled a portable box using phase change material for cold chain use [10]. Melting point, material location and insulation choice changed cooling duration in their study [10]. A phase change material melting near 5 degrees would suit the vaccine band directly. Water ice melts at zero, slightly below the recommended band. That mismatch is the physical root of the conditioning problem. Ice offers abundant latent cold at a temperature that is already too low. Conditioning and barriers manage the mismatch. They do not remove it.\n\nRecent numerical work explores materials melting inside the desired range. Bhatt and colleagues studied glycerol infused n-tetradecane for vaccine cold chain logistics [11]. Their simulated material extended safe temperature maintenance in a cold box [11]. Such engineered materials may reduce freeze risk in future containers. They are not available inside a cardboard box lined with newspaper. The present audit therefore stays with water packs. It asks how to manage an imperfect coolant honestly. That question remains relevant wherever improvised or basic containers are used.\n\nThermal resistance gives the local vial model its language. A newspaper barrier resists heat flow between pack and vial. Air and vial surfaces provide a second path toward the box interior. The vial temperature settles where both flows balance. This divider idea is standard in conduction analysis [7]. It explains why barrier thickness has diminishing returns. Doubling a thin barrier helps greatly. Doubling an already thick barrier changes the balance less. Compression matters because resistance depends on actual thickness. A fluffy layer measured on a table may become thin under a stack of vials.\n\nTransient behaviour completes the background. A vial does not jump instantly to its steady neighbourhood temperature. Its liquid and glass store sensible heat. The approach follows an exponential curve with a time constant. That time constant depends on heat capacity divided by total conductance. A small vial has little thermal inertia. It can cross the lower boundary within tens of minutes. Road duration therefore does not need to be long for freeze exposure to begin. The first hour after packing may be the most dangerous hour.\n\nThe theoretical picture now contains two clocks. The global clock measures exhaustion of latent cold by wall leakage. The local clock measures approach of a neighbouring vial toward a subzero boundary. Good packing must respect both clocks. Maximising only the global clock invites local failure. Protecting only the local vial may shorten the journey reserve. The audit keeps both clocks visible in every comparison.\n\nNewspaper deserves specific theoretical attention because it is the improvised material here. Dry newspaper insulates mainly through trapped air between fibres and sheets. Its effective conductivity rises when layers are compressed or damp. Crumpled sheets create larger air pockets but uneven thickness. Flat stacked sheets give predictable thickness but less trapped air. The declared conductivity of 0.055 watts per metre kelvin sits between still air and solid cellulose. That placement is physically reasonable for a layered composite. It remains an assumption requiring measurement in any real box. A kitchen scale, ruler and thermometer could test it roughly. Even a crude test would beat borrowing a value without comment.\n\nCardboard contributes structure as well as insulation. Corrugated board contains fluted channels that trap air. Those channels can also convect if openings connect them to warm air. Sealed edges therefore matter in an improvised container. Tape over seams reduces air exchange through gaps. The model folds all such imperfections into one effective conductivity. That simplification is acceptable for comparing pack preparations. It would be unacceptable for certifying a container. Certification requires chamber testing under controlled ambient profiles [1]. The distinction between audit arithmetic and qualification testing must stay explicit.\n\nRadiation plays a smaller role inside the closed box. Surfaces are close in temperature compared with outdoor solar heating. Solar loading on the vehicle or box exterior is another matter. A box left in direct sun receives energy beyond ambient air leakage. Shade during stops is therefore a physical intervention, not a courtesy. The base case assumes shaded transport at 32 degrees ambient. Sensitivity to 36 degrees partly represents hotter vehicle interiors. It does not represent direct solar gain on a dark lid. Programme guidance and common sense both forbid that exposure."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite calculation. No vaccine, box or road journey was measured. Every input is stated so that another reader can recompute the results. The approach has four steps. First, the wall heat leak is calculated from geometry and conductivity. Second, the cold reserve is calculated for each pack preparation. Third, hold time follows from reserve divided by heat leak. Fourth, a thermal divider estimates the temperature of one neighbouring vial. Sensitivity cases then vary ambient temperature, wall quality, ice mass and melt fraction.\n\nThe selection of the base case follows the catalogue theme directly. A cardboard and newspaper thermal box carries vaccines on a long road. The cavity measures 0.40 by 0.30 by 0.30 metres. Its internal surface area is 0.66 square metres. The composite wall is 0.040 metres thick. Its effective thermal conductivity is declared as 0.055 watts per metre kelvin. That value represents layered cardboard, newspaper and trapped air. It is an assumption, not a measured property. Moisture, compression and gaps would change it in practice.\n\nAmbient temperature is 32 degrees Celsius in the base case. Mean interior temperature is 5 degrees for leakage purposes. The temperature difference is therefore 27 kelvin. Wall conductance follows from conductivity times area divided by thickness. The result is 0.91 watts per kelvin after rounding. Heat leakage is about 24.5 watts. That is a large leak for a small box. It reflects the weakness of improvised insulation. A qualified carrier would leak far less and hold far longer.\n\nFour packs provide the cold reserve. Each pack contains 0.60 kilograms of water. Total pack mass is 2.4 kilograms. Latent reserve is mass times 334 kilojoules per kilogram. The product is 801.6 kilojoules. Subzero sensible reserve adds mass times 2.1 times twenty kelvin. That product is 100.8 kilojoules for packs starting at minus 20 degrees. Conditioning removes that sensible part. Conditioning also melts a declared fraction of the ice. The base fraction is three percent. Alternative fractions are eight and fifteen percent.\n\nA pull down charge is subtracted in every scenario. Inner cardboard and newspaper must cool from ambient toward interior temperature. The participating thermal mass is declared as 0.60 kilograms. Its specific heat is taken as 1.4 kilojoules per kilogram per kelvin. Cooling through 27 kelvin costs 22.7 kilojoules. Payload vials are assumed to enter already refrigerated at 5 degrees. Warm payload would impose an additional charge. Excluding that charge keeps the comparison focused on pack preparation. The limitation is declared rather than hidden.\n\nHold time is usable reserve divided by heat leakage. This is a deliberately simple protocol. It assumes constant ambient temperature and constant mean interior temperature. It ignores lid openings, solar loading and vehicle vibration. It also ignores the warming of melt water after the ice disappears. The endpoint is exhaustion of the declared reserve. Real temperature would drift upward before that endpoint in some positions. The calculated hours are therefore comparative, not a promise. Comparing scenarios under identical assumptions remains valid.\n\nThe local vial model uses a thermal divider. One vial sits behind a newspaper barrier facing a pack. Contact area between barrier and vial region is 0.002 square metres. Newspaper conductivity is taken as 0.05 watts per metre kelvin. Barrier resistance equals thickness divided by conductivity times area. A ten millimetre barrier therefore has a resistance of 100 kelvin per watt. The vial also exchanges heat with box air at 5 degrees. That path uses a heat transfer coefficient of 5 watts per square metre kelvin. Vial surface area is 0.003 square metres. The air side resistance is consequently about 67 kelvin per watt.\n\nDirect contact is represented by a resistance of 5 kelvin per watt. Barrier thicknesses of 2, 5, 10, 20, 30, 40 and 60 millimetres are tested. Pack boundary temperatures are minus 20 and zero degrees. The steady vial temperature follows from conductance weighted averaging. This analysis treats the pack surface as a fixed boundary. Real pack surfaces warm as heat arrives. The divider therefore estimates early exposure tendency, not an exact final state. That conservative bias is useful for freeze screening.\n\nTransient crossing times use a lumped vial heat capacity. Liquid mass is 0.012 kilograms with specific heat 4186 joules per kilogram kelvin. Glass mass is 0.008 kilograms with specific heat 840 joules per kilogram kelvin. Total capacity is about 57 joules per kelvin. Behind a ten millimetre barrier, total conductance is 0.025 watts per kelvin. The time constant is about 38 minutes. Exponential approach then gives crossing times for 2 and zero degrees. Criteria for concern are crossing below 2 degrees and crossing below zero. The first marks departure from the recommended band. The second marks entry into freezing territory.\n\nInclusion and exclusion rules keep the audit honest. Included effects are wall conduction, latent melting, subzero sensible cold and pull down. Included local effects are barrier resistance, air side exchange and vial inertia. Excluded effects are radiation inside the box and detailed airflow. Excluded operational effects are lid opening, pack rearrangement and road stops. Excluded biological effects are potency loss for any specific product. Those exclusions mean the article cannot certify a shipment. It can only compare preparations under transparent assumptions.\n\nBrazilian evidence shows why such comparisons matter operationally. Patine and colleagues analysed vaccine losses after temperature changes in a Brazilian state [12]. Of the doses exposed to temperature change, 41.4 percent were lost [12]. Their setting involved notification forms and storage equipment, not this composite box. The study still demonstrates that temperature excursions become real dose losses. A calculation that prevents one excursion has practical meaning. It also shows why records of excursion cause matter. Without records, conditioning failures remain invisible.\n\nSearch and source selection favoured guidance, reviews and thermal studies. Sources were diversified across institutional guidance and peer reviewed journals. Each reference is cited where its claim enters the argument. Numerical claims from literature are reported with their original scope. Composite numbers are never presented as literature results. This separation protects the reader from false precision. It also lets the audit be criticised at the right level. A critic may dispute conductivity, melt fraction or contact area. The equations show exactly how each dispute changes the conclusion.\n\nRounding rules were fixed before interpreting results. Energies are reported to one decimal place in kilojoules. Hold times are reported to one decimal place in hours. Vial temperatures are reported to two significant decimals where the band edge matters. Percentages are rounded to whole numbers in prose. These rules prevent false precision from multiplying through the argument. Input assumptions carry far more uncertainty than arithmetic rounding. A conductivity error of thirty percent changes duration by hours. A rounding error changes duration by seconds. Sensitivity cases therefore matter more than extra decimal places.\n\nThe audit also defines what would falsify its recommendation. If conditioned packs routinely melted thirty percent before departure, the price would grow sharply. If barrier layers stayed thick and uncompressed, local risk would fall. If routes lasted only two hours, duration cost would matter less. If routes exceeded conditioned hold time, another container would be mandatory. None of those conditions rescue unconditioned packs as a default. They define when extra mass, better insulation or route redesign is required. A falsifiable recommendation is stronger than a slogan. It tells the reader exactly which measurement could change the decision."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base case results show a clear exchange. Unconditioned packs provide 879.7 kilojoules of usable cold after pull down. At a heat leak of 24.5 watts, that reserve lasts 10.0 hours. Conditioned packs with three percent melt provide 754.9 kilojoules. Their reserve lasts 8.6 hours under the same leak. Conditioning therefore costs 124.8 kilojoules and about 1.4 hours. The percentage cost is roughly fourteen percent of the unconditioned duration. That is neither negligible nor catastrophic. A route planner must know whether the journey needs those hours.\n\nHarsher conditioning deepens the cost. Eight percent melt leaves 714.8 kilojoules and 8.1 hours. Fifteen percent melt leaves 658.7 kilojoules and 7.5 hours. Even the extreme case retains three quarters of the unconditioned duration. The reason is the dominance of latent heat. Subzero sensible cold contributes only 100.8 kilojoules. Moderate surface melting spends a smaller latent share. Conditioning quality matters, but it does not collapse the reserve. Fear of conditioning is therefore disproportionate when melting stays modest.\n\nThe local results reverse the ranking. A vial in direct contact with an unconditioned pack approaches minus 18.3 degrees in the divider model. Two millimetres of newspaper still allow approach toward minus 14.2 degrees. Five millimetres allow minus 9.3 degrees. Ten millimetres allow minus 5.0 degrees. Twenty millimetres allow minus 1.25 degrees. Even thirty millimetres leave the vial near 0.45 degrees, below the recommended band. Forty millimetres reach only 1.43 degrees. About sixty millimetres are needed to approach 2.5 degrees. Barrier thickness alone is an impractical substitute for conditioning.\n\nConditioned packs change the local picture completely. Direct contact approaches 0.35 degrees, still below the recommended band. Two millimetres of barrier give about 1.15 degrees. Five millimetres give about 2.14 degrees, just inside the band. Ten millimetres give 3.0 degrees, comfortably inside it. Twenty millimetres give 3.75 degrees. The lesson has two parts. Conditioning removes freezing territory from the boundary. A modest barrier then lifts the vial into the recommended range. Neither measure alone performs both tasks as reliably.\n\nTransient timing makes the risk concrete. Behind ten millimetres of newspaper, the vial time constant is about 38 minutes. Starting at 5 degrees beside an unconditioned pack, it crosses 2 degrees after roughly 14 minutes. It crosses zero after roughly 26 minutes. Those times are short compared with a long road journey. Waiting for the pack surface to warm is not a dependable rescue. By the time the boundary softens, the nearest vial may already be below zero. Early packing decisions therefore dominate freeze exposure.\n\nSensitivity analysis shows which variables deserve management attention. Raising ambient temperature from 32 to 36 degrees shortens conditioned hold time to 7.5 hours. Lowering ambient temperature to 28 degrees extends it to 10.1 hours. Improving wall conductance by thirty percent extends duration to 12.2 hours. Worsening wall conductance by thirty percent cuts duration to 6.6 hours. Wall quality is thus a stronger lever than conditioning quality. A thicker wall of sixty millimetres gives 12.8 hours in the model. A thinner wall of twenty five millimetres gives only 5.4 hours. Insulation investment buys duration without creating a subzero boundary.\n\nIce mass is another strong lever. Reducing pack mass to 1.8 kilograms cuts conditioned duration to 6.4 hours. Increasing pack mass to 3.0 kilograms extends duration to 10.8 hours. Extra conditioned ice can therefore repay the conditioning cost. The repayment requires space and weight capacity. It also requires freezer capacity before departure. Where those resources exist, adding conditioned mass beats using unconditioned packs. Where they do not exist, route splitting or a better container becomes necessary. The audit turns a vague worry into a resource question.\n\nCool water packs expose the weakness of the improvised box. Packs starting at 5 degrees offer only sensible warming to 8 degrees. Their reserve is about 30.1 kilojoules before pull down. After pull down, almost nothing remains for road leakage. This result does not condemn cool water packs in qualified carriers. Guidance recognises cool water packs as a valid option in suitable systems [1]. It condemns pairing sensible only packs with a very leaky cardboard wall. System matching matters more than pack labels. Container quality and coolant type must be chosen together.\n\nThe findings align with the wider literature on freezing. Reviews show that below range exposure persists across settings [2][3]. Freeze preventive design responds by separating vials from frozen packs [5]. Carrier insulation studies show that geometry and layout change retention [8][9]. Phase change studies show that melting point selection changes duration [10][11]. The present composite adds a price tag in hours for one specific decision. That price tag is the article's main evidence contribution. It lets conditioning be defended without denying its cost.\n\nSeveral objections deserve direct answers. One objection says the pack surface warms quickly, so the divider exaggerates risk. Surface warming does occur, especially with poor contact. Yet the vial crosses zero within about twenty six minutes in the model. The pack contains a large cold mass behind its surface. Heat arriving from one small vial cannot warm the whole pack quickly. Local surface temperature may rise while deeper ice remains subzero. The exact crossing time is uncertain. The direction of risk is robust across barrier thicknesses below twenty millimetres.\n\nAnother objection says vaccines may supercool without freezing. Fortpied and colleagues indeed observed freezing at much lower mean temperatures [6]. Vibration, however, promoted freezing at minus 5 and minus 8 degrees [6]. A road journey supplies vibration for hours. Supercooling is therefore not a safety plan. Programme rules use the recommended band precisely because product behaviour varies. Staying above 2 degrees avoids relying on metastable liquid states. The audit follows that conservative criterion.\n\nA third objection concerns the high heat leak. A real qualified cold box would hold far longer than 8.6 hours. That is true and important. The cardboard scenario is intentionally weak. Its weakness magnifies every trade and makes arithmetic visible. In a better box, conditioning would cost more hours because leakage is slower. Wait, slower leakage means each kilojoule lasts longer. The same 124.8 kilojoule cost would translate into more hours. Percentage cost, however, would remain near fourteen percent. Decision makers should therefore compare percentages across containers. Absolute hours belong to the specific box.\n\nThat percentage insight generalises beyond cardboard. Conditioning removes subzero sensible cold worth about one eighth of latent reserve. Modest melt adds a few percent more. The total price stays near one seventh of duration in this model. Freeze exposure, by contrast, threatens the nearest vials within minutes. The exchange is asymmetric in time and consequence. Duration loss is gradual and plannable. Freeze damage is local, early and possibly invisible. Rational packing should pay the plannable price.\n\nOperational recommendations follow with care. Condition packs until the surface reaches about zero degrees, following programme guidance [1]. Keep a modest barrier, near ten millimetres uncompressed, between packs and vials. Add conditioned pack mass when route duration demands more reserve. Improve wall thickness before considering unconditioned packs. Place a temperature logger near the pack facing vials, not only near the lid. Record pack preparation in the transport log. These steps convert an invisible habit into auditable practice.\n\nClassroom discussion can use the same numbers without medical risk. Students can vary melt fraction and defend a departure decision. They can compress the newspaper barrier and recalculate vial temperature. They can redesign the wall and compare percentage gains. Each exercise joins physics calculation to a human consequence. The sustainable thermal system is not only about saving energy. It is about delivering a potent product at the end of the road. That broader definition of performance is the discussion's central claim.\n\nRoute planning can use the numbers in a disciplined sequence. First estimate the longest credible journey time, including delays. Then compare that estimate with conditioned hold time, not unconditioned hold time. If the margin is thin, improve insulation or add conditioned mass. If neither is possible, split the route or change container. Only after those options fail should anyone discuss exceptional measures. That sequence keeps freeze protection as the default. It also prevents a schedule problem from becoming a potency problem. The fourteen percent conditioning price becomes a planning parameter. Planners can budget it like fuel or travel time.\n\nLogger placement follows from the local model as well. A logger near the lid records the warmest neighbourhood. A logger near the packs records the coldest neighbourhood. Both readings are informative, and neither replaces the other. Freeze indicators near vials add a third kind of evidence [4]. Programme resources may limit how many devices travel in one box. When only one device is available, its position should match the dominant risk. For unconditioned or poorly separated packs, the cold side matters most. For long hot routes with conditioned packs, the warm side matters most. Risk based placement beats habitual placement."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The coldest pack is not the safest pack in a cardboard vaccine box. This conclusion rests on two accounts that must be read together. The energy account prices conditioning at about 1.4 hours of hold time. Unconditioned packs last 10.0 hours in the declared composite scenario. Conditioned packs with three percent melt last 8.6 hours. The freeze risk account shows why that price is worth paying. A vial behind ten millimetres of newspaper approaches minus 5.0 degrees beside an unconditioned pack. The same vial approaches 3.0 degrees beside a conditioned pack.\n\nThe objective was to audit conditioning rather than praise or condemn it blindly. The method joined a global reserve calculation with a local thermal divider. That method exposed an asymmetric exchange. Conditioning spends a bounded share of latent dominated reserve. Unconditioned packing creates an early subzero neighbourhood for the nearest vials. The vial crosses zero after roughly twenty six minutes in the base local case. Barrier thickness alone would need about sixty millimetres to replace conditioning. Such thickness is impractical and vulnerable to compression.\n\nTherefore, duration should be recovered by safer means. Better wall insulation extends hold time without lowering the pack boundary. Additional conditioned ice mass also repays the conditioning cost. A modest newspaper barrier remains necessary even after conditioning. Direct contact with a conditioned pack still approaches 0.35 degrees. Five to ten millimetres of barrier lift the vial into the recommended range. Conditioning and separation work as partners. Neither should be asked to do the whole job alone.\n\nThe composite nature of the scenario limits direct application. Real shipments require qualified containers and programme guidance [1]. Literature on freezing exposure shows why the lower boundary cannot be ignored [2][3]. The contribution here is a transparent audit language for one recurring decision. It states the objective, method, result and conclusion in checkable numbers. A reader who disputes an input can change it and recompute. That reproducibility is the article's final claim. Safety improves when the price of protection is known and paid deliberately.\n\nFuture work could replace declared assumptions with bench measurements. A cardboard box could be tested with thermocouples beside packs and vials. Conditioning melt fraction could be weighed rather than assumed. Barrier compression under stacked vials could be measured directly. Those measurements would turn this audit framework into a local qualification exercise. They would also test whether the divider model overstates early cooling. Until such data exist, the conservative reading should govern practice. Protect the nearest vial first, then recover duration by insulation and mass. That order respects both clocks identified in the theory. It also respects the people waiting at the end of the road.\n\nThe final message is deliberately modest. Conditioning is not magic, and newspaper is not a qualified barrier. Together, used knowingly, they manage an imperfect coolant inside an imperfect box. The calculations show the size of each effect. They also show where improvisation reaches its limit. Beyond that limit, the honest answer is a better container. Physics cannot bless a box that leaks too much or freezes its load. It can, however, make the trade visible before departure. Visibility is the first step toward a safer long road."
+    }
+  ],
+  "slug": "vaccine-cold-box-unconditioned-ice-pack-freeze-risk-conditioning-hold-time-audit-physics",
+  "tables": [
+    {
+      "caption": "Energy account and hold time for pack preparations in the declared cardboard vaccine box.",
+      "rows": [
+        [
+          "Pack preparation",
+          "Usable cold (kJ)",
+          "Hold time (h)",
+          "Cost versus unconditioned (h)",
+          "Reading"
+        ],
+        [
+          "Unconditioned at -20 C",
+          "879.7",
+          "10.0",
+          "0.0",
+          "Longest reserve, subzero boundary"
+        ],
+        [
+          "Conditioned to 0 C, 3% melt",
+          "754.9",
+          "8.6",
+          "1.4",
+          "Base case conditioning price"
+        ],
+        [
+          "Conditioned to 0 C, 8% melt",
+          "714.8",
+          "8.1",
+          "1.9",
+          "Careless conditioning costs more"
+        ],
+        [
+          "Conditioned to 0 C, 15% melt",
+          "658.7",
+          "7.5",
+          "2.5",
+          "Extreme melt still keeps most reserve"
+        ],
+        [
+          "Cool water packs at 5 C",
+          "7.5",
+          "0.1",
+          "9.9",
+          "Sensible cold cannot serve this leaky box"
+        ]
+      ],
+      "source": "Computed from 2.4 kg of water packs, latent heat 334 kJ/kg, ice specific heat 2.1 kJ/kg K, pull down charge 22.7 kJ and heat leak 24.5 W at 32 C ambient."
+    },
+    {
+      "caption": "Steady vial temperature behind newspaper barriers beside unconditioned and conditioned packs.",
+      "rows": [
+        [
+          "Newspaper barrier (mm)",
+          "Barrier resistance (K/W)",
+          "Vial beside -20 C pack (C)",
+          "Vial beside 0 C pack (C)",
+          "Reading"
+        ],
+        [
+          "0 (direct contact)",
+          "5",
+          "-18.3",
+          "0.35",
+          "Both below recommended band"
+        ],
+        [
+          "5",
+          "50",
+          "-9.3",
+          "2.14",
+          "Conditioned case enters band"
+        ],
+        [
+          "10",
+          "100",
+          "-5.0",
+          "3.0",
+          "Base barrier separates outcomes"
+        ],
+        [
+          "20",
+          "200",
+          "-1.25",
+          "3.75",
+          "Unconditioned case still subzero"
+        ],
+        [
+          "40",
+          "400",
+          "1.43",
+          "4.29",
+          "Thick barrier still below band if unconditioned"
+        ],
+        [
+          "60",
+          "600",
+          "2.5",
+          "4.5",
+          "Impractical thickness replaces conditioning"
+        ]
+      ],
+      "source": "Computed with barrier area 0.002 m2, newspaper conductivity 0.05 W/m K, air side resistance 67 K/W and box air at 5 C; direct contact resistance declared as 5 K/W."
+    }
+  ],
+  "title": "The Coldest Pack Is Not the Safest: Unconditioned Ice, Freeze Risk and Hold Time in a Cardboard Vaccine Box"
+}
