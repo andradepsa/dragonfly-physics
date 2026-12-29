@@ -1,0 +1,278 @@
+{
+  "abstract": "A phone in slow motion can time a vertical jump with impressive precision. The objective of this article is to audit a quieter problem in that measurement. The usual flight-time formula assumes that the centre of mass leaves and returns at the same height. A landing crouch breaks that assumption and stretches the measured airborne interval. The method is a declared theoretical model, not a field campaign with athletes. It fixes a true jump height, varies the landing drop of the centre of mass, and recomputes the apparent height. It also compares that posture bias with the timing error from finite camera frame rates. The results show that a ten centimetre landing drop turns a true thirty centimetre jump into an apparent 34.8 centimetres. That inflation is about sixteen percent, and it grows in percentage terms for lower jumps. One frame at 240 frames per second changes the same estimate by only about half a centimetre. The conclusion is that posture control matters more than camera speed in most school settings. This contribution offers a new approach for classroom testing: report the landing rule beside every flight-time height. A simple correction is also derived for cases where the landing drop can be estimated from video.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the jumper is a declared invented composite teaching scenario, and no real student was measured.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Takeoff velocity: v0 = sqrt(2 * g * H) = sqrt(2 * 9.81 * 0.30) = 2.43 m/s",
+    "Standard flight-time height: H_app = g * t^2 / 8 = 9.81 * 0.533^2 / 8 = 0.348 m",
+    "Asymmetric flight time: t = (v0 + sqrt(v0^2 + 2 * g * delta)) / g = 0.533 s for delta = 0.10 m",
+    "Landing position: -delta = v0 * t - g * t^2 / 2",
+    "Correction velocity: v0 = g * t / 2 - delta / t = 2.46 m/s for t = 0.540 s and delta = 0.10 m",
+    "Corrected height: H = v0^2 / (2 * g) = 2.46^2 / 19.62 = 0.309 m",
+    "Frame error: delta_H = (g * t / 4) * delta_t = 1.31 * (1/240) = 0.005 m per frame at 240 fps"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "vertical jump",
+    "flight time",
+    "landing posture",
+    "centre of mass",
+    "slow-motion video",
+    "measurement bias"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T12:36:27Z",
+  "references": [
+    {
+      "authors": "Halliday, D.; Resnick, R.; Walker, J.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Fundamentals of Physics",
+      "url": "https://www.wiley.com/",
+      "year": 2021
+    },
+    {
+      "authors": "Linthorne, N. P.",
+      "database": "aip publishing",
+      "source": "American Journal of Physics",
+      "source_site": "https://pubs.aip.org/",
+      "title": "Analysis of standing vertical jumps using a force platform",
+      "url": "https://doi.org/10.1119/1.1397460",
+      "year": 2001
+    },
+    {
+      "authors": "Yamashita, D.; Murata, M.; Inaba, Y.",
+      "database": "mdpi",
+      "source": "Applied Sciences",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Effect of Landing Posture on Jump Height Calculated from Flight Time",
+      "url": "https://doi.org/10.3390/app10030776",
+      "year": 2020
+    },
+    {
+      "authors": "Gonçalves, C.; Baptista, R.; Tufano, J.; Blazevich, A. J.; Vieira, A.",
+      "database": "pubmed central",
+      "source": "PeerJ",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Error in jump height estimation using the flight time method: simulation of the effect of ankle position between takeoff and landing",
+      "url": "https://doi.org/10.7717/peerj.17704",
+      "year": 2024
+    },
+    {
+      "authors": "Balsalobre-Fernández, C.; Tejero-González, C. M.; del Campo-Vecino, J.; Bavaresco, N.",
+      "database": "pubmed",
+      "source": "Journal of Strength and Conditioning Research",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "The Concurrent Validity and Reliability of a Low-Cost, High-Speed Camera-Based Method for Measuring the Flight Time of Vertical Jumps",
+      "url": "https://doi.org/10.1519/JSC.0b013e318299a52e",
+      "year": 2014
+    },
+    {
+      "authors": "Moir, G. L.",
+      "database": "taylor francis",
+      "source": "Measurement in Physical Education and Exercise Science",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Three Different Methods of Calculating Vertical Jump Height from Force Platform Data in Men and Women",
+      "url": "https://doi.org/10.1080/10913670802349766",
+      "year": 2008
+    },
+    {
+      "authors": "Eythorsdottir, I.; Gløersen, Ø.; Rice, H.; Werkhausen, A.; Ettema, G.; Mentzoni, F.; Solberg, P.; Lindberg, K.; Paulsen, G.",
+      "database": "springer",
+      "source": "Sports Medicine",
+      "source_site": "https://link.springer.com/",
+      "title": "The Battle of the Equations: A Systematic Review of Jump Height Calculations Using Force Platforms",
+      "url": "https://doi.org/10.1007/s40279-024-02098-x",
+      "year": 2024
+    },
+    {
+      "authors": "Bogataj, Š.; Pajek, M.; Andrašić, S.; Trajković, N.",
+      "database": "mdpi",
+      "source": "Applied Sciences",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Concurrent Validity and Reliability of My Jump 2 App for Measuring Vertical Jump Height in Recreationally Active Adults",
+      "url": "https://doi.org/10.3390/app10113805",
+      "year": 2020
+    },
+    {
+      "authors": "Vieira, A.; Ribeiro, G. L.; Macedo, V.; de Araújo Rocha Junior, V.; Baptista, R. S.; Gonçalves, C.; Cunha, R.; Tufano, J.",
+      "database": "pubmed central",
+      "source": "PeerJ",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Evidence of validity and reliability of Jumpo 2 and MyJump 2 for estimating vertical jump variables",
+      "url": "https://doi.org/10.7717/peerj.14558",
+      "year": 2023
+    },
+    {
+      "authors": "Gençoğlu, C.; Ulupınar, S.; Özbay, S.; Turan, M.; Savaş, B. Ç.; Asan, S.; İnce, İ.",
+      "database": "scientific reports",
+      "source": "Scientific Reports",
+      "source_site": "https://www.nature.com/",
+      "title": "Validity and reliability of My Jump app to assess vertical jump performance: a meta-analytic review",
+      "url": "https://doi.org/10.1038/s41598-023-46935-x",
+      "year": 2023
+    },
+    {
+      "authors": "Nishioka, T.; Yamaguchi, S.; Inami, T.",
+      "database": "pubmed",
+      "source": "International Journal of Sports Physiology and Performance",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Flight-Time Method Modified: Development of a Novel and More Accurate Method for Measuring Vertical Jump Height Using a Smartphone Application",
+      "url": "https://doi.org/10.1123/ijspp.2024-0063",
+      "year": 2025
+    },
+    {
+      "authors": "Bermudez, G.; Fábrica, G.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Cineantropometria e Desempenho Humano",
+      "source_site": "https://www.scielo.br/",
+      "title": "Fatores determinantes do rendimento quando o Counter Movement Jump se realiza em fadiga aguda",
+      "url": "https://doi.org/10.5007/1980-0037.2014v16n3p316",
+      "year": 2014
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A vertical jump looks like one of the simplest experiments in mechanics. A student bends the knees, pushes against the floor, and leaves the ground. For a short interval the body is a projectile under gravity [1]. The centre of mass rises, slows, stops for an instant, and falls back. A phone camera can record that interval frame by frame. The flight time then seems to reveal the jump height directly. That promise explains the appeal of slow-motion testing in schools and gyms. No force platform is needed, and the arithmetic fits on one line. Yet the problem studied here hides inside that single line. The question is not whether the clock is accurate enough. The question is whether the two ends of the flight are comparable.\n\nJump height itself needs a careful definition before any formula is trusted. In this article it means the rise of the centre of mass after takeoff. It does not mean fingertip reach, head height, or clearance over an obstacle. It also excludes the rise of the centre of mass during the push. Force-platform studies separate those definitions with some care [2]. Takeoff velocity gives the rise after the feet leave the floor. Flight time gives the same rise only under an extra condition. The centre of mass must be at the same height at landing as at takeoff. When that condition fails, the two methods quietly part company.\n\nReal landings rarely copy the takeoff posture exactly. At takeoff the ankles are extended and the body is stretched tall. At landing the feet meet the floor with flatter ankles and softer knees. The arms may also swing down to help balance the body. Each change lowers the centre of mass at first contact. The body therefore falls farther than it rose after takeoff. The extra fall takes extra time, even with no extra jump. A flight-time formula reads that extra time as extra height. Experimental work has measured this overestimation directly [3]. In that study the centre of mass landed about 5.3 centimetres lower. The flight-time height came out about 2.5 centimetres too high.\n\nSimulations of ankle position reach a similar warning from another direction [4]. Allowing the ankle to dorsiflex at landing can inflate the estimate sharply. For an average thirty centimetre jump the inflation reached about eighteen percent. For a poor ten centimetre jump it could reach sixty percent or more. Those numbers should change how a class ranks its jumpers. A flexible landing can look like stronger legs on a results table. Two students with equal takeoff velocity can receive unequal scores. The better score may belong to the deeper landing crouch. That is a measurement gap, not a training effect.\n\nCamera quality is the part of the problem that attracts most attention. High-speed video can agree very closely with infrared timing systems [5]. Observers who pick takeoff and landing frames can also agree closely. Such agreement is valuable, and it is not the issue here. A perfect clock still measures the wrong interval for the formula. The interval includes the extra fall into a crouched landing. Precision in timing cannot repair a biased physical assumption. This distinction between precision and validity is the heart of the audit. It is also a useful lesson for any young experimentalist. A sharper instrument does not fix a flawed model of the event.\n\nThe contribution of this article is a small, checkable account of that bias. It uses one declared composite jumper and transparent projectile equations. It varies the landing drop from zero to thirty centimetres. It then asks how large the false height gain becomes. It also compares the bias with one-frame timing errors at common frame rates. That comparison tells a teacher where effort should go first. Buying a faster phone may help less than enforcing a landing rule. The new approach proposed here is therefore procedural as much as mathematical. Every reported flight-time height should carry its landing instruction beside it. Heights measured under different landing rules should not be ranked together.\n\nThree narrower questions organise the work that follows. First, how much apparent height does a given landing drop create? Second, how does that bias depend on the true jump height? Third, when does frame-rate error rival the posture bias? The answers are computed, not measured from a new sample of athletes. All numerical inputs are declared in the Approach section. Every result can be recomputed with a pocket calculator and patience. The aim is an audit that a school class could repeat. It should also be strict enough to challenge casual leaderboard claims. A jump test is fair only when its hidden assumptions are visible.\n\nA school gymnasium makes the stakes concrete and immediate. Students compare scores across a term and celebrate small gains. A gain of three centimetres can feel like real progress. It can also come from a slightly deeper landing crouch. No student needs to cheat deliberately for this to happen. Tired legs land softer at the end of a session. Confident jumpers may land stiffer as technique improves. The measurement then mixes learning, fatigue, and posture together. Separating those influences is exactly what an audit should do. The physics is elementary, which makes the lesson accessible. Students can derive the bias with the same equations they study. That accessibility is part of the value of the example. A hidden assumption becomes visible through their own algebra.\n\nDefinitions matter because different sports reward different quantities. A basketball player cares about fingertip reach at the apex. A volleyball player cares about hand height above the net. A physicist testing leg power cares about centre-of-mass rise. A rehabilitation clinician may care about symmetry and control. Flight time speaks directly only to the third quantity. Even there, it speaks with the posture caveat attached. Reach tests have their own shoulder and timing complications. Force platforms measure impulse but cost far more than phones. Contact mats time flight without seeing posture at all. Video at least shows the landing to a careful observer. That visual record is an underused part of phone testing. The frames contain posture evidence, not only two timestamps."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The flight phase is governed by constant vertical acceleration. Air resistance on a human body at these speeds is small [1]. The centre of mass therefore follows the standard projectile equations. Its vertical position depends on takeoff velocity and elapsed time. Its vertical velocity falls by about 9.81 metres per second each second. At the apex the vertical velocity passes through zero. The rise from takeoff to apex follows from energy or kinematics. If the takeoff velocity is v, the rise is v squared over twice g. That relation defines the true jump height used throughout this audit. It is the quantity a force platform estimates from takeoff velocity [2].\n\nThe flight-time formula comes from a symmetry argument. Rising to the apex takes half of the total flight time. Falling back to the takeoff height takes the other half. The fall from the apex covers the jump height itself. Free-fall distance grows with the square of the falling time. Combining those steps gives height equals g times t squared over eight. The derivation is correct, but it carries a silent condition. The fall must end at the same centre-of-mass height where flight began. Nothing in the algebra enforces that condition for a human landing. The condition is a posture requirement disguised as mathematics.\n\nForce-platform literature has long compared rival height equations [6]. Time in the air gave larger heights than takeoff velocity did. The mean difference was about 1.3 centimetres in that comparison. Adding the pre-takeoff displacement gave larger values still. Those are different definitions, not merely different instruments. A recent systematic review maps four equations used with force platforms [7]. The same jump can differ by up to about fifteen centimetres across equations. Flight time was judged suitable for within-athlete comparisons. For accurate values, athletes should land with extended legs. That recommendation matches the physics derived in this article.\n\nPosture changes act through the height of the centre of mass. Segment positions determine that height at any instant [3]. Extended ankles raise the whole body at takeoff. Bent knees and hips lower it at landing. Arm position shifts it by a smaller but real amount. The measured segment contributions in one study were instructive. Foot posture contributed about 2.5 centimetres of the drop. Shank posture contributed about 1.4 centimetres more. Arm posture contributed about 1.7 centimetres as well. Together they explain why the landing drop is rarely zero. Coaching a stiff, tall landing fights basic balance instincts.\n\nAnkle angle deserves separate attention because it changes foot contact geometry. A plantar-flexed foot touches down on the toes first. A dorsiflexed foot presents a flatter surface to the floor. The centre of mass sits lower in the second case [4]. Simulations show the resulting error grows for shorter jumpers. It also grows when the true jump is small. The reason is proportional rather than mysterious. A fixed extra fall is a larger fraction of a small jump. Loaded jumps and rehabilitation tests are therefore especially exposed. Their heights are low, and landing control may be limited.\n\nPhone applications inherit the same assumption from the formula. They select takeoff and landing frames from slow-motion video [8]. The application then converts the interval into a height. Validation against optical systems can be excellent for timing. One study found very large correlations for several jump types [8]. Another comparison tested two applications against a force plate [9]. Jump height estimates were judged reliable in that work. Velocity and power estimates needed more caution, however. A meta-analysis likewise found good agreement for flight-time measures [10]. Its authors still asked for checks against takeoff-velocity methods. Agreement between two flight-time devices cannot remove posture bias. Both devices can time the same biased interval faithfully.\n\nModified methods try to escape the landing assumption. One approach tracks a hip marker through the flight [11]. It estimates height from marker displacement rather than contact timing. That estimate showed no significant difference from impulse-momentum values. Ordinary flight time remained significantly higher in the same trials. The contrast confirms that landing flexion is the active ingredient. It also shows that video can do better than frame counting alone. A visible hip marker gives the camera more physics to work with. The cost is extra setup, marking, and image analysis. For a school audit, a landing rule may be the cheaper fix.\n\nJump testing also appears in training and fatigue research. Countermovement jumps are measured on force platforms in many studies [12]. Flight time and takeoff velocity both appear in that literature. Fatigue can change jump height and landing strategy together. A tired athlete may land deeper to absorb the impact. Flight time could then hide part of the performance loss. The bias is not a constant offset that cancels in comparisons. It can move with the very condition under study. That possibility matters for before-and-after training claims. It matters even more when different people are compared. The theory therefore predicts a directional, posture-driven overestimate. The next section turns that prediction into explicit numbers.\n\nThe centre of mass is a weighted average of segment positions. Moving the arms down shifts that average downward [3]. Bending the knees moves thigh and shank mass as well. The feet contribute through ankle angle and toe position. None of these motions changes the projectile path of the whole. Internal forces cannot alter the centre-of-mass trajectory in flight. They only rearrange the body around that trajectory. This is why posture can change contact timing without changing height. The feet reach the floor earlier or later depending on configuration. A tucked body delays foot contact while falling farther. An extended body meets the floor sooner in its fall. The clock records foot contact, not centre-of-mass return. That gap between events is the mechanical source of bias.\n\nApproximation theory gives a memorable rule for small drops. Expanding the exact solution shows bias near half the drop. The next term depends on drop and true height together. For classroom purposes, half the drop is an excellent estimate. A six centimetre drop inflates height by about three centimetres. A twelve centimetre drop inflates it by about six. The rule also works backwards as a diagnostic tool. An implausible gain between sessions suggests checking landing videos. If the crouch deepened by six centimetres, the gain is explained. No change in leg power needs to be invoked. Occam and algebra point to the same suspect. The simplest explanation is often the landing, not the legs.\n\nTiming error behaves differently from posture bias in one key respect. Frame selection error can be positive or negative. One observer picks an early frame, another picks a late frame. Averaging observers can reduce that random component [5]. Posture bias, by contrast, points in one direction. A lower landing always lengthens flight and inflates height. Repetition does not average it away if posture stays similar. Reliability statistics can therefore look superb while bias persists. High correlation between devices does not settle the question. Both devices may share the same flawed assumption. Validity requires comparison against takeoff velocity or corrected height. That distinction should be taught alongside the formula itself."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit with declared composite inputs. No athlete was recruited, filmed, or measured for this article. The sample is a set of computed cases, not a group of people. This choice keeps every number open to independent checking. The source equations are the projectile relations described earlier [1]. The selection of cases follows a simple protocol with four steps. First, fix a true jump height and compute its takeoff velocity. Second, choose a landing drop for the centre of mass. Third, solve the flight time for that asymmetric landing. Fourth, feed the time into the standard symmetric formula. The difference between apparent and true height is the bias.\n\nThe base case uses a true height of thirty centimetres. That value suits a school student or recreational jumper. The corresponding takeoff velocity is about 2.43 metres per second. Gravity is taken as 9.81 metres per second squared throughout. Air resistance is neglected, as in the standard formula itself. The landing drop varies from zero to thirty centimetres. Zero represents a perfectly matched takeoff and landing posture. Five centimetres represents the drop measured in experimental work [3]. Ten centimetres represents a visibly soft landing with bent knees. Twenty and thirty centimetres represent deep, deliberate crouches. They are included to show the shape of the bias curve.\n\nThe calculation needs one quadratic equation for flight time. Position at landing equals takeoff height minus the drop. Solving that equation gives the airborne interval directly. The apparent height then follows from g t squared over eight. A correction formula is also derived by reversing the algebra. Given the measured time and an estimated landing drop, takeoff velocity follows. True height is then velocity squared over twice g. The correction is exact within the projectile model. Its practical weakness is estimating the drop from ordinary video. Hip height at takeoff and landing can be read from frames. That reading carries its own error, discussed later.\n\nSensitivity analysis varies one input at a time. True height takes values from fifteen to sixty centimetres. The landing drop is held at ten centimetres for that sweep. This isolates the percentage effect for weaker and stronger jumpers. Frame rate is varied separately at 30, 60, 120, and 240. For each rate, the height change from one frame is computed. The derivative of height with respect to time gives that change. Half-frame uncertainty is also reported for fair comparison. Inclusion criteria for literature were relevance to flight-time validity. Exclusion removed studies of reach height without flight timing. The review element is a targeted comparison, not a meta-analysis.\n\nSeveral checks guard the arithmetic against quiet mistakes. At zero landing drop, apparent height must equal true height. The correction formula must return the input height exactly. Small drops should produce a bias near half the drop. That approximation follows from expanding the quadratic solution. Table values were rounded only after full-precision calculation. Percentages use true height as the denominator throughout. Times are reported in seconds to three decimal places. Heights are reported in centimetres for classroom readability. The analysis compares posture bias with timing error on equal terms. Both are expressed as centimetres of apparent height.\n\nLimitations are declared before the results are presented. The model treats the body as a single point mass. It ignores horizontal motion, rotation, and segment dynamics. It assumes the drop is known exactly in correction examples. It also assumes takeoff and landing surfaces share one level. A landing mat of different thickness would add its own offset. Frame selection error can exceed one frame for blurred feet. Phone frame rates may also differ from their nominal values. None of these limits changes the sign of the posture bias. They affect its size in any particular real test. The audit therefore claims direction and scale, not personal diagnosis.\n\nThe composite jumper is deliberately ordinary rather than elite. Thirty centimetres is a plausible school countermovement jump. Sixty kilograms is used only in the energy illustration. Mass cancels from every height equation in the audit. That cancellation is itself a useful classroom observation. Heavier and lighter students obey the same flight equations. Their takeoff velocities differ, but the bias rule does not. The landing drop is treated as an independent variable. In reality it correlates with technique, fatigue, and instruction. Treating it independently isolates its mechanical effect cleanly. Correlation in real data would complicate attribution further. The audit therefore gives a best-case, single-cause account. Real testing sessions contain additional noise on top of it.\n\nNumerical values were computed in full precision and then rounded. Heights appear to the nearest tenth of a centimetre. Times appear to the nearest millisecond in the tables. Percentages appear to the nearest tenth of a percent. Rounding never changes any conclusion in the article. The zero-drop case reproduces the input height exactly. The correction example was checked by forward substitution. Substituting the corrected velocity returns the measured flight time. The derivative estimate for frame error was checked by finite differences. One-frame changes computed directly match the derivative closely. These internal checks mirror good laboratory practice. A result that cannot survive substitution should not be reported.\n\nThe literature comparison was kept deliberately narrow and relevant. Studies were included when they tested flight-time height directly. Force-platform comparisons were included as reference standards [6,7]. Application validations were included for the phone context [8,9]. The meta-analysis supplied a broader reliability picture [10]. The modified flight-time method supplied a corrective contrast [11]. A SciELO-indexed training study illustrated field usage [12]. No attempt was made to pool effect sizes statistically. The goal was triangulation, not a new meta-analysis. Each source was asked the same question about posture. Their answers converge on the direction predicted by mechanics.\n\nA final procedural step concerns how results should be reported. Every height should be accompanied by the frame rate used. The landing instruction should be quoted in the methods note. Trials rejected for crouching should be counted and disclosed. The number of attempts and the selection rule also matter. Best-of-three and mean-of-three answer different questions. Reporting those details costs a few lines of text. It allows another class to reproduce the protocol faithfully. It also allows later readers to judge comparability. Measurement without protocol is only half a measurement. The audit applies that standard to its own tables. Inputs, equations, and rounding choices are all declared openly."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base case shows the bias growing almost linearly with landing drop. With no drop, the apparent height is exactly 30.0 centimetres. A five centimetre drop raises it to about 32.5 centimetres. The flight time grows from 0.495 to 0.514 seconds. That matches the scale reported in experimental posture research [3]. A ten centimetre drop gives an apparent 34.8 centimetres. The false gain is 4.8 centimetres, or about sixteen percent. A twenty centimetre drop gives about 39.4 centimetres. The false gain then reaches 9.4 centimetres, near thirty-one percent. A thirty centimetre crouch inflates the result by 13.7 centimetres. The finding is simple: apparent height buys roughly half the drop. Each extra centimetre of landing drop adds about half a centimetre. The exact factor rises slightly as the drop grows.\n\nThis result explains how a leaderboard can reward landing style. Imagine two students with identical takeoff velocity. One lands tall, with extended ankles and nearly straight knees. The other lands soft and deep, absorbing the fall quietly. Their true jump heights are equal by construction. Their flight times differ by several hundredths of a second. The soft landing wins the table by almost five centimetres. Nothing about leg power separates the two performances. The difference is entirely in how the flight ends. A teacher who praises the higher score teaches the wrong lesson. Students may even learn to crouch deeper on purpose. The test then trains gaming behaviour instead of jumping ability. Yamashita and colleagues warned about exactly this cheating effect [3].\n\nTrue jump height changes the percentage damage, not the absolute bias. With a ten centimetre drop, a fifteen centimetre jump reads 19.7. The bias is 4.7 centimetres, or about thirty-one percent. A twenty centimetre jump reads about 24.8 centimetres. Its percentage bias is near twenty-four percent. A forty-five centimetre jump reads about 49.9 centimetres. The same drop then costs about eleven percent. A sixty centimetre jump reads about 64.9 centimetres. Its bias is under nine percent in relative terms. The evidence shows weaker jumpers suffer the largest distortion. That pattern matches the ankle-position simulations in the literature [4]. Small jumps deserve the strictest landing control. Rehabilitation and loaded-jump testing sit in that danger zone.\n\nFrame-rate error is real but usually smaller than posture bias. At thirty frames per second, one frame spans 33.3 milliseconds. Misplacing one event by a frame changes height by 4.4 centimetres. That error rivals a ten centimetre landing drop. At sixty frames per second, one frame changes height by 2.2 centimetres. At 120 frames per second, the change is about 1.1 centimetres. At 240 frames per second, it falls to about 0.5 centimetres. Half-frame uncertainty halves each of those values. Modern slow-motion phones therefore time the flight quite well. High-speed camera studies report similarly strong timing agreement [5]. The remaining error is dominated by posture, not pixels. A class with a 240 frame phone should coach landings first. A class filming at thirty frames must fix timing first.\n\nThe correction formula recovers true height when the drop is known. Suppose the measured flight time is 0.540 seconds. The standard formula reports an apparent 35.8 centimetres. If the landing drop is estimated at ten centimetres, correction applies. Takeoff velocity becomes about 2.46 metres per second. True height becomes about 30.9 centimetres instead. The correction removes almost five centimetres of false height. Its accuracy depends on the drop estimate from video. Misjudging the drop by two centimetres leaves about one centimetre error. That residual is still far better than ignoring the drop. Hip-marker methods pursue the same goal with more instrumentation [11]. A ruler on the wall behind the jumper can help estimate drop. The estimate need not be perfect to be worthwhile.\n\nApplication studies should be read with this bias in mind. Apps can be reliable while sharing the flight-time assumption [8,9]. Reliability means repeated trials give similar numbers. Validity against takeoff velocity is a stricter demand. Meta-analytic agreement for flight-time measures is encouraging [10]. It does not prove that landing posture was controlled. Two flight-time devices will agree on a biased interval. Force-platform comparisons reveal the gap more clearly [6,7]. Practitioners are advised to demand extended-leg landings. That advice is cheap, immediate, and physically grounded. It should accompany any school protocol using phone timing. Reporting the landing rule costs one sentence in a results table. Omitting it makes the numbers hard to compare or trust.\n\nEnergy language gives another view of the false gain. A sixty kilogram student jumping thirty centimetres needs real work. Takeoff kinetic energy is about 177 joules in the base case. An apparent 34.8 centimetres would imply about 205 joules. The landing crouch appears to create 28 joules from nothing. Gravity does supply energy during the extra fall. That energy is absorbed by muscles and joints at landing. It was never part of the upward jump performance. Counting it as jump height mixes two different phases. The push phase creates height; the landing phase absorbs fall. Flight time alone cannot separate those contributions. Posture information is what separates them again.\n\nPractical recommendations follow from the numbers rather than from taste. Instruct jumpers to land tall with extended ankles and knees. Reject trials with obvious crouching, tucking, or arm drops. Film from the side so hip height can be compared. Record the frame rate and the landing rule with every result. Compare students only within the same protocol and session conditions. For progress tracking, keep the landing instruction identical each time. Within-athlete comparisons are safer than between-athlete rankings [7]. When rankings matter, use takeoff velocity or a corrected estimate. A wall ruler and hip marker can supply the drop estimate. These steps cost little and protect the meaning of the test. They also teach students that measurement includes assumptions.\n\nSession-to-session tracking faces a subtler version of the problem. A student tested fresh in September may land tall and stiff. The same student tested tired in November may land deep. Flight time could stay constant while true height falls. Coaches might conclude that power was maintained under fatigue. The landing absorbed the difference and hid the decline. The reverse pattern can manufacture false improvement instead. As landing technique stiffens with practice, flight time shortens. True height may rise while apparent height stays flat. Progress then goes unrewarded in the record book. Either direction, posture drift contaminates the trend line. Filming landings is therefore part of longitudinal measurement. A folder of side-view videos is a cheap quality archive.\n\nBetween-student ranking is the least defensible use of raw flight time. Body proportions change the possible landing drop across students. Ankle mobility differs, and so does landing confidence. Taller students can lower their centre of mass farther [4]. Shorter jumpers with low heights face larger percentage errors. A single ranking table mixes all of these influences together. Selection decisions should never rest on such a table alone. Tryout contexts were singled out in the posture literature [3]. The warning applies equally to school team selection. If selection matters, measure takeoff velocity or correct the estimate. At minimum, enforce and verify a tall landing for everyone. Fairness here is a measurement property, not a courtesy.\n\nThe correction approach deserves a fair trial in classrooms. Students can estimate hip drop from two frozen frames. A wall ruler behind the jumper supplies the scale. Takeoff hip height and landing hip height are read directly. Their difference estimates the drop for the correction formula. Reading error of a centimetre leaves roughly half a centimetre bias. That is a large improvement over ignoring a ten centimetre drop. The exercise also teaches error propagation in a concrete setting. Students see how input uncertainty flows into the final height. They can compare corrected heights across landing styles. The same jump should give similar corrected values each time. That invariance is a satisfying experimental check to perform.\n\nThere are cases where raw flight time remains perfectly serviceable. Within one athlete, with a fixed landing instruction, trends are meaningful. The bias is then roughly constant and cancels in differences. Loaded jumps may need flight time for practical reasons [7]. Contact mats in large squads trade accuracy for throughput. The audit does not demand force platforms everywhere. It demands honesty about what the number represents. A flight-time height is a protocol-dependent estimate. Naming the protocol makes the estimate interpretable. Omitting the protocol makes it look like a physical constant. That false precision is the real enemy in school testing. Numbers should travel with the conditions that produced them."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The flight-time formula is exact physics with a fragile condition. It returns true jump height only for matched landing posture. A landing crouch stretches flight time and inflates the result. In the base case, ten centimetres of drop added 4.8 centimetres. That is about sixteen percent on a thirty centimetre jump. Lower jumps suffer larger percentage inflation from the same drop. One frame at 240 frames per second costs only half a centimetre. Posture control therefore matters more than camera speed for most classes. The conclusion is not to abandon phone-based jump testing. It is to report and enforce the landing rule beside the height.\n\nThis contribution is a transparent audit that students can recompute. The new approach treats landing instruction as part of the instrument. A correction formula is provided when the drop can be estimated. Future classroom work could measure hip drop directly from video. Comparing corrected and uncorrected heights would test the model locally. Until then, tall landings and honest reporting keep the test fair. A jump score should reward the push, not the crouch.\n\nTeachers can act on this audit in the next lesson. Film one jump with a tall landing and one with a crouch. Compute both apparent heights from the same takeoff effort. Let students discover the false gain in their own data. Then derive the correction and test it on the videos. The lesson joins kinematics, measurement validity, and fair comparison. Few school experiments offer so much physics for so little equipment. A phone, a ruler, and a landing rule are enough. The crouch will still count if nobody watches for it. Watching for it is the whole point of this article.\n\nThe broader lesson reaches beyond jumping and gymnasiums. Every simple formula carries conditions that real events may violate. Checking those conditions is part of using the formula. Instruments measure intervals, forces, and images with growing precision. Interpretation still belongs to the person holding the instrument. A landing crouch is easy to overlook and easy to control. That combination makes it an ideal teaching example. It shows students that validity is earned, not assumed. It also shows that fairness can depend on physics. The next leaderboard should state its landing rule proudly. Then the highest score will mean the highest jump."
+    }
+  ],
+  "slug": "vertical-jump-flight-time-landing-crouch-centre-mass-bias-audit-physics",
+  "tables": [
+    {
+      "caption": "Apparent flight-time height for a true thirty centimetre jump as the landing drop of the centre of mass grows.",
+      "rows": [
+        [
+          "Landing drop (cm)",
+          "Flight time (s)",
+          "Apparent height (cm)",
+          "False gain (cm)",
+          "False gain (%)"
+        ],
+        [
+          "0",
+          "0.495",
+          "30.0",
+          "0.0",
+          "0.0"
+        ],
+        [
+          "5",
+          "0.514",
+          "32.5",
+          "2.5",
+          "8.2"
+        ],
+        [
+          "10",
+          "0.533",
+          "34.8",
+          "4.8",
+          "16.1"
+        ],
+        [
+          "15",
+          "0.550",
+          "37.1",
+          "7.1",
+          "23.7"
+        ],
+        [
+          "20",
+          "0.567",
+          "39.4",
+          "9.4",
+          "31.2"
+        ],
+        [
+          "30",
+          "0.597",
+          "43.7",
+          "13.7",
+          "45.7"
+        ]
+      ],
+      "source": "Computed from takeoff velocity 2.43 m/s, g = 9.81 m/s2, asymmetric projectile flight and the standard formula h = g t2 / 8; declared composite case, no measured athletes."
+    },
+    {
+      "caption": "Sensitivity of the bias to true jump height and to one-frame timing error at common camera frame rates.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Values tested",
+          "Apparent height (cm)",
+          "Bias or error (cm)",
+          "Reading"
+        ],
+        [
+          "Low true height (cm)",
+          "15 / 20 / 30",
+          "19.7 / 24.8 / 34.8",
+          "4.7 / 4.8 / 4.8",
+          "Low jumps suffer most in percent"
+        ],
+        [
+          "High true height (cm)",
+          "45 / 60",
+          "49.9 / 64.9",
+          "4.9 / 4.9",
+          "Absolute bias stays near half the drop"
+        ],
+        [
+          "Slow frame rate (fps)",
+          "30 / 60",
+          "one frame",
+          "4.4 / 2.2",
+          "Slow video rivals posture bias"
+        ],
+        [
+          "Fast frame rate (fps)",
+          "120 / 240",
+          "one frame",
+          "1.1 / 0.5",
+          "Fast video leaves posture dominant"
+        ],
+        [
+          "Correction example",
+          "t = 0.540 s, drop 10 cm",
+          "35.8 uncorrected",
+          "30.9 corrected",
+          "Drop estimate removes most bias"
+        ]
+      ],
+      "source": "Computed with a ten centimetre landing drop for the height sweep, and with derivative dh/dt = g t / 4 at t = 0.533 s for frame errors."
+    }
+  ],
+  "title": "The Crouch That Counts as Height: Landing Posture and Flight-Time Bias in a Slow-Motion Vertical Jump Audit"
+}

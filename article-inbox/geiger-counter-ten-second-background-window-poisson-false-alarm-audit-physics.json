@@ -1,0 +1,272 @@
+{
+  "abstract": "A Geiger counter shown during a laboratory visit often displays counts per minute after only a few seconds. The objective of this article is to audit what a ten-second background window can and cannot prove. The method is a declared invented composite calculation using Poisson counting statistics, exact tail probabilities and sensitivity cases. The base case assumes a steady background of 24 counts per minute, with no real instrument, room or visitor measured. Results show that ten seconds collect four counts on average, so one standard deviation is 50 percent of the mean. Eight counts in that window, displayed as 48 counts per minute, still occur by chance in about 5.1 percent of windows. A one-minute window reduces the relative standard deviation to 20.4 percent, and ten minutes reduce it to 6.5 percent. The contribution of this audit is a window-first reading rule for school demonstrations and citizen monitoring. This new approach judges the counting window before judging the radiation, separating random clustering from a sustained excess. The conclusion is that a brief doubled display is a reason to keep counting, not a reason to declare danger.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the counter, laboratory visit and counts are a declared invented composite teaching scenario, and no real instrument or room was measured.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Expected counts: mu = rate * time = 0.4 * 10 = 4 counts in ten seconds",
+    "Poisson probability: P(k) = exp(-mu) * mu^k / k! for k observed counts",
+    "Standard deviation: sigma = sqrt(mu) = sqrt(4) = 2 counts in ten seconds",
+    "Relative uncertainty: sigma / mu = 1 / sqrt(mu) = 1 / sqrt(4) = 0.50 = 50 percent",
+    "Displayed rate: R = 60 * k / t = 60 * 8 / 10 = 48 counts per minute",
+    "False-alarm tail: P(k at least 8 | mu = 4) = 0.051 = 5.1 percent",
+    "Excess strength: z = excess counts / sqrt(total counts) = 60 / sqrt(180) = 4.47 at five minutes",
+    "Dead-time loss fraction: rate * tau = 0.4 * 0.0002 = 0.00008"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "Geiger counter",
+    "background radiation",
+    "Poisson counting",
+    "counting window",
+    "false alarm",
+    "radiation measurement"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T12:22:13Z",
+  "references": [
+    {
+      "authors": "United Nations Scientific Committee on the Effects of Atomic Radiation",
+      "database": "unscear",
+      "source": "United Nations",
+      "source_site": "https://www.unscear.org/",
+      "title": "Sources and Effects of Ionizing Radiation: UNSCEAR 2008 Report to the General Assembly, Volume I",
+      "url": "https://www.unscear.org/unscear/en/areas-of-work/radiation-faq.html",
+      "year": 2010
+    },
+    {
+      "authors": "Knoll, G. F.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Radiation Detection and Measurement",
+      "url": "https://www.wiley.com/",
+      "year": 2010
+    },
+    {
+      "authors": "Leo, W. R.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Techniques for Nuclear and Particle Physics Experiments: A How-to Approach",
+      "url": "https://doi.org/10.1007/978-3-642-57920-2",
+      "year": 1994
+    },
+    {
+      "authors": "International Atomic Energy Agency",
+      "database": "iaea",
+      "source": "IAEA Safety Standards Series No. GSR Part 3",
+      "source_site": "https://www.iaea.org/",
+      "title": "Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards",
+      "url": "https://www.iaea.org/publications/8930/radiation-protection-and-safety-of-radiation-sources-international-basic-safety-standards",
+      "year": 2014
+    },
+    {
+      "authors": "International Commission on Radiological Protection",
+      "database": "elsevier",
+      "source": "Annals of the ICRP",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The 2007 Recommendations of the International Commission on Radiological Protection",
+      "url": "https://doi.org/10.1016/j.icrp.2007.10.003",
+      "year": 2007
+    },
+    {
+      "authors": "Cowan, G.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Statistical Data Analysis",
+      "url": "https://academic.oup.com/",
+      "year": 1998
+    },
+    {
+      "authors": "Garwood, F.",
+      "database": "oxford academic",
+      "source": "Biometrika",
+      "source_site": "https://academic.oup.com/",
+      "title": "Fiducial Limits for the Poisson Distribution",
+      "url": "https://doi.org/10.1093/biomet/28.3-4.437",
+      "year": 1936
+    },
+    {
+      "authors": "Currie, L. A.",
+      "database": "acs publications",
+      "source": "Analytical Chemistry",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Limits for Qualitative Detection and Quantitative Determination: Application to Radiochemistry",
+      "url": "https://doi.org/10.1021/ac60259a007",
+      "year": 1968
+    },
+    {
+      "authors": "Kuca, P.; Helebrant, J.; Bossew, P.",
+      "database": "pubmed central",
+      "source": "Sensors",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Response of the bGeigie Nano and CzechRad Monitors to Secondary Cosmic Radiation",
+      "url": "https://doi.org/10.3390/s24247915",
+      "year": 2024
+    },
+    {
+      "authors": "Brown, A.; Franken, P.; Bonner, S.; Dolezal, N.; Moross, J.",
+      "database": "iop publishing",
+      "source": "Journal of Radiological Protection",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Safecast: Successful Citizen-Science for Radiation Measurement and Communication after Fukushima",
+      "url": "https://doi.org/10.1088/0952-4746/36/2/S82",
+      "year": 2016
+    },
+    {
+      "authors": "Navas, S.; et al. (Particle Data Group)",
+      "database": "physical review",
+      "source": "Physical Review D",
+      "source_site": "https://journals.aps.org/",
+      "title": "Review of Particle Physics",
+      "url": "https://doi.org/10.1103/PhysRevD.110.030001",
+      "year": 2024
+    },
+    {
+      "authors": "Abe, Y.",
+      "database": "cambridge university press",
+      "source": "The Asia-Pacific Journal: Japan Focus",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Safecast or the Production of Collective Intelligence on Radiation Risks after 3.11",
+      "url": "https://doi.org/10.1017/S1557466014027417",
+      "year": 2014
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A Geiger counter clicks in a laboratory and a number jumps on its small display. Students naturally ask whether the room has become dangerous. The honest answer depends first on a detail that rarely receives attention. That detail is the length of the counting window behind the displayed rate. A rate extrapolated from ten seconds is not the same measurement as a rate counted for ten minutes. Both displays may use counts per minute, yet their statistical weight differs by a factor of sixty in collected events. This article audits that difference for ordinary background radiation during a laboratory visit.\n\nBackground radiation is present everywhere, from cosmic rays, soil, building materials and traces inside the body. International assessments summarise those natural components and their wide geographical variation [1]. A counter therefore should click even when no deliberate source is nearby. Silence would be more surprising than a modest, irregular rhythm of clicks. The educational problem begins when irregularity is read as a sudden change in the environment. Random events do not arrive evenly spaced, however steady their average rate may be. Clusters and gaps are expected features of the process, not automatic signs of a hidden source.\n\nStandard detector texts treat counting statistics as a core part of radiation measurement, alongside efficiency and dead time [2]. A Geiger-Mueller tube converts an ionising event into a large pulse, but it does not label the energy or origin of each event [3]. The instrument counts arrivals; interpretation must supply the rest. When the display multiplies a ten-second count by six, it also multiplies the random fluctuation by six. That arithmetic is correct as a rate estimate and misleading as a claim of precision. The audit therefore separates three questions that a single display compresses into one number.\n\nThe first question is descriptive. How many counts arrived during a stated interval, in a stated place, with a stated instrument position? The second question is statistical. How unusual would that count be if the background rate had not changed? The third question is practical. What action, if any, should follow before a longer count is available? Keeping those questions apart prevents a teaching demonstration from becoming an accidental alarm. It also prevents the opposite error, in which a real sustained excess is dismissed because early counts looked noisy.\n\nThe contribution of this article is a practical audit ledger for short background windows. It converts window length into expected counts, relative uncertainty, false-alarm probability and detection strength. The new approach is to judge the window before judging the radiation. A doubled display from ten seconds triggers a longer count, while a modest excess sustained for ten minutes earns serious investigation. That ordering sounds simple, yet it reverses the instinct created by a rapidly changing digital display. The sections below derive the ledger, test its sensitivity and state its limits.\n\nThe scenario is deliberately ordinary. A class visits a laboratory, sees a counter on a bench and watches background counts for a short demonstration. No radioactive source is opened, moved or compared in the invented composite case. The base background is declared as 24 counts per minute, a plausible teaching value rather than a measurement claim. Other backgrounds, windows and excess rates are tested around that base. Every number can be recomputed from the equations and inputs stated in the Approach section.\n\nReaders should not use this audit as a safety standard for a real workplace. Radiation protection decisions require calibrated instruments, trained staff and the rules of the responsible institution [4]. The purpose here is narrower and educational. It shows why counting time belongs in every sentence that reports a background rate. A sentence without a window hides the evidence behind the number. A sentence with a window lets another person judge, repeat and challenge the claim. That habit is the real lesson of the laboratory visit.\n\nDisplays create a particular kind of authority because they present a finished number without showing the counting behind it. A thermometer, a scale and a speedometer usually settle near a value that changes slowly. A background counter is different, because its raw material is a stream of discrete random arrivals. The display must choose an interval, average the arrivals and convert the result into a rate. Each choice is reasonable engineering, yet each choice shapes what a visitor believes. Auditing the window exposes the engineering choice that the number conceals.\n\nSchool demonstrations often have only a few minutes beside an instrument, which makes short windows tempting. A teacher wants every student to hear clicks, see a rate and ask a question before the group moves on. That pedagogical pressure is legitimate, and the audit does not ask teachers to abandon quick demonstrations. It asks them to label the quick reading as a first look rather than a measurement. A first look can motivate the longer count that the timetable may not allow in the room. Students can still predict what a five-minute count should show and how its fluctuation should shrink.\n\nThe distinction also matters beyond school, wherever inexpensive counters feed maps, dashboards and social media posts [5]. A single device reporting a brief spike can travel further than the careful average that follows it. Screenshots preserve the peak and discard the waiting that would have corrected the impression. The window-first habit interrupts that chain at its first link. It asks for raw counts and elapsed time before anyone shares, fears or celebrates a rate. That request is small enough for a classroom and strong enough for a data stream."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Radioactive decay and background arrivals are modelled as independent events occurring at an average rate. If the mean rate is steady, the number counted in a fixed interval follows a Poisson distribution [2]. The probability of observing k counts when the mean is mu is exp(-mu) multiplied by mu to the power k, divided by k factorial. The mean and the variance of that distribution are equal. Consequently the standard deviation is the square root of the expected count. This single relation governs most of the audit, because short windows collect few counts and therefore carry large relative uncertainty.\n\nRelative uncertainty falls only with the square root of the collected count. Four expected counts carry a standard deviation of two counts, which is 50 percent of the mean. Twenty-four expected counts carry a standard deviation near 4.9 counts, or about 20 percent. Two hundred and forty expected counts carry a standard deviation near 15.5 counts, or about 6.5 percent. Waiting ten times longer does not make the estimate ten times sharper. It makes the estimate about 3.16 times sharper, because the square root of ten is 3.16. Patience helps, but it helps with diminishing returns that students can calculate.\n\nExact Poisson tail probabilities matter when counts are small, because the distribution is discrete and asymmetric. A normal approximation can suggest impossible negative counts and can distort the chance of a high cluster [6]. Garwood intervals invert exact Poisson tails to give confidence limits for a rate [7]. For example, eight counts in ten seconds correspond to a displayed 48 counts per minute. An exact 95 percent interval for the underlying mean count is roughly 3.45 to 15.76 counts. Converted to a rate, that interval spans about 21 to 95 counts per minute. The display looks exact while the compatible rates span more than a factor of four.\n\nDetection language needs the same care as interval language. Currie distinguished a critical level for deciding detection from a detection limit for a true signal and a determination limit for quantitative work [8]. A count above a chosen threshold can still be a false alarm from background alone. A true excess can also fall below the threshold in a short window and be missed. Any threshold therefore balances two errors, not one. Raising the threshold reduces false alarms while delaying recognition of a genuine increase. Lowering it does the reverse, which may be acceptable for a prompt to recount but not for a public warning.\n\nRepeated looking multiplies false alarms in a way that a single-window probability hides. If a class watches non-overlapping ten-second windows for an hour, there are 360 chances for a cluster. A threshold crossed in 5.1 percent of background windows would be crossed about eighteen times in that hour. Overlapping moving windows create even more opportunities to notice a peak, although neighbouring windows share counts. Selecting the highest reading after the fact and reporting only that peak is therefore biased. The audit treats the peak as a prompt for a fresh, longer count rather than as evidence by itself.\n\nDetector physics adds smaller corrections at background rates. After each pulse, a Geiger-Mueller tube needs a short recovery time before it can count again [2]. A declared dead time of 200 microseconds at 0.4 counts per second removes a fraction near 0.00008 of events. That loss is negligible beside a 50 percent counting fluctuation in ten seconds. Dead time becomes important at high rates, near strong sources, where pulses arrive during recovery. Confusing those regimes would misdirect the audit. At background, statistics dominate; near a source, instrument response and safety procedure dominate.\n\nThe counter also sums contributions that it cannot separate by energy or origin. Cosmic secondary radiation, terrestrial gamma rays, airborne progeny and internal detector background all enter one count stream [9]. Citizen monitoring projects have shown both the value and the interpretation burden of such unspectral readings [10]. Orientation, altitude, nearby materials and shielding can change the mean rate itself. Those effects are systematic, not Poisson noise, and longer counting does not remove them. A careful audit therefore reports position and conditions alongside counts. It also avoids converting counts to dose without a calibration appropriate to the radiation field [5].\n\nParticle and radiation references place background counting inside a wider measurement culture of stated uncertainties and reproducible conditions [11]. The window-first rule follows that culture in a form suitable for a school bench. First state the interval and the raw count. Then state the expected background count and its fluctuation. Only then discuss whether an excess is unusual, sustained or actionable. The order protects both curiosity and caution. It lets a surprising cluster start a better measurement instead of ending the conversation with a frightening number.\n\nWaiting-time reasoning gives students a second picture of the same randomness. At 0.4 counts per second, the average gap between arrivals is 2.5 seconds. Exponential waiting times nevertheless produce many short gaps and occasional long silences. Two clicks close together feel like a burst, although the process has no memory of the previous click. A ten-second window samples only a few gaps, so one short gap can dominate its total. Longer windows sample many gaps and let the average gap assert itself. Hearing clusters is therefore compatible with a perfectly steady background.\n\nConfidence intervals and tail probabilities answer related but different questions. A tail probability asks how surprising a count would be under a declared background mean [8]. An interval asks which underlying rates remain compatible with the count actually observed [6]. Confusing those questions produces statements that sound precise while reversing the logic. The audit uses tails for threshold decisions and intervals for reporting compatible rates. Both tools agree on the central point for eight counts in ten seconds. The observation is unusual enough to notice and far too weak to fix the rate.\n\nBayesian language would not rescue a short window either, although it would frame the update differently. A prior expectation near ordinary background would pull a doubled ten-second display back toward the prior. Strong prior information from a long earlier count is really borrowed counting time. Without that borrowed time, the likelihood from four expected counts is broad. The audit stays with frequentist tails because they are transparent for teaching. Either framework punishes the same error, which is treating a small count as a precise rate."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit method using a declared invented composite dataset. No counter was switched on, no laboratory was visited and no student recorded a click. The composite combines a plausible background rate, several counting windows and simple excess scenarios. This declaration matters because invented teaching numbers must never masquerade as field evidence. All inputs are stated here, and all outputs follow from Poisson arithmetic that a reader can repeat. The method is designed for checking claims, not for certifying any real room or instrument.\n\nThe base background rate is 24 counts per minute, equal to 0.4 counts per second. Five windows are audited: 10, 30, 60, 300 and 600 seconds. Their expected background counts are 4, 12, 24, 120 and 240 respectively. For each window the audit computes the standard deviation, the relative standard deviation and a high-count threshold. Thresholds are chosen as round counts that a display watcher might notice, such as eight counts in ten seconds. Exact Poisson upper-tail probabilities give the chance of reaching each threshold under background alone.\n\nThree sensitivity families test whether the conclusion depends on the chosen base. First, the background varies to 12 and 48 counts per minute while the ten-second window stays fixed. Second, a sustained excess of 12 counts per minute is added to the base background. Third, repeated looking is examined by counting how many false threshold crossings an hour of short windows would produce. A dead-time check uses 200 microseconds to confirm that pulse loss is negligible at background. Each family changes one feature at a time, so the reason for any change stays visible.\n\nThe detection strength for an excess uses a simple signal-to-fluctuation ratio. The expected excess counts are divided by the square root of the expected total counts. This ratio is a teaching approximation, not a substitute for an exact test with an estimated background. It shows how evidence grows with time when a real excess persists. At ten seconds the ratio for a 12 count per minute excess is about 0.82. At one minute it reaches about 2.0, and at five minutes about 4.47. The same physical excess becomes persuasive only after enough events accumulate.\n\nBackground estimation is treated honestly rather than assumed perfect. In a real demonstration the background mean would itself come from a finite count, adding its own uncertainty. Subtracting an uncertain background from an uncertain total widens the net uncertainty. The base audit first isolates window noise by treating 24 counts per minute as declared and known. The discussion then shows why a short background count cannot support a precise subtraction. That two-step design separates a clean teaching calculation from the messier field procedure. Both steps point toward longer counting before strong claims.\n\nNo dose conversion is performed in the base case. Counts per minute from an unspecified tube cannot be turned into microsieverts per hour without energy response and calibration information [2]. Inventing a conversion factor would create a false sense of health significance. The audit therefore stays in count space, where the declared inputs are sufficient. Protection guidance and institutional rules govern any real decision beyond recounting [4]. This restraint is part of the method, not a missing decoration. A number should not travel further than its calibration allows.\n\nQuality checks are built into the arithmetic rather than added afterwards. Expected counts must equal rate multiplied by time in consistent units. Relative uncertainty must fall as one divided by the square root of expected counts. Tail probabilities must decrease when a threshold rises within the same window. Displayed rates must equal raw counts multiplied by sixty and divided by window seconds. Any result violating those checks would be recomputed before interpretation. The tables preserve raw counts beside rates so that readers can perform the same checks.\n\nThe procedure follows five explicit steps so that another teacher can repeat the audit. Step one declares the background rate, the window and the raw-count threshold before interpreting any display. Step two computes expected counts and relative uncertainty for that window. Step three evaluates the exact Poisson tail for the threshold. Step four compares the result with longer windows and with sensitivity cases. Step five records the action that the evidence supports, which is normally to keep counting in the same position. This protocol turns a vague warning about noise into a checkable sequence.\n\nSelection criteria for thresholds were deliberately plain rather than optimised. Round counts that double or half-double a display are the values visitors actually notice. An optimised threshold from a formal decision analysis would hide the teaching point behind chosen costs. The audit instead shows several thresholds and lets readers see the trade-off. Inclusion of five windows prevents a single comparison from carrying the whole argument. Exclusion of dose conversion prevents an uncalibrated health claim from entering through the back door. Each inclusion and exclusion serves the stated educational purpose.\n\nAnalysis checks also compare the exact tails with a rough normal approximation. For 24 expected counts, 36 counts sit about 2.45 standard deviations above the mean. A one-sided normal tail near that point is roughly 0.7 percent, below the exact 1.3 percent. The gap warns against importing bell-curve intuition into small-count decisions. For 240 expected counts the approximation improves, as the distribution becomes more symmetric. Reporting the exact value throughout keeps one consistent standard. Students can still use the normal picture as a first guess, provided they verify it."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base ledger shows how quickly a display can outrun its evidence. In ten seconds the expected background count is four, with a standard deviation of two. Observing eight counts doubles the displayed rate to 48 counts per minute. Yet the exact chance of eight or more counts under background alone is about 5.1 percent. In a classroom watching many windows, such a doubling is an ordinary event. It deserves a longer count and a calm explanation. It does not deserve a conclusion that the room changed.\n\nThirty seconds improve the picture without removing the trap. The expected count rises to twelve and the relative standard deviation falls to 28.9 percent. Twenty counts in thirty seconds display as 40 counts per minute. That threshold or higher occurs in about 2.1 percent of background windows. A watcher who checks only occasionally may still meet such a cluster during a visit. The correct response remains procedural: note the raw count, keep the counter still and extend the window. Moving the counter immediately would confound time variation with place variation.\n\nOne minute is the first window in the ledger that begins to discipline casual claims. The expected count is 24 and the relative standard deviation is 20.4 percent. Thirty-six counts display as 36 counts per minute, a 50 percent excess over the base. Background alone reaches that threshold in about 1.3 percent of minutes. That is uncommon enough to notice and common enough to require confirmation. A second minute, counted without moving the instrument, either sustains the excess or lets it fade. Replication inside the demonstration teaches more than a single dramatic display.\n\nFive and ten minutes change the character of the measurement. At five minutes the expected count is 120 and relative uncertainty falls to 9.1 percent. A threshold of 153 counts, displaying near 30.6 counts per minute, has a background tail near 0.21 percent. At ten minutes the expected count is 240 and relative uncertainty is 6.5 percent. A threshold of 287 counts displays near 28.7 counts per minute, with a tail near 0.17 percent. Modest percentage excesses become meaningful only at these longer windows. Precision is bought with time, not with extra decimal places.\n\nThe sensitivity cases show that the window rule survives different backgrounds. At 12 counts per minute, ten seconds expect only two counts and relative uncertainty reaches 70.7 percent. Four counts double the display, yet that outcome or higher occurs in about 14.3 percent of windows. At 48 counts per minute, ten seconds expect eight counts and relative uncertainty is 35.4 percent. Sixteen counts double that display, with a background tail near 0.82 percent. Higher background helps counting statistics, but a ten-second doubling still needs confirmation. Lower background makes short windows even less informative.\n\nA sustained excess tells the complementary story. Adding 12 counts per minute to the base raises the true rate by 50 percent. In ten seconds the expected total is six counts against a background expectation of four. Those distributions overlap heavily, so many windows will look unremarkable. In one minute the expected total is 36 counts against 24, a separation near two fluctuation units. In five minutes the expected total is 180 against 120, a separation near 4.47 units. Time does not merely calm false alarms; it reveals real changes that short windows hide.\n\nRepeated looking is the hidden multiplier in many alarming anecdotes. An hour contains 360 non-overlapping ten-second windows. With a 5.1 percent false-crossing chance, about eighteen crossings are expected under steady background. A visitor who remembers only the highest display will reconstruct a dangerous room from ordinary noise. The same hour contains sixty one-minute windows, and a 1.3 percent threshold gives fewer than one expected false crossing. Reporting the maximum without reporting the number of looks is therefore incomplete. Citizen data streams face the same selection problem at larger scale [10][12].\n\nBackground subtraction can quietly consume the precision that a long total count seems to offer. Suppose a class counts background for one minute and then counts a test position for one minute. Each count near 24 carries a standard deviation near 4.9 counts. The difference carries a standard deviation near 6.9 counts if the counts are independent. A net excess of six counts in that design is smaller than its own fluctuation. Currie-style decision levels exist precisely to stop such differences from being over-read [8]. Longer background counting is not bureaucratic delay; it is half of the measurement.\n\nSystematic effects set the floor that counting time cannot cross. Moving the counter closer to a wall, a granite bench or a stored source can change the mean rate. Turning a cylindrical tube can change its response to cosmic muons and nearby materials [9]. Ventilation can alter airborne radon progeny, while altitude and pressure affect the cosmic component [1]. A ten-minute count in the wrong position precisely measures the wrong thing. The audit ledger therefore pairs every window with fixed position, orientation and nearby-object notes. Statistics discipline random error; protocol disciplines systematic error.\n\nThe teaching payoff is a sentence format that students can reuse. Instead of saying that radiation doubled, they say that eight counts arrived in ten seconds. They add that four were expected from the declared background and that eight or more occur in about one window in twenty. They then state the next step, which is a one-minute and then a five-minute count in the same position. That sentence contains evidence, uncertainty and action in the right order. It also models how scientific claims should sound outside the laboratory. The counter becomes an instrument for reasoning, not a machine for headlines.\n\nLimits of the audit are clear. The Poisson model assumes a steady mean rate and independent arrivals during each window. Real rooms can drift, sources can move and instruments can malfunction. The base rate is invented, so the exact percentages belong to the composite case rather than to any visited laboratory. Thresholds are illustrative round counts, not regulatory action levels. Dose, health risk and legal compliance are outside the calculation and require calibrated assessment [4][5]. Within those limits, the central relation is robust: relative uncertainty falls with the square root of collected counts.\n\nA worked classroom script shows how the ledger sounds in practice. The teacher first asks students to predict the count in ten seconds at 24 counts per minute. Most predict four, and the group then watches several windows without moving the counter. Counts of two, five, three and seven all become data rather than disappointments. The class lists raw counts before converting any of them into rates. Only after that list exists does the teacher reveal how often eight or more should appear. Prediction before observation protects students from inventing a story for every cluster.\n\nThe same script can expose the seduction of the maximum. After ten short windows, the highest count will usually exceed the mean by a noticeable margin. Students can compute how often at least one window in ten crosses the eight-count threshold. With a 5.1 percent chance per window, the chance of at least one crossing is about 41 percent. That calculation reframes the remembered peak as an expected feature of watching. It also explains why news reports and screenshots favour extremes. Selection is a statistical act, even when nobody intends to mislead.\n\nInstrument position deserves a controlled comparison after the time lesson is secure. Counting one minute on the bench, one minute near a wall and one minute near stored materials can reveal systematic differences. Each position needs its own repeated windows, because one minute still carries 20 percent fluctuation. Averaging repeats at each position separates place effects from window noise. Students then learn two distinct reasons why numbers differ. Random clustering changes from window to window, while position can shift the mean itself. Confusing those reasons leads to both false alarms and false reassurance.\n\nCost and access considerations favour the window-first rule in ordinary schools. It requires no new detector, no software licence and no radioactive source for the demonstration. A stopwatch, a notebook and the counter already present are sufficient. The expensive resource is attention, and the ledger directs attention toward raw counts and elapsed time. Citizen monitoring shows that inexpensive devices can contribute useful data when protocols are respected [5][12]. Protocol, not price alone, decides whether many readings become evidence or merely many anecdotes. That lesson transfers to air-quality sensors, weather stations and health wearables."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The ten-second window is a useful attention signal and a weak measurement. At a background of 24 counts per minute it collects four counts on average, with 50 percent relative fluctuation. Eight counts double the display while occurring by chance in about 5.1 percent of windows. A sixty-second count brings relative fluctuation near one fifth, while six hundred seconds bring it below one fifteenth. Those three numbers carry the practical message of the audit. Window length must travel with every reported background rate.\n\nThe contribution of this article is the window-first ledger linking raw counts, expected counts, tail probability and next action. The new approach judges the counting window before judging the radiation, so clusters trigger recounting rather than alarm. It also protects real excesses from being dismissed too early, because sustained signals strengthen as counts accumulate. Teachers can use the ledger beside a counter without turning a visit into a statistics lecture. Students still hear the clicks, but they learn why a jumpy display is expected.\n\nFuture demonstrations should record raw counts for fixed windows, fixed position and fixed orientation. They should count background long enough to support any subtraction they intend to make. They should report the number of windows watched, not only the highest display remembered. Any persistent excess should be handed to trained staff with calibrated instruments and institutional procedures. The calm conclusion is also the scientific one: keep counting, state the window and let evidence accumulate before naming danger.\n\nTeachers and visitors can apply the rule with a short checklist spoken aloud beside the counter. State the window, state the raw count and state the expected background count. Ask how often that count or higher would arise from background alone. Keep the instrument still and extend the count before changing position or drawing conclusions. Record every window watched, including the quiet ones that nobody photographs. Hand any persistent excess to trained staff rather than improvising a safety judgement. The checklist fits on a bench card and takes less than a minute to teach.\n\nThe wider lesson reaches beyond radiation, because many modern instruments hide counting windows behind smooth displays. Air particles, network packets, disease cases and website visits all arrive as events in time. Short windows make each of those streams look more volatile than its underlying rate. Longer windows reveal steadier patterns while delaying the response to genuine change. Choosing a window is therefore a decision about evidence, speed and false alarms together. Naming that decision openly is better than letting a display choose silently. Background clicks simply make the choice audible.\n\nNothing in this audit minimises radiation hazards or replaces institutional protection practice [7][11]. A sustained, replicated excess near a source demands prompt expert assessment, not classroom debate. The argument concerns the order of inference when the first signal is a brief display jump. Count longer, compare like with like and report uncertainty before naming a cause. That order respects both the physics of random arrivals and the people watching the counter. It turns eight clicks in ten seconds into the start of a measurement.\n\nA final practical recommendation concerns how results are written on worksheets and reports. Every rate should be accompanied by the raw count, the window length and the instrument position. A line such as eight counts in ten seconds on the bench can be checked by anyone. A line saying only 48 counts per minute cannot be checked, because its evidence has been erased. Worksheets that demand those three entries teach measurement discipline without extra theory. They also make later comparison honest when another class repeats the demonstration elsewhere. Good records are the quiet partner of good counting, and both belong in the lesson.\n\nThe audit also leaves a clear question for any future real demonstration. How long must a class count before a chosen percentage excess becomes distinguishable from background fluctuation? Students can answer that question in advance for 20, 50 and 100 percent excesses. Planning the window from the desired distinction reverses the usual habit of accepting a display default. That reversal is the deepest habit this article hopes to leave behind. Instruments propose numbers, but investigators choose the evidence behind them."
+    }
+  ],
+  "slug": "geiger-counter-ten-second-background-window-poisson-false-alarm-audit-physics",
+  "tables": [
+    {
+      "caption": "Window ledger for a declared background of 24 counts per minute, with exact Poisson false-alarm tails.",
+      "rows": [
+        [
+          "Window (s)",
+          "Expected counts",
+          "Relative SD (%)",
+          "High threshold (counts)",
+          "Displayed rate (cpm)",
+          "Background tail (%)"
+        ],
+        [
+          "10",
+          "4",
+          "50.0",
+          "8",
+          "48",
+          "5.1"
+        ],
+        [
+          "30",
+          "12",
+          "28.9",
+          "20",
+          "40",
+          "2.1"
+        ],
+        [
+          "60",
+          "24",
+          "20.4",
+          "36",
+          "36",
+          "1.3"
+        ],
+        [
+          "300",
+          "120",
+          "9.1",
+          "153",
+          "30.6",
+          "0.21"
+        ],
+        [
+          "600",
+          "240",
+          "6.5",
+          "287",
+          "28.7",
+          "0.17"
+        ]
+      ],
+      "source": "Computed from 0.4 counts per second; displayed rate equals raw count multiplied by 60 and divided by window seconds."
+    },
+    {
+      "caption": "Sensitivity of short-window reading to background level, sustained excess and repeated looking.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Values tested",
+          "Key result",
+          "Reading"
+        ],
+        [
+          "Background (cpm), 10 s",
+          "12 / 24 / 48",
+          "Relative SD 70.7 / 50.0 / 35.4 percent",
+          "Lower background weakens short windows"
+        ],
+        [
+          "Doubling tail, 10 s",
+          "4 / 8 / 16 counts",
+          "14.3 / 5.1 / 0.82 percent",
+          "Doubling alone is not proof"
+        ],
+        [
+          "Excess 12 cpm strength",
+          "10 / 60 / 300 s",
+          "0.82 / 2.0 / 4.47",
+          "Sustained excess needs time"
+        ],
+        [
+          "False crossings per hour",
+          "10 s / 60 s windows",
+          "About 18 / 0.79",
+          "Peak picking inflates alarm"
+        ],
+        [
+          "Dead time 200 microseconds",
+          "0.4 counts per second",
+          "Loss fraction 0.00008",
+          "Negligible at background"
+        ]
+      ],
+      "source": "Computed one change at a time from the declared base case; excess strength equals excess counts divided by square root of total counts."
+    }
+  ],
+  "title": "Eight Clicks in Ten Seconds: A Geiger Counter Background Window, Poisson Clustering and False-Alarm Audit"
+}
