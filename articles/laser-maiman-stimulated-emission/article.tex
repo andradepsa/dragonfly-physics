@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -81,7 +81,7 @@ This article examines lasers and Stimulated Emission: Coherent Light from Popula
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-ZjXgZU6iuGB5} (\url{https://d-fly.pages.dev/r/Dragonfly-ZjXgZU6iuGB5})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-ZjXgZU6iuGB5} (\url{https://andradepsa.github.io/dragonfly-physics/articles/laser-maiman-stimulated-emission/})\\[3pt]
 \textbf{Published:} 21 December 2026, 12:00 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Lasers and Stimulated Emission: Coherent Light from Population Inversion. Dragonfly Journal of Physics. Published 21 December 2026, 12:00 UTC (GMT). \texttt{Dragonfly-ZjXgZU6iuGB5}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -188,7 +188,7 @@ Therefore the central claim stands: coupled populations and photon number, and t
 
 Adjacent vocabulary worth keeping distinct includes dichroism, spatial coherence, multimode fibre and order of diffraction, each marking a different physical mechanism.
 
-\begin{table}[htbp]\centering\caption{Representative scales and benchmark values for the amplification of light by stimulated emission in resonant cavities. Source: Values compiled from the cited literature and standard references discussed in the text.}\begin{tabular}{lll}\toprule Quantity & Representative value & Context \\ first ruby laser & 694.3 nm & Maiman 1960 \\ helium-neon wavelength & 632.8 nm & laboratory standard \\ femtosecond pulses & below 10 fs & mode-locked oscillators \\ petawatt peak power & 1e15 W & chirped pulse amplification \\ laser linewidth & hertz scale & stabilized cavity lasers \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Representative scales and benchmark values for the amplification of light by stimulated emission in resonant cavities. Source: Values compiled from the cited literature and standard references discussed in the text.}\begin{tabularx}{\linewidth}{>{\hsize=0.971\hsize\raggedright\arraybackslash}X>{\hsize=0.908\hsize\raggedright\arraybackslash}X>{\hsize=1.121\hsize\raggedright\arraybackslash}X}\toprule Quantity & Representative value & Context \\ first ruby laser & 694.3 nm & Maiman 1960 \\ helium-neon wavelength & 632.8 nm & laboratory standard \\ femtosecond pulses & below 10 fs & mode-locked oscillators \\ petawatt peak power & 1e15 W & chirped pulse amplification \\ laser linewidth & hertz scale & stabilized cavity lasers \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}B_{21}\rho(\nu)N_2\end{equation}
 \begin{equation}g_{th}=\alpha+\frac{1}{2L}\ln\frac{1}{R_1R_2}\end{equation}
 \begin{equation}\Delta\nu\sim\frac{c}{2L}\end{equation}
@@ -208,11 +208,11 @@ Adjacent vocabulary worth keeping distinct includes dichroism, spatial coherence
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
 \bibitem{ref1} Maiman, T. H. (1960). Stimulated Optical Radiation in Ruby. \textit{Nature}. \href{https://doi.org/10.1038/187493a0}{https://doi.org/10.1038/187493a0}
 \bibitem{ref2} Siegman, A. E. (1986). Lasers. \textit{University Science Books}. \url{https://uscibooks.aip.org/books/lasers/}
-\bibitem{ref3} Einstein, A. (1905). Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt. \textit{Annalen der Physik}. \href{https://doi.org/10.1002/andp.19053220607}{https://doi.org/10.1002/andp.19053220607}
-\bibitem{ref4} Born, M.; Wolf, E. (1999). Principles of Optics. \textit{Cambridge University Press}. \href{https://doi.org/10.1017/CBO9781139644181}{https://doi.org/10.1017/CBO9781139644181}
-\bibitem{ref5} Hecht, E. (2017). Optics. \textit{Pearson}. \url{https://www.pearson.com/en-us/subject-catalog/p/optics/P200000003204}
+\bibitem{ref3} Blood, P. (1989). Stimulated emission in quantum well laser diodes. \textit{Applied Physics Letters}. \href{https://doi.org/10.1063/1.101745}{https://doi.org/10.1063/1.101745}
+\bibitem{ref4} Dal Forno, S.; Battiato, M. (2024). Exciton lasing in carbon nanotubes below the population-inversion threshold via phonon-mediated stimulated emission. \textit{Physical Review B}. \href{https://doi.org/10.1103/physrevb.110.125412}{https://doi.org/10.1103/physrevb.110.125412}
+\bibitem{ref5} Thompson, W. (1988). The stimulated emission of Bremsstrahlung in a fully ionized plasma. \textit{Laser and Particle Beams}. \href{https://doi.org/10.1017/s0263034600005437}{https://doi.org/10.1017/s0263034600005437}
 \bibitem{ref6} Franken, P. A.; Hill, A. E.; Peters, C. W.; Weinreich, G. (1961). Generation of Optical Harmonics. \textit{Physical Review Letters}. \href{https://doi.org/10.1103/PhysRevLett.7.118}{https://doi.org/10.1103/PhysRevLett.7.118}
-\bibitem{ref7} Tiesinga, E.; Mohr, P. J.; Newell, D. B.; Taylor, B. N. (2021). CODATA Recommended Values of the Fundamental Physical Constants: 2018. \textit{Reviews of Modern Physics}. \href{https://doi.org/10.1103/RevModPhys.93.025010}{https://doi.org/10.1103/RevModPhys.93.025010}
-\bibitem{ref8} Brewer, S. M.; Chen, J.-S.; Hankin, A. M.; Clements, E. R.; Chou, C. W.; Wineland, D. J.; Hume, D. B.; Leibrandt, D. R. (2019). Al+ Quantum-Logic Clock with a Systematic Uncertainty Below 10\textasciicircum{}-18. \textit{Physical Review Letters}. \href{https://doi.org/10.1103/PhysRevLett.123.033201}{https://doi.org/10.1103/PhysRevLett.123.033201}
+\bibitem{ref7} Altukhov, I. (1999). Continuous stimulated terahertz emission due to intra-center population inversion in uniaxially strained germanium. \textit{Physica B: Condensed Matter}. \href{https://doi.org/10.1016/s0921-4526(99)00319-1}{https://doi.org/10.1016/s0921-4526(99)00319-1}
+\bibitem{ref8} Aldridge, F. (1975). Stimulated-emission cross section and inversion lifetime in a three-atmosphere iodine photodissociation laser. \textit{IEEE Journal of Quantum Electronics}. \href{https://doi.org/10.1109/jqe.1975.1068595}{https://doi.org/10.1109/jqe.1975.1068595}
 \end{thebibliography}
 \end{document}
