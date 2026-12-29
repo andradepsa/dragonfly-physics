@@ -1,0 +1,258 @@
+{
+  "abstract": "After nine is not yet cheap when a smart meter tariff keeps an intermediate price until ten. The objective of this article is to audit overnight load shifting at that tariff boundary. The method is a declared invented composite household model with checkable energy and bill equations. A 300 kilowatt hour month is priced under flat, time-of-use and shifted schedules. Results show the unshifted time-of-use bill reaching 264.15 reais against 255.00 reais flat. Moving 36 kilowatt hours from peak to off-peak lowers the bill to 228.87 reais. The gross saving is 26.13 reais, while standby and one extra weekly cycle remove 5.85 reais. A ten minute meter clock offset changes one boundary cycle cost by about 0.11 reais. The conclusion is that boundary timing, clock offset and standby decide whether overnight shifting truly pays. This contribution offers a new framework for auditing smart meter savings claims before households trust them. Break-even shifting equals about 9.34 kilowatt hours monthly for this peak-heavy profile. Starting one hour early surrenders 0.43 reais on a single one kilowatt hour cycle. Sensitivity cases show narrow off-peak discounts erasing the gain despite perfect shifting.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the household, tariff and appliance cycles are a declared invented composite teaching scenario, and no real meter or bill was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Flat bill: 300 * 0.85 = 255.00 reais",
+    "Unshifted time-of-use bill: 60 * 1.60 + 45 * 1.05 + 195 * 0.62 = 264.15 reais",
+    "Break-even shifted energy: (264.15 - 255.00) / (1.60 - 0.62) = 9.34 kWh",
+    "Shifted bill: 24 * 1.60 + 45 * 1.05 + 231 * 0.62 = 228.87 reais",
+    "Boundary cycle energy: 1.5 kW * (40/60) h = 1.00 kWh",
+    "Interval average power: 3 kW * 6 min / 15 min = 1.2 kW",
+    "Standby energy: 0.005 kW * 24 h * 30 days = 3.6 kWh",
+    "Net saving: 26.13 - 3.17 - 2.68 = 20.28 reais"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "smart meter",
+    "time-of-use tariff",
+    "load shifting",
+    "tariff boundary",
+    "clock offset",
+    "standby power"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T06:24:07Z",
+  "references": [
+    {
+      "authors": "Halliday, D.; Resnick, R.; Walker, J.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Fundamentals of Physics",
+      "url": "https://www.wiley.com/",
+      "year": 2021
+    },
+    {
+      "authors": "Faruqui, A.; Sergici, S.; Warner, C.",
+      "database": "elsevier",
+      "source": "The Electricity Journal",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Arcturus 2.0: A meta-analysis of time-varying rates for electricity",
+      "url": "https://doi.org/10.1016/j.tej.2017.11.003",
+      "year": 2017
+    },
+    {
+      "authors": "Nicolson, M.; Fell, M. J.; Huebner, G.",
+      "database": "elsevier",
+      "source": "Renewable and Sustainable Energy Reviews",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Consumer demand for time of use electricity tariffs: A systematized review of the empirical evidence",
+      "url": "https://doi.org/10.1016/j.rser.2018.08.040",
+      "year": 2018
+    },
+    {
+      "authors": "Davis, A. L.; Krishnamurti, T.; Fischhoff, B.; Bruine de Bruin, W.",
+      "database": "elsevier",
+      "source": "Energy Policy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Setting a standard for electricity pilot studies",
+      "url": "https://doi.org/10.1016/j.enpol.2013.07.093",
+      "year": 2013
+    },
+    {
+      "authors": "Kiguchi, Y.; Heo, Y.; Weeks, M.; Choudhary, R.",
+      "database": "elsevier",
+      "source": "Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Predicting intra-day load profiles under time-of-use tariffs using smart meter data",
+      "url": "https://doi.org/10.1016/j.energy.2019.01.037",
+      "year": 2019
+    },
+    {
+      "authors": "Fitzpatrick, J.; Carroll, P.; Ajwani, D.",
+      "database": "springer",
+      "source": "Lecture Notes in Computer Science",
+      "source_site": "https://link.springer.com/",
+      "title": "Creating and Characterising Electricity Load Profiles of Residential Buildings",
+      "url": "https://doi.org/10.1007/978-3-030-65742-0_13",
+      "year": 2020
+    },
+    {
+      "authors": "Hernandez, J. C.; Sanchez-Sutil, F.; Cano-Ortega, A.; Baier, C. R.",
+      "database": "mdpi",
+      "source": "Sensors",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Influence of Data Sampling Frequency on Household Consumption Load Profile Features: A Case Study in Spain",
+      "url": "https://doi.org/10.3390/s20216034",
+      "year": 2020
+    },
+    {
+      "authors": "Gheorghe, A. C.; Andrei, H.; Diaconu, E.; Andrei, P. C.",
+      "database": "mdpi",
+      "source": "Energies",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Advances in Reducing Household Electrical and Electronic Equipment Energy Consumption in Standby Mode: A Review of Emerging Strategies, Policies, and Technologies",
+      "url": "https://doi.org/10.3390/en18040965",
+      "year": 2025
+    },
+    {
+      "authors": "Meloni, L. E. N.; Lucinda, C.; Moita, R.; Oliveira, L. L.; Pereira, L. M. S.",
+      "database": "aea",
+      "source": "AEA RCT Registry",
+      "source_site": "https://www.socialscienceregistry.org/",
+      "title": "Behavioral and Economic Impacts of Time-of-Use Tariff in Brazil: Evidence from a Randomized Controlled Trial in the Equatorial Group",
+      "url": "https://doi.org/10.1257/rct.16313-1.0",
+      "year": 2025
+    },
+    {
+      "authors": "McLoughlin, F.; Duffy, A.; Conlon, M.",
+      "database": "elsevier",
+      "source": "Applied Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "A clustering approach to domestic electricity load profile characterisation using smart metering data",
+      "url": "https://doi.org/10.1016/j.apenergy.2014.12.039",
+      "year": 2015
+    },
+    {
+      "authors": "G, S.; Srinivasa Varma, P.; Donepudi, S. R.; Kumar, R. R.",
+      "database": "hindawi",
+      "source": "Journal of Electrical and Computer Engineering",
+      "source_site": "https://www.hindawi.com/",
+      "title": "Consumer-Centric Rate Design for Peak Time Energy Demand Coincidence Reduction at Domestic Sector Level: A Smart Energy Service for Residential Demand Response",
+      "url": "https://doi.org/10.1155/2022/8294369",
+      "year": 2022
+    },
+    {
+      "authors": "Sulaima, M. F. et al.",
+      "database": "iaes",
+      "source": "Indonesian Journal of Electrical Engineering and Computer Science",
+      "source_site": "https://ijeecs.iaescore.com/",
+      "title": "Investigation of electricity load shifting under various tariff design using ant colony optimization algorithm",
+      "url": "https://doi.org/10.11591/ijeecs.v28.i1.pp1-11",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A smart meter on the wall records far more than a monthly total. It stamps energy with the hour when each appliance actually ran. That timestamp lets a tariff charge different prices across the evening. It also lets a household move flexible work into cheaper hours. Washing machines, dishwashers and water heaters are the usual candidates. Their delay buttons promise savings while the family sleeps. The promise sounds simple, almost like free money at midnight. Yet the clock face hides three separate traps for the unwary. The first trap is the intermediate tariff period after peak. The second trap is a meter clock that disagrees with household time. The third trap is small standby consumption that never sleeps at all.\n\nElectric energy itself is indifferent to the hour of use [1]. A kilowatt hour heats the same water at seven or eleven. Only the price label attached to that energy changes with time. Physics therefore supplies the accounting unit, while tariff design supplies incentives. Confusing those two layers produces many exaggerated savings claims. A family may shift a load and still pay more overall. Another family may shift less and gain more than expected. The difference lies in the starting load profile of each home. Peak-heavy homes face a penalty before any shifting begins. Off-peak-heavy homes may gain even without changing any habit. Any honest audit must separate those starting positions first.\n\nResearch on time-varying rates shows real but modest peak reductions [2]. Customers respond more when the peak price ratio grows larger. Enabling technology strengthens that response in many field pilots. Still, response is never the same as a guaranteed bill cut. Peak demand can fall while total monthly cost rises. That apparent paradox follows directly from weighted average prices. If expensive hours dominate the original profile, the average climbs. Shifting must first repay that penalty before savings appear. Advertisements rarely mention this break-even point to new adopters. The omission matters most for families with tight monthly budgets.\n\nUptake studies add another warning about optimistic tariff claims [3]. Many households say they would switch, yet few actually enrol. Intention and action differ when routines feel rigid or confusing. A delay button helps only when someone remembers to load it. Wet clothes left overnight can smell musty by morning. Noise through thin walls can disturb children in small apartments. These practical frictions shrink the shiftable share of consumption. A theoretical maximum therefore overstates what a real home achieves. The audit below treats shiftable energy as a variable, not a promise. Sensitivity cases show how quickly the saving thins out.\n\nThe problem addressed here is a specific household question. When does overnight load shifting under a smart meter tariff pay? The question contains a hidden gap about the tariff boundary. Many people hear that night electricity is cheaper and generalise. They start a machine at nine in the evening, feeling virtuous. In the composite tariff studied here, nine is still intermediate. Cheap off-peak pricing begins only at ten at night. Starting one hour early can surrender much of the expected gain. Starting exactly at the boundary raises a subtler measurement issue. Meter intervals and clock offset decide which price each minute receives.\n\nThis article makes an original contribution to that everyday problem. It builds a new framework joining boundary timing with clock error. It also subtracts standby and rebound consumption from gross savings. Those deductions are usually reported in separate literatures, if at all. Joining them in one bill equation changes the practical conclusion. The framework is deliberately small enough for a school notebook. Every input is declared, and every result can be recomputed. No hidden spreadsheet or proprietary simulation stands behind the numbers. A reader with a pencil can challenge each line directly. That transparency is the point of the exercise.\n\nThe household, prices and appliance cycles here are invented composites. They are not measurements from any real Brazilian family. They are not quotations from any named electricity distributor either. Declaring that status protects readers from false empirical authority. Composite values were chosen to be plausible, round and instructive. Peak, intermediate and off-peak prices differ by clear margins. Monthly consumption sits near a typical urban family scale. Shiftable energy equals a little above one kilowatt hour daily. Such round inputs make arithmetic errors easy to spot. They also make the direction of each effect unmistakable.\n\nThree findings preview the argument of the following sections. First, the unshifted time-of-use bill exceeds the flat bill. Second, shifting 36 kilowatt hours reverses that penalty with room. Third, standby plus rebound quietly remove over one fifth. Boundary mistakes and clock offset then erode the remainder further. None of these effects requires exotic mathematics to understand. Each one follows from energy multiplied by price and time. The novelty lies in counting them together, in the right order. Households deserve that complete ledger before changing their routines. Schools can also use the ledger as an energy literacy exercise.\n\nConsider two neighbours receiving identical smart meter leaflets this month. One neighbour showers, cooks and launders before nine every evening. The other neighbour works nights and sleeps through the expensive hours. Identical advice produces opposite bill outcomes for these two homes. The first neighbour must change routines merely to break even. The second neighbour gains immediately without lifting a finger. Tariff fairness therefore depends on recognising starting profiles honestly [3]. A leaflet quoting average savings misleads at least one neighbour. Personalised break-even guidance would serve both households far better. Schools can dramatise this contrast with two fictional family diaries. Students quickly see why averages hide distributional effects in pricing. That insight transfers to water tariffs, transport fares and taxes.\n\nThe stakes extend beyond one household electricity bill each month. Evening peaks drive investment in generation, transformers and distribution feeders. Moving flexible demand overnight can defer some of that investment. Every deferred upgrade ultimately appears in tariffs paid by everyone. Honest household audits therefore support a shared infrastructure goal [2]. Exaggerated claims, by contrast, breed resistance to useful tariff reform. Accuracy at kitchen-table scale protects policy at national scale."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The theoretical background begins with electrical power and energy [1]. Power measures the rate at which an appliance converts energy. Energy equals power multiplied by the duration of operation. A two kilowatt heater running thirty minutes consumes one kilowatt hour. A two hundred watt motor running five hours consumes the same. Tariffs normally bill the accumulated energy, not instantaneous power. Residential bills therefore reward moving energy across price boundaries. They do not directly reward lowering a brief power spike. That distinction explains why interval averages can mislead intuition. A short heating burst may look large yet cost little.\n\nTime-of-use pricing divides the day into named tariff periods. Peak periods carry the highest price per kilowatt hour. Intermediate periods soften the transition around the evening peak. Off-peak periods carry the lowest price, usually overnight. The design reflects generation and network costs that vary hourly. Evening demand strains transformers, feeders and power stations together. Overnight demand leaves spare capacity across much of the system. Prices try to move flexible demand toward that spare capacity. The signal works only when households can actually respond. Fixed routines, care duties and work shifts limit that response.\n\nMeta-analysis of pricing pilots clarifies the expected response size [2]. Larger peak to off-peak ratios produce larger peak reductions. Automation amplifies the effect beyond manual effort alone. Returns diminish once the price ratio becomes very steep. These patterns warn against linear extrapolation from small pilots. Doubling a price gap does not double shifted energy forever. Households exhaust their flexible loads quite quickly in practice. After laundry and dishwashing move, little remains to move. Cooking, lighting and refrigeration resist overnight rescheduling strongly. The audit therefore caps shifting at a plausible daily amount.\n\nConsumer demand research explains why enrolment itself is uneven [3]. Opt-in tariffs attract motivated households with suitable load profiles. Opt-out enrolment reaches families who never studied their bills. Those families may face penalties without understanding the cause. Clear boundary communication becomes a fairness issue, not marketing. A household told that night is cheap needs exact hours. Vague advice can push consumption into intermediate pricing instead. The resulting disappointment undermines trust in smart metering programmes. Precise clock language belongs in every tariff explanation leaflet. This article models the cost of one vague hour precisely.\n\nPilot-study meta-analysis adds evidence about displays and automation [4]. In-home displays reduced overall electricity use by a few percent. Dynamic pricing reduced peak demand more than total consumption. Home automation strengthened peak reduction considerably in several trials. Feedback and automation thus attack different parts of the bill. Feedback trims wasteful energy wherever it occurs during the day. Automation moves necessary energy toward cheaper tariff periods. Neither mechanism guarantees savings for every starting profile. Both mechanisms also consume a little electricity themselves. That self-consumption belongs inside the savings ledger, not outside.\n\nSmart meter data reveal how individual load profiles differ [5]. Half-hourly records show lifestyle constraints behind aggregate demand curves. Two homes with equal monthly totals can face opposite outcomes. One cooks, showers and launders during the expensive evening. Another spreads the same tasks across morning and late night. Time-of-use pricing rewards the second pattern automatically. It penalises the first pattern before any behaviour changes. Predicting winners and losers requires profile data, not totals. The composite household here starts deliberately peak-heavy. That choice exposes the break-even shift that advertisements omit.\n\nLoad profile clustering research reinforces the same caution [6]. Residential customers form distinct behaviour groups in meter data. Aggregate profiles smooth away the peaks that determine individual bills. Averages can therefore certify a tariff that hurts many families. Distributional analysis matters whenever enrolment becomes automatic. The present audit is a single-profile calculation, not a population claim. Its value lies in showing mechanisms, not estimating national savings. Readers should map their own profile before applying its numbers. A simple week of interval readings would improve that mapping. Even appliance diaries can approximate the evening share adequately.\n\nSampling frequency research governs how meter intervals should be read [7]. Coarse intervals hide short fluctuations inside household load profiles. A fifteen minute average can conceal a three kilowatt burst. Energy accounting remains correct when intervals align with boundaries. Displayed average power, however, invites mistaken appliance diagnosis. Clock offset breaks the alignment that makes interval accounting fair. Minutes then migrate into the wrong tariff period on paper. The migration is small per cycle but systematic across months. Systematic errors deserve attention precisely because they never cancel. Random noise averages out, while a fast clock always favours someone.\n\nStandby consumption forms the final theoretical ingredient of the audit. Devices draw power while waiting for remote signals or timers. Smart plugs, displays and delayed appliances add their own waiting load. Each device may draw only a few watts continuously. Multiplication by twenty-four hours turns watts into monthly kilowatt hours. The waiting load also spreads across every tariff period. Part of it therefore pays peak prices every single evening. Shifting strategies that add always-on controllers must repay that cost. Efficient controllers draw little, yet little is not zero. Honest accounting subtracts the controller before celebrating the shift.\n\nRebound completes the theoretical picture of household response. Cheaper overnight cycles can invite extra cycles each week. A family may wash smaller loads more often without noticing. Total energy then rises even as average price falls. Bill savings shrink, and system energy savings may vanish. Rebound is not a moral failure by the household. It is a predictable response to a lower marginal price. Audits that ignore rebound overstate both money and energy gains. The model below charges one extra weekly cycle explicitly. Sensitivity analysis shows what happens when rebound grows larger.\n\nEnergy literacy connects these mechanisms for non-specialist readers at home. Power, energy, price and time are four distinct quantities here. Confusing power with energy inflates fear of brief appliance bursts. Confusing price with cost ignores how much energy moved. Confusing clock time with tariff period creates the boundary error. Each confusion has a simple numerical antidote in this audit [1]. Multiplying power by duration settles the first confusion immediately. Multiplying shifted energy by price difference settles the second. Reading the tariff table against the clock settles the third. Together, those three multiplications form a portable household skill. The skill survives tariff redesigns because the physics remains unchanged. Only the price labels and boundary hours need updating afterwards.\n\nDemand flexibility also interacts with renewable generation patterns across seasons. Solar output peaks near midday, while household demand peaks later. Wind output often strengthens overnight in some coastal regions. Tariff boundaries may migrate as generation mixes continue changing. A boundary fixed at ten today could move within years. Households should therefore learn the method, not memorise one hour [5]. Method literacy outlasts any particular tariff table or promotional leaflet."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit method using declared composite data. No household was recruited, visited, metered or interviewed for this article. No distributor bill, meter download or appliance log was consulted. That declaration follows the article type and prevents false authority. The sample is one invented household with a stated load profile. Selection criteria favoured round numbers over statistical representativeness. Inclusion required every input to be visible in this section. Exclusion removed taxes, fixed charges, flags and financing costs. Those excluded items affect real bills but not boundary logic. The protocol can be repeated with local prices by any reader.\n\nThe first step defines the composite tariff in reais. Peak pricing runs from six until nine in the evening. Its price is 1.60 reais per kilowatt hour. Intermediate pricing covers five to six and nine to ten. Its price is 1.05 reais per kilowatt hour. Off-peak pricing covers all remaining hours of the day. Its price is 0.62 reais per kilowatt hour. A flat comparator tariff charges 0.85 reais at every hour. Weekends, holidays and seasonal flags are excluded by design. This simplification isolates the boundary effect under study.\n\nThe second step defines the composite monthly load profile. Total consumption equals 300 kilowatt hours in thirty days. Peak consumption equals 60 kilowatt hours before any shifting. Intermediate consumption equals 45 kilowatt hours before any shifting. Off-peak consumption equals 195 kilowatt hours before any shifting. The three period quantities sum exactly to the monthly total. Average daily consumption therefore equals ten kilowatt hours. Evening periods together supply 35 percent of monthly energy. That share makes the household moderately peak-heavy by construction. Readers with lighter evenings should expect kinder starting results.\n\nThe third step defines the shiftable appliance energy. Laundry, dishwashing and water heating can move overnight. Their combined shiftable amount equals 1.2 kilowatt hours daily. Across thirty days, shifting moves 36 kilowatt hours monthly. Energy moves from peak pricing directly to off-peak pricing. Total monthly consumption stays at 300 kilowatt hours. No efficiency improvement is claimed for the appliances themselves. The same water is heated and the same clothes are washed. Only the timestamp attached to the energy changes. This purity lets price differences explain the entire gross saving.\n\nThe fourth step isolates one boundary appliance cycle. The cycle draws an average of 1.5 kilowatts for forty minutes. Its energy therefore equals exactly one kilowatt hour. Four start times are compared within the same evening. Starting at seven places the whole cycle in peak pricing. Starting at nine places the whole cycle in intermediate pricing. Starting at twenty to ten splits the cycle evenly. Starting at ten places the whole cycle in off-peak pricing. Average power is held constant to expose timing alone. Real cycles vary, but variation would obscure the boundary lesson.\n\nThe fifth step models meter interval averaging and clock offset. Intervals last fifteen minutes and align with tariff boundaries. A three kilowatt heater runs six minutes inside one interval. Its energy equals 0.30 kilowatt hours within that interval. Displayed average power equals 1.2 kilowatts across fifteen minutes. A separate two kilowatt load runs sixteen minutes across ten. Eight minutes fall before the boundary and eight after. Clock offset cases shift the meter stamp by ten minutes. Fast and slow clocks assign the whole cycle to one period. Analysis compares stamped cost against true boundary cost directly.\n\nThe sixth step subtracts standby and rebound from gross savings. Added controllers and waiting appliances draw five watts continuously. Five watts across thirty days consume 3.6 kilowatt hours monthly. That energy is priced at the household weighted average price. Rebound adds one extra one kilowatt hour cycle weekly. Four point three three extra cycles occur in an average month. Each extra cycle runs at off-peak pricing after ten. Net saving equals gross saving minus both deductions. The procedure prevents double counting by keeping totals explicit. Compare each deduction against the gross figure before judging.\n\nSource selection for references followed a documented search protocol. Literature on time-varying rates supplied the response evidence base [2]. Consumer uptake research supplied the enrolment caution [3]. Pilot meta-analysis supplied display and automation effect sizes [4]. Smart meter profile studies supplied household heterogeneity evidence [5]. Clustering research supplied the aggregate profile warning [6]. Sampling research supplied interval granularity guidance [7]. Standby reviews, Brazilian tariff research and rate design studies followed. Inclusion required a real publication with a verifiable identifier. Exclusion removed vendor brochures and anonymous savings calculators.\n\nData analysis used only arithmetic that readers can verify. Bills equal period energy multiplied by period price, then summed. Break-even shifting solves the bill equality for moved energy. Sensitivity analysis varies one input at a time around base values. Shifted energy ranges from 12 to 48 kilowatt hours. Off-peak price ranges from 0.50 to 0.74 reais. Peak price ranges from 1.30 to 1.90 reais. Each sensitivity case keeps all other inputs at base values. Review of results checks totals, units and sign conventions twice. Method limitations are stated before conclusions are drawn.\n\nA worked miniature example checks the protocol before full analysis. Suppose one kilowatt hour moves from peak to off-peak pricing. The household avoids paying 1.60 reais for that energy. It instead pays 0.62 reais after ten at night. The difference equals 0.98 reais saved for that single unit. Ten such units would save 9.80 reais before deductions. That miniature already exceeds the 9.15 reais starting penalty. Break-even therefore sits slightly below ten shifted kilowatt hours. The full calculation refines that estimate to 9.34 units [2]. Miniature examples like this belong in consumer guidance leaflets. They let families estimate outcomes using their own appliance counts. No spreadsheet, application or consultant is required for the estimate.\n\nRounding rules were fixed before results were examined for reporting. Money values are reported to the nearest centavo in tables. Energy values are reported to two decimal places where needed. Percentages are rounded to whole numbers in interpretive sentences. Underlying multiplications used unrounded inputs throughout the analysis procedure. This convention prevents rounding drift from masquerading as an effect [7]. Readers recomputing with rounded values may differ by centavos."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base case results show why starting profiles matter. The flat tariff bill equals 300 multiplied by 0.85 reais. That product gives exactly 255.00 reais for the month. The unshifted time-of-use bill prices each period separately. Peak energy contributes 60 multiplied by 1.60, or 96.00 reais. Intermediate energy contributes 45 multiplied by 1.05, or 47.25 reais. Off-peak energy contributes 195 multiplied by 0.62, or 120.90 reais. Summing those parts gives 264.15 reais for the month. The household pays 9.15 reais more before shifting anything. Evidence from pilots predicts such winners and losers [4].\n\nBreak-even analysis converts that penalty into required shifted energy. Each kilowatt hour moved from peak to off-peak saves 0.98 reais. Dividing the 9.15 reais penalty by 0.98 gives 9.34 kilowatt hours. The household must move about 9.34 kilowatt hours monthly. That equals roughly 0.31 kilowatt hours every single day. Only shifting beyond that threshold creates genuine bill savings. A single weekly laundry cycle would barely cross the line. Daily dishwasher shifting would cross it comfortably within two weeks. The finding reframes enrolment advice in concrete appliance terms. Families should count shiftable cycles before signing any tariff.\n\nFull shifting moves 36 kilowatt hours from peak to off-peak. Peak consumption falls from 60 to 24 kilowatt hours. Off-peak consumption rises from 195 to 231 kilowatt hours. Intermediate consumption remains 45 kilowatt hours throughout the month. The shifted bill equals 38.40 plus 47.25 plus 143.22 reais. That sum gives 228.87 reais for the composite month. Gross saving against the flat tariff equals 26.13 reais. Gross saving against unshifted time-of-use equals 35.28 reais. The second figure flatters the strategy by hiding the penalty. Honest reporting should always name its comparison baseline clearly.\n\nBoundary cycle results expose the cost of starting too early. A one kilowatt hour cycle at seven costs 1.60 reais. The same cycle starting at nine costs 1.05 reais. Starting twenty minutes before ten splits the cycle evenly. Half pays intermediate pricing and half pays off-peak pricing. That split cycle costs 0.84 reais after rounding. Starting at ten costs exactly 0.62 reais for the cycle. Waiting from nine until ten therefore saves 0.43 reais. Repeated nightly, that single hour of patience saves about 12.90 reais. Vague night advice can surrender half the monthly gain. Exact boundary language is worth real money to households.\n\nInterval averaging results separate display confusion from billing error. A three kilowatt heater running six minutes consumes 0.30 kilowatt hours. Spread across fifteen minutes, displayed average power equals 1.2 kilowatts. A reader might blame a smaller appliance for that interval. Energy accounting nevertheless remains exact when boundaries align with intervals. The meter integrates power over time, whatever the display shows. Problems begin only when timestamps drift away from true time. Sampling research warns that granularity shapes profile interpretation [7]. Billing fairness additionally requires clock accuracy at period boundaries. Both requirements deserve checks during smart meter installation visits. A correct total can still hide a wrong period split.\n\nClock offset results quantify that wrong period split directly. The test load draws two kilowatts for sixteen minutes. Its total energy equals 0.53 kilowatt hours after rounding. Eight true minutes pay intermediate pricing before ten o'clock. Eight true minutes pay off-peak pricing after ten o'clock. True cycle cost therefore equals about 0.45 reais. A meter clock ten minutes fast stamps everything after ten. Stamped cost falls to about 0.33 reais for the cycle. A meter clock ten minutes slow stamps everything before ten. Stamped cost rises to about 0.56 reais for the cycle. The swing between fast and slow stamps reaches 0.23 reais.\n\nThat swing looks tiny for one appliance cycle alone. Repetition across nightly cycles turns it into monthly money. Thirty identical cycles would swing the bill by about 6.90 reais. The direction depends entirely on which way the clock errs. Fast clocks quietly gift the household cheaper period labels. Slow clocks quietly tax the household with dearer labels. Neither outcome reflects any change in physical energy use. Periodic clock synchronisation is therefore a consumer protection measure. Utilities should log offset corrections where customers can inspect them. Households should compare meter time against phone time occasionally.\n\nStandby results then deduct the cost of waiting controllers. Five continuous watts consume 3.6 kilowatt hours across thirty days. Priced at the weighted average, that energy costs about 3.17 reais. The deduction equals roughly twelve percent of gross saving. Efficient controllers drawing one watt would cost far less. Five separate smart plugs can easily reach the modelled draw. Standby reviews show such small loads accumulating across homes [8]. The lesson is not to abandon automation altogether. The lesson is to count controller consumption inside the ledger. Automation that shifts 36 kilowatt hours still wins comfortably. Automation shifting only a few cycles might not.\n\nRebound results deduct one extra weekly appliance cycle. The extra cycle consumes one kilowatt hour at off-peak pricing. Across an average month, rebound adds 4.33 kilowatt hours. Its cost equals about 2.69 reais at 0.62 reais. Standby and rebound together remove about 5.85 reais monthly. Net saving therefore falls from 26.13 to about 20.28 reais. The strategy still pays in this composite base case. It pays about twenty-two percent less than gross claims suggest. Brazilian tariff experiments will measure such behavioural offsets directly [9]. Until then, audits should state rebound assumptions in plain sight.\n\nSensitivity results show which inputs threaten the conclusion most. Shifting only 12 kilowatt hours saves merely 2.61 reais gross. Shifting 24 kilowatt hours saves 14.37 reais against flat pricing. Shifting 48 kilowatt hours saves 37.89 reais in the model. Each additional shifted kilowatt hour adds 0.98 reais of saving. Off-peak price changes matter even more dramatically for this household. At 0.74 reais off-peak, the shifted bill reaches 256.59 reais. That bill exceeds the flat comparator despite full shifting. A narrow price spread can therefore erase the entire strategy. Load profile clustering emphasises exactly this distributional sensitivity [10].\n\nPeak price sensitivity tells a subtler story about penalties. Raising peak price to 1.90 reais lifts the shifted bill. It reaches 236.07 reais, still below the flat comparator. Saving shrinks to 18.93 reais because remaining peak energy costs more. Lowering peak price to 1.30 reais improves the shifted outcome. The bill falls to 221.67 reais under that gentler spread. Households cannot choose these prices, only their response to them. Regulators, however, choose spreads that decide who can win. Consumer-centric rate design tries to soften windfall losses [11]. Transparent break-even guidance should accompany any automatic enrolment programme.\n\nDynamic pricing evidence from other countries supports cautious optimism [12]. Households often identify laundry and ironing as shiftable activities. Willingness, however, does not guarantee nightly execution without automation. The composite model assumes perfect execution of the shifting plan. Missed nights belong in sensitivity analysis, not wishful thinking. Missing one night weekly cuts shifted energy by about fifteen percent. Gross saving then falls by roughly five reais monthly. Combined with standby and rebound, net saving approaches fifteen reais. The strategy survives, but its margin becomes visibly thinner. Robust advice should quote a range, never a single promise.\n\nSeveral limitations bound the reach of these findings. Taxes and fixed charges were excluded from every bill. Real Brazilian bills add distribution, energy and sector charges. Tariff flags can raise prices during dry reservoir periods. Weekend rules may reclassify peak hours in some concessions. Appliance cycles vary in power, duration and heating phases. Household profiles shift with seasons, guests and school holidays. The composite household cannot represent national consumer diversity. None of these limitations overturns the boundary arithmetic itself. They do forbid quoting 20.28 reais as a universal saving.\n\nPractical guidance follows directly from the audited ledger numbers. First, families should identify their genuine shiftable appliance cycles. Laundry and dishwashing usually dominate that list in urban homes [12]. Second, delay timers should target starts after the boundary hour. A start exactly at ten captures the full off-peak price. Third, controller standby should be measured or read from labels. Five watts of waiting load costs real money across months [8]. Fourth, meter clock time should be compared against phone time. A visible offset deserves a correction request to the distributor. Fifth, extra cycles should be counted honestly each week. Rebound quietly converts price savings into additional energy consumption. Together, these five habits protect most of the modelled gain. None requires buying new appliances or expensive home automation systems.\n\nRegulators and distributors also receive guidance from this small audit. Enrolment material should state boundary hours in large, plain type. Break-even examples should use peak-heavy profiles, not flattering averages [3]. Clock synchronisation logs should be visible to account holders. Standby consumption of supplied displays should appear on packaging. Sensitivity ranges should replace single-figure savings promises in advertising. These measures cost little compared with smart meter rollout budgets. They protect precisely the households least able to absorb penalties. Trust in time-of-use pricing depends on such mundane transparency."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit overnight load shifting at a smart meter tariff boundary. The method used a declared invented composite household with checkable energy equations. Without shifting, the time-of-use bill reaches 264.15 reais in this composite month. The flat comparator bill equals 255.00 reais for identical consumption. Moving 36 kilowatt hours from peak to off-peak lowers the bill. The shifted bill equals 228.87 reais before standby and rebound deductions. Gross saving equals 26.13 reais against the flat tariff baseline. Standby and one extra weekly cycle remove about 5.85 reais. Net saving therefore stands near 20.28 reais in the base case.\n\nBoundary timing decides much of that net saving in practice. After nine is not yet cheap under the composite tariff. Intermediate pricing continues until ten in the evening here. Starting a one kilowatt hour cycle at nine costs 1.05 reais. Waiting until ten lowers the same cycle cost to 0.62 reais. Clock offset shifts stamped minutes across that same boundary silently. A ten minute error changes one test cycle by about 0.11 reais. Repeated nightly, clock error becomes a systematic monthly transfer. Meter clock checks belong beside appliance delay buttons in guidance.\n\nThe conclusion is that overnight shifting pays only after break-even. This household must first move about 9.34 kilowatt hours monthly. Beyond that threshold, each shifted kilowatt hour saves 0.98 reais. Standby controllers and rebound cycles then tax the gross gain. Narrow off-peak discounts can erase the gain despite perfect shifting. Households should therefore audit profile, boundary, clock and standby together. This contribution offers a new framework for that complete household audit. Smart meter savings claims deserve the full ledger, not slogans. After nine is a beginning, but ten is where cheap starts.\n\nFor schools, the audit doubles as an energy literacy exercise. Students can price two fictional diaries under identical tariff tables. They discover winners, losers and break-even points through arithmetic alone. Boundary timing and clock offset add measurement thinking to mathematics. Standby and rebound add systems thinking to simple price comparisons. The composite household keeps every number visible and contestable [1]. That transparency is the educational value of the framework offered. Households gain a ledger, and students gain a reasoning tool. Both outcomes serve the energy transition better than slogans do.\n\nThe final message is deliberately modest and fully checkable here. Count shiftable cycles, respect the boundary, verify the meter clock. Subtract standby and rebound before believing any savings claim. Then overnight load shifting becomes a tool rather than a trap.\n\nFuture work could repeat this ledger with measured interval data. Real profiles would replace the composite split used throughout here. Seasonal boundaries and weekend rules could enter the same equations. Appliance-level metering would refine shiftable energy estimates for each home. Clock offset logs would turn a modelled error into evidence. Standby measurements would replace the assumed five watt controller load. Each refinement preserves the framework while sharpening its local accuracy. Until such data arrive, declared composites remain the honest option. They teach the mechanism without pretending to measure any family."
+    }
+  ],
+  "slug": "smart-meter-tariff-boundary-clock-offset-overnight-load-shift-audit-physics",
+  "tables": [
+    {
+      "caption": "Monthly bill account for the declared composite household under flat, time-of-use and shifted schedules.",
+      "rows": [
+        [
+          "Case",
+          "Peak kWh",
+          "Intermediate kWh",
+          "Off-peak kWh",
+          "Monthly bill (reais)"
+        ],
+        [
+          "Flat tariff",
+          "60",
+          "45",
+          "195",
+          "255.00"
+        ],
+        [
+          "Time-of-use, no shifting",
+          "60",
+          "45",
+          "195",
+          "264.15"
+        ],
+        [
+          "Time-of-use, 36 kWh shifted",
+          "24",
+          "45",
+          "231",
+          "228.87"
+        ],
+        [
+          "Shifted, after standby and rebound",
+          "24",
+          "45",
+          "231",
+          "234.72"
+        ]
+      ],
+      "source": "Computed from 300 kWh monthly, period split 60/45/195 kWh, prices 1.60/1.05/0.62 reais per kWh, flat 0.85 reais, and 36 kWh shifted from peak to off-peak."
+    },
+    {
+      "caption": "Sensitivity of gross monthly saving to shifted energy, off-peak price and peak price.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Values tested",
+          "Monthly bill (reais)",
+          "Gross saving (reais)",
+          "Reading"
+        ],
+        [
+          "Shifted energy (kWh)",
+          "12 / 24 / 36 / 48",
+          "252.39 / 240.63 / 228.87 / 217.11",
+          "2.61 / 14.37 / 26.13 / 37.89",
+          "Linear in shifted energy"
+        ],
+        [
+          "Off-peak price (reais/kWh)",
+          "0.50 / 0.62 / 0.74",
+          "201.15 / 228.87 / 256.59",
+          "53.85 / 26.13 / -1.59",
+          "Narrow spread erases gain"
+        ],
+        [
+          "Peak price (reais/kWh)",
+          "1.30 / 1.60 / 1.90",
+          "221.67 / 228.87 / 236.07",
+          "33.33 / 26.13 / 18.93",
+          "Remaining peak still taxed"
+        ],
+        [
+          "Boundary start time",
+          "21:00 / 21:40 / 22:00",
+          "1.05 / 0.84 / 0.62 per cycle",
+          "0.00 / 0.21 / 0.43 per cycle",
+          "Waiting until ten pays"
+        ]
+      ],
+      "source": "Computed one change at a time from the declared base case; saving is measured against the 255.00 reais flat bill."
+    }
+  ],
+  "title": "After Nine Is Not Yet Cheap: Smart Meter Tariff Boundaries, Clock Offset and Overnight Load Shifting Audit"
+}
