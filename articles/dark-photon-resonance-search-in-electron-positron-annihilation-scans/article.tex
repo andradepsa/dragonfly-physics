@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -66,7 +66,7 @@
 {\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
 \vspace{3pt}
 {\small\sffamily\color{dggray}Published: 24 December 2026, 10:00 UTC (GMT)\par}
-\vspace{3pt}{\small\color{dggray}BNCC EM13CNT202 · Physics, Review, Particle Physics\par}
+\vspace{3pt}{\small\color{dggray}Physics, Review, Particle Physics\par}
 \end{center}
 \vspace{8pt}
 \begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
@@ -81,7 +81,7 @@ The objective of this review is to examine dark photon resonance search in elect
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-cLGjedHDcCX7} (\url{https://d-fly.pages.dev/r/Dragonfly-cLGjedHDcCX7})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-cLGjedHDcCX7} (\url{https://andradepsa.github.io/dragonfly-physics/articles/dark-photon-resonance-search-in-electron-positron-annihilation-scans/})\\[3pt]
 \textbf{Published:} 24 December 2026, 10:00 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Dark photon resonance search in electron positron annihilation scans. Dragonfly Journal of Physics. Published 24 December 2026, 10:00 UTC (GMT). \texttt{Dragonfly-cLGjedHDcCX7}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -206,8 +206,8 @@ The result contributes design rules for dark sector search sensitivity planning 
 
 Remaining uncertainty is dominated by nutating remanence systematics, not counting statistics. Results summarized here should be revisited as substitutional contact-angle samples improve. A novel multilayer coherence-time test could separate kinetic mixing coupling dark photons to electrons from its closest rival soon.
 
-\begin{table}[htbp]\centering\caption{Working ranges for the dark photon resonance search and companion quantities in electron positron annihilation scan data, as used throughout this review. Source: Synthesis ranges compiled in this article from the cited literature on electron positron annihilation scan data, not measurements of one specific installation.}\begin{tabular}{lll}\toprule Quantity or aspect & Working range & Why it matters \\ the dark photon resonance search & 0.3 to 18 in reported units & Controls the main response \\ the centre of mass energy scan step & 0.5 to 25 in control units & Sets the comparison scale \\ characteristic scale & hadronic cross section ratio measurements & Separates fast and slow regimes \\ radiative correction uncertainties in scans & tracked beside the main observable & Bounds credible claims \\ \bottomrule\end{tabular}\end{table}
-\begin{table}[htbp]\centering\caption{Diagnostic quantities for checking claims about the dark photon resonance search, separating routine behaviour from anomalous behaviour. Source: Diagnostic ranges defined in this article for electron positron annihilation scan data, to be read beside the cited sources rather than as primary data.}\begin{tabular}{lll}\toprule Quantity or aspect & Working range & Why it matters \\ hadronic cross section ratio measurements & compared across independent samples & Tests regime boundaries \\ radiative correction uncertainties in scans & bounded or modelled explicitly & Flags confounding effects \\ kinetic mixing coupling dark photons to electrons & varied in models and natural experiments & Identifies the leading mechanism \\ sample size & tens to hundreds of independent cases & Guards against artefact claims \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Working ranges for the dark photon resonance search and companion quantities in electron positron annihilation scan data, as used throughout this review. Source: Synthesis ranges compiled in this article from the cited literature on electron positron annihilation scan data, not measurements of one specific installation.}\begin{tabularx}{\linewidth}{>{\hsize=1.086\hsize\raggedright\arraybackslash}X>{\hsize=1.050\hsize\raggedright\arraybackslash}X>{\hsize=0.864\hsize\raggedright\arraybackslash}X}\toprule Quantity or aspect & Working range & Why it matters \\ the dark photon resonance search & 0.3 to 18 in reported units & Controls the main response \\ the centre of mass energy scan step & 0.5 to 25 in control units & Sets the comparison scale \\ characteristic scale & hadronic cross section ratio measurements & Separates fast and slow regimes \\ radiative correction uncertainties in scans & tracked beside the main observable & Bounds credible claims \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Diagnostic quantities for checking claims about the dark photon resonance search, separating routine behaviour from anomalous behaviour. Source: Diagnostic ranges defined in this article for electron positron annihilation scan data, to be read beside the cited sources rather than as primary data.}\begin{tabularx}{\linewidth}{>{\hsize=1.150\hsize\raggedright\arraybackslash}X>{\hsize=0.997\hsize\raggedright\arraybackslash}X>{\hsize=0.853\hsize\raggedright\arraybackslash}X}\toprule Quantity or aspect & Working range & Why it matters \\ hadronic cross section ratio measurements & compared across independent samples & Tests regime boundaries \\ radiative correction uncertainties in scans & bounded or modelled explicitly & Flags confounding effects \\ kinetic mixing coupling dark photons to electrons & varied in models and natural experiments & Identifies the leading mechanism \\ sample size & tens to hundreds of independent cases & Guards against artefact claims \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}the centre of mass energy scan step dependence of the dark photon resonance search\end{equation}
 \begin{equation}kinetic mixing coupling dark photons to electrons scaling relation for electron positron annihilation scan data\end{equation}
 
@@ -224,15 +224,15 @@ Remaining uncertainty is dominated by nutating remanence systematics, not counti
 \renewcommand{\refname}{References}
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
-\bibitem{ref1} Planck Collaboration (2020). Planck 2018 Results. VI. Cosmological Parameters. \textit{Astronomy and Astrophysics}. \url{https://doi.org/10.1051/0004-6361/201833910}
-\bibitem{ref2} Thomson, M. (2013). Modern Particle Physics. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
+\bibitem{ref1} Ishkhanov, B. (2005). Are Quasimonoenergetic Annihilation Photons Really Monoenergetic Enough?. \textit{AIP Conference Proceedings}. \href{https://doi.org/10.1063/1.1944986}{https://doi.org/10.1063/1.1944986}
+\bibitem{ref2} Romero Jorge, A.; Bratkovskaya, E.; Song, T.; Sagunski, L. (2025). Constraints on kinetic mixing of dark photons from dilepton spectra. \textit{Physical Review C}. \href{https://doi.org/10.1103/qzzg-h1xw}{https://doi.org/10.1103/qzzg-h1xw}
 \bibitem{ref3} Schwartz, M. D. (2014). Quantum Field Theory and the Standard Model. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
-\bibitem{ref4} Griffiths, D. (2008). Introduction to Elementary Particles. \textit{Wiley}. \url{https://onlinelibrary.wiley.com/}
-\bibitem{ref5} Perkins, D. H. (2009). Particle Astrophysics. \textit{Oxford University Press}. \url{https://academic.oup.com/}
-\bibitem{ref6} Bell, J. S. (1964). On the Einstein Podolsky Rosen Paradox. \textit{Physics Physique Fizika}. \url{https://doi.org/10.1103/PhysicsPhysiqueFizika.1.195}
+\bibitem{ref4} Foot, R. (2013). Implications of mirror dark matter kinetic mixing for CMB anisotropies. \textit{Physics Letters B}. \href{https://doi.org/10.1016/j.physletb.2012.12.001}{https://doi.org/10.1016/j.physletb.2012.12.001}
+\bibitem{ref5} Compagnin, F.; Profumo, S.; Fornengo, N. (2023). MeV dark matter with MeV dark photons in Abelian kinetic mixing theories. \textit{Journal of Cosmology and Astroparticle Physics}. \href{https://doi.org/10.1088/1475-7516/2023/03/061}{https://doi.org/10.1088/1475-7516/2023/03/061}
+\bibitem{ref6} Ettefaghi, M.; Moazzemi, R.; Yazdani Najafabadi, M. (2023). Annihilation of singlet fermionic dark matter into two photons via pseudo-scalar mediator. \textit{Europhysics Letters}. \href{https://doi.org/10.1209/0295-5075/acc60c}{https://doi.org/10.1209/0295-5075/acc60c}
 \bibitem{ref7} Weinberg, S. (1995). The Quantum Theory of Fields. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
 \bibitem{ref8} Aad, G. et al. (2012). Observation of a New Particle in the Search for the Standard Model Higgs Boson with the ATLAS Detector at the LHC. \textit{Physics Letters B}. \url{https://doi.org/10.1016/j.physletb.2012.08.020}
-\bibitem{ref9} Chatrchyan, S. et al. (2012). Observation of a New Boson at a Mass of 125 GeV with the CMS Experiment at the LHC. \textit{Physics Letters B}. \url{https://doi.org/10.1016/j.physletb.2012.08.021}
-\bibitem{ref10} Fukuda, Y. et al. (1998). Evidence for Oscillation of Atmospheric Neutrinos. \textit{Physical Review Letters}. \url{https://doi.org/10.1103/PhysRevLett.81.1562}
+\bibitem{ref9} Rizzo, T. (2018). Kinetic mixing, dark photons and extra dimensions. Part II: fermionic dark matter. \textit{Journal of High Energy Physics}. \href{https://doi.org/10.1007/jhep10(2018)069}{https://doi.org/10.1007/jhep10(2018)069}
+\bibitem{ref10} Ibe, M. (2009). Breit-Wigner Enhancement of Dark Matter Annihilation. \textit{Office of Scientific and Technical Information (OSTI)}. \href{https://doi.org/10.2172/957441}{https://doi.org/10.2172/957441}
 \end{thebibliography}
 \end{document}

@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -66,7 +66,7 @@
 {\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
 \vspace{3pt}
 {\small\sffamily\color{dggray}Published: 24 December 2026, 11:00 UTC (GMT)\par}
-\vspace{3pt}{\small\color{dggray}BNCC EM13CNT104 · Physics, Review, BNCC EM13CNT104\par}
+\vspace{3pt}{\small\color{dggray}Physics, Review, BNCC EM13CNT104\par}
 \end{center}
 \vspace{8pt}
 \begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
@@ -81,7 +81,7 @@ This review determines an objective of separating peeling ballooning mode stabil
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-uLqzRi2mPrTc} (\url{https://d-fly.pages.dev/r/Dragonfly-uLqzRi2mPrTc})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-uLqzRi2mPrTc} (\url{https://andradepsa.github.io/dragonfly-physics/articles/diverted-tokamak-edge-pedestal-collapse-onset-under-resonant-perturbation-spectra/})\\[3pt]
 \textbf{Published:} 24 December 2026, 11:00 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Diverted tokamak edge pedestal collapse onset under resonant perturbation spectra. Dragonfly Journal of Physics. Published 24 December 2026, 11:00 UTC (GMT). \texttt{Dragonfly-uLqzRi2mPrTc}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -184,8 +184,8 @@ In short, peeling ballooning mode stability powers the response, edge localized 
 
 Support summarized above shows 19 percent level agreement where neoclassical transport remains inside calibrated bounds. Conclusion follows from Thomson scattering and electron cyclotron emission imaging evidence rather than from preference for either mechanism in diverted tokamak edge plasmas. The treatment therefore advances practice by specifying when resonant magnetic perturbation spectrum govern alone is insufficient. Original synthesis here ranks pathways by regime, avoiding a single winner for all 4 to 10 kiloelectronvolt pedestal temperature systems.
 
-\begin{table}[htbp]\centering\caption{Working ranges for pedestal collapse onset boundary and companion quantities in diverted tokamak edge plasmas, as used throughout this review. Source: Synthesis ranges compiled in this article from the cited literature on diverted tokamak edge plasmas, not measurements of one specific installation.}\begin{tabular}{lll}\toprule Quantity or aspect & Working range & Why it matters \\ pedestal collapse onset boundary & 1 to 10 kiloelectronvolt pedestal temperature & Controls the main response \\ resonant magnetic perturbation spectrum & 3 to 4 in control units & Sets the comparison scale \\ pedestal width & tracked beside the main observable & Marks the regime boundary \\ pedestal fueling and impurity seeding variation & bounded or modelled explicitly & Bounds credible claims \\ \bottomrule\end{tabular}\end{table}
-\begin{table}[htbp]\centering\caption{Diagnostic quantities for checking claims about pedestal collapse onset boundary, separating routine behaviour from anomalous behaviour. Source: Diagnostic ranges defined in this article for diverted tokamak edge plasmas, to be read beside the cited sources rather than as primary data.}\begin{tabular}{lll}\toprule Quantity or aspect & Working range & Why it matters \\ Thomson scattering and electron cyclotron emission imaging & compared across independent samples & Tests regime boundaries \\ pressure gradient & varied in models and natural experiments & Identifies the leading mechanism \\ bootstrap current & screened before mechanism ranking & Flags confounding effects \\ sample size & tens to hundreds of independent cases & Guards against artefact claims \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Working ranges for pedestal collapse onset boundary and companion quantities in diverted tokamak edge plasmas, as used throughout this review. Source: Synthesis ranges compiled in this article from the cited literature on diverted tokamak edge plasmas, not measurements of one specific installation.}\begin{tabularx}{\linewidth}{>{\hsize=1.140\hsize\raggedright\arraybackslash}X>{\hsize=1.106\hsize\raggedright\arraybackslash}X>{\hsize=0.753\hsize\raggedright\arraybackslash}X}\toprule Quantity or aspect & Working range & Why it matters \\ pedestal collapse onset boundary & 1 to 10 kiloelectronvolt pedestal temperature & Controls the main response \\ resonant magnetic perturbation spectrum & 3 to 4 in control units & Sets the comparison scale \\ pedestal width & tracked beside the main observable & Marks the regime boundary \\ pedestal fueling and impurity seeding variation & bounded or modelled explicitly & Bounds credible claims \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Diagnostic quantities for checking claims about pedestal collapse onset boundary, separating routine behaviour from anomalous behaviour. Source: Diagnostic ranges defined in this article for diverted tokamak edge plasmas, to be read beside the cited sources rather than as primary data.}\begin{tabularx}{\linewidth}{>{\hsize=1.234\hsize\raggedright\arraybackslash}X>{\hsize=0.952\hsize\raggedright\arraybackslash}X>{\hsize=0.814\hsize\raggedright\arraybackslash}X}\toprule Quantity or aspect & Working range & Why it matters \\ Thomson scattering and electron cyclotron emission imaging & compared across independent samples & Tests regime boundaries \\ pressure gradient & varied in models and natural experiments & Identifies the leading mechanism \\ bootstrap current & screened before mechanism ranking & Flags confounding effects \\ sample size & tens to hundreds of independent cases & Guards against artefact claims \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}alpha = -(2 mu0 q^2 / B^2) dp/dr\end{equation}
 \begin{equation}beta_N = beta a B / I_p\end{equation}
 
@@ -202,15 +202,15 @@ Support summarized above shows 19 percent level agreement where neoclassical tra
 \renewcommand{\refname}{References}
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
-\bibitem{ref1} Arute, F. et al. (2019). Quantum Supremacy Using a Programmable Superconducting Processor. \textit{Nature}. \url{https://doi.org/10.1038/s41586-019-1666-5}
-\bibitem{ref2} Ahmad, Q. R. et al. (2002). Direct Evidence for Neutrino Flavor Transformation from Neutral-Current Interactions in the Sudbury Neutrino Observatory. \textit{Physical Review Letters}. \url{https://doi.org/10.1103/PhysRevLett.89.011301}
-\bibitem{ref3} An, F. P. et al. (2012). Observation of Electron-Antineutrino Disappearance at Daya Bay. \textit{Physical Review Letters}. \url{https://doi.org/10.1103/PhysRevLett.108.171803}
-\bibitem{ref4} Abe, K. et al. (2011). Indication of Electron Neutrino Appearance from an Accelerator-Produced Off-Axis Muon Neutrino Beam. \textit{Physical Review Letters}. \url{https://doi.org/10.1103/PhysRevLett.107.041801}
-\bibitem{ref5} Thomson, M. (2013). Modern Particle Physics. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
-\bibitem{ref6} Schwartz, M. D. (2014). Quantum Field Theory and the Standard Model. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
-\bibitem{ref7} Griffiths, D. (2008). Introduction to Elementary Particles. \textit{Wiley}. \url{https://onlinelibrary.wiley.com/}
-\bibitem{ref8} Perkins, D. H. (2009). Particle Astrophysics. \textit{Oxford University Press}. \url{https://academic.oup.com/}
-\bibitem{ref9} Bell, J. S. (1964). On the Einstein Podolsky Rosen Paradox. \textit{Physics Physique Fizika}. \url{https://doi.org/10.1103/PhysicsPhysiqueFizika.1.195}
-\bibitem{ref10} Weinberg, S. (1995). The Quantum Theory of Fields. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
+\bibitem{ref1} Aydemir, A. (2007). Shear flows at the tokamak edge and their interaction with edge-localized modes. \textit{Physics of Plasmas}. \href{https://doi.org/10.1063/1.2727330}{https://doi.org/10.1063/1.2727330}
+\bibitem{ref2} Ashourvan, A.; Nazikian, R.; Belli, E.; Candy, J.; et al. (2019). Formation of a High Pressure Staircase Pedestal with Suppressed Edge Localized Modes in the DIII-D Tokamak. \textit{Physical Review Letters}. \href{https://doi.org/10.1103/physrevlett.123.115001}{https://doi.org/10.1103/physrevlett.123.115001}
+\bibitem{ref3} KHAN, R.; MIZUGUCHI, N.; HAYASHI, T. (2006). Simulation of edge-localized modes in a spherical tokamak: effects of ion diamagnetic drift. \textit{Journal of Plasma Physics}. \href{https://doi.org/10.1017/s0022377806005666}{https://doi.org/10.1017/s0022377806005666}
+\bibitem{ref4} Hayashi, Y.; Suzuki, Y.; Ohno, N.; Okamoto, M.; et al. (2015). Influence of external resonant magnetic perturbation field on edge plasma of small tokamak HYBTOK-II. \textit{Journal of Nuclear Materials}. \href{https://doi.org/10.1016/j.jnucmat.2014.12.018}{https://doi.org/10.1016/j.jnucmat.2014.12.018}
+\bibitem{ref5} Molina Cabrera, P.; Labit, B.; Coda, S.; Porte, L.; et al. (2021). High resolution density pedestal measurements during edge localized modes by short-pulse reflectometry in the TCV tokamak. \textit{Plasma Physics and Controlled Fusion}. \href{https://doi.org/10.1088/1361-6587/ac0797}{https://doi.org/10.1088/1361-6587/ac0797}
+\bibitem{ref6} R. Maingi; E.D. Fredrickson; J.E. Menard; N. Nishino; et al. (2004). The H-mode Pedestal and Edge Localized Modes in NSTX. \textit{Office of Scientific and Technical Information (OSTI)}. \href{https://doi.org/10.2172/828496}{https://doi.org/10.2172/828496}
+\bibitem{ref7} Medvedev, S.; Ivanov, A.; Martynov, A.; Poshekhonov, Y.; et al. (2010). Edge Stability and Pedestal Profile Sensitivity of Snowflake Diverted Equilibria in the TCV Tokamak. \textit{Contributions to Plasma Physics}. \href{https://doi.org/10.1002/ctpp.201010053}{https://doi.org/10.1002/ctpp.201010053}
+\bibitem{ref8} E., T.; Wingen, A.; G., J.; Heinz, K. (2010). A Conceptual Model for the Nonlinear Dynamics of Edge-localized Modes in Tokamak Plasmas. \textit{Nonlinear Dynamics}. \href{https://doi.org/10.5772/6944}{https://doi.org/10.5772/6944}
+\bibitem{ref9} Stacey, W.; Groebner, R. (2007). Experimentally inferred thermal diffusivities in the edge pedestal between edge-localized modes in DIII-D. \textit{Physics of Plasmas}. \href{https://doi.org/10.1063/1.2817969}{https://doi.org/10.1063/1.2817969}
+\bibitem{ref10} Diallo, A.; Dominski, J.; Barada, K.; Knolker, M.; et al. (2018). Direct Observation of Nonlinear Coupling between Pedestal Modes Leading to the Onset of Edge Localized Modes. \textit{Physical Review Letters}. \href{https://doi.org/10.1103/physrevlett.121.235001}{https://doi.org/10.1103/physrevlett.121.235001}
 \end{thebibliography}
 \end{document}
