@@ -1,0 +1,296 @@
+{
+  "abstract": "A swollen phone battery tempts owners to set an eighty percent charge cap and keep using the handset. The objective of this audit is to test that bargain against stored energy and thermal reserve. The method uses a declared invented composite pouch cell with aged capacity, measured-style thickness growth, internal resistance and explicit voltage assumptions. Results show that full charge stores 12.01 watt-hours, while a sixty percent cap still leaves 6.93 watt-hours, or about 24.9 kilojoules. If thirty percent of that reserve became heat inside the cell, adiabatic temperature rise would reach roughly 151 kelvin. Warm surroundings multiply parasitic reaction rates, and charging adds resistive heating. The conclusion is that a charge cap may slow further damage during a short delay, but it removes neither trapped gas nor separator distortion. Eighty percent is therefore not a repair, and a swollen phone battery should be retired professionally. The audit separates harm reduction during brief delay from approval for continued everyday use.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the phone and swollen battery are a declared invented composite teaching scenario, and no real device was charged, opened or heated.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Aged usable capacity: Q = 4.00 Ah * 0.78 = 3.12 Ah",
+    "Full-charge stored energy: E = 3.12 Ah * 3.85 V = 12.01 Wh = 43.2 kJ",
+    "Sixty percent cap energy: E = 3.12 * 0.60 * 3.70 = 6.93 Wh = 24.9 kJ",
+    "Adiabatic rise at sixty percent: delta T = 0.30 * 24900 / (0.055 * 900) = 151 K",
+    "Added gas volume: V = 0.090 * 0.065 * 0.0017 * 0.60 = 6.0 mL",
+    "Gas amount: n = 101325 * 6.0e-6 / (8.314 * 298) = 0.24 mmol",
+    "Arrhenius factor at 45 C: exp[0.50 / 8.617e-5 * (1/298 - 1/318)] = 3.4",
+    "Charging heat: P = 2.0^2 * 0.210 = 0.84 W"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "swollen phone battery",
+    "charge cap",
+    "lithium-ion pouch cell",
+    "thermal runaway",
+    "state of charge",
+    "gas swelling"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T06:59:27Z",
+  "references": [
+    {
+      "authors": "Aalund, R.; Endreddy, B.; Pecht, M.",
+      "database": "frontiers",
+      "source": "Frontiers in Chemical Engineering",
+      "source_site": "https://www.frontiersin.org/",
+      "title": "How Gas Generates in Pouch Cells and Affects Consumer Products",
+      "url": "https://doi.org/10.3389/fceng.2022.828375",
+      "year": 2022
+    },
+    {
+      "authors": "Maddipatla, S.; Rauf, H.; Osterman, M.; Arshad, N.; Pecht, M.",
+      "database": "mdpi",
+      "source": "Batteries",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Swelling Mechanisms, Diagnostic Applications, and Mitigation Strategies in Lithium-Ion Batteries",
+      "url": "https://doi.org/10.3390/batteries11100356",
+      "year": 2025
+    },
+    {
+      "authors": "Tarascon, J.-M.; Armand, M.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "https://www.nature.com/",
+      "title": "Issues and challenges facing rechargeable lithium batteries",
+      "url": "https://doi.org/10.1038/35104644",
+      "year": 2001
+    },
+    {
+      "authors": "Wang, Q.; Mao, B.; Stoliarov, S. I.; Sun, J.",
+      "database": "elsevier",
+      "source": "Progress in Energy and Combustion Science",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "A review of lithium ion battery failure mechanisms and fire prevention strategies",
+      "url": "https://doi.org/10.1016/j.pecs.2019.03.002",
+      "year": 2019
+    },
+    {
+      "authors": "Keil, P.; Schuster, S. F.; Wilhelm, J.; Travi, J.; Hauser, A.; Karl, R. C.; Jossen, A.",
+      "database": "iop publishing",
+      "source": "Journal of The Electrochemical Society",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Calendar Aging of Lithium-Ion Batteries: I. Impact of the Graphite Anode on Capacity Fade",
+      "url": "https://doi.org/10.1149/2.0411609jes",
+      "year": 2016
+    },
+    {
+      "authors": "Cannarella, J.; Arnold, C. B.",
+      "database": "elsevier",
+      "source": "Journal of Power Sources",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Stress evolution and capacity fade in constrained lithium-ion pouch cells",
+      "url": "https://doi.org/10.1016/j.jpowsour.2013.06.165",
+      "year": 2014
+    },
+    {
+      "authors": "Finegan, D. P.; Scheel, M.; Robinson, J. B.; Tjaden, B.; Hunt, I.; Mason, T. J.; Millichamp, J.; Di Michiel, M.; Offer, G. J.; Hinds, G.; Brett, D. J. L.; Shearing, P. R.",
+      "database": "nature communications",
+      "source": "Nature Communications",
+      "source_site": "https://www.nature.com/",
+      "title": "In-operando high-speed tomography of lithium-ion batteries during thermal runaway",
+      "url": "https://doi.org/10.1038/ncomms7924",
+      "year": 2015
+    },
+    {
+      "authors": "Lisbona, D.; Snee, T.",
+      "database": "elsevier",
+      "source": "Process Safety and Environmental Protection",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "A review of hazards associated with primary lithium and lithium-ion batteries",
+      "url": "https://doi.org/10.1016/j.psep.2011.06.022",
+      "year": 2011
+    },
+    {
+      "authors": "Doughty, D.; Roth, E. P.",
+      "database": "iop publishing",
+      "source": "The Electrochemical Society Interface",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "A General Discussion of Li Ion Battery Safety",
+      "url": "https://doi.org/10.1149/2.F03122if",
+      "year": 2012
+    },
+    {
+      "authors": "Orendorff, C. J.",
+      "database": "iop publishing",
+      "source": "The Electrochemical Society Interface",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "The Role of Separators in Lithium-Ion Cell Safety",
+      "url": "https://doi.org/10.1149/2.F07122if",
+      "year": 2012
+    },
+    {
+      "authors": "Arora, P.; Zhang, Z.",
+      "database": "acs publications",
+      "source": "Chemical Reviews",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Battery Separators",
+      "url": "https://doi.org/10.1021/cr020738u",
+      "year": 2004
+    },
+    {
+      "authors": "Goodenough, J. B.; Kim, Y.",
+      "database": "acs publications",
+      "source": "Chemistry of Materials",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Challenges for Rechargeable Li Batteries",
+      "url": "https://doi.org/10.1021/cm901452z",
+      "year": 2010
+    },
+    {
+      "authors": "Stock, S.; Diller, F.; Böhm, J.; Hille, L.; Hagemeister, J.; Sommer, A.; Daub, R.",
+      "database": "iop publishing",
+      "source": "Journal of The Electrochemical Society",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Operando Analysis of the Gassing and Swelling Behavior of Lithium-ion Pouch Cells during Formation",
+      "url": "https://doi.org/10.1149/1945-7111/acde0f",
+      "year": 2023
+    },
+    {
+      "authors": "Halliday, D.; Resnick, R.; Walker, J.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Fundamentals of Physics",
+      "url": "https://www.wiley.com/",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A phone with a lifted screen invites a tempting bargain. The owner sets an eighty percent charge cap. The handset still opens messages, maps and photographs. The swollen battery seems managed rather than retired. This article audits that bargain with explicit physics. The central problem is simple to state. A charge cap limits how much charge enters next. It does not remove gas already inside the pouch. It does not heal a separator, an interface or a seal. It does not restore the flat stack that swelling displaced.\n\nThe question therefore has two different parts. First, how much stored energy does a cap actually remove? Second, how much thermal reserve remains after that removal? Those quantities are often confused in everyday advice. A percentage on a screen looks small and reassuring. Energy, however, scales with charge and voltage together. Heat release also depends on damaged interfaces and reaction paths. A lower state of charge can reduce severity. Reduction is not the same as repair or safety.\n\nSwelling in a pouch cell is visible evidence of gas generation. Consumer devices show this failure through bulging cases and separated screens [1]. Recent reviews connect swelling with interphase growth, plating and electrolyte decomposition [2]. The gas may accumulate during cycling, storage, heat exposure or abuse. Once the pouch domes upward, internal geometry has already changed. Electrode layers no longer press together as designed. Local current paths and heat paths can become uneven. The owner sees the outside of that internal rearrangement.\n\nLithium-ion cells earned their place through high energy density [3]. That same density makes failure energetically consequential in a pocket. Failure reviews describe how stored energy feeds rapid heating once internal damage begins [4]. A handset battery is small beside a vehicle pack. It is still large beside the tissues and fabrics touching it. Twelve watt-hours sounds modest in a product specification. Converted to joules, it exceeds forty thousand joules. Released slowly, that energy runs a bright display for hours. Released through an internal short, it heats a thin pouch quickly. The timescale changes the meaning of the same energy.\n\nCharge limits have a legitimate role in healthy batteries. Lower average state of charge can slow calendar ageing. Cooler storage also slows parasitic reactions at electrode interfaces. Owners of intact phones may reasonably use an eighty percent limit. The audit here concerns a different object entirely. The cell is already swollen and mechanically deformed. Applying healthy-cell advice to a damaged cell needs proof. This article tests whether the arithmetic supports that transfer.\n\nThe contribution is a transparent reserve account for one declared case. The phone, battery and measurements form an invented composite scenario. No real handset was opened, charged or heated for this study. Every input is stated before its result is used. The model separates three effects that advice often merges. The first effect is electrical energy remaining at each cap. The second effect is temperature rise if part becomes heat. The third effect is faster parasitic chemistry in warm surroundings. Gas volume and charging heat complete the account.\n\nA cap at sixty percent removes a substantial energy share. In the base case it leaves about seven watt-hours stored. That remainder still equals roughly twenty-five thousand joules. If thirty percent became heat inside the cell mass, temperature would climb about one hundred fifty kelvin. Such a rise is not a prediction of ignition. It is a scale check against comforting language. Seven watt-hours is not an empty or harmless battery. It remains enough energy to demand professional handling.\n\nTemperature adds a second warning to the energy account. Side reactions generally accelerate as a cell grows warmer. A phone left in a hot car ages under harsher conditions. The same cap therefore buys less time in summer heat. Charging current adds resistive heating inside an already resistive cell. None of these effects reverses swelling. They only change rates, margins and possible severity.\n\nThe article proceeds from mechanism to arithmetic and judgement. Theoretical Background explains gas, interfaces, separators and thermal runaway. Approach declares the composite cell and every numerical assumption. Development and Discussion compares caps, temperatures and cell sizes. Conclusion states the practical decision supported by the numbers. The aim is not to frighten owners with worst cases. The aim is to replace a percentage slogan with quantities. A damaged pouch deserves retirement, isolation and proper recycling. A software cap cannot substitute for that physical decision.\n\nEveryday language makes the bargain sound more technical than it is. Settings menus call the feature battery protection or optimised charging. Those labels were designed for cells without visible deformation. A menu cannot know that the back panel has separated. It cannot feel the rocking motion on a flat table. It cannot measure pouch thickness against the original specification. The owner possesses that mechanical evidence directly. Ignoring it because software offers a limit is a category error.\n\nCost pressure explains why owners delay replacement. A new battery service may require travel, money and data backup. The phone may contain banking access, family photographs and work contacts. Those needs are real and deserve sympathy. They do not change the energy stored in the pouch. A careful audit should separate urgency from hazard. Backup can happen quickly with the device kept cool and supervised. Replacement planning should follow immediately after data is secured. Convenience argues for speed, not for months of continued charging.\n\nThe audit also speaks to classroom physics. Batteries connect electric charge, voltage, energy and heat in one object. Students often meet watt-hours on labels without converting to joules. They may treat percentage charge as percentage safety. The swollen phone exposes that misconception clearly. A familiar device becomes a lesson in units and margins. Gas laws, resistance heating and Arrhenius rates enter naturally. The example is memorable because the decision matters outside school.\n\nRepair advice often arrives as a single sentence. Someone says to cap charging and monitor the bulge. Monitoring sounds active, yet it lacks a decision threshold. How much growth would trigger retirement under that advice? Which temperature would count as too warm? What odour or noise should end the experiment? Without thresholds, monitoring becomes indefinite postponement. This audit supplies quantities that make thresholds discussable. It also shows why the threshold has already been crossed."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A lithium-ion pouch cell stores energy through reversible ion movement. During charging, lithium ions move toward the graphite anode. During discharge, they return toward the layered oxide cathode. Electrons travel through the external circuit and do useful work. The separator keeps electrodes apart while allowing ion transport. Electrolyte fills pores and carries ions between the surfaces. Thin foils collect current from the coated electrode layers. A laminated pouch replaces the rigid can used elsewhere [1].\n\nIdeal cycling would move lithium without consuming cell materials. Real interfaces also host slow parasitic reactions. At the anode, electrolyte reduction forms a solid electrolyte interphase. That film can protect graphite when it remains thin and stable. Continued growth consumes cyclable lithium and electrolyte components. Some reaction products are gases rather than solids. Gas has little spare volume inside a sealed pouch. Pressure and thickness therefore rise as generation continues [2].\n\nThe cathode side contributes its own degradation pathways. High voltage promotes electrolyte oxidation at charged cathode surfaces. Transition metals can dissolve and migrate across the cell. Deposited species may disturb the anode film and catalyse reactions. Heat accelerates these chemical processes through Arrhenius behaviour. Calendar ageing studies show strong dependence on temperature and charge state [5]. High storage charge keeps anode potential low and reactive. Lower charge can slow further damage in an intact cell.\n\nMechanical constraint links chemistry to geometry in pouch cells. Stack pressure changes as electrodes breathe during cycling. Excess pressure can deform separator pores and restrict ion transport. Constrained pouch experiments connect stress growth with capacity fade [6]. Swelling adds a less uniform mechanical load. Gas pockets lift some regions while other regions stay compressed. Contact quality then varies across the electrode area. Current density can concentrate where contact remains good. Local heating may follow that uneven current distribution.\n\nState of charge describes stored charge relative to usable capacity. It is not itself an energy unit. Energy requires integrating voltage over delivered charge. A cell at sixty percent charge retains substantial voltage. Its remaining watt-hours therefore exceed a naive fear of emptiness. Thermal stability also changes with lithiation of both electrodes. Charged cathodes can release oxygen during severe heating. Lithiated graphite reacts exothermically with electrolyte components [4].\n\nThermal runaway is a self-accelerating heating process. Heat generation rises faster than heat can escape. Interphase decomposition may begin the sequence at moderate temperature. Separator shrinkage or melting can then enable internal shorts. Cathode decomposition adds oxygen and further heat. Electrolyte vaporisation and venting can eject hot flammable material. Imaging studies show rapid internal damage during runaway events [7]. The event is governed by coupled thermal, chemical and mechanical feedback.\n\nA swollen cell has not necessarily entered thermal runaway. Swelling records gas accumulation over a longer period. Runaway describes rapid heating over minutes or less. Confusing the two states leads to poor decisions. Absence of smoke today does not prove internal soundness. Visible deformation proves that some degradation already occurred. Hazard reviews treat damaged lithium-ion cells as requiring special care [8]. The prudent question concerns remaining margin, not present calm.\n\nSafety devices reduce some risks without repairing damage. Protection circuits can interrupt overcurrent and overvoltage conditions. Temperature sensors can stop charging outside allowed limits. Separator shutdown layers can close pores when heated [9]. Those features assume a cell close to its tested condition. A domed pouch may stress tabs, seals and nearby components. Screen separation also exposes edges to bending and puncture. Software limits sit upstream of these physical weaknesses. They cannot inspect separator pores or gas composition.\n\nSeparator integrity deserves separate attention in this audit. The membrane is thin, porous and mechanically delicate. Shutdown behaviour depends on polymer melting and pore closure [10]. Separator design balances ionic resistance, strength and thermal stability [11]. Gas pressure and case constraint can distort that membrane. A charge cap does not flatten distorted layers. Nor does it remove metallic deposits or damaged coatings. The most consequential defects remain hidden from the owner.\n\nBattery chemistry also explains why voltage caps help ageing. Lower maximum voltage reduces cathode oxidation and anode lithiation. Goodenough and Kim framed safety and durability as coupled materials challenges [12]. That coupling matters for prevention in new devices. It does not imply reversibility after gas has formed. Prevention changes future reaction rates from a sound starting point. A swollen pouch starts from a failed mechanical state. The distinction between slowing damage and undoing damage is decisive.\n\nHeat transfer sets the final scale for severity. A phone cell has small mass and limited surface area. Its heat capacity is only tens of joules per kelvin. Tens of kilojoules therefore correspond to hundreds of kelvin adiabatically. Real events lose heat to the phone, air and ejecta. They also release chemical energy beyond stored electrical energy. The adiabatic estimate is a bounding scale, not a forecast. It shows why percentages alone cannot settle safety.\n\nElectrode breathing deserves more detail because it interacts with swelling. Graphite expands as lithium inserts between its layers. Cathode particles also change volume during cycling. Normal design leaves small allowances for those movements. Gas pockets consume allowance that breathing already needs. Pressure then peaks at high charge in constrained regions. Separator pores can close where compression becomes excessive. Ion transport detours around those compressed zones. Neighbouring regions carry more current and age faster. Mechanical and electrochemical degradation reinforce each other [6].\n\nGas composition varies with chemistry, temperature and abuse history. Carbon dioxide and carbon monoxide commonly appear in vent gases. Hydrogen and light hydrocarbons may also form. Electrolyte vapour adds flammable material during severe heating. Exact composition cannot be inferred from pouch shape. That uncertainty argues against owner experimentation. Opening the pouch would release unknown gases near the face. It could also short layers that gas had separated. Professional handling assumes the contents are hazardous until contained.\n\nVoltage limits influence reaction rates through electrode potentials. Cathode oxidation grows more aggressive near full charge. Graphite potential falls as lithiation approaches completion. Both extremes stress electrolyte stability. A cap moves operation away from those extremes. That benefit is genuine for slowing future parasitic reactions. It remains a rate benefit, not a structural cure. Existing films, deposits and gas stay inside the pouch. The cell carries its history into every later charge.\n\nHeat removal from a handset is slow compared with fault heating. The pouch touches plastic, adhesive, shielding and display layers. Those materials conduct heat unevenly and store little energy. Air cooling depends on exposed surface and room airflow. A case or pocket further restricts that cooling. Normal charging heat can escape over tens of minutes. Internal short heating can arrive far more rapidly. The mismatch between generation and removal drives runaway feedback [4]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite audit. The scenario combines typical handset dimensions with aged-cell values. No person, phone or battery was measured for this article. The composite label matters because inputs are chosen, not observed. Readers can replace each input and recompute every result. Selection criteria favour transparent arithmetic over false precision. The sample is one pouch cell in a damaged state. Inclusion requires visible swelling and continued electrical function. Exclusion removes cylindrical cells, vehicle packs and intact batteries.\n\nThe nominal capacity is four ampere-hours when new. Ageing leaves seventy-eight percent of that usable capacity. The aged usable capacity is therefore 3.12 ampere-hours. Nominal voltage when new is not used directly. Average discharge voltage varies with the selected charge cap. The model assigns 3.85 volts at full charge. It assigns 3.78 volts at eighty percent charge. It assigns 3.70 volts at sixty percent charge. Lower caps use 3.62 and 3.50 volts respectively. These are declared approximations for energy accounting.\n\nCell mass is fifty-five grams in the composite case. Specific heat capacity is nine hundred joules per kilogram kelvin. The resulting heat capacity is 49.5 joules per kelvin. Internal resistance is two hundred ten milliohms. That value represents an aged cell under moderate load. Charging current is two amperes in the heating check. Thickness grows from 4.5 to 6.2 millimetres. Face dimensions are ninety by sixty-five millimetres. A shape factor of 0.60 converts doming into gas volume.\n\nThe procedure follows five explicit steps. Step one computes aged usable charge from nominal capacity. Step two multiplies charge fraction by average voltage. Step three converts watt-hours into kilojoules. Step four applies heat fractions to the cell heat capacity. Step five tests temperature, size and resistance sensitivities. Data sources for mechanisms come from the cited literature. Numerical inputs remain scenario assumptions rather than literature claims. This separation keeps evidence and illustration from blending.\n\nOperando pouch studies show that gas and thickness can be measured precisely [13]. Their methods use dilatometry and controlled formation conditions. The present audit deliberately uses simpler geometry. A ruler-level thickness change is what an owner might notice. The shape factor acknowledges that doming is not a rectangular slab. Gas amount follows the ideal gas relation at room temperature. Pressure is taken as one standard atmosphere. The estimate gives scale, not composition or exact internal pressure.\n\nTemperature sensitivity uses an Arrhenius ratio. Activation energy is set at 0.50 electronvolts. Reference temperature is twenty-five degrees Celsius. Warm cases use thirty-five, forty-five and sixty degrees. The ratio compares parasitic reaction rates between temperatures. It does not predict a failure date for the composite cell. Calendar ageing research supports the direction and rough sensitivity [5]. Exact activation energy varies with chemistry and mechanism. Sensitivity bounds therefore accompany the central estimate.\n\nThe analysis compares five charge caps. Full charge represents continued ordinary use. Eighty percent represents a common battery-protection setting. Sixty percent represents a stricter owner-imposed limit. Forty and twenty percent test deeper discharge claims. Each cap is judged by remaining energy and heat scale. A cap is not credited with removing existing gas. A cap is not credited with repairing separator damage. Those exclusions follow the physical state of the pouch.\n\nUncertainty is handled through ranges rather than hidden decimals. Heat fraction varies between thirty and fifty percent. Nominal capacity varies from three to five ampere-hours. Activation energy varies from 0.40 to 0.60 electronvolts. Average voltage uncertainty is smaller than capacity uncertainty. Thickness shape uncertainty affects gas amount most strongly. Results are rounded to two or three significant figures. Introductory physics relations support the energy and heat calculations [14]. The audit asks whether conclusions survive those ranges.\n\nDecision criteria are stated before the discussion. A cap would need to leave negligible stored energy. It would also need to stop further gas generation. It would further need to restore mechanical integrity. Meeting only the first criterion partially is insufficient. The evidence must address energy, chemistry and geometry together. This protocol prevents a single percentage from deciding safety. It also distinguishes harm reduction from continued-use approval.\n\nThree comparison rules prevent misleading conclusions. First, every cap uses the same aged usable capacity. Second, every heat estimate uses the same cell mass. Third, temperature factors use the same reference state. Changing several inputs at once would hide cause and effect. Sensitivity cases then vary one assumption at a time. This design mirrors a controlled comparison without claiming an experiment. The composite scenario is a calculation bench, not a laboratory. Its value lies in reproducibility and clear boundaries.\n\nThe audit excludes several quantities deliberately. It does not estimate probability of fire per day. Field failure rates depend on manufacturer, chemistry and damage cause. It does not model flame spread through a bedroom. Room geometry and nearby materials would dominate that calculation. It does not predict vent gas toxicity for a specific cell. Composition data would be required for such a claim. Excluding these quantities keeps the conclusion honest. Energy reserve alone is enough to reject the repair claim.\n\nRounding follows the uncertainty of the inputs. Capacities carry three significant figures at most. Energies are reported to two decimal places in watt-hours. Temperature rises are rounded to the nearest kelvin. Gas volume is reported to about one significant figure. Rate factors carry two significant figures. Extra decimals would imply measurement that never occurred. Readers should focus on ratios and orders of magnitude. Those features survive plausible changes in the assumptions.\n\nA final methodological boundary concerns advice versus diagnosis. The audit cannot identify why a particular real battery swelled. Manufacturing defects, ageing, heat and overcharge can overlap. It cannot certify any individual phone as safe or unsafe. Visible swelling already supplies the retirement signal in practice. Calculations explain the scale behind that signal. They should not delay action while owners seek perfect certainty. Uncertainty about cause does not create uncertainty about damage."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result concerns energy remaining at each cap. Full charge stores 12.01 watt-hours in the aged composite cell. That equals 43.2 kilojoules of electrical energy. An eighty percent cap leaves 9.43 watt-hours stored. The reduction is real but modest in absolute terms. A sixty percent cap leaves 6.93 watt-hours. Even forty percent leaves 4.52 watt-hours available. Twenty percent still leaves 2.18 watt-hours in reserve. No practical cap makes the damaged cell energetically empty.\n\nThe percentage language hides this reserve. Sixty percent sounds closer to empty than full. Yet the cell retains about fifty-eight percent of full energy. Voltage falls only slightly across the middle charge range. Charge fraction and energy fraction therefore differ. Owners may imagine a battery drained to a harmless residue. The arithmetic shows a working energy store instead. That store can still power the phone for hours. It can also feed an internal fault for long enough to matter.\n\nHeat scale makes the reserve easier to judge. If thirty percent of full-charge energy became cell heat, temperature would rise about 262 kelvin adiabatically. At eighty percent, the corresponding rise is about 206 kelvin. At sixty percent, it remains about 151 kelvin. At forty percent, the rise is roughly ninety-nine kelvin. These numbers exclude additional chemical heat from decomposition. They also exclude heat lost to the handset and surroundings. Their purpose is comparative scale, not event prediction.\n\nA fifty percent heat fraction strengthens the warning. Full charge then corresponds to about 437 kelvin of adiabatic rise. Sixty percent corresponds to about 252 kelvin. Real runaway involves venting, ejecta and uneven heating. Some energy leaves with hot gas and molten material. Chemical reactions can add heat beyond electrical discharge. Imaging evidence shows internal structures failing during rapid heating [7]. The bounding calculation therefore should not be read literally. It shows that severity margin remains large at common caps.\n\nGas volume gives the mechanical side of the audit. Thickness growth of 1.7 millimetres over the cell face implies about six millilitres of added volume. The shape factor already discounts the domed geometry. At atmospheric pressure, that volume contains about 0.24 millimoles of gas. The amount sounds tiny in chemical terms. Its location makes it important. Gas separates layers that should remain in uniform contact. It also loads the pouch seal and phone enclosure continuously.\n\nWarming the trapped gas adds another modest pressure effect. Heating from twenty-five to sixty degrees would raise pressure about twelve percent at fixed volume. A real pouch expands instead of holding volume fixed. Expansion transfers load to the screen, frame and adhesive. The phone case becomes part of the pressure boundary. That role was never part of its design. Bending the handset in a pocket adds external stress. A charge cap does not unload this mechanical system.\n\nTemperature sensitivity shows why summer advice differs. With activation energy of 0.50 electronvolts, parasitic rates rise about 1.9 times at thirty-five degrees. At forty-five degrees, the factor is about 3.4. At sixty degrees, it reaches about 7.7. Lower activation energy softens those factors. Higher activation energy makes them considerably larger. Calendar ageing evidence supports faster degradation when warm and highly charged [5]. A cap may slow one driver while heat accelerates another. Leaving a swollen phone in a hot car defeats the intended caution.\n\nCharging itself adds heat through internal resistance. At two amperes and 210 milliohms, resistive heating is 0.84 watts. At three amperes, it rises to about 1.89 watts. That power enters a small pouch with limited cooling. Voltage sag under a two-ampere load is 0.42 volts. The owner may notice shutdowns, warmth or slow charging. Those symptoms indicate an aged, resistive cell. They do not provide a reliable safety gauge. A cool exterior can hide local internal heating.\n\nCell size changes the reserve but not the conclusion. A three ampere-hour nominal cell leaves 5.19 watt-hours at sixty percent. A five ampere-hour nominal cell leaves 8.66 watt-hours. Larger phones therefore carry a larger thermal reserve. Smaller phones reduce energy without removing damage. Capacity fade also reduces stored energy somewhat. The same fade signals lithium loss and interface growth. Less capacity is not evidence of a healthier cell. It often accompanies the degradation that produced swelling.\n\nThe strongest argument for a cap is harm reduction during delay. Lower charge can reduce reaction rates and event severity. It may help while arranging professional replacement. That argument differs from approving continued everyday use. Delay should be short, cool and supervised. The phone should stay away from bedding and flammable materials. Charging overnight beside a sleeping owner is especially unwise. Hazard reviews emphasise isolation and proper disposal for damaged cells [8]. A cap is at most a temporary risk reducer.\n\nSeveral common reassurances fail under the audit criteria. The screen still works, but electronics can function with damaged cells. The phone feels cool, but surface temperature is an incomplete sensor. The cap is set, but gas and separator damage remain. The battery percentage falls normally, but telemetry cannot see pouch geometry. Consumer swelling cases often present through case deformation first [1]. Visible deformation is already the warning that software missed. Trusting software after that warning reverses the evidence order.\n\nAttempts to flatten the pouch create additional danger. Pressing gas pockets can stress seals and electrode layers. Puncturing the pouch can release flammable gas and create shorts. Freezing, bending or squeezing offers no repair mechanism. Separator shutdown features cannot heal mechanical distortion [10]. Separator materials are engineered for intact cell geometry [11]. Owners should not open a swollen handset without training. Professional removal contains the cell and its remaining energy.\n\nThe findings also clarify healthy-phone battery advice. An eighty percent limit can be sensible before damage appears. It reduces time spent at high voltage and temperature. Materials research links durability with controlled interfacial reactions [12]. Prevention is valuable precisely because damage is hard to reverse. Once swelling appears, the decision category changes. The question moves from longevity optimisation to hazard retirement. Using longevity language after failure understates the new risk.\n\nUncertainty does not rescue the continued-use claim. Voltage assumptions could shift energy by a few percent. Capacity uncertainty changes reserve proportionally across phone sizes. Heat fraction uncertainty changes temperature scale substantially. None brings a sixty percent cap near zero energy. None removes the measured thickness growth in the scenario. None restores separator or interface integrity. The conclusion is robust because three independent criteria fail. Energy remains, chemistry continues and geometry stays damaged.\n\nA better owner-facing message would state quantities plainly. This battery still holds about seven watt-hours at sixty percent. That is roughly twenty-five thousand joules in a damaged pouch. Heat and charging can accelerate further degradation. The cap slows some processes but repairs nothing. Such wording respects the owner without false reassurance. It also explains why replacement cannot wait for total failure. The visible bulge is the failure announcement.\n\nA nightly charging routine illustrates the accumulated exposure. Suppose the owner charges from forty to sixty percent each evening. That adds about 0.62 ampere-hours of charge throughput. At 1.5 amperes, the session lasts roughly twenty-five minutes. Resistive heating during that session is about 0.47 watts. The energy throughput is modest beside the stored reserve. Repetition matters because each session rewarms the damaged cell. Each session also returns it to a reactive charge state. Hundreds of such sessions turn delay into a new service life. The audit rejects that quiet extension of use.\n\nPocket carrying adds mechanical and thermal stress together. Body heat keeps the phone near thirty-five degrees. Fabric limits cooling after processor or charging heat. Sitting can bend the handset against the swollen pouch. Keys or coins can press through a pocket lining. None of these loads is extreme for an intact phone. The damaged pouch has less margin for ordinary loads. Its screen gap also admits dust and moisture. Corrosion and shorting risks grow at exposed edges. A cap addresses none of these exposure pathways.\n\nComparison with a healthy battery clarifies the boundary. In a healthy cell, an eighty percent cap reduces high-voltage time. The separator remains flat and the pouch remains sealed. Telemetry and physical condition broadly agree with each other. In a swollen cell, those signals diverge sharply. Software reports a manageable percentage while geometry reports failure. Decision rules should privilege the failure signal. That principle extends beyond phones to other battery products. Visible deformation should override convenience settings everywhere.\n\nRecycling delay creates a separate storage problem. A removed swollen battery should not enter household rubbish. It should not be stored loose in a drawer with metal objects. Terminals need protection from accidental short circuits. Collection services have procedures for damaged lithium-ion batteries. Owners should ask local services about swollen-cell acceptance. Transport guidance may differ from ordinary battery drop-off rules. Planning that route is part of retirement, not an afterthought. The remaining watt-hours travel with the cell until professionals contain it.\n\nThe audit numbers can guide a short delay protocol. Keep the phone cool, visible and away from soft furnishings. Avoid charging unless essential for backup or emergency contact. Use the lowest practical charge for that brief task. Stop if heat, odour, noise or rapid swelling appears. Move people away and seek emergency help if smoke develops. These steps reduce exposure without pretending to restore safety. They buy hours for replacement, not permission for routine use. The distinction should appear in any owner-facing advice.\n\nManufacturers could communicate this boundary more clearly. Battery settings might warn that limits suit undamaged cells only. Support pages could state remaining energy in plain language. Retail staff could offer rapid backup before battery replacement. Collection points could publish swollen-cell instructions prominently. Such changes would reduce the appeal of risky delay. They would also align software language with physical evidence. Good communication is part of battery safety design [9]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Eighty percent is not a repair for a swollen phone battery. The objective was to audit charge caps against stored energy and thermal reserve. The method used a declared invented composite cell with explicit assumptions. Results show that sixty percent still leaves 6.93 watt-hours stored. That reserve equals about 24.9 kilojoules in the damaged pouch. A thirty percent heat fraction gives roughly 151 kelvin of adiabatic rise. Warm surroundings accelerate parasitic chemistry several times over. Charging current adds resistive heat inside the aged cell.\n\nThe conclusion follows from energy, chemistry and geometry together. A cap reduces future charge and may slow further reactions. It does not remove trapped gas or flatten displaced layers. It does not restore separator integrity or interphase stability. It does not make the remaining thermal reserve negligible. Continued everyday use therefore lacks physical justification. A short, cool delay before professional replacement is different. Even then, the device should stay isolated from flammable materials.\n\nOwners should stop charging a visibly swollen phone. They should avoid pressing, puncturing, bending or heating it. Professional replacement and battery recycling provide the safe endpoint, consistent with hazard guidance for damaged lithium-ion cells [8]. Healthy phones may still benefit from charge limits. Damaged pouches belong in the retirement category instead. The percentage on the screen cannot overrule the bulge. Stored energy, thermal reserve and gas swelling decide the audit.The practical message can fit on a repair-shop notice. A bulging battery still stores several watt-hours of energy. Limiting charge slows some reactions but repairs no damage. Heat, pressure and charging current continue to stress the pouch. Replace the battery professionally and recycle the damaged cell. That short message preserves the audit without exaggeration. It also counters the reassuring language of software settings. Percentages describe charge, while physics decides the hazard.\n\nThe numbers deserve one final restatement in ordinary units. Seven watt-hours can run a bright phone for hours. Twenty-five thousand joules can heat a small pouch severely. Six millilitres of trapped gas can lift a screen. A warm room can multiply parasitic reaction rates severalfold. Two amperes through an aged cell adds most of a watt of heat. Each quantity is modest alone and serious in combination. Together they describe a damaged energy store, not a managed accessory.\n\nThat combination is why monitoring alone is insufficient. Watching a bulge does not reduce stored energy. Photographing its growth does not restore separator integrity. Checking temperature by hand does not reveal internal hotspots. A cap setting does not inspect gas composition. Observation has value only when tied to prompt retirement. Otherwise it documents deterioration while exposure continues. The owner becomes a witness rather than a decision maker.\n\nClassroom use of the audit should end with the same decision. Students can recompute energy at each charge cap. They can test sensitivity to mass, capacity and heat fraction. They can debate which criterion matters most for safety. The exercise teaches units, bounding estimates and evidence hierarchy. It also teaches respect for damaged energy storage. Physics literacy includes knowing when calculation supports stopping. In this case, stopping use is the calculated conclusion.\n\nReplacement also protects people beyond the owner. Family members share beds, sofas, cars and charging cables. A damaged phone left charging can expose them without warning. Professional retirement removes that shared exposure from the home. It also sends the cell into a controlled recycling stream. Those wider benefits strengthen the individual decision. Safety improves when the hazard leaves daily circulation."
+    }
+  ],
+  "slug": "swollen-phone-battery-charge-cap-thermal-energy-reserve-audit-physics",
+  "tables": [
+    {
+      "caption": "Stored energy and adiabatic heat scale for the declared swollen phone battery at five charge caps.",
+      "rows": [
+        [
+          "Charge cap",
+          "Charge (Ah)",
+          "Average voltage (V)",
+          "Stored energy (Wh)",
+          "Stored energy (kJ)",
+          "Adiabatic rise, heat fraction 0.30 (K)"
+        ],
+        [
+          "100%",
+          "3.12",
+          "3.85",
+          "12.01",
+          "43.2",
+          "262"
+        ],
+        [
+          "80%",
+          "2.50",
+          "3.78",
+          "9.43",
+          "34.0",
+          "206"
+        ],
+        [
+          "60%",
+          "1.87",
+          "3.70",
+          "6.93",
+          "24.9",
+          "151"
+        ],
+        [
+          "40%",
+          "1.25",
+          "3.62",
+          "4.52",
+          "16.3",
+          "99"
+        ],
+        [
+          "20%",
+          "0.62",
+          "3.50",
+          "2.18",
+          "7.9",
+          "48"
+        ]
+      ],
+      "source": "Computed from aged usable capacity 3.12 Ah, declared average voltages, cell mass 0.055 kg, specific heat 900 J/kg K and a thirty percent heat fraction."
+    },
+    {
+      "caption": "Sensitivity of the sixty percent charge cap audit to cell size, temperature and heat fraction.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Changed input",
+          "Result",
+          "Audit reading"
+        ],
+        [
+          "Smaller phone cell",
+          "3.00 Ah nominal",
+          "5.19 Wh at 60% cap",
+          "Reserve falls, damage remains"
+        ],
+        [
+          "Base composite cell",
+          "4.00 Ah nominal",
+          "6.93 Wh at 60% cap",
+          "About 24.9 kJ remains"
+        ],
+        [
+          "Larger phone cell",
+          "5.00 Ah nominal",
+          "8.66 Wh at 60% cap",
+          "Reserve grows with size"
+        ],
+        [
+          "Warm room",
+          "45 C storage",
+          "3.4 times parasitic rate",
+          "Cap benefit erodes in heat"
+        ],
+        [
+          "Hot car",
+          "60 C storage",
+          "7.7 times parasitic rate",
+          "Delay becomes much harsher"
+        ],
+        [
+          "Higher heat fraction",
+          "50% of reserve as heat",
+          "252 K adiabatic rise",
+          "Severity scale stays large"
+        ]
+      ],
+      "source": "Computed from the declared composite model; temperature factors use activation energy 0.50 eV relative to 25 C, and size cases keep seventy-eight percent aged capacity."
+    }
+  ],
+  "title": "Eighty Percent Is Not a Repair: Charge Caps, Stored Energy and Thermal Reserve in a Swollen Phone Battery Audit"
+}
