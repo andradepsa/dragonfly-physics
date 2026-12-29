@@ -1,0 +1,278 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Physics (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-gB5FQMJFASzT
+% Published: 28 December 2026, 12:00 UTC (GMT) (2026-12-28T12:00:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHYSICS}
+\fancyhead[R]{\small\sffamily\color{dggray}Research}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Landau damping: plasma wave phase velocity, resonant electrons and collisionless decay},pdfauthor={Dragonfly Journal of Physics},
+  pdfsubject={Dragonfly Journal of Physics},pdfkeywords={Landau damping, plasma wave, resonant electrons, collisionless plasma, Vlasov equation, phase velocity}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHYSICS\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Research\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Landau damping: plasma wave phase velocity, resonant electrons and collisionless decay\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 28 December 2026, 12:00 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}Physics, Plasma physics, Kinetic theory\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+Objective: This study quantifies Landau damping of electron plasma waves as a function of wavenumber, showing how resonant electrons absorb wave energy without collisions. Method: Bohm-Gross dispersion and the standard weak-damping Landau formula were evaluated for normalised wavenumbers from 0.1 to 0.7, computing frequency, damping rate, and decay time in plasma periods. Results: Damping is negligible at normalised wavenumber 0.1, reaches about 0.02 of plasma frequency at 0.3, and about 0.15 at 0.5, so waves decay within a few periods once phase velocity approaches thermal speed. Conclusion: Landau damping is controlled by slope of electron distribution at phase velocity, not by collision frequency. Reporting normalised wavenumber, distribution shape, and linear or nonlinear regime together prevents collisionless damping from being confused with resistive dissipation. That discipline also separates linear resonant absorption from nonlinear trapping, collisional dissipation, inhomogeneous mode conversion, and distribution-driven growth, which can otherwise produce similar observed wave decay in laboratory, space, fusion, and laser-plasma settings.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} Landau damping, plasma wave, resonant electrons, collisionless plasma, Vlasov equation, phase velocity}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-gB5FQMJFASzT} (\url{https://andradepsa.github.io/dragonfly-physics/articles/landau-damping-plasma-wave-phase-velocity-resonant-electrons/})\\[3pt]
+\textbf{Published:} 28 December 2026, 12:00 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Landau damping: plasma wave phase velocity, resonant electrons and collisionless decay. Dragonfly Journal of Physics. Published 28 December 2026, 12:00 UTC (GMT). \texttt{Dragonfly-gB5FQMJFASzT}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A wave in a collisionless plasma should, by fluid intuition, oscillate forever. No collisions means no friction, so no damping. Landau showed in 1946 that plasma waves nevertheless decay, because electrons moving near wave phase velocity exchange energy resonantly with wave. The problem addressed here is quantitative. How strongly does damping depend on wavenumber, when is it negligible, and when does it destroy wave within few periods? Answer lies in how many electrons live in tail of distribution at phase velocity.
+
+Question matters across plasma physics. Space plasmas, fusion devices, laser-plasma interactions, and astrophysical shocks all host collisionless waves whose damping heats particles and mediates transport. Electron-mediated transport in space and laboratory plasmas depends on wave-particle resonance of Landau type \cite{ref1}. Fusion heating schemes exploit resonant absorption; instability saturation often involves Landau damping competing with growth. A clear numerical map of damping against normalised wavenumber therefore serves theory, experiment, and simulation validation simultaneously.
+
+Three gaps recur in teaching and reporting. First, damping is attributed to collisions although Landau mechanism needs none and persists as collision frequency tends to zero. Second, wavenumber is quoted without Debye-length normalisation, although product k lambda\_D alone decides regime for Maxwellian plasma. Third, linear damping rate is applied to large-amplitude waves where trapping flattens distribution and changes decay. Each gap produces wrong heating estimates. Stating normalised wavenumber, distribution, and amplitude regime removes most confusion before kinetic simulation begins.
+
+This paper contributes compact map joining dispersion, damping rate, and regime interpretation. We evaluate Bohm-Gross frequency and weak-damping Landau formula for k lambda\_D from 0.1 to 0.7, tabulate decay time in plasma periods, and state reporting rules. Contribution is practical: reader can decide whether observed wave should persist, decay slowly, or vanish quickly, and whether fluid model suffices or kinetic treatment is mandatory. Novelty lies in joining linear theory, nonlinear trapping, collisionality, and space-plasma transport through one scaling account.
+
+Resonant electron picture gives intuition. Electrons slightly slower than wave are accelerated by its electric field and gain energy; electrons slightly faster are decelerated and lose energy. In Maxwellian distribution, more electrons sit just below phase velocity than just above, because distribution falls with speed in tail. Net energy flows from wave to electrons. Damping rate proportional to distribution slope at phase velocity captures that imbalance. If distribution had bump on tail, slope could reverse and wave would grow instead, the basis of bump-on-tail instability.
+
+Phase velocity controls how deep in tail resonance sits. Long waves have phase velocity far above thermal speed, resonant electrons are exponentially rare, damping negligible. Short waves have phase velocity only few times thermal speed, resonant electrons abundant, damping strong. Exponential sensitivity in table reflects Maxwellian tail population. That steep dependence is why small change in wavenumber or temperature transforms wave behaviour. It also explains why Landau damping selectively heats tail electrons, producing non-thermal features that then modify further damping.
+
+History shows conceptual difficulty. Landau damping emerged from careful treatment of initial-value problem and contour integration in Vlasov equation, initially met scepticism because collisionless decay seemed to violate reversibility. Resolution lies in phase mixing: fine-scale velocity structure develops, macroscopic field decays, while microscopic information persists and can echo. Plasma echo experiments later confirmed that reversibility at kinetic level. Damping is thus transfer to particle phase-space structure, not destruction of information. Modern kinetic simulations visualise that filamentation directly.
+
+Structure follows mechanism. Theoretical background states Vlasov-Poisson system, dispersion relation, resonant denominator, and nonlinear trapping. Method defines wavenumber grid, formulas, and checks. Results read tables regime by regime with worked examples for space, fusion, and laser plasmas. Conclusion compresses findings into reporting rules. Throughout, lambda\_D is electron Debye length, v\_th electron thermal speed, omega\_pe electron plasma frequency, and gamma negative damping rate magnitude quoted as positive decay rate.
+
+Plasma echo phenomenon deepens reversibility point. Two waves launched at different times and wavenumbers can produce echo response later, although each macroscopic field Landau-damped away. Information stored in fine velocity-space filamentation rephases to recreate field. Collisional damping would destroy that information irreversibly. Echo existence therefore proves collisionless phase mixing rather than true dissipation at microscopic level. Heating appears when collisions or nonlinear processes smooth filamentation. Distinguishing field decay, particle heating, and entropy production is essential vocabulary for Landau damping discussions.
+
+Fusion relevance is immediate. Drift waves, ion-temperature-gradient modes, and trapped-electron modes compete with Landau damping that stabilises or saturates turbulence. Heating schemes launch waves whose phase velocity matches target particle population. Alpha-particle and energetic-particle modes exchange energy through resonance similar in structure. Misestimating damping by order of magnitude through k lambda error changes transport prediction qualitatively. Kinetic modelling in fusion therefore benchmarks linear damping carefully before nonlinear turbulence simulation is trusted.
+
+Laser-plasma interaction provides high-amplitude counterpart. Stimulated Raman scattering generates electron plasma waves that Landau-damp or trap electrons, affecting reflectivity and hot-electron generation. Temperature and density set k lambda\_D of daughter wave; amplitude decides trapping regime. Envelope theory including damping, trapping, and inhomogeneity was developed for such propagation problems \cite{ref2}. Table linear rates estimate onset; nonlinear evolution decides saturation and heating spectrum. Both steps need regime identification rather than single damping coefficient.
+
+\section{Theoretical Background}
+Vlasov-Poisson system governs collisionless electrostatic plasma. Electron distribution evolves under self-consistent electric field without collision operator; Poisson equation links field to charge density. Linearising around Maxwellian equilibrium and seeking plane-wave solutions yields dispersion relation involving plasma dispersion function. Its real part gives Bohm-Gross frequency, omega squared equals plasma frequency squared plus three k squared thermal speed squared. Its imaginary part, from resonant pole at velocity equals phase velocity, gives Landau damping. Weitzner and contemporaries developed that theory for plasma oscillations \cite{ref3}.
+
+Resonant denominator is mathematical heart. Perturbed distribution contains factor one over omega minus k v. Landau prescription for contour integration picks imaginary contribution proportional to equilibrium distribution derivative at resonant velocity. Sign of slope decides damping or growth. Maxwellian tail slope negative gives damping. That prescription, justified by initial-value causality, is not ad hoc dissipation inserted by hand. Silin review traces Landau damping theory development and applications \cite{ref4}. Understanding contour origin prevents treating damping as friction coefficient fitted to data.
+
+Weak-damping formula applies when gamma small against omega, roughly k lambda\_D below about 0.4. Damping ratio contains exponential of minus one over twice k lambda\_D squared, reflecting Maxwellian tail population at phase velocity. Prefactor with inverse cube of k lambda\_D modulates growth. At k lambda\_D equals 0.5 formula still gives useful estimate near 0.15, but strong damping and kinetic corrections grow. Beyond that, full dispersion function solution is required. Table labels regime accordingly rather than extrapolating formula blindly.
+
+Distribution shape can overturn Maxwellian prediction. Flat-top, beam, loss-cone, or kappa distributions place different slope at resonance. Bump-on-tail gives growth. Plateau formed by quasilinear diffusion reduces slope and saturates instability. Space plasmas routinely carry such non-Maxwellian features, so damping estimates must use measured distribution where available \cite{ref1}. Reporting Maxwellian formula result without distribution check in beam plasma is category error. Slope at phase velocity, not temperature alone, is controlling quantity in general kinetic theory.
+
+Nonlinear trapping modifies linear decay at large amplitude. Electrons trapped in wave potential oscillate in wave frame, flatten distribution near resonance, and reduce damping after trapping time. Wave amplitude then oscillates rather than decaying exponentially, and sidebands can develop. Montgomery treated nonlinear Landau damping in bounded plasma early \cite{ref5}; Mattor asked whether Landau-fluid models can capture nonlinear behaviour \cite{ref6}; Benisti envelope theory includes trapping and inhomogeneity together \cite{ref2}. Amplitude threshold depends on bounce frequency against damping rate. Linear gamma applied beyond that threshold overestimates decay.
+
+Inhomogeneity adds spatial variation. Density or temperature gradients refract waves, change local k lambda\_D, and can convert modes or localise resonance. Dorman analysed Landau damping of resonance oscillations in inhomogeneous plasmas \cite{ref7}. In laser-plasma interaction, wave propagates into changing density until phase velocity and damping conditions alter absorption. In fusion pedestal, gradients shape drift-wave damping. Uniform-plasma table is therefore local reference: apply at local parameters, then follow ray or envelope evolution. Global decay integrates local damping along path.
+
+Collisionality interpolates between kinetic and fluid regimes. Weak collisions can detrap electrons, restore Maxwellian slope, and sustain damping, or add resistive dissipation. Jorge and co-workers developed linear theory at arbitrary collisionality \cite{ref8}. Ordering among collision frequency, damping rate, and bounce frequency decides behaviour. Collisionless formula is limit, not universal law. Experiments claiming Landau damping should show damping persists as collisionality falls, or model collisional correction explicitly. That test separates resonant absorption from ordinary resistivity.
+
+Relativistic and electromagnetic extensions broaden scope. Relativistic gas changes distribution and resonance condition \cite{ref9}. Electromagnetic waves have Landau damping through parallel electric field component, important in space plasma whistler and kinetic Alfven waves. Ion Landau damping governs ion-acoustic waves when electron and ion temperatures comparable. Each variant retains slope-at-resonance principle with appropriate distribution and dispersion. Recognising family resemblance lets electron plasma wave table serve as entry point, while warning that coefficients differ by mode.
+
+Phase mixing viewpoint complements resonant-particle picture. Particles with different velocities stream through wave pattern at different rates, so density perturbation filaments in velocity space and macroscopic moment decays. Resonant particles exchange energy most efficiently, but nonresonant phase mixing also structures distribution. Vlasov simulation shows spiral filamentation in phase space. Collisions smooth finest filaments, converting reversible mixing into irreversible heating. That sequence explains how collisionless damping can precede true thermalisation without violating microscopic reversibility.
+
+Quasilinear theory describes back-reaction. Wave spectrum diffuses resonant particles in velocity, flattening slope that caused damping or growth. System evolves toward plateau where net exchange vanishes, unless collisions or sources restore slope. Instability saturation by plateau formation is standard bump-on-tail outcome. Landau damping of externally launched wave similarly modifies tail if amplitude and duration suffice. Linear gamma is therefore initial rate, not necessarily long-time decay law. Reporting observation window against quasilinear time clarifies which stage measurement captured.
+
+Ion Landau damping follows same slope principle with ion distribution. Ion-acoustic wave phase velocity lies between ion and electron thermal speeds when electron temperature exceeds ion temperature, so ion resonance is weak and wave propagates. When temperatures comparable, phase velocity enters ion bulk and damping becomes strong. Temperature ratio thus controls ion-acoustic existence. Electron table here should not be applied numerically to ion mode, but regime logic transfers: locate phase velocity in distribution, evaluate slope, estimate damping. Mode identification must precede formula choice.
+
+Electromagnetic Landau damping appears where wave has electric field component along particle motion, commonly parallel to background magnetic field. Kinetic Alfven waves, whistlers, and electron cyclotron modes exchange energy with resonant electrons or ions through Landau and cyclotron resonances. Space plasma heating by such waves is major transport channel \cite{ref1}. Electrostatic table gives intuition and scaling discipline, while mode-specific dispersion supplies coefficients. Reporting resonance type, Landau or cyclotron, prevents coefficient confusion across wave modes.
+
+\section{Method}
+Method evaluates standard linear formulas on normalised grid. Wavenumber parameter k lambda\_D runs 0.1, 0.2, 0.3, 0.4, 0.5, 0.7. Frequency from Bohm-Gross relation. Damping magnitude from weak-damping exponential formula. Decay time expressed in plasma periods, one over two pi gamma ratio, so results transfer across density through plasma frequency scaling. Phase-velocity ratio estimated from frequency over k divided by thermal speed. No kinetic simulation is performed; tables are exact evaluations of stated approximations, with regime validity discussed.
+
+Selection criteria follow observable behaviour. Value 0.1 represents long wave with negligible damping. Value 0.2 shows exponentially small but nonzero decay. Values 0.3 and 0.4 span observable damping in experiments and simulations. Value 0.5 marks strong damping within few periods. Value 0.7 marks kinetic regime where fluid dispersion and weak-damping formula strain. Grid thus covers persistence, measurement, and breakdown in one table. Reader can interpolate logarithmically in damping rate because exponential dependence dominates.
+
+Three checks guard arithmetic. First, frequency ratio must rise from near 1.015 at 0.1 to about 1.57 at 0.7 by Bohm-Gross relation. Second, damping ratio must increase by orders of magnitude between 0.1 and 0.3, reflecting tail population. Third, decay time in periods must fall correspondingly from astronomical to few. All hold in tables. Fourth check uses phase velocity: ratio to thermal speed falls from about ten to about two across grid, explaining resonant population growth physically.
+
+Uncertainty is dominated by distribution and amplitude assumptions, not formula evaluation. Maxwellian slope may differ from actual tail. Large amplitude trapping reduces effective damping after bounce time. Inhomogeneity and collisions modify local rate. Those effects are system-specific and must be measured or simulated kinetically. Tables therefore serve as Maxwellian linear reference. Departures from table, documented with distribution and amplitude, identify nonlinear or non-Maxwellian physics rather than formula failure. That baseline function is central to simulation validation.
+
+Reporting protocol proposed here has five items. State k lambda\_D and how Debye length was obtained. State distribution shape or Maxwellian assumption. State wave amplitude and trapping regime. State collisionality ordering against damping rate. State whether gamma from linear formula, full dispersion solution, or simulation fit. Claim carrying those items can be compared across space, fusion, and laser plasmas. Claim omitting normalised wavenumber cannot establish Landau regime.
+
+Grid interpolation guidance follows exponential form. Damping ratio between tabulated k lambda\_D values should be interpolated logarithmically, not linearly, because tail population varies exponentially. Linear interpolation between 0.2 and 0.3 would overestimate midrange damping severely. Frequency ratio, by contrast, interpolates smoothly near linearly. That contrast is practical consequence of Maxwellian tail. Simulation scans should sample k lambda\_D finely near 0.25 to 0.35 where damping transitions from negligible to observable. Coarse scans can miss transition or misattribute it to numerical dissipation.
+
+Amplitude criterion was stated qualitatively because threshold depends on bounce frequency against gamma and observation time. Trapping width in velocity scales square root of wave potential. When trapped fraction modifies slope appreciably before linear decay completes, nonlinear regime begins. Envelope and nonlinear theories quantify that boundary for specific profiles \cite{ref5,ref6,ref2}. Method therefore requires amplitude reporting rather than universal threshold number. Small-amplitude benchmark and large-amplitude saturation are different experiments sharing same linear table as starting point.
+
+Literature selection spans founding linear theory, nonlinear, relativistic, inhomogeneous, fluid-model, review, envelope, collisionality, and transport application sources. Each supports specific regime boundary. That mapping prevents linear Maxwellian formula from being credited beyond domain. Readers can trace where table ends and richer kinetic theory begins. Citation discipline mirrors plasma-regime discipline: identify domain before applying result.
+
+\section{Results and Discussion}
+Wavenumber sweep delivers exponential message. Damping ratio gamma over omega\_pe is about 2.7 times ten to minus twenty at k lambda\_D 0.1, 6.5 times ten to minus five at 0.2, 0.020 at 0.3, 0.096 at 0.4, 0.151 at 0.5, and 0.147 at 0.7 by weak formula. Between 0.2 and 0.3 damping grows roughly three hundredfold. That steepness means temperature or density errors that shift k lambda\_D modestly change predicted decay enormously in weak regime. Precision in plasma parameters matters most exactly where damping is small.
+
+Decay time translation makes behaviour tangible. At k lambda\_D 0.3, amplitude e-folding takes about eight plasma periods. At 0.4, about 1.7 periods. At 0.5, about one period. At 0.2, about twenty-four hundred periods, effectively persistent for most experiments. Long waves therefore ring, short waves vanish. Simulation boxes and excitation spectra that include range across 0.3 will show selective disappearance of short-wavelength components, leaving long-wave residue. Spectral narrowing over time is signature of Landau damping in broadband initial perturbation.
+
+Frequency shift accompanies damping. Bohm-Gross ratio rises from 1.015 at 0.1 to 1.127 at 0.3 and 1.323 at 0.5. Thermal correction to plasma frequency is thus measurable where damping becomes observable. Fitting frequency alone estimates temperature through dispersion; fitting damping estimates tail slope. Together they overconstrain Maxwellian assumption. If frequency matches Bohm-Gross but damping departs from table, distribution tail likely differs from Maxwellian. That diagnostic pairing is valuable in space plasma wave observations where distribution measurement may be sparse \cite{ref1}.
+
+Phase-velocity reading explains table physically. Ratio to thermal speed falls from about ten at k lambda\_D 0.1, to 5.3 at 0.2, 3.8 at 0.3, 2.6 at 0.5. Maxwellian population at ten thermal speeds is vanishing; at three thermal speeds it is appreciable. Resonant electrons are tail particles in weak regime and bulk-adjacent in strong regime. Heating therefore deposits energy preferentially into tail during weak damping, potentially flattening slope and reducing further damping. Self-consistent evolution couples wave decay to distribution modification, quasilinear theory territory.
+
+Nonlinear amplitude example bounds linear prediction. Large wave traps resonant electrons, bounce frequency rises with square root of amplitude, and distribution flattens near phase velocity within trapping time. Damping then slows or oscillates, as nonlinear theory and envelope models describe \cite{ref5,ref6,ref2}. Experiment observing initial decay matching table followed by saturation is seeing trapping, not formula failure. Reporting amplitude allows threshold estimate. Small-amplitude waves follow linear gamma for many periods; large-amplitude waves depart after few bounce periods. Amplitude scan is decisive test.
+
+Collisionality example separates mechanisms. Adding weak collisions can scatter trapped electrons, restore slope, and maintain absorption, while also adding resistive damping. Arbitrary-collisionality theory predicts interpolation \cite{ref8}. If measured damping scales with collision frequency, resistive interpretation favours. If damping persists as collisions fall and follows k lambda\_D exponential, Landau interpretation favours. That scaling test should accompany claims in laboratory plasmas where both mechanisms coexist. Space plasmas, effectively collisionless, provide cleaner Landau evidence but harder controlled variation.
+
+Inhomogeneous example shows local application. Wave launched in low-density region with small k lambda\_D propagates into denser or hotter region where local parameter rises toward 0.4. Damping strengthens along path and wave deposits energy where resonance conditions met. Dorman resonance analysis and Benisti envelope theory formalise such evolution \cite{ref7,ref2}. Global absorption location is thus predicted by profile, not only launch conditions. Laser-plasma and fusion heating design exploit that localisation. Uniform table supplies local rate; profile integration supplies deposition pattern.
+
+Simulation validation use is direct. Particle-in-cell or Vlasov code initialised with Maxwellian and small-amplitude wave at chosen k lambda\_D should reproduce frequency and gamma from table within numerical noise. Failure indicates resolution, particle number, or boundary problems before physics conclusions are drawn. Scanning k lambda\_D across 0.2 to 0.5 tests exponential sensitivity stringently. That benchmark role mirrors Ising finite-size tables in statistical mechanics: exact or standard linear result calibrates numerical method for nonlinear regimes where no table exists.
+
+Worked space example applies table locally. Solar-wind electron plasma wave with k lambda\_D near 0.2 should persist thousands of periods absent other processes, while wave near 0.4 decays in few periods and heats resonant electrons. Observed wave packets and electron distribution features can be compared on that basis \cite{ref1}. If persistent wave shows k lambda\_D near 0.4, continuous driving or non-Maxwellian slope must replenish it. If decaying wave shows small k lambda\_D, another damping channel or propagation out of source region is implicated. Table thus turns observation into diagnostic alternatives.
+
+Worked fusion example concerns mode stability. Drift wave with phase velocity in electron tail experiences Landau damping competing with gradient drive. Raising temperature changes thermal speed, Debye length, and resonant slope together, moving damping exponentially in relevant parameter. Stability boundary can therefore shift sharply with temperature ratio. Gyrokinetic simulations benchmark linear damping against kinetic theory before nonlinear transport claims. Table electron-plasma values are not drift-wave coefficients, but exponential sensitivity lesson transfers: resonant slope errors amplify into stability errors.
+
+Worked laser example joins amplitude and inhomogeneity. Raman daughter wave born with k lambda\_D near 0.3 damps in about eight periods linearly, heating tail electrons. If amplitude grows, trapping flattens distribution and reflectivity saturates differently. Density gradient moves local k lambda\_D along propagation, shifting deposition. Envelope model including all three effects is appropriate tool \cite{ref2}. Single uniform linear gamma would misplace heating and underestimate hot-electron tail. Regime checklist prevents that simplification.
+
+Failure-mode diagnosis uses scaling tests. Damping independent of k lambda\_D suggests numerical dissipation in simulation or collisional damping in experiment. Damping growing with amplitude initially suggests nonlinear processes. Growth instead of decay signals positive slope, beam or bump distribution. Echo response signals reversible phase mixing. Each signature points to different remedy or interpretation. Table null expectation makes those diagnoses quantitative. Without baseline, any decay can be labelled Landau damping and term loses meaning.
+
+Numerical resolution requirements follow filamentation. Vlasov grids must resolve velocity structure that becomes finer over time; particle simulations need enough particles to represent tail slope without noise. Under-resolved simulation can show spurious damping or heating. Benchmarking gamma across k lambda\_D grid exposes numerical dissipation because physical rate varies exponentially while numerical rate often varies differently. That benchmark should precede production turbulence or heating simulation. Computational plasma physics thus uses Landau damping as calibration standard, much as statistical mechanics uses Ising scaling.
+
+Energy accounting closes interpretation. Wave energy lost equals resonant particle energy gained, plus field and nonresonant contributions, in linear stage. Later collisions thermalise tail energy. Measuring only field decay without particle response leaves heating claim incomplete. Space missions measuring distribution functions can test energy transfer directly \cite{ref1}. Laboratory experiments infer heating from Thomson scattering or analysers. Simulation diagnostics should show both sides. Landau damping is energy conversion mechanism, not disappearance, and accounting should demonstrate conversion.
+
+Sensitivity to temperature error illustrates exponential risk. Suppose true k lambda\_D is 0.30 but temperature overestimate places it at 0.27. Damping ratio falls from 0.020 to roughly 0.008, factor near two and a half, from ten percent parameter error. At k lambda\_D near 0.2 sensitivity is still stronger. Heating predictions in weak-damping regime therefore need accurate temperature and density, not only wave amplitude. Reporting parameter uncertainty propagated through exponential formula is essential. Linear error propagation underestimates asymmetric uncertainty in gamma.
+
+Distribution-tail measurement is decisive where available. Spacecraft electron analysers, Thomson scattering, and simulation particle data can estimate slope at phase velocity directly. Comparing measured slope with Maxwellian slope at same temperature tests table applicability. Flattened tail predicts weaker damping; enhanced tail or bump predicts stronger damping or growth. That comparison converts Landau formula from assumption to measurement. Electron transport studies increasingly require such distribution-aware rates rather than fluid closures \cite{ref1}.
+
+Wave packet evolution adds group-velocity dimension. Packet components with different k damp at different rates, so packet spectrum narrows and centroid shifts as short wavelengths disappear. Group velocity from Bohm-Gross dispersion is three k v\_th squared over omega, small for long waves. Packet may therefore decay in place rather than propagate far when damping strong. Observed spatial decay length combines temporal gamma with group velocity. Converting spatial to temporal damping without group velocity misestimates gamma. Reports should state whether decay measured in time, space, or both.
+
+Design pre-registration follows table logic. Before launching wave in experiment or simulation, choose k lambda\_D to place damping in observable range, predict frequency and gamma, specify distribution and amplitude diagnostics, and state trapping and collisionality orderings. If predicted gamma is below numerical or collisional dissipation, redesign wavenumber or temperature. That advance specification prevents post hoc mechanism labelling and focuses diagnostics on resonant electrons. Landau damping benchmark is strongest when prediction precedes observation across wavenumber scan.
+
+Comparison with fluid damping models clarifies closure need. Landau-fluid models add heat-flux closure designed to mimic kinetic damping in fluid equations, useful for large-scale simulation where Vlasov treatment is expensive. Mattor question whether such models describe nonlinear Landau damping remains relevant to closure validation \cite{ref5}. Table linear gamma is benchmark closure must reproduce in small-amplitude limit. Nonlinear trapping, echo, and distribution flattening are harder tests. Closure success in linear regime should not be oversold as kinetic fidelity in saturated regime.
+
+Final sensitivity comparison joins levers in one budget. Starting at k lambda\_D 0.2, damping ratio is 6.5 times ten to minus five and wave persists thousands of periods. Raising wavenumber or temperature so parameter reaches 0.3 increases damping about three hundredfold. Reaching 0.5 increases it over two thousandfold from starting value. Amplitude increase, by contrast, eventually reduces effective damping through trapping. Parameter location is therefore strongest lever in linear regime, amplitude becomes lever in nonlinear regime. Reporting which regime measurement occupies completes honest damping budget.
+
+Numerical example with density scaling shows transferability. Plasma frequency rises as square root of density, Debye length falls as inverse square root at fixed temperature. Same physical wavenumber therefore corresponds to larger k lambda\_D in lower-density plasma, stronger damping ratio, and lower absolute frequency. Comparing wave decay across devices by physical wavenumber alone misleads. Normalised parameter and plasma-period time collapse comparison. That collapse is why table uses dimensionless variables throughout. Dimensional predictions follow by inserting local density and temperature after regime is identified.
+
+Observational checklist for wave event follows table. Measure density and temperature to obtain Debye length and plasma frequency. Measure wavenumber or wavelength to form k lambda\_D. Measure frequency to test Bohm-Gross dispersion. Estimate phase velocity and locate it in electron distribution. Fit decay only over interval where amplitude remains linear and source driving absent. Compare gamma with Maxwellian table and with slope-based estimate. That sequence distinguishes Landau damping from propagation, driving, and instrumental decay in space and laboratory data alike \cite{ref1}.
+
+That checklist also defines simulation benchmark protocol. Initialise Maxwellian, launch small-amplitude wave at selected k lambda\_D, measure frequency and decay over linear interval, compare table, scan wavenumber across transition, then raise amplitude to trapping. Passing linear benchmark earns trust for nonlinear exploration. Failing it localises numerical dissipation, tail resolution, or boundary effects before heating claims are made.
+
+\section{Conclusion}
+Landau damping decays plasma waves without collisions through resonant electrons at phase velocity. Damping ratio rises from negligible at k lambda\_D 0.1 to about 0.02 at 0.3 and about 0.15 at 0.5. Decay time falls from thousands of plasma periods to about one period across that range. Frequency follows Bohm-Gross thermal correction. Those numbers summarise quantitative content and regime boundaries.
+
+Contribution is reporting discipline grounded in resonance. State normalised wavenumber, distribution slope assumption, amplitude and trapping regime, collisionality ordering, and gamma source. Each rule answers documented confusion, from nonlinear trapping \cite{ref5,ref6,ref2} through inhomogeneity \cite{ref7} and arbitrary collisionality \cite{ref8} to space-plasma transport applications \cite{ref1}. Maxwellian linear table then serves as baseline whose departures identify richer kinetic physics.
+
+Future work should extend tables to non-Maxwellian distributions measured in space, ion Landau damping with temperature-ratio dependence, electromagnetic modes, and nonlinear saturation amplitudes. Kinetic simulations should benchmark against linear table before exploring trapping and echo phenomena. Electron transport models in space and laboratory plasmas need damping and heating rates tied to observed distributions \cite{ref1}. Each extension retains slope-at-resonance principle while changing coefficients.
+
+For practitioner, message compresses to three rules. Compute k lambda\_D before predicting wave persistence. Check distribution slope at phase velocity before applying Maxwellian gamma. Check amplitude before applying linear decay beyond trapping time. Collisionless does not mean undamped; resonant particles absorb waves with exponential sensitivity to wavenumber. That lesson, Landau's, remains central to plasma physics.
+
+Limitations bound account. Maxwellian, uniform, electrostatic, linear assumptions define table domain. Non-Maxwellian slope, trapping, inhomogeneity, collisions, relativistic and electromagnetic effects each modify coefficients \cite{ref5,ref6,ref2,ref7,ref8,ref9}. Tables give reference rate and regime location, not universal decay law. Departures documented with distribution, amplitude, and collisionality identify richer kinetic physics. That baseline function is proper use of linear theory in nonlinear plasma science.
+
+Teaching value is high. Landau damping overturns fluid intuition, introduces resonant particles, phase mixing, contour prescription, and distribution slope in one phenomenon. Students who compute gamma across k lambda\_D see exponential tail sensitivity directly. Researchers use same calculation to benchmark simulations and interpret heating. Few plasma effects join conceptual surprise to quantitative table so cleanly, which is why Landau damping remains canonical kinetic-theory example.
+
+Experimental checklist summarises discipline. Compute Debye length and k lambda\_D. Locate phase velocity in measured or assumed distribution. Estimate linear gamma from slope or Maxwellian table. Check amplitude against trapping threshold and observation time against bounce and quasilinear times. Order collisionality against gamma. Account wave energy lost against particle energy gained. That sequence applies to space, fusion, laser, and laboratory plasmas. It turns observed decay into identified mechanism rather than generic dissipation label.
+
+Broader significance closes account. Landau damping showed collisionless plasma has irreversible-looking macroscopic decay through resonant particles and phase mixing, reshaping kinetic theory. Wave-particle resonance now organises heating, instability, transport, and echo phenomena across plasma science \cite{ref1,ref3}. Exponential sensitivity to k lambda\_D makes table both prediction and diagnostic. Keeping distribution, amplitude, and collisionality explicit preserves that power in modern kinetic simulation and observation.
+
+Final rule concerns language. Calling every wave decay Landau damping empties term. Claim requires resonant phase velocity in distribution, slope sign consistent with decay, k lambda\_D in observable range, amplitude regime stated, and collisional alternative excluded or modelled. Resistive, viscous, numerical, and propagation losses have different signatures. Distinguishing them is heating-account critical. Quantitative account here supplies tests. Used consistently, they keep Landau concept precise from linear theory to space-plasma transport \cite{ref1,ref8}.
+
+Scale first, label second ordering summarises method. Normalise wavenumber, locate resonance, evaluate slope, check trapping and collisions, then claim damping mechanism. Tables are tools for that ordering, from persistent long waves to few-period decay. Used before experiment they choose excitation spectrum and diagnostics. Used after observation they discipline interpretation. Either way, resonant electrons must be shown in numbers, not invoked as slogan.
+
+Readers retaining one relation should retain gamma proportional to distribution slope at phase velocity, with Maxwellian exponential in inverse k lambda\_D squared as special case. That structure contains resonance, sign, and sensitivity in one line. Trapping, collisions, and inhomogeneity refine it. Specifications respecting that structure will be quantitatively honest. Specifications quoting damping without normalised wavenumber or distribution will eventually be corrected by kinetic behaviour itself, which follows slope at resonance whether reported or not.
+
+Those tools are deliberately elementary. Bohm-Gross dispersion, exponential damping formula, phase-velocity ratio, and decay periods require no Vlasov solver, yet capture persistence, observable decay, and strong-damping regimes solver must reproduce. Advanced kinetic theory adds distribution shape, trapping, collisions, and inhomogeneity. It does not replace normalised-wavenumber discipline. Field spanning space, fusion, and laser plasmas must keep resonance location visible, or heating rates cannot accumulate into comparable knowledge.
+
+Collisionless does not mean undamped, resonant does not mean collisional, and decay does not mean information destroyed. Those three distinctions summarise Landau damping for modern plasma physics. Keeping normalised wavenumber, distribution slope, amplitude, and collisionality explicit preserves distinctions in experiment, simulation, and space observation alike \cite{ref1,ref8}.
+
+That discipline is deliverable alongside numbers themselves, ready for reuse in wave-launch design, simulation benchmarking, heating estimates, and critical reading of new damping claims across laboratory, fusion, laser, and space plasma settings.
+
+Wave energy transferred to resonant electrons, phase-space filamentation preserving microscopic information, and collisions eventually thermalising tail: that sequence is Landau damping in full. Keeping sequence explicit prevents field decay from being mistaken for instant heating or entropy production. Modern kinetic diagnostics can observe stages separately in simulation and, increasingly, in space plasma distribution measurements \cite{ref1}.
+
+Resonant slope sets rate, normalised wavenumber sets regime, amplitude sets linearity, collisionality sets irreversibility. Reporting those four quantities is complete discipline recommended here for every Landau-damping claim, from textbook plasma wave to frontier electron-transport model.
+
+Those distinctions also guide future measurement. Distribution analysers should resolve slope near phase velocity, wave instruments should resolve k lambda\_D, and amplitude diagnostics should resolve trapping threshold. Simulation should benchmark linear gamma before claiming nonlinear heating. Theory should state collisionality and inhomogeneity ordering. Coordinated advances on those fronts will turn Landau damping from fitted decay rate into measured energy-transfer pathway, as electron-transport research now demands \cite{ref1}.
+
+Persistent long waves, observable decay near k lambda\_D three tenths, few-period disappearance near one half: that progression is table in words. Designing excitation, diagnostics, and simulation resolution around progression is practical deliverable of this account for plasma wave research and teaching alike.
+
+Benchmark first, heating claim second: ordering summarises method. Normalised wavenumber, resonant slope, linear gamma, trapping check, and energy accounting form sequence from table to trustworthy plasma-wave interpretation in experiment and simulation.
+
+Resonant electrons absorb waves without collisions, exponentially more strongly as phase velocity falls toward thermal speed. Reporting normalised wavenumber, distribution slope, amplitude, and collisionality makes that absorption measurable, predictable, and comparable across plasma settings.
+
+That reporting discipline is deliverable alongside damping table, ready for wave design, simulation benchmarking, and critical reading of heating claims.
+
+Resonance, slope, and normalised wavenumber decide decay; report all three.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Landau damping rate by normalised wavenumber Source: Author calculations from Bohm-Gross dispersion and weak-damping formula}\begin{tabularx}{\linewidth}{>{\hsize=0.926\hsize\raggedright\arraybackslash}X>{\hsize=0.926\hsize\raggedright\arraybackslash}X>{\hsize=0.926\hsize\raggedright\arraybackslash}X>{\hsize=1.222\hsize\raggedright\arraybackslash}X}\toprule k lambda\_D & omega/omega\_pe & gamma/omega\_pe & Damping time (plasma periods) \\ 0.1 & 1.015 & 2.7e-20 & 5.9e+18 \\ 0.2 & 1.058 & 6.51e-05 & 2.44e+03 \\ 0.3 & 1.127 & 0.02 & 7.95 \\ 0.4 & 1.217 & 0.096 & 1.66 \\ 0.5 & 1.323 & 0.151 & 1.05 \\ 0.7 & 1.572 & 0.147 & 1.08 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Damping regimes by phase velocity Source: Author calculations and regime interpretation}\begin{tabularx}{\linewidth}{>{\hsize=0.887\hsize\raggedright\arraybackslash}X>{\hsize=0.887\hsize\raggedright\arraybackslash}X>{\hsize=1.199\hsize\raggedright\arraybackslash}X>{\hsize=1.026\hsize\raggedright\arraybackslash}X}\toprule Regime & k lambda\_D & Phase velocity / thermal speed & Behaviour \\ Long wavelength & 0.1 & about 10 & Negligible damping \\ Weak damping & 0.2 & about 5.3 & Very slow decay \\ Observable damping & 0.3 & about 3.8 & Decay in tens of periods \\ Strong damping & 0.5 & about 2.6 & Decay in few periods \\ Kinetic regime & 0.7 & about 2.2 & Fluid picture fails \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}omega^2 = omega_pe^2 + 3 k^2 v_th^2\end{equation}
+\begin{equation}gamma/omega_pe = -sqrt(pi/8) (k lambda_D)^-3 exp[-1/(2(k lambda_D)^2)-3/2]\end{equation}
+\begin{equation}v_ph = omega/k\end{equation}
+\begin{equation}lambda_D = v_th/omega_pe\end{equation}
+\begin{equation}gamma proportional to df0/dv at v=v_ph\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants or animals were involved; the study is a theoretical and numerical scaling analysis informed by published literature.
+\paragraph{Funding} This research received no external funding.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.
+\paragraph{Author Contributions} The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Coburn, J. T.; Innocenti, M. E.; Verscharen, D.; Artemyev, A.; Halekas, J. (2026). Electron-mediated transport in space, astrophysical, and laboratory plasmas. \textit{Space Science Reviews}. \href{https://doi.org/10.1007/s11214-026-01328-0}{https://doi.org/10.1007/s11214-026-01328-0}
+\bibitem{ref2} Bénisti, Didier (2016). Envelope equation for the linear and nonlinear propagation of an electron plasma wave, including the effects of Landau damping, trapping, plasma inhomogeneity, and the change in the state of wave. \textit{Physics of Plasmas}. \href{https://doi.org/10.1063/1.4963854}{https://doi.org/10.1063/1.4963854}
+\bibitem{ref3} Weitzner, Harold (1963). Plasma oscillations and Landau damping. \textit{Physics of Fluids}. \href{https://doi.org/10.1063/1.1706871}{https://doi.org/10.1063/1.1706871}
+\bibitem{ref4} Silin, V. P. (2013). Landau damping of plasma waves. \textit{Plasma Physics Reports}. \href{https://doi.org/10.1134/s1063780x13070192}{https://doi.org/10.1134/s1063780x13070192}
+\bibitem{ref5} Montgomery, David (1963). Nonlinear Landau damping of oscillations in a bounded plasma. \textit{Physics of Fluids}. \href{https://doi.org/10.1063/1.1706869}{https://doi.org/10.1063/1.1706869}
+\bibitem{ref6} Mattor, Nathan (1992). Can Landau-fluid models describe nonlinear Landau damping?. \textit{Physics of Fluids B: Plasma Physics}. \href{https://doi.org/10.1063/1.860350}{https://doi.org/10.1063/1.860350}
+\bibitem{ref7} Dorman, V. I. (1970). Landau damping of resonance oscillations in inhomogeneous plasmas. \textit{Journal of Plasma Physics}. \href{https://doi.org/10.1017/s0022377800004852}{https://doi.org/10.1017/s0022377800004852}
+\bibitem{ref8} Jorge, R.; Ricci, P.; Brunner, S.; Gamba, R. (2019). Linear theory of electron-plasma waves at arbitrary collisionality. \textit{Journal of Plasma Physics}. \href{https://doi.org/10.1017/s0022377819000266}{https://doi.org/10.1017/s0022377819000266}
+\bibitem{ref9} Buti, Bimla (1962). Plasma oscillations and Landau damping in a relativistic gas. \textit{Physics of Fluids}. \href{https://doi.org/10.1063/1.1706486}{https://doi.org/10.1063/1.1706486}
+\end{thebibliography}
+\end{document}
