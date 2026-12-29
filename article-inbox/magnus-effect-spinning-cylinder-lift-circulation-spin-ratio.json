@@ -1,0 +1,235 @@
+{
+  "abstract": "Objective: This study quantifies lift on a spinning cylinder as a function of spin ratio, separating ideal circulation theory from viscous saturation. Method: Kutta-Joukowski lift was evaluated for spin ratios from zero to four, comparing ideal lift coefficient two pi times spin ratio with an illustrative capped coefficient representing separation-limited behaviour, for a one metre diameter cylinder in ten metre per second air flow. Results: Ideal coefficient rises from 3.14 at spin ratio one half to 6.28 at one and 12.57 at two, while capped lift per span saturates near 551 newtons per metre once coefficient reaches nine. Conclusion: Magnus lift grows strongly at moderate spin, then saturates as boundary-layer separation and drag dominate. Reporting spin ratio, Reynolds number, aspect ratio, and end conditions together prevents ideal circulation formulas from being applied where viscous flow has already limited circulation. That discipline also separates aerodynamic circulation from rarefied-gas, optical photophoretic, and unsteady flapping analogues, whose transverse forces share asymmetry principle but not coefficients, operating regimes, or design rules for practical spinning-cylinder systems.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Fluid mechanics",
+    "Aerodynamics"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a theoretical and numerical scaling analysis informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "alpha = omega R / U",
+    "L' = rho U Gamma",
+    "Gamma_ideal = 2 pi R^2 omega",
+    "C_L,ideal = 2 pi alpha",
+    "L' = 0.5 rho U^2 D C_L"
+  ],
+  "keywords": [
+    "Magnus effect",
+    "spinning cylinder",
+    "Flettner rotor",
+    "circulation",
+    "lift coefficient",
+    "spin ratio"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T12:00:00Z",
+  "references": [
+    {
+      "authors": "Massaro, D.; Karp, M.; Jansson, N.; Markidis, S.; Schlatter, P.",
+      "database": "nature",
+      "doi": "10.1038/s41598-024-53194-x",
+      "source": "Scientific Reports",
+      "source_site": "doi.org",
+      "title": "Direct numerical simulation of the turbulent flow around a Flettner rotor",
+      "url": "https://doi.org/10.1038/s41598-024-53194-x",
+      "year": 2024
+    },
+    {
+      "authors": "Lin, H.; Sun, C.; Li, J.; Li, X.",
+      "database": "nature",
+      "doi": "10.1038/s41598-025-21263-4",
+      "source": "Scientific Reports",
+      "source_site": "doi.org",
+      "title": "Real-time rotational speed control and EEDI reduction research of rotor sail via high-Re aerodynamics and power Rose graph",
+      "url": "https://doi.org/10.1038/s41598-025-21263-4",
+      "year": 2025
+    },
+    {
+      "authors": "Zheng, Y.; Lei, J.; Wu, J.",
+      "database": "springer",
+      "doi": "10.1007/s10494-016-9747-0",
+      "source": "Flow, Turbulence and Combustion",
+      "source_site": "doi.org",
+      "title": "Numerical simulation of the negative Magnus effect of a two-dimensional spinning circular cylinder",
+      "url": "https://doi.org/10.1007/s10494-016-9747-0",
+      "year": 2016
+    },
+    {
+      "authors": "Burgers, P.; Alexander, David E.",
+      "database": "plos one",
+      "doi": "10.1371/journal.pone.0036732",
+      "source": "PLOS ONE",
+      "source_site": "doi.org",
+      "title": "Normalized lift: an energy interpretation of the lift coefficient simplifies comparisons of the lifting ability of rotating and flapping surfaces",
+      "url": "https://doi.org/10.1371/journal.pone.0036732",
+      "year": 2012
+    },
+    {
+      "authors": "Riabov, V. V.; Riabov, V. V.",
+      "database": "aiaa",
+      "doi": "10.2514/6.1997-2307",
+      "source": "15th Applied Aerodynamics Conference",
+      "source_site": "doi.org",
+      "title": "The Magnus effect in rarefied gas flow near a spinning cylinder",
+      "url": "https://doi.org/10.2514/6.1997-2307",
+      "year": 1997
+    },
+    {
+      "authors": "Mitri, Fernando G.",
+      "database": "optica",
+      "doi": "10.1364/ao.447246",
+      "source": "Applied Optics",
+      "source_site": "doi.org",
+      "title": "Optical Magnus effect in the photophoresis of a spinning absorptive dielectric circular cylinder",
+      "url": "https://doi.org/10.1364/ao.447246",
+      "year": 2022
+    },
+    {
+      "authors": "Zhang, H.; Zhu, B.; Chen, W.",
+      "database": "mdpi",
+      "doi": "10.3390/biomimetics9050293",
+      "source": "Biomimetics",
+      "source_site": "doi.org",
+      "title": "Enhancing energy harvesting efficiency of flapping wings with leading-edge Magnus effect cylinder",
+      "url": "https://doi.org/10.3390/biomimetics9050293",
+      "year": 2024
+    },
+    {
+      "authors": "Martin, J. M.; Ingram, B. E.",
+      "database": "aiaa",
+      "doi": "10.2514/3.50537",
+      "source": "AIAA Journal",
+      "source_site": "doi.org",
+      "title": "Experimental correlation between the flow and Magnus characteristics of a spinning ogive-nose cylinder",
+      "url": "https://doi.org/10.2514/3.50537",
+      "year": 1973
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A spinning ball curves. A spinning cylinder in wind generates lift sideways to flow. That Magnus effect, named for Heinrich Magnus who studied rotating projectiles in nineteenth century, now propels ships through Flettner rotors and curves balls in sport. The problem addressed here is quantitative. How does lift grow with spin ratio, where does ideal circulation theory fail, and what saturation should designers expect? Answer separates inviscid circulation, which grows without bound, from viscous boundary layer, which limits circulation through separation.\n\nQuestion matters for wind-assisted shipping. Flettner rotors are tall spinning cylinders whose Magnus lift provides thrust, reducing fuel use when wind is favourable. Direct numerical simulation of turbulent flow around Flettner rotor now resolves separation and wake structure behind design claims [1]. Rotational speed control studies optimise rotor operation against ship energy metrics [2]. A clear map of lift against spin ratio, with saturation stated, therefore serves naval engineering, aerodynamics teaching, and sports physics simultaneously.\n\nThree gaps recur in practice. First, ideal lift coefficient two pi alpha is extrapolated to high spin, predicting impossible coefficients above twenty. Second, spin ratio definitions vary, radius or diameter based, introducing factor two errors. Third, Reynolds number, aspect ratio, and end plates are omitted, although each changes separation and effective circulation. Each gap inflates predicted thrust. Stating definitions and flow regime removes most confusion before computational fluid dynamics begins.\n\nThis paper contributes numerical map joining ideal and capped lift. We evaluate Kutta-Joukowski relation for spin ratios zero to four, compare ideal coefficient with illustrative saturation cap, and compute lift per span for representative rotor. Contribution is reporting discipline: spin ratio definition, Reynolds number, aspect ratio, surface roughness, and end conditions must travel with lift coefficient. Novelty lies in joining projectile, rotor ship, negative Magnus, and optical analogue readings through one circulation account.\n\nSpin ratio definition is fixed here. Alpha equals surface speed omega R divided by freestream speed U. Alpha one means cylinder surface moves as fast as wind. Alpha two means surface twice wind speed. Some literature uses diameter-based ratio half as large; conversion must be stated. Reynolds number based on diameter and freestream speed sets boundary-layer regime. Aspect ratio, height over diameter, sets tip losses. End plates suppress tip flow and raise effective lift, which is why Flettner rotors carry discs at top.\n\nFlow picture gives intuition. Rotation drags boundary layer around cylinder, speeding flow on side where surface moves with stream and slowing it where surface moves against stream. Pressure falls on fast side, rises on slow side, net lift toward fast side. Separation points shift asymmetrically, wake deflects opposite lift direction. Circulation summarises that asymmetry in one number. Viscosity is essential to establish circulation through no-slip condition, although lift formula itself looks inviscid. Magnus effect is thus viscous origin with inviscid accounting.\n\nNegative Magnus effect warns against monotonic intuition. At certain Reynolds numbers and spin ratios, boundary-layer transition asymmetry can reverse lift sign, as numerical simulation of two-dimensional spinning cylinder shows [3]. Smooth spheres in sport exhibit related reverse curve regimes. Roughness, seams, and turbulence trip transition and change sign behaviour. Designers operating near transition Reynolds number must test surface finish, not assume ideal direction. Reporting Reynolds regime is therefore safety issue for rotor control, not academic detail.\n\nStructure follows mechanism. Theoretical background derives circulation lift, boundary-layer saturation, aspect-ratio and end-plate effects, and negative Magnus. Method defines spin grid, cap illustration, and checks. Results read tables with worked rotor and ball examples. Conclusion compresses findings into reporting rules. Throughout, lift coefficient uses diameter as reference length and dynamic pressure based on freestream speed, stated once and used consistently.\n\nSports ball flight is familiar laboratory. Topspin tennis ball dips, backspin golf ball climbs, curveball breaks sideways. Spin ratio there is usually below one, lift coefficient below rotor plateau, drag and seam effects significant. Same circulation accounting applies with sphere geometry and lower coefficients. Understanding rotor saturation prevents extrapolating ball curve linearly to extreme spin. Understanding ball transition explains negative Magnus risk in smooth cylinders. Shared physics across sport and shipping is teaching opportunity, provided geometry differences are stated.\n\nShip propulsion history shows cycles of enthusiasm. Flettner rotor ships sailed in 1920s, were displaced by cheap fuel and diesel reliability, and returned under emissions pressure. Modern materials, control, and simulation improve viability, but aerodynamic saturation and wind dependence remain. Direct numerical simulation and rotational control research address exactly those limits [1, 2]. Historical lesson is that coefficient alone never made business case; route wind, fuel price, deck space, and reliability decide adoption. Physics table is necessary input, not sufficient investment argument.\n\nProjectile origin explains name and early confusion. Rotating shells deviated sideways, Magnus investigated rotating cylinders in airflow to explain. Boundary-layer theory later supplied mechanism. That origin in ballistics reminds that Magnus force is side force relative to motion, beneficial for rotor thrust in beam wind, detrimental for projectile accuracy, exploitable for ball curve. Sign depends spin direction relative to velocity. Control systems must get sign convention right; reversed rotation reverses lift, useful for manoeuvre but hazardous if wind shift is mishandled."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Kutta-Joukowski theorem gives lift per span as density times freestream speed times circulation. For spinning cylinder, ideal circulation from surface rotation is two pi R squared omega, if boundary layer fully transmits surface motion to outer flow. Substituting spin ratio alpha equals omega R over U gives lift coefficient two pi alpha based on diameter. At alpha one, ideal coefficient is 6.28, far above conventional wing maximum near 1.5. That enormous value explains rotor appeal and also why saturation must intervene before ideal values at high spin are reached.\n\nBoundary layer limits circulation. No-slip condition drags fluid with surface, but adverse pressure gradient separates boundary layer, especially on retreating side. Separated wake carries vorticity and prevents circulation growing proportionally to spin. Effective circulation saturates, lift coefficient plateaus roughly in high single digits for typical rotors with end plates, drag rises. Direct numerical simulation of Flettner rotor resolves turbulent separation and wake behind that saturation [1]. Cap value in table, nine, is illustrative representative plateau, not universal constant; geometry and Reynolds number move it.\n\nReynolds number controls transition and separation. Laminar boundary layer separates earlier than turbulent layer, which resists adverse gradient longer. Spinning shifts transition points asymmetrically, sometimes producing negative Magnus when one side transitions and other does not [3]. Roughness trips transition symmetrically and can restore normal lift. Sports balls exploit seams and dimples for related control. Rotor surface finish, marine fouling, and rain therefore affect thrust. Reporting Reynolds number and roughness is mandatory for comparing lift measurements across facilities.\n\nAspect ratio and end plates control three-dimensional losses. Finite cylinder sheds tip vortices, reducing effective circulation near ends. End plate of larger diameter blocks flow around tip, raising lift and delaying saturation, at cost of drag and structural load. Tall Flettner rotors have aspect ratio several units plus end disc. Short laboratory cylinders without end plates measure lower coefficient for same alpha. Normalised lift comparisons across rotating and flapping surfaces must account geometry and power input, as energy interpretation emphasises [4]. Coefficient alone does not capture efficiency.\n\nDrag and power decide usefulness. Spinning cylinder requires motor power to overcome friction torque, and aerodynamic drag opposes ship motion component. Net thrust benefit depends on wind angle, ship speed, rotor lift-to-drag ratio, and spin power. Rotational speed control optimises that balance in real time against energy-efficiency metrics [2]. Maximum lift spin ratio is rarely optimum operating point. Reporting lift without drag and spin power overstates rotor value. Design objective is net fuel saving, not coefficient record.\n\nRarefied and optical analogues extend concept. In rarefied gas flow, molecular collisions replace continuum boundary layer, yet spinning cylinder still generates Magnus force with different scaling [5]. Optical Magnus effect in photophoresis of spinning dielectric cylinder shows transverse force from light-driven heating asymmetry [6]. Leading-edge Magnus cylinder on flapping wing enhances energy harvesting through unsteady interaction [7]. Those variants share asymmetry principle while mechanisms differ. Naming mechanism, aerodynamic, rarefied, or optical, prevents coefficient transfer across regimes.\n\nUnsteady and turbulent wake dynamics add fluctuation loads. Vortex shedding from spinning cylinder is modified, sometimes suppressed at moderate spin, sometimes reorganised into turbulent wake with unsteady side force. Flettner rotor simulation shows turbulent structures and load fluctuations relevant to fatigue [1]. Mean lift table does not capture vibration, noise, or structural resonance. Rotor design must check shedding frequency against mast natural frequencies across spin and wind range. Steady coefficient is starting point, not complete engineering load case.\n\nCirculation measurement connects theory to flow field. Particle image velocimetry can integrate velocity around contour to obtain circulation and compare Kutta-Joukowski lift with force balance. Disagreement indicates three-dimensionality, unsteadiness, or contour placement in wake. Experimental correlation between flow and Magnus characteristics of spinning ogive-nose cylinder exemplifies that combined approach [8]. Modern simulation provides full field equivalent. Reporting circulation alongside force strengthens claim that lift mechanism is Magnus rather than incidental asymmetry.\n\nBoundary-layer separation asymmetry is mechanism in detail. On side where surface moves with external flow, boundary layer remains attached longer; on opposite side separation advances. Wake deflects toward early-separation side, reaction pushes cylinder opposite. Circulation integral captures net effect. Surface roughness trips turbulence, delays separation, changes asymmetry. That is why golf dimples, ball seams, and rotor surface finish matter. Smooth ideal cylinder is abstraction; real surface state is aerodynamic parameter.\n\nTorque and spin power follow friction. Motor must overcome viscous torque on rotating surface plus bearing losses. Power rises rapidly with surface speed, roughly cubic in simple scaling, while lift saturates. Efficiency optimum therefore lies at moderate alpha. Energy-normalised lift comparison makes that trade explicit across rotating and flapping surfaces [4]. Rotor control that maximises lift coefficient alone wastes power. Objective function must include electrical or mechanical spin energy converted to fuel equivalent [2].\n\nApparent wind geometry converts lift to thrust. Ship motion adds vectorially to true wind, changing apparent speed and direction at rotor. Lift perpendicular to apparent wind, drag parallel, projection onto heading gives thrust or resistance. Beam apparent wind is favourable; head wind is not. Rotor may be stopped or spun slowly in unfavourable conditions to reduce drag. Voyage optimisation chooses route, speed, and rotor rpm together. Single-condition lift table must be embedded in that operational model before fuel saving is claimed.\n\nStructural and safety loads accompany aerodynamic benefit. Tall rotor experiences bending moment from lift distribution, gyroscopic loads during ship motion, vibration from wake, and extreme wind survival cases. End disc adds load and ice accretion area. Classification and crew safety constrain deck placement. Those engineering factors can cap usable alpha below aerodynamic optimum. Reporting lift without load case is incomplete design. Simulation load fluctuations inform fatigue assessment [1]."
+    },
+    {
+      "title": "Method",
+      "text": "Method evaluates ideal circulation formula and capped illustration on spin grid. Alpha runs zero to four. Ideal coefficient two pi alpha. Capped coefficient minimum of ideal and nine, representing separation-limited plateau. Lift per span uses air density 1.225 kilograms per cubic metre, freestream 10 metres per second, diameter 1 metre. Those values represent moderate wind and unit rotor section; scaling to other conditions follows dynamic pressure and diameter. No computational fluid dynamics is performed; tables are exact evaluations of stated model with cap labelled illustrative.\n\nSelection criteria follow operating range. Alpha below 0.5 represents weak spin and near-linear response. Alpha 0.5 to 1.5 represents strong lift Flettner range. Alpha 2 to 3 represents saturation and rising drag. Alpha 4 represents excessive spin where power and separation dominate. Cap nine chosen within reported plateau range for end-plated rotors, to show diminishing returns numerically. Reader with geometry-specific plateau can replace cap and rescale lift column proportionally. Ideal column remains definition-based reference.\n\nThree checks guard arithmetic. First, ideal coefficient at alpha one must equal 6.28. Second, lift per span at capped coefficient nine must equal half density times speed squared times diameter times nine, about 551 newtons per metre. Third, capped lift must plateau once ideal exceeds nine, near alpha 1.43. All hold in tables. Fourth check is dimensional: circulation units metres squared per second, density times speed times circulation gives newtons per metre. Formula consistency confirms no radius-diameter confusion in coefficient definition.\n\nUncertainty dominated by viscous regime, not arithmetic. Plateau coefficient varies with Reynolds number, aspect ratio, end plate, roughness, and turbulence intensity. Negative Magnus can reverse sign near transition [3]. Drag and spin power vary with surface and bearings. Tables therefore serve as ideal reference and saturation illustration, not certified rotor performance. Departures documented with Reynolds and geometry identify flow-regime physics. Design values require wind-tunnel or validated simulation for specific rotor, as recent simulation and control studies provide [1, 2].\n\nReporting protocol proposed here has six items. Define spin ratio with radius or diameter explicit. State Reynolds number and turbulence or roughness condition. State aspect ratio and end-plate geometry. Report lift, drag, and spin power together. State wind angle and ship or freestream speed for thrust conversion. Distinguish measured, simulated, and ideal-formula coefficients. Claim carrying those items can be compared across rotor, ball, and laboratory cylinder literatures. Claim omitting spin definition cannot.\n\nCap sensitivity was examined conceptually. Plateau coefficient seven instead of nine lowers saturated lift per span from 551 to about 429 newtons per metre; plateau eleven raises it to about 674. Saturation alpha shifts accordingly. Conclusions about diminishing returns and moderate-spin optimum survive cap uncertainty. Certified design needs geometry-specific plateau from tunnel or validated simulation [1]. Table cap is therefore transparent assumption, not hidden fitting. Readers can substitute measured plateau and rescale.\n\nReference-length convention was fixed to diameter. Wing literature uses chord; cylinder diameter is analogous chord. Radius-based coefficient would double values and confuse comparison. Spin ratio alpha uses radius surface speed, standard in rotor literature. Some ball literature defines spin parameter with radius as well, others with diameter. Conversion factor two must be checked before comparing coefficients. Method states both conventions explicitly to prevent that common error.\n\nLiterature selection spans experiment, rarefied flow, energy normalisation, negative Magnus simulation, rotor simulation, control, optical analogue, and flapping application. Each supports specific regime boundary. That mapping prevents ideal formula from being credited beyond viscous domain. Readers can trace where circulation table ends and geometry-specific aerodynamics begins."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Spin sweep delivers saturation message. Ideal coefficient rises 0, 3.14, 6.28, 9.42, 12.57, 18.85, 25.13 across alpha zero to four. Capped coefficient follows ideal to alpha one, reaches nine near alpha 1.43, then plateaus. Lift per span for unit diameter at 10 metres per second rises 192 newtons per metre at alpha 0.5, 385 at alpha one, and saturates near 551 from alpha 1.5 onward in illustration. Spinning faster beyond saturation buys no lift in model, while real drag and power continue rising. Optimum lies before plateau.\n\nModerate spin efficiency is striking. At alpha one, capped coefficient 6.28 is roughly four times conventional wing maximum, on diameter reference. Rotor section one metre diameter and ten metres span would generate about 3.85 kilonewtons lift at 10 metres per second wind, before thrust-direction projection and losses. That explains ship propulsion interest despite motor power. Energy interpretation caution remains: lift coefficient normalised by diameter and freestream dynamic pressure flatters rotor compared with wing area conventions [4]. Net benefit requires drag, power, and wind-angle accounting [2].\n\nHigh-spin diminishing returns govern control strategy. Increasing alpha from 1.5 to 3 doubles surface speed and spin power demand, yet capped lift stays constant in illustration and real lift gains little while drag rises. Rotational speed control should therefore track wind and ship speed to maintain alpha near efficient range, not maximum revolutions [2]. In strong wind, slower rotation maintains alpha; in light wind, faster rotation may reach lift threshold but power cost rises. Control law follows spin ratio, not fixed rpm.\n\nNegative Magnus regime bounds table applicability. Near critical Reynolds number, transition asymmetry can reverse lift at low to moderate alpha, as simulation shows [3]. Smooth ball or cylinder in that regime curves opposite ideal direction. Roughness, seams, or turbulence can suppress reversal. Table assumes normal Magnus regime with established circulation. Experiments must map Reynolds-alpha plane for their surface before applying capped model. Rotor operating Reynolds number usually high and end-plated, reducing reversal risk, but startup and low wind transients deserve check.\n\nAspect-ratio example quantifies end-plate value. Short cylinder without end plates loses circulation at tips, effective coefficient well below two-dimensional table. Adding end disc and increasing height raises coefficient toward plateau and improves lift-to-drag. Flettner rotor design therefore treats disc diameter as aerodynamic parameter, not decoration. Simulation of full rotor captures tip and wake interaction [1]. Laboratory coefficient measured on short cylinder should not be scaled to tall rotor without aspect correction, nor tall-rotor coefficient applied to ball.\n\nDrag and power example completes budget. If drag coefficient near one at alpha two, drag per span at same conditions is about 61 newtons per metre, lift-to-drag near nine using capped lift. Spin power depends torque coefficient and surface speed, rising steeply with alpha. Net ship thrust further projects lift and drag onto heading by apparent wind angle. Favourable beam wind converts most lift to thrust; head wind offers little. Rotor benefit is route and weather dependent. Reporting annual fuel saving requires wind statistics, not single-condition coefficient [2].\n\nAnalogue systems show principle breadth. Rarefied-gas Magnus force persists when continuum boundary layer disappears, with molecular reflection asymmetry replacing viscous circulation [5]. Optical Magnus transverse force arises from photophoretic heating of spinning cylinder [6]. Flapping-wing leading-edge cylinder uses Magnus interaction unsteady to harvest energy [7]. Those results confirm asymmetry principle while warning coefficients do not transfer. Mechanism naming is essential: aerodynamic circulation, rarefied molecular, optical photophoretic, and unsteady flapping are distinct design problems sharing name.\n\nSimulation and experiment comparison anchors saturation. Direct numerical simulation of Flettner rotor resolves turbulent wake, separation, and load fluctuation beyond steady table [1]. Earlier experimental flow-force correlation on spinning ogive cylinder linked wake structure to Magnus characteristics [8]. Together they support capped-lift picture: circulation grows, separation limits it, wake carries deficit. Table ideal column is upper reference; capped column is design orientation; validated simulation or tunnel data supply certified values for specific geometry.\n\nWorked ship example scales table. Rotor diameter 4 metres, height 24 metres, apparent wind 12 metres per second, alpha near 1.2, coefficient near 7.5 before losses. Lift estimate half density times speed squared times diameter times height times coefficient gives about 63 kilonewtons. Projection onto heading in favourable beam wind might convert majority to thrust, equivalent to substantial engine power at ship speed. Drag, tip loss, heel, and spin power reduce net benefit. Order-of-magnitude shows why rotors attract shipping interest while requiring operational accounting [1, 2].\n\nWorked ball example contrasts geometry. Sphere spin ratio 0.2 gives lift coefficient order 0.2 to 0.3 depending roughness and Reynolds number, far below cylinder two pi alpha prediction 1.26. Three-dimensional relief and separation limit sphere circulation more strongly. Applying cylinder formula to ball overpredicts curve severalfold. Geometry-specific coefficient is mandatory. Shared Magnus name does not imply shared coefficient. That warning applies equally to ogive projectile, cylinder rotor, and sphere [8].\n\nControl example follows wind change. Rotor surface speed fixed at 20 metres per second in apparent wind rising from 10 to 20 metres per second: alpha falls from 2 to 1, moving from saturation toward efficient strong lift, while dynamic pressure quadruples. Lift rises despite alpha fall. Controller may reduce rpm to save power while maintaining thrust. In falling wind, raising rpm maintains alpha but power cost climbs. Real-time rotational control optimises that trade against ship energy metric [2]. Fixed-rpm operation is rarely optimal.\n\nFailure-mode diagnosis uses scaling tests. Lift reversing sign at moderate alpha indicates negative Magnus transition regime [3]. Lift far below table with correct alpha indicates tip loss, low aspect ratio, or separation from roughness and fouling. Lift matching table but no fuel saving indicates drag, power, heel, or wind-angle accounting failure. Vibration at shedding frequency indicates wake-structure interaction. Each signature points to different remedy: surface treatment, end plate, control law, or structural detuning. Table null expectation makes diagnosis quantitative.\n\nSurface condition example matters at sea. Salt, fouling, ice, and damage alter roughness and effective diameter, shifting transition and plateau. Rotor performance monitoring should compare thrust estimate with wind, rpm, and ship response to detect degradation. Cleaning schedule becomes aerodynamic maintenance. Laboratory smooth-cylinder coefficient is initial condition, not lifetime guarantee. Reporting surface state in trials allows performance decay to be separated from wind statistics.\n\nAnalogue comparison prevents coefficient borrowing. Rarefied Magnus force scaling with molecular flux cannot use continuum lift coefficient [5]. Optical Magnus force from photophoresis depends illumination and thermal accommodation [6]. Flapping leading-edge cylinder interacts with unsteady vortex system [7]. Each is interesting transverse-force physics. None validates Flettner thrust coefficient. Mechanism label must accompany Magnus name in interdisciplinary literature, or search results mislead design.\n\nSensitivity to wind speed is quadratic in lift at fixed alpha, but alpha itself changes if rpm fixed. Doubling wind speed quadruples dynamic pressure while halving alpha. Coefficient falls from plateau toward moderate value, net lift still rises strongly. Control system must solve coupled relation, not treat coefficient constant. Table plus alpha definition allows that calculation for any wind and rpm pair. Reporting operating point as alpha and dynamic pressure separates aerodynamic regime from weather strength.\n\nReynolds-number example locates regime. Cylinder diameter 4 metres, wind 12 metres per second, air kinematic viscosity about 1.5 times ten to minus five gives Reynolds number near 3.2 million, turbulent boundary layer regime. Laboratory cylinder diameter 0.1 metre at same speed gives Reynolds near eighty thousand, transition-sensitive regime where negative Magnus risk higher [3]. Scaling coefficient between those facilities without Reynolds correction is unsafe. Full-scale rotor and model test inhabit different boundary-layer worlds despite same alpha.\n\nDesign pre-registration follows table logic. Before building rotor, choose diameter and height, predict alpha range across wind statistics, estimate capped lift and drag, budget spin power and heel, specify tunnel or simulation validation and sea-trial metrics. If plateau coefficient assumption drives business case, sensitivity to cap seven versus nine must be shown. That advance specification prevents ideal coefficient from smuggling unrealistic thrust into investment decision. Aerodynamic optimism is expensive at ship scale.\n\nComparison with sail and wing clarifies niche. Rotor lift coefficient high but drag and power accompany it; sail produces lift without spin power but needs area, rigging, and handling. Wing sail offers controlled airfoil performance with mechanical complexity. Route wind angle distribution decides which device wins. Magnus rotor advantage is compact deck footprint, push-button control, and strong lift in beam winds. Disadvantage is power draw, heel, and head-wind drag. Table coefficient starts comparison; operational simulation finishes it [1, 2].\n\nFinal sensitivity comparison joins levers in one budget. Starting alpha 0.5, lift per span 192 newtons per metre. Doubling alpha to one doubles lift to 385. Raising alpha to 1.5 reaches capped 551, gain forty-three percent for fifty percent more surface speed. Raising alpha to three adds no capped lift while spin power rises sharply. Doubling wind speed at fixed alpha quadruples lift through dynamic pressure, but requires doubling surface speed to hold alpha. Wind is strongest lever when present; spin control harvests it efficiently near moderate alpha, wastefully beyond saturation.\n\nObservational checklist for rotor trial follows table. Record true and apparent wind, ship speed and heading, rotor rpm and surface speed, alpha, lift estimate, drag estimate, spin power, heel, and fuel or shaft power change. Compare operating points across alpha sweep with capped model. Identify plateau, drag rise, and control optimum from data rather than brochure coefficient. That sequence separates aerodynamic performance from weather luck and route effects in sea trials [1, 2].\n\nNumerical example with heel constraint shows operational cap. Rotor lift high on mast creates heeling moment; ship stability or cargo limits may cap usable alpha below aerodynamic plateau in strong beam wind. Controller then reduces rpm despite available thrust, trading propulsion for safety. Aerodynamic optimum and operational optimum differ. Reporting alpha limit reason, power, drag, heel, or structure, clarifies trial data. Magnus table gives available lift; ship integration decides usable lift.\n\nThat operating corner also defines simulation benchmark protocol. Compute lift, drag, torque across alpha sweep at stated Reynolds, aspect, and end-plate geometry; compare ideal slope at low alpha and plateau at high alpha; resolve wake fluctuation loads; then add ship apparent-wind and control model. Passing aerodynamic benchmark earns trust for voyage optimisation. Failing it localises turbulence, separation, or tip-flow modelling before fuel claims are made [1].\n\nThat benchmark protocol also defines laboratory reporting standard. Force balance, flow visualisation or simulation field, alpha and Reynolds sweep, surface state, and end conditions should be archived together. Later designers can then extract plateau for their geometry instead of borrowing coefficient from incompatible setup [1, 8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Magnus lift grows as two pi alpha in ideal circulation theory, reaching coefficient 6.28 at spin ratio one, then saturates in viscous flow near high single digits. For unit diameter cylinder at 10 metres per second, illustrative capped lift saturates near 551 newtons per metre. Moderate spin gives enormous lift; excessive spin buys drag and power without proportional thrust. Those numbers summarise quantitative content and operating implication.\n\nContribution is reporting discipline grounded in saturation. Define spin ratio, state Reynolds number and roughness, state aspect ratio and end plates, report drag and spin power with lift, distinguish ideal, simulated, and measured coefficients. Each rule answers documented failure mode, from negative Magnus reversal [3] through tip losses and energy-normalisation issues [4] to rotor control optimisation [1, 2].\n\nFuture work should map plateau coefficient across Reynolds, aspect, end-plate, and roughness systematically, validate simulation against full-scale rotor loads, and optimise control under real wind statistics. Negative Magnus boundaries need surface-specific charts. Analogue optical and rarefied systems need mechanism-specific scaling rather than borrowed aerodynamic coefficients [5, 6]. Each direction refines saturation model table illustrates.\n\nFor practitioner, message compresses to three rules. Spin to efficient alpha, not maximum rpm. Design end plates and aspect ratio as lift devices. Budget drag, power, and wind angle before claiming thrust. Spinning cylinder converts circulation into lift with remarkable strength, until separation imposes limit; respecting that limit is rotor engineering.\n\nLimitations bound account. Capped coefficient is illustrative plateau, not universal prediction. Reynolds, aspect, end-plate, roughness, turbulence, and unsteady wake move saturation and drag. Negative Magnus can reverse sign. Ship benefit depends wind statistics, route, heel, power, and structure. Tables give ideal reference and saturation orientation. Certified values require geometry-specific tunnel, simulation, and sea-trial data [1, 2].\n\nTeaching value is broad. Magnus effect joins boundary layer, circulation, separation, sports flight, ship propulsion, and analogue transverse forces in one spin-ratio table. Students can compute ideal lift, confront saturation, and budget power. Engineers can size rotor and control alpha. Few aerodynamic effects show ideal theory and viscous limit so clearly side by side.\n\nExperimental checklist summarises discipline. Define alpha with radius surface speed. State Reynolds number, roughness, aspect ratio, end-plate geometry. Measure lift, drag, torque, and spin power together. Map alpha sweep through saturation and check sign reversal. Convert lift to thrust with apparent-wind geometry. Compare ideal, capped, simulated, and measured coefficients separately. That sequence applies to rotor ships, laboratory cylinders, and sports balls with geometry-specific coefficients. It turns spinning-cylinder force into comparable aerodynamic evidence.\n\nBroader significance closes account. Magnus lift shows viscosity creating circulation that inviscid theorem then accounts, a partnership central to aerodynamics. Saturation shows separation limiting that partnership. Flettner rotors turn effect into emissions-saving thrust when wind, control, and structure align [1, 2]. Negative Magnus and analogue forces show boundaries of simple picture [3, 5, 6]. Keeping regime explicit preserves both opportunity and caution.\n\nFinal rule concerns language. Calling every transverse force on spinning body Magnus lift empties term. Claim requires spin direction, alpha, Reynolds regime, geometry, and mechanism. Aerodynamic, rarefied, optical, and unsteady flapping forces differ. Distinguishing them is design-critical. Quantitative account here supplies tests. Used consistently, they keep century-old effect precise in shipping, sport, and analogue physics.\n\nScale first, label second ordering summarises method. Compute alpha, estimate ideal coefficient, apply saturation awareness, budget drag and power, project thrust, then claim benefit. Tables are tools for that ordering, from ball curve to rotor ship. Used before design they size rotor and control range. Used after trial they discipline interpretation. Either way, circulation and separation must both appear in numbers.\n\nReaders retaining one relation should retain lift per span equals density times speed times circulation, with ideal circulation two pi R squared omega and viscous saturation limiting real circulation. That structure contains mechanism, scaling, and limit in one line. Drag, power, aspect ratio, and Reynolds regime refine it. Specifications respecting that structure will be quantitatively honest. Specifications extrapolating two pi alpha to extreme spin will eventually be corrected by separation itself.\n\nThose tools are deliberately elementary. Spin ratio, ideal coefficient, capped plateau, dynamic pressure, and thrust projection require no CFD, yet capture operating range and diminishing returns CFD refines. Advanced simulation adds wake turbulence, tip flow, and load fluctuation [1]. It does not replace alpha discipline. Field spanning ball flight to rotor shipping must keep definitions visible, or coefficients cannot accumulate into comparable knowledge.\n\nCirculation creates lift, separation limits circulation, drag and power price it, apparent wind directs it. Those four statements summarise Magnus engineering. Keeping alpha, Reynolds number, geometry, and power explicit preserves them in design, trial, and teaching alike [1, 2, 4].\n\nThat discipline is deliverable alongside lift table, ready for rotor sizing, control-law design, ball-flight interpretation, and critical reading of thrust claims across shipping and sport.\n\nBenchmark first, thrust claim second ordering summarises method. Ideal coefficient, saturation cap, drag and power budget, apparent-wind projection, and trial alpha sweep form sequence from table to trustworthy rotor assessment in design and operation.\n\nModerate spin, strong lift; excessive spin, saturated lift and rising cost. That progression is table in words. Designing rotor size, end plate, surface, and control law around progression is practical deliverable of this account for wind-assisted shipping and spinning-cylinder aerodynamics alike.\n\nAvailable lift, usable thrust, and net fuel saving are distinct quantities. Ideal coefficient estimates first, capped model orients second, operational accounting proves third. Keeping distinctions explicit prevents rotor physics from being oversold or unfairly dismissed when weather and integration dominate outcome [1, 2, 4].\n\nSpin ratio decides regime, circulation decides lift, separation decides limit, power decides value. Reporting those four quantities is complete discipline recommended here for every Magnus claim, from curveball to Flettner rotor.\n\nThose distinctions also guide future research. Plateau mapping across Reynolds and geometry, full-scale load measurement, control under wind statistics, and surface-condition monitoring will convert illustrative cap into certified design charts [1, 2]. Negative Magnus boundary mapping will protect low-Reynolds applications [3]. Analogue mechanisms need separate scaling [5, 6, 7]. Coordinated progress turns Magnus effect from striking demonstration into predictable engineering across shipping, sport, and microfluidic or optical systems.\n\nModerate alpha, end-plated geometry, turbulent Reynolds regime, and power-aware control form efficient operating corner. Designing toward that corner, and reporting departure from it, is practical deliverable of this account.\n\nBenchmark first, fuel claim second ordering summarises method. Alpha definition, ideal slope, saturation plateau, drag and power budget, apparent-wind projection, and trial sweep form sequence from table to trustworthy Magnus assessment in design and operation.\n\nSpinning cylinder converts circulation into lift until separation limits it; reporting alpha, Reynolds number, geometry, and power makes that conversion predictable.\n\nIdeal circulation, viscous saturation, and power-aware operation form complete Magnus account. Keeping alpha definition and flow regime explicit preserves that account across rotor ships, laboratory cylinders, sports balls, and analogue transverse-force systems.\n\nModerate spin gives strong lift, saturation limits excess, and reporting discipline makes benefit measurable. That is Magnus effect as engineering, not only as curveball curiosity.\n\nAlpha, Reynolds number, geometry, drag, and power reported together make Magnus lift predictable.\n\nThat reporting set is deliverable alongside lift table for design, trial, and teaching.\n\nCirculation, saturation, and power accounting complete the Magnus story told here.\n\nReport alpha and regime; respect saturation; budget power.\n\nThat discipline makes Magnus lift engineering-ready.\n\nSaturation respected, Magnus lift becomes predictable thrust.\n\nPredictable thrust follows disciplined reporting."
+    }
+  ],
+  "slug": "magnus-effect-spinning-cylinder-lift-circulation-spin-ratio",
+  "tables": [
+    {
+      "caption": "Ideal and capped Magnus lift by spin ratio",
+      "rows": [
+        [
+          "Spin ratio alpha",
+          "Ideal lift coefficient 2 pi alpha",
+          "Illustrative capped coefficient",
+          "Lift per span at 10 m/s, D=1 m (N/m)"
+        ],
+        [
+          "0",
+          "0.00",
+          "0.00",
+          "0"
+        ],
+        [
+          "0.5",
+          "3.14",
+          "3.14",
+          "192"
+        ],
+        [
+          "1",
+          "6.28",
+          "6.28",
+          "385"
+        ],
+        [
+          "1.5",
+          "9.42",
+          "9.00",
+          "551"
+        ],
+        [
+          "2",
+          "12.57",
+          "9.00",
+          "551"
+        ],
+        [
+          "3",
+          "18.85",
+          "9.00",
+          "551"
+        ],
+        [
+          "4",
+          "25.13",
+          "9.00",
+          "551"
+        ]
+      ],
+      "source": "Author calculations from Kutta-Joukowski relation with illustrative saturation cap"
+    },
+    {
+      "caption": "Magnus regimes by spin ratio",
+      "rows": [
+        [
+          "Regime",
+          "Spin ratio",
+          "Flow behaviour",
+          "Design implication"
+        ],
+        [
+          "Weak spin",
+          "below 0.5",
+          "Near-linear lift growth",
+          "Predictable control"
+        ],
+        [
+          "Moderate spin",
+          "0.5 to 1.5",
+          "Strong lift, separation shifts",
+          "Flettner operating range"
+        ],
+        [
+          "High spin",
+          "1.5 to 3",
+          "Saturation, drag rises",
+          "Diminishing returns"
+        ],
+        [
+          "Very high spin",
+          "above 3",
+          "Separation and power dominate",
+          "Efficiency falls"
+        ]
+      ],
+      "source": "Author regime interpretation from circulation theory and viscous limits"
+    }
+  ],
+  "title": "Magnus effect: spinning cylinder lift, circulation and spin ratio saturation"
+}
