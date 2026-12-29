@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -66,7 +66,7 @@
 {\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
 \vspace{3pt}
 {\small\sffamily\color{dggray}Published: 22 December 2026, 14:00 UTC (GMT)\par}
-\vspace{3pt}{\small\color{dggray}BNCC EM13CNT104 · Physics, Review, BNCC EM13CNT104\par}
+\vspace{3pt}{\small\color{dggray}Physics, Review, BNCC EM13CNT104\par}
 \end{center}
 \vspace{8pt}
 \begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
@@ -81,7 +81,7 @@ The objective of this review is to explain oscillometric blood pressure sleeves 
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-HAb2Stbl40zi} (\url{https://d-fly.pages.dev/r/Dragonfly-HAb2Stbl40zi})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-HAb2Stbl40zi} (\url{https://andradepsa.github.io/dragonfly-physics/articles/oscillometric-blood-pressure-sleeves-and-artery-wall-oscillations/})\\[3pt]
 \textbf{Published:} 22 December 2026, 14:00 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Oscillometric blood pressure sleeves and artery wall oscillations. Dragonfly Journal of Physics. Published 22 December 2026, 14:00 UTC (GMT). \texttt{Dragonfly-HAb2Stbl40zi}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -176,7 +176,7 @@ The state of pressure sensor competes with the meaning of oscillometric method i
 
 Conclusion language stays cautious where evidence from home monitoring routines is sparse, at least near 2 to 5 millimetres of mercury per second. At first glance, the interface at pressure sensor exposes the onset of arm movement artefacts as excursion and diffraction move together, during home monitoring routines.
 
-\begin{table}[htbp]\centering\caption{Illustrative quantities for an oscillometric cuff measuring blood pressure, with cuff pressure and oscillation amplitude as nameplate variables. Source: Illustrative scenario ranges defined in this article; not measurements of a specific installation.}\begin{tabular}{lll}\toprule Quantity or aspect & Illustrative range or state & Why it matters \\ cuff pressure & 0 to 200 millimetres of mercury & Sets the scale at which inflatable cuff begins to dominate oscillometric measurement \\ oscillation amplitude & 0.1 to 5 millimetres of mercury & Marks the threshold the clinic nurse should monitor under load \\ heart rate & 40 to 140 beats per minute & Controls how much headroom remains before symptoms appear \\ deflation rate & 2 to 5 millimetres of mercury per second & Reveals linkage between pressure sensor and brachial artery in duty \\ cuff width & 12 to 16 centimetres & Decides whether drift stays gradual or turns abrupt \\ failure signature & arrhythmia confusing algorithms & Early warning here beats late repair of inflatable cuff \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Illustrative quantities for an oscillometric cuff measuring blood pressure, with cuff pressure and oscillation amplitude as nameplate variables. Source: Illustrative scenario ranges defined in this article; not measurements of a specific installation.}\begin{tabularx}{\linewidth}{>{\hsize=0.576\hsize\raggedright\arraybackslash}X>{\hsize=0.904\hsize\raggedright\arraybackslash}X>{\hsize=1.520\hsize\raggedright\arraybackslash}X}\toprule Quantity or aspect & Illustrative range or state & Why it matters \\ cuff pressure & 0 to 200 millimetres of mercury & Sets the scale at which inflatable cuff begins to dominate oscillometric measurement \\ oscillation amplitude & 0.1 to 5 millimetres of mercury & Marks the threshold the clinic nurse should monitor under load \\ heart rate & 40 to 140 beats per minute & Controls how much headroom remains before symptoms appear \\ deflation rate & 2 to 5 millimetres of mercury per second & Reveals linkage between pressure sensor and brachial artery in duty \\ cuff width & 12 to 16 centimetres & Decides whether drift stays gradual or turns abrupt \\ failure signature & arrhythmia confusing algorithms & Early warning here beats late repair of inflatable cuff \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}P_{MAP} \approx P_{dia} + (P_{sys} - P_{dia}) / 3\end{equation}
 \begin{equation}C = dV / dP\end{equation}
 
@@ -193,13 +193,13 @@ Conclusion language stays cautious where evidence from home monitoring routines 
 \renewcommand{\refname}{References}
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
-\bibitem{ref1} Podgorsak, E. B. (2016). Radiation Physics for Medical Physicists. \textit{Springer}. \url{https://link.springer.com/}
+\bibitem{ref1} Alghamdi, A.; Polat, K.; Alghoson, A.; Alshdadi, A.; et al. (2020). Gaussian process regression (GPR) based non-invasive continuous blood pressure prediction method from cuff oscillometric signals. \textit{Applied Acoustics}. \href{https://doi.org/10.1016/j.apacoust.2020.107256}{https://doi.org/10.1016/j.apacoust.2020.107256}
 \bibitem{ref2} Halliday, D.; Resnick, R.; Walker, J. (2014). Fundamentals of Physics. \textit{Wiley}. \url{https://www.wiley.com/}
-\bibitem{ref3} Born, M.; Wolf, E. (1999). Principles of Optics. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
-\bibitem{ref4} Saleh, B. E. A.; Teich, M. C. (2019). Fundamentals of Photonics. \textit{Wiley}. \url{https://www.wiley.com/}
-\bibitem{ref5} Rossing, T. D. (2007). Springer Handbook of Acoustics. \textit{Springer}. \url{https://link.springer.com/}
+\bibitem{ref3} Van Moer, W.; Barbe, K. (2011). Influence of the cuff deflation mode on oscillometric blood pressure measurements. \textit{2011 IEEE International Symposium on Medical Measurements and Applications}. \href{https://doi.org/10.1109/memea.2011.5966650}{https://doi.org/10.1109/memea.2011.5966650}
+\bibitem{ref4} Ng, K.; Small, C. (1993). Changes in oscillometric pulse amplitude envelope with cuff size: implications for blood pressure measurement criteria and cuff size selection. \textit{Journal of Biomedical Engineering}. \href{https://doi.org/10.1016/0141-5425(93)90003-h}{https://doi.org/10.1016/0141-5425(93)90003-h}
+\bibitem{ref5} Climie, R.; Schultz, M.; Nikolic, S.; Ahuja, K.; et al. (2011). P6.05 VALIDITY AND REPRODUCIBILITY OF A NEW METHOD TO ESTIMATE CENTRAL BLOOD PRESSURE FROM THE UPPER ARM CUFF OSCILLOMETRIC SIGNAL. \textit{Artery Research}. \href{https://doi.org/10.1016/j.artres.2011.10.091}{https://doi.org/10.1016/j.artres.2011.10.091}
 \bibitem{ref6} Young, H. D.; Freedman, R. A. (2020). University Physics with Modern Physics. \textit{Pearson}. \url{https://www.pearson.com/}
-\bibitem{ref7} Serway, R. A.; Jewett, J. W. (2019). Physics for Scientists and Engineers. \textit{Cengage}. \url{https://www.cengage.com/}
-\bibitem{ref8} Griffiths, D. J. (2017). Introduction to Electrodynamics. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
+\bibitem{ref7} Jekell, A.; Kahan, T. (2017). The usefulness of a single arm cuff oscillometric method (Arteriograph) to assess changes in central aortic blood pressure and arterial stiffness by antihypertensive treatment: results from the Doxazosin-Ramipril Study. \textit{Blood Pressure}. \href{https://doi.org/10.1080/08037051.2017.1394791}{https://doi.org/10.1080/08037051.2017.1394791}
+\bibitem{ref8} Geddes, L.; Newberg, D. (1977). Cuff Pressure Oscillations in the Measurement of Relative Blood Pressure. \textit{Psychophysiology}. \href{https://doi.org/10.1111/j.1469-8986.1977.tb03377.x}{https://doi.org/10.1111/j.1469-8986.1977.tb03377.x}
 \end{thebibliography}
 \end{document}
