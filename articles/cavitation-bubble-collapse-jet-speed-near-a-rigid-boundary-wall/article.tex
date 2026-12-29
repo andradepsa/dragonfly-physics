@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -66,7 +66,7 @@
 {\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
 \vspace{3pt}
 {\small\sffamily\color{dggray}Published: 23 December 2026, 13:20 UTC (GMT)\par}
-\vspace{3pt}{\small\color{dggray}BNCC EM13CNT307 · Physics, Review, Fluid Physics\par}
+\vspace{3pt}{\small\color{dggray}Physics, Review, Fluid Physics\par}
 \end{center}
 \vspace{8pt}
 \begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
@@ -81,7 +81,7 @@ The objective of this review is to examine cavitation bubble collapse jet speed 
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-URbAsGzvekpR} (\url{https://d-fly.pages.dev/r/Dragonfly-URbAsGzvekpR})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-URbAsGzvekpR} (\url{https://andradepsa.github.io/dragonfly-physics/articles/cavitation-bubble-collapse-jet-speed-near-a-rigid-boundary-wall/})\\[3pt]
 \textbf{Published:} 23 December 2026, 13:20 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Cavitation bubble collapse jet speed near a rigid boundary wall. Dragonfly Journal of Physics. Published 23 December 2026, 13:20 UTC (GMT). \texttt{Dragonfly-URbAsGzvekpR}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -160,8 +160,8 @@ Unresolved uncertainty remains at intense the stand off distance normalised by m
 
 Taken together, results show the hierarchy survives responsiveness checks, alternative weights and stricter regulation of cushioning by residual gas inside the bubble \cite{ref7}. The conclusion thus contributes a operational span for the collapse jet speed toward the wall, not a general constant for laser induced cavitation bubbles near walls.
 
-\begin{table}[htbp]\centering\caption{Working ranges for the collapse jet speed toward the wall and companion quantities in laser induced cavitation bubbles near walls, as used throughout this review. Source: Synthesis ranges compiled in this article from the cited literature on laser induced cavitation bubbles near walls, not measurements of one specific installation.}\begin{tabular}{lll}\toprule Quantity or aspect & Working range & Why it matters \\ jet speed & 10 to 300 metres per second & Controls the main response \\ stand off ratio & 0.3 to 3 & Sets the comparison scale \\ maximum radius & 0.1 to 5 millimetres & Separates fast and slow regimes \\ collapse time & 10 to 500 microseconds & Bounds credible claims \\ \bottomrule\end{tabular}\end{table}
-\begin{table}[htbp]\centering\caption{Diagnostic quantities for checking claims about the collapse jet speed toward the wall, separating routine behaviour from anomalous behaviour. Source: Diagnostic ranges defined in this article for laser induced cavitation bubbles near walls, to be read beside the cited sources rather than as primary data.}\begin{tabular}{lll}\toprule Quantity or aspect & Working range & Why it matters \\ ultra high speed shadowgraph imaging & compared across independent samples & Tests regime boundaries \\ cushioning by residual gas inside the bubble & bounded or modelled explicitly & Flags confounding effects \\ pressure gradient focusing during asymmetric collapse & varied in models and natural experiments & Identifies the leading mechanism \\ sample size & tens to hundreds of independent cases & Guards against artefact claims \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Working ranges for the collapse jet speed toward the wall and companion quantities in laser induced cavitation bubbles near walls, as used throughout this review. Source: Synthesis ranges compiled in this article from the cited literature on laser induced cavitation bubbles near walls, not measurements of one specific installation.}\begin{tabularx}{\linewidth}{>{\hsize=0.824\hsize\raggedright\arraybackslash}X>{\hsize=1.035\hsize\raggedright\arraybackslash}X>{\hsize=1.140\hsize\raggedright\arraybackslash}X}\toprule Quantity or aspect & Working range & Why it matters \\ jet speed & 10 to 300 metres per second & Controls the main response \\ stand off ratio & 0.3 to 3 & Sets the comparison scale \\ maximum radius & 0.1 to 5 millimetres & Separates fast and slow regimes \\ collapse time & 10 to 500 microseconds & Bounds credible claims \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Diagnostic quantities for checking claims about the collapse jet speed toward the wall, separating routine behaviour from anomalous behaviour. Source: Diagnostic ranges defined in this article for laser induced cavitation bubbles near walls, to be read beside the cited sources rather than as primary data.}\begin{tabularx}{\linewidth}{>{\hsize=1.189\hsize\raggedright\arraybackslash}X>{\hsize=0.976\hsize\raggedright\arraybackslash}X>{\hsize=0.835\hsize\raggedright\arraybackslash}X}\toprule Quantity or aspect & Working range & Why it matters \\ ultra high speed shadowgraph imaging & compared across independent samples & Tests regime boundaries \\ cushioning by residual gas inside the bubble & bounded or modelled explicitly & Flags confounding effects \\ pressure gradient focusing during asymmetric collapse & varied in models and natural experiments & Identifies the leading mechanism \\ sample size & tens to hundreds of independent cases & Guards against artefact claims \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}the collapse jet speed toward the wall as a function of the stand off distance normalised by maximum radius with a correction from cushioning by residual gas inside the bubble\end{equation}
 \begin{equation}pressure gradient focusing during asymmetric collapse scaling relation for laser induced cavitation bubbles near walls normalised by jet impact\end{equation}
 
@@ -179,14 +179,14 @@ Taken together, results show the hierarchy survives responsiveness checks, alter
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
 \bibitem{ref1} Lohse, D. (2018). Bubble Puzzles: From Fundamentals to Applications. \textit{Physical Review Fluids}. \url{https://doi.org/10.1103/PhysRevFluids.3.110504}
-\bibitem{ref2} Brenner, M. P.; Chong, S.; Nagel, S. R. (2019). Dynamics of Singularities. \textit{Annual Review of Fluid Mechanics}. \url{https://doi.org/10.1146/annurev-fluid-010518-040424}
-\bibitem{ref3} Landau, L. D.; Lifshitz, E. M. (1987). Fluid Mechanics. \textit{Elsevier}. \url{https://www.sciencedirect.com/}
-\bibitem{ref4} Batchelor, G. K. (1967). An Introduction to Fluid Dynamics. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
-\bibitem{ref5} Acheson, D. J. (1990). Elementary Fluid Dynamics. \textit{Oxford University Press}. \url{https://academic.oup.com/}
-\bibitem{ref6} Drazin, P. G.; Reid, W. H. (2004). Hydrodynamic Stability. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
-\bibitem{ref7} Guyon, E.; Hulin, J.-P.; Petit, L.; Mitescu, C. D. (2015). Physical Hydrodynamics. \textit{Oxford University Press}. \url{https://academic.oup.com/}
-\bibitem{ref8} de Gennes, P.-G.; Brochard-Wyart, F.; Quere, D. (2004). Capillarity and Wetting Phenomena. \textit{Springer}. \url{https://link.springer.com/}
-\bibitem{ref9} Israelachvili, J. N. (2011). Intermolecular and Surface Forces. \textit{Elsevier}. \url{https://www.sciencedirect.com/}
-\bibitem{ref10} Eggers, J.; Villermaux, E. (2008). Physics of Liquid Jets. \textit{Reports on Progress in Physics}. \url{https://doi.org/10.1088/0034-4885/71/3/036601}
+\bibitem{ref2} Yin, J.; Yu, Y.; Zhang, Y.; Tian, L.; et al. (2025). Collapse dynamics and jet transition in the interaction between a near-wall cavitation bubble and a spherical air bubble. \textit{Physics of Fluids}. \href{https://doi.org/10.1063/5.0276870}{https://doi.org/10.1063/5.0276870}
+\bibitem{ref3} Kolomietz, V. (2004). Cavitation and bubble collapse in hot asymmetric nuclear matter. \textit{Physical Review C}. \href{https://doi.org/10.1103/physrevc.70.044321}{https://doi.org/10.1103/physrevc.70.044321}
+\bibitem{ref4} Luo, J.; Xu, W.; Khoo, B. (2021). Stratification effect of air bubble on the shock wave from the collapse of cavitation bubble. \textit{Journal of Fluid Mechanics}. \href{https://doi.org/10.1017/jfm.2021.368}{https://doi.org/10.1017/jfm.2021.368}
+\bibitem{ref5} Zhang, X.; Lv, F.; Yuan, H.; Wang, T. (2023). Effect of Solid Particle on Cavitation Bubble Collapse: Asymmetry, Jet Convergence, Period Extension. \textit{Elsevier BV}. \href{https://doi.org/10.2139/ssrn.4426910}{https://doi.org/10.2139/ssrn.4426910}
+\bibitem{ref6} Hattori, S.; Hirose, T.; Sugiyama, K. (2009). Prediction method for cavitation erosion based on measurement of bubble collapse impact loads. \textit{Journal of Physics: Conference Series}. \href{https://doi.org/10.1088/1742-6596/147/1/012011}{https://doi.org/10.1088/1742-6596/147/1/012011}
+\bibitem{ref7} Brennen, C. (1995). Cavitation Bubble Collapse. \textit{Cavitation And Bubble Dynamics}. \href{https://doi.org/10.1093/oso/9780195094091.003.0003}{https://doi.org/10.1093/oso/9780195094091.003.0003}
+\bibitem{ref8} Wang, X.; Wang, Y.; Liang, Q.; Zhang, Y. (2024). Prediction Model of Bubble Collapse Jet. \textit{SpringerBriefs in Energy}. \href{https://doi.org/10.1007/978-3-031-75041-0\_4}{https://doi.org/10.1007/978-3-031-75041-0\_4}
+\bibitem{ref9} Zima, P.; Sedlář, M. (2012). Modeling Bubble Collapse Aggressiveness in Traveling Bubble Cavitation using Bubble Breakup Model. \textit{Proceedings of the 8th International Symposium on Cavitation}. \href{https://doi.org/10.3850/978-981-07-2826-7\_209}{https://doi.org/10.3850/978-981-07-2826-7\_209}
+\bibitem{ref10} Wang, X.; Liang, Q.; Yang, Y.; Shen, J.; et al. (2024). Dynamics of single cavitation bubble collapse jet under particle-wall synergy. \textit{Physics of Fluids}. \href{https://doi.org/10.1063/5.0236265}{https://doi.org/10.1063/5.0236265}
 \end{thebibliography}
 \end{document}
