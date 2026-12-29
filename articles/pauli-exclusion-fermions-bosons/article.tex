@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -81,7 +81,7 @@ This article examines pauli Exclusion, Fermions and Bosons: Statistics That Buil
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-mA9uWiUpYeat} (\url{https://d-fly.pages.dev/r/Dragonfly-mA9uWiUpYeat})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-mA9uWiUpYeat} (\url{https://andradepsa.github.io/dragonfly-physics/articles/pauli-exclusion-fermions-bosons/})\\[3pt]
 \textbf{Published:} 21 December 2026, 12:00 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Pauli Exclusion, Fermions and Bosons: Statistics That Build the Periodic Table. Dragonfly Journal of Physics. Published 21 December 2026, 12:00 UTC (GMT). \texttt{Dragonfly-mA9uWiUpYeat}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -186,7 +186,7 @@ The quantitative spine of the argument is white dwarf maximum mass: 1.44 solar m
 
 Therefore the central claim stands: occupation with exclusion, and the numbers around occupation at Fermi level leave that conclusion little room to escape. Uncertainty in white dwarf maximum mass propagates into every downstream claim about laser physics, which is why calibration dominates the literature. Adjacent vocabulary worth keeping distinct includes optical lattice, eigenstate, Feshbach resonance and probability current, each marking a different physical mechanism. Adjacent vocabulary worth keeping distinct includes contextuality, proton tunnelling in stars, barrier penetration and quantum limit, each marking a different physical mechanism. Therefore the central claim stands: sign change under particle exchange, and the numbers around spin of photon leave that conclusion little room to escape.
 
-\begin{table}[htbp]\centering\caption{Representative scales and benchmark values for the symmetry rules dividing particles into two great families. Source: Values compiled from the cited literature and standard references discussed in the text.}\begin{tabular}{lll}\toprule Quantity & Representative value & Context \\ electron Fermi energy in copper & 7.0 eV & conduction sea depth \\ white dwarf maximum mass & 1.44 solar masses & Chandrasekhar limit \\ Fermi temperature of electrons & 80,000 K & metals are degenerate \\ helium-4 lambda point & 2.17 K & superfluid transition \\ neutron star density & nuclear density & 1e17 kg per cubic metre \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Representative scales and benchmark values for the symmetry rules dividing particles into two great families. Source: Values compiled from the cited literature and standard references discussed in the text.}\begin{tabularx}{\linewidth}{>{\hsize=1.178\hsize\raggedright\arraybackslash}X>{\hsize=0.867\hsize\raggedright\arraybackslash}X>{\hsize=0.956\hsize\raggedright\arraybackslash}X}\toprule Quantity & Representative value & Context \\ electron Fermi energy in copper & 7.0 eV & conduction sea depth \\ white dwarf maximum mass & 1.44 solar masses & Chandrasekhar limit \\ Fermi temperature of electrons & 80,000 K & metals are degenerate \\ helium-4 lambda point & 2.17 K & superfluid transition \\ neutron star density & nuclear density & 1e17 kg per cubic metre \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}f_{FD}=\frac{1}{e^{(E-\mu)/k_BT}+1}\end{equation}
 \begin{equation}f_{BE}=\frac{1}{e^{(E-\mu)/k_BT}-1}\end{equation}
 \begin{equation}E_F=\frac{\hbar^2}{2m}(3\pi^2n)^{2/3}\end{equation}
@@ -205,12 +205,12 @@ Therefore the central claim stands: occupation with exclusion, and the numbers a
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
 \bibitem{ref1} Pauli, W. (1925). Über den Zusammenhang des Abschlusses der Elektronengruppen im Atom mit der Komplexstruktur der Spektren. \textit{Zeitschrift für Physik}. \href{https://doi.org/10.1007/BF02980631}{https://doi.org/10.1007/BF02980631}
-\bibitem{ref2} Bose, S. N. (1924). Plancks Gesetz und Lichtquantenhypothese. \textit{Zeitschrift für Physik}. \href{https://doi.org/10.1007/BF01327326}{https://doi.org/10.1007/BF01327326}
-\bibitem{ref3} Griffiths, D. J.; Schroeter, D. F. (2018). Introduction to Quantum Mechanics. \textit{Cambridge University Press}. \href{https://doi.org/10.1017/9781316995433}{https://doi.org/10.1017/9781316995433}
-\bibitem{ref4} Sakurai, J. J.; Napolitano, J. (2020). Modern Quantum Mechanics. \textit{Cambridge University Press}. \href{https://doi.org/10.1017/9781108587280}{https://doi.org/10.1017/9781108587280}
-\bibitem{ref5} Ashcroft, N. W.; Mermin, N. D. (1976). Solid State Physics. \textit{Holt, Rinehart and Winston}. \url{https://www.elsevier.com/books/solid-state-physics/ashcroft/978-0-03-083993-1}
-\bibitem{ref6} Chandrasekhar, S. (1931). The Maximum Mass of Ideal White Dwarfs. \textit{Astrophysical Journal}. \href{https://doi.org/10.1086/143864}{https://doi.org/10.1086/143864}
-\bibitem{ref7} Tiesinga, E.; Mohr, P. J.; Newell, D. B.; Taylor, B. N. (2021). CODATA Recommended Values of the Fundamental Physical Constants: 2018. \textit{Reviews of Modern Physics}. \href{https://doi.org/10.1103/RevModPhys.93.025010}{https://doi.org/10.1103/RevModPhys.93.025010}
-\bibitem{ref8} Cao, Y.; Fatemi, V.; Fang, S.; Watanabe, K.; Taniguchi, T.; Kaxiras, E.; Jarillo-Herrero, P. (2018). Unconventional Superconductivity in Magic-Angle Graphene Superlattices. \textit{Nature}. \href{https://doi.org/10.1038/nature26154}{https://doi.org/10.1038/nature26154}
+\bibitem{ref2} Javorsek, D. (2000). Testing the Pauli Exclusion Principle with accelerator mass spectrometry. \textit{AIP Conference Proceedings}. \href{https://doi.org/10.1063/1.1337738}{https://doi.org/10.1063/1.1337738}
+\bibitem{ref3} Iguchi, K.; Sutherland, B. (2000). Interacting Particles as neither Bosons nor Fermions: A Microscopic Origin for Fractional Exclusion Statistics. \textit{Physical Review Letters}. \href{https://doi.org/10.1103/physrevlett.85.2781}{https://doi.org/10.1103/physrevlett.85.2781}
+\bibitem{ref4} ISIHARA, A. (1971). Ideal Bosons and Fermions. \textit{Statistical Physics}. \href{https://doi.org/10.1016/b978-0-12-374650-4.50009-7}{https://doi.org/10.1016/b978-0-12-374650-4.50009-7}
+\bibitem{ref5} Speliotopoulos, A. (1997). Turning bosons into fermions: exclusion statistics, fractional statistics and the simple harmonic oscillator. \textit{Journal of Physics A: Mathematical and General}. \href{https://doi.org/10.1088/0305-4470/30/17/024}{https://doi.org/10.1088/0305-4470/30/17/024}
+\bibitem{ref6} Lv, Q.; Li, Y.; Su, Q.; Grobe, R. (2017). Accumulation of bosons between fermions due to the Pauli exclusion principle. \textit{Europhysics Letters}. \href{https://doi.org/10.1209/0295-5075/120/50004}{https://doi.org/10.1209/0295-5075/120/50004}
+\bibitem{ref7} Deb, A.; Kjærgaard, N. (2021). Observation of Pauli blocking in light scattering from quantum degenerate fermions. \textit{Science}. \href{https://doi.org/10.1126/science.abh3470}{https://doi.org/10.1126/science.abh3470}
+\bibitem{ref8} Wang, Z.; Hazzard, K. (2023). Free particles beyond fermions and bosons. \textit{Springer Science and Business Media LLC}. \href{https://doi.org/10.21203/rs.3.rs-3301096/v1}{https://doi.org/10.21203/rs.3.rs-3301096/v1}
 \end{thebibliography}
 \end{document}
