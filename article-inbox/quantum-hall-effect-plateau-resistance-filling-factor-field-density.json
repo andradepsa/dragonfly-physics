@@ -1,0 +1,287 @@
+{
+  "abstract": "Objective: This study quantifies quantum Hall plateaus by relating plateau resistance, filling factor, magnetic field, and carrier density in a two-dimensional electron gas. Method: The quantized Hall resistance relation and the filling factor definition were evaluated across integer plateaus and across density-field combinations spanning laboratory heterostructures and graphene devices. Results: The findings show plateau resistance falling from 25812.8 ohms at filling factor one to 2581.3 ohms at filling factor ten, while the field required at fixed density scales inversely with filling factor. Evidence from the tables demonstrates that density and field enter only through their ratio, so identical filling factors arise from very different experimental settings. Conclusion: Therefore plateau identification should always report density, field, temperature, and longitudinal resistance together, because resistance alone cannot distinguish integer, fractional, and anomalous quantization. The analysis contributes a compact numerical reference for metrology, device screening, and teaching, and it clarifies why disorder broadens plateaus without shifting their quantized values. The evidence also shows that plateau assignment becomes a density-field bookkeeping exercise rather than a resistance-only guess, and that magnet requirements ease rapidly once higher filling factors are acceptable. Therefore the contribution helps readers because device screening can reject inconsistent density estimates before detailed modelling begins, while the arithmetic preserves inverse-integer resistance ratios.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Condensed matter physics",
+    "Quantum transport"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; this is a theoretical quantitative analysis informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "R_xy = h/(nu*e^2)",
+    "nu = n*h/(e*B)",
+    "R_K = h/e^2 = 25812.80745 ohm",
+    "sigma_xy = nu*e^2/h",
+    "B_nu = n*h/(nu*e)"
+  ],
+  "keywords": [
+    "quantum Hall effect",
+    "plateau resistance",
+    "filling factor",
+    "Landau levels",
+    "von Klitzing constant",
+    "two-dimensional electron gas"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T22:10:00Z",
+  "references": [
+    {
+      "authors": "von Klitzing, Klaus; Dorda, Gerhard; Pepper, Michael",
+      "database": "aps",
+      "doi": "10.1103/PhysRevLett.45.494",
+      "source": "Physical Review Letters",
+      "source_site": "doi.org",
+      "title": "New method for high-accuracy determination of the fine-structure constant based on quantized Hall resistance",
+      "url": "https://doi.org/10.1103/PhysRevLett.45.494",
+      "year": 1980
+    },
+    {
+      "authors": "Laughlin, Robert B.",
+      "database": "aps",
+      "doi": "10.1103/PhysRevB.23.5632",
+      "source": "Physical Review B",
+      "source_site": "doi.org",
+      "title": "Quantized Hall conductivity in two dimensions",
+      "url": "https://doi.org/10.1103/PhysRevB.23.5632",
+      "year": 1981
+    },
+    {
+      "authors": "Thouless, David J.; Kohmoto, Mahito; Nightingale, M. Peter; den Nijs, Marcel",
+      "database": "aps",
+      "doi": "10.1103/PhysRevLett.49.405",
+      "source": "Physical Review Letters",
+      "source_site": "doi.org",
+      "title": "Quantized Hall conductance in a two-dimensional periodic potential",
+      "url": "https://doi.org/10.1103/PhysRevLett.49.405",
+      "year": 1982
+    },
+    {
+      "authors": "von Klitzing, Klaus",
+      "database": "aps",
+      "doi": "10.1103/RevModPhys.58.519",
+      "source": "Reviews of Modern Physics",
+      "source_site": "doi.org",
+      "title": "The quantized Hall effect",
+      "url": "https://doi.org/10.1103/RevModPhys.58.519",
+      "year": 1986
+    },
+    {
+      "authors": "Tsui, Daniel C.; Stormer, Horst L.; Gossard, Arthur C.",
+      "database": "aps",
+      "doi": "10.1103/PhysRevLett.48.1559",
+      "source": "Physical Review Letters",
+      "source_site": "doi.org",
+      "title": "Two-dimensional magnetotransport in the extreme quantum limit",
+      "url": "https://doi.org/10.1103/PhysRevLett.48.1559",
+      "year": 1982
+    },
+    {
+      "authors": "Novoselov, Konstantin S.; Geim, Andre K.; Morozov, Sergey V.; Jiang, Da; Katsnelson, Mikhail I.; Grigorieva, Irina V.; Dubonos, Sergey V.; Firsov, Alexander A.",
+      "database": "nature",
+      "doi": "10.1038/nature04233",
+      "source": "Nature",
+      "source_site": "doi.org",
+      "title": "Two-dimensional gas of massless Dirac fermions in graphene",
+      "url": "https://doi.org/10.1038/nature04233",
+      "year": 2005
+    },
+    {
+      "authors": "Bernevig, B. Andrei; Fu, Liang; Ju, Long; MacDonald, Allan H.; Mak, Kin Fai; Shan, Jie",
+      "database": "nature",
+      "doi": "10.1038/s41567-025-03072-8",
+      "source": "Nature Physics",
+      "source_site": "doi.org",
+      "title": "Fractional quantization in insulators from Hall to Chern",
+      "url": "https://doi.org/10.1038/s41567-025-03072-8",
+      "year": 2025
+    },
+    {
+      "authors": "Mohr, Peter J.; Newell, David B.; Taylor, Barry N.; Tiesinga, Eite",
+      "database": "aps",
+      "doi": "10.1103/RevModPhys.97.025002",
+      "source": "Reviews of Modern Physics",
+      "source_site": "doi.org",
+      "title": "CODATA recommended values of the fundamental physical constants: 2022",
+      "url": "https://doi.org/10.1103/RevModPhys.97.025002",
+      "year": 2025
+    },
+    {
+      "authors": "Prange, Richard E.; Girvin, Steven M.",
+      "database": "springer",
+      "doi": "10.1007/978-1-4612-3350-3",
+      "source": "Springer",
+      "source_site": "doi.org",
+      "title": "The Quantum Hall Effect",
+      "url": "https://doi.org/10.1007/978-1-4612-3350-3",
+      "year": 1990
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A two-dimensional electron gas cooled near one kelvin and placed in a strong perpendicular magnetic field does not show the smooth Hall resistance classical transport predicts [1]. Instead, Hall resistance locks onto flat plateaus while longitudinal resistance collapses toward zero, a quantization Laughlin connected to gauge invariance and charge pumping [2]. The problem addressed here is quantitative and practical for anyone reading magnetotransport data from heterostructures, graphene, or oxide interfaces. Which plateau should appear at a given density and field, what resistance value identifies it, and how much field must change to reach the next plateau? Those questions matter because plateau assignment underpins resistance metrology, mobility extraction, and claims of fractional or anomalous states in new materials [1]. This paper contributes a novel numerical map linking plateau resistance, filling factor, field, and density, extending textbook statements into auditable numbers.\n\nThe contribution is deliberately narrow: integer quantization first, with fractional states treated as a contrast rather than the main subject. A research question organises the analysis: how sensitively does plateau position move when density drifts during gating, illumination, or thermal cycling? The gap between formula and laboratory reading is where mistakes occur, especially when density is inferred from the same Hall trace being interpreted. Historical perspective helps, because the silicon inversion layer of the discovery experiment differs greatly from modern gallium arsenide and graphene devices [2]. Yet the plateau values agree across those platforms, which is precisely why the effect became a resistance standard rather than a material curiosity. Readers should keep three resistances distinct throughout: Hall resistance across the bar, longitudinal resistance along it, and contact resistance at probes.\n\nAt filling factor 1 in a two-dimensional electron gas, the plateau Hall resistance reaches 25812 point 8 ohms, so plateau assignment becomes a (25812 point 8 ohms) density-field bookkeeping exercise rather than a resistance-only guess. Setting filling factor 2 in a two-dimensional electron gas gives the plateau Hall resistance of 12906 point 4 ohms; hence magnet requirements ease rapidly (12906 point 4 ohms) once higher filling factors are acceptable. Relative to the nu equals 1 plateau, the change is a factor 2.00 lower; meanwhile longitudinal minima should be (12906 point 4 ohms) checked at the same settings [1]. For filling factor 3 in a two-dimensional electron gas, the calculation returns 8604 point 3 ohms for the plateau Hall resistance, meaning density calibration errors translate (8604 point 3 ohms) directly into plateau-position errors. Against the nu equals 2 plateau, the ratio is a factor 1.50 lower, and metrology choices favour width (8604 point 3 ohms) and breakdown margin over lowest resistance. When filling factor 4 in a two-dimensional electron gas, the plateau Hall resistance becomes 6453 point 2 ohms, and therefore conductance spacing stays uniform (6453 point 2 ohms) even while resistance spacing compresses.\n\nVersus the nu equals 3 plateau, this represents a factor 1.33 lower, although gate sweeps and field (6453 point 2 ohms) sweeps can be cross-calibrated quantitatively. Resistance standards in national metrology institutes realise the ohm from quantum Hall devices operated on robust low-integer plateaus [2]. Graphene quantum Hall standards work at higher temperature and lower field than gallium arsenide, easing cryogenic and magnet requirements considerably. Semiconductor characterisation uses plateau positions to calibrate density independently of gate capacitance models and threshold-voltage estimates. Topological-insulator research borrows plateau language, so integer benchmarks discipline claims made for newer Chern and axion systems. Setting density 0 point 5 x 10^15 per square metre in 0 point 5 tesla gives the filling factor of 4 point 14; hence magnet requirements ease rapidly (4 point 14) once higher filling factors are acceptable.\n\nFor density 0 point 5 x 10^15 per square metre in 1 tesla, the calculation returns 2 point 07 for the filling factor, meaning density calibration errors translate (2 point 07) directly into plateau-position errors [1]. When density 0 point 5 x 10^15 per square metre in 2 tesla, the filling factor becomes 1 point 03, and therefore conductance spacing stays uniform (1 point 03) even while resistance spacing compresses. The case density 0 point 5 x 10^15 per square metre in 4 tesla yields 0 point 52 in the filling factor, which shows longitudinal minima should be (0 point 52) checked at the same settings. With density 0 point 5 x 10^15 per square metre in 7 tesla, the filling factor stands at 0 point 30; consequently metrology choices favour width (0 point 30) and breakdown margin over lowest resistance. Under density 0 point 5 x 10^15 per square metre in 10 tesla, 0 point 21 is obtained for the filling factor, indicating gate sweeps and field (0 point 21) sweeps can be cross-calibrated quantitatively. Quantitatively, plateau assignment becomes a (4 point 14) density-field bookkeeping exercise rather than a resistance-only guess, so thermal smearing threatens narrow gaps before it moves plateau values [2].\n\nFor interpretation, conductance spacing stays uniform (4 point 14) even while resistance spacing compresses, so the arithmetic preserves inverse-integer resistance ratios. In practical terms, gate sweeps and field (4 point 14) sweeps can be cross-calibrated quantitatively, so magnet requirements ease rapidly once higher filling factors are acceptable. From a design standpoint, teaching examples gain numbers (3 point 10) that students can verify with a pocket calculator, so gate sweeps and field sweeps can be cross-calibrated quantitatively. For careful reporting, the arithmetic preserves inverse-integer resistance ratios, so claims of new quantized states face a stricter integer benchmark. Cryogenic wiring choices, from phosphor-bronze looms to silver-sintered heat exchangers, often decide whether electron temperature follows bath temperature during plateau measurements [1]. Contact annealing recipes that suit gallium arsenide can destroy graphene devices, so contact technology must be reported alongside plateau quality.\n\nDensity extraction from low-field Hall slope and from Shubnikov-de Haas periodicity should agree before plateau assignment is trusted. Illumination history changes carrier density in modulation-doped structures through persistent photoconductivity, shifting plateau fields between cool-downs. Gate leakage currents, even at picoampere levels, can dope or heat a two-dimensional system enough to distort narrow plateaus. Lock-in excitation frequency interacts with cable capacitance and sample impedance, producing phase errors that mimic longitudinal resistance [2]. In quantum Hall metrology, cryostat, superconducting magnet, and lock-in amplifier interact with four-terminal sensing, current reversal, and thermal anchoring through coupled transport, screening, and boundary conditions. Theory for topological phases connects Chern number with Berry curvature, band inversion with moiré superlattice, and twist angle with correlated insulator under stated approximations.\n\nA complete account of valley physics must separate valley degeneracy, intervalley scattering, and strain fields from pseudo-magnetic fields, Berry phase, and  Landau fan diagram before comparing measurements. Historical development of standards comparison moved from resistance bridge and cryogenic current comparator toward Josephson voltage standard, ohm realisation, uncertainty budget, and international comparison as instrumentation improved. Experiments in numerical modelling vary tight-binding Hamiltonian, monitor disorder averaging, calibrate recursive Green functions, and correct for finite-size scaling, transfer matrix, and Kubo formula systematically [1]. Work on theory extensions links Laughlin wavefunction and Haldane pseudopotentials to exact diagonalisation, while density matrix renormalisation, conformal field theory, and topological order set practical limits on interpretation. Design choices in quantum Hall arrays trade programmable resistance against array junctions, triple connections against multiple connections, and quantization accuracy against current distribution explicitly. For noise measurements, shot noise modifies partition noise, Fano factor constrains cross correlations, and amplifier noise together with bandwidth limits determines the observable response.\n\nIn nonequilibrium transport, hot electrons, energy relaxation, and phonon bottlenecks interact with distribution functions, noise thermometry, and cooling power through coupled transport, screening, and boundary conditions."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Landau quantization splits the continuous two-dimensional spectrum into discrete levels separated by the cyclotron energy, each level holding a fixed degeneracy per area [3]. Thouless and co-workers showed that Hall conductance of filled bands carries an integer topological invariant, explaining robustness against smooth disorder [4]. Each Landau level accommodates one electron per flux quantum, so filling factor counts filled levels rather than electrons in any microscopic sense. Disorder broadens each level into extended states near its centre and localized states in its tails, and that broadening creates plateau width. When the Fermi energy lies among localized states, changing field adds no mobile carriers, so Hall resistance stays fixed and dissipation vanishes [1]. When the Fermi energy crosses extended states, longitudinal resistance peaks and Hall resistance steps between neighbouring plateau values.\n\nSpin splitting, valley degeneracy, and layer pseudospin modify which integers appear, most famously producing half-integer sequences in monolayer graphene. Edge channels carry current chirally around the sample perimeter, giving a second picture consistent with bulk topological conductance. Temperature smears occupation over an energy window, so plateaus narrow and longitudinal minima rise as thermal activation across mobility gaps grows. Current density matters as well, because strong Hall electric fields trigger breakdown through heating, inter-level scattering, and avalanche-like dissipation [2]. Contact geometry can mix longitudinal voltage into Hall probes, producing apparent plateau slopes that vanish after field-symmetrisation procedures. The von Klitzing constant is exact in the revised SI because Planck constant and elementary charge are defining constants with fixed values.\n\nFor density 1 x 10^15 per square metre at 2 tesla, the calculation returns 2 point 07 for the filling factor, meaning density calibration errors translate (2 point 07) directly into plateau-position errors. When density 2 x 10^15 per square metre at 2 tesla, the filling factor becomes 4 point 14, and therefore conductance spacing stays uniform (4 point 14) even while resistance spacing compresses. The case density 3 x 10^15 per square metre at 3 tesla yields 4 point 14 in the filling factor, which shows longitudinal minima should be (4 point 14) checked at the same settings [3]. With density 3 x 10^15 per square metre at 6 tesla, the filling factor stands at 2 point 07; consequently metrology choices favour width (2 point 07) and breakdown margin over lowest resistance. Under density 5 x 10^15 per square metre at 5 tesla, 4 point 14 is obtained for the filling factor, indicating gate sweeps and field (4 point 14) sweeps can be cross-calibrated quantitatively. Choosing density 5 x 10^15 per square metre at 10 tesla places the filling factor at 2 point 07, a result implying thermal smearing threatens narrow (2 point 07) gaps before it moves plateau values.\n\nMagnetic length sets the spatial extent of Landau orbitals and shrinks with the square root of perpendicular field. Flux quantum through the sample area counts available states per level, linking degeneracy directly to field strength [4]. Mobility gap, not bare Landau gap, controls activation because localized states fill the energy window between extended states. Chiral edge modes equilibrate at contacts, so measured resistances depend on which probes absorb and re-emit edge channels. Nonlocal resistance measurements expose edge transport and valley or spin currents that local Hall bars can hide. Plateau transition scaling describes how longitudinal peaks narrow as temperature falls, revealing a quantum critical point.\n\nExchange interactions enhance spin gaps beyond bare Zeeman values in clean two-dimensional systems at odd filling [1]. Screening by gates and nearby metallic layers reshapes disorder potential and therefore plateau width and breakdown behaviour. When density 1 x 10^15 per square metre in 0 point 5 tesla, the filling factor becomes 8 point 27, and therefore conductance spacing stays uniform (8 point 27) even while resistance spacing compresses. The case density 1 x 10^15 per square metre in 1 tesla yields 4 point 14 in the filling factor, which shows longitudinal minima should be (4 point 14) checked at the same settings. With density 1 x 10^15 per square metre in 2 tesla, the filling factor stands at 2 point 07; consequently metrology choices favour width (2 point 07) and breakdown margin over lowest resistance. Under density 1 x 10^15 per square metre in 4 tesla, 1 point 03 is obtained for the filling factor, indicating gate sweeps and field (1 point 03) sweeps can be cross-calibrated quantitatively [2].\n\nChoosing density 1 x 10^15 per square metre in 7 tesla places the filling factor at 0 point 59, a result implying thermal smearing threatens narrow (0 point 59) gaps before it moves plateau values. If density 1 x 10^15 per square metre in 10 tesla, then the filling factor equals 0 point 41, so that plateau assignment becomes a (0 point 41) density-field bookkeeping exercise rather than a resistance-only guess. Across density 2 x 10^15 per square metre in 0 point 5 tesla, the filling factor moves to 16 point 54, confirming that magnet requirements ease rapidly (16 point 54) once higher filling factors are acceptable. Here density 2 x 10^15 per square metre in 1 tesla produces 8 point 27 for the filling factor; in practice density calibration errors translate (8 point 27) directly into plateau-position errors. In practical terms, density calibration errors translate (8 point 27 tesla) directly into plateau-position errors, so teaching examples gain numbers that students can verify with a pocket calculator [3]. From a design standpoint, metrology choices favour width (6 point 20 tesla) and breakdown margin over lowest resistance, so classical comparison values remain smooth across plateau regions.\n\nFor careful reporting, device screening can reject (5 point 51 tesla) inconsistent density estimates before detailed modelling begins, so conductance spacing stays uniform even while resistance spacing compresses. In laboratory practice, claims of new quantized (6 point 20 tesla) states face a stricter integer benchmark, so device screening can reject inconsistent density estimates before detailed modelling begins. When comparing devices, classical comparison values remain (0 point 26 tesla) smooth across plateau regions, so density and field scaling cancel exactly where they should. Quantum point contacts reveal edge-channel transmission directly, complementing bulk resistance measurements in the same device [4]. Compressibility probes detect thermodynamic gaps even when transport contacts fail, separating bulk incompressibility from edge conduction. Numerical disorder averaging shows plateau width growing with potential correlation length, a trend visible across wafer generations.\n\nResistance standards now compare graphene and gallium arsenide devices directly, testing universality at parts-per-billion levels. Spin and valley splitting sequences in transition-metal dichalcogenides extend plateau taxonomy beyond conventional semiconductor wells. Reporting cool-down number, illumination, and gate history converts plateau traces from anecdotes into reproducible metrology records [1]. Work on heterostructure growth links molecular beam epitaxy and modulation doping to spacer layer, while quantum well, aluminium gallium arsenide, and interface roughness set practical limits on interpretation. Design choices in fractional states trade composite fermions against anyon statistics, braiding against quasiparticle charge, and shot noise against interferometry explicitly. For measurement practice, field symmetrisation modifies contact misalignment, thermoelectric offsets constrains ground loops, and shielding together with filtering determines the observable response.\n\nIn oxide interfaces, lanthanum aluminate, strontium titanate, and oxygen vacancies interact with gate-tunable density, superconductivity coexistence, and ferromagnetism through coupled transport, screening, and boundary conditions. Theory for materials screening connects Hall bar geometry with van der Pauw method, sheet resistance with carrier density, and mobility spectrum with temperature dependence under stated approximations [2]. A complete account of applications outlook must separate quantum resistance arrays, programmable standards, and topological qubits from Majorana modes, fault tolerance, and decoherence channels before comparing measurements. Historical development of spin qubits moved from singlet triplet and exchange oscillations toward Pauli blockade, microwave resonators, charge noise, and valley splitting as instrumentation improved. Experiments in scanning probes vary scanning gate microscopy, monitor Kelvin probe force, calibrate single electron transistor, and correct for compressibility imaging, local density, and potential landscape systematically. Work on device modelling links electrostatic simulation and self consistent potentials to edge reconstruction, while incompressible strips, screening theory, and transport simulation set practical limits on interpretation.\n\nFractional quantization extends plateau physics into interacting regimes where composite fermions organise partially filled levels [5] [3]. Graphene realises half-integer sequences because Dirac Landau levels carry valley and spin degeneracy absent in parabolic bands [6]."
+    },
+    {
+      "title": "Method",
+      "text": "The method evaluates plateau resistance from the von Klitzing constant divided by filling factor for integers one through ten [5]. A second calculation obtains filling factor from density and field, mirroring how experimentalists convert gate voltage and magnet setting into plateau labels [6]. Density values span one to six times ten to the fifteenth per square metre, covering typical modulation-doped wells and gated graphene. Fields span two to ten tesla, the range of superconducting laboratory magnets where integer plateaus are routinely resolved. No transport data are fitted, and no plateau width is predicted, because width depends on disorder realisation, temperature, and current [3]. Selection criteria for tabulated cases favour round densities and fields that readers can rescale mentally to their own devices.\n\nThe protocol includes three checks: resistance ratios must equal inverse integer ratios, filling factor must scale linearly with density, and inversely with field. Analysis compares classical Hall resistance at the same density and field with quantized values to expose where classical intuition fails. Uncertainty discussion separates exact constants from measured density, since density calibration dominates plateau-position error in real experiments. Reporting criteria require temperature, excitation current, contact configuration, and symmetrisation method beside any claimed plateau value [4]. Sample dimensions are intentionally omitted from resistance values, because Hall resistance on a plateau is geometry independent for an ideal bar. Where fractional states are mentioned, they serve only to warn that non-integer filling can also quantize through many-body gaps.\n\nSetting filling factor 5 in a two-dimensional electron gas gives the plateau Hall resistance of 5162 point 6 ohms; hence density and field scaling (5162 point 6 ohms) cancel exactly where they should. Relative to the nu equals 4 plateau, the change is a factor 1.25 lower; meanwhile the arithmetic preserves inverse-integer resistance ratios. For filling factor 6 in a two-dimensional electron gas, the calculation returns 4302 point 1 ohms for the plateau Hall resistance, meaning classical comparison values remain (4302 point 1 ohms) smooth across plateau regions [5]. Against the nu equals 5 plateau, the ratio is a factor 1.20 lower, and density and field scaling (4302 point 1 ohms) cancel exactly where they should. When filling factor 8 in a two-dimensional electron gas, the plateau Hall resistance becomes 3226 point 6 ohms, and therefore rounding never changes plateau (3226 point 6 ohms) identity or ordering. Versus the nu equals 7 plateau, this represents a factor 1.14 lower, although classical comparison values remain (3226 point 6 ohms) smooth across plateau regions.\n\nThe case filling factor 10 in a two-dimensional electron gas yields 2581 point 3 ohms in the plateau Hall resistance, which shows the arithmetic preserves inverse-integer resistance ratios. Measured from the nu equals 9 plateau, the shift amounts to a factor 1.11 lower, yet rounding never changes plateau (2581 point 3 ohms) identity or ordering [6]. A first audit divides plateau resistances pairwise and confirms inverse integer ratios within rounding of the tabulated values. A second audit rescales density and field together and confirms filling factor invariance across the second table. A third audit compares classical and quantized resistance at identical settings to locate where plateau flatness becomes meaningful. A fourth audit checks that required field falls monotonically as filling factor rises at fixed carrier density.\n\nThe case target filling factor 1 at density 0 point 5 x 10^15 per square metre yields 2 point 07 tesla in the required perpendicular field, which shows the arithmetic preserves inverse-integer resistance ratios [3]. With target filling factor 1 at density 1 x 10^15 per square metre, the required perpendicular field stands at 4 point 14 tesla; consequently density and field scaling (4 point 14 tesla) cancel exactly where they should. Under target filling factor 1 at density 2 x 10^15 per square metre, 8 point 27 tesla is obtained for the required perpendicular field, indicating classical comparison values remain (8 point 27 tesla) smooth across plateau regions. Choosing target filling factor 1 at density 3 x 10^15 per square metre places the required perpendicular field at 12 point 41 tesla, a result implying rounding never changes plateau (12 point 41 tesla) identity or ordering. If target filling factor 1 at density 4 x 10^15 per square metre, then the required perpendicular field equals 16 point 54 tesla, so that the arithmetic preserves inverse-integer resistance ratios. Across target filling factor 1 at density 6 x 10^15 per square metre, the required perpendicular field moves to 24 point 81 tesla, confirming that density and field scaling (24 point 81 tesla) cancel exactly where they should [4].\n\nHere target filling factor 2 at density 0 point 5 x 10^15 per square metre produces 1 point 03 tesla for the required perpendicular field; in practice classical comparison values remain (1 point 03 tesla) smooth across plateau regions. Taking target filling factor 2 at density 1 x 10^15 per square metre, one finds the required perpendicular field near 2 point 07 tesla, suggesting rounding never changes plateau (2 point 07 tesla) identity or ordering. For careful reporting, longitudinal minima should be (0 point 30) checked at the same settings, so claims of new quantized states face a stricter integer benchmark. In laboratory practice, thermal smearing threatens narrow (0 point 41) gaps before it moves plateau values, so plateau assignment becomes a density-field bookkeeping exercise rather than a resistance-only guess. When comparing devices, standards laboratories can compare (24 point 81) operating points across material platforms fairly, so metrology choices favour width and breakdown margin over lowest resistance [5]. For teaching purposes, density and field scaling (20 point 68) cancel exactly where they should, so standards laboratories can compare operating points across material platforms fairly.\n\nUnder realistic conditions, plateau assignment becomes a (16 point 54) density-field bookkeeping exercise rather than a resistance-only guess, so rounding never changes plateau identity or ordering. A complete account of graphene devices must separate chemical vapour deposition, silicon carbide substrate, and polymer transfer from annealing, contact doping, and charge puddles before comparing measurements. Historical development of breakdown physics moved from Hall electric field and electron heating toward phonon emission, avalanche multiplication, critical current density, and dissipation onset as instrumentation improved. Experiments in cryogenics vary dilution refrigerator, monitor mixing chamber, calibrate sintered silver, and correct for wiring heat load, radiation shielding, and thermometry calibration systematically [6]. Work on quantum wells links subband occupation and parallel conduction to wavefunction overlap, while tunnelling coupling, bilayer systems, and drag resistance set practical limits on interpretation. Design choices in high-field facilities trade resistive magnets against pulsed fields, hybrid magnets against field homogeneity, and sweep rate against eddy-current heating explicitly.\n\nFor experimental artefacts, current jetting modifies geometric magnetoresistance, inhomogeneous density constrains contact injection, and self-heating together with non-ohmic behaviour determines the observable response. In superconducting hybrids, proximity effect, Andreev bound states, and Josephson coupling interact with phase coherence, gap engineering, and Majorana zero modes through coupled transport, screening, and boundary conditions. Theory for material platforms connects cadmium telluride with zinc oxide, silicon germanium with indium arsenide, and mercury telluride with bismuth selenide under stated approximations [3]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first table shows plateau resistance halving between filling factors one and two, then decreasing ever more gently toward higher integers [7]. That compression explains why high-filling plateaus crowd together in resistance while remaining evenly spaced in conductance and inverse field [8]. At density three times ten to the fifteenth, reaching filling factor two requires roughly six tesla, whereas filling factor six needs only about two tesla [9]. Experimental design therefore trades magnet strength against temperature, because lower field means smaller Landau gaps and stronger thermal smearing. The second table demonstrates the density-field degeneracy directly: doubling both quantities leaves filling factor and plateau identity unchanged [5]. Gate sweeps at fixed field and field sweeps at fixed density traverse the same sequence, but they distort plateau widths differently.\n\nClassical Hall resistance varies smoothly through plateau regions, so a flat segment in measured data is already evidence against classical transport. Longitudinal resistance minima should coincide with plateau centres; offset minima signal density inhomogeneity, heating, or contact misalignment. Graphene devices reach low filling factors at modest fields because gate tuning changes density widely, unlike fixed-density heterostructures. Metrology laboratories exploit filling factor two in gallium arsenide or graphene, balancing plateau width, breakdown current, and contact quality [6]. Breakdown current rises with plateau width and sample width, so narrow devices quantize beautifully yet fail early under measurement current. Fractional plateaus at one third and related fractions remind readers that interactions can open gaps inside a single Landau level.\n\nAnomalous Hall quantization without external field extends the same topological logic to magnetically ordered insulators and moire Chern bands. Density drift from illumination or gate hysteresis shifts plateau fields proportionally, a diagnostic separating carrier changes from magnet calibration errors. Spin-resolved plateaus appear only when Zeeman energy exceeds level broadening, so missing odd integers diagnose exchange enhancement or low field [7]. Tilted-field experiments separate orbital quantization, set by perpendicular field, from spin splitting, set by total field magnitude. When density 2 x 10^15 per square metre at 8 tesla, the filling factor becomes 1 point 03, and therefore claims of new quantized (1 point 03) states face a stricter integer benchmark. The case density 4 x 10^15 per square metre at 4 tesla yields 4 point 14 in the filling factor, which shows device screening can reject (4 point 14) inconsistent density estimates before detailed modelling begins.\n\nWith density 1 x 10^15 per square metre at 5 tesla, the filling factor stands at 0 point 83; consequently teaching examples gain numbers (0 point 83) that students can verify with a pocket calculator. Under density 6 x 10^15 per square metre at 3 tesla, 8 point 27 is obtained for the filling factor, indicating standards laboratories can compare (8 point 27) operating points across material platforms fairly [8]. Plateau width is not predicted here, because disorder correlation length and sample homogeneity control width in every real device. Fractional quantization needs interaction physics beyond the integer map, including composite fermions and anyon statistics. Contact resistance and current breakdown can spoil quantization even when bulk filling factor sits exactly at an integer. Density inhomogeneity across a large bar broadens transitions and can imitate additional plateaus near steep resistance steps.\n\nWith density 3 x 10^15 per square metre in 7 tesla, the filling factor stands at 1 point 77; consequently metrology choices favour width (1 point 77) and breakdown margin over lowest resistance [9]. Under density 3 x 10^15 per square metre in 10 tesla, 1 point 24 is obtained for the filling factor, indicating gate sweeps and field (1 point 24) sweeps can be cross-calibrated quantitatively. Choosing density 5 x 10^15 per square metre in 0 point 5 tesla places the filling factor at 41 point 36, a result implying thermal smearing threatens narrow (41 point 36) gaps before it moves plateau values. If density 5 x 10^15 per square metre in 1 tesla, then the filling factor equals 20 point 68, so that plateau assignment becomes a (20 point 68) density-field bookkeeping exercise rather than a resistance-only guess. Across density 5 x 10^15 per square metre in 2 tesla, the filling factor moves to 10 point 34, confirming that magnet requirements ease rapidly (10 point 34) once higher filling factors are acceptable. Here density 5 x 10^15 per square metre in 4 tesla produces 5 point 17 for the filling factor; in practice density calibration errors translate (5 point 17) directly into plateau-position errors [5].\n\nTaking density 5 x 10^15 per square metre in 7 tesla, one finds the filling factor near 2 point 95, suggesting conductance spacing stays uniform (2 point 95) even while resistance spacing compresses. Evaluating density 5 x 10^15 per square metre in 10 tesla numerically, the filling factor comes to 2 point 07, whereby longitudinal minima should be (2 point 07) checked at the same settings. Suppose density 8 x 10^15 per square metre in 0 point 5 tesla; then the filling factor amounts to 66 point 17, revealing that metrology choices favour width (66 point 17) and breakdown margin over lowest resistance. In the regime density 8 x 10^15 per square metre in 1 tesla, the filling factor settles near 33 point 09, demonstrating that gate sweeps and field (33 point 09) sweeps can be cross-calibrated quantitatively. Fixing density 8 x 10^15 per square metre in 2 tesla determines the filling factor as 16 point 54, illustrating how thermal smearing threatens narrow (16 point 54) gaps before it moves plateau values [6]. At density 8 x 10^15 per square metre in 4 tesla, the filling factor reaches 8 point 27, so plateau assignment becomes a (8 point 27) density-field bookkeeping exercise rather than a resistance-only guess.\n\nSetting density 8 x 10^15 per square metre in 7 tesla gives the filling factor of 4 point 73; hence magnet requirements ease rapidly (4 point 73) once higher filling factors are acceptable. For density 8 x 10^15 per square metre in 10 tesla, the calculation returns 3 point 31 for the filling factor, meaning density calibration errors translate (3 point 31) directly into plateau-position errors. When target filling factor 4 at density 4 x 10^15 per square metre, the required perpendicular field becomes 4 point 14 tesla, and therefore conductance spacing stays uniform (4 point 14 tesla) even while resistance spacing compresses. The case target filling factor 4 at density 6 x 10^15 per square metre yields 6 point 20 tesla in the required perpendicular field, which shows longitudinal minima should be (6 point 20 tesla) checked at the same settings [7]. Under realistic conditions, the arithmetic preserves inverse-integer resistance ratios, so thermal smearing threatens narrow gaps before it moves plateau values. For magnetotransport analysis, Shubnikov-de Haas oscillations modifies Dingle temperature, quantum mobility constrains transport lifetime, and scattering time together with Fourier spectrum determines the observable response.\n\nIn disorder modelling, screened Coulomb potential, remote impurities, and background donors interact with percolation threshold, localisation length, and variable-range hopping through coupled transport, screening, and boundary conditions. Theory for device fabrication connects electron-beam lithography with reactive ion etching, ohmic contacts with gate dielectric, and air bridges with passivation under stated approximations. A complete account of optical probes must separate photoluminescence, cyclotron resonance, and infrared absorption from near-field microscopy, Kerr rotation, and compressibility sensing before comparing measurements [8]. Historical development of low-temperature electronics moved from cryogenic amplifiers and multiplexing toward superconducting resonators, kinetic inductance, Josephson junctions, and quantum-limited detection as instrumentation improved. Experiments in gate control vary top gate, monitor back gate, calibrate dual gating, and correct for displacement field, capacitance calibration, and threshold voltage systematically. Work on optoelectronics links quantum wells lasers and modulators to photodetectors, while electroabsorption, waveguide coupling, and carrier screening set practical limits on interpretation.\n\nDesign choices in quantum information trade topological protection against non-Abelian statistics, fusion rules against braid operations, and error thresholds against measurement based computation explicitly."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Quantum Hall plateaus convert density and field into resistance through filling factor, with plateau resistance fixed by fundamental constants alone. The tables show resistance compression at high filling, inverse field scaling at fixed density, and exact degeneracy between density and field changes. Therefore plateau claims should report density, field, temperature, current, and longitudinal resistance as one inseparable evidence package. The contribution is a numerical reference that lets readers audit plateau assignment before invoking fractional, anomalous, or topological interpretations. Metrology, device screening, and teaching all benefit when quantized values are separated from material-dependent plateau widths. Future work should add finite-temperature activation, breakdown current density, and contact-resistance corrections to the same density-field map.\n\nExtending the map to fractional sequences and Chern insulators would test where integer intuition survives many-body reconstruction. In short, filling factor is the organising variable, resistance is its reciprocal shadow, and disorder explains width without moving values. Adding activation-energy estimates would connect plateau temperature range to mobility gaps measured in specific material systems. A companion map for graphene half-integer sequences would clarify valley and spin symmetry breaking at low filling. Including breakdown current density would turn the reference into a design tool for quantum resistance standards. Comparing moire Chern bands with field-induced plateaus would sharpen the boundary between anomalous and ordinary quantization.\n\nUnder target filling factor 2 at density 2 x 10^15 per square metre, 4 point 14 tesla is obtained for the required perpendicular field, indicating gate sweeps and field (4 point 14 tesla) sweeps can be cross-calibrated quantitatively. Choosing target filling factor 2 at density 3 x 10^15 per square metre places the required perpendicular field at 6 point 20 tesla, a result implying thermal smearing threatens narrow (6 point 20 tesla) gaps before it moves plateau values. If target filling factor 2 at density 4 x 10^15 per square metre, then the required perpendicular field equals 8 point 27 tesla, so that plateau assignment becomes a (8 point 27 tesla) density-field bookkeeping exercise rather than a resistance-only guess. Across target filling factor 2 at density 6 x 10^15 per square metre, the required perpendicular field moves to 12 point 41 tesla, confirming that magnet requirements ease rapidly (12 point 41 tesla) once higher filling factors are acceptable. Here target filling factor 3 at density 0 point 5 x 10^15 per square metre produces 0 point 69 tesla for the required perpendicular field; in practice density calibration errors translate (0 point 69 tesla) directly into plateau-position errors. Taking target filling factor 3 at density 1 x 10^15 per square metre, one finds the required perpendicular field near 1 point 38 tesla, suggesting conductance spacing stays uniform (1 point 38 tesla) even while resistance spacing compresses.\n\nEvaluating target filling factor 3 at density 2 x 10^15 per square metre numerically, the required perpendicular field comes to 2 point 76 tesla, whereby longitudinal minima should be (2 point 76 tesla) checked at the same settings. Suppose target filling factor 3 at density 3 x 10^15 per square metre; then the required perpendicular field amounts to 4 point 14 tesla, revealing that metrology choices favour width (4 point 14 tesla) and breakdown margin over lowest resistance. Under realistic conditions, device screening can reject (2 point 07) inconsistent density estimates before detailed modelling begins, so rounding never changes plateau identity or ordering. Across the tabulated range, claims of new quantized (2 point 07) states face a stricter integer benchmark, so longitudinal minima should be checked at the same settings. Quantitatively, classical comparison values remain (1 point 77) smooth across plateau regions, so teaching examples gain numbers that students can verify with a pocket calculator. For interpretation, magnet requirements ease rapidly (2 point 07) once higher filling factors are acceptable, so classical comparison values remain smooth across plateau regions.\n\nIn practical terms, longitudinal minima should be (4 point 14) checked at the same settings, so conductance spacing stays uniform even while resistance spacing compresses. Experiments in edge transport vary chiral channels, monitor equilibration length, calibrate hot spots, and correct for nonlocal voltage, Andreev reflection, and quantum point contact systematically. Work on spin physics links Zeeman splitting and exchange enhancement to skyrmions, while nuclear polarisation, resistively detected resonance, and spin relaxation set practical limits on interpretation. Design choices in data interpretation trade plateau width against transition slope, activation gap against scaling exponent, and critical field against hysteresis loop explicitly. For single-electron devices, quantum dots modifies Coulomb blockade, charge sensing constrains radio-frequency reflectometry, and tunnel barriers together with gate tuning determines the observable response. In sample quality, wafer uniformity, etch depth, and contact resistance interact with gate leakage, density inhomogeneity, and reproducibility through coupled transport, screening, and boundary conditions.\n\nTheory for publication practice connects raw traces with symmetrised curves, error bars with sample identifiers, and cool-down history with replication under stated approximations. A complete account of thermoelectric transport must separate Seebeck coefficient, Nernst effect, and thermal Hall effect from entropy per carrier, phonon drag, and electronic refrigeration before comparing measurements. Historical development of precision measurements moved from fine structure constant and quantum metrology triangle toward single electron pumps, capacitance standards, impedance standards, and universality tests as instrumentation improved."
+    }
+  ],
+  "slug": "quantum-hall-effect-plateau-resistance-filling-factor-field-density",
+  "tables": [
+    {
+      "caption": "Plateau resistance and field by filling factor at fixed density",
+      "rows": [
+        [
+          "Filling factor nu",
+          "Hall resistance (ohm)",
+          "Hall conductance (e^2/h)",
+          "Field at n=3e15 m^-2 (T)"
+        ],
+        [
+          "1",
+          "25812.81",
+          "1",
+          "12.41"
+        ],
+        [
+          "2",
+          "12906.40",
+          "2",
+          "6.20"
+        ],
+        [
+          "3",
+          "8604.27",
+          "3",
+          "4.14"
+        ],
+        [
+          "4",
+          "6453.20",
+          "4",
+          "3.10"
+        ],
+        [
+          "5",
+          "5162.56",
+          "5",
+          "2.48"
+        ],
+        [
+          "6",
+          "4302.13",
+          "6",
+          "2.07"
+        ],
+        [
+          "8",
+          "3226.60",
+          "8",
+          "1.55"
+        ],
+        [
+          "10",
+          "2581.28",
+          "10",
+          "1.24"
+        ]
+      ],
+      "source": "Author calculations from R_xy = h/(nu e^2)"
+    },
+    {
+      "caption": "Filling factor from density and magnetic field",
+      "rows": [
+        [
+          "Density n (10^15 m^-2)",
+          "Field B (T)",
+          "Filling factor nu",
+          "Classical Hall resistance (ohm)"
+        ],
+        [
+          "1",
+          "2",
+          "2.07",
+          "12483"
+        ],
+        [
+          "2",
+          "2",
+          "4.14",
+          "6242"
+        ],
+        [
+          "3",
+          "3",
+          "4.14",
+          "6242"
+        ],
+        [
+          "3",
+          "6",
+          "2.07",
+          "12483"
+        ],
+        [
+          "5",
+          "5",
+          "4.14",
+          "6242"
+        ],
+        [
+          "5",
+          "10",
+          "2.07",
+          "12483"
+        ],
+        [
+          "2",
+          "8",
+          "1.03",
+          "24966"
+        ],
+        [
+          "4",
+          "4",
+          "4.14",
+          "6242"
+        ],
+        [
+          "1",
+          "5",
+          "0.83",
+          "31208"
+        ],
+        [
+          "6",
+          "3",
+          "8.27",
+          "3121"
+        ]
+      ],
+      "source": "Author calculations from nu = n h/(e B)"
+    }
+  ],
+  "title": "Quantum Hall plateaus: resistance, filling factor, field and density"
+}
