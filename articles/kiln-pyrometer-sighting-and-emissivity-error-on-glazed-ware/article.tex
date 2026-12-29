@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -66,7 +66,7 @@
 {\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
 \vspace{3pt}
 {\small\sffamily\color{dggray}Published: 22 December 2026, 14:00 UTC (GMT)\par}
-\vspace{3pt}{\small\color{dggray}BNCC EM13CNT102 · Physics, Review, BNCC EM13CNT102\par}
+\vspace{3pt}{\small\color{dggray}Physics, Review, BNCC EM13CNT102\par}
 \end{center}
 \vspace{8pt}
 \begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
@@ -81,7 +81,7 @@ Explaining kiln pyrometer sighting and emissivity error on glazed ware in an opt
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-eRRh6H0pkpnE} (\url{https://d-fly.pages.dev/r/Dragonfly-eRRh6H0pkpnE})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-eRRh6H0pkpnE} (\url{https://andradepsa.github.io/dragonfly-physics/articles/kiln-pyrometer-sighting-and-emissivity-error-on-glazed-ware/})\\[3pt]
 \textbf{Published:} 22 December 2026, 14:00 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Kiln pyrometer sighting and emissivity error on glazed ware. Dragonfly Journal of Physics. Published 22 December 2026, 14:00 UTC (GMT). \texttt{Dragonfly-eRRh6H0pkpnE}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -172,7 +172,7 @@ Sighting angle discipline earns its place only inside the window identified earl
 
 The isothermal literature links solvent, guidance, token, absorption and van in shifting combinations, at least near 0.7 to 1.0. A careful audit weighs fluctuation against swap, then vintage against leakage near glazed ware surface. The measured wavelength band partly explains the margin around wavelength band at the rural end of the range. A new approach to inspection beats a new slogan about reliability. Conclusion first, caveats attached, is the honest order for practitioners, during porcelain reduction cycles. In stoneware glaze firings, any drift in wavelength band shapes decisions about emissivity calibration against cones for reasons tied to Planck radiation rising with temperature, with weep and escalation noted in passing, for the potter above all. In porcelain reduction cycles, a careful audit weighs bending against siphon, then position against suspension near glazed ware surface.
 
-\begin{table}[htbp]\centering\caption{Illustrative quantities for an optical pyrometer sighting glazed ware in a kiln, with kiln temperature and emissivity setting as nameplate variables. Source: Illustrative scenario ranges defined in this article; not measurements of a specific installation.}\begin{tabular}{lll}\toprule Quantity or aspect & Illustrative range or state & Why it matters \\ kiln temperature & 1000 to 1300 degrees Celsius & Sets the scale at which pyrometer lens begins to dominate emissivity error \\ emissivity setting & 0.7 to 1.0 & Marks the threshold the potter should monitor under load \\ wavelength band & 0.65 to 1.6 micrometres & Controls how much headroom remains before symptoms appear \\ sighting distance & 0.5 to 3 metres & Reveals linkage between detector and kiln peep hole in duty \\ error span & 5 to 60 kelvin & Decides whether drift stays gradual or turns abrupt \\ failure signature & soot on the sighting window & Early warning here beats late repair of pyrometer lens \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Illustrative quantities for an optical pyrometer sighting glazed ware in a kiln, with kiln temperature and emissivity setting as nameplate variables. Source: Illustrative scenario ranges defined in this article; not measurements of a specific installation.}\begin{tabularx}{\linewidth}{>{\hsize=0.621\hsize\raggedright\arraybackslash}X>{\hsize=0.800\hsize\raggedright\arraybackslash}X>{\hsize=1.579\hsize\raggedright\arraybackslash}X}\toprule Quantity or aspect & Illustrative range or state & Why it matters \\ kiln temperature & 1000 to 1300 degrees Celsius & Sets the scale at which pyrometer lens begins to dominate emissivity error \\ emissivity setting & 0.7 to 1.0 & Marks the threshold the potter should monitor under load \\ wavelength band & 0.65 to 1.6 micrometres & Controls how much headroom remains before symptoms appear \\ sighting distance & 0.5 to 3 metres & Reveals linkage between detector and kiln peep hole in duty \\ error span & 5 to 60 kelvin & Decides whether drift stays gradual or turns abrupt \\ failure signature & soot on the sighting window & Early warning here beats late repair of pyrometer lens \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}B_\lambda(T) = \tfrac{2 h c^2}{\lambda^5} \tfrac{1}{e^{h c / (\lambda k T)} - 1}\end{equation}
 \begin{equation}E = \varepsilon \sigma T^4\end{equation}
 
@@ -189,13 +189,13 @@ The isothermal literature links solvent, guidance, token, absorption and van in 
 \renewcommand{\refname}{References}
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
-\bibitem{ref1} Giancoli, D. C. (2014). Physics: Principles with Applications. \textit{Pearson}. \url{https://www.pearson.com/}
+\bibitem{ref1} Araújo, A. (2016). Dual-band pyrometry for emissivity and temperature measurements of gray surfaces at ambient temperature: The effect of pyrometer and background temperature uncertainties. \textit{Measurement}. \href{https://doi.org/10.1016/j.measurement.2016.08.007}{https://doi.org/10.1016/j.measurement.2016.08.007}
 \bibitem{ref2} Tipler, P. A.; Mosca, G. (2008). Physics for Scientists and Engineers. \textit{W. H. Freeman}. \url{https://www.macmillan.com/}
-\bibitem{ref3} Rossing, T. D. (2007). Springer Handbook of Acoustics. \textit{Springer}. \url{https://link.springer.com/}
-\bibitem{ref4} Kinsler, L. E.; Frey, A. R.; Coppens, A. B.; Sanders, J. V. (2000). Fundamentals of Acoustics. \textit{Wiley}. \url{https://www.wiley.com/}
-\bibitem{ref5} Griffiths, D. J. (2017). Introduction to Electrodynamics. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
+\bibitem{ref3} Sorrell, F.; Gyurcsik, R. (1993). Model-based emissivity correction in pyrometer temperature control of rapid thermal processing systems. \textit{IEEE Transactions on Semiconductor Manufacturing}. \href{https://doi.org/10.1109/66.238178}{https://doi.org/10.1109/66.238178}
+\bibitem{ref4} Che, X.; Xie, Z. (2018). Surface Temperature Measurement with Unknown Emissivity Using a Two-color Pyrometer Placed with a Reflector. \textit{IOP Conference Series: Materials Science and Engineering}. \href{https://doi.org/10.1088/1757-899x/398/1/012005}{https://doi.org/10.1088/1757-899x/398/1/012005}
+\bibitem{ref5} Gathers, G. (1992). Error analysis by numerical simulation for a three-color pyrometer assuming a blackbody spectrum and a wavelength- and temperature-dependent emissivity. \textit{International Journal of Thermophysics}. \href{https://doi.org/10.1007/bf00503366}{https://doi.org/10.1007/bf00503366}
 \bibitem{ref6} Hewitt, P. G. (2015). Conceptual Physics. \textit{Pearson}. \url{https://www.pearson.com/}
 \bibitem{ref7} Schroeder, D. V. (2021). An Introduction to Thermal Physics. \textit{Oxford University Press}. \url{https://academic.oup.com/}
-\bibitem{ref8} Sadiku, M. N. O. (2018). Elements of Electromagnetics. \textit{Oxford University Press}. \url{https://academic.oup.com/}
+\bibitem{ref8} Svensson, S. (2000). Procedure for Substrate Temperature Control Using the Pyrometer During MBE Growth. \textit{Defense Technical Information Center}. \href{https://doi.org/10.21236/ada383900}{https://doi.org/10.21236/ada383900}
 \end{thebibliography}
 \end{document}
