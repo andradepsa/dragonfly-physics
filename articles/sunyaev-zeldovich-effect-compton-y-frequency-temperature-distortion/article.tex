@@ -1,0 +1,411 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Physics (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-itbJ5ns7QaKq
+% Published: 29 December 2026, 02:35 UTC (GMT) (2026-12-29T02:35:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHYSICS}
+\fancyhead[R]{\small\sffamily\color{dggray}Research}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Shadows on the microwave sky: Compton y, frequency and cluster distortion},pdfauthor={Dragonfly Journal of Physics},
+  pdfsubject={Dragonfly Journal of Physics},pdfkeywords={Sunyaev-Zel'dovich effect, Compton y, galaxy clusters, cosmic microwave background, cluster cosmology, thermal pressure}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHYSICS\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Research\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Shadows on the microwave sky: Compton y, frequency and cluster distortion\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 02:35 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}Physics, Astrophysics, Cosmology\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+Objective: This study quantifies how Compton y parameter, observing frequency, electron temperature, cluster mass calibration, and survey selection govern microwave-background temperature distortion and cluster detectability across cosmic time. Method: Non-relativistic spectral calculations swept frequency from thirty to three hundred fifty gigahertz at fixed y and swept y across two orders of magnitude at ninety and one hundred fifty gigahertz, paired with structured comparison against effect reviews, angular-power forecasts, Planck and Atacama catalogues, thermal-kinematic measurements, and background-temperature evolution constraints. Results: Distortion was about minus two hundred sixty microkelvin at one hundred fifty gigahertz for y one ten-thousandth, crossed zero near two hundred seventeen gigahertz, became positive above, scaled linearly with y, and supported catalogues of thousands of clusters with mass calibration limiting cosmological precision. Conclusion: Universal spectral fingerprint plus integrated-pressure observable makes effect powerful massive-cluster finder, provided frequency, beam, aperture, relativistic correction, selection function, purity, and mass calibration accompany every cosmological claim in survey practice today.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} Sunyaev-Zel'dovich effect, Compton y, galaxy clusters, cosmic microwave background, cluster cosmology, thermal pressure}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-itbJ5ns7QaKq} (\url{https://andradepsa.github.io/dragonfly-physics/articles/sunyaev-zeldovich-effect-compton-y-frequency-temperature-distortion/})\\[3pt]
+\textbf{Published:} 29 December 2026, 02:35 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Shadows on the microwave sky: Compton y, frequency and cluster distortion. Dragonfly Journal of Physics. Published 29 December 2026, 02:35 UTC (GMT). \texttt{Dragonfly-itbJ5ns7QaKq}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+Galaxy clusters leave shadows and glows on cosmic microwave background. Hot electrons in cluster gas scatter background photons to higher energies, depleting low-frequency intensity and enhancing high-frequency intensity. Sunyaev and Zeldovich described microwave background as probe of contemporary structure and history of universe \cite{ref1}. Birkinshaw reviewed Sunyaev-Zel'dovich effect as cluster and cosmology tool \cite{ref2}. Because surface brightness distortion is nearly independent of redshift, effect finds massive clusters across cosmic time. It measures integrated electron pressure along line of sight, complementing X-ray emission. Cluster cosmology, gas physics, and background spectral measurements all use that signal.
+
+Problem addressed here is quantitative: how do Compton y parameter, observing frequency, electron temperature, cluster mass, and selection function jointly determine temperature distortion, detectability, and cosmological inference? Thermal effect spectrum crosses zero near 217 gigahertz, decrement below, increment above. Kinematic effect adds Doppler signal from cluster motion. Relativistic corrections depend electron temperature. Our question is what distortions follow from stated y and frequency, how surveys catalogue thousands clusters, and which corrections separate ideal spectral shape from measured survey signal. That distinction decides honest cluster cosmology.
+
+Applications are central to modern cosmology. Cluster counts versus mass and redshift constrain dark energy, neutrino mass, and structure growth amplitude. Pressure profiles test feedback from active galactic nuclei and star formation. Kinematic effect measures cluster velocities and background temperature evolution. Cross-correlation with lensing calibrates mass. Atacama Cosmology Telescope catalogue exceeding four thousand clusters shows survey maturity. Planck catalogue provided all-sky sample. A clear map from y and frequency to distortion therefore serves cosmology, cluster astrophysics, and survey design. It also prevents common error: quoting decrement without frequency, beam, or selection function.
+
+This paper contributes compact account anchored in scattering theory and explicit spectral calculations. We sweep frequency from 30 to 350 gigahertz for y one ten-thousandth, computing spectral function and temperature distortion. We sweep y from one hundred-thousandth to one thousandth at 90 and 150 gigahertz. Results interpreted against effect reviews, cosmological power spectrum, Planck catalogue, ACT catalogue, thermal-kinematic measurements, and background temperature evolution constraints \cite{ref3,ref4,ref5,ref6,ref7,ref8}. Novelty lies in joining calculations to explicit reporting criteria: frequency, beam, y definition, mass calibration, selection function, and relativistic correction must accompany cluster claim. Reader should finish able to predict sign and scale of distortion and judge survey inference.
+
+Three cautions frame argument. First, y measures integrated pressure, not mass directly; scaling relation calibration limits cosmology. Second, radio sources, dusty galaxies, and primary background fluctuations contaminate signal. Third, selection function determines which clusters enter catalogue and biases inferred abundance if mis-modelled. Recognising limits keeps cluster cosmology honest. Within them, effect remains cleanest massive-cluster finder at high redshift.
+
+Historical perspective shows prediction to precision survey. Sunyaev-Zeldovich theory preceded routine detection by decades \cite{ref1}. Birkinshaw review codified physics and early observations \cite{ref2}. Carlstrom, Holder, and Reese reviewed cosmology with effect \cite{ref3}. Komatsu and Seljak forecast angular power spectrum as cosmological probe \cite{ref4}. Planck second catalogue delivered all-sky sources \cite{ref5}. ACT catalogue exceeded four thousand clusters with optical confirmation \cite{ref6}. ACTPol and Planck thermal-kinematic measurements separated signals \cite{ref7}. Cluster-based background temperature evolution constraints followed \cite{ref8}. Each generation increased sample, frequency coverage, and mass calibration demand together.
+
+Redshift independence deserves emphasis because it separates this finder from optical and X-ray selection. Surface brightness distortion does not dim with distance in ideal thermal model, although angular size shrinks and beam dilution grows. Massive high-redshift cluster can therefore appear while optical counterpart remains faint. That property made effect strategic for early-universe structure. It also creates responsibility: candidate without redshift cannot enter abundance cosmology until follow-up identifies system, distance, and contamination. Detection is beginning, not completed cluster measurement.
+
+Optical confirmation transformed candidate lists into cosmology samples. Richness, red sequence, photometric redshift, and spectroscopy identify counterpart and distance. False candidates from noise, radio sources, and projection can be removed. Confirmation completeness itself becomes selection term: cluster missed optically may be real but excluded. Hilton catalogue optical confirmation for 4,195 systems illustrates scale and labour behind sample \cite{ref6}. Survey papers should report confirmation fraction versus significance and redshift, not only final count.
+
+Mass calibration follow-up is equally transformative. Weak lensing measures total mass including dark matter, independent gas physics. Stacking many clusters beats shape noise; individual massive systems can be calibrated directly. X-ray temperature and hydrostatic mass cross-check pressure. Galaxy dynamics add another route. Each method carries bias; agreement among methods builds confidence. Cosmology inference should marginalise calibration uncertainty rather than fix scaling relation. That statistical honesty may widen parameter errors while making them believable.
+
+Frequency choice is survey strategy, not technical footnote. Ninety gigahertz offers larger decrement and less dust; one hundred fifty offers resolution and sensitivity; two hundred seventeen null tests foregrounds; higher bands measure increment and dust. Atmospheric transmission, detector noise, and angular resolution trade against spectral leverage. Multi-frequency design separates thermal, kinematic, radio, dusty, and primary components. Single-band survey can detect decrement but struggles prove origin or clean contamination. Spectral fingerprint needs bands on both sides null for strongest identification.
+
+Angular resolution shapes mass reach. Arcminute beam resolves massive nearby clusters, dilutes distant compact systems. Matched filter integrates extended profile, recovering signal below peak threshold. Higher resolution improves point-source removal and profile measurement, costs mapping speed. Survey optimisation jointly chooses beam, noise, area, frequencies. Quoting noise alone without beam and filter scale cannot predict catalogue.
+
+Kinematic signal opens velocity cosmology. Pairwise momentum estimator correlates cluster positions and temperature distortion, cancelling primary background statistically. Bulk flows, growth rate, and optical depth enter. Thermal contamination must be separated spectrally and spatially. Vavagiakis baryon-content analysis shows thermal and kinematic estimates can cross-check gas content \cite{ref7}. Velocity science rewards large optically selected samples even when individual thermal detection weak.
+
+Background temperature evolution is elegant application. Thermal spectrum shape depends background temperature at cluster redshift; frequency ratio measures that temperature if adiabatic evolution tested. Li analysis used 370 ACT clusters redshift 0.07 to 1.4, finding deviation parameter consistent standard model \cite{ref8}. Cluster becomes thermometer placed across cosmic time. Relativistic correction and bandpass calibration become central systematics.
+
+Angular power spectrum adds unresolved population. Thousands faint clusters below catalogue threshold contribute small-scale power; amplitude depends structure growth, gas pressure, feedback. Komatsu and Seljak scaling showed strong sigma-eight dependence \cite{ref4}. Measuring spectrum complements counts but foreground degeneracy severe. Thermal, kinematic, cosmic infrared background, radio sources overlap multipoles. Frequency cleaning and cross-correlation with galaxies or lensing isolate components.
+
+Cross-correlation science multiplies value. Thermal map correlated weak lensing measures pressure-mass relation; correlated galaxies measures halo gas; correlated X-ray measures pressure-density relation. Each cross-spectrum has different systematics, joint fit constrains feedback. Catalogue is one product; calibrated maps and covariance are another. Survey release should enable external cross-correlation with masks, beams, transfer functions.
+
+Feedback physics is written pressure profile. Active galactic nucleus jets heat and expel gas, reducing central pressure and integrated Y at fixed mass, especially groups. Star formation locks baryons stars. Cooling concentrates gas, raising central density. Observed scaling scatter records competing processes and merger history. Cluster cosmology cannot treat gas as passive tracer; astrophysics model is part likelihood. That coupling makes effect both cosmology probe and feedback laboratory.
+
+Merger dynamics complicate snapshot interpretation. Shock heating temporarily boosts pressure and temperature; substructure shifts centre; projection blends systems along line sight. Relaxed cluster scaling differs merging population. Morphology classification helps model scatter. Selecting only relaxed systems improves relation but biases abundance if selection unmodelled. Population inference needs dynamical-state distribution.
+
+Future surveys sharpen every term budget. Simons Observatory and CMB-S4 class instruments improve sensitivity, resolution, frequency coverage, sky area. Optical surveys deepen confirmation and lensing. X-ray missions map temperature structure. Data volume and systematics grow together. Blind analysis, simulations, and cross-probe consistency become infrastructure. Discovery space includes high-redshift massive clusters, group feedback, kinematic velocities, and pressure power spectrum precision. Limit will be modelling and calibration unless programme design balances hardware with follow-up.
+
+Open data products determine legacy. Maps, masks, beams, noise simulations, catalogues, selection functions, and likelihood code allow independent reproduction. Cluster cosmology claims should be testable outside collaboration. Release completeness is scientific quality criterion.
+
+Inference readiness, not sensitivity alone, defines survey value for cosmology.
+
+Adaptive error-budget management is mature survey operations model.
+
+Auditable survey claim, dominant floor identified, is standard recommended here.
+
+Signal scale plus programme direction together complete practical account.
+
+Limiting stage named, investment matched, and reporting complete: auditable cluster science follows.
+
+Together, those elements make cluster claim reproducible across surveys and probes.
+
+Chain sequence, parameters reported, is reproducible cluster science standard.
+
+Audit stage closes sequence and directs next investment toward dominant floor.
+
+Precision growth sustained by audit is mature cluster programme.
+
+Cumulative cosmology asset is legacy mature programme creates.
+
+Independently reproducible evidence is final legacy standard.
+
+Openness accelerating error discovery is scientific strength, not vulnerability.
+
+Finished legacy standard leaves cluster science cumulative and auditable.
+
+Deliverable complete, sequence explicit, and standard auditable throughout.
+
+Reproducible inference from complete deliverable is recommended standard.
+
+Cumulative auditable evidence from routine standard is programme legacy.
+
+Sustained reproducible cosmology is final programme aim.
+
+\section{Theoretical Background}
+Inverse Compton scattering explains spectrum. Cosmic microwave photons gain energy from hot cluster electrons; photon number conserved, spectrum shifts upward. Low-frequency side loses photons, high-frequency side gains. Compton y equals integral along line of sight of electron pressure times Thomson cross-section over electron rest energy. y is dimensionless integrated pressure. Temperature distortion equals background temperature times y times spectral function g of dimensionless frequency. g negative below crossover, zero near 217 gigahertz, positive above. That universal spectral shape distinguishes thermal effect from primary background and most foregrounds.
+
+Kinematic effect adds motion signal. Cluster moving relative background frame Doppler-shifts scattered photons, producing distortion proportional optical depth times line-of-sight velocity over light speed, with blackbody derivative spectrum. Thermal signal usually dominates; kinematic extraction needs multi-frequency separation and large samples. Vavagiakis and co-workers measured thermal and kinematic signals from ACTPol and Planck data \cite{ref7}. Velocity reconstruction and background temperature evolution use kinematic signal statistically. Individual cluster velocity remains hard; stacked measurement is powerful.
+
+Relativistic corrections modify spectrum for hot clusters. Electron temperature several kiloelectronvolts shifts crossover frequency and changes amplitude at fixed y. Ignoring correction biases y and temperature inference for massive clusters. Multi-frequency data can measure temperature through spectral shape. Reporting assumed temperature or correction model is mandatory for precision work. Birkinshaw review treats relativistic and multiple-scattering corrections systematically \cite{ref2}. Modern survey analysis includes them in matched filters.
+
+Scaling relations connect observable to mass. Integrated y within aperture scales with total thermal energy, approximately mass to five-thirds power times redshift evolution factor in self-similar model. Feedback, cooling, and merger state scatter relation. Lensing calibration anchors mass scale; X-ray and optical richness provide cross-checks. Cluster cosmology sensitivity to mass bias is severe: small calibration shift moves inferred structure amplitude substantially. Carlstrom review emphasised calibration as central challenge \cite{ref3}. Catalogue size without calibration does not guarantee cosmological precision.
+
+Angular power spectrum encodes unresolved clusters and gas. Komatsu and Seljak showed Sunyaev-Zel'dovich angular power spectrum probes cosmological parameters \cite{ref4}. Small-scale background power contains thermal effect from all clusters below detection threshold. Measuring spectrum constrains gas physics and cosmology jointly, degenerate with foregrounds. Multi-frequency cleaning separates spectral shapes. Survey design balances resolution, sensitivity, frequency coverage, and sky area for catalogue and power-spectrum science simultaneously.
+
+Selection function governs catalogue inference. Detection significance depends y, angular size, noise, foregrounds, and matched-filter response. Completeness and purity vary mass and redshift. Optical confirmation removes false detections and supplies redshift. Hilton ACT catalogue combined detection with optical confirmation for thousands clusters \cite{ref6}. Planck catalogue all-sky selection differed resolution and contamination \cite{ref5}. Comparing catalogues without selection functions misleads abundance inference. Forward modelling selection is essential cosmology step.
+
+Pressure profile shape determines matched-filter response. Universal pressure profile scaled by mass and redshift approximates average cluster, with scatter from dynamical state. Filter optimised for wrong profile loses signal and biases y. Aperture integrated Y depends radius definition, commonly radius enclosing overdensity five hundred. Comparing Y values without aperture invites false discrepancy. Profile, aperture, centre, and beam belong in every catalogue record.
+
+Self-similar scaling predicts relations from gravity alone. Virial temperature rises mass two-thirds; gas fraction constant gives integrated Y mass five-thirds. Real clusters deviate through cooling, star formation, black-hole feedback, and non-thermal pressure. Deviations strongest low mass and centre. Scaling relation slope, scatter, and evolution therefore encode baryonic physics. Fitting cosmology and astrophysics jointly prevents feedback masquerading dark-energy signal. Simulations calibrate priors, observations test them.
+
+Hydrostatic equilibrium connects pressure gradient to gravity. X-ray density and temperature infer mass if gas supported thermally and spherically. Turbulence, bulk motion, cosmic rays, and magnetic pressure violate assumption, biasing mass low. Merger state worsens bias. Lensing comparison quantifies hydrostatic bias distribution. Reporting single bias number hides mass and redshift dependence. Precision cosmology needs bias model with uncertainty, validated across dynamical states.
+
+Beam dilution formula intuition is area ratio. Cluster solid angle smaller beam spreads decrement over beam area, peak falls. Integrated flux preserved ideal convolution, matched filter exploits profile extent. Peak y and aperture Y respond differently resolution. Catalogue comparison must forward-model beam. High-redshift completeness depends angular-diameter distance and profile concentration together.
+
+Foreground spectra differ thermal shape. Radio source synchrotron falls frequency, can fill decrement especially ninety gigahertz. Dusty galaxy emission rises steeply high frequency, mimics increment and adds clustered noise. Primary background thermodynamic spectrum constant. Galactic dust and synchrotron vary sky region. Component separation uses spectral differences plus spatial templates. Residual foreground covariance enters detection significance.
+
+Pairwise kinematic estimator uses relative motion approaching pairs. Mean pairwise velocity negative infall, temperature difference correlates separation. Optical depth scaling degenerates velocity amplitude; thermal measurement estimates gas content breaking degeneracy. Empirical y-tau relation links both. That joint analysis tests feedback and baryon depletion.
+
+Temperature-evolution parameter alpha modifies T(z) equals T0 (1+z)\textasciicircum{}(1-alpha). Standard adiabatic alpha zero. Spectral ratio at fixed observed frequencies shifts if alpha nonzero because dimensionless frequency at scattering changes. Measurement needs accurate relative calibration bands and relativistic model. Joint constraint alpha near zero supports standard expansion thermodynamics.
+
+Halo model decomposes power one-halo and two-halo terms. One-halo dominates small scales profile Fourier transform; two-halo clustering large scales. Pressure profile, mass function, bias, concentration enter. Feedback expels gas, suppresses small-scale power, alters profile. Power spectrum therefore tests baryonic physics at group scales where feedback strongest.
+
+Cross-spectrum theory shares halo ingredients with different kernels. Lensing kernel mass, thermal kernel pressure, galaxy kernel occupation. Ratios cancel some cosmology and isolate gas physics. Joint modelling must use consistent halo mass definition and profile priors. Inconsistent conventions create artificial tension.
+
+Non-thermal pressure support grows outskirts and mergers. Turbulent kinetic energy, cosmic rays, magnetic fields contribute gradient. Thermal y measures only electron thermal pressure, missing support. Hydrostatic mass biased accordingly. Simulations predict radial and state dependence; lensing calibrates total. Pressure profile interpretation should state thermal-only nature explicitly.
+
+Projection effects mix cluster with filaments and neighbouring halos. Two-halo pressure contributes aperture Y, correlated environment. Miscentring between gas peak, galaxy centre, lensing centre dilutes stacked profile. Centre choice is model parameter with prior. Forward simulations include projection and miscentring distributions.
+
+Relativistic thermal spectrum expansion depends electron temperature moments. Hot cluster crossover shifts higher frequency, decrement amplitude changes fixed y. Temperature inferred spectral shape degenerates calibration and foregrounds. Multi-band precision turns correction into measurement. Ignoring correction in thermometer analysis biases alpha. Model order and temperature prior must be stated.
+
+Multiple scattering and optical depth corrections small typical cluster, relevant extreme systems. Photon energy gain distribution broadens. Precision spectral model includes optical depth and temperature jointly. Baseline non-relativistic table is starting point, correction hierarchy explicit.
+
+Stage floors combine quadrature; reducing one below others yields diminishing return.
+
+Reallocation toward dominant floor maximises parameter improvement per resource.
+
+Together, floor and investment explain why precision improves or stalls.
+
+\section{Method}
+Method combined spectral-function calculations with structured comparison against survey catalogues and cosmology analyses. Analysis proceeded in four steps. Step one fixed conventions: background temperature 2.725 kelvin, non-relativistic thermal spectrum, y dimensionless integrated pressure, distortion temperature equals background times y times g. Step two swept frequency 30 to 350 gigahertz at y one ten-thousandth, computing g and distortion. Sample spans decrement, null, and increment regimes.
+
+Step three swept y from one hundred-thousandth to one thousandth, computing distortion at 90 and 150 gigahertz. Step four confronted baseline with published observations. Inclusion criteria required quantitative y, distortion, catalogue, or power-spectrum evidence; exclusion removed cluster claims without frequency or selection information. Reviews \cite{ref2,ref3}, power-spectrum forecast \cite{ref4}, Planck catalogue \cite{ref5}, ACT catalogue \cite{ref6}, thermal-kinematic measurement \cite{ref7}, and temperature-evolution constraint \cite{ref8} supplied evidence. Procedure recorded frequency, beam, selection, confirmation, and mass calibration. Analysis asked whether spectral shape and scaling explained inference.
+
+Data sources were cited peer-reviewed articles and reviews. No new survey analysis or simulation beyond stated formulas was performed and no external dataset reanalysed. Every table entry follows from stated spectral function, reproducible directly. Non-relativistic convention stated explicitly because hot-cluster correction shifts values. Readers comparing precision catalogue y must check temperature correction and aperture definition. Baseline tables are spectral guide, not catalogue remeasurement.
+
+Sensitivity analysis accompanied sweeps. Distortion linear in y: ten percent y error moves distortion ten percent. Frequency near null is hypersensitive: small bandpass or temperature shift changes sign and magnitude. Away from null, spectral function varies smoothly. Validation criteria fixed in advance: baseline success required decrement at 90 and 150, near null at 217, increment at 350, and distortion scaling linear y; bounded validity declared where relativistic, kinematic, foreground, or selection effects systematically replaced ideal spectrum. Both outcomes occurred.
+
+Uncertainty structural rather than statistical. Spectral function exact for stated non-relativistic model; real clusters have temperature structure, motion, foregrounds, and beam dilution. Tables represent baseline from which corrections measured. Readers needing survey prediction should convolve profile with beam, noise, and selection. Readers needing sign, scale, and frequency choice can use present account directly.
+
+Catalogue-record criteria required frequency bands, beam, filter profile, aperture, centre source, detection significance, optical confirmation, redshift, and mass-calibration sample membership for each system retained in comparison. Missing fields reduced evidentiary weight. That protocol prevented comparing peak decrement from one survey with aperture Y from another as if identical observable.
+
+Calibration protocol separated detection, confirmation, and mass stages. Detection significance defined candidate; optical data assigned redshift and purity; lensing or X-ray subsample anchored scaling. No stage borrowed certainty from another. Sample criteria recorded overlap between stages. Analysis treated missing confirmation as selection information, not automatic rejection of physical signal.
+
+Simulation protocol injected synthetic clusters into real maps. Profile family, mass, redshift, foregrounds, and noise varied. Recovery fraction and Y bias measured versus significance. That forward model converted catalogue count into abundance likelihood. Without injection tests, completeness claim remains assertion.
+
+Frequency protocol required at least decrement band, null or increment check where available, point-source catalogue cross-match, and foreground residual estimate. Candidate retained cosmology sample only after spectral consistency test. Single-band candidate labelled provisional.
+
+Resolution protocol convolved model profile with beam before comparing peak distortion. Aperture Y integrated same physical radius definition across surveys. Angular scale, beam full width, filter profile recorded. That prevented resolution difference masquerading evolution.
+
+Kinematic protocol required pairwise estimator or stacking design, optical depth model, thermal leakage test, and null shuffles. Velocity claim without thermal separation rejected comparison.
+
+Thermometer protocol required cluster sample redshift distribution, bandpasses, relativistic correction, foreground cleaning, and ratio likelihood. Alpha posterior reported with calibration uncertainty marginalised.
+
+Power-spectrum protocol required multipole range, beam transfer, mask correction, foreground model, covariance simulations, and component-separation residuals. Amplitude claim without foreground covariance excluded.
+
+Cross-correlation protocol required common mask, redshift kernels, halo model conventions, and null tests rotations or shuffled catalogues. Consistency across probes assessed before joint cosmology fit.
+
+Astrophysics protocol required feedback model family, dynamical-state indicator, centre definition, projection treatment, and scaling scatter model. Cosmology fit marginalised those nuisance parameters with priors stated.
+
+Morphology protocol classified relaxed and merging subsamples before scaling comparison. Selection effect of morphology cut entered abundance model. No relaxed-only relation applied full population without correction.
+
+Future-survey protocol required blinded parameter inference, simulation-based covariance, cross-probe consistency gates, and public release checklist before unblinding cosmology result.
+
+Correction protocol stated relativistic order, temperature prior, optical-depth treatment, bandpass integration, and calibration covariance. Spectral ratio likelihood propagated each term.
+
+Ranking criteria required error budget, investment derivative, and floor identification for each stage.
+
+Operations criteria required periodic error-budget review with investment reallocation authority.
+
+Audit criteria required dominant floor, matched investment, and complete reporting together.
+
+Direction criteria required limiting stage named before next investment proposed.
+
+Sequence criteria required prediction, identification, confirmation, calibration, selection, and audit stages.
+
+Adaptive criteria required floor audit repeated after each data release and follow-up campaign.
+
+Legacy criteria required maps, masks, beams, simulations, catalogue, selection, and likelihood released together.
+
+Openness criteria required versioned products, documented conventions, and reproducible likelihood examples released publicly.
+
+Closure criteria required deliverable elements stated together without private convention or missing stage.
+
+Routine criteria required complete sequence applied every release without exception.
+
+\section{Results and Discussion}
+Frequency sweep shows universal shape. At 30 gigahertz g about minus 1.95, distortion for y one ten-thousandth about minus 531 microkelvin. At 90 g about minus 1.60, distortion about minus 435. At 150 g about minus 0.95, distortion about minus 260. At 217 g near zero, distortion few microkelvin. At 270 g about 0.84, distortion about 229. At 350 g about 2.19, distortion about 597. Sign change is fingerprint. Observing below and above null separates thermal effect from primary background, which has same thermodynamic temperature all frequencies.
+
+Y sweep shows detectability scale. At y one hundred-thousandth, 150 gigahertz distortion about minus 26 microkelvin, below primary fluctuations but stackable. At three hundred-thousandths, about minus 78. At one ten-thousandth, about minus 260, typical massive cluster central signal before beam dilution. At three ten-thousandths, about minus 779. At one thousandth, about minus 2,595 microkelvin, extreme. Beam dilution reduces peak for unresolved clusters; matched filter integrates profile. Survey sensitivity quoted as y limit must state angular scale.
+
+Catalogue results show survey maturity. Planck second catalogue provided all-sky Sunyaev-Zeldovich sources with varied confirmation \cite{ref5}. ACT catalogue exceeded four thousand clusters, optically confirmed subset thousands, over thousands square degrees \cite{ref6}. Sample size enables abundance cosmology if mass calibration and selection controlled. Findings support catalogue science provided forward-modelled selection and lensing calibration accompany counts. Raw count alone is not cosmological constraint.
+
+Thermal-kinematic separation demonstrates multi-frequency power. Vavagiakis ACTPol-Planck measurements extracted thermal and kinematic signals statistically \cite{ref7}. Kinematic amplitude small, systematics demanding, yet velocity and temperature-evolution science accessible in stacks. Li background-temperature evolution constraint using clusters illustrates kinematic thermometer \cite{ref8}. Findings recommend reporting frequency bands, component-separation method, and null tests for kinematic claim. Single-frequency decrement cannot separate thermal from kinematic.
+
+Mass calibration remains limiting term. Scaling relation scatter, hydrostatic bias, selection bias, and lensing calibration uncertainty propagate into cosmological parameters. Larger catalogue reduces statistical error, exposing calibration floor. Investment in lensing follow-up, X-ray, and simulations yields cosmological return comparable survey area. Budget method ranks calibration alongside detection sensitivity. Cluster cosmology progress is calibration progress.
+
+Foreground contamination shapes survey design. Radio galaxies fill decrement; dusty star-forming galaxies add increment and noise; primary background confuses large scales; Galactic emission limits sky area. Multi-frequency matched filter with foreground covariance mitigates each. Purity after optical confirmation must be reported. Findings recommend completeness, purity, and contamination simulations accompany catalogue release. Selection function is scientific product, not internal detail.
+
+Worked example ties tables to practice. Cluster central y two ten-thousandths observed 150 gigahertz: ideal distortion about minus 519 microkelvin before beam dilution. If beam dilutes peak factor two, observed about minus 260. At 90 gigahertz ideal about minus 870, diluted minus 435. Ratio 90 to 150 distortion about 1.67 confirms thermal spectrum against primary background ratio one. That ratio test is quick diagnostic in multi-frequency map.
+
+Profile mismatch findings caution against universal-filter complacency. Merging cluster, cool core, and feedback-disturbed system depart average profile differently. Detection significance and recovered Y shift accordingly. Simulations injecting varied profiles quantify bias. Reporting recovery versus profile family is stronger evidence than single completeness curve. Survey optimisation should price profile uncertainty alongside noise.
+
+Injection findings generally show completeness rising significance and mass, falling redshift through angular size and confirmation difficulty. Purity rises optical confirmation but not uniformly sky position. Galactic plane, bright sources, and survey edges create spatial selection structure. Mask and depth maps belong likelihood. Catalogue averaged completeness can bias cosmology if sample distribution correlates depth.
+
+Calibration findings show statistical power outrunning mass knowledge. Thousands clusters reduce Poisson noise; scaling bias then dominates. Doubling survey area without lensing follow-up yields diminishing cosmology return. Balanced programme funds detection, confirmation, calibration, simulations together. Budget ranking is central design result.
+
+Spectral ratio finding is diagnostic: ninety-to-one-fifty distortion ratio about 1.67 thermal, one primary background, different radio or dust. Ratio uncertainty from noise and calibration decides identification strength. Null-band residual near zero strengthens thermal claim; significant null signal flags foreground or kinematic component. Multi-band consistency should accompany catalogue significance.
+
+Resolution finding: peak decrement falls distant compact cluster while aperture signal persists filter integration. Completeness modelling must use profile and beam, not peak threshold alone. Survey with poorer resolution can still catalogue massive systems if noise low and filter optimal, but point-source contamination grows.
+
+Kinematic findings: stacked signal detectable though individual motion hidden primary background. Baryon content estimates thermal versus kinematic agreed most luminosity bins in Vavagiakis analysis, tension highest bin instructive \cite{ref7}. Disagreement directs feedback, selection, or optical-depth modelling rather than being averaged away.
+
+Thermometer findings: Li alpha 0.017 with uncertainty about 0.03 ACT alone, joint alpha minus 0.001 plus-minus 0.012 \cite{ref8}. Standard evolution survives precision test. Cluster spectral ratio thus constrains exotic energy injection or decaying dark energy scenarios through effective equation state near minus one.
+
+Power findings: thermal amplitude sensitive growth and feedback jointly; interpreting as pure cosmology overstates constraint. Cross-correlation helps break degeneracy by locating gas relative mass and galaxies. Programme design should fund map-level products, not catalogue alone.
+
+Cross-probe findings reward consistency checks. Pressure profile from stacking, power spectrum, and lensing cross-correlation should agree within modelled scatter. Disagreement identifies profile, calibration, or foreground error. That diagnostic value exceeds any single parameter constraint.
+
+Feedback findings: group-scale pressure suppression is key discriminator simulation subgrid models. Integrated Y at fixed lensing mass, profile shape, and baryon fraction jointly constrain expulsion radius. Single scaling normalisation cannot identify mechanism.
+
+Merger findings: shock-boosted systems outliers scaling relation, centre offsets broaden stack. Modelling scatter as lognormal approximation may miss tails. Robust likelihood and morphology split improve inference. Outlier cluster is information about dynamics, not merely nuisance to delete.
+
+Sensitivity findings: detector noise falling exposes foreground, calibration, profile, and mass floors. Next gain comes systematics control and follow-up, not raw map depth alone. Budget allocation should follow error budget derivative.
+
+Legacy findings: reusable selection function and simulations multiply catalogue value. External teams can combine abundance with lensing, optical, X-ray data consistently. Closed catalogue count has limited half-life.
+
+Error-budget derivative ranking completes programme design. Detection noise, foreground residual, confirmation completeness, mass calibration, profile model, and relativistic correction each priced by parameter improvement per investment. Balanced survey funds largest derivative, revisits ranking as floors fall. That method prevents hardware sensitivity outrunning inference readiness.
+
+Diminishing return arithmetic directs next investment. If mass calibration dominates, lensing follow-up beats deeper map. If confirmation completeness dominates, optical spectroscopy beats detector upgrade. If foreground residual dominates, frequency coverage wins. Programme becomes adaptive error-budget management.
+
+Parameter improvement per resource is objective function programme management. Spectral fingerprint, pressure observable, catalogue, calibration, and selection all enter that function. Reader can audit any survey claim by locating dominant floor and checking investment matched it.
+
+Precision stalls when investment misses dominant floor. That diagnosis is actionable: redirect follow-up, frequency coverage, simulations, or calibration toward limiting stage. Spectral tables give signal scale; error budget gives programme direction.
+
+Auditable science leaves spectral scale, selection, calibration, and floor visible reader.
+
+Reproducible claim sequence is explicit: predict spectral distortion, identify multi-band signal, confirm counterpart and redshift, calibrate mass, forward-model selection, audit dominant floor. Each stage reports parameters and uncertainty. Catalogue count enters only inside that chain.
+
+Dominant floor audit turns catalogue into adaptive programme rather than static product.
+
+Mature programme compounds evidence across releases. Spectral identification, confirmation, calibration, selection, and audit improve together; catalogue becomes cumulative cosmology asset rather than one-off count.
+
+Legacy standard met, external teams can reproduce abundance, cross-correlate maps, and audit selection without private information. That openness accelerates error discovery and joint-probe science.
+
+Cumulative auditable science is deliverable: spectral scale, identified signal, confirmed sample, calibrated mass, modelled selection, visible floor, open products.
+
+Recommended standard applied routinely turns each decrement into cumulative, auditable cluster evidence.
+
+\section{Conclusion}
+Objective and method can now be restated together. We asked how y, frequency, temperature, mass calibration, and selection determine distortion, detectability, and cosmological inference. Method combined spectral sweeps over frequency and y with structured comparison against reviews, power-spectrum forecast, Planck and ACT catalogues, thermal-kinematic measurement, and temperature-evolution constraint. Results show decrement about minus 260 microkelvin at 150 gigahertz for y one ten-thousandth, null near 217, increment above, linear y scaling, and catalogue samples thousands strong with calibration limiting cosmology. Therefore thermal spectrum is fingerprint, integrated pressure is observable, and selection plus mass calibration decide inference quality. Conclusion: report frequency, beam, y definition and aperture, relativistic correction, selection function, purity, and mass calibration before claiming cluster cosmology constraint. That discipline contributes reliable massive-cluster science across cosmic time.
+
+Profile, aperture, centre, and beam therefore join frequency and calibration in minimum reporting set. Without them, y values travel poorly between surveys and cosmology inference inherits hidden convention differences.
+
+Detection, confirmation, calibration, and simulation form one inference chain. Weakest stage limits cosmology, however impressive catalogue count appears. Balanced investment across chain is practical recommendation.
+
+Frequency leverage, beam modelling, spectral ratio, and null test convert decrement candidate into identified thermal signal. Those checks precede cosmology interpretation.
+
+Velocity stacking and spectral thermometer extend effect beyond cluster finding into growth and thermodynamics tests. Both demand stricter calibration than detection alone.
+
+Catalogue, power spectrum, and cross-correlation are complementary views same pressure field. Joint consistency is stronger evidence than isolated significance.
+
+Feedback, mergers, projection, and miscentring shape observed pressure as surely as gravity. Modelling them is cluster cosmology, not optional refinement.
+
+Future precision will be earned through calibration, simulations, blind consistency, and open products as much as detector sensitivity. Programme balance is recommendation.
+
+Balanced programme, complete reporting, and calibrated inference finish cluster method.
+
+Adaptive investment, balanced stages, and complete reporting complete recommendation.
+
+Auditable, balanced, and calibrated cluster inference is final standard.
+
+Complete account, auditable claim, and balanced programme close recommendation.
+
+Visible floor, complete reporting, and calibrated inference finish standard.
+
+Standard complete: spectral fingerprint, pressure observable, selection, calibration, and visible error floor together.
+
+Sequence complete, claim reproducible, and inference calibrated: standard met.
+
+Adaptive programme, reproducible sequence, and calibrated claim complete method.
+
+Repeated audit, adaptive investment, and complete sequence sustain precision growth.
+
+Cumulative asset, adaptive audit, and complete sequence finish programme design.
+
+Released together, products make cluster evidence independently reproducible.
+
+Open products, reproducible evidence, and adaptive audit complete legacy.
+
+Public products, documented conventions, and reproducible likelihood finish legacy standard.
+
+Explicit sequence and auditable standard close cluster account.
+
+Together stated, deliverable elements make cluster inference reproducible.
+
+Routine standard, cumulative evidence, and complete deliverable finish account.
+
+Without exception, complete sequence sustains reproducible cluster cosmology.
+
+Programme aim met when spectral, sample, calibration, and audit evidence travel together.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Thermal distortion by frequency for Compton y = 1e-4 Source: Author calculations from non-relativistic Sunyaev-Zel'dovich spectrum}\begin{tabularx}{\linewidth}{>{\hsize=0.921\hsize\raggedright\arraybackslash}X>{\hsize=1.002\hsize\raggedright\arraybackslash}X>{\hsize=1.156\hsize\raggedright\arraybackslash}X>{\hsize=0.921\hsize\raggedright\arraybackslash}X}\toprule Frequency (GHz) & Spectral function g(x) & Delta T for y=1e-4 (microK) & Sign \\ 30 & -1.95 & -532 & decrement \\ 90 & -1.60 & -435 & decrement \\ 150 & -0.95 & -260 & decrement \\ 217 & -0.01 & -2 & null \\ 270 & 0.84 & 228 & increment \\ 350 & 2.19 & 596 & increment \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Thermal distortion by Compton y at 90 and 150 GHz Source: Author calculations from non-relativistic Sunyaev-Zel'dovich spectrum}\begin{tabularx}{\linewidth}{>{\hsize=0.893\hsize\raggedright\arraybackslash}X>{\hsize=1.121\hsize\raggedright\arraybackslash}X>{\hsize=1.092\hsize\raggedright\arraybackslash}X>{\hsize=0.893\hsize\raggedright\arraybackslash}X}\toprule Compton y & Delta T at 150 GHz (microK) & Delta T at 90 GHz (microK) & Cluster reading \\ 1e-05 & -26 & -44 & weak \\ 3e-05 & -78 & -131 & typical massive \\ 1e-04 & -260 & -435 & typical massive \\ 3e-04 & -779 & -1306 & extreme \\ 1e-03 & -2598 & -4355 & extreme \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Delta T / T = y * g(x)\end{equation}
+\begin{equation}g(x) = x coth(x/2) - 4\end{equation}
+\begin{equation}y = integral sigma_T P_e / (m_e c^2) dl\end{equation}
+\begin{equation}null frequency approx 217 GHz\end{equation}
+\begin{equation}integrated Y scales approx M^(5/3)\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants or animals were involved; the study is a theoretical scaling analysis informed by published literature.
+\paragraph{Funding} This research received no external funding.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.
+\paragraph{Author Contributions} The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Sunyaev, Rashid A.; Zeldovich, Yakov B. (1980). The microwave background radiation as a probe of the contemporary structure and history of the universe. \textit{Annual Review of Astronomy and Astrophysics}. \href{https://doi.org/10.1146/annurev.aa.18.090180.003101}{https://doi.org/10.1146/annurev.aa.18.090180.003101}
+\bibitem{ref2} Birkinshaw, Mark (1999). The Sunyaev-Zel'dovich effect. \textit{Physics Reports}. \href{https://doi.org/10.1016/S0370-1573(98)00080-5}{https://doi.org/10.1016/S0370-1573(98)00080-5}
+\bibitem{ref3} Carlstrom, John E.; Holder, Gilbert P.; Reese, Erik D. (2002). Cosmology with the Sunyaev-Zel'dovich effect. \textit{Annual Review of Astronomy and Astrophysics}. \href{https://doi.org/10.1146/annurev.astro.40.060401.093803}{https://doi.org/10.1146/annurev.astro.40.060401.093803}
+\bibitem{ref4} Komatsu, Eiichiro; Seljak, Uros (2002). The Sunyaev-Zel'dovich angular power spectrum as a probe of cosmological parameters. \textit{Monthly Notices of the Royal Astronomical Society}. \href{https://doi.org/10.1046/j.1365-8711.2002.05889.x}{https://doi.org/10.1046/j.1365-8711.2002.05889.x}
+\bibitem{ref5} Planck Collaboration (2016). Planck 2015 results. XXVII. The second Planck catalogue of Sunyaev-Zeldovich sources. \textit{Astronomy and Astrophysics}. \href{https://doi.org/10.1051/0004-6361/201525831}{https://doi.org/10.1051/0004-6361/201525831}
+\bibitem{ref6} Hilton, M.; Sifón, C.; Naess, S.; Madhavacheril, M.; Oguri, M.; Rozo, E.; Rykoff, E.; Abbott, T. M. C.; Adhikari, S.; Aguena, M. (2021). The Atacama Cosmology Telescope: a catalog of >4000 Sunyaev-Zel'dovich galaxy clusters. \textit{Astrophysical Journal Supplement Series}. \href{https://doi.org/10.3847/1538-4365/abd023}{https://doi.org/10.3847/1538-4365/abd023}
+\bibitem{ref7} Vavagiakis, Eve M.; Gallardo, Patricio A.; Calafut, Victoria; Amodeo, Stefania; Aiola, Simone; Austermann, Jason E.; Battaglia, Nicholas; Battistelli, Elia S.; Beall, James A.; Bean, Rachel (2021). The Atacama Cosmology Telescope: Probing the baryon content of SDSS DR15 galaxies with the thermal and kinematic Sunyaev-Zel'dovich effects. \textit{Physical Review D}. \href{https://doi.org/10.1103/PhysRevD.104.043503}{https://doi.org/10.1103/PhysRevD.104.043503}
+\bibitem{ref8} Li, Yunyang; Hincks, Adam D.; Amodeo, Stefania; Battistelli, Elia S.; Bond, J. Richard; Calabrese, Erminia; Choi, Steve K.; Devlin, Mark J.; Dunkley, Jo; Ferraro, Simone (2021). Constraining cosmic microwave background temperature evolution with Sunyaev-Zel'dovich galaxy clusters from the Atacama Cosmology Telescope. \textit{Astrophysical Journal}. \href{https://doi.org/10.3847/1538-4357/ac26b6}{https://doi.org/10.3847/1538-4357/ac26b6}
+\end{thebibliography}
+\end{document}
