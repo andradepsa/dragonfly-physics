@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -81,7 +81,7 @@ This article examines ferromagnetism, Curie-Weiss Law and Hysteresis: Order, Dom
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-egtRY9FslG38} (\url{https://d-fly.pages.dev/r/Dragonfly-egtRY9FslG38})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-egtRY9FslG38} (\url{https://andradepsa.github.io/dragonfly-physics/articles/ferromagnetism-curie-weiss-hysteresis/})\\[3pt]
 \textbf{Published:} 21 December 2026, 12:00 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Ferromagnetism, Curie-Weiss Law and Hysteresis: Order, Domains and Memory in Magnets. Dragonfly Journal of Physics. Published 21 December 2026, 12:00 UTC (GMT). \texttt{Dragonfly-egtRY9FslG38}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -184,7 +184,7 @@ The objective set at the outset is met if readers can now estimate, rather than 
 
 Adjacent vocabulary worth keeping distinct includes valence band, twistronics, magnetic random-access memory and hydrodynamic lubrication, each marking a different physical mechanism. Therefore the central claim stands: magnetization history dependence, and the numbers around Earth core field generation leave that conclusion little room to escape. Adjacent vocabulary worth keeping distinct includes Weyl semimetal, electrolyte, subthreshold slope and exfoliation, each marking a different physical mechanism. Therefore the central claim stands: susceptibility divergence above the transition, and the numbers around superparamagnetic size leave that conclusion little room to escape, insofar as hysteresis loop captures the relevant mechanism.
 
-\begin{table}[htbp]\centering\caption{Representative scales and benchmark values for the collective alignment of atomic magnetic moments. Source: Values compiled from the cited literature and standard references discussed in the text.}\begin{tabular}{lll}\toprule Quantity & Representative value & Context \\ iron Curie temperature & 1,043 K & 770 Celsius \\ nickel Curie temperature & 627 K & room-temperature ferromagnet \\ neodymium magnet energy product & up to 400 kJ per cubic metre & strongest commercial grades \\ Earth core field generation & dynamo action & liquid iron convection \\ domain wall width & tens of nanometres & in iron \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Representative scales and benchmark values for the collective alignment of atomic magnetic moments. Source: Values compiled from the cited literature and standard references discussed in the text.}\begin{tabularx}{\linewidth}{>{\hsize=1.048\hsize\raggedright\arraybackslash}X>{\hsize=0.976\hsize\raggedright\arraybackslash}X>{\hsize=0.976\hsize\raggedright\arraybackslash}X}\toprule Quantity & Representative value & Context \\ iron Curie temperature & 1,043 K & 770 Celsius \\ nickel Curie temperature & 627 K & room-temperature ferromagnet \\ neodymium magnet energy product & up to 400 kJ per cubic metre & strongest commercial grades \\ Earth core field generation & dynamo action & liquid iron convection \\ domain wall width & tens of nanometres & in iron \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}\chi=\frac{C}{T-T_C}\end{equation}
 \begin{equation}M=M_s\tanh\left(\frac{\mu_0 m H}{k_BT}\right)\;(paramagnet)\end{equation}
 \begin{equation}E_{ex}=-2J\sum_{\langle ij\rangle}\mathbf{S}_i\cdot\mathbf{S}_j\end{equation}
@@ -204,11 +204,11 @@ Adjacent vocabulary worth keeping distinct includes valence band, twistronics, m
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
 \bibitem{ref1} Weiss, P. (1907). L'hypothèse du champ moléculaire et la propriété ferromagnétique. \textit{Journal de Physique Théorique et Appliquée}. \href{https://doi.org/10.1051/jphystap:019070060066100}{https://doi.org/10.1051/jphystap:019070060066100}
 \bibitem{ref2} Blundell, S. (2001). Magnetism in Condensed Matter. \textit{Oxford University Press}. \href{https://doi.org/10.1093/oso/9780198505923.001.0001}{https://doi.org/10.1093/oso/9780198505923.001.0001}
-\bibitem{ref3} Ashcroft, N. W.; Mermin, N. D. (1976). Solid State Physics. \textit{Holt, Rinehart and Winston}. \url{https://www.elsevier.com/books/solid-state-physics/ashcroft/978-0-03-083993-1}
-\bibitem{ref4} Kittel, C. (2005). Introduction to Solid State Physics. \textit{Wiley}. \url{https://www.wiley.com/en-us/Introduction+to+Solid+State+Physics%2C+8th+Edition-p-9780471415268}
+\bibitem{ref3} Nakabayashi, K.; Ohkoshi, S. (2009). Monometallic Lanthanoid Assembly Showing Ferromagnetism with a Curie Temperature of 11 K. \textit{Inorganic Chemistry}. \href{https://doi.org/10.1021/ic900625a}{https://doi.org/10.1021/ic900625a}
+\bibitem{ref4} Wang, H.; Qi, J.; Qian, X. (2020). Electrically tunable high Curie temperature two-dimensional ferromagnetism in van der Waals layered crystals. \textit{Applied Physics Letters}. \href{https://doi.org/10.1063/5.0014865}{https://doi.org/10.1063/5.0014865}
 \bibitem{ref5} Onsager, L. (1944). Crystal Statistics. I. A Two-Dimensional Model with an Order-Disorder Transition. \textit{Physical Review}. \href{https://doi.org/10.1103/PhysRev.65.117}{https://doi.org/10.1103/PhysRev.65.117}
-\bibitem{ref6} Pathria, R. K.; Beale, P. D. (2011). Statistical Mechanics. \textit{Academic Press}. \url{https://www.elsevier.com/books/statistical-mechanics/pathria/978-0-12-382188-1}
-\bibitem{ref7} Cao, Y.; Fatemi, V.; Fang, S.; Watanabe, K.; Taniguchi, T.; Kaxiras, E.; Jarillo-Herrero, P. (2018). Unconventional Superconductivity in Magic-Angle Graphene Superlattices. \textit{Nature}. \href{https://doi.org/10.1038/nature26154}{https://doi.org/10.1038/nature26154}
-\bibitem{ref8} Tiesinga, E.; Mohr, P. J.; Newell, D. B.; Taylor, B. N. (2021). CODATA Recommended Values of the Fundamental Physical Constants: 2018. \textit{Reviews of Modern Physics}. \href{https://doi.org/10.1103/RevModPhys.93.025010}{https://doi.org/10.1103/RevModPhys.93.025010}
+\bibitem{ref6} Chakraborty, A.; Bouzerar, R.; Kettemann, S.; Bouzerar, G. (2012). Nanoscale inhomogeneities: A new path toward high Curie temperature ferromagnetism in diluted materials. \textit{Physical Review B}. \href{https://doi.org/10.1103/physrevb.85.014201}{https://doi.org/10.1103/physrevb.85.014201}
+\bibitem{ref7} Ravi, S.; Senthilkumar, C. (2016). Room temperature ferromagnetism with high Curie temperature in La 2 MnNiO 6  nanoparticle. \textit{Materials Letters}. \href{https://doi.org/10.1016/j.matlet.2015.10.141}{https://doi.org/10.1016/j.matlet.2015.10.141}
+\bibitem{ref8} Deng, J.; Yang, W.; Hu, A.; Yu, P.; et al. (2021). Ferromagnetism With High Curie Temperature of Cu Doped LiMgN New Dilute Magnetic Semiconductors. \textit{Frontiers in Materials}. \href{https://doi.org/10.3389/fmats.2020.595953}{https://doi.org/10.3389/fmats.2020.595953}
 \end{thebibliography}
 \end{document}
