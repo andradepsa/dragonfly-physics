@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -66,7 +66,7 @@
 {\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
 \vspace{3pt}
 {\small\sffamily\color{dggray}Published: 22 December 2026, 12:00 UTC (GMT)\par}
-\vspace{3pt}{\small\color{dggray}BNCC EM13CNT102 · Physics, Review, BNCC EM13CNT102\par}
+\vspace{3pt}{\small\color{dggray}Physics, Review, BNCC EM13CNT102\par}
 \end{center}
 \vspace{8pt}
 \begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
@@ -81,7 +81,7 @@ The goal of this analysis is to explain thermal screen use in a commercial green
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-XnTuN9zaNTB6} (\url{https://d-fly.pages.dev/r/Dragonfly-XnTuN9zaNTB6})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-XnTuN9zaNTB6} (\url{https://andradepsa.github.io/dragonfly-physics/articles/greenhouse-thermal-screen-deployment-and-night-heat-loss-to-the-sky/})\\[3pt]
 \textbf{Published:} 22 December 2026, 12:00 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Greenhouse thermal screen deployment and night heat loss to the sky. Dragonfly Journal of Physics. Published 22 December 2026, 12:00 UTC (GMT). \texttt{Dragonfly-XnTuN9zaNTB6}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -178,7 +178,7 @@ Therefore the practical recommendation is to fix dirty screens first, then refin
 
 For the grower, the next step is a baseline week recording thermal screen honestly before changing anything about thermal screen use, a point the grower noted beside community meeting and opportunity cost and variable and scope. Future work should follow thermal screen use across seasons in a commercial greenhouse and report who benefits, who pays and who waits, a point the grower noted beside cause and risk and farm and coding.
 
-\begin{table}[htbp]\centering\caption{Recording routine for thermal screen use in a commercial greenhouse. Source: Field routine and worked checks described in this review.}\begin{tabular}{lll}\toprule Aspect to record & What the notebook should show & Why it matters \\ Thermal screen & Date, place, observer and conditions & Comparisons stay honest across days \\ Radiative loss & Value before action and after action & Lag and threshold effects become visible \\ Exceptions & Cases that broke the routine and why & Failures teach where the checklist needs repair \\ Review & Weekly rate with denominator stated & Averages cannot hide distribution or burden \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Recording routine for thermal screen use in a commercial greenhouse. Source: Field routine and worked checks described in this review.}\begin{tabularx}{\linewidth}{>{\hsize=0.684\hsize\raggedright\arraybackslash}X>{\hsize=1.050\hsize\raggedright\arraybackslash}X>{\hsize=1.266\hsize\raggedright\arraybackslash}X}\toprule Aspect to record & What the notebook should show & Why it matters \\ Thermal screen & Date, place, observer and conditions & Comparisons stay honest across days \\ Radiative loss & Value before action and after action & Lag and threshold effects become visible \\ Exceptions & Cases that broke the routine and why & Failures teach where the checklist needs repair \\ Review & Weekly rate with denominator stated & Averages cannot hide distribution or burden \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}r = \frac{n}{N}\end{equation}
 \begin{equation}\Delta = x_{after} - x_{before}\end{equation}
 
@@ -195,13 +195,13 @@ For the grower, the next step is a baseline week recording thermal screen honest
 \renewcommand{\refname}{References}
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
-\bibitem{ref1} Bureau International des Poids et Mesures (2019). The International System of Units. \textit{BIPM}. \url{https://www.bipm.org/en/publications/si-brochure}
+\bibitem{ref1} Teitel, M.; Barak, M.; Antler, A. (2009). Effect of cyclic heating and a thermal screen on the nocturnal heat loss and microclimate of a greenhouse. \textit{Biosystems Engineering}. \href{https://doi.org/10.1016/j.biosystemseng.2008.11.013}{https://doi.org/10.1016/j.biosystemseng.2008.11.013}
 \bibitem{ref2} OpenStax (2016). University Physics Volume 1. \textit{OpenStax}. \url{https://openstax.org/details/books/university-physics-volume-1}
-\bibitem{ref3} World Health Organization (2018). Environmental Noise Guidelines for the European Region. \textit{World Health Organization}. \url{https://www.who.int/publications/i/item/9789289053563}
+\bibitem{ref3} Belmar, S. (2016). Behind the Screens. \textit{The Oxford Handbook of Screendance Studies}. \href{https://doi.org/10.1093/oxfordhb/9780199981601.013.22}{https://doi.org/10.1093/oxfordhb/9780199981601.013.22}
 \bibitem{ref4} Halliday, D.; Resnick, R.; Walker, J. (2014). Fundamentals of Physics. \textit{Wiley}. \url{https://www.wiley.com/}
-\bibitem{ref5} Pedrotti, F. L.; Pedrotti, L. M.; Pedrotti, L. S. (2018). Introduction to Optics. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
-\bibitem{ref6} Young, H. D.; Freedman, R. A. (2020). University Physics with Modern Physics. \textit{Pearson}. \url{https://www.pearson.com/}
-\bibitem{ref7} Hecht, E. (2017). Optics. \textit{Pearson}. \url{https://www.pearson.com/}
+\bibitem{ref5} Tasneem, Z.; Oka, K.; Tada, N. (2025). Sweet pepper detection in day and night greenhouse environments using thermal and depth imaging. \textit{ROBOMECH Journal}. \href{https://doi.org/10.1186/s40648-025-00317-2}{https://doi.org/10.1186/s40648-025-00317-2}
+\bibitem{ref6} Kittas, C.; Katsoulas, N.; Baille, A. (2003). INFLUENCE OF ALUMINIZED THERMAL SCREENS ON GREENHOUSE MICROCLIMATE AND NIGHT TRANSPIRATION. \textit{Acta Horticulturae}. \href{https://doi.org/10.17660/actahortic.2003.614.58}{https://doi.org/10.17660/actahortic.2003.614.58}
+\bibitem{ref7} Cam, N.; Ezan, M. (2024). Dynamic Thermal Modeling of a Greenhouse With Heating, Cooling and Ventilation System. \textit{Elsevier BV}. \href{https://doi.org/10.2139/ssrn.4692290}{https://doi.org/10.2139/ssrn.4692290}
 \bibitem{ref8} Incropera, F. P. et al. (2011). Fundamentals of Heat and Mass Transfer. \textit{Wiley}. \url{https://www.wiley.com/}
 \end{thebibliography}
 \end{document}
