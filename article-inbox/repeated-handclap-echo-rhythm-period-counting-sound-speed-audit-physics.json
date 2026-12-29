@@ -1,0 +1,272 @@
+{
+  "abstract": "Clapping in rhythm with a wall echo turns one short delay into twenty countable periods. The objective of this article is to audit that rhythm period counting method for measuring the speed of sound. The method is a declared invented composite scenario with an 85.0 metre wall, air at 28 degrees Celsius, three stopwatch totals for twenty intervals, and a full uncertainty budget. The results give a mean speed of 344.7 metres per second against a temperature corrected prediction of 347.9 metres per second. The 0.9 percent shortfall implies only 4.5 milliseconds of synchronization lag per clap, while endpoint timing contributes 0.61 percent and the combined uncertainty is about 0.75 percent. Off by one counting would shift the result by five percent and remains the largest discrete failure mode, while steady wind cancels in the round trip and humidity correction would widen rather than close the gap. The conclusion is that twenty counted periods support an honest one percent classroom accuracy claim, provided counting is double checked, distance is taped twice, and temperature is corrected on the day.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the wall, clapper, weather and trial totals are a declared invented composite teaching scenario, and no real site was measured.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Temperature prediction: c = 331.3 * sqrt(1 + 28 / 273.15) = 347.9 m/s",
+    "Echo period: tau = 2 * 85.0 / 347.9 = 0.489 s",
+    "Predicted total: T20 = 20 * 0.489 = 9.77 s",
+    "Rhythm estimate: c = 2 * 85.0 * 20 / 9.863 = 344.7 m/s",
+    "Per cycle lag: (9.863 - 9.774) / 20 = 0.0045 s = 4.5 ms",
+    "Endpoint contribution: 0.06 / 9.863 = 0.0061 = 0.61 percent",
+    "Combined uncertainty: sqrt(0.35^2 + 0.61^2 + 0.25^2) = 0.75 percent",
+    "Wind round trip: 85.0 / (347.9 + 3) + 85.0 / (347.9 - 3) = 0.48873 s"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "speed of sound",
+    "handclap echo",
+    "rhythm period counting",
+    "wall distance",
+    "air temperature",
+    "measurement uncertainty"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:33:58Z",
+  "references": [
+    {
+      "authors": "Halliday, D.; Resnick, R.; Walker, J.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Fundamentals of Physics",
+      "url": "https://www.wiley.com/",
+      "year": 2021
+    },
+    {
+      "authors": "Rossing, T. D.; Fletcher, N. H.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Principles of Vibration and Sound",
+      "url": "https://doi.org/10.1007/978-1-4757-3822-3",
+      "year": 2004
+    },
+    {
+      "authors": "Cramer, O.",
+      "database": "aip publishing",
+      "source": "The Journal of the Acoustical Society of America",
+      "source_site": "https://pubs.aip.org/",
+      "title": "The variation of the specific heat ratio and the speed of sound in air with temperature, pressure, humidity, and CO2 concentration",
+      "url": "https://doi.org/10.1121/1.405827",
+      "year": 1993
+    },
+    {
+      "authors": "Kinsler, L. E.; Frey, A. R.; Coppens, A. B.; Sanders, J. V.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Fundamentals of Acoustics",
+      "url": "https://www.wiley.com/",
+      "year": 2000
+    },
+    {
+      "authors": "Pierce, A. D.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Acoustics: An Introduction to Its Physical Principles and Applications",
+      "url": "https://doi.org/10.1007/978-3-030-11214-1",
+      "year": 2019
+    },
+    {
+      "authors": "Zuckerwar, A. J.",
+      "database": "aip publishing",
+      "source": "The Journal of the Acoustical Society of America",
+      "source_site": "https://pubs.aip.org/",
+      "title": "Speed of sound in real gases. I. Theory",
+      "url": "https://doi.org/10.1121/1.416879",
+      "year": 1996
+    },
+    {
+      "authors": "Bass, H. E.; Sutherland, L. C.; Zuckerwar, A. J.; Blackstock, D. T.; Hester, D. M.",
+      "database": "aip publishing",
+      "source": "The Journal of the Acoustical Society of America",
+      "source_site": "https://pubs.aip.org/",
+      "title": "Atmospheric absorption of sound: Further developments",
+      "url": "https://doi.org/10.1121/1.412989",
+      "year": 1995
+    },
+    {
+      "authors": "Taylor, J. R.",
+      "database": "university science books",
+      "source": "University Science Books",
+      "source_site": "https://www.uscibooks.com/",
+      "title": "An Introduction to Error Analysis: The Study of Uncertainties in Physical Measurements",
+      "url": "https://www.uscibooks.com/",
+      "year": 1997
+    },
+    {
+      "authors": "JCGM",
+      "database": "bipm",
+      "source": "BIPM",
+      "source_site": "https://www.bipm.org/",
+      "title": "Evaluation of measurement data: Guide to the expression of uncertainty in measurement",
+      "url": "https://www.bipm.org/en/committees/jc/jcgm/publications",
+      "year": 2008
+    },
+    {
+      "authors": "Staacks, S.; Hütz, S.; Heinke, H.; Stampfer, C.",
+      "database": "iop publishing",
+      "source": "Physics Education",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Advanced tools for smartphone-based experiments: phyphox",
+      "url": "https://doi.org/10.1088/1361-6552/aac05e",
+      "year": 2018
+    },
+    {
+      "authors": "Chiaverina, C.",
+      "database": "aip publishing",
+      "source": "The Physics Teacher",
+      "source_site": "https://pubs.aip.org/",
+      "title": "Performing acoustics experiments using inexpensive Bluetooth speakers and smartphone signal generator applications",
+      "url": "https://doi.org/10.1119/10.0009430",
+      "year": 2022
+    },
+    {
+      "authors": "Staacks, S.; Hütz, S.; Heinke, H.; Stampfer, C.",
+      "database": "aip publishing",
+      "source": "The Physics Teacher",
+      "source_site": "https://pubs.aip.org/",
+      "title": "Simple Time-of-Flight Measurement of the Speed of Sound Using Smartphones",
+      "url": "https://doi.org/10.1119/1.5088474",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A handclap in front of a distant wall returns as an echo. That simple return carries a measurement of the speed of sound. The wall distance is known from a tape or a measuring wheel. The echo delay is the round trip time of the sound pulse. Dividing twice the wall distance by that delay gives the speed. Standard wave treatments present exactly this distance over time logic [1]. The difficulty is never the formula itself. The difficulty is timing a delay below half a second. A single stopwatch press reacts far too slowly for that task.\n\nHuman reaction scatter can reach a large fraction of the delay. The repeated handclap rhythm method answers that timing problem directly. The clapper claps again exactly when the previous echo returns. Each clap then covers the echo of the clap before it. The steady rhythm period equals one echo round trip time. A partner times twenty rhythm periods with one stopwatch run. Reaction scatter then touches only the start and the finish. Dividing the total time by twenty shrinks that endpoint scatter. This article audits that rhythm period counting method in detail.\n\nThe audit asks how accurate the schoolyard method can honestly be. It also asks which error source limits the result first. The objective is a checkable error budget, not a new constant. The speed of sound in air is already known very precisely. What deserves scrutiny is the classroom inference built on clapping. Reflection from a large flat wall makes the echo usable [2]. A rough or broken wall scatters the returning pulse instead. Trees, fences and parked cars add competing late reflections. The chosen wall must therefore dominate every other reflecting surface.\n\nAir temperature changes the expected speed by about 0.58 metres per second per degree. Ignoring a warm afternoon therefore biases the comparison badly. Humidity, wind and distance error enter at smaller levels. Counting mistakes enter at a much larger level than all three. One missed interval among twenty shifts the answer by five percent. That discrete failure mode deserves more attention than stopwatch resolution. The scenario audited here is declared, invented and composite throughout. No real class, wall or afternoon was measured for this article. Every input number is stated before it is used anywhere.\n\nEvery result can be recomputed from the stated equations alone. The wall stands 85.0 metres from the clapping position. The air temperature is 28 degrees Celsius in the scenario. The predicted speed at that temperature is 347.9 metres per second. The predicted echo period is therefore 0.489 seconds. Twenty periods should occupy 9.77 seconds on the stopwatch. The invented trials instead record totals near 9.86 seconds. That small excess corresponds to a speed near 344.7 metres per second. The gap is about 0.9 percent below the temperature prediction.\n\nExplaining that gap honestly is the heart of this audit. A synchronization lag of milliseconds per clap could explain it. Distance error alone would need an implausible 0.8 metre mistake. Temperature error alone would need a 5.5 degree mistake. The rhythm itself is therefore the prime suspect under audit. Smartphone acoustic stopwatches remove human reaction from timing altogether. The comparison with phone timing still matters for the conclusion. A phone recording also preserves the echo for later inspection. The rhythm method preserves nothing except three stopwatch totals.\n\nIts virtue is that it needs no device beyond a stopwatch. Its weakness is that rhythm drift leaves no trace afterwards. The audit weighs that virtue against that weakness with numbers. Section two develops the physics of echo timing and air. Section three states the composite scenario and the counting protocol. Section four computes the trials, sensitivities and uncertainty budget. The conclusion gives a defensible accuracy claim for classroom use. Teachers can then promise one percent, not one part in a thousand. That honest promise is the contribution claimed by this article.\n\nThe novel element is pricing synchronization lag inside the budget. The handclap echo remains a fine first measurement of sound speed. Rhythm period counting makes its timing error small and visible. Temperature correction makes its comparison value fair and current. Counting discipline protects it from its largest single failure. Those three habits turn a playground trick into measurement practice. The history of measuring sound speed rewards patience over apparatus. Early observers timed cannon flashes against distant arrival of thunder. Their baselines stretched across kilometres to make delays measurable.\n\nA schoolyard wall compresses that idea into 85 metres. Compression makes the delay short but the rhythm countable. The trade is deliberate and pedagogically rich for students. Students control distance, temperature reading and counting discipline themselves. They also confront a human timing limit directly and quantitatively. Few school experiments expose systematic bias so cheaply or clearly. The wall needs no power, calibration certificate or consumable supply. The stopwatch needs only a partner with steady attention. The thermometer needs shade and a minute of patience.\n\nThose modest requirements suit schools with almost no laboratory budget. Equity of access is part of the method value here. A phone based version remains available where devices are plentiful. The rhythm version remains available where they are not. Comparing both versions in one lesson is especially instructive. The phone result shows what automated triggering removes from timing. The rhythm result shows what human synchronization adds back. The difference between them estimates the lag discussed later. That paired design turns one measurement into two lessons.\n\nIt also prevents device output from becoming unquestioned authority. Students must explain why two honest methods disagree slightly. Explanation requires the vocabulary of bias, scatter and uncertainty. That vocabulary is the real curriculum hiding inside the echo. The audit therefore evaluates accuracy and teachability together throughout. A method can be accurate yet teach almost nothing. A method can teach much yet claim accuracy it lacks. Rhythm counting avoids both failures when its claim stays honest. One percent accuracy with visible error structure is enough.\n\nThe sections below defend that balanced verdict with arithmetic."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Sound in air is a longitudinal pressure wave in a gas. Its speed depends mainly on the absolute temperature of the air. For an ideal gas the speed follows a square root law. The reference value at zero Celsius is about 331.3 metres per second [1]. Warming the air raises molecular speeds and the wave speed together. At 20 degrees the familiar value is about 343.2 metres per second. At 28 degrees the same law gives 347.9 metres per second. The local slope near 28 degrees is 0.58 per degree. A thermometer error of 1.5 degrees moves the prediction by 0.9.\n\nThat movement is 0.25 percent of the predicted speed. Temperature is thus a correction, not a nuisance to ignore. Comparing a warm day result against 343 invites false alarm. The class would report a one percent error that never happened. Cramer quantified how temperature, pressure, humidity and carbon dioxide shift the speed [3]. Humidity raises the speed slightly at fixed temperature readings. Warm saturated air can add a few tenths of one percent. That addition is near one metre per second at 28 degrees. Dry air formulas therefore underestimate a humid afternoon slightly.\n\nPressure alone barely matters for an ideal gas at fixed temperature. Real gas corrections stay tiny at ordinary outdoor pressures. The echo itself is reflection of a short broadband pulse. A handclap lasts only a few tens of milliseconds. Its spectrum spreads across much of the audible band. A large flat wall reflects that pulse coherently toward the clapper. Reflection geometry follows the familiar equal angle rule [2]. Standing squarely before the wall sends the echo straight back. Standing at an angle sends the strongest return elsewhere.\n\nWall size must exceed several wavelengths for clean reflection. Low frequency components have wavelengths near one metre or more. A house wall several metres wide satisfies that requirement easily. A narrow pillar or gate post does not satisfy it. Edge diffraction then weakens and smears the returning pulse. The returning pulse also weakens by geometric spreading with distance. Doubling the wall distance quarters the reflected intensity roughly. Air absorption removes high frequencies faster than low frequencies. The echo therefore sounds duller than the original clap.\n\nThat dullness helps the ear separate echo from clap. It also softens the perceived instant of echo arrival. A soft onset makes rhythm synchronization less precise in practice. Acoustics texts treat reflection, spreading and absorption together for this reason [4]. Propagation models add refraction by temperature and wind gradients [5]. A sun heated ground layer bends sound rays upward slightly. That bending can weaken a long ground level echo path. Evening temperature inversions bend rays back toward the ground instead. The same wall can thus sound different at different hours.\n\nNone of these effects changes the round trip formula itself. They change audibility, onset sharpness and synchronization quality instead. The rhythm method converts one delay into a periodic steady state. The clapper becomes part of a feedback loop with the wall. Each perceived echo triggers the next clap after a personal lag. Perfect synchronization would make the period equal the delay. A constant personal lag lengthens every period by that lag. Anticipation could shorten periods if the clapper predicts the echo. Skilled rhythm performers usually anticipate periodic beats slightly.\n\nEcho following is reactive rather than purely predictive, however. The echo must be heard before it can be covered. Covering it exactly demands prediction built from previous cycles. The steady state mixes prediction, perception and motor delay together. A net lag of only 4.5 milliseconds explains the scenario gap. That lag is far below conscious timing awareness for most people. It is also far above stopwatch resolution as an error source. Counting twenty periods divides endpoint reaction error by twenty. It does not divide a per cycle synchronization lag at all.\n\nThat asymmetry is the central theoretical point of this audit. Endpoint errors shrink with more counted periods. Per cycle bias persists however many periods are counted. Longer counting therefore has diminishing returns beyond some point. Twenty periods already reduce endpoint scatter below one percent. Forty periods would halve endpoint scatter but tire the clapper. Fatigue then grows the very lag that counting cannot remove. Wind along the path cancels to first order in round trips. The outward leg gains the wind component along the path.\n\nThe return leg loses that same component on the way back. Only a second order remainder survives in the total time. A steady 3 metres per second wind changes the result by 0.03. That remainder is utterly negligible beside synchronization effects. Gusts matter differently because they disturb audibility and rhythm. A gust during one cycle can break the steady state. The protocol must therefore discard visibly broken rhythm runs. Real gas theory confirms how small nonideal corrections remain outdoors [6]. Atmospheric absorption data quantify the frequency dependent echo weakening [7].\n\nTogether those results bound the physics side of the budget. The human side of the budget remains larger and less tidy. That ordering shapes every recommendation in the later sections. Wavelength sets the scale for wall size and surface roughness. At 500 hertz, wavelength in warm air is 0.70 metres. At 2000 hertz, wavelength shrinks to about 0.17 metres. Brick joints and window frames disturb the shorter wavelengths first. The echo spectrum therefore tilts toward lower frequencies outdoors. Lower frequencies diffract more around wall edges as well.\n\nEdge effects and absorption push the echo timbre the same way. A dull echo is thus expected physics, not failed technique. The clap onset remains sharp because hands meet almost instantly. The echo onset softens because reflection spreads energy in time. Synchronization targets that softened onset with human motor timing. Motor timing variability of milliseconds is entirely ordinary physiology. Musicians train that variability down over years of practice. Students should not be expected to beat physiology by willpower. Protocol design must absorb physiology instead of denying it.\n\nCounting many periods absorbs endpoint physiology very effectively. It cannot absorb per cycle physiology, as shown above. Recognizing which physiology each design choice absorbs is crucial. Ground reflection adds a second path beside the direct echo. The ground path is slightly longer than the direct path. Its arrival can broaden the perceived echo onset further. Grass, soil and concrete reflect that path quite differently. Hard concrete courtyards give the strongest ground contribution. Soft grass absorbs part of that interfering arrival instead.\n\nSite choice therefore influences synchronization quality beyond wall distance. A quiet site also protects the soft echo from masking. Traffic noise near 60 decibels can bury a weak return. Early morning trials often enjoy calmer air and quieter streets. Temperature then differs from afternoon values, requiring fresh correction. Every convenience in field measurement carries a correction duty. That reciprocity is another general lesson of the method. Ideal gas formulas remain adequate at this accuracy level. Real gas and humidity refinements sit below the lag term.\n\nChasing those refinements before fixing counting would misorder priorities. Error budgets exist precisely to prevent such misordered effort."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit with invented inputs. No measurement campaign stands behind the numbers in this article. The scenario fixes a flat wall 85.0 metres away. Distance uncertainty is declared as 0.3 metres for the scenario. That allowance covers tape sag, endpoint choice and ground slope. The air temperature is declared as 28 degrees Celsius. Temperature uncertainty is declared as 1.5 degrees for the scenario. That allowance covers shade placement and afternoon drift during trials. Humidity is acknowledged but not corrected in the base calculation.\n\nIts possible contribution is bounded separately in the discussion. Wind is treated as steady along the clapping line. Gust broken runs are excluded by the protocol definition. The clapper first claps singly to locate the echo clearly. Several single claps confirm that one echo dominates the return. The clapper then accelerates into the echo covering rhythm. A partner watches the rhythm settle before starting the stopwatch. Timing starts on a chosen clap after the rhythm stabilizes. That starting clap is counted as interval zero, not one.\n\nThe partner then counts twenty full rhythm intervals aloud silently. Timing stops on the clap ending the twentieth interval. This zero based counting convention prevents the classic off by one. The convention is stated before trials because ambiguity ruins data. Three invented trial totals illustrate the arithmetic of the method. The totals are 9.82, 9.86 and 9.91 seconds respectively. Their mean is 9.863 seconds with scatter near 0.045 seconds. Each total converts to a speed through twice distance times twenty. The three speeds are 346.2, 344.8 and 343.1 metres per second.\n\nThe mean speed from the mean total is 344.7 metres per second. The temperature prediction for comparison is 347.9 metres per second. The shortfall is 3.2 metres per second, or 0.9 percent. Error analysis separates random scatter from systematic bias carefully [8]. The trial scatter describes repeatability of the whole procedure. The shortfall against prediction suggests a systematic component instead. Uncertainty evaluation follows the standard combined uncertainty approach [9]. Each input contributes a relative standard uncertainty to the result. Independent contributions combine by root sum of squares.\n\nDistance contributes 0.35 percent from 0.3 over 85.0 metres. Endpoint timing contributes 0.61 percent from 0.06 over 9.86 seconds. Temperature prediction contributes 0.25 percent from the declared allowance. Wind contributes almost nothing under the steady wind model. The combined relative uncertainty is about 0.75 percent overall. That corresponds to about 2.6 metres per second near the result. The observed shortfall is modestly larger than that combined value. A per cycle synchronization lag supplies the missing explanation. Sensitivity cases vary one input at a time from base.\n\nWall distances of 40, 60, 85 and 120 metres are compared. Temperatures of 0, 10, 20, 28 and 35 degrees are compared. Counted intervals of 10, 20 and 40 periods are compared. Wind speeds up to 5 metres per second are compared. Off by one counting errors are evaluated as discrete failures. Those failures are excluded from the root sum of squares. Mixing discrete blunders into Gaussian budgets would hide them. The audit instead treats counting as a protocol control problem. A second counter independently verifying intervals is recommended practice.\n\nPhone recording is considered only as a comparison method here. Acoustic stopwatch applications trigger on sound above a threshold [10]. Bluetooth speaker and phone experiments extend that comparison further [11]. Those tools check the rhythm result without replacing its pedagogy. All calculations use the equations listed with this article. Rounding keeps speeds to one decimal place throughout the text. Percentages keep two significant figures where they guide decisions. The composite declaration repeats in the ethics statement below. Readers must not cite the trial totals as field data.\n\nThey illustrate arithmetic and error structure, nothing more. Site selection follows explicit criteria in the composite protocol. The wall face is flat, vertical and at least 10 metres wide. The ground line to the wall is clear of obstacles. No second large reflector stands within 30 metres sideways. The clapping mark is chalked before any timing begins. Distance is taped twice in opposite directions for checking. The two tape readings must agree within 0.2 metres. Disagreement beyond that triggers a third careful taping pass.\n\nTemperature is read in shade at chest height nearby. Readings before and after trials must agree within 1 degree. Larger drift forces the prediction to use the mean temperature. The clapper rehearses rhythm without timing for one minute. Rehearsal stabilizes tempo and reveals competing reflections early. The partner rehearses zero based counting during the same minute. A tally sheet groups intervals in fives for visual checking. Trials with a visibly broken rhythm are discarded immediately. Discarding rules are fixed before data collection begins here.\n\nPost hoc discarding of merely inconvenient totals is forbidden. That distinction protects the audit from cherry picking accusations. Three retained trials form the minimum reporting set here. Five retained trials would describe scatter somewhat better still. Time in a school period usually limits trials to three. The protocol accepts that constraint and prices it into uncertainty. Reporting includes every retained total, not only the mean. Readers can then recompute scatter and speed values themselves. Rounding happens only at presentation, never during calculation steps.\n\nIntermediate values keep at least four significant figures internally. That practice prevents rounding from masquerading as physical disagreement."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base case arithmetic is short enough to verify by hand. Twice the wall distance times twenty intervals equals 3400 metres. Dividing 3400 by the mean total 9.863 gives 344.7. That quotient is the headline speed from rhythm counting. The temperature prediction uses the square root law at 28 degrees. It gives 347.9 metres per second for the same afternoon. The difference is 3.2 metres per second below prediction. Relative to prediction, the shortfall is 0.92 percent. Trial one gives 346.2, only 0.49 percent below prediction.\n\nTrial two gives 344.8, about 0.89 percent below prediction. Trial three gives 343.1, about 1.38 percent below prediction. The spread across trials is 3.1 metres per second. That spread alone warns against quoting tenths as accuracy. The standard deviation of totals is 0.045 seconds. Relative scatter is therefore about 0.46 percent per trial. Averaging three trials reduces random scatter of the mean. The standard error falls near 0.27 percent for three trials. Systematic lag does not fall with averaging more trials.\n\nA different clapper might lag differently on the same wall. Rotating clappers between trials would expose that personal component. The implied per cycle lag is 4.5 milliseconds in scenario. That value comes from excess total time divided by twenty. Excess total time is 9.863 minus predicted 9.774 seconds. The excess is 0.089 seconds across the whole run. Dividing by twenty intervals gives 0.0045 seconds per cycle. Four milliseconds is below deliberate correction by the clapper. It is nevertheless the largest identified systematic term here.\n\nEndpoint reaction error behaves completely differently under counting. A 0.15 second reaction scatter ruins a single echo timing. Against a 0.489 second delay, that scatter is 31 percent. Against a 9.86 second total, endpoint scatter is far smaller. Even 0.06 seconds of endpoint uncertainty is 0.61 percent. Counting twenty periods thus buys a factor near twenty. That factor is the genuine triumph of the rhythm method. It converts an impossible timing into a feasible classroom timing. The remaining errors are subtler than the one removed.\n\nDistance error contributes 0.35 percent in the declared budget. A 0.3 metre tape mistake over 85 metres is plausible. Endpoint choice at the wall face can consume that allowance. The clapper position must be marked on the ground explicitly. Hands also move forward during each clap by some centimetres. That motion shortens the effective path by a negligible amount. Ten centimetres over 85 metres is only 0.12 percent. Temperature uncertainty contributes 0.25 percent to the prediction. A thermometer in sunlight would break that allowance badly.\n\nShade, ventilation and waiting time protect the temperature reading. Humidity could raise the true speed by a few tenths percent [3]. That raise would widen, not close, the observed shortfall. The lag explanation therefore survives the humidity correction direction. Wind remains negligible under the steady round trip model. At 3 metres per second, the bias is 0.026 metres per second. At 5 metres per second, the bias is still only 0.07. Gusts threaten rhythm stability rather than mean travel time. A protocol discarding broken runs handles that threat adequately.\n\nWall distance choice trades rhythm rate against echo strength. At 40 metres, the period is only 0.230 seconds. That rate exceeds four claps per second for the clapper. Synchronization at that rate becomes frantic and unreliable. At 60 metres, the period rises to 0.345 seconds. Nearly three claps per second still feels hurried outdoors. At 85 metres, the period is a comfortable 0.489 seconds. Two claps per second matches ordinary musical tempo ranges. At 120 metres, the period stretches to 0.690 seconds.\n\nRhythm feels easier, but the echo returns much weaker. Spreading and absorption punish the longer path audibly. The 80 to 90 metre band is therefore the sweet spot. It balances period comfort, echo strength and site availability. Schoolyards rarely offer much more than 100 clear metres. Temperature comparison values deserve a table of their own. At zero degrees, prediction is 331.3 metres per second. At 10 degrees, prediction rises to 337.3 metres per second. At 20 degrees, prediction reaches 343.2 metres per second.\n\nAt 35 degrees, prediction reaches 351.9 metres per second. Using the 20 degree value on a 28 degree day errs badly. That textbook shortcut alone creates a 1.35 percent discrepancy. Many apparent student errors are really comparison value errors. The audit therefore insists on same day temperature correction. Interval count choice also shows diminishing returns clearly. Ten intervals halve the total time to about 4.93 seconds. Endpoint uncertainty then contributes about 1.2 percent instead. Twenty intervals bring that contribution near 0.61 percent.\n\nForty intervals would bring it near 0.30 percent. Fatigue and drift grow during a twenty second clapping run. The gain from forty intervals is partly illusory therefore. Twenty intervals remain the recommended classroom compromise here. Off by one counting dwarfs every term above when it occurs. Counting nineteen intervals yields 327.6 metres per second. Counting twenty-one intervals yields 362.1 metres per second. Either blunder shifts the answer by about five percent. No uncertainty budget can absorb a five percent blunder gracefully.\n\nIndependent double counting is cheap insurance against that failure. The zero based start convention must be rehearsed before timing. A visible tally of five interval groups helps the counter. Phone comparison clarifies what rhythm counting cannot see. A recording shows each clap and echo as separate spikes. Lag, drift and missed intervals become visible after the fact. Acoustic stopwatch tools automate that spike timing entirely [10]. Speaker and phone setups measure speed without any wall [11]. Those methods can reach well below one percent uncertainty.\n\nThey also hide the timing problem inside device software. Rhythm counting exposes the timing problem to student reasoning. That exposure is pedagogically valuable even with larger uncertainty. The honest classroom claim is about one percent accuracy. Claiming 0.1 percent would require ignoring lag and scatter. Claiming five percent would undersell a well run protocol. One percent sits between vanity and unnecessary modesty. Three trials, temperature correction and double counting support it. A single trial without temperature correction does not support it.\n\nThe method also teaches the difference between precision and accuracy. Trial totals repeat within half a percent of each other. The mean still sits nearly one percent from prediction. Repeatability alone never proves freedom from systematic bias [8]. That lesson generalizes far beyond acoustics into all measurement. Limitations of this audit are plain and should be stated. The composite scenario cannot estimate real lag distributions. Real clappers may anticipate and shorten periods instead. Real walls, ground and weather vary beyond the declared inputs.\n\nHumidity was bounded, not modelled with a full formula. Ground reflection interference was acknowledged, not computed here. Those limits affect the lag estimate, not the error structure. The structure, endpoint shrinkage versus per cycle persistence, is robust. Future classroom work could record rhythm runs on phones. Comparing counted totals against waveform spikes would measure lag directly. That comparison would turn this audit into a testable protocol. Until then, the declared composite keeps every number checkable. A numerical cross check guards against arithmetic slips in reporting.\n\nMean period equals 9.863 divided by 20 intervals exactly. That period is 0.493 seconds to three decimal places. Twice 85.0 divided by 0.493 returns about 344.8. Small rounding differences explain the last decimal place there. Using unrounded period returns the headline 344.7 exactly. Students should perform that cross check on their own data. It catches misplaced decimals before they reach a report. Sensitivity to distance deserves one more concrete illustration. If the wall were really 84.2 metres away, results shift.\n\nThe same totals would then imply about 341.5 metres per second. That value sits far below any plausible warm air prediction. Such a large miss would signal distance error immediately. Conversely, a wall at 85.8 metres would imply 348.0. That value would erase the shortfall almost exactly instead. Distance mistakes of 0.8 metres are possible with careless taping. They are not plausible under the double taping protocol. Protocol quality thus converts an ambiguity into an attribution. Without double taping, lag and distance remain entangled explanations.\n\nWith double taping, lag becomes the defensible leading explanation. Temperature attribution works the same way under shade discipline. A sunlit thermometer could read 5 degrees too warm easily. That mistake would inflate prediction by about 2.9 metres per second. It would manufacture most of the apparent shortfall artificially. Shade discipline therefore protects attribution, not only accuracy. Each protocol rule earns its place by eliminating a rival explanation. That is experimental design thinking at school scale, fully visible. The one percent claim also survives reasonable protocol variation.\n\nA wall at 70 metres would quicken rhythm to 0.40 seconds. Endpoint contribution would rise because total time shrinks proportionally. Ten trials instead of three would trim random scatter further. Neither variation overturns the lag dominated error structure. Robustness across such variations strengthens the audit conclusion materially. Teachers adapting the protocol locally should preserve three elements. Those elements are double counting, temperature correction and retained totals. Removing any one element weakens the claim beyond one percent. Keeping all three keeps the claim defensible in any schoolyard.\n\nWorked classroom reporting deserves a concrete template for students. Report wall distance with its taping agreement beside it. Report temperature with shade conditions and reading times noted. Report every retained total before presenting any mean value. Report the prediction formula and the temperature inserted there. Report deviation in both metres per second and percent. Report the uncertainty budget with each term named separately. Report counting safeguards actually used during the timed runs. That template makes student reports auditable by other groups.\n\nPeer groups can then replicate the protocol at another wall. Replication across walls tests whether lag follows the clapper. If shortfall follows the person, synchronization is implicated again. If shortfall follows the site, distance or reflections are implicated. That crossover logic is powerful and almost free to run. Two clappers alternating at two walls complete the design. Four combinations separate person effects from site effects cleanly. School timetables can fit that design inside two lessons. The analysis needs only means, deviations and the budget above.\n\nNo advanced statistics stands between students and the conclusion. That accessibility is rare for genuine systematic error investigation. It justifies keeping rhythm counting beside phone based methods. The phone measures faster, but the rhythm teaches deeper. Both statements can be true in the same lesson plan. Choosing between them depends on the learning objective stated. For a speed value alone, choose the phone recording. For measurement reasoning, choose the clapping rhythm protocol. For both goals, run rhythm first and phone second.\n\nThe order matters because prediction should precede verification. Students predict lag, then watch spikes confirm or refute it. That sequence mirrors how measurement science actually progresses historically. It also gives the one percent claim a memorable meaning. Accuracy becomes a defended budget, not a lucky agreement."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The repeated handclap echo rhythm method survives this audit. Counting twenty echo periods makes stopwatch timing feasible outdoors. Endpoint reaction scatter shrinks by the number of intervals counted. In the declared scenario, that contribution falls to 0.61 percent. The mean invented result is 344.7 metres per second. The temperature corrected prediction is 347.9 metres per second. The 0.9 percent shortfall points to synchronization lag. Only 4.5 milliseconds of lag per clap explains it. Distance, temperature and wind cannot plausibly explain it instead.\n\nHumidity correction would widen the gap, not close it. The combined standard uncertainty is about 0.75 percent. That budget supports an honest one percent classroom claim. Off by one counting remains the largest discrete failure mode. Double counting and a zero based start prevent that blunder. A wall near 85 metres balances rhythm rate and echo strength. Same day temperature correction prevents false comparison errors. Phone acoustic timing remains the sharper instrument for verification [12]. Rhythm counting remains the clearer lesson about measurement error.\n\nStudents see endpoint error shrink while bias persists. They also see repeatability differ from accuracy in practice. The handclap echo therefore earns its place in physics teaching. Its promise should be stated as one percent, proudly and honestly. The audit also clarifies what future improvement should target first. Better stopwatches would change almost nothing in this budget. Better synchronization feedback could change the dominant term directly. A metronome comparison after trials could estimate personal lag. Recording one run could measure lag spike by spike.\n\nEither addition preserves the low cost spirit of the method. Chasing humidity formulas before lag would misorder the effort. The error budget tells improvers where effort actually pays. That guidance may be the most transferable result here. Measurement improves fastest when the largest term is attacked. Rhythm counting makes that largest term visible, countable and discussable. Few one percent school measurements offer so much insight so cheaply. The final recommendation can be written on one classroom poster. Choose a flat wall between 80 and 90 metres away.\n\nTape the distance twice and mark the clapping position. Read temperature in shade before and after the trials. Rehearse the rhythm and the zero based counting convention. Time twenty intervals three times with two independent counters. Discard only runs whose rhythm visibly broke during timing. Compute speed from twice distance times intervals over total. Compare against the temperature corrected prediction, never a textbook constant. Report deviation, scatter and the uncertainty budget together always. Claim one percent accuracy only when every safeguard held.\n\nThat poster captures the whole audit in operational form. It also shows students how conclusions become procedures afterwards. A result that cannot become a procedure remains fragile. A procedure that hides its uncertainty remains dishonest teaching. This method avoids both traps with unusual economy of means. Hands, wall, tape, thermometer and stopwatch suffice completely. The physics is elementary, but the measurement reasoning is not. That combination is exactly what school physics should cultivate. The echo returns in half a second, carrying that lesson.\n\nOne last caution protects the claim from overextension beyond its evidence. The one percent figure belongs to the full protocol, not to casual clapping. Casual clapping without counting safeguards can miss by five percent easily. Casual comparison against 343 can add another percent of false error. Those casual versions should make no accuracy claim at all. The disciplined version earns its claim safeguard by safeguard, visibly. Students who see that earning process understand measurement differently afterwards. They stop asking whether a result is right in the abstract. They start asking which errors were controlled, bounded or ignored. That question is the beginning of scientific judgement in practice. The wall echo teaches it in half a second, repeatedly."
+    }
+  ],
+  "slug": "repeated-handclap-echo-rhythm-period-counting-sound-speed-audit-physics",
+  "tables": [
+    {
+      "caption": "Declared composite rhythm counting trials for twenty handclap echo periods at an 85.0 metre wall.",
+      "rows": [
+        [
+          "Trial",
+          "Total for 20 periods (s)",
+          "Period (s)",
+          "Speed (m/s)",
+          "Deviation from prediction (%)"
+        ],
+        [
+          "1",
+          "9.82",
+          "0.491",
+          "346.2",
+          "-0.49"
+        ],
+        [
+          "2",
+          "9.86",
+          "0.493",
+          "344.8",
+          "-0.89"
+        ],
+        [
+          "3",
+          "9.91",
+          "0.496",
+          "343.1",
+          "-1.38"
+        ],
+        [
+          "Mean",
+          "9.863",
+          "0.493",
+          "344.7",
+          "-0.92"
+        ]
+      ],
+      "source": "Computed from invented totals 9.82, 9.86 and 9.91 seconds with speed = 2 * 85.0 * 20 / total; prediction 347.9 metres per second at 28 degrees Celsius."
+    },
+    {
+      "caption": "Sensitivity and uncertainty account for rhythm period counting of the speed of sound.",
+      "rows": [
+        [
+          "Term",
+          "Declared input",
+          "Effect on speed",
+          "Relative size (%)",
+          "Reading"
+        ],
+        [
+          "Distance",
+          "85.0 +/- 0.3 m",
+          "+/- 1.2 m/s",
+          "0.35",
+          "Mark both endpoints"
+        ],
+        [
+          "Endpoint timing",
+          "+/- 0.06 s over 9.863 s",
+          "+/- 2.1 m/s",
+          "0.61",
+          "Counting shrinks reaction error"
+        ],
+        [
+          "Temperature prediction",
+          "28 +/- 1.5 C",
+          "+/- 0.9 m/s",
+          "0.25",
+          "Correct on the day"
+        ],
+        [
+          "Steady wind",
+          "3 m/s along path",
+          "-0.03 m/s",
+          "0.01",
+          "Round trip cancels wind"
+        ],
+        [
+          "Synchronization lag",
+          "4.5 ms per clap",
+          "-3.2 m/s",
+          "0.92",
+          "Dominant systematic term"
+        ],
+        [
+          "Off by one count",
+          "19 or 21 intervals",
+          "327.6 or 362.1 m/s",
+          "5.0",
+          "Double count always"
+        ]
+      ],
+      "source": "Computed one change at a time from wall distance 85.0 m, temperature 28 C, twenty intervals and total 9.863 s; discrete counting blunders excluded from the combined uncertainty."
+    }
+  ],
+  "title": "Clapping With the Echo: Repeated Handclap Rhythm Period Counting, Wall Distance, Air Temperature and the Speed of Sound Audit"
+}
