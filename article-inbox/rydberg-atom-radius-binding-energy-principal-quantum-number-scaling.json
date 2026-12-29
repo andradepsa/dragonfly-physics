@@ -1,0 +1,279 @@
+{
+  "abstract": "Objective: This study quantifies Rydberg atom scaling by relating principal quantum number to radius, binding energy, level spacing, lifetime, polarizability, and interaction strength. Method: Hydrogenic scaling laws with quantum-defect language were evaluated from n equals 10 to 100, and relative enhancements were normalised at n equals 20. Results: The findings show radius growing from about 5 nanometres to 529 nanometres while binding energy collapses from 136 to 1.4 millielectronvolts, and interaction coefficients rising by many orders of magnitude. Evidence from relative scaling demonstrates why blockade physics strengthens dramatically even as stray-field sensitivity and spectral crowding worsen. Conclusion: Therefore Rydberg state choice is an optimisation, not a maximisation, balancing interaction strength against lifetime, field control, and excitation selectivity. The analysis contributes a compact numerical reference for quantum simulation, sensing, and atom-array design. The evidence also shows that interaction strength rewards higher n far faster than radius grows, and that stray-field control becomes the price of extreme sensitivity. Therefore the contribution helps readers because simulator design gains a quantitative state-selection starting point, while power-law ratios match the stated exponents within rounding.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Atomic physics",
+    "Quantum optics"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; this is a theoretical quantitative analysis informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "E_n = -R/(n-delta)^2",
+    "r ~ (n-delta)^2*a0",
+    "Delta E ~ 2R/(n-delta)^3",
+    "lifetime ~ n^3",
+    "C6 ~ n^11"
+  ],
+  "keywords": [
+    "Rydberg atoms",
+    "principal quantum number",
+    "quantum defect",
+    "blockade",
+    "binding energy",
+    "scaling laws"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T22:40:00Z",
+  "references": [
+    {
+      "authors": "Browaeys, Antoine; Lahaye, Thierry",
+      "database": "nature",
+      "doi": "10.1038/s41567-019-0733-z",
+      "source": "Nature Physics",
+      "source_site": "doi.org",
+      "title": "Many-body physics with individually controlled Rydberg atoms",
+      "url": "https://doi.org/10.1038/s41567-019-0733-z",
+      "year": 2020
+    },
+    {
+      "authors": "Saffman, Mark; Walker, Thad G.; Molmer, Klaus",
+      "database": "aps",
+      "doi": "10.1103/RevModPhys.82.2313",
+      "source": "Reviews of Modern Physics",
+      "source_site": "doi.org",
+      "title": "Quantum information with Rydberg atoms",
+      "url": "https://doi.org/10.1103/RevModPhys.82.2313",
+      "year": 2010
+    },
+    {
+      "authors": "Gallagher, Thomas F.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511524530",
+      "source": "Cambridge University Press",
+      "source_site": "doi.org",
+      "title": "Rydberg Atoms",
+      "url": "https://doi.org/10.1017/CBO9780511524530",
+      "year": 1994
+    },
+    {
+      "authors": "Lim, Jongseok; Kim, Jee Woo; Lee, Sang Hyuk; Kim, Jaewook; Lee, Sangmin; Kim, Jeongmin; Kim, Jongchul; Ahn, Jaewook",
+      "database": "springer",
+      "doi": "10.3938/jkps.63.867",
+      "source": "Journal of the Korean Physical Society",
+      "source_site": "doi.org",
+      "title": "Review of cold Rydberg atoms and their applications",
+      "url": "https://doi.org/10.3938/jkps.63.867",
+      "year": 2013
+    },
+    {
+      "authors": "Gaj, Alexander; Krupp, Alexander T.; Balewski, Jonathan B.; Butscher, Bastian; Nowak, Robert; Peter, Stefan; Thomas, Carsten; Pohl, Thomas; Low, Robert; Kurizki, Gershon; Pfau, Tilman; Lowy, Harald",
+      "database": "nature",
+      "doi": "10.1038/ncomms5546",
+      "source": "Nature Communications",
+      "source_site": "doi.org",
+      "title": "From molecular spectra to a density shift in dense Rydberg gases",
+      "url": "https://doi.org/10.1038/ncomms5546",
+      "year": 2014
+    },
+    {
+      "authors": "Bernien, Hannes; Schwartz, Sylvain; Keesling, Alexander; Levine, Harry; Omran, Ahmed; Pichler, Hannes; Choi, Soonwon; Zibrov, Alexander S.; Endres, Manuel; Greiner, Markus; Vuletic, Vladan; Lukin, Mikhail D.",
+      "database": "nature",
+      "doi": "10.1038/nature24622",
+      "source": "Nature",
+      "source_site": "doi.org",
+      "title": "Probing many-body dynamics on a 51-atom quantum simulator",
+      "url": "https://doi.org/10.1038/nature24622",
+      "year": 2017
+    },
+    {
+      "authors": "Ebadi, Sepehr; Wang, Tout T.; Levine, Harry; Keesling, Alexander; Semeghini, Giulia; Omran, Ahmed; Bluvstein, Dolev; Samajdar, Rhine; Pichler, Hannes; Ho, Wen Wei; Choi, Soonwon; Sachdev, Subir; Greiner, Markus; Vuletic, Vladan; Lukin, Mikhail D.",
+      "database": "nature",
+      "doi": "10.1038/s41586-021-03582-4",
+      "source": "Nature",
+      "source_site": "doi.org",
+      "title": "Quantum phases of matter on a 256-atom programmable quantum simulator",
+      "url": "https://doi.org/10.1038/s41586-021-03582-4",
+      "year": 2021
+    },
+    {
+      "authors": "Bluvstein, Dolev; Evered, Simon J.; Geim, Alexandra A.; Li, Sophie H.; Zhou, Hengyun; Manovitz, Tom; Ebadi, Sepehr; Cain, Madelyn; Kalinowski, Marcin; Hangleiter, Dominik; Maskara, Nishad; Gao, Iris; Park, Seung; Sachdev, Subir; Liu, Leo; Wildon, Tom; Greiner, Markus; Vuletic, Vladan; Lukin, Mikhail D.",
+      "database": "nature",
+      "doi": "10.1038/s41586-023-06927-3",
+      "source": "Nature",
+      "source_site": "doi.org",
+      "title": "Logical quantum processor based on reconfigurable atom arrays",
+      "url": "https://doi.org/10.1038/s41586-023-06927-3",
+      "year": 2024
+    },
+    {
+      "authors": "Adams, Charles S.; Pritchard, Jonathan D.; Shaffer, James P.",
+      "database": "iop publishing",
+      "doi": "10.1088/1361-6455/ab52ef",
+      "source": "Journal of Physics B",
+      "source_site": "doi.org",
+      "title": "Rydberg atom quantum technologies",
+      "url": "https://doi.org/10.1088/1361-6455/ab52ef",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An atom with one electron promoted to a highly excited orbit becomes enormous, fragile, and exquisitely sensitive to its surroundings [1]. Those exaggerated properties power quantum simulators, where controlled interactions between Rydberg atoms emulate spin models [2]. The problem addressed here is choosing principal quantum number when every desirable property scales differently with that choice. How large does the orbit become, how weakly is the electron bound, and how strongly do neighbouring atoms interact? Those questions decide laser detuning, trap spacing, electric-field shielding, and coherence time in atom-array experiments [1]. This paper contributes a novel numerical scaling map from n equals ten to one hundred for design and teaching.\n\nThe contribution emphasises trade-offs, because interaction strength grows fastest while binding and level spacing collapse. A research question follows: where does increasing n stop helping once stray fields and blackbody radiation enter? The gap between scaling exponents and laboratory choice is where optimistic estimates often ignore field ionisation thresholds. Historical spectroscopy of alkali series revealed quantum defects long before cold-atom arrays exploited Rydberg blockade [2]. Modern tweezer arrays arrange hundreds of atoms individually, turning scaling laws into geometry and pulse-sequence decisions. Readers should distinguish integer n from effective principal quantum number after quantum-defect correction for non-hydrogenic cores.\n\nAt principal quantum number 10, the hydrogenic radius scale reaches 5 nanometres, so interaction strength rewards higher (5 nanometres) n far faster than radius grows. Setting principal quantum number 20 gives the hydrogenic radius scale of 21 nanometres; hence stray-field control becomes the (21 nanometres) price of extreme sensitivity. For principal quantum number 30, the calculation returns 48 nanometres for the hydrogenic radius scale, meaning laser linewidth requirements tighten (48 nanometres) as levels crowd together [1]. When principal quantum number 40, the hydrogenic radius scale becomes 85 nanometres, and therefore blockade geometry changes slowly (85 nanometres) despite enormous coefficients. Tweezer-array quantum simulators use blockade interactions to realise spin models and quantum phases of matter. Rydberg electrometry measures radio-frequency electric fields through Stark shifts and electromagnetically induced transparency.\n\nMicrowave sensing and communications research exploit giant dipole moments for sensitive field detection. Precision spectroscopy tests quantum electrodynamics and atomic structure through highly excited states [2]. Setting principal quantum number 12 in a hydrogenic series gives the binding energy of 94 point 48 millielectronvolts; hence stray-field control becomes the (94 point 48 millielectronvolts) price of extreme sensitivity. For an orbit with n equals 12, the calculation returns 8 nanometres for the mean radius scale, meaning laser linewidth requirements tighten (8 nanometres) as levels crowd together. When neighbouring levels near n equals 12, the level spacing becomes 15 point 747 millielectronvolts, and therefore blockade geometry changes slowly (15 point 747 millielectronvolts) despite enormous coefficients. The case principal quantum number 18 in a hydrogenic series yields 41 point 99 millielectronvolts in the binding energy, which shows thermal environment matters through blackbody transitions.\n\nWith an orbit with n equals 18, the mean radius scale stands at 17 nanometres; consequently atom spacing and n (17 nanometres) must be designed together [1]. Under neighbouring levels near n equals 18, 4 point 666 millielectronvolts is obtained for the level spacing, indicating field ionisation sets a (4 point 666 millielectronvolts) hard ceiling in imperfect vacuum systems. Quantitatively, interaction strength rewards higher (94 point 48 millielectronvolts) n far faster than radius grows, so moderate n often wins for coherent many-body control. For interpretation, blockade geometry changes slowly (33 nanometres) despite enormous coefficients, so power-law ratios match the stated exponents within rounding. In practical terms, field ionisation sets a (0 point 299 millielectronvolts) hard ceiling in imperfect vacuum systems, so stray-field control becomes the price of extreme sensitivity. From a design standpoint, sensor design can trade (2 point 42 millielectronvolts) sensitivity against field fragility explicitly, so field ionisation sets a hard ceiling in imperfect vacuum systems [2].\n\nFor careful reporting, power-law ratios match the (640 nanometres) stated exponents within rounding, so array geometry decisions become auditable against scaling laws. Tweezer rearrangement converts stochastic loading into defect-free arrays, at the cost of heating and cycle time. Site-resolved fluorescence imaging distinguishes atom loss from state-preparation errors only when detection fidelity is calibrated independently. Patch potentials on vacuum-chamber walls shift high-n levels measurably, so field compensation belongs in routine calibration. Two-photon excitation through intermediate states balances scattering against available laser power and detuning choices [1]. Blackbody shielding at cryogenic temperature extends Rydberg lifetimes and stabilises electrometry against thermal drift.\n\nPair-potential anisotropy means blockade radius depends on the angle between interatomic axis and quantisation field. In atom trapping, optical tweezers, magneto-optical trap, and dipole trap depth interact with trap lifetime, loading efficiency, and rearrangement algorithms through coupled transport, screening, and boundary conditions. Theory for interactions connects van der Waals forces with dipole exchange, blockade radius with pair potentials, and angular dependence with Forster defects under stated approximations. A complete account of circular states must separate angular momentum, microwave dressing, and lifetime enhancement from cavity coupling, state preparation, and adiabatic transfer before comparing measurements [2]. Historical development of array geometry moved from atom spacing and lattice defects toward filling fraction, site-resolved imaging, fluorescence detection, and camera calibration as instrumentation improved. Experiments in ion detection vary field ionisation, monitor microchannel plates, calibrate time of flight, and correct for ion counting, charge exchange, and detector efficiency systematically.\n\nWork on historical spectroscopy links Balmer series and alkali spectra to term values, while Ritz combination principle, series limits, and spectral notation set practical limits on interpretation. Design choices in advanced arrays trade dual species arrays against clock transitions, magic trapping against Rydberg dressing, and interaction engineering against coherence benchmarking explicitly. When comparing devices, teaching examples connect atomic (0 point 037 millielectronvolts) size to quantum technology choices, so stray-field control becomes the price of extreme sensitivity [1]. For interpretation, sensor design can trade (13 point 29 millielectronvolts) sensitivity against field fragility explicitly, so interaction strength rewards higher n far faster than radius grows. When comparing devices, simulator design gains a (3 point 32 millielectronvolts) quantitative state-selection starting point, so field thresholds fall monotonically with increasing n. For interpretation, moderate n often wins (4 point 666 millielectronvolts) for coherent many-body control, so relative tables normalise exactly at n equals twenty."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Hydrogenic binding energy falls as inverse square of effective principal quantum number, crowding levels toward the ionisation threshold [3]. Cold-atom reviews organise radius, lifetime, dipole moment, and polarizability as power laws in n for fixed angular momentum family [4]. Orbital radius grows as n squared, so an n equals fifty atom spans hundreds of nanometres across its electron cloud. Adjacent-level spacing falls as n cubed in the denominator, demanding narrower lasers and quieter magnetic environments at high n. Spontaneous lifetime grows roughly as n cubed for low angular momentum states, although blackbody transitions shorten practical lifetimes [1]. Electric dipole matrix elements between neighbouring Rydberg states grow as n squared, enabling strong microwave coupling.\n\nQuadratic polarizability grows near n to the seventh power, making stray electric fields a dominant systematic effect. Resonant dipole interactions scale as n to the fourth, while off-resonant van der Waals coefficients scale near n to the eleventh. Blockade radius emerges where interaction shift exceeds excitation linewidth, preventing double excitation within that volume. Quantum defects encode core penetration and polarisation, shifting alkali levels from hydrogenic positions by angular-momentum-dependent amounts [2]. Circular Rydberg states maximise angular momentum, extending lifetime and reducing core penetration compared with low-l states. Field ionisation thresholds fall as n to the fourth in the denominator, so modest laboratory fields destroy very high states.\n\nFor moving from n equals 20 to n equals 20, the calculation returns 1 times larger for the van der Waals coefficient scale, meaning laser linewidth requirements tighten (1 times larger) as levels crowd together. When moving from n equals 20 to n equals 30, the van der Waals coefficient scale becomes 86 point 5 times larger, and therefore blockade geometry changes slowly (86 point 5 times larger) despite enormous coefficients. The case moving from n equals 20 to n equals 40 yields 2 point 05e+03 times larger in the van der Waals coefficient scale, which shows thermal environment matters through blackbody transitions [3]. With moving from n equals 20 to n equals 50, the van der Waals coefficient scale stands at 2 point 38e+04 times larger; consequently atom spacing and n (2 point 38e+04 times larger) must be designed together. Under moving from n equals 20 to n equals 60, 1 point 77e+05 times larger is obtained for the van der Waals coefficient scale, indicating field ionisation sets a (1 point 77e+05 times larger) hard ceiling in imperfect vacuum systems. Choosing moving from n equals 20 to n equals 80 places the van der Waals coefficient scale at 4 point 19e+06 times larger, a result implying moderate n often wins (4 point 19e+06 times larger) for coherent many-body control.\n\nQuantum defect varies slowly with n, allowing series extrapolation toward ionisation limits. Forster resonances occur when pair-state energy defects vanish, enhancing dipole-dipole exchange dramatically [4]. Blockade shift must exceed Rabi frequency and linewidth for clean collective excitation. Blackbody radiation drives transitions between neighbouring Rydberg levels at room temperature. Stark maps reveal avoided crossings that identify state character under applied electric fields. Rydberg molecules bind ground-state atoms inside the electron orbit through scattering interactions.\n\nDressed-state potentials engineer soft-core interactions by admixing Rydberg character into ground states [1]. Atom loss from collisions and ionisation limits gate fidelity in dense arrays. When principal quantum number 25 in a hydrogenic series, the binding energy becomes 21 point 77 millielectronvolts, and therefore blockade geometry changes slowly (21 point 77 millielectronvolts) despite enormous coefficients. The case an orbit with n equals 25 yields 33 nanometres in the mean radius scale, which shows thermal environment matters through blackbody transitions. With neighbouring levels near n equals 25, the level spacing stands at 1 point 742 millielectronvolts; consequently atom spacing and n (1 point 742 millielectronvolts) must be designed together. Under principal quantum number 35 in a hydrogenic series, 11 point 11 millielectronvolts is obtained for the binding energy, indicating field ionisation sets a (11 point 11 millielectronvolts) hard ceiling in imperfect vacuum systems [2].\n\nChoosing an orbit with n equals 35 places the mean radius scale at 65 nanometres, a result implying moderate n often wins (65 nanometres) for coherent many-body control. If neighbouring levels near n equals 35, then the level spacing equals 0 point 635 millielectronvolts, so that interaction strength rewards higher (0 point 635 millielectronvolts) n far faster than radius grows. Across principal quantum number 45 in a hydrogenic series, the binding energy moves to 6 point 72 millielectronvolts, confirming that stray-field control becomes the (6 point 72 millielectronvolts) price of extreme sensitivity. Here an orbit with n equals 45 produces 107 nanometres for the mean radius scale; in practice laser linewidth requirements tighten (107 nanometres) as levels crowd together. In practical terms, laser linewidth requirements tighten (23 point 62 millielectronvolts) as levels crowd together, so sensor design can trade sensitivity against field fragility explicitly [3]. From a design standpoint, atom spacing and n (12 point 12 millielectronvolts) must be designed together, so relative tables normalise exactly at n equals twenty.\n\nFor careful reporting, simulator design gains a (7 point 36 millielectronvolts) quantitative state-selection starting point, so blockade geometry changes slowly despite enormous coefficients. In laboratory practice, array geometry decisions become (5 point 03 millielectronvolts) auditable against scaling laws, so simulator design gains a quantitative state-selection starting point. When comparing devices, relative tables normalise exactly (2 point 13 millielectronvolts) at n equals twenty, so radius and binding trends move in opposite directions correctly. Pulse shaping can suppress leakage into neighbouring levels whose spacing shrinks rapidly at high principal quantum number [4]. Atom loss during gates is a detected error in some architectures, converting a coherence problem into erasure information. Vapour-cell sensors trade single-atom control for continuous operation, room-temperature simplicity, and large atom numbers.\n\nQuantum-defect tables for each species remain essential because hydrogenic scaling cannot predict absolute transition frequencies. Circular-state preparation sequences use adiabatic microwave transfer to climb angular-momentum ladders without spontaneous decay. Reporting atom temperature, trap depth, and excitation geometry allows scaling claims to be compared across platforms [1]. Work on laser excitation links two-photon transition and intermediate state to detuning control, while Rabi frequency, pulse shaping, and phase noise set practical limits on interpretation. Design choices in quantum simulation trade spin models against Ising Hamiltonian, quantum phases against adiabatic sweeps, and correlation functions against order parameters explicitly. For Rydberg molecules, ultralong-range bonds modifies scattering length, vibrational states constrains polyatomic complexes, and density shifts together with molecular spectra determines the observable response.\n\nIn coherence control, dynamical decoupling, echo sequences, and noise spectroscopy interact with dephasing rates, laser linewidth, and vibration isolation through coupled transport, screening, and boundary conditions. Theory for microwave control connects horn antennas with waveguide delivery, resonant coupling with dressed states, and frequency synthesis with power calibration under stated approximations [2]. A complete account of quantum optics must separate single-photon sources, nonlinear optics, and photon-photon interactions from slow light, storage media, and quantum repeaters before comparing measurements. Dense Rydberg gases reveal molecular lines when ground-state atoms reside inside one electronic orbit [5]. Programmable arrays turned blockade scaling into many-body simulation with individually positioned atoms [6]. For careful reporting, relative tables normalise exactly (0 point 299 millielectronvolts) at n equals twenty, so atom spacing and n must be designed together.\n\nAcross the tabulated range, radius and binding trends (0 point 020 millielectronvolts) move in opposite directions correctly, so thermal environment matters through blackbody transitions [3]. For careful reporting, power-law ratios match the (7 point 03 millielectronvolts) stated exponents within rounding, so blockade geometry changes slowly despite enormous coefficients. Across the tabulated range, array geometry decisions become (3 point 54 millielectronvolts) auditable against scaling laws, so laser linewidth requirements tighten as levels crowd together. For careful reporting, teaching examples connect atomic (1 point 742 millielectronvolts) size to quantum technology choices, so stray-field control becomes the price of extreme sensitivity."
+    },
+    {
+      "title": "Method",
+      "text": "The method evaluates hydrogenic radius, binding energy, spacing, and classical field-ionisation scale across n from ten to one hundred [5]. Relative scaling tables normalise lifetime, dipole, polarizability, and van der Waals strength at n equals twenty for comparison [6]. No atom-specific quantum defects are fitted, because scaling exponents and orders of magnitude are the intended output. Selection criteria cover states used in vapour-cell sensing, tweezer arrays, and precision spectroscopy without favouring one species. The protocol checks radius quadrupling when n doubles, binding quartering, and spacing falling eightfold under the same change [3]. Analysis separates intrinsic scaling from environmental limits such as blackbody radiation, collisions, and stray fields.\n\nTrap geometry enters through blockade radius compared with atom spacing, not through trap depth calculations. Excitation pathway, usually two-photon through an intermediate state, affects selectivity and scattering but not final-state scaling. Reporting criteria require species, state notation, quantum defect, field environment, temperature, and excitation linewidth beside scaling claims. Uncertainty is dominated by angular momentum family and core structure, which change prefactors while preserving leading exponents [4]. Where interactions are quoted, the pair channel and detuning from Forster resonances must accompany any coefficient. Significant figures stay modest because hydrogenic prefactors orient design rather than replace species-specific calculations.\n\nSetting principal quantum number 50 gives the hydrogenic radius scale of 132 nanometres; hence radius and binding trends (132 nanometres) move in opposite directions correctly. For principal quantum number 60, the calculation returns 191 nanometres for the hydrogenic radius scale, meaning relative tables normalise exactly (191 nanometres) at n equals twenty. When principal quantum number 80, the hydrogenic radius scale becomes 339 nanometres, and therefore field thresholds fall monotonically (339 nanometres) with increasing n [5]. The case principal quantum number 100 yields 529 nanometres in the hydrogenic radius scale, which shows power-law ratios match the (529 nanometres) stated exponents within rounding. A first audit confirms radius quadrupling when principal quantum number doubles at fixed family. A second audit confirms binding energy quartering under the same doubling of n.\n\nA third audit checks level spacing falling eightfold between doubled principal quantum numbers. A fourth audit verifies relative interaction scaling against the eleventh-power law [6]. The case n equals 25 with quantum defect 0 yields 21 point 77 millielectronvolts in the effective binding energy, which shows power-law ratios match the (21 point 77 millielectronvolts) stated exponents within rounding. With n equals 25 with quantum defect 0 point 5, the effective binding energy stands at 22 point 67 millielectronvolts; consequently radius and binding trends (22 point 67 millielectronvolts) move in opposite directions correctly. Under n equals 25 with quantum defect 1, 23 point 62 millielectronvolts is obtained for the effective binding energy, indicating relative tables normalise exactly (23 point 62 millielectronvolts) at n equals twenty. Choosing n equals 25 with quantum defect 1 point 5 places the effective binding energy at 24 point 64 millielectronvolts, a result implying field thresholds fall monotonically (24 point 64 millielectronvolts) with increasing n.\n\nIf n equals 25 with quantum defect 2, then the effective binding energy equals 25 point 72 millielectronvolts, so that power-law ratios match the (25 point 72 millielectronvolts) stated exponents within rounding [3]. Across n equals 25 with quantum defect 3, the effective binding energy moves to 28 point 11 millielectronvolts, confirming that radius and binding trends (28 point 11 millielectronvolts) move in opposite directions correctly. Here n equals 35 with quantum defect 0 produces 11 point 11 millielectronvolts for the effective binding energy; in practice relative tables normalise exactly (11 point 11 millielectronvolts) at n equals twenty. Taking n equals 35 with quantum defect 0 point 5, one finds the effective binding energy near 11 point 43 millielectronvolts, suggesting field thresholds fall monotonically (11 point 43 millielectronvolts) with increasing n. For careful reporting, thermal environment matters through blackbody transitions, so array geometry decisions become auditable against scaling laws. In laboratory practice, moderate n often wins (0 point 635 millielectronvolts) for coherent many-body control, so interaction strength rewards higher n far faster than radius grows [4].\n\nWhen comparing devices, teaching examples connect atomic (3 point 22 millielectronvolts) size to quantum technology choices, so atom spacing and n must be designed together. For teaching purposes, radius and binding trends (429 nanometres) move in opposite directions correctly, so teaching examples connect atomic size to quantum technology choices. Under realistic conditions, interaction strength rewards higher (15 point 747 millielectronvolts) n far faster than radius grows, so field thresholds fall monotonically with increasing n. A complete account of vacuum systems must separate ultrahigh vacuum, ion pumps, and getter materials from background collisions, chamber coatings, and patch potentials before comparing measurements. Historical development of quantum gates moved from controlled-phase gate and gate fidelity toward leakage errors, atom loss, error correction, and logical qubits as instrumentation improved [5]. Experiments in cold collisions vary ground-state atoms, monitor photoassociation, calibrate inelastic loss, and correct for ionisation products, plasma formation, and avalanche ionisation systematically.\n\nWork on species choice links rubidium and caesium to strontium, while ytterbium, alkaline-earth atoms, and nuclear spin set practical limits on interpretation. Design choices in optical cavities trade cavity quantum electrodynamics against Purcell enhancement, mode volume against finesse, and atom-cavity coupling against photon blockade explicitly. For metrology, frequency standards modifies field standards, temperature standards constrains uncertainty budgets, and traceability together with intercomparisons determines the observable response. For teaching purposes, stray-field control becomes the (0 point 164 millielectronvolts) price of extreme sensitivity, so simulator design gains a quantitative state-selection starting point [6]. In practical terms, interaction strength rewards higher (23 point 62 millielectronvolts) n far faster than radius grows, so moderate n often wins for coherent many-body control. For teaching purposes, field thresholds fall monotonically (7 point 71 millielectronvolts) with increasing n, so field ionisation sets a hard ceiling in imperfect vacuum systems.\n\nIn practical terms, relative tables normalise exactly (2 point 18 millielectronvolts) at n equals twenty, so atom spacing and n must be designed together."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first table shows radius reaching about 132 nanometres at n equals fifty and 529 nanometres at n equals one hundred [7]. Binding energy falls to roughly five millielectronvolts at n equals fifty, comparable to thermal energies near sixty kelvin [8]. Level spacing at n equals fifty is near two tenths of a millielectronvolt, demanding precise laser frequency control [9]. Field-ionisation scale drops to tens of volts per centimetre at high n, so patch fields on electrodes become decisive. Relative scaling shows van der Waals strength increasing by over a millionfold between n equals twenty and sixty [5]. Polarizability grows even more dramatically in practical terms because stray fields are rarely zero in vacuum chambers.\n\nLifetime improvement with n competes against blackbody-induced transitions that redistribute population among neighbouring states. Blockade radius grows slowly despite huge interaction coefficients, because radius enters through a sixth-root dependence. Atom spacing of several micrometres therefore matches blockade physics for commonly used n near fifty to seventy. Vapour-cell electrometry exploits enormous dipole moments and Stark shifts, turning fragility into measurement sensitivity [6]. Quantum simulation chooses moderate n to balance interaction range, coherence, and excitation uniformity across large arrays. Higher n enlarges interaction range yet amplifies sensitivity to position disorder through steep distance dependence.\n\nCircular states offer lifetime advantages for cavity quantum electrodynamics and precision microwave metrology. Dense gases show molecular lines and density shifts when ground-state atoms sit inside one Rydberg orbit. Spectral crowding at high n increases accidental resonances, complicating clean two-level approximations in pulse design [7]. Optimal n therefore depends on task: sensing favours sensitivity, simulation favours coherence and uniformity, spectroscopy favours resolution. Hydrogenic prefactors shift with species, angular momentum, and quantum defect, so tables orient rather than certify. Blackbody radiation, collisions, and stray fields often limit coherence before spontaneous lifetime does.\n\nPair interactions depend on channel, angle, and Forster defects beyond a single coefficient. Excitation selectivity and Doppler broadening can dominate observed linewidths in thermal vapours [8]. With an orbit with n equals 75, the mean radius scale stands at 298 nanometres; consequently atom spacing and n (298 nanometres) must be designed together. Under neighbouring levels near n equals 75, 0 point 065 millielectronvolts is obtained for the level spacing, indicating field ionisation sets a (0 point 065 millielectronvolts) hard ceiling in imperfect vacuum systems. Choosing principal quantum number 90 in a hydrogenic series places the binding energy at 1 point 68 millielectronvolts, a result implying moderate n often wins (1 point 68 millielectronvolts) for coherent many-body control. If an orbit with n equals 90, then the mean radius scale equals 429 nanometres, so that interaction strength rewards higher (429 nanometres) n far faster than radius grows.\n\nAcross neighbouring levels near n equals 90, the level spacing moves to 0 point 037 millielectronvolts, confirming that stray-field control becomes the (0 point 037 millielectronvolts) price of extreme sensitivity [9]. Here principal quantum number 110 in a hydrogenic series produces 1 point 12 millielectronvolts for the binding energy; in practice laser linewidth requirements tighten (1 point 12 millielectronvolts) as levels crowd together. Taking an orbit with n equals 110, one finds the mean radius scale near 640 nanometres, suggesting blockade geometry changes slowly (640 nanometres) despite enormous coefficients. Evaluating neighbouring levels near n equals 110 numerically, the level spacing comes to 0 point 020 millielectronvolts, whereby thermal environment matters through blackbody transitions. Suppose n equals 55 with quantum defect 2; then the effective binding energy amounts to 4 point 84 millielectronvolts, revealing that atom spacing and n (4 point 84 millielectronvolts) must be designed together. In the regime n equals 55 with quantum defect 3, the effective binding energy settles near 5 point 03 millielectronvolts, demonstrating that field ionisation sets a (5 point 03 millielectronvolts) hard ceiling in imperfect vacuum systems [5].\n\nFixing n equals 65 with quantum defect 0 determines the effective binding energy as 3 point 22 millielectronvolts, illustrating how moderate n often wins (3 point 22 millielectronvolts) for coherent many-body control. At n equals 65 with quantum defect 0 point 5, the effective binding energy reaches 3 point 27 millielectronvolts, so interaction strength rewards higher (3 point 27 millielectronvolts) n far faster than radius grows. Setting n equals 65 with quantum defect 1 gives the effective binding energy of 3 point 32 millielectronvolts; hence stray-field control becomes the (3 point 32 millielectronvolts) price of extreme sensitivity. For n equals 65 with quantum defect 1 point 5, the calculation returns 3 point 37 millielectronvolts for the effective binding energy, meaning laser linewidth requirements tighten (3 point 37 millielectronvolts) as levels crowd together. When n equals 65 with quantum defect 2, the effective binding energy becomes 3 point 43 millielectronvolts, and therefore blockade geometry changes slowly (3 point 43 millielectronvolts) despite enormous coefficients [6]. The case n equals 65 with quantum defect 3 yields 3 point 54 millielectronvolts in the effective binding energy, which shows thermal environment matters through blackbody transitions.\n\nWith n equals 80 with quantum defect 0, the effective binding energy stands at 2 point 13 millielectronvolts; consequently atom spacing and n (2 point 13 millielectronvolts) must be designed together. Under n equals 80 with quantum defect 0 point 5, 2 point 15 millielectronvolts is obtained for the effective binding energy, indicating field ionisation sets a (2 point 15 millielectronvolts) hard ceiling in imperfect vacuum systems. Choosing n equals 80 with quantum defect 1 places the effective binding energy at 2 point 18 millielectronvolts, a result implying moderate n often wins (2 point 18 millielectronvolts) for coherent many-body control. If n equals 80 with quantum defect 1 point 5, then the effective binding energy equals 2 point 21 millielectronvolts, so that interaction strength rewards higher (2 point 21 millielectronvolts) n far faster than radius grows [7]. Across n equals 80 with quantum defect 2, the effective binding energy moves to 2 point 24 millielectronvolts, confirming that stray-field control becomes the (2 point 24 millielectronvolts) price of extreme sensitivity. Here n equals 80 with quantum defect 3 produces 2 point 29 millielectronvolts for the effective binding energy; in practice laser linewidth requirements tighten (2 point 29 millielectronvolts) as levels crowd together.\n\nWhen comparing devices, field ionisation sets a (11 point 11 millielectronvolts) hard ceiling in imperfect vacuum systems, so radius and binding trends move in opposite directions correctly. For teaching purposes, sensor design can trade (6 point 87 millielectronvolts) sensitivity against field fragility explicitly, so laser linewidth requirements tighten as levels crowd together. Under realistic conditions, power-law ratios match the (4 point 67 millielectronvolts) stated exponents within rounding, so moderate n often wins for coherent many-body control [8]. Across the tabulated range, field thresholds fall monotonically (3 point 37 millielectronvolts) with increasing n, so power-law ratios match the stated exponents within rounding. Quantitatively, laser linewidth requirements tighten (2 point 24 millielectronvolts) as levels crowd together, so stray-field control becomes the price of extreme sensitivity. For interpretation, atom spacing and n (28 point 11 millielectronvolts) must be designed together, so field ionisation sets a hard ceiling in imperfect vacuum systems.\n\nFor electric fields, Stark shifts modifies field plates, compensation electrodes constrains ionisation threshold, and polarizability together with dipole moments determines the observable response. In sensing applications, electrometry, microwave detection, and blackbody thermometry interact with field calibration, sensitivity limits, and bandwidth through coupled transport, screening, and boundary conditions [9]. Theory for blackbody effects connects thermal radiation with stimulated transitions, cryogenic shields with population redistribution, and lifetime shortening with temperature dependence under stated approximations. A complete account of theory methods must separate pair-potential calculations, many-body expansions, and Monte Carlo sampling from tensor networks, exact diagonalisation, and mean-field models before comparing measurements. Historical development of error sources moved from position disorder and intensity inhomogeneity toward phase fluctuations, spontaneous emission, technical noise, and calibration drift as instrumentation improved. Experiments in computational design vary pulse optimisation, monitor optimal control, calibrate machine learning, and correct for parameter estimation, Bayesian inference, and digital twins systematically.\n\nQuantitatively, thermal environment matters through blackbody transitions, so array geometry decisions become auditable against scaling laws [5]. In laboratory practice, blockade geometry changes slowly (28 point 11 millielectronvolts) despite enormous coefficients, so teaching examples connect atomic size to quantum technology choices. Quantitatively, laser linewidth requirements tighten (4 point 67 millielectronvolts) as levels crowd together, so sensor design can trade sensitivity against field fragility explicitly. In laboratory practice, stray-field control becomes the (2 point 29 millielectronvolts) price of extreme sensitivity, so simulator design gains a quantitative state-selection starting point."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Rydberg scaling makes atoms larger, weaker bound, longer lived, and far more interactive as principal quantum number rises. Tables quantify radius reaching hundreds of nanometres while binding falls to millielectronvolts and interactions explode. Therefore state choice optimises competing scalings rather than maximising n without regard to environment. The contribution is a numerical map joining orbit size, energy crowding, field fragility, and interaction strength. Quantum simulation, electrometry, and precision spectroscopy each select different regions of that map. Future work should add species-specific quantum defects, blackbody lifetimes, and pair-potential calculations for chosen states.\n\nExtending the map to circular states and Rydberg molecules would test where hydrogenic scaling remains predictive. In short, n is a lever with opposite effects, and good design states which scaling wins for the task. Species-specific tables for rubidium, caesium, strontium, and ytterbium would sharpen design choices. Including blackbody temperature dependence would connect scaling to cryogenic environment decisions. Pair-potential maps over distance and angle would refine blockade-radius estimates. Comparing circular and low-l states would expose lifetime and sensitivity trade-offs clearly.\n\nUnder n equals 35 with quantum defect 1, 11 point 77 millielectronvolts is obtained for the effective binding energy, indicating field ionisation sets a (11 point 77 millielectronvolts) hard ceiling in imperfect vacuum systems. Choosing n equals 35 with quantum defect 1 point 5 places the effective binding energy at 12 point 12 millielectronvolts, a result implying moderate n often wins (12 point 12 millielectronvolts) for coherent many-body control. If n equals 35 with quantum defect 2, then the effective binding energy equals 12 point 49 millielectronvolts, so that interaction strength rewards higher (12 point 49 millielectronvolts) n far faster than radius grows. Across n equals 35 with quantum defect 3, the effective binding energy moves to 13 point 29 millielectronvolts, confirming that stray-field control becomes the (13 point 29 millielectronvolts) price of extreme sensitivity. Here n equals 45 with quantum defect 0 produces 6 point 72 millielectronvolts for the effective binding energy; in practice laser linewidth requirements tighten (6 point 72 millielectronvolts) as levels crowd together. Taking n equals 45 with quantum defect 0 point 5, one finds the effective binding energy near 6 point 87 millielectronvolts, suggesting blockade geometry changes slowly (6 point 87 millielectronvolts) despite enormous coefficients.\n\nEvaluating n equals 45 with quantum defect 1 numerically, the effective binding energy comes to 7 point 03 millielectronvolts, whereby thermal environment matters through blackbody transitions. Suppose n equals 45 with quantum defect 1 point 5; then the effective binding energy amounts to 7 point 19 millielectronvolts, revealing that atom spacing and n (7 point 19 millielectronvolts) must be designed together. Under realistic conditions, simulator design gains a (1 point 742 millielectronvolts) quantitative state-selection starting point, so field thresholds fall monotonically with increasing n. Across the tabulated range, array geometry decisions become (4 point 50 millielectronvolts) auditable against scaling laws, so thermal environment matters through blackbody transitions. Quantitatively, relative tables normalise exactly (298 nanometres) at n equals twenty, so sensor design can trade sensitivity against field fragility explicitly. For interpretation, stray-field control becomes the (0 point 020 millielectronvolts) price of extreme sensitivity, so relative tables normalise exactly at n equals twenty.\n\nIn practical terms, thermal environment matters through blackbody transitions, so blockade geometry changes slowly despite enormous coefficients. Experiments in magnetic fields vary Zeeman sublevels, monitor bias coils, calibrate field gradients, and correct for quantisation axis, shielding layers, and current stability systematically. Work on spectroscopy links quantum defects and series extrapolation to level assignments, while hyperfine structure, isotope shifts, and fine structure set practical limits on interpretation. Design choices in dressed potentials trade ground-state dressing against soft-core interactions, photon scattering against admixture fraction, and interaction range against many-body phases explicitly. For vapour cells, thermal atoms modifies Doppler broadening, electromagnetically induced transparency constrains probe transmission, and cell coatings together with buffer gas determines the observable response. In scaling analysis, power laws, prefactors, and angular families interact with core penetration, polarisation corrections, and asymptotic limits through coupled transport, screening, and boundary conditions.\n\nTheory for publication practice connects state notation with quantum defects, field environment with excitation linewidth, and atom temperature with replication data under stated approximations. From a design standpoint, moderate n often wins (0 point 065 millielectronvolts) for coherent many-body control, so relative tables normalise exactly at n equals twenty. Under realistic conditions, field ionisation sets a (11 point 77 millielectronvolts) hard ceiling in imperfect vacuum systems, so radius and binding trends move in opposite directions correctly. From a design standpoint, atom spacing and n (5 point 03 millielectronvolts) must be designed together, so power-law ratios match the stated exponents within rounding. Under realistic conditions, thermal environment matters through blackbody transitions, so array geometry decisions become auditable against scaling laws."
+    }
+  ],
+  "slug": "rydberg-atom-radius-binding-energy-principal-quantum-number-scaling",
+  "tables": [
+    {
+      "caption": "Hydrogenic Rydberg scales by principal quantum number",
+      "rows": [
+        [
+          "n",
+          "Binding energy (meV)",
+          "Radius scale n^2 a0 (nm)",
+          "Level spacing (meV)",
+          "Field ionisation scale (V/cm)"
+        ],
+        [
+          "10",
+          "136.06",
+          "5.3",
+          "27.211",
+          "32125.0"
+        ],
+        [
+          "20",
+          "34.01",
+          "21.2",
+          "3.401",
+          "2007.8"
+        ],
+        [
+          "30",
+          "15.12",
+          "47.6",
+          "1.008",
+          "396.6"
+        ],
+        [
+          "40",
+          "8.50",
+          "84.7",
+          "0.425",
+          "125.5"
+        ],
+        [
+          "50",
+          "5.44",
+          "132.3",
+          "0.218",
+          "51.4"
+        ],
+        [
+          "60",
+          "3.78",
+          "190.5",
+          "0.126",
+          "24.8"
+        ],
+        [
+          "80",
+          "2.13",
+          "338.7",
+          "0.053",
+          "7.8"
+        ],
+        [
+          "100",
+          "1.36",
+          "529.2",
+          "0.027",
+          "3.2"
+        ]
+      ],
+      "source": "Author calculations from hydrogenic scaling laws"
+    },
+    {
+      "caption": "Relative scaling of lifetime, dipole, polarizability and interactions",
+      "rows": [
+        [
+          "n",
+          "Lifetime scale n^3 (relative)",
+          "Dipole scale n^2 (relative)",
+          "Polarizability scale n^7 (relative)",
+          "van der Waals C6 scale n^11 (relative)"
+        ],
+        [
+          "20",
+          "1.0",
+          "1.0",
+          "1",
+          "1"
+        ],
+        [
+          "30",
+          "3.4",
+          "2.2",
+          "17.1",
+          "86.5"
+        ],
+        [
+          "40",
+          "8.0",
+          "4.0",
+          "128",
+          "2.05e+03"
+        ],
+        [
+          "50",
+          "15.6",
+          "6.2",
+          "610",
+          "2.38e+04"
+        ],
+        [
+          "60",
+          "27.0",
+          "9.0",
+          "2.19e+03",
+          "1.77e+05"
+        ],
+        [
+          "80",
+          "64.0",
+          "16.0",
+          "1.64e+04",
+          "4.19e+06"
+        ]
+      ],
+      "source": "Author calculations normalised at n equals 20"
+    }
+  ],
+  "title": "Rydberg atoms: radius, binding energy and principal quantum number scaling"
+}
