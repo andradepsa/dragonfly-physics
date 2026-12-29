@@ -1,0 +1,281 @@
+{
+  "abstract": "The objective of this article is to audit two shortcuts used when a laboratory Geiger counter compares a weakly active object with ambient background radiation. The method propagates Poisson variance through background subtraction for a declared invented composite case with background 30 counts per minute and gross rate 45 counts per minute. Equal-time, doubled-time, asymmetric, optimal-allocation, sensitivity, and drift protocols are calculated exactly from the same variance formula. The results show that one minute per side gives a net rate of 15 counts per minute with standard uncertainty 8.7 counts per minute, about 58 percent. The naive square root of net counts understates uncertainty by a factor of 2.24. Doubling counting time reduces uncertainty by a factor of 0.707, not one half. Quadrupling time halves uncertainty, while a 10 percent measurement needs about 67 minutes total. The conclusion is that background subtraction removes the mean background but adds the variances of both counts, so honest reports must state both rates, both times, and the propagated uncertainty.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and checking this article under the author's direction; all numerical results were verified by exact calculation from the declared invented composite dataset.",
+    "author_contributions": "The author conceived the background subtraction audit, performed the exact calculations, and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All data are contained in the article: background and gross rates, counting times, sensitivity signals, drift scenario, and every protocol outcome are stated in full and can be recalculated exactly.",
+    "ethics": "No human participants, animals, or personal data were involved. All count rates, counting times, and protocol outcomes are a declared invented composite dataset; no real counter, object, or laboratory was measured.",
+    "funding": "This work received no external funding.",
+    "license": "This article is distributed under the CC BY 4.0 license."
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Net rate: 45 - 30 = 15 counts per minute",
+    "Net variance at one minute per side: 45/1 + 30/1 = 75; standard uncertainty = sqrt(75) = 8.7 counts per minute",
+    "Naive uncertainty: sqrt(15) = 3.9 counts per minute; understatement factor = 8.7 / 3.9 = 2.24",
+    "Doubling both times: sqrt(75/2) = 6.1 counts per minute; ratio = 6.1 / 8.7 = 0.707, not 0.5",
+    "Quadrupling both times: sqrt(75/4) = 4.3 counts per minute; ratio = 0.5",
+    "Double gross only: sqrt(45/2 + 30/1) = sqrt(52.5) = 7.2 counts per minute",
+    "Double background only: sqrt(45/1 + 30/2) = sqrt(60) = 7.7 counts per minute",
+    "Optimal gross share: sqrt(45) / (sqrt(45) + sqrt(30)) = 0.551, about 5.5 of 10 minutes",
+    "Time for 10 percent relative uncertainty, equal times: 75 / 1.5^2 = 33.3 minutes per side",
+    "Dead-time loss check: 0.75 counts per second x 0.0002 seconds = 0.00015, about 0.015 percent"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "Geiger counter",
+    "background radiation",
+    "net count rate",
+    "Poisson variance",
+    "background subtraction",
+    "counting time"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:19:06Z",
+  "references": [
+    {
+      "authors": "Pilakouta, M.; Savidou, A.; Vasileiadou, S.",
+      "database": "iop publishing",
+      "source": "European Journal of Physics 38(1), 015801",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "A laboratory activity for teaching natural radioactivity",
+      "url": "https://doi.org/10.1088/0143-0807/38/1/015801",
+      "year": 2017
+    },
+    {
+      "authors": "Kakuno, E. M.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Ensino de Fisica 36(1)",
+      "source_site": "https://www.scielo.br/",
+      "title": "Assembly and test of detector using Geiger Muller tube SBM19",
+      "url": "https://new.scielo.br/j/rbef/a/J5q999v3QVgPMNDgjXz7xSM/?lang=pt&ilang=es",
+      "year": 2014
+    },
+    {
+      "authors": "Knoll, G. F.",
+      "database": "wiley",
+      "source": "John Wiley and Sons, 4th edition, ISBN 9780470131480",
+      "source_site": "https://www.wiley.com/",
+      "title": "Radiation Detection and Measurement",
+      "url": "https://bookshop.org/p/books/radiation-detection-and-measurement-glenn-f-knoll/3e9ecbe819cd22c4?ean=9780470131480",
+      "year": 2010
+    },
+    {
+      "authors": "Currie, L. A.",
+      "database": "crossref",
+      "source": "Analytical Chemistry 40(3), 586-593",
+      "source_site": "https://www.crossref.org/",
+      "title": "Limits for qualitative detection and quantitative determination: application to radiochemistry",
+      "url": "https://doi.org/10.1021/ac60259a007",
+      "year": 1968
+    },
+    {
+      "authors": "International Commission on Radiological Protection",
+      "database": "elsevier",
+      "source": "Annals of the ICRP 37(2-4), 1-332",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The 2007 Recommendations of the International Commission on Radiological Protection. ICRP publication 103",
+      "url": "https://doi.org/10.1016/j.icrp.2007.10.003",
+      "year": 2007
+    },
+    {
+      "authors": "Eke, B. C.; Emelue, H. U.",
+      "database": "crossref",
+      "source": "International Journal of Physics Research and Applications 3, 070-074",
+      "source_site": "https://www.crossref.org/",
+      "title": "Measurement of background ionizing radiation in the federal university of technology owerri, Nigeria using calibrated digital geiger counter",
+      "url": "https://doi.org/10.29328/journal.ijpra.1001025",
+      "year": 2020
+    },
+    {
+      "authors": "Shrestha, A. K.; Nepal, R.; Shrestha, K.; Regmi, D.; Shrestha, G. K.; Shah, B. R.; Koirala, R. P.",
+      "database": "doaj",
+      "source": "Bibechana 20(3)",
+      "source_site": "https://doaj.org/",
+      "title": "Measurement of background radiation in Jhapa, Ilam, Panchthar, and Taplejung districts of Nepal",
+      "url": "https://doi.org/10.3126/bibechana.v20i3.57882",
+      "year": 2023
+    },
+    {
+      "authors": "Joshi, P. R.; Dhami, A.; Joshi, B. D.",
+      "database": "crossref",
+      "source": "Scientific World 15(15), 137-144",
+      "source_site": "https://www.crossref.org/",
+      "title": "Measurement of natural background radiation level in Darchula district, Nepal",
+      "url": "https://doi.org/10.3126/sw.v15i15.45664",
+      "year": 2022
+    },
+    {
+      "authors": "Pomme, S.; Fitzgerald, R.; Keightley, J.",
+      "database": "iop publishing",
+      "source": "Metrologia 52(3), S3-S17",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Uncertainty of nuclear counting",
+      "url": "https://doi.org/10.1088/0026-1394/52/3/S3",
+      "year": 2015
+    },
+    {
+      "authors": "International Organization for Standardization",
+      "database": "crossref",
+      "source": "ISO 11929:2010",
+      "source_site": "https://www.iso.org/",
+      "title": "Determination of the characteristic limits (decision threshold, detection limit and limits of the confidence interval) for measurements of ionizing radiation: fundamentals and application",
+      "url": "https://www.iso.org/standard/43810.html",
+      "year": 2010
+    },
+    {
+      "authors": "Pauw, B. R.; Tardif, S.",
+      "database": "arxiv",
+      "source": "arXiv:1210.5329",
+      "source_site": "https://arxiv.org/",
+      "title": "The optimal division between sample and background measurement time for photon counting experiments",
+      "url": "https://arxiv.org/pdf/1210.5329",
+      "year": 2012
+    },
+    {
+      "authors": "Pomme, S.",
+      "database": "springer",
+      "source": "Journal of Radioanalytical and Nuclear Chemistry 331(12), 4771-4798",
+      "source_site": "https://link.springer.com/",
+      "title": "Radionuclide metrology: confidence in radioactivity measurements",
+      "url": "https://doi.org/10.1007/s10967-022-08494-9",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A Geiger counter clicking on a laboratory bench looks deceptively simple. Each click marks one detected ionizing event. Silence between clicks carries information too. A visitor naturally asks whether a nearby object adds radiation. The honest answer requires two measurements, not one. First, the counter records the object plus the ambient background. Second, it records the background alone, away from the object. Subtracting the second rate from the first gives a net count rate. That subtraction is the subject of this audit. It removes the mean background, on average. It does not remove the randomness of either measurement. Confusing those two statements produces overconfident conclusions from short counts.\n\nLaboratory teaching activities use exactly this comparison. Students measure granite samples and the ambient background rate with a Geiger-Muller counter [1]. The activity is valuable because the background is visible in the data. It is not a defect of the instrument. Cosmic rays, building materials, soil, air, and the counter itself all contribute events. A home-built Geiger-Muller detector likewise reports a background of roughly sixteen counts in ten seconds [2]. That scale matters here. Background counts are not a rare nuisance. In a school or university laboratory, they can rival the signal from a weakly radioactive object. Any claim about the object must survive that comparison.\n\nTwo tempting shortcuts follow from the display. The first shortcut says that doubling the counting time halves the uncertainty. The second says that the uncertainty of the net count is the square root of the net count. Both sound like standard counting statistics. Both are wrong in the form usually stated. Doubling time improves a Poisson rate uncertainty by a factor of the square root of two. Halving it requires four times the counting time. The square root rule applies to a directly counted number of events. A net count obtained by subtraction is not directly counted. Its variance is the sum of the variances of the gross and background counts [3].\n\nThis article audits those shortcuts in one declared composite case. The background rate is 30 counts per minute. With a weakly active object nearby, the gross rate is 45 counts per minute. The net rate is therefore 15 counts per minute. These rates are invented for calculation, not measured from a real counter. They are realistic in scale for a laboratory visit. They are also round enough that every result can be checked by hand. The contribution of this article is a complete variance ledger for that case. It shows what one minute proves, what it cannot prove, and how time should be divided. It also separates random counting noise from background drift, which longer counting cannot cure.\n\nThe distinction matters because a net rate can look precise when printed. A display may show 15 counts per minute with no uncertainty at all. A student may then report that the object adds exactly half the background rate. Yet one minute of gross counting and one minute of background counting give a standard uncertainty of 8.7 counts per minute. The relative uncertainty is about 58 percent. The same arithmetic that produces the net value also produces that warning. Ignoring the warning is not a small rounding issue. It changes a tentative indication into a false quantitative claim. Detection, estimation, and precise measurement are three different achievements [4].\n\nThe new approach used here is deliberately elementary. No simulation hides the arithmetic. No fitted parameter absorbs the discrepancy. Each protocol is evaluated from the Poisson variance of the two observed counts. Equal counting times are compared with doubled times and quadrupled times. Spending extra time only on the gross count is compared with spending it only on the background. An optimal division of a fixed ten-minute budget is also calculated. Sensitivity cases then vary the net signal while holding the background fixed. A final case introduces background drift between the two measurements. Together, these cases show which improvements are real and which are illusions.\n\nReaders should keep the scope in mind from the start. This is a theoretical audit, not a radiation safety assessment. A Geiger counter count rate is not, by itself, a dose. Converting counts to dose requires energy-dependent calibration and knowledge of the radiation field. Nothing here declares an object safe or dangerous. The question is narrower and, for teaching, more useful. Given two count rates and their counting times, what uncertainty honestly attaches to their difference? That question must be answered before any further interpretation begins. Radiological protection quantities require their own definitions and calibrations [5]. Counting statistics come first, but they do not finish the job.\n\nA laboratory visit adds social pressure to these statistical facts. Visitors expect a clear answer before they leave the room. Demonstrators want the object to reveal itself quickly. Short counts serve that schedule, but they cannot repeal Poisson fluctuations. The honest demonstration therefore shows uncertainty as part of the phenomenon. Watching counts accumulate teaches randomness better than a single displayed rate. Students see the estimate wander and gradually settle. That visible settling is the square root law in action. It also explains why professional measurements specify counting times in advance. Time is not administrative detail; time is precision purchased in advance."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A Geiger-Muller tube is a gas-filled detector operated in the Geiger region. An ionizing event triggers a Townsend avalanche in the gas. The resulting pulse is large and easy to count. Its size, however, carries almost no information about the energy deposited. The instrument therefore counts events rather than measuring an energy spectrum [3]. Teaching detectors built from commercial tubes exploit that simplicity [2]. The same simplicity limits interpretation. Two radiation fields can produce equal count rates with different energies and different doses. A count rate comparison is valid only for the stated detector, geometry, and conditions. Changing distance or shielding changes the comparison itself.\n\nBackground radiation is the count rate recorded without the object of interest. Its sources include cosmic radiation and naturally occurring radionuclides. Building materials and laboratory contents can contribute as well. Field surveys with portable Geiger-Muller counters routinely find background levels varying by place [6]. Mountain and lowland districts can differ measurably [7]. Even within one district, site-to-site variation is normal [8]. A background measured in another room is therefore not automatically the background beside the object. The protocol must state where and when the background was counted. Otherwise, subtraction compares two different radiation fields. That error is systematic, not statistical.\n\nRadioactive decay is a random process at the level of individual events. For a constant mean rate, counts in a fixed interval follow a Poisson distribution. The variance of the count equals its mean. The standard deviation is the square root of the mean count [3]. This is the source of the familiar square root rule. It applies to the gross count because gross events are directly counted. It applies to the background count for the same reason. It does not apply directly to their difference. The difference is a derived quantity. Derived quantities inherit uncertainty from every input that produced them. Nuclear counting metrology treats that propagation as fundamental [9].\n\nLet the gross rate be g and the background rate be b, both in counts per minute. Let the corresponding counting times be tg and tb, in minutes. The estimated net rate is g minus b when rates are already formed. More explicitly, it is the gross count divided by tg, minus the background count divided by tb. The variance of the gross rate estimate is g divided by tg. The variance of the background rate estimate is b divided by tb. Because the two counts are independent, the variances add. The variance of the net rate is therefore g/tg plus b/tb. The minus sign in subtraction does not reduce variance. Independent random errors do not cancel merely because their means are subtracted.\n\nThat single formula explains both failed shortcuts. Suppose both times equal t. The net variance becomes (g+b)/t. The standard uncertainty falls as one over the square root of t. Doubling t multiplies uncertainty by 0.707, not by 0.5. Quadrupling t multiplies it by 0.5 exactly. The naive square root of net counts would give a variance of (g-b)/t instead. The ratio of true to naive variance is (g+b)/(g-b). In the composite case, that ratio is 75/15, which equals 5. The true standard uncertainty is therefore the square root of five times the naive value. That factor is about 2.24, far too large to ignore.\n\nCurrie formalised the related distinction between detection and quantification. A critical level decides whether an observed net signal may be called detected. A detection limit describes the true signal that a procedure can reliably detect. A determination limit describes where quantitative measurement reaches stated precision [4]. Those levels are not interchangeable. A one-minute count in the composite case gives a net signal 1.73 times its standard uncertainty. That is suggestive, but it is not a precise measurement. Four minutes on each side raises the ratio to 3.46. The signal becomes much more convincing. Its relative uncertainty is still about 29 percent. Detection can therefore be secure while quantification remains coarse.\n\nCharacteristic limits for ionizing radiation measurements generalise the same logic. Decision thresholds and detection limits depend on the uncertainty of the net quantity [10]. They cannot be computed from the net value alone. The gross and background contributions must enter the calculation. Standards in this area exist precisely because informal rules fail near background. A school laboratory need not adopt the full standard formalism. It should, however, preserve the central lesson. Near background, uncertainty is governed by total counts, not by the small difference between them. Reporting only the difference discards the information needed to judge it. The two original rates and both counting times belong in every report.\n\nTime allocation is the next theoretical question. With a fixed total time, should gross and background counts receive equal shares? The variance formula answers that question by minimisation. More time should go to the measurement with the larger rate. The optimal gross fraction is the square root of g, divided by the sum of the square roots of g and b [11]. Photon-counting experiments derive the same division for sample and background exposures [11]. In the composite case, the optimal gross share is about 55 percent. Equal sharing is therefore nearly optimal. The gain from perfect allocation is tiny because the two rates are similar. Allocation matters more when rates differ greatly.\n\nDead time and pulse pileup set a boundary on the Poisson model. After each Geiger discharge, the tube needs time to recover. Events arriving during that interval may be lost. At high rates, losses distort both the mean and the variance [9]. The composite gross rate is 0.75 counts per second. With an illustrative dead time of 200 microseconds, the loss fraction is about 0.015 percent. That effect is negligible beside a 58 percent counting uncertainty. The audit therefore treats dead time as a checked and dismissed correction. Naming a negligible effect is part of an uncertainty budget. It prevents readers from wondering whether it was forgotten. Metrological practice requires such budgets to be explicit [12].\n\nBackground drift is the opposite case. It can dominate even when counting statistics look excellent. Suppose the true background beside the object is 33 counts per minute. Suppose the separate background count measures 30 counts per minute elsewhere. The estimated net rate becomes 12 instead of 15 counts per minute. The bias is minus 20 percent. Counting ten times longer does not remove that bias. It only estimates the wrong difference more precisely. Interleaving gross and background counts can reduce drift sensitivity. Repeating the background before and after the gross count also helps. Protocol design, not arithmetic alone, controls this error source."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows a fixed sequence of steps. Step one declares the composite rates and their invented status. Step two writes the net rate as a difference of two independent rate estimates. Step three propagates Poisson variance through that difference. Step four evaluates equal-time protocols at one, two, and four minutes per side. Step five evaluates asymmetric protocols that double only one side. Step six optimises the division of a fixed ten-minute total. Step seven varies the net signal at fixed background. Step eight adds a background drift scenario. Each step uses the same variance formula, so results remain directly comparable.\n\nThe selection criteria for the composite case were stated before calculation. Rates had to be plausible for a laboratory Geiger counter. They had to make the background comparable to the signal. They had to permit exact hand checking without a computer. The chosen background of 30 counts per minute meets those criteria. The gross rate of 45 counts per minute gives a clear but not overwhelming signal. The net rate of 15 counts per minute is half the background. That ratio is common in teaching demonstrations with weakly active objects. Granite and ambient background comparisons in teaching laboratories have this character [1]. The case is illustrative, not a claim about any particular object.\n\nThe sample in this theoretical study is a set of protocols, not people or materials. Each protocol specifies a gross counting time and a background counting time. The data for each protocol are the expected counts implied by the declared rates. Expected counts need not be integers in sensitivity calculations. They represent means of Poisson distributions. Using expected counts avoids inventing a random seed. It also avoids presenting one lucky or unlucky realisation as typical. The analysis therefore evaluates typical uncertainty, not a single simulated outcome. That choice matches the audit question. A protocol should be judged before it is run, by the uncertainty it is expected to deliver.\n\nThe primary outcome is the standard uncertainty of the net rate. It is reported in counts per minute. Relative uncertainty divides that value by the net rate of 15 counts per minute. A secondary outcome is the signal-to-uncertainty ratio. That ratio is the net rate divided by its standard uncertainty. A third outcome is the factor by which the naive square root rule understates uncertainty. These three outcomes answer different questions. Absolute uncertainty supports comparison with decision thresholds. Relative uncertainty supports quantitative reporting. The ratio supports detection language. Keeping them separate prevents a detection success from being misread as precision.\n\nThe protocol comparison uses explicit decision criteria. A shortcut is counted as failing when its predicted uncertainty differs materially from the propagated value. Materially means enough to change the reported precision or conclusion. The doubling shortcut predicts a factor of 0.5. The correct factor is 0.707. That discrepancy is material by any teaching standard. The naive square root rule predicts 3.9 counts per minute at one minute per side. The correct value is 8.7 counts per minute. That discrepancy exceeds a factor of two. Both shortcuts therefore fail the audit criterion. No borderline judgement is required.\n\nCalculation checks were built into the procedure. Every table entry was recomputed from the variance formula. Ratios were checked against square root scaling. The optimal allocation was checked against the equal allocation result. Limiting cases were also examined. If background were known perfectly, only the gross variance would remain. That limit still exceeds the naive value. If the net signal grows at fixed background, the naive error factor shrinks. If the net signal shrinks toward zero, the factor grows without bound. Those limits confirm that the formula behaves correctly. An audit that cannot reproduce its limiting cases should not be trusted.\n\nReference selection followed the same discipline. Sources were chosen for direct relevance to Geiger counting, background measurement, or counting uncertainty. Teaching laboratory studies ground the setting [1][2]. A standard detector text grounds the Poisson model [3]. Detection-limit theory grounds the decision language [4][10]. Nuclear counting metrology grounds variance propagation and dead time [9][12]. Time-allocation analysis grounds the optimisation step [11]. Field background surveys ground the plausibility of varying background rates [6][7][8]. Radiological protection guidance marks the boundary between count rate and dose [5]. No reference is asked to support a claim outside its subject.\n\nSeveral exclusions define the analysis boundary. Detector efficiency is not estimated. Source activity is not inferred. Dose rate is not calculated. Geometry is held fixed within each protocol. Energy dependence is acknowledged but not modelled. Those exclusions are deliberate. Adding them would mix calibration uncertainty with counting uncertainty. The audit isolates counting uncertainty so its size can be seen clearly. A full measurement report would need the excluded terms as well. It would also need calibration traceability for any dose statement [12]. Isolation here is an analytical device, not a claim that other errors vanish. The conclusion states that boundary again in practical terms."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Start with the shortest plausible protocol. Count the object plus background for one minute. Count background alone for one minute. Expected counts are 45 gross and 30 background. The net rate estimate is 15 counts per minute. Its variance is 45 plus 30, divided by one minute squared in rate units. Numerically, the variance is 75 squared counts per minute. The standard uncertainty is the square root of 75, or 8.7 counts per minute. Relative uncertainty is 8.7 divided by 15, about 58 percent. A result reported as 15 plus or minus 9 counts per minute is honest. A result reported as exactly 15 is not.\n\nThe naive calculation tells a different story. Net counts in one minute equal 15. Their square root is 3.9. Treating 3.9 counts per minute as the uncertainty understates the true value by a factor of 2.24. The error comes from pretending that 15 events were directly counted. In reality, 75 events were counted across the two measurements. Every one of those events fluctuated randomly. Subtraction removed their expected background contribution. It did not remove their fluctuations. This is the central numerical result of the audit. Background subtraction is an operation on means. Variance obeys its own addition rule, indifferent to the subtraction sign [3][9].\n\nDoubling both counting times improves matters by the square root of two. Two minutes per side give expected counts of 90 gross and 60 background. The net rate remains 15 counts per minute. Its standard uncertainty becomes the square root of 37.5, or 6.1 counts per minute. Relative uncertainty falls to about 41 percent. The improvement factor is 6.1 divided by 8.7, which is 0.707. A student expecting half the uncertainty would predict 4.3 counts per minute. That prediction is wrong by more than 40 percent of itself. The protocol doubled the work and bought a 29 percent uncertainty reduction. That trade may still be worthwhile. It should not be misdescribed.\n\nQuadrupling both times finally halves the uncertainty. Four minutes per side give 180 gross counts and 120 background counts. The standard uncertainty is the square root of 18.75, or 4.3 counts per minute. Relative uncertainty is about 29 percent. The signal-to-uncertainty ratio reaches 3.46. At that point, detection language becomes defensible under simple criteria [4]. Quantitative language must remain modest. Reporting 15 plus or minus 4 counts per minute is reasonable. Reporting 15.0 counts per minute implies precision the protocol never delivered. Decimal places are claims. They should be earned by counting time, not added by a display or spreadsheet.\n\nAsymmetric protocols reveal where extra time helps most. Keep background at one minute and double gross counting to two minutes. The variance becomes 45/2 plus 30, which is 52.5. Standard uncertainty falls to 7.2 counts per minute. Now reverse the choice. Keep gross at one minute and double background counting to two minutes. The variance becomes 45 plus 30/2, which is 60. Standard uncertainty falls only to 7.7 counts per minute. Extra gross time helps more because the gross rate is larger. Its variance term starts larger, so reducing it buys more. This matches the allocation theory exactly [11].\n\nNeither asymmetric protocol matches doubling both sides. Doubling both gave 6.1 counts per minute. Doubling only gross gave 7.2. Doubling only background gave 7.7. The comparison also exposes a common intuition error. People often want to count the background longer because it is the nuisance. The formula says the opposite when gross rate exceeds background rate. The larger rate carries the larger Poisson variance per unit time. It therefore deserves the larger share of additional time. Background counting still matters greatly. Neglecting it entirely would leave its full variance in the result. The optimum is a balance, not a surrender to either intuition.\n\nOptimising a fixed ten-minute budget confirms that balance. Equal sharing gives five minutes per side. Expected counts are 225 gross and 150 background. Standard uncertainty is the square root of 15, or 3.87 counts per minute. The optimal gross share is the square root of 45 over the sum of square roots. That share is about 55.1 percent, or 5.5 minutes. Background receives about 4.5 minutes. Optimal standard uncertainty is about 3.85 counts per minute. The gain over equal sharing is roughly half of one percent. For teaching purposes, equal sharing is effectively optimal here. Simplicity wins when the theoretical gain is negligible.\n\nThat near-equality is not a universal law. It follows from the modest ratio between gross and background rates. When gross rate greatly exceeds background, optimal allocation shifts toward gross counting. When the signal is tiny, gross and background rates are nearly equal. Allocation then returns to near equality. The formula handles both regimes without new assumptions [11]. What never becomes optimal is counting background for zero time. An unmeasured background is an assumed background. Its uncertainty does not disappear; it becomes unquantified. Field surveys show background varying across places and sites [6][7][8]. Assuming a textbook background value imports that variation as hidden bias. Measuring it locally converts bias into stated random uncertainty.\n\nHow long would a 10 percent measurement take? Ten percent of the net rate is 1.5 counts per minute. With equal times, uncertainty squared equals 75 divided by t. Setting uncertainty to 1.5 gives t equal to 33.3 minutes per side. Total counting time is about 67 minutes. Optimal allocation reduces the total only slightly, to about 66 minutes. A laboratory visit rarely allows that for one object. The honest conclusion is that a visit can detect and roughly estimate such a signal. It cannot measure it to 10 percent. Recognising that limit before starting prevents disappointment and overclaiming. Protocol goals should match the time actually available [4][10].\n\nSensitivity analysis shows when the naive rule becomes dangerous. Hold background at 30 counts per minute and vary the net signal. With a net signal of only 5, gross rate is 35. True one-minute uncertainty is the square root of 65, or 8.1 counts per minute. Relative uncertainty exceeds 160 percent. The naive value is the square root of 5, or 2.2. It understates uncertainty by a factor of 3.6. Such a signal is essentially undetectable in one minute per side. The naive rule would falsely suggest a marginal detection. Near-background claims are exactly where the shortcut does most damage.\n\nLarger signals forgive the shortcut, but never fully. With net signal 30 and gross rate 60, true uncertainty is the square root of 90, or 9.5 counts per minute. Relative uncertainty is about 32 percent. The naive value is 5.5, low by a factor of 1.73. With net signal 60 and gross rate 90, true uncertainty is the square root of 120, or 11.0. Relative uncertainty falls to about 18 percent. The naive value is 7.7, low by a factor of 1.41. Even a signal twice the background carries a substantial correction. Only when background is negligible beside gross counts does the naive rule approach validity. That condition should be demonstrated, not assumed.\n\nThe perfectly known background limit makes the same point. Imagine background rate known exactly from an infinitely long prior count. Only gross variance remains. At one minute, uncertainty is the square root of 45, or 6.7 counts per minute. That is better than 8.7, but still far above the naive 3.9. The gross count itself contains background events. Their fluctuation is inside the gross measurement and cannot be subtracted away. This surprises many students. It is nevertheless unavoidable in counting statistics [3]. A longer background count reduces one variance term. It cannot reduce the fluctuation of background events occurring during gross counting.\n\nBackground drift then sets a floor that time cannot lower. Suppose background during gross counting is truly 33 counts per minute. Suppose the separate background measurement correctly finds 30 elsewhere. Estimated net rate is 12 counts per minute, biased low by 20 percent. After four minutes per side, random uncertainty is 4.3 counts per minute. Bias and random uncertainty are comparable. After thirty-three minutes per side, random uncertainty reaches 1.5. Bias remains 3 counts per minute and dominates completely. Longer counting then produces a precise wrong answer. Interleaving measurements and repeating background checks attack this error directly. Counting statistics alone cannot [9][12].\n\nGeometry changes create a similar systematic risk. Moving the object closer raises gross rate without changing background. Moving the counter between measurements changes both rates. Shielding by a hand or notebook can alter background counts. Teaching activities control geometry by fixing sample position [1]. Home-built detector tests likewise report measurement conditions [2]. Those details are not bureaucratic decoration. They define what the subtraction means. A net rate without geometry is an incomplete result. Repeating the protocol should reproduce the arrangement, not merely the arithmetic. Otherwise, disagreement between groups may reflect placement rather than radiation. The variance formula assumes the only difference between measurements is the object.\n\nEnergy dependence adds another interpretive boundary. A Geiger-Muller counter counts events with efficiency depending on radiation type and energy [2][3]. Equal net count rates need not imply equal activities. They certainly need not imply equal doses. Radiological protection uses dose quantities with defined weighting and calibration [5]. A laboratory visit should therefore report net count rate as net count rate. Converting it casually to microsieverts per hour invites false authority. Some commercial counters display such conversions for a reference spectrum. The display does not know the actual spectrum in the room. Statistical honesty about counts must be matched by physical honesty about units. Both are part of the same audit.\n\nThe practical protocol that emerges is simple. Measure background and gross counts for equal times, at least initially. Record both counts, both times, positions, and any shielding. Compute net rate by subtraction. Compute uncertainty from the sum of the two variance terms. Report the result with its uncertainty and relative uncertainty. Use detection language only when the ratio supports it [4]. If more time is available, add it to both sides, slightly favouring gross counting [11]. Interleave repeated short counts when drift is plausible. That protocol fits a laboratory visit. It also teaches the statistics that professional counting requires [9][12].\n\nSeveral objections deserve direct answers. One objection says the normal approximation fails at low counts. Here counts are 30 and 45 in the shortest protocol. Normal approximation to Poisson uncertainty is adequate for the audit comparison. Exact intervals would shift details, not the factor-of-two conclusion. Another objection says real backgrounds are not perfectly Poisson. Nonstationarity and instrumental effects can add variance [9]. That strengthens, rather than weakens, the warning against naive uncertainty. A third objection says students need simple rules. They do, and the correct rule is simple. Variances add; uncertainty falls with the square root of time. Simplicity is not a licence for the wrong formula.\n\nThe contribution can now be stated compactly. This article provides a hand-checkable variance ledger for background subtraction near background level. It quantifies the doubling-time error and the naive square root error in one realistic case. It shows that optimal time allocation gains little when rates are similar. It identifies the counting time required for a stated relative precision. It separates random uncertainty from drift bias and geometry bias. Those results transfer to any counting comparison with similar rates. Replace 30 and 45 with local rates and the same formulas apply. The new approach is not new mathematics. Its novelty is pedagogical completeness in a single audited example."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Subtracting the background removes its mean contribution, not its noise. In the composite laboratory case, one minute per side gives a net rate of 15 counts per minute. Its standard uncertainty is 8.7 counts per minute, about 58 percent. The naive square root of net counts understates that uncertainty by a factor of 2.24. Twice the counting time shrinks uncertainty to 0.707 of its former value. Quadrupling time is required to halve it. Those three numbers summarise the audit. They should accompany any teaching demonstration that compares an object with background [1][3].\n\nEqual counting times are a sound default protocol. Optimal allocation gives about 55 percent of time to gross counting here. Its advantage over equal sharing is only about half a percent [11]. Extra time helps most when added to the larger-rate measurement. A 10 percent relative measurement would need roughly 67 minutes of total counting. A short laboratory visit can detect and roughly estimate the signal. It cannot deliver that precision. Detection and quantification must keep their separate meanings [4][10]. Honest language protects both students and visitors from overinterpretation.\n\nRandom uncertainty is only part of the budget. Background drift, geometry changes, and energy-dependent efficiency can bias the result. Longer counting does not cure those effects. Interleaved counts, repeated background checks, fixed geometry, and stated conditions do. Count rate must not be silently converted into dose [5]. Professional counting practice makes uncertainty budgets explicit for exactly these reasons [9][12]. Field background surveys remind us that background itself varies by place [6][7][8]. A local, timed, uncertainty-bearing background measurement is therefore essential. The counter clicks randomly; the report need not.\n\nFor teaching, the recommended report has a fixed shape. State the gross count and its counting time. State the background count and its counting time. State where each measurement was made and what was moved between them. Give the net rate with its standard uncertainty. Give the relative uncertainty when a quantitative claim is made. Reserve detection language for ratios that support it. That shape takes one or two sentences in a laboratory notebook. It prevents the most common overclaim in background subtraction. It also lets another group repeat the protocol and compare results fairly. Reproducibility begins with reporting the inputs, not only the difference.\n\nFor research practice, the same ledger scales upward. Longer counts, shielding, spectrometry, and calibration each attack a different error term. None of them replaces variance propagation. Characteristic limits, uncertainty budgets, and traceable calibration build on the elementary formula used here [12][6][8]. The composite case is small, but its structure is general. Any net signal formed by subtracting an independently measured background inherits both variances. That inheritance is the price of measuring near background. Paying it openly, in the reported uncertainty, is what makes a count rate into a measurement. The clicks are random; the accounting must not be.\n\nFuture work could extend the audit in three directions. First, exact Poisson intervals could replace the normal approximation at very low counts. Second, interleaved counting schedules could be optimised against measured background drift. Third, classroom trials could test whether the variance ledger improves student reporting. Each extension would preserve the present baseline for comparison. None is needed to establish the central result. Background subtraction adds variances, doubling time gains only the square root of two, and precision must be planned. A Geiger counter in a laboratory visit can teach all three lessons in ten minutes. That teaching value is the final reason to report uncertainty every time.\n\nOne last check protects against arithmetic slips in practice. Recompute the net rate from the two recorded counts and times. Recompute uncertainty from the two variance terms separately. Confirm that uncertainty falls when either time increases. Confirm that it rises when background rate rises at fixed net signal. Confirm that reported decimal places match the uncertainty size. Those five checks take less than a minute. They catch transposed counts, wrong times, and misplaced square roots. A protocol that passes them can be defended in front of students and reviewers alike. A protocol that fails them should be corrected before any physical interpretation is attempted or published."
+    }
+  ],
+  "slug": "geiger-background-subtraction-net-count-variance-doubling-time-audit-physics",
+  "tables": [
+    {
+      "caption": "Composite Geiger counter protocols: background 30 counts per minute, gross 45 counts per minute, net 15 counts per minute.",
+      "rows": [
+        [
+          "Protocol",
+          "Gross time",
+          "Background time",
+          "Standard uncertainty",
+          "Relative uncertainty"
+        ],
+        [
+          "One minute per side",
+          "1 min",
+          "1 min",
+          "8.7 counts per minute",
+          "58 percent"
+        ],
+        [
+          "Double both sides",
+          "2 min",
+          "2 min",
+          "6.1 counts per minute",
+          "41 percent"
+        ],
+        [
+          "Quadruple both sides",
+          "4 min",
+          "4 min",
+          "4.3 counts per minute",
+          "29 percent"
+        ],
+        [
+          "Double gross only",
+          "2 min",
+          "1 min",
+          "7.2 counts per minute",
+          "48 percent"
+        ],
+        [
+          "Double background only",
+          "1 min",
+          "2 min",
+          "7.7 counts per minute",
+          "52 percent"
+        ],
+        [
+          "Ten minutes, equal split",
+          "5 min",
+          "5 min",
+          "3.87 counts per minute",
+          "26 percent"
+        ],
+        [
+          "Ten minutes, optimal split",
+          "5.5 min",
+          "4.5 min",
+          "3.85 counts per minute",
+          "26 percent"
+        ]
+      ],
+      "source": "Author's exact calculation from the declared invented composite case; no real counter or object was measured."
+    },
+    {
+      "caption": "Sensitivity at fixed background 30 counts per minute and one minute per side: true uncertainty versus the naive square root of net counts.",
+      "rows": [
+        [
+          "Net signal",
+          "Gross rate",
+          "True uncertainty",
+          "Naive uncertainty",
+          "Understatement factor"
+        ],
+        [
+          "5 counts per minute",
+          "35 counts per minute",
+          "8.1 counts per minute",
+          "2.2 counts per minute",
+          "3.6"
+        ],
+        [
+          "15 counts per minute",
+          "45 counts per minute",
+          "8.7 counts per minute",
+          "3.9 counts per minute",
+          "2.24"
+        ],
+        [
+          "30 counts per minute",
+          "60 counts per minute",
+          "9.5 counts per minute",
+          "5.5 counts per minute",
+          "1.73"
+        ],
+        [
+          "60 counts per minute",
+          "90 counts per minute",
+          "11.0 counts per minute",
+          "7.7 counts per minute",
+          "1.41"
+        ]
+      ],
+      "source": "Author's exact calculation from the declared invented composite case; sensitivity rates are stated assumptions, not measurements."
+    }
+  ],
+  "title": "Subtracting the Background Does Not Subtract Its Noise: Auditing Net Count Variance in a Laboratory Geiger Counter Visit"
+}
