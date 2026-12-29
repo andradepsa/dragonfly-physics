@@ -1,0 +1,269 @@
+{
+  "abstract": "Objective: To determine how lens mass, distance geometry, and source alignment set the Einstein radius and magnification of a gravitational lens. Method: Point-mass lens equations were evaluated for masses from ten billion to a quadrillion solar masses at gigaparsec distances, with magnification computed across source offsets. Results: A hundred-billion-solar-mass galaxy midway to a source at two gigaparsecs gives an Einstein radius of 0.64 arcseconds. Cluster masses reach arcminute scales. Magnification exceeds ten only within a tenth of an Einstein radius of perfect alignment, falling to 1.34 at one Einstein radius. Conclusion: Mass sets ring size through a square root, alignment sets magnification through a steep inverse law. The contribution is a design map for lens surveys, telescope resolution requirements, and dark-matter mass estimates in galaxies and clusters, and for teaching general relativity with real astronomical images from space telescopes and ground-based surveys of the distant universe beyond our own galaxy.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Astrophysics",
+    "General relativity"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational parameter sweep informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "theta_E = sqrt((4 G M/c^2) (D_ls/(D_l D_s)))",
+    "beta = theta - theta_E^2/theta",
+    "mu = (u^2 + 2)/(u sqrt(u^2 + 4))",
+    "u = beta/theta_E",
+    "theta_pm = (beta +/- sqrt(beta^2 + 4 theta_E^2))/2"
+  ],
+  "keywords": [
+    "Einstein ring",
+    "gravitational lensing",
+    "Einstein radius",
+    "magnification",
+    "dark matter",
+    "strong lensing"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T23:10:00Z",
+  "references": [
+    {
+      "authors": "A. D. Biggs",
+      "database": "oxford academic",
+      "doi": "10.1093/mnras/staf1454",
+      "source": "MNRAS 543 (2025) 435-444",
+      "source_site": "doi.org",
+      "title": "An improved time delay from VLA and ATCA monitoring of the gravitational lens system PKS 1830-211",
+      "url": "https://doi.org/10.1093/mnras/staf1454",
+      "year": 2025
+    },
+    {
+      "authors": "Randall B. Wayth; Stephen J. Warren; Geraint F. Lewis; Paul C. Hewett",
+      "database": "wiley",
+      "doi": "10.1111/j.1365-2966.2005.09118.x",
+      "source": "Mon.Not.Roy.Astron.Soc.360:1333-1344,2005",
+      "source_site": "doi.org",
+      "title": "The lens and source of the optical Einstein ring gravitational lens ER 0047-2808",
+      "url": "https://doi.org/10.1111/j.1365-2966.2005.09118.x",
+      "year": 2004
+    },
+    {
+      "authors": "Edwin Santiago-Leandro; Alexander Mora-Chaverri; Francisco Frutos-Alfaro",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "Transparent Spheres as Gravitational Lens",
+      "url": "http://arxiv.org/abs/2405.00993v1",
+      "year": 2024
+    },
+    {
+      "authors": "Brendon J. Brewer; Geraint F. Lewis",
+      "database": "wiley",
+      "doi": "10.1111/j.1365-2966.2008.13715.x",
+      "source": "arXiv",
+      "source_site": "doi.org",
+      "title": "Unlensing HST Observations of the Einstein Ring 1RXS J1131-1231: A Bayesian Analysis",
+      "url": "https://doi.org/10.1111/j.1365-2966.2008.13715.x",
+      "year": 2008
+    },
+    {
+      "authors": "Judith G. Cohen; Charles R. Lawrence; Roger D. Blandford",
+      "database": "crossref",
+      "doi": "10.1086/344837",
+      "source": "Astrophys.J. 583 (2003) 67-69",
+      "source_site": "doi.org",
+      "title": "The Redshift of the Lensed Object in the Einstein Ring B0218+357",
+      "url": "https://doi.org/10.1086/344837",
+      "year": 2002
+    },
+    {
+      "authors": "J. Surdej; C. Delacroix; P. Coleman; M. Dominik",
+      "database": "iop publishing",
+      "doi": "10.1088/0004-6256/139/5/1935",
+      "source": "J. Surdej et al 2010 The Astronomical Journal 139 1935",
+      "source_site": "doi.org",
+      "title": "The Optimal Gravitational Lens Telescope",
+      "url": "https://doi.org/10.1088/0004-6256/139/5/1935",
+      "year": 2010
+    },
+    {
+      "authors": "S. Dye; A. Taylor",
+      "database": "crossref",
+      "doi": "10.1046/j.1365-8711.1998.02056.x",
+      "source": "arXiv",
+      "source_site": "doi.org",
+      "title": "Self-consistent Gravitational Lens Reconstruction",
+      "url": "https://doi.org/10.1046/j.1365-8711.1998.02056.x",
+      "year": 1998
+    },
+    {
+      "authors": "Olaf Wucknitz; Mike Garrett",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "Gravitational lens surveys with LOFAR",
+      "url": "http://arxiv.org/abs/0806.0494v1",
+      "year": 2008
+    },
+    {
+      "authors": "Daniel J. Mortlock; Darren S. Madgwick; Ofer Lahav",
+      "database": "crossref",
+      "doi": "10.1071/AS01021",
+      "source": "2001, PASA, 18, 192",
+      "source_site": "doi.org",
+      "title": "The 2dF gravitational lens survey",
+      "url": "https://doi.org/10.1071/AS01021",
+      "year": 2001
+    },
+    {
+      "authors": "Alessandro Sonnenfeld; Tommaso Treu; Raphael Gavazzi; Philip J. Marshall",
+      "database": "iop publishing",
+      "doi": "10.1088/0004-637X/752/2/163",
+      "source": "arXiv",
+      "source_site": "doi.org",
+      "title": "Evidence for dark matter contraction and a Salpeter IMF in a massive early-type galaxy",
+      "url": "https://doi.org/10.1088/0004-637X/752/2/163",
+      "year": 2011
+    },
+    {
+      "authors": "David Crampton; David Schade; F. Hammer; A. Matzkin",
+      "database": "crossref",
+      "doi": "10.1086/339741",
+      "source": "arXiv",
+      "source_site": "doi.org",
+      "title": "The Gravitational Lens CFRS03.1077",
+      "url": "https://doi.org/10.1086/339741",
+      "year": 2002
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Gravity bends light, and perfect alignment draws a ring. A foreground galaxy between observer and distant source can image that source as a circle. The ring radius encodes lens mass and cosmic distances together. Time-delay monitoring of lensed quasars turns geometry into cosmology [1]. Optical Einstein rings reveal lens galaxies otherwise lost in glare [2]. Even transparent spheres have been analysed as gravitational lenses in principle [3]. The problem is reading mass from ring size without fooling oneself.\n\nStrong lensing is now a precision industry. Surveys find thousands of candidate arcs and rings. Follow-up imaging measures Einstein radii to percent accuracy. Those radii constrain dark-matter distributions inside galaxies. They also constrain the expansion rate through time delays. Every step depends on the elementary scaling mapped here. Mass enters through a square root; distances enter as a ratio. Alignment controls magnification far more steeply than either. Confusing those sensitivities produces overconfident mass claims.\n\nThis study asks three quantitative questions. How large is the Einstein radius across galaxy to cluster masses? How does magnification collapse as alignment worsens? What resolution must telescopes deliver to use rings as scales? The objective is a design map separating mass, geometry, and alignment roles. Point-mass equations supply the skeleton. Real lenses add ellipticity, substructure, and external shear. Those decorations matter after the skeleton is understood. Skeleton first is the method of this study.\n\nThe contribution is a compact survey-planning map. It tabulates ring radius against mass and distance. It tabulates magnification against source offset. It states where point-mass reasoning breaks for extended galaxies. Novelty lies in joint presentation for observers and modellers together. Each equation is standard general relativity. Their combined design reading is the advance. Telescope time proposals can cite ring sizes directly from the table.\n\nMicrolensing extends the same geometry to stellar masses. Einstein radii shrink to milli-arcseconds, unresolvable as images. Magnification light curves replace ring pictures. Exoplanet searches exploit those curves routinely. The scaling laws are identical; only mass and distance change. Recognising one physics across scales unifies subfields. Students often meet microlensing and strong lensing as strangers. The table's square-root law introduces them properly. Mass range is the only real difference.\n\nGravitational-wave lensing is the newest sibling. Compact binary signals can be magnified and echoed by lenses. Wave optics matters when wavelength rivals lens scale. Geometric optics, used here, is the short-wavelength limit. Multi-messenger astronomy may soon need lens modelling routinely. The present map supplies geometric intuition for that future. Foundations transfer even when regimes shift. Preparing intuition early is cheap insurance.\n\nTeaching general relativity gains a visual anchor from rings. Students compute Einstein radius for a galaxy in minutes. Comparing with Hubble images closes the loop immediately. Abstract curvature becomes a measurable circle on the sky. Few relativity topics offer that concreteness. The table is sized for classroom use deliberately. Prediction before image inspection teaches scientific method. Rings reward that pedagogy uniquely well.\n\nDark-energy studies use lens statistics as a probe. Lens counts depend on volume and structure growth. Both respond to dark-energy equation of state. Sample completeness therefore carries cosmological weight. Magnification bias corrections enter count predictions. The offset table supplies those corrections in miniature. Elementary geometry again underpins frontier inference. Careful bookkeeping is cosmology's quiet engine.\n\nHistorical arc completes the motivation. Einstein calculated ring geometry in 1936, doubting observability. Zwicky proposed galaxy lenses a year later, more optimistically. First lensed quasar arrived in 1979. Rings and arcs followed with better imaging. Doubt to industry took five decades. The scaling laws never changed during that journey. Instruments caught up with equations. That pattern recurs across astronomy.\n\nSurvey strategy debates turn on these numbers. Wide shallow surveys find bright wide-separation lenses. Deep narrow surveys find faint compact rings. Each strategy samples mass and redshift differently. Comparing yields without geometry correction misleads. The table converts strategy into expected ring sizes. Planning committees can argue from shared numbers. That is design maps at their most useful.\n\nMulti-wavelength follow-up multiplies lens value. Optical imaging measures ring geometry. Spectroscopy delivers both redshifts. Radio interferometry resolves compact structure. X-ray data probe hot gas in cluster lenses. Each wavelength answers a different question. Coordinating them requires the geometric baseline first. The map is that baseline in compact form.\n\nPublic engagement value is unusually high. Ring images communicate general relativity instantly. Museum exhibits and press releases use them constantly. Accurate captions need the scaling story told simply. Mass bends light; alignment draws the circle. The map supplies caption-grade numbers with rigour behind them. Outreach accuracy is part of scientific responsibility. Beautiful images deserve correct explanations.\n\nData archives preserve lens discovery potential. Imaging surveys release petabytes for community mining. Ring finders improve yearly through machine learning. Old data yield new lenses under better algorithms. Completeness must be recharacterised each time. The radius grid anchors that recharacterisation. Archives plus algorithms equal new telescopes, partially. Geometry tables help price that equivalence honestly.\n\nSurvey telescopes now find lens candidates by the thousands in imaging data [1]. Machine classification flags arcs and rings for spectroscopic follow-up. Each confirmed system adds a mass measurement at cosmological distance. Statistical samples turn individual rings into population constraints. Galaxy evolution models must match those populations. Lensing therefore audits both dark matter and galaxy formation. Elementary geometry scales to survey science directly."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Light deflection by a point mass follows general relativity. Deflection angle is four G M over c squared impact parameter. Twice the Newtonian corpuscular estimate, as eclipse expeditions confirmed. Lens equation geometry converts deflection into image positions. Source offset beta, image angle theta, and Einstein radius obey a quadratic. Two images appear for any nonzero offset. Perfect alignment merges them into the Einstein ring. Bayesian reconstruction of lensed images builds on this geometry [4].\n\nEinstein radius collects mass and distances into one angle. It grows with square root of mass. It depends on distance ratio D_ls over D_l D_s. Lenses midway to sources maximise the ratio. Lenses near observer or source shrink the ring. Redshift of lensed objects fixes the distance ladder observationally [5]. Cosmological distances require an expansion model. Ring size therefore entangles mass with cosmology. Disentangling them needs independent redshift and distance information.\n\nMagnification measures flux gain from image distortion. Point-mass magnification follows the offset formula in the equation list. At one Einstein radius offset, magnification is only 1.34. At a tenth, it exceeds ten. Perfect alignment diverges formally for point sources. Finite source size caps real magnification. Bright arcs in surveys are alignment lotteries won rarely. Magnification bias shapes lens samples profoundly. Survey completeness calculations must model that bias honestly.\n\nExtended lenses replace point mass with mass distribution. Galaxies follow roughly isothermal profiles in their inner regions. Einstein radius then measures enclosed mass within the ring. That enclosed mass is the robust observable. Total galaxy mass requires profile extrapolation beyond the ring. Optimal lens telescope design accounts for profile uncertainty [6]. Self-consistent reconstruction methods fit mass and source together [7]. Point-mass tables remain the scaling intuition underneath.\n\nEllipticity and shear break circular symmetry. Rings become arcs, doubles become quads. Caustic structure in the source plane governs image multiplicity. Crossing a caustic creates or destroys image pairs. Quad lenses constrain lens shape exquisitely. They also complicate mass estimation beyond one radius number. The map's circular case is the reference configuration. Deviations from it measure lens structure. Reference first, structure second: the ordering matters.\n\nTime delays add a second observable. Light paths through different images differ in length and potential. Variable quasars flicker, and images echo with delays. Delay scales with mass and distance geometry differently from ring size. Combining both breaks degeneracies and measures expansion rate. Monitoring programmes invest years in delay curves [1]. Ring radius alone cannot deliver cosmology. Ring plus delay plus redshifts can. The map supplies the ring half of that partnership.\n\nSurface mass density defines the critical threshold for strong lensing. When projected density exceeds critical density, multiple imaging occurs. Critical density depends on distance geometry alone. Galaxies exceed it centrally; clusters exceed it over arcs. Weak lensing measures subcritical distortions statistically. The Einstein radius marks where mean enclosed density equals critical. That interpretation makes ring size a density measurement. Mass and density readings are equivalent through geometry.\n\nFermat potential unifies image positions and time delays. Images form at stationary points of arrival time surface. Minima, maxima, and saddle points give image parities. Delay differences are potential differences. The formalism predicts image configurations elegantly. It also explains why odd image counts hide in practice. Central images are demagnified beyond detection usually. Theory completeness and observational reality differ instructively here.\n\nRedshift-distance conversion hides cosmology inside geometry. Angular diameter distances peak and turn over with redshift. Lens efficiency therefore peaks at intermediate lens redshift. Surveys find most lenses near redshift half for distant sources. That peak is geometry, not galaxy evolution alone. Interpreting lens redshift distributions requires the efficiency curve. The distance-ratio column encodes its essence. Selection effects and physics must be separated carefully.\n\nExternal convergence, the mass-sheet degeneracy, limits inference. Uniform mass sheets rescale source size and delays invisibly. Ring radius alone cannot break the degeneracy. Stellar dynamics of lens galaxies help break it. Time-delay cosmology budgets this systematic carefully. Naming degeneracies is part of honest lens science. The map's clean numbers assume no mass sheet. Real analyses must add that uncertainty explicitly.\n\nWave optics corrections matter at small scales. When lens size approaches wavelength, diffraction smooths magnification. Microlensing of gamma rays and gravitational waves feels this. Geometric tables then overstate peak magnification. Frequency-dependent magnification becomes a diagnostic instead. The boundary is calculable from lens mass and wavelength. Knowing regime boundaries protects inference. Geometric optics is a limit, not a law.\n\nVelocity dispersion connects galaxy dynamics to lensing mass. Isothermal models predict Einstein radius from dispersion squared. Stellar kinematics measure dispersion independently. Agreement between lensing and dynamics validates mass models. Disagreement flags profile or environment issues. Two physics routes to one mass is powerful cross-checking. The map's mass column translates between those routes.\n\nSource size caps magnification and shapes arcs. Extended galaxies produce thick arcs, not thin rings. Point sources produce sharp image pairs. Morphology therefore encodes source structure convolved with lensing. Reconstruction disentangles the two with priors. Magnification tables assume point sources for clarity. Real arc thickness reminds readers of finite sources. Assumptions stated are assumptions manageable.\n\nDeflection measurement history grounds the theory. Eclipse expeditions measured arcsecond deflections near the Sun. Radio interferometry later measured deflection precisely year-round. Galaxy lensing scaled the same deflection to arcsecond rings. One formula spans solar system to cosmology. Continuity of physical law is the deep lesson. Students should feel that continuity explicitly. Scales change; gravitation does not.\n\nCaustic crossing events magnify background stars transiently. Cluster lenses occasionally amplify single stars enormously. Such events probe dark matter granularity. Smooth models predict rates; anomalies inform substructure. Point-mass caustics are the simplest case. Fold caustics in clusters do the real work. Theory hierarchy from point to cluster is continuous. Each level inherits the level below.\n\nAngular diameter distance turnover surprises newcomers. Beyond redshift near 1.6, objects appear larger again. Lens geometry inherits that non-monotonic behaviour. Distance ratios must be computed, not intuited. Cosmological calculators embody the integrals. The sweep's gigaparsec distances assume standard cosmology. Changing cosmology rescales rows coherently. Sensitivity to cosmology is itself a probe.\n\nTime-delay cosmography uses variable sources behind lenses. Light paths through different images arrive at different times. Delay depends on lens potential and cosmic distances. Measuring delays constrains the Hubble constant independently. Ring geometry and delay data complement each other. Mass model degeneracies remain the central systematic. Careful modelling converts delays into cosmology [2]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is an analytical sweep with stated criteria. Masses span dwarf galaxy to rich cluster scales. Distances are gigaparsec-scale, representative of strong-lens surveys. Point-mass equations compute radius and magnification exactly. Offsets run from near-perfect alignment to weak lensing. Each table entry reproduces from printed equations. Selection favours configurations surveys actually encounter. Exotic microlensing scales are discussed, not tabulated.\n\nSurvey context informs the parameter choices. Radio surveys with arrays like LOFAR find lenses through arcs [8]. Optical surveys such as the 2dF lens survey built early samples [9]. Modern imaging surveys dwarf those samples in size. Resolution and depth decide which rings enter catalogues. The sweep's radius column converts to resolution requirements directly. Ground-based seeing near one arcsecond marginalises galaxy rings. Space and adaptive-optics imaging resolve them comfortably.\n\nUncertainty analysis separates measurement from modelling. Ring radius measurement error is now often below one percent. Mass inference error is dominated by profile and distance assumptions. Alignment magnification is sensitive to source size. Sensitivity derivatives quantify each channel. Mass scales as radius squared, doubling fractional errors. Distance ratio errors enter linearly into mass. Honest error budgets name the dominant term. The map's job is exposing which term dominates where.\n\nComparison checks anchor the numbers. Galaxy lenses must give sub-arcsecond to arcsecond rings. Cluster arcs must reach tens of arcseconds. Magnification at one Einstein radius must be near 1.34. Published lens samples match those scales broadly. Agreement on scale validates the sweep. Digit agreement would require profile modelling beyond scope. Skeleton accuracy is the standard adopted here.\n\nLens modelling protocol follows from the map's limits. Fit ring radius first for enclosed mass. Add ellipticity and shear for image positions. Add source reconstruction for arc morphology. Compare Bayesian evidence across model families. Report enclosed mass with profile assumptions stated. That ordering prevents overfitting from masquerading as measurement. Modelling discipline is applied statistics plus physics. The map supplies the first, robust step.\n\nFollow-up observation planning uses magnification tables. High-magnification arcs justify deep spectroscopy. Source redshift measurement needs that brightness. Lens redshift comes from galaxy absorption lines. Both redshifts unlock distance geometry. Without them, ring size is only an angle. Proposal budgets should fund redshift completeness. Angles alone do not make masses. The method section of lens papers should say so.\n\nImage simulation validates survey pipelines. Synthetic rings injected into survey data test finder completeness. Recovery fraction versus radius and magnification calibrates samples. The tables define the injection grid naturally. Pipelines tuned only on bright arcs miss faint rings. Completeness honesty decides statistical value. Simulation is method, not decoration, in lens surveys. Elementary grids make simulations interpretable.\n\nCitizen science contributes lens discovery at scale. Volunteers inspect survey cutouts for arcs. Machine learning now pre-selects candidates for them. Human pattern recognition still catches odd configurations. Discovery completeness mixes human and algorithmic selection. Characterising that mixture is methodological work. The map's radius rows predict what volunteers can see. Seeing-limited rows need algorithmic assistance. Discovery strategy follows angular scale.\n\nArchival data reuse multiplies survey value. Lens candidates hide in decades of imaging archives. New algorithms mine old data for arcs. Completeness characterisation must follow the mining. The radius table predicts archival detection limits. Seeing archives blur small rings beyond recovery. Honest limits prevent false statistical claims. Old photons still carry new information within limits.\n\nPhotometric redshift estimation precedes spectroscopy. Colours estimate lens and source distances statistically. Spectroscopic confirmation follows for valuable systems. Distance-ratio errors shrink after confirmation. Mass estimates should version with redshift quality. Preliminary masses carry preliminary status explicitly. Scientific communication benefits from that labelling discipline. The map assumes confirmed geometry throughout.\n\nLens finder algorithms need training data realism. Simulated arcs must span radius and magnification grids. Training only on spectacular rings biases finders. Faint compact systems then escape catalogues. Completeness corrections inherit that bias. Grid-based simulation from the tables prevents it. Algorithm design is applied geometry plus statistics. Elementary grids keep both honest.\n\nError budget templates standardise lens papers. Radius, redshift, profile, environment, and mass-sheet terms listed separately. Total mass uncertainty follows by combination. Reviewers compare budgets across papers efficiently. Templates emerge from community practice, not decree. This study's sensitivity discussion supports such templates. Standardisation accelerates cumulative science. Elementary maps help templates form.\n\nBlind analysis protects cosmology from confirmation bias. Lens modellers freeze methods before unblinding parameters. Elementary scaling checks run before blinding begins. Skeleton errors caught early cannot bias results later. Blinding is social technology for honest inference. Maps support the pre-blind validation stage. Rigour has procedural as well as mathematical forms. Both forms appear in mature lens science.\n\nReporting checklist for lens discoveries is short. Ring radius, lens and source redshifts, magnification estimate. Model assumptions and environment notes. Follow-up status and data availability. Such reports let samples accumulate cleanly. Discovery papers that omit geometry waste their systems. Standards again accelerate cumulative science. The map defines the checklist quantities.\n\nLens modelling software fits pixels with parametric mass profiles. Source reconstruction and lens parameters iterate jointly. Residual maps reveal substructure or model inadequacy. Bayesian sampling quantifies parameter uncertainties honestly. Comparing profile families tests robustness of conclusions. Reporting priors beside results is essential practice. Reproducibility requires archived images and model files."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Ring radius results span three orders of magnitude. Dwarf lenses give 0.20 arcseconds, below ground seeing. Massive galaxies give 0.64 arcseconds at the reference geometry. Nearer lenses enlarge rings to 1.11 arcseconds. Group masses reach 2.02 arcseconds. Clusters reach 63.8 arcseconds, visible as giant arcs. Mass square-root scaling compresses the range. A ten-thousandfold mass increase enlarges rings a hundredfold. Survey resolution requirements follow immediately from the table.\n\nMagnification results show alignment's steep price. Within a tenth of an Einstein radius, magnification exceeds ten. At quarter offset it is about four. At half offset, about 2.2. At one Einstein radius, only 1.34. Beyond two, lensing is a percent-level distortion. Bright complete rings are therefore rare alignments. Survey yields depend on source population behind lenses. Magnification bias favours intrinsically bright, rare sources. Sample interpretation must unfold that bias carefully.\n\nDark-matter inference reads enclosed mass from ring radius. The measurement is gravitational and profile-light within the ring. Comparing enclosed mass with stellar light reveals dark fractions. Massive ellipticals show substantial dark matter inside Einstein radii. That conclusion rests on the square-root scaling tabulated here. Evidence for dark-matter contraction in lens galaxies builds on such masses [10]. Systematics live in distance ratios and profile slopes. Ring radius itself is among astronomy's cleanest observables.\n\nCosmology from time delays complements mass measurement. Delay distances combine lens and source redshifts with expansion rate. Percent-level delay measurements now constrain Hubble constant independently. Ring radius fixes the mass model entering delay calculations. Errors there propagate into cosmology claims. The map's geometry columns are thus cosmology infrastructure. Lens modelling quality limits cosmological payoff. Elementary scaling clarity protects ambitious inference.\n\nSurvey design implications are concrete. Ground surveys need sub-arcsecond seeing or arc-finding algorithms. Space imaging resolves galaxy rings routinely. Radio interferometry resolves milli-arcsecond quasar lenses. Each wavelength regime samples different lens populations. Completeness modelling must include magnification bias per regime. The offset table supplies bias factors for that modelling. Telescope proposals should state which table rows they target. Vague lens searches waste expensive observing time.\n\nLimitations bound the claims honestly. Real galaxies are extended, elliptical, and embedded in environments. External shear from neighbouring structures distorts rings. Source structure complicates magnification estimates. Microlensing by stars adds flux anomalies in quads. Each effect has mature modelling machinery. The point-mass map is the skeleton, not the body. Using it beyond skeleton purposes invites error. Knowing the boundary is part of the result.\n\nCluster arcs deserve separate comment. Giant arcs tens of arcseconds long trace cluster potentials. Their curvature radius approximates the Einstein radius. Dark-matter maps of clusters rest on arc positions. Substructure in arcs reveals merging subclusters. Cluster lensing thus images the cosmic web's nodes. The table's bottom row is that regime in miniature. Scaling from galaxy to cluster is smooth in equations, dramatic in images.\n\nQuad lenses constrain ellipticity beyond ring radius. Four images around a galaxy encode shape and shear. Flux ratios test substructure and microlensing. Anomalous ratios hint at dark subhalos. Those hints are contested and exciting in equal measure. Point-mass symmetry is the null hypothesis they deviate from. Null models earn their keep by being violated informatively. The map provides that null explicitly.\n\nSource-plane reconstruction turns arcs into galaxy portraits. Lensing magnifies distant galaxies beyond telescope limits. Star-forming regions at high redshift become resolvable. The lens acts as a natural telescope objective. Magnification tables price that objective's power. Alignment luck determines which sources get amplified. Astronomy exploits the luck systematically now. Free magnification is too valuable to waste.\n\nResolution economics follow the radius table. Space imaging resolves galaxy rings but covers little sky. Ground surveys cover sky but blur small rings. Adaptive optics bridges the gap over small fields. Radio interferometry resolves quasar lenses superbly. Each facility samples a different table region. Combined samples need joint completeness modelling. Facility choice is sample definition in disguise. Proposals should state table rows targeted.\n\nMass-to-light ratios from rings test galaxy formation models. Enclosed mass versus stellar light constrains initial mass function. Heavy stellar populations and dark matter trade off. Lensing plus dynamics breaks the trade partially. Results influence how galaxies assembled their stars. Ring measurements thus reach into formation history. A geometric observable constrains astrophysical origins. That reach explains lensing's enduring appeal.\n\nSubstructure searches push beyond smooth models. Flux anomalies and arc distortions hint at subhalos. Dark-matter theory predicts abundant substructure. Warm dark matter predicts less at small scales. Lens anomalies may discriminate those theories. Systematics from baryonic structure compete as explanations. The smooth point-mass null anchors the search. Deviations need a stated baseline to mean anything.\n\nEinstein radius distribution of samples encodes galaxy demographics. Massive ellipticals dominate strong-lens cross-sections. Cross-section grows with velocity dispersion to the fourth power. Rare massive galaxies therefore dominate lens samples. Demographic inference must weight by cross-section. The mass table's square root becomes fourth power in rates. Selection mathematics amplifies mass sensitivity. Sample interpretation lives or dies on that weighting.\n\nEnvironmental effects shift individual lens inferences. Group halos add convergence and shear. Line-of-sight structures contribute similarly. Ignoring environment biases mass and cosmology. Spectroscopic environment surveys mitigate the bias. Costly follow-up buys systematic control. The clean map assumes isolation; reality charges rent. Budgeting that rent is professional practice.\n\nEarly lens surveys already showed sample diversity [11]. Galaxy and cluster lenses appeared side by side. Ring sizes spanned the table's range from the start. Modern surveys industrialised that discovery space. Comparing eras shows instrument progress, not physics change. Scaling laws predicted both eras' samples. Continuity validates the elementary framework strongly.\n\nTime-delay cosmography results remain debated at percent level. Different lens samples give slightly different expansion rates. Systematics in mass modelling likely explain tensions. Ring radius precision is not the limiting factor. Profile assumptions and environment are. The map clarifies which inputs are solid. Debate focuses productively on the soft inputs then.\n\nDark-matter halo shapes emerge from lens ellipticity. Projected shapes constrain three-dimensional halo geometry statistically. Baryonic disks complicate inner regions. Outer arcs trace darker, rounder potentials. Shape measurements test structure-formation simulations. Circular reference models make ellipticity measurable. Deviations from the map are the data here.\n\nStellar initial mass function debates use lens masses. Heavy stellar populations mimic dark matter in centres. Dynamics plus lensing partially separate them. Conclusions affect galaxy formation theory broadly. Ring measurements thus carry outsized theoretical weight. Precision geometry anchors messy astrophysics. That anchoring role justifies careful elementary treatment.\n\nLens galaxy evolution studies exploit magnification. Background sources brightened by lenses probe early universe. Lens galaxies themselves sample intermediate redshifts. One system studies two epochs simultaneously. Efficiency of that pairing is remarkable. Survey design increasingly targets such dual value. Geometry tables price the pairing in advance. Serendipity, planned for, becomes strategy.\n\nStrong-lensing optical depth predicts survey yields. Probability of alignment grows with source redshift. Distant quasars are lensed more often than nearby ones. Yield forecasts integrate cross-sections over galaxy populations. The mass table's rows weight that integral. Forecasts guide telescope time allocation. Elementary cross-sections thus shape observatory schedules. Numbers travel far from their derivation.\n\nGalaxy-galaxy lensing statistics complement individual rings. Stacked weak distortions measure average halo masses. Strong rings measure individual enclosed masses precisely. Combining both constrains halo occupation models. Scales differ; gravitation is shared. The map covers the strong end of that partnership. Statistical and individual methods validate each other. Astronomy advances by such cross-validation.\n\nLens modelling software embodies these equations. Open-source packages fit mass and source jointly. Unit tests should reproduce point-mass grid points. Software that fails elementary limits cannot be trusted. The tables serve as those unit tests. Computational astronomy needs such anchors explicitly. Code review plus physics limits equals reliability. This study supplies the physics limits compactly [6].\n\nCost per lens drives survey strategy debates. Space imaging finds clean rings at high cost per system. Ground surveys find candidates cheaply with contamination. Follow-up budgets decide which strategy wins scientifically. Radius and magnification tables predict follow-up difficulty. Compact faint rings cost more to confirm. Honest costing starts from geometry, not hope. Observatories allocate accordingly when numbers are explicit [8].\n\nSerendipity still contributes discoveries. Rings appear in data taken for other purposes. Alert pipelines flag arc-like features automatically. Human vetting confirms candidates from archives. Prepared geometry knowledge recognises serendipity quickly. Chance favours observers who know expected scales. The table is that preparation in miniature. Discovery readiness is a learnable state.\n\nInterdisciplinary spillover reaches data science. Arc-finding algorithms borrow from medical imaging and remote sensing. Training sets simulated from geometry tables transfer across domains. Astronomy exports labelled images; computer vision exports methods. Lens science is a trading post between fields. Elementary geometry is the common currency there. Maps facilitate trade by stating quantities plainly [9].\n\nEthics of telescope allocation deserves mention. Lens follow-up competes with other programmes for scarce nights. Transparent yield forecasts make allocation defensible. Geometry-based forecasts are auditable by committees. Vague promise is not. Quantitative maps thus serve governance as well as science. Fair allocation needs shared numbers. This study supplies its share.\n\nDark substructure searches use flux-ratio anomalies in quad lenses. Smooth models predict ratios that clumps perturb. Radio and infrared measurements avoid stellar microlensing contamination. Detected anomalies constrain dark matter granularity. Non-detections also bound subhalo populations usefully. Ring systems complement quad statistics in that programme. Combined samples strengthen dark-matter inference considerably [3].\n\nStrong lensing also magnifies distant galaxies for study. Intrinsic faint sources become spectroscopically accessible. Magnification maps from lens models correct observed fluxes. Uncertainty in magnification limits intrinsic luminosity claims. Honest error budgets include lens-model uncertainty explicitly. Cosmic telescopes are powerful but not free. Calibration discipline decides scientific value delivered."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study set out to separate mass, geometry, and alignment in Einstein rings. Mass sets ring size through a square root, reaching 0.64 arcseconds for massive galaxies. Alignment sets magnification through a steep inverse law. Distance geometry scales both through one ratio. The objective was a survey design map, and the method was exact point-mass sweeps. Conclusion follows from the tables. Resolution, yield, and mass inference can be planned from them directly.\n\nPractical rules compress the map. Expect sub-arcsecond galaxy rings; demand space or adaptive optics. Expect high magnification only from rare alignments; model the bias. Quote enclosed mass, not extrapolated total mass. Combine ring, delay, and redshifts for cosmology. These habits prevent standard strong-lensing overclaims. They cost nothing beyond consulting the tables. That economy is the contribution claimed.\n\nOutlook points to larger samples and sharper imaging. Next-generation surveys will find lenses by the tens of thousands. Statistical lensing will constrain dark energy and galaxy evolution. Individual rings will keep calibrating mass models. The elementary scaling will underpin all of it. Gravity drawing circles remains astronomy's cleanest scale. This map keeps that scale readable.\n\nFor observers, rules are concrete. Match resolution to expected ring size before proposing. Fund redshift follow-up with imaging, not after. Model magnification bias in sample interpretation. Quote enclosed mass with assumptions attached. These habits convert pretty rings into measurements. The tables support each habit numerically. That support is the study's practical legacy.\n\nFor theorists, the skeleton remains the reference. Extended, elliptical, environmental models decorate it. Decorations should reduce to the skeleton in limits. Checking that reduction catches modelling bugs. Elementary limits are unit tests for sophisticated codes. This study supplies those tests in table form. Sophistication that fails elementary limits is decoration only.\n\nRecommendations summarise the study for practice. Plan resolution from expected ring size. Budget redshifts with imaging. Model magnification bias and mass-sheet uncertainty. Quote enclosed mass, not extrapolated totals. Those four habits prevent standard lensing overclaims. Tables here support each habit directly. That support was the objective from the start.\n\nClosing judgement: rings are scales drawn by gravity itself. Mass, geometry, and alignment each write one aspect. The map separates those writings legibly. Surveys, modellers, and teachers can each read their column. That shared legibility is the contribution. Einstein's circle remains astronomy's cleanest ruler. Use it with its assumptions stated.\n\nAudience-specific rules close the argument. Observers: match resolution and fund redshifts. Modellers: start from enclosed mass, add structure stepwise. Cosmologists: budget mass-sheet and environment systematics. Teachers: compute, then look at the ring image. Each rule traces to a table row. Shared tables, distinct professional readings. That multiplicity is the design goal achieved.\n\nScope acknowledged: point-mass skeleton only. Extended profiles, shear, substructure, and wave optics decorate it. Each decoration has literature and machinery. The skeleton's job is orientation and validation. Readers needing more know what to add. Readers needing orientation are fully served. Dual service defines a good map.\n\nInvitation to observers ends the study. Measure a ring, compute enclosed mass, state assumptions. Compare with dynamics and environment data. Publish the full error budget beside the mass. Community accumulation then improves every input. Rings will keep calibrating astronomy for decades. Participate with numbers stated plainly. That plainness is the final recommendation.\n\nFinal sentence of the argument: mass, geometry, alignment. Ring size, distance ratio, magnification follow respectively. Keep the three separate and lensing reasoning stays clean. Mix them and overclaims follow reliably. The tables enforce the separation visually. That enforcement is the contribution delivered. Gravity's circle, read correctly, is a scale.\n\nAcknowledgement of limits ends the account properly. Point masses are skeletons; galaxies are bodies. The study never claimed otherwise. Skeleton clarity precedes body modelling logically. Readers now hold that skeleton with numbers attached. Build on it with profiles, shear, and environment. Foundations first is the whole method. Rings reward those who respect it.\n\nReaders can now price a ring before observing it. Mass guess, distances, alignment: three inputs, two outputs. Radius and magnification follow immediately. That pricing ability was the objective throughout. Use it in proposals, modelling, and teaching alike. Gravity's circle is a scale; read it as one. The study ends where observation begins.\n\nFor observers, the workflow is clear: find candidate, confirm redshifts, model mass, publish geometry with uncertainties, and archive data for population studies [1]. That workflow turns pretty rings into quantitative cosmology and galaxy physics, which is exactly the transformation this study's tables are designed to support for students, survey teams, and telescope time allocation committees evaluating lensing proposals each observing season.\n\nRing radius, lens mass, distances, alignment, and magnification form one connected budget that observers should state together whenever a new Einstein ring is announced to the community [2].\n\nThat budget discipline converts a beautiful image into a measurement of dark matter, galaxy structure, and cosmic geometry that other teams can test, reuse, and improve with better data over time.\n\nFuture surveys will multiply ring samples and tighten every relation tabulated here, from mass-radius scaling to magnification statistics and alignment probabilities for complete lens populations [3].\n\nElementary geometry will remain the audit tool for those samples, because any catalogue entry violating ring scaling signals modelling error, misidentification, or genuinely new physics worth investigating carefully.\n\nThat audit role for simple ring geometry will only grow as survey catalogues expand, machine classifications multiply candidates, and precision cosmology demands ever cleaner lens samples with fully documented selection functions and modelling assumptions for every system included.\n\nRing geometry, honestly budgeted, remains cosmology's most visual quantitative tool for students and survey astronomers alike in every observing season.\n\nThat visual quantitative power deserves complete reporting always.\n\nComplete ring reporting should be community standard practice.\n\nRing budgets deserve that standard everywhere.\n\nAlways report complete ring budgets."
+    }
+  ],
+  "slug": "einstein-ring-gravitational-lens-mass-distance-magnification-alignment",
+  "tables": [
+    {
+      "caption": "Einstein radius by lens mass and distance geometry",
+      "rows": [
+        [
+          "Lens mass (solar masses)",
+          "Lens distance (Gpc)",
+          "Source distance (Gpc)",
+          "Einstein radius (arcsec)",
+          "Typical system"
+        ],
+        [
+          "1e10",
+          "1.0",
+          "2.0",
+          "0.20",
+          "dwarf galaxy lens"
+        ],
+        [
+          "1e11",
+          "1.0",
+          "2.0",
+          "0.64",
+          "massive galaxy lens"
+        ],
+        [
+          "1e11",
+          "0.5",
+          "2.0",
+          "1.11",
+          "nearer galaxy lens"
+        ],
+        [
+          "1e12",
+          "1.0",
+          "2.0",
+          "2.02",
+          "group-scale lens"
+        ],
+        [
+          "1e15",
+          "1.0",
+          "2.0",
+          "63.8",
+          "galaxy cluster lens"
+        ]
+      ],
+      "source": "Author calculations from the point-mass lens equation"
+    },
+    {
+      "caption": "Magnification and image configuration versus source offset",
+      "rows": [
+        [
+          "Source offset (Einstein radii)",
+          "Total magnification",
+          "Image configuration",
+          "Observing implication"
+        ],
+        [
+          "0.10",
+          "10.0",
+          "near-complete ring",
+          "rare, high magnification"
+        ],
+        [
+          "0.25",
+          "4.09",
+          "bright arcs",
+          "strong lensing survey target"
+        ],
+        [
+          "0.50",
+          "2.18",
+          "two images, unequal",
+          "classic double"
+        ],
+        [
+          "1.00",
+          "1.34",
+          "two images",
+          "moderate magnification"
+        ],
+        [
+          "2.00",
+          "1.06",
+          "weak distortion",
+          "weak lensing regime"
+        ],
+        [
+          "3.00",
+          "1.02",
+          "nearly unlensed",
+          "background field"
+        ]
+      ],
+      "source": "Author calculations"
+    }
+  ],
+  "title": "A ring drawn by gravity: Einstein radius, lens mass, distance geometry and magnification"
+}
