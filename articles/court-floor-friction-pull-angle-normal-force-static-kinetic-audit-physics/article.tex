@@ -1,0 +1,238 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Physics (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-QBCbqZDrZABl
+% Published: 29 December 2026, 16:40 UTC (GMT) (2026-12-29T16:40:51Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHYSICS}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Pull Angle and Normal Force in Court Floor Friction: Static and Kinetic Coefficient Audit},pdfauthor={Dragonfly Journal of Physics},
+  pdfsubject={Dragonfly Journal of Physics},pdfkeywords={court floor friction, pull angle, normal force, static friction coefficient, kinetic friction, measurement uncertainty}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHYSICS\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Pull Angle and Normal Force in Court Floor Friction: Static and Kinetic Coefficient Audit\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 16:40 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}Physics\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+Pulling a block with a spring scale looks like the simplest friction measurement in physics. The objective of this article is to audit the pull angle error hidden inside that court floor friction test. The method is a declared invented composite scenario. A 2.00 kilogram block is pulled across polished concrete, painted acrylic and varnished wood. Each floor receives a different upward pull angle, and static and kinetic forces are corrected for the reduced normal force. The results show that dividing the scale reading by the weight underestimates every coefficient. Static values rise from 0.601, 0.693 and 0.556 to 0.703, 0.792 and 0.658 after correction. Kinetic values rise by about eleven percent on all three court surfaces. Repeat scatter stays near 0.005, far below the systematic angle bias of 0.06 to 0.10. The conclusion is that pull angle, normal force and steady speed must be reported with every court floor friction coefficient. Without those details, a precise looking ranking can still be physically wrong.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} court floor friction, pull angle, normal force, static friction coefficient, kinetic friction, measurement uncertainty}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-QBCbqZDrZABl} (\url{https://andradepsa.github.io/dragonfly-physics/articles/court-floor-friction-pull-angle-normal-force-static-kinetic-audit-physics/})\\[3pt]
+\textbf{Published:} 29 December 2026, 16:40 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Pull Angle and Normal Force in Court Floor Friction: Static and Kinetic Coefficient Audit. Dragonfly Journal of Physics. Published 29 December 2026, 16:40 UTC (GMT). \texttt{Dragonfly-QBCbqZDrZABl}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A block, a spring scale and a smooth floor seem to offer friction without complications. Students pull until the block slips, read the largest force, and divide by the weight. They then pull again at steady speed and repeat the same division for kinetic friction. The procedure fits one lesson, needs cheap equipment, and produces a tidy ranking of surfaces. Yet the tidy ranking hides a geometric problem. Nobody pulls exactly horizontally for long. Hands rise, strings slope upward, and the scale itself tilts while the reader watches the dial. That small slope changes both sides of the friction ratio at once.
+
+The problem matters because the coefficient of friction is a ratio, not a force. Introductory treatments define limiting static friction through the normal force, not through the weight alone \cite{ref1}. Weight and normal force coincide only when no other vertical force acts. An upward pull supplies exactly such a vertical force. It lifts part of the load off the floor while contributing only its horizontal component against friction. Dividing the whole scale reading by the full weight therefore mixes two errors. The numerator is too large for the horizontal balance, and the denominator is too large for the contact load. Both mistakes push the reported coefficient downward.
+
+Court floors make the issue concrete rather than abstract. A school sports hall may contain polished concrete near the entrance, painted acrylic on the playing area, and varnished wood in an older annex. Players feel these surfaces through shoes, but a classroom block test strips away footwear, sweat, dust and turning movements. What remains is a controlled comparison of material pairs under one declared load. Such a comparison is useful only if the pulling geometry is controlled as carefully as the surfaces themselves. Otherwise the experiment compares hand posture as much as floor material.
+
+The research question is therefore precise. How large is the bias when the pull angle is ignored, and can that bias rival the differences between court floors? A second question follows for teaching practice. What minimum reporting protocol makes a simple pull test defensible without turning it into a tribology laboratory? These questions connect a school experiment to the older physics of real contact area \cite{ref2}. They also connect it to modern contact mechanics, where load, roughness and material response jointly shape friction \cite{ref3}.
+
+This article makes a novel contribution by auditing the angle correction as a systematic effect with declared numbers. The contribution is not a new friction law. It is a transparent error budget showing that repeatability can look excellent while accuracy remains poor. Five repeated pulls may agree within a few thousandths, yet every value may sit far from the corrected coefficient. That distinction between precision and accuracy is the central lesson. It is also the reason a single coefficient, quoted without geometry, deserves suspicion.
+
+The audit uses an invented composite scenario, declared openly rather than disguised as field data. Three court floors receive different pull angles, as often happens when different students pull on different surfaces. Static peak forces and steady kinetic forces are stated before any correction is applied. Every coefficient can then be recomputed from the equations, tables and inputs given here. No real hall was measured, and no claim is made about a named product or venue. The numbers are teaching constructions chosen to expose the geometry.
+
+Two warnings frame the whole analysis. First, a friction coefficient belongs to a pair of surfaces under stated conditions. It is not a permanent property stamped onto concrete, acrylic or wood. Second, correcting the angle does not rescue a badly performed pull. Jerking, acceleration, tipping, dust and a swinging scale each introduce separate errors. The correction derived here handles one well defined effect. Its value lies in showing how large that one effect can be, even before the messier effects enter.
+
+The stakes extend beyond one school hall. Maintenance teams choose cleaning products, resurfacing schedules and shoe rules partly from grip impressions. A biased block test cannot settle those decisions, but it can teach the habit of asking what was actually measured. Players also adapt their movement to expected traction, braking earlier on surfaces they distrust. Expectation and physics interact, yet only the physics can be audited with a scale and a protractor. Keeping that boundary clear protects both the experiment and the people who might use its result. A coefficient with stated geometry invites checking. A bare coefficient invites overconfidence, and overconfidence on a court floor can become a fall.
+
+One more distinction prevents a common misreading of the audit. Correcting the angle does not claim that the corrected coefficient is the true grip of a shoe on that floor. Shoes deform, tread patterns channel dust and moisture, and players load the surface dynamically. The block test answers a narrower question about a stated material pair under a stated load. Narrow questions are valuable when their limits stay visible. Trouble begins when a narrow answer is stretched into a general claim about safety or performance. This article keeps the narrow question in focus and treats wider claims as separate investigations.
+
+\section{Theoretical Background}
+The elementary model begins with two surfaces pressed together by a normal force. Static friction adjusts to match an applied tangential force up to a limiting value. That limit is written as the product of a static coefficient and the normal force \cite{ref1}. Once sliding begins, kinetic friction is often modelled as a second coefficient times the same normal force. The model is deliberately spare. It says nothing about why the coefficients take their values, how they vary with speed, or how contamination changes them. Its strength is bookkeeping. Forces must balance, components must be resolved, and the normal force must be found rather than assumed.
+
+Real contact explains why the spare model works as often as it does. Apparently flat solids touch only at scattered asperities, so the real contact area is far below the visible footprint \cite{ref2}. Increasing the load flattens or multiplies those contacts. The area carrying shear therefore grows with load, which supports an approximately proportional friction force. This picture also explains why apparent area can mislead intuition. A wider block spreads the same load over more nominal area without necessarily changing the total real contact very much. Edge effects, pressure distribution and material deformation can still matter in careful work \cite{ref3}.
+
+Rubber and polymer surfaces add viscoelastic behaviour to that contact picture. Persson developed a multiscale theory linking rubber friction, roughness spectra and contact mechanics \cite{ref4}. In that framework, deformation losses across many length scales contribute to sliding resistance. A painted acrylic court and a rubber soled block therefore need not obey a single constant coefficient over all loads and speeds. The classroom model remains useful as a local approximation. It becomes misleading only when its coefficient is treated as universal, detached from load, speed, temperature and surface history.
+
+Recent work on the classical laws reinforces the same caution. Kalin and Jan evaluated Amontons and Coulomb descriptions against measured real contact area \cite{ref5}. Their analysis shows where a one parameter description suffices and where an adhesive term becomes necessary. For a two kilogram block on a court floor, loads are far above the nanoscale regime where adhesion dominates. Even so, the lesson transfers. A coefficient summarises a contact system; it does not abolish the system. Reporting the conditions is part of reporting the result.
+
+Sports surface research shows how strongly test geometry can shape traction values. Clarke and colleagues measured dynamic traction at the shoe surface interface in tennis under varied normal loads and roughness \cite{ref6}. Their device controlled loading because traction comparisons at a single load can mislead. Chapman and colleagues likewise dragged court shoes across floor surfaces and recorded vertical and horizontal forces separately \cite{ref7}. That separation is exactly what the naive school calculation fails to do. A scale reading alone does not state how much force pressed the surfaces together.
+
+Contact area and pressure add further structure to shoe court interaction. Ura, Carré and Dominguez-Caballero examined how contact area, pressure and available friction relate in tennis \cite{ref8}. Their work warns against reading a friction ratio as a pure material constant. Pressure changes as load changes, and the contact patch grows in a nonlinear way. A rigid block simplifies those effects but does not erase them. Its base may rock, its leading edge may dig in, and its pressure distribution may shift during the pull.
+
+The geometry of an angled pull can now be stated cleanly. Let the scale exert force F at angle theta above the horizontal. The horizontal component is F cos theta, and the vertical component is F sin theta. Vertical balance gives the normal force as mg minus F sin theta, provided the block stays on the floor. At impending slip, horizontal balance gives F cos theta equal to the static coefficient times that reduced normal force. Solving for the coefficient yields F cos theta divided by mg minus F sin theta. The naive estimate F divided by mg is recovered only at theta equal to zero.
+
+The same algebra governs steady sliding when acceleration is negligible. Kinetic friction then balances the horizontal component, while the normal force remains reduced by the upward component. If the block accelerates, an inertial term must enter the horizontal balance. Ignoring acceleration during a hurried pull creates a second bias, distinct from the angle bias. The two effects can also cancel by accident, producing a plausible number for the wrong reason. Accident is not a method.
+
+An optimal pull angle also follows from the algebra. For a given coefficient, the required scale force is minimised when tan theta equals that coefficient. A grippy surface therefore needs a smaller force when pulled upward at a substantial angle. This fact surprises students who expect horizontal pulling to be best in every sense. Horizontal pulling is best for simple interpretation, because the correction vanishes. Angled pulling can be best for reducing force, but only when the angle is measured and used. Confusing those two meanings of best is a quiet source of error.
+
+Static and kinetic coefficients also answer different practical questions. The static value estimates the tangential force needed to start sliding from rest under the stated load. The kinetic value estimates resistance once sliding is established at the stated speed. A player planting a foot cares first about avoiding the start of a slip. A player already sliding cares about how quickly the slide decays. Mixing peak force with steady force therefore confuses two regimes. The peak may also contain a brief inertial spike if the pull starts abruptly. Slow loading protects the static reading, while steady motion protects the kinetic reading. Each regime needs its own discipline, and the report should never merge them into one unnamed coefficient \cite{ref1}.
+
+Load dependence deserves one more caution. Doubling the block mass doubles the weight, but it need not exactly double every friction force. Contact pressure, asperity deformation and surface damage can shift the ratio \cite{ref3}. Polymer coatings may creep under sustained load, changing contact area during a slow pull. Wood varnish may polish along a repeatedly used lane, so later trials meet a different surface from earlier ones. Randomising trial order across floors reduces the chance that wear masquerades as a material difference. Recording trial order costs nothing and preserves that diagnostic information. Good experimental design often looks like bookkeeping until the day it saves an interpretation.
+
+\section{Approach}
+The approach is a declared composite audit with fully stated inputs. The block mass is 2.00 kilograms, so its weight is 19.62 newtons using g equal to 9.81 metres per second squared. Its base is 0.20 metres long, and the string attaches 0.05 metres above the floor. Three invented court surfaces are compared under the same block. Polished concrete is pulled at 18 degrees, painted acrylic at 12 degrees, and varnished wood at 25 degrees. Those differing angles imitate a common classroom flaw. Each surface is tested by a different student, and nobody records the posture of the pull.
+
+Static peak forces are declared as 11.8 newtons on concrete, 13.6 newtons on acrylic, and 10.9 newtons on wood. Steady kinetic forces are declared as 9.4, 11.2 and 8.7 newtons on the same three surfaces. Five invented kinetic repeats are also specified for each floor. Concrete repeats are 9.2, 9.4, 9.5, 9.3 and 9.6 newtons. Acrylic repeats are 11.0, 11.2, 11.3, 11.1 and 11.4 newtons. Wood repeats are 8.5, 8.7, 8.8, 8.6 and 8.9 newtons. Each repeat set is centred on its declared steady force, which keeps the arithmetic easy to check.
+
+The protocol implied by the audit has explicit selection criteria. A static trial counts only when the force rises smoothly to a clear peak before slip. A kinetic trial counts only during a visibly steady middle portion of the slide. Starts, stops, jerks and collisions with floor markings are exclusion criteria, not data. The sample for repeatability is five kinetic pulls per surface. The analysis compares three estimators for every surface. Those estimators are the naive ratio, the angle corrected coefficient, and the repeat mean with its standard error.
+
+Surface preparation belongs in the protocol even though the numbers are invented. Dust should be brushed from the test lane before each surface is tested. The same block face should meet every floor, because changing the face changes the material pair. Pull direction should follow the same lane orientation, since painted lines and wood grain can introduce direction dependence. Goff and colleagues showed that contact area ratio can alter sliding behaviour on a tennis hard court \cite{ref9}. A block test cannot copy shoe tread physics, but it can avoid needless variation. Consistency is the cheapest form of control.
+
+Video offers a practical check on angle and steadiness. Jesus and Sasaki used low cost video analysis to measure kinetic and rolling friction coefficients in a teaching experiment \cite{ref10}. A phone camera placed side on can freeze the string angle at the instant of slip. It can also reveal whether the block accelerated during the supposed steady phase. The camera does not need laboratory calibration for this auditing role. A protractor overlay and a floor reference line are enough to estimate theta within a few degrees. That estimate already removes most of the systematic bias.
+
+Uncertainty is treated following the standard guide to expression of uncertainty in measurement \cite{ref11}. Repeat scatter supplies a type A component through the standard error of the mean. Force resolution, angle estimation and mass tolerance supply type B components through sensitivity checks. Each input is varied one at a time while the others stay at their declared values. The resulting relative effects are combined in quadrature for an approximate standard uncertainty. Discrete blunders, such as reading the wrong scale division, are excluded from that combination. Blunders require detection and repetition, not statistical forgiveness.
+
+Three comparison checks guard the interpretation. First, corrected coefficients are converted into equivalent slip angles through the arctangent relation. Those angles can be compared with a tilting board test, where the coefficient equals the tangent of the slip angle. Second, the normal force shift is checked against tipping, using pull height and base length. Third, an acceleration scenario tests how a hurried kinetic pull would distort the result. Together these checks separate geometry, stability and dynamics. The method is therefore replicable with a block, a scale, a protractor and honest record keeping.
+
+Angle measurement needs a defined reference, because a tilted phone can invent degrees. The floor line in the video frame supplies that reference when the camera axis is perpendicular to the pull plane. A plumb line or door frame can check camera roll before trials begin. The string angle should be read at the peak force frame for static trials. For kinetic trials, the angle should be read across the steady middle interval, not at the first lurch. If the angle drifts by more than five degrees during a trial, that trial should be repeated. Such a rule is strict enough to matter and simple enough for students to apply without argument.
+
+The audit calculations use three significant figures for forces and coefficients. Extra digits would imply a precision that the declared inputs cannot support. Percentages are quoted to one decimal place for the same reason. Sensitivity checks vary one input at a time, which keeps cause and effect visible. Quadrature combination then assumes the remaining errors are independent. That assumption is reasonable for mass tolerance, angle estimation and scale resolution in this teaching scenario. It would fail if one miscalibrated scale supplied both mass and force readings. Naming the assumption lets a reader judge whether it fits a real classroom.
+
+\section{Development and Discussion}
+The results begin with a simple observation. Every naive coefficient is too small, and none of the corrections is negligible. On polished concrete at 18 degrees, the static coefficient rises from 0.601 to 0.703 after correction. On painted acrylic at 12 degrees, it rises from 0.693 to 0.792. On varnished wood at 25 degrees, it rises from 0.556 to 0.658. The relative increases are 16.8 percent, 14.3 percent and 18.4 percent respectively. A student reporting two decimal places would be wrong in the first decimal place on wood. That is not a rounding issue. It is a modelling error.
+
+Kinetic friction shows the same pattern at slightly smaller size. Concrete rises from 0.479 to 0.535, acrylic from 0.571 to 0.634, and wood from 0.443 to 0.495. The increases cluster near eleven percent because the kinetic forces are smaller, so the upward unloading is also smaller. This force dependence is itself instructive. The bias is not a fixed percentage that can be memorised and applied blindly. It grows with the ratio of pull force to weight and with the sine of the pull angle. Grippier surfaces, pulled harder at the same angle, suffer larger absolute distortion.
+
+The ranking of the three floors survives correction in this composite case. Acrylic remains grippiest, concrete remains in the middle, and wood remains smoothest. Survival of the ranking should not breed complacency. Ratios between surfaces change even when order does not. The naive static ratio of wood to acrylic is 0.802, while the corrected ratio is 0.831. A report claiming that wood offers eighty percent of acrylic grip would understate the corrected comparison by three percentage points. With closer surfaces or more unequal angles, the same mechanism could reverse an ordering entirely. Ranking robustness must be demonstrated, not assumed.
+
+Repeatability tells a deceptively comforting story. Corrected kinetic repeats on concrete average 0.535 with a standard deviation of 0.011. Acrylic averages 0.634 with a standard deviation of 0.010, and wood averages 0.495 with a standard deviation of 0.011. Standard errors of those means are all close to 0.005. By contrast, the angle corrections move kinetic coefficients by 0.052 to 0.063. The systematic shift is more than ten times the standard error. Five careful repeats therefore prove consistency of procedure, not correctness of interpretation. Evidence of precision must never be sold as evidence of accuracy.
+
+The normal force values explain where the missing grip went. During the static pull on wood, the upward component removes 4.61 newtons from the contact load. The normal force falls from 19.62 to 15.01 newtons, a reduction of about twenty three percent. Meanwhile only 9.88 newtons of the 10.9 newton reading acts horizontally. The naive calculation credits the floor with resisting the full reading while pressing with the full weight. Reality gives the floor less horizontal force to resist and less load to resist it with. Both corrections raise the inferred coefficient, and their combined effect exceeds either one alone.
+
+Sensitivity analysis shows which measurements deserve attention after correction. For the wood static case, a force error of 0.2 newtons changes the coefficient by about 2.4 percent. An angle error of three degrees changes it by roughly minus 1.1 to plus 0.9 percent. A mass error of 0.01 kilograms changes it by about 0.65 percent. Combining representative relative effects of 2.4, 1.0 and 0.65 percent in quadrature gives about 2.7 percent. The corrected wood value 0.658 then carries a standard uncertainty near 0.018. An expanded uncertainty with coverage factor two is about 0.035. That honest interval is wider than the repeat scatter, yet far narrower than the uncorrected bias.
+
+Force reading quality therefore matters more than protractor perfection. A spring scale swinging through half a newton destroys the benefit of knowing theta to one degree. Damping the pull, using a digital force sensor, or filming the dial can stabilise the reading. Suárez, Baccino and Martí used video based analysis to study the transition from slipping to rolling \cite{ref12}. The same habit of recording motion helps here. Video lets the reader identify the peak frame, the steady interval and the string angle from one record. Memory and shouted numbers cannot do that work reliably.
+
+Acceleration is the next hidden term. Suppose the acrylic kinetic pull accelerates the block at 0.30 metres per second squared. The inertial term is then 0.60 newtons, which must be subtracted from the horizontal component before equating it to friction. The inferred kinetic coefficient falls from 0.634 to about 0.599, a change of roughly five and a half percent. A student who pulls harder and harder through the measurement zone will overstate kinetic friction. A student who lets the block slow down will understate it. Steady speed is not a decorative instruction. It is the condition that deletes the acceleration term from the balance.
+
+Tipping provides a stability boundary for the whole method. With the string attached 0.05 metres above the floor, the wood static pull shifts the normal force resultant by about 0.033 metres. The half length of the base is 0.10 metres, so the block remains comfortably flat. Raising the attachment to 0.15 metres would shift the resultant by about 0.099 metres. That value sits at the edge of the base, where rocking and edge digging begin. A high pull point can therefore change the contact mechanics while also changing the angle. Low attachment is a design requirement, not a matter of taste.
+
+The equivalent slip angles offer an independent cross check. Corrected static coefficients of 0.703, 0.792 and 0.658 correspond to arctangent angles of 35.1, 38.4 and 33.3 degrees. A tilting board surfaced with each court material should release the block near those angles. Agreement within a few degrees would support the pull correction. Persistent disagreement would point to dust, edge effects, rate dependence or a misread peak force. Cross checks matter because each method fails differently. The pull test fails through geometry and dynamics, while the tilt test fails through board flexure and vibration.
+
+Downward pulling reverses the sign of the lesson. If the acrylic static force of 13.6 newtons were applied twelve degrees below horizontal, the corrected coefficient would be about 0.593. The naive value 0.693 would then overstate grip by roughly seventeen percent relative to the corrected figure. Pushing a block with a downward angled hand creates the same trap in everyday life. Furniture feels harder to move partly because the push loads the floor contact more heavily. The coefficient has not changed. The normal force has, and the naive ratio hides that change.
+
+Optimal angle results add a final twist for classroom discussion. For a coefficient of 0.60, the force minimising pull angle is about 31 degrees. The minimum scale force is then about 0.514 times the weight, instead of 0.60 times the weight horizontally. Students can feel that reduction when dragging a heavy bag with a raised handle. The feeling is real, but the interpretation must keep pace. A smaller reading does not mean smaller friction. It means the pull is sharing its effort between dragging and lifting. Physics rewards those who resolve vectors before drawing conclusions.
+
+What, then, should a school report contain? It should state block mass, block face material, floor material, pull angle, peak force, steady force and number of repeats. It should show the correction formula rather than only the final coefficient. It should separate repeat scatter from systematic uncertainty. It should also state whether speed was steady and how that steadiness was judged. Those few lines transform a fragile number into an auditable measurement. They also teach the deeper habit behind the exercise. A physical quantity is inseparable from the procedure that produced it.
+
+Limitations remain clear. The composite forces are invented, so the coefficients describe no real court. Rubber, paint and varnish can show speed, temperature and humidity dependence beyond the elementary model \cite{ref4}. Dust and wear can move results between morning and afternoon sessions. The correction assumes a rigid block, a flat floor and a single well defined pull angle. Real strings sag, hands wander, and scale hooks rotate. None of those limitations weakens the central finding. They strengthen it, because the angle bias already dominates before the additional complications are counted.
+
+A worked classroom sequence can turn these findings into discovery rather than correction from above. Students first predict whether raising the pull angle will raise or lower the scale reading at slip. They then pull at several declared angles on one surface and record peak forces. Plotting naive coefficients against angle reveals a systematic drift that no amount of averaging removes. Applying the correction collapses those drifting values toward a common coefficient. That collapse is the persuasive moment, because the students see geometry explain their own scatter. The lesson lands harder than a formula delivered before the experiment. It also mirrors how physics audits its instruments in professional settings \cite{ref11}.
+
+The same sequence exposes a subtle point about controlling variables. Holding the surface constant while varying angle isolates the geometric effect. Holding angle constant while varying surface isolates the material comparison. Varying both at once, as in the composite audit, confounds the two questions. The correction formula can rescue the comparison when angles are known. It cannot rescue a comparison where angles were never recorded. Data not taken cannot be recovered by algebra, however elegant the algebra may be. That sentence belongs on the laboratory wall beside the friction apparatus.
+
+There is also a fairness point for student assessment. A group that pulls at twenty five degrees and reports the naive coefficient has not necessarily measured carelessly. Their force readings may be steadier than those of a horizontal pulling group. Marking only the final coefficient punishes geometry that nobody taught them to record. Assessing the report structure rewards the habits that make results comparable. Angle, normal force, steadiness and uncertainty are assessable evidence of understanding. The corrected coefficient then becomes one product of that understanding, not a lottery ticket.
+
+Humidity and cleaning residue illustrate why session records matter. A freshly mopped acrylic court can carry a thin film that changes both adhesion and deformation losses. Varnished wood can feel different after a humid weekend, while polished concrete can collect fine dust near doorways. None of those effects is captured by the angle correction, and none should be silently folded into it. Recording date, cleaning state and lane position lets later sessions compare like with like. Without those notes, a change between sessions looks like random scatter. With them, the same change becomes a hypothesis worth testing.
+
+\section{Conclusion}
+The objective of this audit was to measure the error created by ignoring pull angle on court floors. The method used a declared invented composite block, three surfaces, stated static and kinetic forces, and a normal force correction. The results are unambiguous. Naive coefficients underestimate static friction by fourteen to eighteen percent in the composite cases. Kinetic coefficients are underestimated by about eleven percent on concrete, acrylic and wood alike. Corrected static values are 0.703, 0.792 and 0.658, while corrected kinetic values are 0.535, 0.634 and 0.495. Repeat scatter near 0.005 cannot excuse a systematic bias ten times larger.
+
+The conclusion follows directly from force balance. An upward pull reduces the normal force and contributes only its horizontal component against friction. Dividing the scale reading by the weight therefore reports the wrong ratio, however carefully the scale is read \cite{ref1}. Angle, normal force, steady speed and uncertainty belong in every court floor friction report. With those details recorded, the simple block test becomes honest physics. Without them, its tidy ranking may still be precise, repeatable and wrong. The contribution of this audit is a checkable error budget that teachers can reuse. It turns a hidden geometric flaw into a visible lesson about measurement itself.
+
+Future classroom work can test the correction against a tilting board on matching surface samples. Video recording can supply pull angle, peak force timing and steadiness from a single record. Reporting uncertainty following standard metrology guidance keeps scatter and bias in separate columns \cite{ref11}. Those steps cost little and change the status of the result. The coefficient then describes a stated contact under stated conditions, which is all it ever honestly did.
+
+The wider message concerns every ratio built from two measured forces. Whenever a numerator and denominator share a hidden component, geometry can bias the quotient while leaving each reading plausible. Resolving vectors, stating the contact load and separating scatter from bias are transferable defences. They apply to dragging furniture, towing loads, braking vehicles and testing sports surfaces. Students who learn to ask what presses the surfaces together have learned more than a friction formula. They have learned to interrogate a measurement before believing its decimal places. That habit, practised on court floors, is the lasting result of this audit.
+
+A compact reporting checklist captures the practical outcome. State the block mass and face material before any coefficient appears. State each floor material, pull angle, peak force and steady force beside its result. Show the correction formula once, with one worked substitution that readers can verify. Separate repeat scatter from systematic uncertainty, and name the steadiness criterion for kinetic trials. Record cleaning state, lane and trial order when sessions will be compared. That checklist fits on an index card, yet it removes the largest error found in this audit. Simplicity and rigour are not opponents here. The simple test becomes rigorous exactly when its geometry is made explicit.
+
+The final recommendation is deliberately modest. Keep the block, keep the spring scale, and keep the three court floors. Add a protractor, a side on camera and one correction formula to the record sheet. Pull low, pull steadily, and write the angle beside every force before leaving the hall. Those habits preserve the accessibility that made the experiment attractive in the first place. They also remove the systematic error that made its coefficients untrustworthy. A measurement does not need expensive equipment to deserve careful geometry. It needs the geometry recorded while the evidence still exists. Future audits can apply the same correction whenever a handle, rope or hand pulls at an angle, because the normal force always keeps the account honest.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared composite court floor friction forces and naive versus angle corrected coefficients for a 2.00 kilogram block. Source: Computed from invented forces and angles with naive = F/19.62 and corrected = F cos theta/(19.62 - F sin theta).}\begin{tabularx}{\linewidth}{>{\hsize=0.998\hsize\raggedright\arraybackslash}X>{\hsize=1.015\hsize\raggedright\arraybackslash}X>{\hsize=0.998\hsize\raggedright\arraybackslash}X>{\hsize=0.998\hsize\raggedright\arraybackslash}X>{\hsize=0.998\hsize\raggedright\arraybackslash}X>{\hsize=0.998\hsize\raggedright\arraybackslash}X>{\hsize=0.998\hsize\raggedright\arraybackslash}X>{\hsize=0.998\hsize\raggedright\arraybackslash}X}\toprule Court floor & Pull angle (degrees) & Static force (N) & Naive static & Corrected static & Kinetic force (N) & Naive kinetic & Corrected kinetic \\ Polished concrete & 18 & 11.8 & 0.601 & 0.703 & 9.4 & 0.479 & 0.535 \\ Painted acrylic & 12 & 13.6 & 0.693 & 0.792 & 11.2 & 0.571 & 0.634 \\ Varnished wood & 25 & 10.9 & 0.556 & 0.658 & 8.7 & 0.443 & 0.495 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Sensitivity and uncertainty account for the corrected wood static coefficient of 0.658. Source: Computed one change at a time from force 10.9 N, angle 25 degrees and mass 2.00 kg; discrete blunders excluded.}\begin{tabularx}{\linewidth}{>{\hsize=0.989\hsize\raggedright\arraybackslash}X>{\hsize=0.989\hsize\raggedright\arraybackslash}X>{\hsize=1.042\hsize\raggedright\arraybackslash}X>{\hsize=0.989\hsize\raggedright\arraybackslash}X>{\hsize=0.989\hsize\raggedright\arraybackslash}X}\toprule Term & Declared input & Effect on coefficient & Relative size (\%) & Reading \\ Force reading & 10.9 +/- 0.2 N & +/- 0.016 & 2.4 & Stabilise the scale \\ Pull angle & 25 +/- 3 degrees & -0.008 to +0.006 & 1.0 & Film the string \\ Block mass & 2.00 +/- 0.01 kg & -/+ 0.004 & 0.65 & Weigh the block \\ Repeat scatter & 5 kinetic repeats & SEM about 0.005 & 1.0 & Precision only \\ Combined standard & Quadrature of terms & about 0.018 & 2.7 & Report with result \\ Ignored angle bias & Naive 0.556 used & -0.102 & 18.4 & Dominant systematic \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Weight: m g = 2.00 * 9.81 = 19.62 N\end{equation}
+\begin{equation}Normal force: N = m g - F sin(theta); wood static N = 19.62 - 10.9 * sin(25 degrees) = 15.01 N\end{equation}
+\begin{equation}Corrected coefficient: mu = F cos(theta) / (m g - F sin(theta))\end{equation}
+\begin{equation}Wood static: mu_s = 10.9 * cos(25 degrees) / 15.01 = 0.658, against naive 10.9 / 19.62 = 0.556\end{equation}
+\begin{equation}Acrylic kinetic: mu_k = 11.2 * cos(12 degrees) / (19.62 - 11.2 * sin(12 degrees)) = 0.634\end{equation}
+\begin{equation}Optimal pull angle: tan(theta_opt) = mu; for mu = 0.60, theta_opt = 31.0 degrees and F_min = 0.514 m g\end{equation}
+\begin{equation}Acceleration bias: mu_k = (F cos(theta) - m a) / N = (10.955 - 0.60) / 17.29 = 0.599 at a = 0.30 m/s^2\end{equation}
+\begin{equation}Combined uncertainty: sqrt(2.4^2 + 1.0^2 + 0.65^2) = 2.7 percent, so u(mu_s) = 0.027 * 0.658 = 0.018\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved; the block, court floors, forces and repeats are a declared invented composite teaching scenario, and no real venue was measured.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.
+\paragraph{Author Contributions} The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.
+\paragraph{License} This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0).
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Halliday, D.; Resnick, R.; Walker, J. (2021). Fundamentals of Physics. \textit{Wiley}. \url{https://www.wiley.com/}
+\bibitem{ref2} Bowden, F. P.; Tabor, D. (1950). The Friction and Lubrication of Solids. \textit{Oxford University Press}. \url{https://global.oup.com/academic/product/the-friction-and-lubrication-of-solids-9780198507772}
+\bibitem{ref3} Popov, V. L. (2017). Contact Mechanics and Friction: Physical Principles and Applications. \textit{Springer}. \href{https://doi.org/10.1007/978-3-662-53081-8}{https://doi.org/10.1007/978-3-662-53081-8}
+\bibitem{ref4} Persson, B. N. J. (2001). Theory of rubber friction and contact mechanics. \textit{The Journal of Chemical Physics}. \href{https://doi.org/10.1063/1.1388626}{https://doi.org/10.1063/1.1388626}
+\bibitem{ref5} Kalin, M.; Jan, P. (2025). Understanding the friction laws of Amontons and Coulomb by evaluating the real contact area. \textit{Friction}. \href{https://doi.org/10.26599/FRICT.2025.9440986}{https://doi.org/10.26599/FRICT.2025.9440986}
+\bibitem{ref6} Clarke, J.; Dixon, S. J.; Damm, L.; Carre, M. J. (2013). The effect of normal load force and roughness on the dynamic traction developed at the shoe-surface interface in tennis. \textit{Sports Engineering}. \href{https://doi.org/10.1007/s12283-013-0121-3}{https://doi.org/10.1007/s12283-013-0121-3}
+\bibitem{ref7} Chapman, A. E.; Leyland, A. J.; Ross, S. M.; Ryall, M. (1991). Effect of floor conditions upon frictional characteristics of squash court shoes. \textit{Journal of Sports Sciences}. \href{https://doi.org/10.1080/02640419108729853}{https://doi.org/10.1080/02640419108729853}
+\bibitem{ref8} Ura, D.; Carre, M.; Dominguez-Caballero, J. A. (2015). Tennis shoe-court interactions: examining relationships between contact area, pressure and available friction. \textit{Footwear Science}. \href{https://doi.org/10.1080/19424280.2015.1038624}{https://doi.org/10.1080/19424280.2015.1038624}
+\bibitem{ref9} Goff, J. E.; Boswell, L.; Ura, D.; Carré, M. J. (2018). Critical shoe contact area ratio for sliding on a tennis hard court. \textit{Journal of Sports Engineering and Technology}. \href{https://doi.org/10.1177/1754337117715341}{https://doi.org/10.1177/1754337117715341}
+\bibitem{ref10} Jesus, V. L. B. de; Sasaki, D. G. G. (2014). Video analysis of a low cost experiment on kinetic friction and rolling friction. \textit{Revista Brasileira de Ensino de Fisica}. \url{https://www.scielo.br/j/rbef/a/3GFfXFtHqrQSpMM74WW4Bfc/abstract/?format=html&lang=en&ilang=en}
+\bibitem{ref11} Joint Committee for Guides in Metrology (2008). Evaluation of measurement data: Guide to the expression of uncertainty in measurement. \textit{BIPM}. \url{https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf}
+\bibitem{ref12} Suarez, A.; Baccino, D.; Marti, A. C. (2020). Video-Based Analysis of the Transition from Slipping to Rolling. \textit{The Physics Teacher}. \href{https://doi.org/10.1119/1.5145407}{https://doi.org/10.1119/1.5145407}
+\end{thebibliography}
+\end{document}
