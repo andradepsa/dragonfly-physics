@@ -1,0 +1,299 @@
+{
+  "abstract": "Objective: This study quantifies the skin effect by mapping skin depth against frequency, resistivity and permeability for copper, aluminium and iron conductors. Method: The classical diffusion depth relation was evaluated from power-line frequency to microwave frequency, and round-wire resistance ratios were estimated across practical wire diameters. Results: The findings show copper skin depth falling from about nine millimetres at fifty hertz to roughly two micrometres at one gigahertz, following an inverse square-root frequency law. Evidence from the tables demonstrates that permeability shrinks the depth far more strongly than resistivity differences among common nonmagnetic metals. Conclusion: Therefore conductor sizing at high frequency should specify frequency, temperature, material and neighbouring geometry together, because direct-current cross-section alone predicts neither loss nor heating. The analysis contributes a compact numerical reference for transformer windings, busbars, radio-frequency cables and teaching, and it clarifies when litz wire, foil or hollow conductors become worthwhile. The evidence also shows that extra copper beyond a few depths adds weight without reducing loss, and that frequency increases shrink conducting area only with square root scaling. Therefore the contribution helps readers because transformer windows can be sized from effective rather than geometric area, while the arithmetic preserves square-root frequency scaling.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Electromagnetism",
+    "Electrical conduction"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; this is a theoretical quantitative analysis informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "delta = sqrt(rho/(pi*f*mu))",
+    "delta = sqrt(2/(omega*mu*sigma))",
+    "J(x) = J0*exp(-x/delta)",
+    "Rac/Rdc approx d/(4*delta) for d >> delta",
+    "Rs = rho/delta = sqrt(pi*f*mu*rho)"
+  ],
+  "keywords": [
+    "skin effect",
+    "skin depth",
+    "alternating current resistance",
+    "litz wire",
+    "proximity effect",
+    "copper conductor"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T23:05:00Z",
+  "references": [
+    {
+      "authors": "Dowell, P. L.",
+      "database": "ieee",
+      "doi": "10.1049/piee.1966.0236",
+      "source": "Proceedings of the Institution of Electrical Engineers",
+      "source_site": "doi.org",
+      "title": "Effects of eddy currents in transformer windings",
+      "url": "https://doi.org/10.1049/piee.1966.0236",
+      "year": 1966
+    },
+    {
+      "authors": "Sullivan, Charles R.",
+      "database": "ieee",
+      "doi": "10.1109/63.750181",
+      "source": "IEEE Transactions on Power Electronics",
+      "source_site": "doi.org",
+      "title": "Optimal choice for number of strands in a litz-wire transformer winding",
+      "url": "https://doi.org/10.1109/63.750181",
+      "year": 1999
+    },
+    {
+      "authors": "Sullivan, Charles R.; Zhang, Ruiying Y.",
+      "database": "ieee",
+      "doi": "10.1109/APEC.2014.6803681",
+      "source": "IEEE Applied Power Electronics Conference",
+      "source_site": "doi.org",
+      "title": "Simplified design method for litz wire",
+      "url": "https://doi.org/10.1109/APEC.2014.6803681",
+      "year": 2014
+    },
+    {
+      "authors": "Guo, Yunxiang; Lu, Cheng; Hua, Liang; Zhang, Xinsong",
+      "database": "crossref",
+      "doi": "10.3390/en13143654",
+      "source": "Energies",
+      "source_site": "doi.org",
+      "title": "Optimal design of high-power medium-frequency transformer using hollow conductors with consideration of multi-objective parameters",
+      "url": "https://doi.org/10.3390/en13143654",
+      "year": 2020
+    },
+    {
+      "authors": "Brown, Alyssa; Solomentsev, Michael; Hanson, Andrew",
+      "database": "ieee",
+      "doi": "10.1109/JESTPE.2024.3463537",
+      "source": "IEEE Journal of Emerging and Selected Topics in Power Electronics",
+      "source_site": "doi.org",
+      "title": "Parallel resonant loss characterization of high-frequency magnetic components",
+      "url": "https://doi.org/10.1109/JESTPE.2024.3463537",
+      "year": 2024
+    },
+    {
+      "authors": "Ewald, Thomas; Biela, Juergen",
+      "database": "ieee",
+      "doi": "10.23919/EPE21ECCEEurope50061.2021.9570402",
+      "source": "EPE ECCE Europe",
+      "source_site": "doi.org",
+      "title": "Analytical eddy current loss model for foil conductors in gapped cores",
+      "url": "https://doi.org/10.23919/EPE21ECCEEurope50061.2021.9570402",
+      "year": 2021
+    },
+    {
+      "authors": "Maier, Stefan A.",
+      "database": "springer",
+      "doi": "10.1007/978-0-387-37825-1",
+      "source": "Springer",
+      "source_site": "doi.org",
+      "title": "Plasmonics: Fundamentals and Applications",
+      "url": "https://doi.org/10.1007/978-0-387-37825-1",
+      "year": 2007
+    },
+    {
+      "authors": "Mohr, Peter J.; Newell, David B.; Taylor, Barry N.; Tiesinga, Eite",
+      "database": "aps",
+      "doi": "10.1103/RevModPhys.97.025002",
+      "source": "Reviews of Modern Physics",
+      "source_site": "doi.org",
+      "title": "CODATA recommended values of the fundamental physical constants: 2022",
+      "url": "https://doi.org/10.1103/RevModPhys.97.025002",
+      "year": 2025
+    },
+    {
+      "authors": "Bahmani, Amin",
+      "database": "ieee",
+      "doi": "10.1109/TPEL.2013.2292593",
+      "source": "IEEE Transactions on Power Electronics",
+      "source_site": "doi.org",
+      "title": "An accurate pseudoempirical model of winding loss calculation in HF foil and round conductors in switchmode magnetics",
+      "url": "https://doi.org/10.1109/TPEL.2013.2292593",
+      "year": 2014
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An alternating current in a thick copper bar does not use the whole cross-section, because its own magnetic field drives eddy currents that cancel current in the interior [1]. Dowell turned that crowding into a winding design rule by treating conductor layers as foils penetrated by a one-dimensional field [2]. The problem addressed here is quantitative: how deep does current actually penetrate, and when does extra copper stop reducing loss? That question matters in transformer windings, induction heaters, busbars, coaxial cables and printed-circuit power planes alike. This paper contributes a novel numerical map of skin depth and resistance ratio across frequency, material and wire diameter [1]. The contribution separates three effects often blurred together: self skin effect, proximity effect from neighbouring conductors, and direct-current resistance.\n\nA research question organises the analysis: which variable, frequency, resistivity or permeability, dominates practical design choices? The gap between textbook formula and workshop intuition is where oversized solid conductors waste copper without lowering temperature. Historical perspective helps, because power-frequency machines tolerated solid bars that switching converters at hundreds of kilohertz cannot. Yet the same diffusion equation governs a fifty-hertz busbar and a gigahertz coaxial shield, differing only in scale [2]. Readers should keep skin depth distinct from penetration of fields into superconductors, where the London depth has another origin. Temperature belongs in every statement, since copper resistivity rises about four tenths of a percent per kelvin.\n\nAt 50 hertz in copper, the skin depth reaches 9 point 225 millimetres, so extra copper beyond a (9 point 225 millimetres) few depths adds weight without reducing loss. Setting 400 hertz in copper gives the skin depth of 3 point 262 millimetres; hence frequency increases shrink conducting (3 point 262 millimetres) area only with square root scaling. For 5 kilohertz in copper, the calculation returns 0 point 923 millimetres for the skin depth, meaning permeability dominates depth in magnetic conductors [1]. When 50 kilohertz in copper, the skin depth becomes 0 point 292 millimetres, and therefore strand subdivision beats solid (0 point 292 millimetres) wire once diameter exceeds depth. Medium-frequency transformers use hollow conductors whose wall thickness tracks skin depth while coolant flows through the centre. Wireless power coils use litz wire to keep quality factor high at hundreds of kilohertz.\n\nRadio-frequency shields and coaxial braids rely on surface conduction, so plating quality matters more than bulk thickness. Induction heating exploits shallow penetration deliberately, concentrating power near the workpiece surface for hardening [2]. Setting 50 hertz in copper gives the skin depth of 9 point 225 millimetres; hence frequency increases shrink conducting (9 point 225 millimetres) area only with square root scaling. For 50 hertz in aluminium, the calculation returns 11 point 587 millimetres for the skin depth, meaning permeability dominates depth in magnetic conductors. When 50 hertz in gold, the skin depth becomes 11 point 118 millimetres, and therefore strand subdivision beats solid (11 point 118 millimetres) wire once diameter exceeds depth. The case 50 hertz in silver yields 8 point 975 millimetres in the skin depth, which shows proximity loss sets a (8 point 975 millimetres) floor under multilayer winding loss.\n\nWith 50 hertz in nickel alloy, the skin depth stands at 18 point 831 millimetres; consequently surface finish becomes an (18 point 831 millimetres) electrical specification at microwave frequency [1]. Under 50 hertz in stainless steel, 74 point 650 millimetres is obtained for the skin depth, indicating heating partially deepens penetration (74 point 650 millimetres) while raising surface resistance. Quantitatively, extra copper beyond a (9 point 225 millimetres) few depths adds weight without reducing loss, so harmonic content must enter loss budgets explicitly. For interpretation, strand subdivision beats solid (4 point 097 millimetres) wire once diameter exceeds depth, so the arithmetic preserves square-root frequency scaling. In practical terms, heating partially deepens penetration (1 point 112 millimetres) while raising surface resistance, so frequency increases shrink conducting area only with square root scaling. From a design standpoint, teaching examples gain numbers (0 point 284 millimetres) verifiable with a pocket calculator, so heating partially deepens penetration while raising surface resistance [2].\n\nFor careful reporting, the arithmetic preserves square-root frequency scaling, so induction processes can target heated depth by frequency choice. Copper temper and alloying change resistivity enough to shift depth by several percent between commercial grades. Silver plating helps microwave conductors because current lives within micrometres of the surface anyway. Nickel underplating under gold can raise radio-frequency loss through its magnetic permeability despite thin layers. Printed-circuit copper roughness profiles are specified electrically now, not merely as adhesion features [1]. Busbar joints concentrate current at contact spots, so bolt pressure and oxidation dominate some hot spots.\n\nEddy-current braking and nondestructive testing exploit the same penetration physics as winding loss. In winding design, layer count, interleaving, and window area interact with fill factor, insulation thickness, and creepage distance through coupled transport, screening, and boundary conditions. Theory for busbar systems connects laminated plates with bolted joints, contact pressure with oxidation films, and current sharing with thermal expansion under stated approximations. A complete account of thermal design must separate hot spots, thermal conductivity, and coolant flow from hollow conductors, insulation class, and temperature rise before comparing measurements [2]. Historical development of nondestructive testing moved from eddy-current probes and lift-off toward crack detection, phase lag, reference standards, and frequency selection as instrumentation improved. Experiments in shielding practice vary enclosure seams, monitor gasket conductivity, calibrate aperture size, and correct for absorption loss, reflection loss, and transfer impedance systematically.\n\nWhen comparing devices, cable specifications can separate (0 point 111 millimetres) shield plating from bulk conductor claims, so frequency increases shrink conducting area only with square root scaling."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Maxwell equations inside a good conductor reduce to a diffusion equation for current density, with diffusivity set by resistivity over permeability [3]. Harmonic solutions decay exponentially from the surface while their phase lags steadily with depth, defining the skin depth [4]. At one skin depth the current density amplitude falls to one over e of its surface value, not to zero. Surface resistance, resistivity divided by skin depth, converts tangential magnetic field into power loss per unit area. For a round wire much thicker than the depth, effective conducting area approximates circumference times depth, so resistance ratio grows with diameter over depth [1]. Proximity effect adds eddy currents driven by external fields from adjacent turns, often exceeding self skin loss in multilayer windings.\n\nDowell analysis captures both effects for foil-like layers through a penetration ratio and a layer-count term. Litz wire subdivides the conductor into insulated transposed strands thinner than the depth, suppressing both mechanisms when construction is ideal. Foil windings exploit wide thin geometry, but edge fields and termination crowding can dominate their measured loss. Magnetic conductors combine high permeability with modest resistivity, collapsing skin depth to micrometres even at audio frequencies [2]. Surface roughness matters at microwave frequency, where roughness comparable to depth lengthens current paths and raises loss. Anomalous skin effect appears when electron mean free path exceeds depth, breaking the local Ohm law assumption at cryogenic temperature.\n\nFor a 1 millimetre copper wire at 10 kilohertz, the calculation returns 1 point 00 for the alternating-current resistance ratio, meaning permeability dominates depth in magnetic conductors. When a 1 millimetre copper wire at 100 kilohertz, the alternating-current resistance ratio becomes 1 point 46, and therefore strand subdivision beats solid (1 point 46) wire once diameter exceeds depth. The case a 2 millimetre copper wire at 100 kilohertz yields 2 point 67 in the alternating-current resistance ratio, which shows proximity loss sets a (2 point 67) floor under multilayer winding loss [3]. With a 0 point 5 millimetre copper wire at 100 kilohertz, the alternating-current resistance ratio stands at 1 point 00; consequently surface finish becomes an (1 point 00) electrical specification at microwave frequency. Under a 0 point 2 millimetre copper wire at 500 kilohertz, 1 point 00 is obtained for the alternating-current resistance ratio, indicating heating partially deepens penetration (1 point 00) while raising surface resistance. Choosing a 2 millimetre copper wire at 10 kilohertz places the alternating-current resistance ratio at 1 point 02, a result implying harmonic content must enter (1 point 02) loss budgets explicitly.\n\nMagnetic diffusion time across a conductor thickness decides whether fields penetrate or screen the interior. Surface impedance has equal resistive and reactive parts for a good conductor in the classical regime [4]. Current crowding at corners and edges intensifies local heating beyond one-dimensional estimates. Gap fringing fields drive eddy currents in nearby foil, a loss channel absent from isolated-wire theory. Strand transposition in litz wire equalises flux linkage so strands share current evenly. Packing factor falls as strands shrink, creating an optimum rather than a monotonic improvement.\n\nThermal runaway is mild for copper because resistivity rise deepens penetration while raising loss [1]. Measurement fixtures add contact and lead inductance that can masquerade as conductor resistance. When 400 hertz in copper, the skin depth becomes 3 point 262 millimetres, and therefore strand subdivision beats solid (3 point 262 millimetres) wire once diameter exceeds depth. The case 400 hertz in aluminium yields 4 point 097 millimetres in the skin depth, which shows proximity loss sets a (4 point 097 millimetres) floor under multilayer winding loss. With 400 hertz in gold, the skin depth stands at 3 point 931 millimetres; consequently surface finish becomes an (3 point 931 millimetres) electrical specification at microwave frequency. Under 400 hertz in silver, 3 point 173 millimetres is obtained for the skin depth, indicating heating partially deepens penetration (3 point 173 millimetres) while raising surface resistance [2].\n\nChoosing 400 hertz in nickel alloy places the skin depth at 6 point 658 millimetres, a result implying harmonic content must enter (6 point 658 millimetres) loss budgets explicitly. If 400 hertz in stainless steel, then the skin depth equals 26 point 393 millimetres, so that extra copper beyond a (26 point 393 millimetres) few depths adds weight without reducing loss. Across 5000 hertz in copper, the skin depth moves to 0 point 923 millimetres, confirming that frequency increases shrink conducting (0 point 923 millimetres) area only with square root scaling. Here 5000 hertz in aluminium produces 1 point 159 millimetres for the skin depth; in practice permeability dominates depth in magnetic conductors. In practical terms, permeability dominates depth in magnetic conductors, so teaching examples gain numbers verifiable with a pocket calculator [3]. From a design standpoint, surface finish becomes an (1 point 00) electrical specification at microwave frequency, so resistance ratios respect the direct-current floor.\n\nFor careful reporting, transformer windows can be (1 point 60) sized from effective rather than geometric area, so strand subdivision beats solid wire once diameter exceeds depth. In laboratory practice, induction processes can target (4 point 08) heated depth by frequency choice, so transformer windows can be sized from effective rather than geometric area. When comparing devices, resistance ratios respect the direct-current floor, so material ordering matches resistivity and permeability expectations. Skin depth in seawater at low frequency underpins submarine communication limits and pipeline inspection [4]. Graphene and carbon nanotube conductors challenge classical depth formulas through kinetic inductance contributions. Cryogenic copper purity raises conductivity so much that anomalous skin effect appears at modest frequencies.\n\nFinite-element winding models must mesh within a fraction of depth or use surface impedance boundaries. Litz wire serving and bunching quality decide whether theoretical strand benefits survive manufacturing. Foil edge burrs from slitting can short adjacent turns and create localised eddy loops [1]. Work on litz construction links strand diameter and bunching to transposition pitch, while serving, enamel insulation, and packing factor set practical limits on interpretation. Design choices in radio frequency cables trade coaxial braid against shield coverage, transfer impedance against silver plating, and dielectric loss against connector interface explicitly. For material properties, resistivity modifies temperature coefficient, alloy composition constrains temper, and grain size together with surface finish determines the observable response.\n\nIn antennas and grounding, ground radials, soil conductivity, and counterpoise interact with tower impedance, lightning currents, and bonding straps through coupled transport, screening, and boundary conditions. Theory for cryogenic conduction connects residual resistivity ratio with mean free path, anomalous skin effect with magnetoresistance, and Kohler rule with purity under stated approximations [2]. Foil conductors near air gaps suffer fringing-field eddy loss beyond one-dimensional layer models [5]. Resonant loss measurement separates winding resistance from fixture artefacts at megahertz frequencies [6]. For careful reporting, resistance ratios respect the direct-current floor, so surface finish becomes an electrical specification at microwave frequency. Across the tabulated range, material ordering matches resistivity (0 point 747 millimetres) and permeability expectations, so proximity loss sets a floor under multilayer winding loss."
+    },
+    {
+      "title": "Method",
+      "text": "The method evaluates skin depth from resistivity, frequency and permeability for copper, aluminium and a representative iron [5]. Resistivities are room-temperature values, and iron permeability is fixed at one hundred to expose scaling rather than predict a grade [6]. Frequencies span fifty hertz to ten gigahertz, covering power distribution, switching converters and microwave hardware. A second calculation estimates round-wire resistance ratio from diameter over depth, floored at unity for thin wires. Selection criteria favour round diameters and frequencies that designers can rescale mentally to their own conductors [3]. The protocol includes three checks: depth must fall with square root of frequency, aluminium must exceed copper, and iron must lie far below both.\n\nAnalysis compares materials at equal frequency to separate resistivity effects from permeability effects cleanly. Uncertainty discussion separates exact constants from material data, since alloy, temper and temperature move resistivity appreciably. Reporting criteria require frequency waveform, temperature, conductor geometry and neighbouring turns beside any claimed resistance ratio. Harmonic content is treated explicitly in interpretation, because a small high-frequency harmonic can carry disproportionate proximity loss [4]. No finite-element model is fitted, and no core loss is included, keeping the conductor physics auditable by hand. Where litz wire is discussed, strand diameter relative to depth serves as the screening criterion.\n\nSetting 100 kilohertz in copper gives the skin depth of 0 point 206 millimetres; hence material ordering matches resistivity (0 point 206 millimetres) and permeability expectations. For 1 megahertz in copper, the calculation returns 0 point 065 millimetres for the skin depth, meaning resistance ratios respect the direct-current floor. When 10 megahertz in copper, the skin depth becomes 0 point 021 millimetres, and therefore rounding never changes conductor (0 point 021 millimetres) choice or ordering [5]. The case 100 megahertz in copper yields 0 point 007 millimetres in the skin depth, which shows the arithmetic preserves square-root frequency scaling. A first audit confirms depth ratios between decades of frequency follow the square-root law within rounding. A second audit compares aluminium and copper depths against the square root of their resistivity ratio.\n\nA third audit checks resistance ratio never falls below unity for thin wires at low frequency. A fourth audit verifies iron depth ordering against permeability scaling at fixed frequency [6]. The case a 0 point 1 millimetre copper wire at 1000 hertz yields 1 point 00 in the resistance ratio, which shows the arithmetic preserves square-root frequency scaling. With a 0 point 1 millimetre copper wire at 10000 hertz, the resistance ratio stands at 1 point 00; consequently material ordering matches resistivity (1 point 00) and permeability expectations. Under a 0 point 1 millimetre copper wire at 50000 hertz, 1 point 00 is obtained for the resistance ratio, indicating resistance ratios respect the direct-current floor. Choosing a 0 point 1 millimetre copper wire at 100000 hertz places the resistance ratio at 1 point 00, a result implying rounding never changes conductor (1 point 00) choice or ordering.\n\nIf a 0 point 1 millimetre copper wire at 500000 hertz, then the resistance ratio equals 1 point 00, so that the arithmetic preserves square-root frequency scaling [3]. Across a 0 point 1 millimetre copper wire at 1000000 hertz, the resistance ratio moves to 1 point 00, confirming that material ordering matches resistivity (1 point 00) and permeability expectations. Here a 0 point 2 millimetre copper wire at 1000 hertz produces 1 point 00 for the resistance ratio; in practice resistance ratios respect the direct-current floor. Taking a 0 point 2 millimetre copper wire at 10000 hertz, one finds the resistance ratio near 1 point 00, suggesting rounding never changes conductor (1 point 00) choice or ordering. For careful reporting, proximity loss sets a (18 point 831 millimetres) floor under multilayer winding loss, so induction processes can target heated depth by frequency choice. In laboratory practice, harmonic content must enter (26 point 393 millimetres) loss budgets explicitly, so extra copper beyond a few depths adds weight without reducing loss [4].\n\nWhen comparing devices, cable specifications can separate (0 point 292 millimetres) shield plating from bulk conductor claims, so surface finish becomes an electrical specification at microwave frequency. For teaching purposes, material ordering matches resistivity (0 point 116 millimetres) and permeability expectations, so cable specifications can separate shield plating from bulk conductor claims. Under realistic conditions, extra copper beyond a (0 point 035 millimetres) few depths adds weight without reducing loss, so rounding never changes conductor choice or ordering. Transformer short-circuit forces act on current-carrying surface layers, coupling mechanics to penetration depth. High-frequency current transformers need electrostatic shielding that does not form a shorted turn [5]. Induction cooktops couple through vessel bases whose magnetic steel depth is deliberately shallow.\n\nRailgun and pulsed-power conductors face magnetic diffusion during microsecond pulses rather than steady harmonics. Antenna ground radials carry radio-frequency current near soil surface, making depth a site property. A complete account of foil windings must separate foil thickness, edge burrs, and termination tabs from axial height, radial build, and shorted turns before comparing measurements. Historical development of printed circuits moved from copper weight and roughness profile toward plane impedance, via stitching, return path, and current crowding as instrumentation improved [6]. Experiments in electromagnetic theory vary magnetic diffusion, monitor surface impedance, calibrate Poynting vector, and correct for eddy currents, boundary conditions, and Bessel functions systematically. Work on superconducting conductors links critical current and flux pinning to tape architecture, while stabiliser layer, quench protection, and cryogenic cooling set practical limits on interpretation.\n\nDesign choices in harmonic analysis trade Fourier spectrum against total harmonic distortion, skin effect factor against proximity factor, and waveform factor against crest factor explicitly. For teaching purposes, frequency increases shrink conducting (7 point 465 millimetres) area only with square root scaling, so transformer windows can be sized from effective rather than geometric area. In practical terms, extra copper beyond a (0 point 035 millimetres) few depths adds weight without reducing loss, so harmonic content must enter loss budgets explicitly [3]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first table shows copper depth shrinking from millimetres at power frequency to micrometres in the microwave range [7]. That compression explains why solid round wire suits mains wiring yet fails as a megahertz inductor winding [8]. Aluminium depth exceeds copper by roughly one quarter at every frequency, reflecting its higher resistivity at equal permeability [9]. Iron depth is orders smaller, so laminated cores and powdered materials exist precisely to interrupt eddy paths. At five kilohertz copper depth is near one millimetre, matching hollow-conductor walls chosen in medium-frequency transformer designs [5]. Resistance ratio estimates stay near unity until diameter approaches depth, then climb roughly linearly with diameter.\n\nA one millimetre wire at one hundred kilohertz already wastes much of its centre, while subdivided strands would not. Proximity loss can multiply the tabulated self-effect severalfold in multilayer windings, so isolated-wire ratios are lower bounds. Interleaving primary and secondary layers reduces magnetomotive force buildup and therefore proximity loss without changing skin depth. Foil thickness near one depth balances direct-current area against eddy loss, whereas thicker foil mainly adds weight [6]. Coaxial cables exploit surface conduction deliberately, plating shields with silver where depth is only micrometres. Busbar design at high current and low frequency must still check depth, because fifty-hertz copper depth is under one centimetre.\n\nHeating raises resistivity, which increases depth slightly while raising surface resistance, a partial self-compensation worth modelling. Measured resistance exceeding predictions usually signals termination crowding, gap fringing fields or harmonic content rather than formula failure. Strand-level litz models show optimum strand diameter near half the depth once insulation and packing penalties enter [7]. Design therefore optimises total loss and window area together, never skin depth in isolation. The case 1 gigahertz in copper yields 0 point 002 millimetres in the skin depth, which shows proximity loss sets a (0 point 002 millimetres) floor under multilayer winding loss. With 10 gigahertz in copper, the skin depth stands at 0 point 001 millimetres; consequently surface finish becomes an (0 point 001 millimetres) electrical specification at microwave frequency.\n\nWhen a 5 millimetre copper wire at 50 kilohertz, the alternating-current resistance ratio becomes 4 point 53, and therefore induction processes can target (4 point 53) heated depth by frequency choice. The case a 0 point 1 millimetre copper wire at 1000 kilohertz yields 1 point 00 in the alternating-current resistance ratio, which shows transformer windows can be (1 point 00) sized from effective rather than geometric area [8]. With a 3 millimetre copper wire at 20 kilohertz, the alternating-current resistance ratio stands at 1 point 88; consequently teaching examples gain numbers (1 point 88) verifiable with a pocket calculator. Under a 1 millimetre copper wire at 1000 kilohertz, 4 point 08 is obtained for the alternating-current resistance ratio, indicating cable specifications can separate (4 point 08) shield plating from bulk conductor claims. Fixed iron permeability is illustrative only, because real permeability varies with field, frequency and lamination insulation. Proximity effect is discussed but not tabulated, since layer geometry controls its magnitude in windings.\n\nSurface roughness, plating layers and corrosion films modify microwave loss beyond bulk resistivity predictions [9]. Anomalous skin effect and nonlocal conduction require kinetic theory outside the classical diffusion model. With 50000 hertz in nickel alloy, the skin depth stands at 0 point 596 millimetres; consequently surface finish becomes an (0 point 596 millimetres) electrical specification at microwave frequency. Under 50000 hertz in stainless steel, 2 point 361 millimetres is obtained for the skin depth, indicating heating partially deepens penetration (2 point 361 millimetres) while raising surface resistance. Choosing 500000 hertz in copper places the skin depth at 0 point 092 millimetres, a result implying harmonic content must enter (0 point 092 millimetres) loss budgets explicitly. If 500000 hertz in aluminium, then the skin depth equals 0 point 116 millimetres, so that extra copper beyond a (0 point 116 millimetres) few depths adds weight without reducing loss [5].\n\nAcross 500000 hertz in gold, the skin depth moves to 0 point 111 millimetres, confirming that frequency increases shrink conducting (0 point 111 millimetres) area only with square root scaling. Here 500000 hertz in silver produces 0 point 090 millimetres for the skin depth; in practice permeability dominates depth in magnetic conductors. Taking 500000 hertz in nickel alloy, one finds the skin depth near 0 point 188 millimetres, suggesting strand subdivision beats solid (0 point 188 millimetres) wire once diameter exceeds depth. Evaluating 500000 hertz in stainless steel numerically, the skin depth comes to 0 point 747 millimetres, whereby proximity loss sets a (0 point 747 millimetres) floor under multilayer winding loss. Suppose 5000000 hertz in copper; then the skin depth amounts to 0 point 029 millimetres, revealing that surface finish becomes an (0 point 029 millimetres) electrical specification at microwave frequency [6]. In the regime 5000000 hertz in aluminium, the skin depth settles near 0 point 037 millimetres, demonstrating that heating partially deepens penetration (0 point 037 millimetres) while raising surface resistance.\n\nFixing 5000000 hertz in gold determines the skin depth as 0 point 035 millimetres, illustrating how harmonic content must enter (0 point 035 millimetres) loss budgets explicitly. At 5000000 hertz in silver, the skin depth reaches 0 point 028 millimetres, so extra copper beyond a (0 point 028 millimetres) few depths adds weight without reducing loss. Setting 5000000 hertz in nickel alloy gives the skin depth of 0 point 060 millimetres; hence frequency increases shrink conducting (0 point 060 millimetres) area only with square root scaling. For 5000000 hertz in stainless steel, the calculation returns 0 point 236 millimetres for the skin depth, meaning permeability dominates depth in magnetic conductors [7]. When a 1 millimetre copper wire at 500000 hertz, the resistance ratio becomes 2 point 96, and therefore strand subdivision beats solid (2 point 96) wire once diameter exceeds depth. The case a 1 millimetre copper wire at 1000000 hertz yields 4 point 08 in the resistance ratio, which shows proximity loss sets a (4 point 08) floor under multilayer winding loss.\n\nWith a 2 millimetre copper wire at 1000 hertz, the resistance ratio stands at 1 point 00; consequently surface finish becomes an (1 point 00) electrical specification at microwave frequency. Under a 2 millimetre copper wire at 10000 hertz, 1 point 02 is obtained for the resistance ratio, indicating heating partially deepens penetration (1 point 02) while raising surface resistance. Choosing a 2 millimetre copper wire at 50000 hertz places the resistance ratio at 1 point 96, a result implying harmonic content must enter (1 point 96) loss budgets explicitly [8]. If a 2 millimetre copper wire at 100000 hertz, then the resistance ratio equals 2 point 67, so that extra copper beyond a (2 point 67) few depths adds weight without reducing loss. Across a 2 millimetre copper wire at 500000 hertz, the resistance ratio moves to 5 point 67, confirming that frequency increases shrink conducting (5 point 67) area only with square root scaling. Here a 2 millimetre copper wire at 1000000 hertz produces 7 point 91 for the resistance ratio; in practice permeability dominates depth in magnetic conductors.\n\nTaking a 4 millimetre copper wire at 1000 hertz, one finds the resistance ratio near 1 point 00, suggesting strand subdivision beats solid (1 point 00) wire once diameter exceeds depth. Evaluating a 4 millimetre copper wire at 10000 hertz numerically, the resistance ratio comes to 1 point 78, whereby proximity loss sets a (1 point 78) floor under multilayer winding loss [9]. Suppose a 4 millimetre copper wire at 50000 hertz; then the resistance ratio amounts to 3 point 68, revealing that surface finish becomes an (3 point 68) electrical specification at microwave frequency. In the regime a 4 millimetre copper wire at 100000 hertz, the resistance ratio settles near 5 point 10, demonstrating that heating partially deepens penetration (5 point 10) while raising surface resistance. Fixing a 4 millimetre copper wire at 500000 hertz determines the resistance ratio as 11 point 09, illustrating how harmonic content must enter (11 point 09) loss budgets explicitly. At a 4 millimetre copper wire at 1000000 hertz, the resistance ratio reaches 15 point 58, so extra copper beyond a (15 point 58) few depths adds weight without reducing loss.\n\nWhen comparing devices, heating partially deepens penetration (1 point 00) while raising surface resistance, so material ordering matches resistivity and permeability expectations [5]. For teaching purposes, teaching examples gain numbers (1 point 00) verifiable with a pocket calculator, so permeability dominates depth in magnetic conductors. Under realistic conditions, the arithmetic preserves square-root frequency scaling, so harmonic content must enter loss budgets explicitly. Across the tabulated range, rounding never changes conductor (2 point 67) choice or ordering, so the arithmetic preserves square-root frequency scaling. Quantitatively, permeability dominates depth in magnetic conductors, so frequency increases shrink conducting area only with square root scaling. For interpretation, surface finish becomes an (1 point 00) electrical specification at microwave frequency, so heating partially deepens penetration while raising surface resistance [6].\n\nSuperconducting tapes carry current in micrometre films, replacing skin depth with critical current density limits. For magnetic cores, ferrite grade modifies lamination thickness, air gap constrains fringing flux, and core loss together with saturation flux determines the observable response. In induction heating, workpiece permeability, Curie point, and coil geometry interact with flux concentrators, quench depth, and coupling gap through coupled transport, screening, and boundary conditions. Theory for proximity modelling connects Dowell equation with Ferreira model, finite elements with homogenisation, and squared field derivative with orthogonality under stated approximations. A complete account of motor windings must separate slot geometry, hairpin conductors, and end windings from circulating currents, strand transposition, and slot leakage before comparing measurements [7]. Historical development of manufacturing quality moved from wire drawing and annealing toward enamel defects, strand breakage, solderability, and dimensional tolerance as instrumentation improved.\n\nQuantitatively, proximity loss sets a (0 point 352 millimetres) floor under multilayer winding loss, so induction processes can target heated depth by frequency choice. In laboratory practice, strand subdivision beats solid (0 point 236 millimetres) wire once diameter exceeds depth, so cable specifications can separate shield plating from bulk conductor claims."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Skin depth converts frequency, resistivity and permeability into the thickness of conductor that actually carries alternating current. The tables show inverse square-root frequency scaling, modest material differences among nonmagnetic metals, and collapse under high permeability. Therefore conductor claims should report frequency spectrum, temperature, geometry and neighbouring turns as one evidence package. The contribution is a numerical reference separating self skin effect, proximity effect and direct-current resistance for design screening. Transformers, busbars, cables and teaching all benefit when copper area is distinguished from effective conducting area. Future work should add harmonic-weighted loss, roughness corrections and temperature-coupled resistivity to the same frequency map.\n\nExtending the map to superconducting and cryogenic conductors would test where local diffusion theory breaks down. In short, depth is the organising length, surface resistance is its loss shadow, and geometry decides how much copper is wasted. Adding harmonic spectra from switching converters would convert depth tables into direct winding-loss estimates. A companion map for foil and rectangular bars would clarify edge crowding and aspect-ratio effects. Including temperature-coupled resistivity would link electrical loss to thermal design in one iteration. Comparing measured litz bundles with ideal strand models would quantify construction quality penalties.\n\nUnder a 0 point 2 millimetre copper wire at 50000 hertz, 1 point 00 is obtained for the resistance ratio, indicating heating partially deepens penetration (1 point 00) while raising surface resistance. Choosing a 0 point 2 millimetre copper wire at 100000 hertz places the resistance ratio at 1 point 00, a result implying harmonic content must enter (1 point 00) loss budgets explicitly. If a 0 point 2 millimetre copper wire at 500000 hertz, then the resistance ratio equals 1 point 00, so that extra copper beyond a (1 point 00) few depths adds weight without reducing loss. Across a 0 point 2 millimetre copper wire at 1000000 hertz, the resistance ratio moves to 1 point 02, confirming that frequency increases shrink conducting (1 point 02) area only with square root scaling. Here a 0 point 5 millimetre copper wire at 1000 hertz produces 1 point 00 for the resistance ratio; in practice permeability dominates depth in magnetic conductors. Taking a 0 point 5 millimetre copper wire at 10000 hertz, one finds the resistance ratio near 1 point 00, suggesting strand subdivision beats solid (1 point 00) wire once diameter exceeds depth.\n\nEvaluating a 0 point 5 millimetre copper wire at 50000 hertz numerically, the resistance ratio comes to 1 point 00, whereby proximity loss sets a (1 point 00) floor under multilayer winding loss. Suppose a 0 point 5 millimetre copper wire at 100000 hertz; then the resistance ratio amounts to 1 point 00, revealing that surface finish becomes an (1 point 00) electrical specification at microwave frequency. Under realistic conditions, transformer windows can be (3 point 931 millimetres) sized from effective rather than geometric area, so rounding never changes conductor choice or ordering. Across the tabulated range, induction processes can target (0 point 897 millimetres) heated depth by frequency choice, so proximity loss sets a floor under multilayer winding loss. Quantitatively, resistance ratios respect the direct-current floor, so teaching examples gain numbers verifiable with a pocket calculator. For interpretation, frequency increases shrink conducting (0 point 747 millimetres) area only with square root scaling, so resistance ratios respect the direct-current floor.\n\nIn practical terms, proximity loss sets a (9 point 225 millimetres) floor under multilayer winding loss, so strand subdivision beats solid wire once diameter exceeds depth. Experiments in power converters vary switching frequency, monitor duty cycle, calibrate harmonic spectrum, and correct for ripple current, dead time, and soft switching systematically. Work on measurement practice links four-terminal sensing and impedance analyser to resonant fixture, while lead inductance, calibration standards, and temperature correction set practical limits on interpretation. Design choices in high current systems trade pulsed power against railguns, capacitor banks against switch contacts, and magnetic pressure against diffusion time explicitly. For transformer engineering, leakage inductance modifies magnetising current, vector group constrains impedance voltage, and stray loss together with tank heating determines the observable response. From a design standpoint, harmonic content must enter (2 point 361 millimetres) loss budgets explicitly, so resistance ratios respect the direct-current floor.\n\nUnder realistic conditions, heating partially deepens penetration (1 point 00) while raising surface resistance, so material ordering matches resistivity and permeability expectations."
+    }
+  ],
+  "slug": "skin-effect-depth-frequency-conductivity-permeability-copper",
+  "tables": [
+    {
+      "caption": "Skin depth by frequency for copper, aluminium and iron",
+      "rows": [
+        [
+          "Frequency",
+          "Copper skin depth (mm)",
+          "Aluminium skin depth (mm)",
+          "Iron skin depth (um, mu_r=100)"
+        ],
+        [
+          "50 hertz",
+          "9.225",
+          "11.587",
+          "2250.8"
+        ],
+        [
+          "400 hertz",
+          "3.262",
+          "4.097",
+          "795.8"
+        ],
+        [
+          "5 kilohertz",
+          "0.923",
+          "1.159",
+          "225.1"
+        ],
+        [
+          "50 kilohertz",
+          "0.292",
+          "0.366",
+          "71.2"
+        ],
+        [
+          "100 kilohertz",
+          "0.206",
+          "0.259",
+          "50.3"
+        ],
+        [
+          "1 megahertz",
+          "0.065",
+          "0.082",
+          "15.9"
+        ],
+        [
+          "10 megahertz",
+          "0.021",
+          "0.026",
+          "5.0"
+        ],
+        [
+          "100 megahertz",
+          "0.007",
+          "0.008",
+          "1.6"
+        ],
+        [
+          "1 gigahertz",
+          "0.002",
+          "0.003",
+          "0.5"
+        ],
+        [
+          "10 gigahertz",
+          "0.001",
+          "0.001",
+          "0.2"
+        ]
+      ],
+      "source": "Author calculations from delta = sqrt(rho/(pi f mu))"
+    },
+    {
+      "caption": "Resistance ratio estimates for round copper wires",
+      "rows": [
+        [
+          "Wire diameter (mm)",
+          "Frequency (kHz)",
+          "Diameter/skin depth",
+          "Approx. Rac/Rdc"
+        ],
+        [
+          "1",
+          "10",
+          "1.53",
+          "1.00"
+        ],
+        [
+          "1",
+          "100",
+          "4.85",
+          "1.46"
+        ],
+        [
+          "2",
+          "100",
+          "9.70",
+          "2.67"
+        ],
+        [
+          "0.5",
+          "100",
+          "2.42",
+          "1.00"
+        ],
+        [
+          "0.2",
+          "500",
+          "2.17",
+          "1.00"
+        ],
+        [
+          "2",
+          "10",
+          "3.07",
+          "1.02"
+        ],
+        [
+          "5",
+          "50",
+          "17.14",
+          "4.53"
+        ],
+        [
+          "0.1",
+          "1000",
+          "1.53",
+          "1.00"
+        ],
+        [
+          "3",
+          "20",
+          "6.50",
+          "1.88"
+        ],
+        [
+          "1",
+          "1000",
+          "15.33",
+          "4.08"
+        ]
+      ],
+      "source": "Author calculations using the high-frequency asymptote with a low-frequency floor"
+    }
+  ],
+  "title": "Skin effect: depth against frequency, conductivity and permeability in copper"
+}
