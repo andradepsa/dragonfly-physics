@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -66,7 +66,7 @@
 {\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
 \vspace{3pt}
 {\small\sffamily\color{dggray}Published: 21 December 2026, 18:06 UTC (GMT)\par}
-\vspace{3pt}{\small\color{dggray}BNCC EM13CNT102 · Thermodynamics, Calorimetry\par}
+\vspace{3pt}{\small\color{dggray}Thermodynamics, Calorimetry\par}
 \end{center}
 \vspace{8pt}
 \begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
@@ -81,7 +81,7 @@ The objective of this review is to explain how a block of ice cools fruit juice 
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-Y1YzmrW1Pl24} (\url{https://d-fly.pages.dev/r/Dragonfly-Y1YzmrW1Pl24})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-Y1YzmrW1Pl24} (\url{https://andradepsa.github.io/dragonfly-physics/articles/ice-block-melting-fruit-juice-calorimetry-temperature-review/})\\[3pt]
 \textbf{Published:} 21 December 2026, 18:06 UTC (GMT)\\[3pt]
 \textbf{How to cite:} An ice block melting in fruit juice and the calorimetry of cooling a drink. Dragonfly Journal of Physics. Published 21 December 2026, 18:06 UTC (GMT). \texttt{Dragonfly-Y1YzmrW1Pl24}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -238,7 +238,7 @@ The contribution is therefore both explanatory and methodological. It explains w
 
 Therefore, the melting ice block should be read as a small thermal machine. It stores energy in molecular order, releases cooling capacity at a nearly fixed temperature, and exchanges heat through a moving interface. The juice records the result as temperature, dilution, and taste. Conservation of energy ties those records together and turns a familiar drink into a quantitative physics review.
 
-\begin{table}[htbp]\centering\caption{Adiabatic calorimetry examples for 300 grams of juice initially at 25 degrees Celsius. Juice is approximated as water for the calculation. Source: Author calculations using the energy balance stated in the text.}\begin{tabular}{llll}\toprule Ice added & Ice initial temperature & Predicted outcome & Interpretation \\ 25 g & 0 degrees Celsius & Final near 17.3 degrees Celsius & All ice melts \\ 50 g & 0 degrees Celsius & Final near 10.0 degrees Celsius & All ice melts \\ 50 g & minus 18 degrees Celsius & Final near 8.7 degrees Celsius & Warming ice adds cooling \\ 100 g & 0 degrees Celsius & Near 0 degrees Celsius with ice left & Melting capacity exceeds sensible heat \\ 150 g & 0 degrees Celsius & Near 0 degrees Celsius with more ice left & Temperature pinned by phase change \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Adiabatic calorimetry examples for 300 grams of juice initially at 25 degrees Celsius. Juice is approximated as water for the calculation. Source: Author calculations using the energy balance stated in the text.}\begin{tabularx}{\linewidth}{>{\hsize=1.345\hsize\raggedright\arraybackslash}X>{\hsize=0.692\hsize\raggedright\arraybackslash}X>{\hsize=1.007\hsize\raggedright\arraybackslash}X>{\hsize=0.955\hsize\raggedright\arraybackslash}X}\toprule Ice added & Ice initial temperature & Predicted outcome & Interpretation \\ 25 g & 0 degrees Celsius & Final near 17.3 degrees Celsius & All ice melts \\ 50 g & 0 degrees Celsius & Final near 10.0 degrees Celsius & All ice melts \\ 50 g --- minus 18 degrees Celsius Final near 8.7 degrees Celsius & minus 18 degrees Celsius & Final near 8.7 degrees Celsius & Warming ice adds cooling \\ 100 g & 0 degrees Celsius & Near 0 degrees Celsius with ice left & Melting capacity exceeds sensible heat \\ 150 g & 0 degrees Celsius & Near 0 degrees Celsius with more ice left & Temperature pinned by phase change \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}Q_{\mathrm{sensible}}=mc\Delta T\end{equation}
 \begin{equation}Q_{\mathrm{fusion}}=mL_f\end{equation}
 \begin{equation}m_jc_j(T_{j0}-T_f)=m_iL_f+m_ic_w(T_f-0)\end{equation}
