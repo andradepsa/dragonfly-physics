@@ -1,0 +1,313 @@
+{
+  "abstract": "A rural household may trust an ultraviolet reactor because its lamp still glows blue. The objective of this article is to audit how long a declared dose margin survives lamp ageing and quartz sleeve fouling. The method is an invented composite model with checkable exponential factors and alternative cleaning calendars. A new lamp and clean sleeve deliver 60 millijoules per square centimetre at design flow. The audit benchmark is 40, lamp output falls to 70 percent in twelve months, and sleeve transmission falls by 3 percent per month. The results show benchmark crossing at 6.74 months without cleaning and at 11.29 months with quarterly cleaning. Monthly cleaning extends crossing to 12.81 months, but needs eleven cleanings before month twelve. Two cleanings, at months six and nine, match the quarterly crossing because the final segment governs the end. Adding a month-eleven cleaning extends crossing to 12.30 months with only three cleanings in total. Higher flow, poorer water transmittance, faster fouling, or faster lamp decay can erase these gains. The conclusion is that cleaning buys months, not a new lamp, and sparse late cleaning uses the margin most efficiently.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the reactor, well and household are a declared invented composite teaching scenario, and no real water system was tested.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Initial margin ratio: 60 / 40 = 1.50",
+    "Lamp ageing constant: k = -ln(0.70) / 12 = 0.02972 per month",
+    "Lamp factor: A(t) = exp(-0.02972 t), so A(12) = 0.70",
+    "Sleeve transmission: F(s) = 0.97^s, so F(3) = 0.913 and F(12) = 0.694",
+    "Delivered dose: D(t) = 60 * A(t) * F(s) * W / Q, with W = 1 and Q = 1 in the base case",
+    "Benchmark condition: D(t) = 40, equivalently A(t) * F(s) = 40 / 60 = 0.667",
+    "Uncleaned crossing: exp(-0.02972 t) * 0.97^t = 0.667, giving t = 6.74 months",
+    "Quarterly final segment: exp(-0.02972 t) * 0.97^(t-9) = 0.667, giving t = 11.29 months",
+    "Continuous lamp energy: 0.040 kW * 24 * 365 = 350.4 kWh per year"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "ultraviolet disinfection",
+    "well water",
+    "lamp ageing",
+    "quartz sleeve fouling",
+    "dose margin",
+    "cleaning schedule"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:10:52Z",
+  "references": [
+    {
+      "authors": "Hijnen, W. A. M.; Beerendonk, E. F.; Medema, G. J.",
+      "database": "elsevier",
+      "source": "Water Research",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Inactivation credit of UV radiation for viruses, bacteria and protozoan (oo)cysts in water: a review",
+      "url": "https://doi.org/10.1016/j.watres.2005.10.030",
+      "year": 2006
+    },
+    {
+      "authors": "Bolton, J. R.; Linden, K. G.",
+      "database": "crossref",
+      "source": "Journal of Environmental Engineering",
+      "source_site": "https://crossref.org/",
+      "title": "Standardization of methods for fluence (UV dose) determination in bench-scale UV experiments",
+      "url": "https://doi.org/10.1061/(asce)0733-9372(2003)129:3(209)",
+      "year": 2003
+    },
+    {
+      "authors": "Wait, I.; Johnston, C.; Blatchley, E. R.",
+      "database": "elsevier",
+      "source": "Water Research",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The influence of oxidation reduction potential and water treatment processes on quartz lamp sleeve fouling in ultraviolet disinfection reactors",
+      "url": "https://doi.org/10.1016/j.watres.2007.02.057",
+      "year": 2007
+    },
+    {
+      "authors": "United States Environmental Protection Agency",
+      "database": "epa",
+      "source": "EPA 815-R-06-007",
+      "source_site": "https://nepis.epa.gov/",
+      "title": "Ultraviolet Disinfection Guidance Manual for the Final Long Term 2 Enhanced Surface Water Treatment Rule",
+      "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=600006T3.TXT",
+      "year": 2006
+    },
+    {
+      "authors": "World Health Organization",
+      "database": "who",
+      "source": "World Health Organization",
+      "source_site": "https://www.who.int/",
+      "title": "Guidelines for drinking-water quality: fourth edition incorporating the first and second addenda",
+      "url": "https://iris.who.int/items/7462ffb0-b73d-420b-94b5-6450ad3b768f",
+      "year": 2022
+    },
+    {
+      "authors": "Augsburger, N.; Rachmadi, A. T.; Zaouri, N.; Lee, Y.; Hong, P.-Y.",
+      "database": "acs publications",
+      "source": "Environmental Science and Technology",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Recent update on UV disinfection to fulfill the disinfection credit value for enteric viruses in water",
+      "url": "https://doi.org/10.1021/acs.est.1c03092",
+      "year": 2021
+    },
+    {
+      "authors": "Kowalski, W. J.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Ultraviolet Germicidal Irradiation Handbook: UVGI for Air and Surface Disinfection",
+      "url": "https://doi.org/10.1007/978-3-642-01999-9",
+      "year": 2009
+    },
+    {
+      "authors": "Garay, D. F. A.; Voltolini, L. C.; Bastos, R. G.; Souza, C. F.",
+      "database": "scielo",
+      "source": "Ambiente e Agua - An Interdisciplinary Journal of Applied Science",
+      "source_site": "https://www.scielo.br/",
+      "title": "Effect of turbidity on ultraviolet disinfection of domestic wastewater for agricultural reuse",
+      "url": "https://doi.org/10.4136/ambi-agua.2766",
+      "year": 2021
+    },
+    {
+      "authors": "Santos, F. R.; Urbanetz Junior, J.",
+      "database": "scielo",
+      "source": "Brazilian Archives of Biology and Technology",
+      "source_site": "https://www.scielo.br/",
+      "title": "Rain water treatment by ultraviolet radiation using photovoltaic energy",
+      "url": "https://doi.org/10.1590/1678-4324-2022220079",
+      "year": 2022
+    },
+    {
+      "authors": "Linden, K. G.; Shin, G.; Sobsey, M. D.",
+      "database": "europe pmc",
+      "source": "Water Science and Technology",
+      "source_site": "https://europepmc.org/",
+      "title": "Comparative effectiveness of UV wavelengths for the inactivation of Cryptosporidium parvum oocysts in water",
+      "url": "https://doi.org/10.2166/wst.2001.0731",
+      "year": 2001
+    },
+    {
+      "authors": "Song, K.; Mohseni, M.; Taghipour, F.",
+      "database": "elsevier",
+      "source": "Water Research",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Application of ultraviolet light-emitting diodes (UV-LEDs) for water disinfection: a review",
+      "url": "https://doi.org/10.1016/j.watres.2016.03.003",
+      "year": 2016
+    },
+    {
+      "authors": "Medeiros, R. C.; Silva, K. J. S.; Hoffmann, M. T.; Freitas, B. L. S.; Camargo, M.; Fortes, P. R.; Sabogal-Paz, L. P.; Daniel, L. A.",
+      "database": "springer",
+      "source": "Photochemical and Photobiological Sciences",
+      "source_site": "https://link.springer.com/",
+      "title": "Synergistic effects of chlorine and ozone on ultraviolet disinfection of different microorganisms in secondary wastewater effluent",
+      "url": "https://doi.org/10.1007/s43630-025-00787-8",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A blue glow is a weak certificate. A household ultraviolet reactor can look alive while its germicidal output quietly falls. The lamp may still light every morning. Water may still run clear from the tap. Neither observation measures the dose received by microorganisms passing the quartz sleeve. That gap between appearance and delivered dose is the subject of this audit. The setting is a rural well serving one house. The question is practical rather than decorative. How long does an initial safety margin last, and which cleaning calendar spends it best?\n\nUltraviolet disinfection is a dose problem before it is a plumbing problem. Reviews of inactivation credit show that response depends on organism, wavelength, and fluence [1]. Fluence, often called ultraviolet dose, combines irradiance with exposure time. Bench-scale methods therefore standardise how fluence is measured and reported [2]. A reactor rating that omits flow, water transmittance, lamp age, and sleeve condition hides the variables that decide performance. The nameplate dose is a starting point, not a permanent property. Treating it as permanent is the first error this article tests.\n\nTwo slow losses act together inside a typical low-pressure reactor. The lamp loses ultraviolet output as it ages, even before it fails to start. Deposits also form on the quartz sleeve that separates lamp from water. Research on sleeve fouling links those deposits to water chemistry and treatment conditions [3]. Guidance for drinking-water reactors likewise treats ageing and fouling as design factors, not surprises [4]. Cleaning can reset the second loss. It cannot reset the first. That asymmetry drives every result below.\n\nPublic-health guidance adds a second caution. Ultraviolet treatment inactivates many microorganisms, but turbidity can inhibit the process [5]. It also leaves no disinfectant residual in stored water. A correct dose at noon therefore does not protect a contaminated tank at night. This article does not audit storage, plumbing hygiene, or microbial counts. It audits one narrower claim about time. The claim says that a generous initial margin, plus regular sleeve cleaning, keeps a reactor above benchmark for a full lamp year.\n\nThat claim sounds reasonable until the calendar is priced. Cleaning every month is regular, but it consumes eleven interventions before month twelve. Cleaning every quarter is lighter, yet it may still miss the year. Cleaning only when output looks weak is cheaper still, but appearance cannot see ultraviolet decay. Each calendar also interacts with the date of the last cleaning. A late reset can matter more than several early resets. The audit therefore compares schedules, not merely clean against dirty.\n\nThe declared composite reactor starts at 60 millijoules per square centimetre. The benchmark is 40 in the same units. The initial margin ratio is thus 1.50. Lamp output falls exponentially to 70 percent at month twelve. Sleeve transmission multiplies by 0.97 for each month since cleaning. Flow stays at the design value in the base case. These numbers are invented for audit purposes and are stated before any result. They are plausible teaching values, not measurements from a real house.\n\nThree findings emerge from that simple ledger. First, an uncleaned sleeve spends the whole margin by month 6.74. Second, quarterly cleaning reaches month 11.29, close to but short of the lamp year. Third, monthly cleaning crosses only at month 12.81, after far more work. A sparse calendar can do almost as well as a busy one. Cleanings at months six, nine, and eleven reach month 12.30. That schedule uses three interventions rather than eleven. The difference is the economic heart of the paper. The contribution is a new model for ranking cleaning calendars by final-segment crossing. This novel framing separates timing from frequency.\n\nThe argument proceeds in four steps. The theoretical background separates fluence, ageing, fouling, flow, and water quality. The approach defines the composite reactor and every equation. The development compares calendars, timing tricks, sensitivities, sensors, and replacement choices. The conclusion states a maintenance rule with its limits. Throughout, benchmark crossing means falling below 40, not instant danger. Organisms differ, reactors differ, and validation matters. The audit is a margin ledger, not a health guarantee for any real well.\n\nConsider the household calendar behind the physics. A reactor installed in January may serve visitors in July. Irrigation, laundry, and a new bathroom can raise peak flow without any warning label changing. Children may leave home and reduce demand just as the lamp weakens. Seasonal rain can change well turbidity and iron load. The composite model freezes those social and seasonal motions. Freezing them is not a claim that they are small. It is a way to isolate the maintenance question. Once the calendar effect is known, flow and water-quality sensitivities show how life can disturb it.\n\nThere is also a distinction between dose margin and health margin. Dose margin is a ratio between delivered fluence and an audit benchmark. Health margin depends on source contamination, organism mix, immunity, storage, and exposure volume. A reactor above benchmark may still face a heavily contaminated source. A reactor below benchmark may still inactivate many common bacteria. Public-health guidance therefore uses multiple barriers rather than one heroic device [5]. Source protection, filtration, disinfection, safe storage, and monitoring each carry part of the load. This article audits one barrier through time. It does not demote the others.\n\nThe word cleaning also deserves precision. Wiping a sleeve, acid descaling, replacing O-rings, and inspecting quartz are different acts. Some require shutting valves and draining the chamber. Some expose the user to a fragile mercury lamp. A twenty-minute cleaning in the model is therefore an attention unit, not a service manual. Professional service may cost money but reduce breakage risk. Household service may save money but depend on skill and memory. The ranking by minutes would change if travel or fees dominated. The ranking by crossing month would not.\n\nA final introductory caution concerns language. Words such as steriliser, purifier, and safe can promise more than physics delivers. Ultraviolet light inactivates susceptible microorganisms when dose is sufficient. It does not remove nitrate, lead, hardness, or sediment. It does not repair a cracked well casing or a contaminated tank. Precise language protects households from buying the wrong barrier. It also protects good technology from impossible expectations. This audit uses dose, margin, and crossing because those words can be checked. Vague reassurance cannot be scheduled, measured, or repaired."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Fluence is energy delivered per unit area. For a steady irradiance, it equals irradiance multiplied by exposure time. A microorganism moving through a reactor samples a changing light field, however. Its received fluence depends on path, mixing, absorption, and residence time. Standardised bench methods exist precisely because simple lamp ratings mislead [2]. Inactivation credit reviews then connect fluence to organism-specific log reduction [1]. Some bacteria respond at low fluence. Some viruses need much more. A single benchmark cannot summarise every organism or every health target.\n\nThe benchmark of 40 millijoules per square centimetre is therefore an audit line. It is widely used as a demanding design reference for drinking-water ultraviolet systems. Guidance documents discuss validated dose, operating ranges, and monitoring rather than glow [4]. Recent virus reviews show why one number still needs context [6]. Adenovirus, for example, can require far higher fluence than many bacteria. Crossing below 40 does not prove that every organism survives. Staying above 40 does not prove that every organism is inactivated. The line is useful because it makes margin loss visible.\n\nLamp ageing is the irreversible term in the ledger. Electrode wear, envelope changes, and mercury behaviour reduce ultraviolet output over operating hours. The visible discharge can persist while germicidal emission declines. Handbook treatments of germicidal irradiation separate electrical input from useful ultraviolet output [7]. That distinction matters for household intuition. A lamp drawing normal power is not necessarily delivering normal fluence. Hour counters and intensity sensors exist because eyes cannot grade ultraviolet output. Replacement schedules are therefore based on hours, output, or validated limits.\n\nSleeve fouling is the reversible term, but only partly reversible. Iron, manganese, hardness minerals, organic matter, and biofilm can coat quartz. The coating absorbs or scatters photons before they enter the water. Wait and co-workers studied how oxidation conditions and treatment processes affect sleeve fouling [3]. Their work warns against treating fouling as a fixed universal rate. One well may coat a sleeve in weeks. Another may stay nearly clear for a season. Cleaning restores transmission when deposits are removable. Scratched, etched, or permanently stained quartz may need replacement instead.\n\nWater quality multiplies both losses. Ultraviolet transmittance describes how much 254-nanometre light passes through a water layer. Colour, dissolved organics, iron, and particles reduce that transmission. Turbidity experiments show disinfection efficiency falling as particle load rises [8]. Brazilian rainwater work likewise found flow and water condition shaping ultraviolet performance [9]. Prefiltration can protect both dose delivery and sleeve cleanliness. It also adds its own maintenance obligation. A clogged prefilter that users bypass is not protection. The base model folds water quality into one factor and then tests a poorer value.\n\nWavelength adds another layer that the base model deliberately freezes. Low-pressure mercury lamps emit mainly near 254 nanometres. Nucleic acids absorb strongly in that region, which explains germicidal action. Comparative wavelength studies show that organism response is not flat across the ultraviolet band [10]. Ultraviolet light-emitting diodes offer other wavelengths and instant switching [11]. They also bring thermal, optical, and lifetime questions of their own. Changing source technology does not abolish dose accounting. It changes the ageing curve and the maintenance calendar.\n\nFlow is the fastest way to spend margin. At fixed reactor volume, higher flow shortens residence time. Doubling flow roughly halves exposure time for a parcel of water. Real reactors also have short-circuit paths and uneven velocity fields. Validation testing accounts for hydraulics through challenge organisms and reduction-equivalent dose [4]. A household reactor rated at one flow may be undersized for a shower, laundry, and kitchen tap together. The audit tests a 25 percent flow excess. That single change moves quarterly crossing from month 11.29 to month 4.55. Plumbing demand can defeat a careful cleaning calendar.\n\nCombined treatment research reinforces the same lesson from another direction. Chlorine, ozone, and ultraviolet combinations can help against some organisms [12]. They also add chemistry, by-product, residual, and control questions. Ultraviolet alone leaves no residual for storage or distribution [5]. A rural system may therefore need safe storage, residual disinfection, or both. Those needs sit outside the dose-margin equation. They still limit what any calendar can promise. Maintenance of one reactor is not the whole water-safety plan.\n\nThe theory can be compressed into one multiplication. Delivered dose equals starting dose times lamp factor times sleeve factor. It also scales with water-quality factor and inversely with flow ratio. Multiplication explains why modest losses compound. A lamp at 80 percent and a sleeve at 85 percent give 68 percent together. Neither loss looks dramatic alone. Their product removes almost one third of dose. Cleaning resets only the sleeve factor. Replacement resets lamp and, if the sleeve is cleaned or renewed, both factors. Calendar design is the art of choosing reset dates before the product crosses the line.\n\nPhoton energy gives a scale for the germicidal band. A 254-nanometre photon carries about 4.88 electronvolts. That energy is ample for photochemical damage in nucleic acids. It does not make the water radioactive. It also does not remove dissolved chemicals, metals, or sediment. Those distinctions are elementary, yet marketing often blurs them. Ultraviolet treatment is best understood as inactivation, not purification in every sense. The dose ledger respects that boundary. It asks whether enough photons reach microorganisms for long enough.\n\nAbsorption inside the water explains why geometry matters. Light leaving the sleeve weakens with distance through absorbing water. Microorganisms near the sleeve receive more than those near the chamber wall. Mixing moves parcels between bright and dim regions. Baffles and annular gaps shape that exchange. A validated reactor rating compresses those details into an operating envelope. The composite starting dose inherits that compression. It should not be rebuilt from lamp wattage alone. Electrical watts, ultraviolet watts, irradiance, and fluence are related but distinct quantities [2][7].\n\nAgeing and fouling also differ in observability. Lamp hours can be counted by a timer. Sleeve condition can be inspected during service. Intensity sensors sample part of the optical path. Water transmittance can be measured with suitable instruments. None of those observations alone gives delivered dose. Together, inside a validated envelope, they support control decisions [4]. The model uses calendar time as a proxy for all of them. That proxy is transparent and fragile. Its fragility is exactly why sensitivity cases matter."
+    },
+    {
+      "title": "Approach",
+      "text": "The reactor in this article is a declared invented composite. No house, well, lamp, or sleeve was measured. The composite exists so every number can be checked by hand. It represents a point-of-entry unit treating well water for one rural household. Design flow is the flow at which the starting dose was validated. The starting dose is 60 millijoules per square centimetre. That value already includes reactor geometry and design water quality. The audit benchmark is 40. The initial margin ratio is 60 divided by 40, or 1.50.\n\nLamp ageing follows an exponential curve. The lamp factor at month t is exp(-kt). The constant k is chosen so output reaches 0.70 at month twelve. Solving gives k equal to 0.02972 per month. At month six, the lamp factor is 0.837. At month nine, it is 0.765. The curve is smooth and memoryless. Real lamps may drop faster early, plateau, or fail abruptly. Sensitivity cases therefore test end-of-year outputs of 60 and 80 percent. The base curve is a ledger convention, not a manufacturer promise.\n\nSleeve fouling follows a monthly multiplicative rule. Transmission is 0.97 raised to the months since cleaning. After three months, transmission is 0.913. After six months, it is 0.833. After twelve uncleaned months, it is 0.694. Cleaning resets the exponent to zero. The reset assumes deposits are fully removable. Partial cleaning would leave a lower ceiling after each intervention. That possibility is discussed as a limit rather than hidden in the base case. The 3 percent monthly loss is invented and deliberately easy to audit.\n\nDose at month t is 60 times lamp factor times sleeve factor. Two optional factors modify that product. A water-quality factor below one represents poorer transmittance than design. A flow ratio above one represents demand above design flow. Dose divides by the flow ratio. Benchmark crossing is the first month when dose falls below 40. Equivalently, the combined factor falls below two thirds. Logarithms turn that condition into a straight-line equation within each cleaning segment. Crossing dates are reported to two decimal months for arithmetic clarity. Operational decisions should round them earlier, never later.\n\nFive regular calendars form the main comparison. They are no cleaning, semiannual, quarterly, bimonthly, and monthly cleaning. Cleaning dates fall at whole months. Dose is evaluated just before a scheduled cleaning, when fouling is worst. Average dose over twelve months is computed by numerical integration. Intervention counts exclude a cleaning at month twelve. That date coincides with lamp replacement in the base story. Each cleaning is assigned twenty minutes of household time. The time value is invented and excludes travel, parts, and professional fees. It measures attention, not market cost.\n\nTwo sparse calendars test whether timing beats frequency. The first cleans at months six and nine only. The second adds a cleaning at month eleven. A delayed single cleaning at month 6.73 is also examined. That date sits just before the uncleaned crossing. It shows the value of waiting, and also the danger of waiting. A small error in fouling rate would make that plan cross before help arrives. Sparse calendars are therefore judged with a safety buffer in mind. Elegance without buffer is not a maintenance policy.\n\nSensitivity cases change one input at a time. Starting dose becomes 50 or 80 instead of 60. Flow becomes 80 or 125 percent of design. Water-quality factor becomes 0.85. Monthly fouling becomes 2 or 4 percent. Lamp output at month twelve becomes 60 or 80 percent. Quarterly cleaning is the reference calendar for most sensitivities. These cases are not forecasts. They show which assumptions control the conclusion. A result that survives only at exact base values would deserve little trust.\n\nCitations support mechanisms and context, not the invented numbers. Inactivation reviews support organism dependence [1]. Fluence standardisation supports careful dose language [2]. Fouling research supports the sleeve term [3]. Guidance documents support validation and monitoring language [4][5]. Technology reviews support the discussion of alternative sources [11][6]. Field and laboratory studies support turbidity and flow caution [8][9]. No reference is asked to certify the composite reactor. That separation keeps evidence and arithmetic in their proper places.\n\nUncertainty enters before the first cleaning date. The starting dose may be a validated value, a brochure value, or a hope. Those are not equivalent inputs. Validation testing ties dose claims to challenge organisms and operating conditions [4]. A brochure may quote dose at a flow the house rarely sees. It may assume transmittance cleaner than the well provides. If the true starting dose is 50 rather than 60, the calendar collapses early. Auditing maintenance therefore begins with auditing the rating. Cleaning cannot repair an imaginary margin.\n\nThe composite also assumes the lamp runs continuously. Intermittent operation changes ageing, fouling, and risk in different directions. Fewer operating hours slow lamp decay. Stagnant warm water may encourage biofilm on wetted surfaces. Restarting after idle periods can release particles into the first draw. Some systems keep the lamp on to avoid warm-up delays. Others switch with flow and accept control complexity. The calendar months in this model are operating months. A holiday house should translate them through its own duty cycle.\n\nRecord keeping is the cheapest instrument in the system. A notebook entry with date, lamp hours, sleeve condition, and prefilter change turns memory into evidence. Photographs of the sleeve before cleaning can reveal whether fouling is accelerating. A simple flow check can reveal demand creep. Notes on storms, well work, or discoloured water can explain sudden changes. Such records cost minutes and improve every later decision. They also make professional service faster and more honest. The sparse calendar depends on records more than the monthly one does.\n\nThe approach also separates arithmetic precision from operational precision. Crossing at month 11.29 is exact inside the model. It is not a promise about the ninth day of a real month. Inputs are rounded, invented, and seasonally frozen. Reporting two decimals prevents rounding from hiding the comparison. Acting on two decimals would be a category error. Operators should convert crossings into earlier action dates. A one-month buffer is a reasonable teaching example. The buffer size belongs to risk, uncertainty, and consequence, not to algebra alone.\n\nThe procedure follows five steps. First, the selection criteria fix one composite reactor and one benchmark. Second, the protocol defines lamp, sleeve, flow, and water-quality factors before analysis. Third, each calendar is compared by crossing month, average dose, and household time. Fourth, sensitivity cases change one input while holding the others at base values. Fifth, inclusion of a schedule requires that dose stay above benchmark before every reset. Exclusion applies to calendars that cross before their next cleaning. The data are declared model inputs, and the source of each mechanism is cited separately. This method makes the comparison reproducible from the equations alone."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The uncleaned reactor crosses the benchmark at month 6.74. Its dose is 50.1 at month three and 41.8 at month six. By month nine it has fallen to 34.9. At month twelve it reaches only 29.1. The lamp alone would still give 42.0 at month twelve. The sleeve alone would give 41.6 if the lamp stayed new. Together they give 29.1, because 0.70 times 0.694 equals 0.486. That product is the audit in miniature. Two tolerable losses combine into a large shortfall.\n\nSemiannual cleaning improves the crossing to month 9.77. One cleaning at month six restores sleeve transmission to one. Dose jumps from 41.8 just before cleaning to 50.2 just after. The jump factor is one divided by 0.833, or 1.20. By month twelve, dose is back to 35.0. The single intervention buys 3.04 extra months above benchmark. That is the largest gain per cleaning in the regular set. It still leaves more than two months below the line. Cheap is not the same as sufficient.\n\nQuarterly cleaning crosses at month 11.29. Doses just before cleanings are 50.1, 45.8, and 41.9 at months three, six, and nine. At month twelve, dose is 38.3. Three cleanings buy 4.55 months over the uncleaned case. The gain per cleaning falls to 1.52 months. Average dose over the year rises to 48.3. That average looks comfortable, but averages hide the final segment. Water drawn in month twelve receives the low dose, not the annual mean. Maintenance should be judged at the worst scheduled moment.\n\nBimonthly cleaning crosses at month 11.80. Five cleanings buy 5.06 months over no cleaning. Gain per cleaning falls to about 1.01 months. Month-twelve dose is 39.5, still below benchmark. The calendar feels diligent and still misses the year. That result matters because households often equate effort with safety. Effort applied early cannot repeal lamp ageing. Each reset is smaller when the sleeve is already fairly clean. Frequent cleaning has diminishing returns built into the multiplication.\n\nMonthly cleaning finally passes the lamp year. Crossing occurs at month 12.81, and month-twelve dose is 40.7. Eleven cleanings buy 6.07 months over the uncleaned case. Gain per cleaning is only 0.55 months. Household time reaches 220 minutes before month twelve. Average dose is 49.7, barely above the quarterly average of 48.3. The extra eight cleanings raise average dose by 1.4 units. They mainly protect the final weeks. Whether that protection is worth the attention depends on alternatives.\n\nThe sparse calendars change the ranking. Cleanings at months six and nine cross at month 11.29. That equals quarterly cleaning with one fewer intervention. The reason is algebraic, not magical. After the month-nine reset, both calendars share the same final segment. Earlier history does not enter the final crossing equation. Earlier cleanings only need to keep dose above benchmark until that reset. Quarterly cleaning at month three was therefore insurance, not endgame. Insurance may still be wise when fouling is uncertain.\n\nAdding a month-eleven cleaning extends crossing to month 12.30. The sparse calendar then uses three cleanings and passes the year. Dose just before month eleven is 40.7. Cleaning raises it to 43.3. At month twelve, dose is again 40.7. Household time is sixty minutes. Compared with monthly cleaning, the sparse plan saves 160 minutes. It gives up 0.51 months of crossing margin. That trade looks favourable when dates are remembered reliably. A forgotten month-eleven cleaning destroys the advantage.\n\nTiming can beat frequency even with one cleaning. Cleaning at month six crosses at month 9.77. Delaying that single cleaning to month 6.73 crosses at month 10.14. Waiting gains 0.37 months because the reset starts later. The plan is fragile, however. Dose touches the benchmark almost exactly at the cleaning date. Faster fouling, higher flow, or a missed weekend pushes it below. A prudent calendar cleans before the line, not on it. The audit uses delayed cleaning to reveal structure, not to recommend brinkmanship.\n\nStarting margin changes every calendar. With starting dose 50, quarterly crossing falls to month 5.23. Monthly cleaning reaches only month 6.75. No cleaning crosses at month 3.71. A small margin cannot be rescued by reasonable attention. With starting dose 80, even the uncleaned reactor reaches month 11.52. Quarterly dose at month twelve is 51.1. Oversizing buys resilience against neglect and uncertainty. It may cost more initially and use more energy. The cheapest reactor can become the most demanding to maintain.\n\nFlow excess is more damaging than slow fouling. At 125 percent of design flow, quarterly crossing falls to month 4.55. Monthly cleaning under that flow crosses near month 5.56. At 80 percent flow, quarterly dose at month twelve is 47.9. The same hardware is therefore adequate or inadequate depending on demand. A flow restrictor, larger reactor, or storage tank can matter more than cleaning. Validation guidance treats flow range as part of dose delivery [4]. Households should ask which simultaneous uses the rating assumes. A rating without a flow condition is incomplete.\n\nWater quality has a similar veto. A water-quality factor of 0.85 moves quarterly crossing to month 5.56. That factor is a simplified stand-in for poorer transmittance. Real dose response to transmittance is reactor-specific and nonlinear. Turbidity studies nevertheless show the direction clearly [8]. Rainwater ultraviolet work also ties performance to flow and condition [9]. Prefiltration, iron removal, or softening may protect the reactor. Each pretreatment step needs its own calendar. Moving maintenance upstream does not abolish maintenance.\n\nFouling rate uncertainty is surprisingly forgiving under quarterly cleaning. At 2 percent monthly loss, crossing moves to month 11.76. At 4 percent, it moves to month 10.96. The spread is 0.80 months. Lamp decay uncertainty is less forgiving. If output reaches only 60 percent at month twelve, quarterly crossing is month 8.06. If it reaches 80 percent, month-twelve dose is 43.8. Lamp quality and honest rating therefore dominate late-year performance. Cleaning cannot compensate for a weak lamp for long.\n\nSensors can convert this calendar into feedback. A relative intensity reading near 0.75 corresponds to dose 45 in the base model. Under quarterly cleaning, that reading occurs near month 7.82. It arrives before the month-nine cleaning. An alarm at that level would prompt early attention. It would also create alarms during normal late-segment decline. Setpoints must reflect schedule, flow, and validated dose. Guidance on monitoring exists because raw sensor numbers need interpretation [4]. A fouled sensor window can also lie. Feedback helps only when the sensor itself is maintained.\n\nReplacement timing should be decided before the crossing month. Quarterly cleaning alone crosses at month 11.29. Replacing the lamp then wastes 0.71 months of the nominal year. That is about 5.9 percent of twelve months. The sparse month-eleven cleaning avoids early replacement. It also adds a task near the end of lamp life. If the sleeve is opened then, inspecting seals and quartz is sensible. Mercury lamps require careful handling and proper disposal. Ultraviolet exposure can injure eyes and skin. Maintenance instructions from the manufacturer and local rules govern the real task.\n\nEnergy use puts cleaning time in perspective. A 40-watt lamp running continuously uses 350.4 kilowatt-hours per year. Cleaning does not change that electrical demand. Oversizing to starting dose 80 might raise lamp power or reactor cost. Undersizing saves energy while demanding attention and risking shortfall. Ultraviolet diodes may change the energy and lifetime balance [11]. Their output still decays and their optics still foul. Technology choice should be audited with the same ledger. A new source does not repeal multiplication.\n\nThe practical rule is therefore threefold. First, buy enough validated margin for the real flow and water. Second, clean on a calendar that protects the final segment. Third, replace the lamp by hours or measured output, not by glow. For the composite reactor, cleanings at months six, nine, and eleven suffice. Quarterly cleaning plus a month-eleven cleaning also suffices. Monthly cleaning works but spends attention poorly. No cleaning fails by midsummer of the lamp year. Those statements belong to the declared model, not to every well.\n\nSeveral limits could overturn the ranking. Partial cleaning would lower each reset and favour more frequent attention. Abrasive cleaning could damage quartz and create permanent loss. Biofilm regrowth could make fouling accelerate after each disturbance. Lamp output could fall in steps after power surges. Flow could vary by season, guests, irrigation, or leaks. Water transmittance could worsen after storms or well disturbance. Organism targets could demand a higher benchmark [1][6]. Storage contamination could dominate risk even at perfect dose [5]. A real system needs water testing, validated equipment, and local health guidance.\n\nA worked month-twelve comparison shows the stakes. The uncleaned reactor delivers 29.1, which is 27 percent below benchmark. Quarterly cleaning delivers 38.3, only 4 percent below. Monthly cleaning delivers 40.7, less than 2 percent above. The sparse late calendar also delivers 40.7 at month twelve. Small percentages near the line should not inspire false confidence. Measurement error, partial cleaning, or one busy weekend can erase them. A prudent operator acts before the arithmetic becomes exact. Margin is useful only while it remains margin.\n\nThe same ledger can be reused for other declared systems. Replace the starting dose, benchmark, ageing endpoint, and fouling rate. Then solve each segment and compare calendars by crossing, time, and fragility. A diode system would need its own ageing and thermal factors [11]. A surface-water system would need stronger pretreatment and validation language [4]. A wastewater system would face different organisms and particle loads [8][12]. The equations travel better than the numbers. That portability is the teaching value of the audit.\n\nThree questions summarise the household version. What validated dose does the reactor deliver at our highest real flow? How fast do lamp and sleeve lose output in our water? Which dated interventions keep the final segment above benchmark? If those questions have written answers, maintenance becomes engineering. If they have only a blue glow and a purchase receipt, maintenance is theatre. The difference is not expensive equipment alone. It is the habit of counting what cannot be seen.\n\nCost language needs the same discipline as dose language. Sixty minutes of household attention is not sixty minutes of professional labour. A lamp, sleeve, seals, prefilter, and water test have separate prices. Electricity for continuous operation may exceed cleaning consumables. Early replacement wastes lamp life but may reduce risk. Late replacement saves parts while spending margin. The model prices only attention so the calendar effect stays visible. A full household budget would add money, skill, downtime, and failure consequence. Those additions could favour service contracts or larger equipment."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Cleaning buys months, not a new lamp. In the declared composite, no cleaning crosses the 40 benchmark at month 6.74. Quarterly cleaning reaches month 11.29. Monthly cleaning reaches month 12.81 after eleven interventions. The sparse three-cleaning calendar reaches month 12.30. The final cleaning date governs the end because earlier resets vanish from the final segment. That is the central scheduling insight. Frequency feels safer, but timing spends margin better.\n\nThe result should not be read as permission to neglect a real reactor. Faster fouling, weaker lamps, higher flow, and poorer water all move crossing earlier. A benchmark is not a guarantee against every organism [1][7]. Ultraviolet treatment leaves no residual for storage [5]. Real households need validated sizing, prefiltration where required, sensor or hour discipline, and safe lamp replacement. Within those limits, the ledger gives a clear rule. Protect the last segment, remember the late cleaning, and never trust the blue glow.\n\nFuture work could replace invented factors with measured ones. Lamp output could be logged against operating hours. Sleeve transmission could be photographed and measured after each cleaning. Flow and transmittance could be recorded across seasons. Microbial testing could then be compared with the dose ledger. Such a study would test whether sparse late cleaning survives real variability. It would also reveal partial-cleaning ceilings and sensor drift. Until then, the composite result is a disciplined hypothesis. Its equations are exact, and its inputs are openly provisional.\n\nThe final advice fits on a card beside the reactor. Record the installation date and lamp hours. Clean the sleeve at months six, nine, and eleven for this composite case. Replace the lamp at month twelve or earlier if output or validation requires it. Recheck flow after plumbing changes and water quality after storms. Keep storage clean because ultraviolet leaves no residual [5]. Treat every date as earlier than the crossing arithmetic suggests. A calendar remembered is a barrier maintained.\n\nThe audit therefore ends with a modest claim. A declared margin, two exponential losses, and dated resets are enough to rank calendars. Sparse late cleaning beats busy early cleaning in this composite. Flow, water quality, and lamp honesty can overturn that ranking. Those are not defects in the method. They are the method working as intended. It shows exactly which facts a household must learn next.\n\nOne more comparison clarifies why averages should not govern maintenance. Monthly cleaning has the highest average dose, at 49.7. Quarterly cleaning averages 48.3, and the sparse late calendar averages 47.4. Judged by average alone, monthly cleaning wins. Judged by crossing, work, and final-segment protection, the sparse calendar is more efficient. Households do not drink the annual average. They drink water drawn on particular days, including the worst week before replacement. A maintenance rule must protect that week. Otherwise, comfort in early months subsidises risk in late months.\n\nThe same point applies to lamp replacement marketing. A twelve-month lamp life does not promise twelve months above every benchmark. It may describe expected operating life under stated conditions. Dose at month twelve depends on starting margin and sleeve condition. In this composite, a clean sleeve at month twelve still gives only 42.0. That is barely above the benchmark before any fouling. Replacement is therefore not an optional refresh after the year. It is part of the dose design. Delaying it consumes margin that cleaning cannot restore.\n\nFor teaching, the reactor offers a compact lesson in exponentials. Students can solve the uncleaned crossing with logarithms. They can then move one cleaning date and watch the final segment change. They can test flow excess and see a plumbing variable defeat chemistry. They can debate buffers, records, and the ethics of vague safety claims. The physics is accessible, but the judgement is adult. Numbers rank the calendars, while uncertainty decides how much buffer to buy. That pairing is the proper end of the audit."
+    }
+  ],
+  "slug": "ultraviolet-well-water-cleaning-schedule-lamp-aging-dose-margin-audit-physics",
+  "tables": [
+    {
+      "caption": "Cleaning calendars for the declared composite reactor, starting dose 60 and benchmark 40 millijoules per square centimetre.",
+      "rows": [
+        [
+          "Calendar",
+          "Cleanings before month 12",
+          "Crossing month",
+          "Dose at month 12",
+          "Average dose, months 0-12",
+          "Household time (minutes)"
+        ],
+        [
+          "No cleaning",
+          "0",
+          "6.74",
+          "29.1",
+          "42.7",
+          "0"
+        ],
+        [
+          "Semiannual",
+          "1",
+          "9.77",
+          "35.0",
+          "46.2",
+          "20"
+        ],
+        [
+          "Quarterly",
+          "3",
+          "11.29",
+          "38.3",
+          "48.3",
+          "60"
+        ],
+        [
+          "Bimonthly",
+          "5",
+          "11.80",
+          "39.5",
+          "49.0",
+          "100"
+        ],
+        [
+          "Monthly",
+          "11",
+          "12.81",
+          "40.7",
+          "49.7",
+          "220"
+        ],
+        [
+          "Sparse: months 6 and 9",
+          "2",
+          "11.29",
+          "38.3",
+          "47.2",
+          "40"
+        ],
+        [
+          "Sparse: months 6, 9 and 11",
+          "3",
+          "12.30",
+          "40.7",
+          "47.4",
+          "60"
+        ]
+      ],
+      "source": "Computed from lamp factor exp(-0.02972 t), sleeve transmission 0.97 per month since cleaning, design flow, and twenty minutes per cleaning."
+    },
+    {
+      "caption": "Sensitivity of benchmark crossing to one changed input at a time, with quarterly cleaning unless stated otherwise.",
+      "rows": [
+        [
+          "Changed input",
+          "Value",
+          "Crossing month",
+          "Reading"
+        ],
+        [
+          "Starting dose, low case",
+          "50",
+          "5.23",
+          "Small margin fails early"
+        ],
+        [
+          "Starting dose, high case",
+          "80",
+          "Beyond 12",
+          "Month-12 dose 51.1"
+        ],
+        [
+          "Flow ratio, excess demand",
+          "1.25",
+          "4.55",
+          "Demand defeats calendar"
+        ],
+        [
+          "Flow ratio, reduced demand",
+          "0.80",
+          "Beyond 12",
+          "Month-12 dose 47.9"
+        ],
+        [
+          "Water-quality factor",
+          "0.85",
+          "5.56",
+          "Poor transmittance vetoes margin"
+        ],
+        [
+          "Monthly fouling loss, slow",
+          "2 percent",
+          "11.76",
+          "Modest gain"
+        ],
+        [
+          "Monthly fouling loss, fast",
+          "4 percent",
+          "10.96",
+          "Modest loss"
+        ],
+        [
+          "Lamp output at month 12, weak lamp",
+          "60 percent",
+          "8.06",
+          "Weak lamp dominates"
+        ],
+        [
+          "Lamp output at month 12, strong lamp",
+          "80 percent",
+          "Beyond 12",
+          "Month-12 dose 43.8"
+        ]
+      ],
+      "source": "Computed from the declared composite model; crossing beyond month 12 is reported as beyond the lamp year rather than extrapolated as advice."
+    }
+  ],
+  "title": "Cleaning Buys Months, Not a New Lamp: A Twelve-Month Dose-Margin Audit of Ultraviolet Well-Water Disinfection"
+}
