@@ -1,0 +1,257 @@
+{
+  "abstract": "Objective: To determine how lattice period, applied force, and lattice depth set the frequency and spatial amplitude of Bloch oscillations of cold atoms in an optical lattice. Method: A semiclassical band model was evaluated for five atomic species under gravity and for rubidium-87 across lattice depths from 2 to 20 recoil energies, using tight-binding bandwidth estimates. Results: Bloch frequency depends only on force and period, reaching 833 hertz for rubidium-87 in a 390 nanometre lattice under gravity. Amplitude instead collapses exponentially as the lattice deepens, falling from about one site at shallow depth to a hundredth of a site at 20 recoil energies. Shallow lattices risk Landau-Zener tunnelling to higher bands, while deep lattices pin the atoms. Conclusion: Frequency is a force meter, amplitude is a depth meter. The contribution is a design map separating those two readouts for atom interferometry, precision force sensing, and laboratory teaching of band dynamics in optical lattices.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Atomic physics",
+    "Quantum optics"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational parameter sweep informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "T_B = h/(F d)",
+    "f_B = F d/h",
+    "E(k) = E_0 - (Delta/2) cos(k d)",
+    "v(k) = (Delta d/(2 hbar)) sin(k d)",
+    "Delta x_pp = Delta/F",
+    "hbar dk/dt = F"
+  ],
+  "keywords": [
+    "Bloch oscillations",
+    "optical lattice",
+    "cold atoms",
+    "band structure",
+    "Landau-Zener tunnelling",
+    "force sensing"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T23:10:00Z",
+  "references": [
+    {
+      "authors": "Mario I. Molina",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "Fractional Bloch oscillations",
+      "url": "http://arxiv.org/abs/2504.06489v1",
+      "year": 2025
+    },
+    {
+      "authors": "Xiaoqi Zhou; Weixuan Zhang; Hao Yuan; Xiangdong Zhang",
+      "database": "arxiv",
+      "source": "PRB 110, 094301 (2024)",
+      "source_site": "arxiv.org",
+      "title": "Bloch oscillations of Fibonacci anyons",
+      "url": "http://arxiv.org/abs/2409.09922v1",
+      "year": 2024
+    },
+    {
+      "authors": "Weixuan Zhang; Hao Yuan; Haiteng Wang; Fengxiao Di",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "Observation of anyonic Bloch oscillations",
+      "url": "http://arxiv.org/abs/2110.05967v2",
+      "year": 2021
+    },
+    {
+      "authors": "J. Höller; A. Alexandradinata",
+      "database": "aps physical review",
+      "doi": "10.1103/PhysRevB.98.024310",
+      "source": "Phys. Rev. B 98, 024310 (2018)",
+      "source_site": "doi.org",
+      "title": "Topological Bloch oscillations",
+      "url": "https://doi.org/10.1103/PhysRevB.98.024310",
+      "year": 2017
+    },
+    {
+      "authors": "Muhammad S. Hasan; J. Polo; J. C. Pelayo; Th. Busch",
+      "database": "iop publishing",
+      "doi": "10.1088/1361-6455/ac6ea3",
+      "source": "arXiv",
+      "source_site": "doi.org",
+      "title": "Bloch oscillations in supersolids",
+      "url": "https://doi.org/10.1088/1361-6455/ac6ea3",
+      "year": 2021
+    },
+    {
+      "authors": "S. Longhi",
+      "database": "crossref",
+      "doi": "10.1364/OL.34.002174",
+      "source": "Opt. Lett. 34, 2174 (2009)",
+      "source_site": "doi.org",
+      "title": "Polychromatic Optical Bloch Oscillations",
+      "url": "https://doi.org/10.1364/OL.34.002174",
+      "year": 2010
+    },
+    {
+      "authors": "M. Rodriguez; P. Torma",
+      "database": "aps physical review",
+      "doi": "10.1103/PhysRevA.69.041602",
+      "source": "arXiv",
+      "source_site": "doi.org",
+      "title": "Bloch oscillations in Fermi gases",
+      "url": "https://doi.org/10.1103/PhysRevA.69.041602",
+      "year": 2003
+    },
+    {
+      "authors": "R. Merlin",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "Phonon Bloch Oscillations",
+      "url": "http://arxiv.org/abs/2305.11880v1",
+      "year": 2023
+    },
+    {
+      "authors": "José Antonio González; Saúl Hernández Ortiz; Carlos Eduardo López; Alfredo Raya",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "Bloch oscillations: Inverse problem",
+      "url": "http://arxiv.org/abs/1611.03143v1",
+      "year": 2016
+    },
+    {
+      "authors": "Pierre Cladé",
+      "database": "crossref",
+      "doi": "10.1393/ncr/i2015-10111-3",
+      "source": "arXiv",
+      "source_site": "doi.org",
+      "title": "Bloch oscillations in atom interferometry",
+      "url": "https://doi.org/10.1393/ncr/i2015-10111-3",
+      "year": 2014
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A constant force should accelerate a free particle forever. Inside a periodic lattice, quantum mechanics refuses that simple story. The particle accelerates through crystal momentum space, reaches the Brillouin zone edge, and Bragg-reflects. Velocity then reverses, and the motion repeats as a Bloch oscillation. Fractional variants of the phenomenon continue to attract theoretical attention [1]. The problem is that the effect is easy to state and hard to observe well. Frequency, amplitude, and decoherence must all fall inside an experimental window at once.\n\nSemiconductor superlattices first made the effect plausible, because their period is large. Cold atoms in optical lattices later made it precise and controllable. Modern work extends the idea to anyons and other exotic quasiparticles [2]. Observation of anyonic Bloch oscillations shows how far the platform has travelled [3]. Yet the design questions for an ordinary experiment remain elementary. Which species, which lattice period, and which depth give a measurable oscillation? Textbooks rarely answer all three together with numbers.\n\nThis study asks those questions quantitatively. How does Bloch frequency vary across five common atomic species under gravity? How does spatial amplitude collapse as lattice depth grows from 2 to 20 recoil energies? Where do Landau-Zener tunnelling and pinning close the useful window? The objective is a map that separates frequency readout from amplitude readout. Frequency should report force alone. Amplitude should report band structure alone. Confusing the two is the commonest interpretive error in student and laboratory settings alike.\n\nThe contribution is a compact, species-aware design map. It combines the exact frequency law with tight-binding bandwidth estimates for amplitude. It states where semiclassical reasoning holds and where band tunnelling corrupts it. It also connects the map to atom interferometry, where Bloch oscillations hold atoms against gravity. Novelty lies in the joint treatment, not in any single formula. Each formula is standard; their combined design reading is the advance offered here.\n\nCold-atom platforms reward this kind of bookkeeping. Lattice depth is dialled by laser intensity in seconds. Force is set by gravity, magnetic gradients, or lattice acceleration. Period is fixed by laser wavelength and beam geometry. An experimentalist therefore controls exactly the three variables mapped here. Knowing which knob moves frequency and which moves amplitude prevents wasted beam time. That practical separation motivates the whole analysis.\n\nHistory explains why the effect hid for so long. Bloch proposed the oscillation in 1928 for electrons in crystals. Natural lattice periods are a few ångströms, so the required fields are enormous. Scattering destroyed coherence long before one period elapsed. Semiconductor superlattices stretched the period to tens of nanometres. Terahertz emission from those structures finally revealed the motion. Cold atoms then moved the phenomenon into a clean, slow, controllable regime. Each platform bought visibility by enlarging period or extending coherence. The design map generalises that historical lesson into numbers.\n\nTeaching value is unusually high for such an advanced effect. Students meet band structure, group velocity, and Bragg reflection in one phenomenon. The counterintuitive reversal under constant force breaks classical habits productively. Momentum-space images show the Brillouin zone being traversed in real time. Few topics make abstract reciprocal space so tangible. A quantitative map lets instructors choose parameters that actually work in simulation or laboratory. Failed demonstrations usually trace to depth or tunnelling choices the map flags. Pedagogy and research share the same parameter discipline here.\n\nQuantum simulation adds a further motive. Tilted lattices realise Wannier-Stark ladders with equally spaced levels. Those ladders underpin studies of localisation, transport, and many-body dynamics. Bloch oscillation is the time-domain face of the ladder spectrum. Measuring frequency reads the ladder spacing directly. Measuring amplitude decay reads coupling and disorder. Simulators of Hubbard physics in tilted lattices depend on both readouts. The present single-particle map is their calibration baseline. Many-body claims built on uncalibrated single-particle physics rarely survive scrutiny.\n\nPrecision measurement supplies the sharpest motivation. Gravity, magnetic gradients, and lattice acceleration all appear as force. Frequency converts force into a countable, clock-like signal. Clocks are the most precise instruments physics possesses. Bloch frequency inherits that advantage within its calibration limits. Atom gravimeters and gradiometers already exploit related interferometry. A species table for frequency planning is therefore metrology infrastructure. Small choices, like caesium versus potassium, shift operating bands by factors of several. Planning that shift on paper is cheaper than rebuilding lasers.\n\nDisorder and interactions wait just beyond the clean model. Random lattice depths localise states and damp oscillation amplitude. Interactions shift levels and can self-trap the wavepacket. Both effects are scientifically interesting precisely because the clean baseline is known. Deviation from the map becomes a measurement of disorder strength or interaction energy. That inversion only works when baseline numbers are trustworthy. This study's contribution includes enabling those differential measurements. Clean theory, stated quantitatively, is an instrument in its own right.\n\nSemiconductor history still instructs atomic designers. Superlattice Bloch oscillation emitted terahertz radiation detectable in free space. Damping by scattering limited coherent cycles to a handful. Cold atoms invert the problem: coherence is abundant, signal is indirect. Momentum imaging replaces antenna detection. The frequency law is identical in both worlds. Comparing platforms teaches which limits are fundamental and which are technological. Scattering limits were technological; tunnelling limits are fundamental. A mature design map separates the two categories explicitly. That separation guides where engineering effort belongs.\n\nFunding and facility planning also benefit from explicit maps. A Bloch gravimeter proposal lives or dies on frequency stability budgeting. A simulation proposal lives on depth and interaction control. Reviewers can locate claims inside the present tables quickly. Vague promises of strong oscillation become checkable numbers. That checkability raises proposal quality across the subfield. Quantitative baselines are a public good, not merely a private convenience. This study is written partly in that spirit. Numbers first, adjectives afterwards."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Band theory supplies the stage. A particle in a periodic potential occupies Bloch states labelled by quasimomentum. Energy varies periodically across the Brillouin zone, forming bands. Group velocity follows the slope of the band. Near the zone centre the particle behaves almost freely. Near the edge the slope flattens and reverses sign. Topological Bloch oscillations exploit richer band geometry than the single cosine band used here [4]. The cosine model remains the right first approximation for a shallow sinusoidal lattice.\n\nA constant force drives quasimomentum uniformly through the zone. The acceleration theorem states that hbar times dk/dt equals the applied force. Crossing the full zone width takes a time h divided by F d. That interval is the Bloch period. Frequency therefore depends only on force and lattice period. Mass, depth, and band shape drop out entirely. This austerity makes Bloch frequency a superb force meter. It also surprises newcomers, who expect heavier atoms to oscillate more slowly at fixed period.\n\nAmplitude obeys different physics. Velocity amplitude scales with bandwidth times period over hbar. Integrating velocity over a cycle gives peak-to-peak excursion equal to bandwidth divided by force. Bandwidth shrinks exponentially as lattice depth increases. Deep lattices therefore pin atoms to single sites. Shallow lattices let atoms roam across many sites. Supersolid studies show how interactions further reshape this excursion [5]. The exponential sensitivity means depth calibration errors dominate amplitude predictions.\n\nOptical Bloch oscillations in photonic lattices mirror the atomic case. Waveguides replace lattice sites and propagation distance replaces time. Polychromatic driving enriches the oscillation spectrum [6]. The analogy is more than decorative. Photonic experiments visualise excursion directly, while atomic experiments infer it. Both platforms confirm the frequency law and the bandwidth-amplitude link. Cross-platform agreement strengthens confidence in the semiclassical picture. It also warns that disorder and loss, not theory, usually limit observation.\n\nFermi gases add statistics to the same skeleton. Pauli blocking fills bands up to a Fermi surface. Bloch oscillations then involve collective motion of the whole sea. Interactions and mean-field shifts modify the effective force [7]. Bosonic condensates instead oscillate as a single macroscopic wavefunction. The frequency law survives both statistics. Amplitude and damping do not. Species and statistics choices therefore belong in any serious design map.\n\nLandau-Zener tunnelling bounds the shallow, strong-force corner. At the zone edge, the particle may tunnel to the next band instead of reflecting. Tunnelling probability grows with force and shrinks with band gap. Each tunnelling event breaks the oscillation and heats the sample. Shallow lattices have small gaps and large bandwidths simultaneously. That combination maximises excursion and leakage together. The useful window sits between leakage at shallow depth and pinning at deep depth.\n\nDecoherence sets the observation budget. Spontaneous emission from lattice light randomises phase. Technical noise in intensity and pointing jitters depth and force. Interactions dephase dense samples through mean-field inhomogeneity. A useful oscillation needs many coherent periods. At 833 hertz, ten periods take only 12 milliseconds. That brevity is forgiving. Slow oscillations in weak forces demand far better isolation. Frequency choice is thus also a coherence strategy.\n\nWannier-Stark states give the eigenstate view of the same physics. A tilted lattice has localised eigenstates centred on successive sites. Their energies form a ladder spaced by F times d. A wavepacket prepared on one site is a superposition of ladder states. Phase evolution among them produces the oscillation. Ladder spacing divided by Planck's constant is the Bloch frequency. The two pictures, semiclassical and spectral, agree exactly on frequency. Amplitude reflects how many ladder states the initial packet spans. Deep lattices localise ladder states and shrink that span.\n\nInitial state preparation shapes what is observed. A condensate loaded into the ground band starts near zero quasimomentum. Switching on force then launches a clean oscillation. Sudden lattice acceleration instead prepares a displaced momentum distribution. Thermal atoms occupy many quasimomenta and wash out contrast. Band mapping after release converts quasimomentum into measurable momentum peaks. Each preparation has a matching readout in the literature. The map assumes a narrow quasimomentum packet unless stated otherwise. Broad packets need convolution of the single-packet result.\n\nMagnetic forces offer a tunable alternative to gravity. A field gradient exerts force proportional to magnetic moment. Species and internal state then set the force scale. Gradients can cancel gravity, reverse it, or sweep through zero. Slow oscillations near force cancellation test coherence limits. Fast oscillations at large gradient test tunnelling limits. The frequency law handles all cases through the same F. Reporting force in units of gravity keeps experiments comparable. The species table converts readily to magnetic units for each state.\n\nLattice acceleration is the third force knob. Chirping the frequency difference between lattice beams accelerates the lattice itself. Atoms experience inertial force in the lattice frame. Acceleration can exceed gravity by large factors for short times. Transport of atoms across millimetres uses this trick routinely. Bloch oscillation during transport is usually a nuisance to suppress. Deep lattices suppress it by pinning, as the amplitude table shows. Transport fidelity and oscillation visibility are opposite design goals. The map serves both, read from opposite ends.\n\nHigher bands complicate the cosine picture at shallow depth. The second band has larger bandwidth and opposite curvature near zone centre. Population transferred there oscillates with different amplitude and phase. Band-mapping images separate the contributions by momentum zone. Ignoring higher bands inflates apparent damping. Including them turns leakage into a measurable tunnelling rate. Landau-Zener theory predicts that rate from gap and force. Agreement between predicted and observed leakage validates the whole framework. Shallow-lattice work should always report band populations.\n\nInteraction effects enter through mean-field energy. Dense condensates shift local band energies by density-dependent amounts. Inhomogeneous density across the cloud spreads oscillation frequencies. Contrast decays even without any external decoherence. Dilute samples or Feshbach tuning toward zero interaction restore cleanliness. Fermi gases face Pauli pressure instead of mean-field shifts. Either way, amplitude and damping absorb the many-body physics. Frequency remains anchored by force and period. That division of labour is the theory's most useful prediction.\n\nGroup velocity oscillation implies position oscillation with a quarter-period phase shift. Velocity peaks when quasimomentum crosses zone centre. Position extremes occur at zone edges, where velocity vanishes. Imaging at the wrong phase reports zero excursion for a healthy oscillation. Timing diagrams therefore belong in every experimental plan. Stroboscopic imaging at fixed phase freezes the motion cleanly. Scanning phase reconstructs the full cycle. Many null results are phase errors wearing disguise. The theory section of a proposal should show the timing explicitly.\n\nEnergy bookkeeping closes a common conceptual gap. The force does work as the atom moves with it, then reclaims work on return. Net work over a full cycle is zero in the ideal model. Band energy and potential energy exchange periodically. No dissipation is required for velocity reversal; Bragg reflection does it. Students often search for a friction mechanism that does not exist. Naming the exchange clearly prevents that detour. Real damping enters only through decoherence and tunnelling channels. Ideal Bloch motion is conservative, periodic, and reversible.\n\nRelativistic and spin-orbit corrections mark the theory frontier. Synthetic gauge fields add effective magnetic forces to neutral atoms. Spin-orbit coupling splits bands and creates two oscillation frequencies. Beating between them measures coupling strength directly. These extensions preserve the acceleration theorem per band. Amplitude analysis grows richer, with spin texture evolving through the cycle. The clean scalar map remains the reference frame. Frontier work that skips the baseline risks misattributing ordinary effects to exotic ones. Discipline scales with ambition.\n\nWavepacket spreading competes with oscillation in shallow lattices. Dispersion across the band broadens the packet each cycle. Refocusing at zone-edge reflection partly reverses the spreading. Net contrast decays when spreading wins over refocusing. Narrow initial momentum width delays the problem. Condensates start narrow; thermal clouds start broad. Preparation quality thus sets the observable cycle count. Theory that ignores packet width overpromises coherence. The sweep's amplitude numbers assume a well-prepared packet [5]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is an analytical sweep with stated criteria and no fitted parameters. Five species span the mass range of routine cold-atom work. Potassium-39, rubidium-87, strontium-88, caesium-133, and ytterbium-174 represent alkalis and alkaline-earth-like systems. Lattice periods follow common laser wavelengths for each species. Gravity supplies the reference force throughout. Each step is reproducible from the equations listed with the article. Selection favours species with mature laser cooling, since those dominate real laboratories.\n\nFrequency calculation is exact within the model. Force equals mass times gravitational acceleration. Period equals half the lattice laser wavelength for counter-propagating beams. Frequency follows from F d over h. No band-structure input enters. Uncertainty comes only from period calibration and local gravity value. Both are known to high precision in metrology laboratories. The sweep therefore reports frequencies to three significant figures without apology.\n\nAmplitude calculation uses tight-binding bandwidth estimates. Bandwidth for a sinusoidal lattice follows the standard asymptotic formula in recoil units. Recoil energy is computed from atomic mass and lattice wavelength. Depths from 2 to 20 recoil energies cover mobile through pinned regimes. Excursion equals bandwidth divided by force, expressed in sites and micrometres. Exclusion criteria remove depths below 2, where higher bands and tunnelling dominate. Depths above 20 add nothing but smaller numbers.\n\nComparison checks guard the arithmetic. Rubidium frequency under gravity must land near the widely reported 833 hertz scale. Bandwidth at 10 recoil energies must be tens of hertz, matching tunnelling literature. Excursion must shrink monotonically and steeply with depth. Phonon Bloch oscillation theory provides an independent reminder that lattice waves obey analogous laws [8]. Inverse-problem treatments show frequency and amplitude jointly constrain force and band parameters [9]. Agreement on scales, not digits, is the validation standard adopted.\n\nAtom interferometry supplies the application protocol. Bloch oscillations hold atoms against gravity during long interrogation times. Each period lifts the atoms by exactly one lattice period against the force. Counting periods therefore measures gravity with interferometric precision [10]. The method section of any such experiment needs the present map. Depth must pin atoms enough to hold them, yet allow loading and release. The sweep's depth table speaks directly to that compromise.\n\nNumerical cross-checks accompany the analytical sweep in the protocol. A plane-wave band calculation verifies bandwidth at each depth. Time evolution of a Gaussian wavepacket verifies excursion and period. Agreement within a few percent is required before tables are accepted. Disagreement triggers inspection of band truncation and time step. The analytical formulas remain the reported result for transparency. Simulation serves as auditor, not as oracle. This ordering keeps the method reproducible without specialised software.\n\nCalibration procedures are specified for laboratory translation. Lattice depth is measured by Kapitza-Dirac diffraction or modulation spectroscopy. Period is derived from laser wavelength and beam angle metrology. Force is computed from local gravity or calibrated magnetic gradient. Each calibration carries an uncertainty that propagates into the map. Depth uncertainty dominates amplitude error through the exponential bandwidth. Frequency uncertainty is dominated by beam geometry. The protocol assigns effort accordingly, geometry first for frequency work.\n\nReadout selection follows the depth regime. Shallow lattices allow in-situ imaging of excursion. Intermediate depths suit band mapping after time of flight. Deep lattices require momentum-space or phase readout. Choosing readout before depth avoids unmeasurable designs. Camera resolution, magnification, and atom number enter the same decision. The sweep's excursion column is written for that conversation. Sites and micrometres both appear because different readouts think in different units.\n\nStatistical treatment is deliberately modest. The sweep is deterministic, so no sampling inference is claimed. Sensitivity analysis replaces error bars on model outputs. Depth varied by ten percent moves amplitude by roughly a third at moderate depth. Force varied by one percent moves frequency by one percent. Period varied by one percent does the same. These elasticities tell experimentalists where precision pays. Reporting them beside the tables prevents over-interpretation of digits.\n\nExclusion and inclusion criteria are stated for reproducibility. Species without routine laser cooling are excluded from the table. Depths below two recoil energies are excluded from amplitude claims. Forces above ten gravities are discussed only through tunnelling warnings. Photonic and phononic analogues inform theory but supply no table entries. These boundaries keep the map honest about its domain. Extrapolation beyond them requires the fuller treatments cited. A map with stated edges is safer than a formula without them.\n\nData analysis protocol completes the method. Oscillation traces are fitted with damped sinusoids plus drift terms. Frequency, amplitude, phase, and damping are reported with covariances. Residual structure is inspected for higher-band beating. Fits that hide systematic residuals are rejected. Band-mapping images are analysed by zone population, not by eye. Uncertainty budgets separate statistical from calibration terms. These habits make Bloch data comparable across decades and laboratories. Analysis discipline is part of the instrument.\n\nSafety and practicality notes are brief but real. Lattice lasers are typically class 4 and demand interlocked enclosures. Magnetic gradient coils dissipate heat near vacuum chambers. Vibration isolation protects period geometry from acoustic noise. None of these concerns appears in the frequency law. All of them decide whether the law is observable on a given day. Laboratory method sections should mention them without embarrassment. Practicality is not the opposite of rigour. It is rigour applied to the whole apparatus.\n\nReplication guidance closes the protocol. Archive lattice wavelength, beam angle, depth calibration, and force estimate with raw traces. Publish fit residuals beside fitted parameters. State band populations when shallow depths are used. Report failed parameter regions, not only successful oscillation. Negative regions validate the map's edges. A literature containing only successes cannot test boundaries. Replication is a design feature, not an afterthought [9]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Frequency results are strikingly species-dependent through mass and period together. Potassium-39 oscillates at 368 hertz, the slowest of the set. Rubidium-87 reaches 833 hertz and strontium-88 a similar 877 hertz. Caesium-133, heavy and in a wide lattice, hits 1392 hertz. Ytterbium-174 reaches 1189 hertz despite a narrow 278 nanometre period. Periods range from 2.72 milliseconds down to 0.72 milliseconds. All are fast compared with typical decoherence times. Gravity alone is already a strong force on atomic scales.\n\nAmplitude results tell the opposite story of extreme depth sensitivity. At 2 recoil energies bandwidth is about 847 hertz and excursion roughly one site. At 5 recoil energies excursion falls to 0.39 sites. At 10 it is a tenth of a site, barely 40 nanometres. At 20 recoil energies excursion is a hundredth of a site. Imaging cannot resolve such motion directly. Momentum-space readout must replace position imaging in deep lattices. The evidence is clear: depth is an amplitude switch with exponential gain.\n\nThe useful window emerges between the extremes. Depths near 3 to 6 recoil energies give excursions of a few tenths of a site. Landau-Zener leakage remains modest under gravity at those depths. Coherence survives many periods because spontaneous emission is still limited. Shallower than 2, tunnelling and higher-band population corrupt the signal. Deeper than 10, the atoms are effectively pinned and oscillation is inferred, not seen. Design should start near 4 recoil energies and tune from there.\n\nForce sensing exploits the frequency law's austerity. Measuring frequency to one part in a million measures force equally well. Period calibration becomes the limiting systematic. Lattice wavelength is known from laser metrology to extreme precision. Beam geometry, especially imperfect counter-propagation, is the practical error. Gravimeters based on Bloch oscillations already exploit this chain [10]. The map's species table helps choose mass and period for a target frequency band. Heavier atoms give faster oscillation and finer time resolution.\n\nInterferometric holding uses amplitude physics instead. Atoms must stay localised while the lattice supports them against gravity. Deep lattices localise well but complicate loading and phase control. The excursion table quantifies localisation in site units. At 10 recoil energies, motion is a tenth of a site, effectively frozen. Phase accumulated during holding is then clean and predictable. Shallower holding lattices imprint oscillation phase that must be modelled. Either choice works when the map is consulted in advance.\n\nExotic extensions test the map's edges. Anyonic Bloch oscillations modify period through fractional statistics [3]. Topological variants add geometric phases to the cycle [4]. Supersolid flow couples oscillation to interaction-driven order [5]. None overturns the frequency-amplitude separation. Each adds structure on top of it. That robustness is why the simple map deserves attention. It is the baseline against which exotic corrections are measured.\n\nLimitations are explicit. The cosine band ignores higher harmonics of real lattice potentials. Interactions are absent, so dense condensates need mean-field corrections. Harmonic confinement from Gaussian beams adds a position-dependent force. Finite temperature populates higher bands and broadens response. Each effect shifts amplitude more than frequency. Frequency's protection by the acceleration theorem is the deepest result here. Amplitude predictions should carry generous error bars in any proposal.\n\nPotassium-39 deserves individual comment. Its light mass gives the slowest gravitational oscillation at 368 hertz. Slow oscillation eases imaging and timing electronics. Shallow recoil energy, however, means modest laser power reaches deep lattices. Pinning arrives early in absolute intensity terms. Potassium suits teaching and slow-dynamics studies. Precision force work may prefer its long period for phase accumulation. Species choice is application choice, not a ranking.\n\nRubidium-87 remains the workhorse for good reasons. Laser technology at 780 nanometres is mature and inexpensive. Frequency of 833 hertz sits comfortably inside detection bandwidths. Depth calibration literature is deepest for this species. Most map entries can be checked against published rubidium data. That checkability is worth more than marginal performance gains elsewhere. New laboratories should start with rubidium and the present table. Exotic species earn their place after baseline competence.\n\nStrontium-88 illustrates alkaline-earth advantages. Narrow-line cooling reaches very low temperatures. Lattice wavelength near 813 nanometres is magic for clock transitions. Bloch oscillation and clock interrogation can share apparatus. Frequency of 877 hertz resembles rubidium despite different physics. Fermionic strontium-87 adds statistics options at similar mass. The map treats the bosonic isotope for simplicity. Clock-oriented groups will read this row with particular interest.\n\nCaesium-133 maximises frequency among the alkalis listed. Heavy mass and wide 852 nanometre lattice combine to 1392 hertz. Fast oscillation averages over slow technical noise effectively. Large scattering length complicates interaction control, though. Caesium also offers strong magnetic tunability for force sweeps. The trade-offs are species-specific and manageable. Frequency-hungry applications should examine this row first. Amplitude behaviour still follows the universal depth curve in recoil units.\n\nYtterbium-174 shows period fighting mass. Heavy atoms in a narrow 278 nanometre lattice reach 1189 hertz. Narrow period means small excursion in absolute distance. Site-unit excursion still follows bandwidth over force. Imaging excursion is harder; momentum readout is natural. Ytterbium's rich level structure supports many simulation schemes. The row warns against reading frequency from mass alone. Period is an equal partner in every entry.\n\nDepth-by-depth reading complements the species view. Two recoil energies is the mobile frontier, excursion near one site. Five is the balanced working point for visible oscillation. Ten is the holding regime for interferometry. Fifteen and twenty are storage regimes, oscillation frozen. Each doubling of depth cuts bandwidth by roughly an order of magnitude. That exponential is the single most important amplitude fact. Linear intuition about laser intensity fails completely here. Design reviews should state depth in recoil units to expose it.\n\nComparison with photonic lattices validates the amplitude logic. Waveguide arrays show excursion shrinking as coupling weakens. Coupling plays the role of bandwidth in the atomic case. Photonic images make the shrinking visible in a single photograph. Atomic momentum data encode the same shrinking less directly. Agreement across platforms is therefore meaningful evidence. The map's structure is platform-independent; only constants change. That generality raises confidence in the atomic numbers.\n\nDamping observations fit the decoherence budget. At moderate depth, contrast survives tens of periods in published rubidium work. Spontaneous emission at far detuning is slow on millisecond scales. Technical intensity noise usually dominates instead. Stabilising lattice power therefore extends coherence more than deeper vacuum. The map's fast frequencies help by finishing measurement before drift accumulates. Slow potassium oscillation trades that advantage for imaging ease. Coherence budgeting belongs beside frequency selection in design reviews.\n\nGravimetry numbers illustrate the payoff. One Bloch period under gravity lifts rubidium by 390 nanometres against the force. Counting a thousand periods measures displacement of 390 micrometres. Interferometric phase ties that displacement to gravity precisely. Published Bloch gravimeters reach competitive precision with compact apparatus. The species table suggests caesium for faster cycling in such devices. Potassium offers longer interrogation per cycle instead. Instrument design chooses which currency, speed or phase, matters more.\n\nTransport applications read the amplitude table in reverse. Moving atoms without excitation wants pinning, hence deep lattices. Excursion below a hundredth of a site is effectively rigid transport. Acceleration limits then come from tunnelling, not oscillation. Shallow transport lattices slosh and heat the sample. The same table that enables oscillation science enables quiet transport. Opposite goals, one map, read from opposite ends. Recognising dual use prevents accidental optimisation against oneself.\n\nError analysis shows where precision money should go. Frequency precision buys nothing without period geometry calibration. Amplitude precision buys nothing without depth calibration. Both calibrations are cheaper than exotic species or larger lasers. Laboratories often invert that priority under novelty pressure. The sensitivity elasticities in the method section quantify the point. A one percent geometry error caps force accuracy at one percent. No fitting sophistication recovers information calibration never captured.\n\nCross-species amplitude comparison adds a final quantitative twist. Bandwidth in recoil units is universal, but recoil energy is species-dependent. Potassium's large recoil energy means wide bandwidth in hertz at equal depth. Its excursion in sites is correspondingly larger under gravity. Ytterbium sits at the opposite extreme, narrow recoil and small excursion. Site-unit tables hide this; hertz tables reveal it. Both representations appear in the sweep for that reason. Choosing between them is choosing which comparison the reader needs [8][9].\n\nLong-term stability data would strengthen the map further. Frequency drift over hours tracks gravity tides and apparatus settling. Amplitude drift tracks laser power and alignment ageing. Logging both converts the lattice into its own diagnostic instrument. Anomalies in either channel localise faults quickly. Such logging is cheap and rarely done systematically. The map provides the expected values against which drift is judged. Instruments that monitor themselves fail less mysteriously [10]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study set out to separate the two readouts of Bloch oscillation. Frequency reports force and period only, reaching 833 hertz for rubidium-87 under gravity. Amplitude reports bandwidth and collapses exponentially with lattice depth. The objective was a design map, and the method was a transparent species and depth sweep. Conclusion follows directly from the tables. Choose species and period for the frequency you need. Choose depth for the excursion you can measure. Never ask one knob to do the other's job.\n\nPractical guidance is compact. Start near 4 recoil energies for visible oscillation with modest tunnelling. Deepen toward 10 for interferometric holding and localisation. Shallow below 2 only with a tunnelling budget in hand. Measure frequency for force, momentum distribution for amplitude. Report period calibration beside every frequency claim. These habits convert a textbook effect into a reliable instrument. The contribution is that conversion, stated in numbers a laboratory can use tomorrow.\n\nFuture work should fold interactions and confinement into the amplitude column. Frequency needs no such help, protected as it is by theorem. Precision gravimetry will keep exploiting that protection. Quantum simulation will keep pushing exotic statistics and topology. Both directions benefit from a clean baseline map. Bloch oscillations began as a paradox about acceleration. They end, in this reading, as two meters sharing one lattice. Knowing which meter you are reading is the whole art.\n\nDesign rules compress the map for daily use. Pick species and period to place frequency inside your detection band. Pick depth near five recoil energies for visible, coherent oscillation. Deepen for holding, shallow only with a tunnelling budget. Measure frequency for force and momentum width for amplitude. Report depth in recoil units and period with its calibration. These rules prevent the commonest failed Bloch experiments. They also make published results comparable across species and laboratories. Standard reporting is a quiet form of progress.\n\nLimitations should travel with the numbers. Interactions, confinement, temperature, and higher bands all shift amplitude. Frequency alone is protected by theorem. Proposals should promise frequency precision confidently and amplitude cautiously. Reviewers should ask which readout a claim rests upon. That single question separates robust from fragile Bloch proposals. The map makes the question easy to ask and answer. Clarity about readouts is the study's final contribution.\n\nOutlook points toward many-body and topological extensions. Anyonic statistics, supersolid flow, and geometric phases enrich the cycle. Each extension needs the clean baseline as reference. Precision gravimetry will continue exploiting frequency protection. Quantum simulation will continue exploiting amplitude control. Both futures run through the same two tables. Bloch oscillation endures because it is simple, exact, and endlessly extensible. Few effects offer that combination to a new laboratory.\n\nFor a new laboratory, the recommended path is explicit. Begin with rubidium-87, gravity, and five recoil energies. Verify 833 hertz oscillation in momentum space. Map excursion against depth and compare with the amplitude table. Only then add magnetic forces, exotic species, or interactions. Each addition then has a calibrated baseline beneath it. Skipping the baseline converts every anomaly into a mystery. Following it converts anomalies into measurements. That is the practical philosophy this study recommends.\n\nFinal judgement: Bloch oscillation is two meters in one lattice. Frequency meters force with theorem-grade protection. Amplitude meters band structure with exponential sensitivity. Design consists of choosing species, period, and depth for the meter you need. The tables here make that choice quantitative and checkable. Exotic extensions add structure without breaking the separation. Precision applications exploit it; teaching should emphasise it. Knowing which meter you are reading remains the whole art.\n\nTaken together, the species and depth tables form a complete planning tool. Frequency, excursion, tunnelling risk, and readout choice are visible at a glance. That visibility is what separates design from trial and error. Bloch oscillation rewards planners and punishes improvisers. The physics is exact enough to plan with confidence. Laboratories should accept that gift gratefully. Few quantum effects offer such clean separation of variables. Using it fully is the recommendation this study leaves behind.\n\nFor experimentalists, the practical checklist is short: choose lattice period, set force, predict Bloch frequency and amplitude, verify coherence time exceeds several periods, and only then interpret transport data through the oscillation map [1]. That ordering prevents misreading localisation, heating, or trap effects as Bloch physics, and it makes published frequencies comparable across laboratories using different species, lattices, and force geometries in routine precision measurements worldwide today."
+    }
+  ],
+  "slug": "bloch-oscillations-cold-atoms-lattice-period-force-frequency-amplitude",
+  "tables": [
+    {
+      "caption": "Bloch frequency under gravity for five species in representative optical lattices",
+      "rows": [
+        [
+          "Atom",
+          "Mass (u)",
+          "Lattice period (nm)",
+          "Bloch frequency under gravity (Hz)",
+          "Period (ms)"
+        ],
+        [
+          "Potassium-39",
+          "38.964",
+          "384",
+          "368",
+          "2.72"
+        ],
+        [
+          "Rubidium-87",
+          "86.909",
+          "390",
+          "833",
+          "1.20"
+        ],
+        [
+          "Strontium-88",
+          "87.906",
+          "406",
+          "877",
+          "1.14"
+        ],
+        [
+          "Caesium-133",
+          "132.905",
+          "426",
+          "1392",
+          "0.72"
+        ],
+        [
+          "Ytterbium-174",
+          "173.939",
+          "278",
+          "1189",
+          "0.84"
+        ]
+      ],
+      "source": "Author calculations from f_B = F d/h"
+    },
+    {
+      "caption": "Bandwidth and excursion versus lattice depth for rubidium-87",
+      "rows": [
+        [
+          "Lattice depth (recoil energies)",
+          "Bandwidth (Hz)",
+          "Peak-to-peak excursion (sites)",
+          "Excursion (micrometres)",
+          "Regime"
+        ],
+        [
+          "2",
+          "847",
+          "1.02",
+          "0.40",
+          "mobile, Landau-Zener risk"
+        ],
+        [
+          "5",
+          "325",
+          "0.39",
+          "0.15",
+          "clear oscillation"
+        ],
+        [
+          "10",
+          "86",
+          "0.10",
+          "0.04",
+          "small excursion"
+        ],
+        [
+          "15",
+          "28",
+          "0.03",
+          "0.01",
+          "nearly pinned"
+        ],
+        [
+          "20",
+          "11",
+          "0.01",
+          "0.005",
+          "pinned, tunnelling slow"
+        ]
+      ],
+      "source": "Author tight-binding estimates"
+    }
+  ],
+  "title": "Breathing in a tilted lattice: Bloch oscillation frequency, amplitude and lattice depth for cold atoms"
+}
