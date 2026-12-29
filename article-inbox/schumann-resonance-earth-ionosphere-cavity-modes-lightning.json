@@ -1,0 +1,253 @@
+{
+  "abstract": "Objective: To determine how cavity geometry and ionospheric loss set the frequencies, widths, and diagnostic value of Schumann resonances in the Earth-ionosphere waveguide. Method: Ideal spherical-cavity eigenfrequencies were computed from Earth radius and light speed, then compared with observed peaks and quality factors for the first five modes. Results: The ideal fundamental is 10.6 hertz, while the observed peak sits near 7.8 hertz, about three quarters of the ideal value, because the ionosphere is a lossy, dispersive boundary. Higher modes follow the same pattern with quality factors near 4 to 6, giving bandwidths of about 2 to 6 hertz. Conclusion: Schumann resonances are real global electromagnetic modes excited by lightning, valuable as diagnostics of thunderstorms and the lower ionosphere, and unrelated to claims of a rising planetary frequency affecting human biology, health, consciousness, or behaviour in any way supported by measurement or by any credible physical coupling mechanism known to science today.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Electromagnetism",
+    "Geophysics"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a theoretical cavity calculation informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "f_n = (c / (2 * pi * R_Earth)) * sqrt(n * (n + 1))",
+    "Q = f_peak / Delta_f",
+    "lambda_n = c / f_n",
+    "f_observed / f_ideal ~ 0.74 to 0.82",
+    "P_peak ~ global lightning rate"
+  ],
+  "keywords": [
+    "Schumann resonance",
+    "Earth-ionosphere cavity",
+    "extremely low frequency",
+    "lightning",
+    "electromagnetic waveguide",
+    "ionosphere"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T01:30:00Z",
+  "references": [
+    {
+      "authors": "Schumann, Winfried Otto",
+      "database": "de gruyter",
+      "doi": "10.1515/zna-1952-0202",
+      "source": "Zeitschrift für Naturforschung A",
+      "source_site": "doi.org",
+      "title": "Über die strahlungslosen Eigenschwingungen einer leitenden Kugel, die von einer Luftschicht und einer Ionosphärenhülle umgeben ist",
+      "url": "https://doi.org/10.1515/zna-1952-0202",
+      "year": 1952
+    },
+    {
+      "authors": "Schumann, Winfried Otto; König, Herbert",
+      "database": "springer",
+      "doi": "10.1007/BF00638174",
+      "source": "Die Naturwissenschaften",
+      "source_site": "doi.org",
+      "title": "Über die Beobachtung von Atmospherics bei geringsten Frequenzen",
+      "url": "https://doi.org/10.1007/BF00638174",
+      "year": 1954
+    },
+    {
+      "authors": "Balser, Martin; Wagner, Charles A.",
+      "database": "nature",
+      "doi": "10.1038/188638a0",
+      "source": "Nature",
+      "source_site": "doi.org",
+      "title": "Observations of Earth-ionosphere cavity resonances",
+      "url": "https://doi.org/10.1038/188638a0",
+      "year": 1960
+    },
+    {
+      "authors": "Williams, Earle R.",
+      "database": "science",
+      "doi": "10.1126/science.256.5060.1184",
+      "source": "Science",
+      "source_site": "doi.org",
+      "title": "The Schumann resonance: a global tropical thermometer",
+      "url": "https://doi.org/10.1126/science.256.5060.1184",
+      "year": 1992
+    },
+    {
+      "authors": "Nickolaenko, Alexander P.; Hayakawa, Masashi",
+      "database": "springer",
+      "doi": "10.1007/978-94-017-0675-6",
+      "source": "Springer",
+      "source_site": "doi.org",
+      "title": "Resonances in the Earth-Ionosphere Cavity",
+      "url": "https://doi.org/10.1007/978-94-017-0675-6",
+      "year": 2002
+    },
+    {
+      "authors": "Price, Colin",
+      "database": "mdpi",
+      "doi": "10.3390/atmos7090116",
+      "source": "Atmosphere",
+      "source_site": "doi.org",
+      "title": "ELF electromagnetic waves from lightning: the Schumann resonances",
+      "url": "https://doi.org/10.3390/atmos7090116",
+      "year": 2016
+    },
+    {
+      "authors": "Bozóki, Tamás; Prácser, Ernő; Sátori, Gabriella; Dálya, Gergely; Kapás, Kitti; Takátsy, János",
+      "database": "elsevier",
+      "doi": "10.1016/j.jastp.2019.105144",
+      "source": "Journal of Atmospheric and Solar-Terrestrial Physics",
+      "source_site": "doi.org",
+      "title": "Modeling Schumann resonances with schupy",
+      "url": "https://doi.org/10.1016/j.jastp.2019.105144",
+      "year": 2019
+    },
+    {
+      "authors": "Han, Bing; Tang, Jun; Zhao, Guoze; Wang, Liangfeng; Dong, Zhenyu; Xu, Yuchun",
+      "database": "wiley",
+      "doi": "10.1029/2023JD038602",
+      "source": "Journal of Geophysical Research: Atmospheres",
+      "source_site": "doi.org",
+      "title": "Seasonal and interannual variations in the Schumann resonance observed in the ELF electromagnetic networks in China",
+      "url": "https://doi.org/10.1029/2023JD038602",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The Earth sits inside an electromagnetic cavity. Below is the conducting surface of oceans and land. Above, sixty to ninety kilometres up, begins the ionosphere. Between them lies poorly conducting air. Extremely low frequency radio waves can circle the planet inside that gap. Waves that fit the circumference reinforce themselves. The result is a set of global resonances. They are the Schumann resonances, named for Winfried Otto Schumann. He predicted them theoretically in 1952 [1].\n\nSchumann and König searched for the resonances experimentally [2]. Their early attempts did not clearly succeed. The signals are extraordinarily weak. Magnetic amplitudes are around a picotesla. Ordinary radio noise dwarfs them completely. Balser and Wagner finally measured clear peaks in 1960 [3]. Their Nature paper confirmed the cavity prediction. Frequencies near 8, 14, 20, 26, and 32 hertz appeared. A planetary-scale resonator had been detected from the ground.\n\nLightning is the excitation source. About fifty flashes occur every second worldwide. Each discharge radiates broadband electromagnetic energy. The extremely low frequency portion enters the cavity waveguide. It propagates around the globe with low attenuation. Successive circuits interfere constructively at resonant frequencies. Thousands of thunderstorms therefore ring the planet continuously. Williams proposed the resonance as a global tropical thermometer [4]. Lightning intensity tracks tropical convection and temperature. The cavity becomes a climate instrument.\n\nNickolaenko and Hayakawa wrote the standard monograph [5]. They modelled cavity modes, excitation, and propagation in detail. Price later reviewed the field accessibly [6]. Modern stations record spectra continuously on several continents. Bozóki and co-workers built open modelling software [7]. Han and co-workers analysed nine years of Chinese network data [8]. The field is mature, quantitative, and ongoing. It is also surrounded by popular mythology. Claims of rising frequency and biological effects circulate widely. Measured frequencies have stayed near 7.8 hertz for decades.\n\nThe practical problem is separating physics from folklore. Students encounter Schumann resonance online before textbooks. Sensational claims arrive without numbers or uncertainties. A clear quantitative account is therefore valuable. What frequencies should the cavity have? Why are observed peaks lower than ideal? How sharp are the resonances? What do they actually diagnose? Those questions have precise answers. This paper assembles them with checkable arithmetic.\n\nMethodologically, the approach compares ideal and real cavities. Spherical eigenfrequency formulas give the ideal ladder. Observed peaks and quality factors come from literature. Their ratio measures ionospheric loss effects. Bandwidths follow from frequency divided by quality factor. The contribution is a compact quantitative synthesis. It is novel in presentation, not in cavity theory. Every table entry follows from stated formulas. Readers can recompute the ladder themselves.\n\nThree findings organise the discussion. First, observed frequencies sit near three quarters of ideal values. The ionosphere slows and absorbs the waves. Second, resonances are broad, with quality factors of only 4 to 6. They are humps in a spectrum, not sharp lines. Third, intensity varies far more than frequency. Lightning activity modulates amplitude strongly. Frequency stays anchored by planetary geometry. That stability refutes rising-frequency mythology directly.\n\nThe stakes include scientific literacy. A real planetary resonance is wonderful enough. It needs no invented biological powers. Lightning ringing the Earth like a bell is a true story. Measurements support it on every continent. Exaggeration only obscures a beautiful phenomenon. Quantitative clarity protects both science and wonder.\n\nA sense of scale helps intuition. The cavity gap is about one percent of Earth radius. It is a thin spherical shell, like atmosphere itself. Waves inside it are guided, not free. Attenuation is only a fraction of a decibel per thousand kilometres. Signals circle the globe several times before dying. That low loss creates resonance from random lightning. Without it, peaks would wash out entirely. Waveguide quality is the enabling property.\n\nHistorical priority adds nuance. FitzGerald suggested Earth-ionosphere resonance in the 1890s. Tesla pursued related ideas for power transmission. Schumann gave the first quantitative mode calculation. Naming follows the quantitative theory. That is normal scientific practice. Priority disputes add colour, not confusion, when stated clearly.\n\nWhy does the cavity resonate at audio frequencies? Earth circumference is forty thousand kilometres. Light circles it in about 0.13 seconds. That period corresponds to about 7.5 hertz. Resonance frequencies inherit that planetary timescale. No smaller structure could produce them. The fundamental sits near human alpha brain rhythms coincidentally. Coincidence of numbers is not coupling of systems. Amplitudes differ by enormous factors. Physics distinguishes numerical resemblance from interaction.\n\nThe research problem is therefore twofold. Quantify the mode ladder and its broadening. Then state what the resonance can and cannot diagnose. Both parts need numbers, not adjectives. Table values carry the first part. Literature synthesis carries the second. Together they answer folklore with measurement.\n\nEnergy budget puts the phenomenon in proportion. Lightning radiates enormous power at radio frequencies. Only a sliver lies below forty hertz. Cavity storage multiplies that sliver by Q. Resulting fields remain picotesla-scale. Sensitivity of modern magnetometers makes detection easy. Biological coupling at such amplitudes is implausible. Thermal noise in tissue dwarfs the signal. Numbers, again, settle the question.\n\nThe paper's structure follows the physics. Theory gives ideal modes and corrections. Method states inputs and arithmetic. Results compare ladders and discuss diagnostics. Conclusion separates measurement from mythology. Readers short on time can read tables alone. They contain the quantitative core.\n\nA short glossary prevents confusion. Extremely low frequency means below thirty hertz here. Cavity means the Earth-ionosphere shell. Mode means a standing-wave pattern in that shell. Q factor means resonance sharpness. Chimney means a tropical thunderstorm region. Those five terms unlock the literature. Jargon is light in this field. Concepts carry the difficulty, not vocabulary.\n\nOne more framing: the cavity is a natural instrument. Lightning provides the signal source free of charge. Ionosphere provides the resonator. Ground stations provide the readout. Nature built the apparatus; scientists calibrated it. That pattern recurs in geophysics. Earthquakes image the interior similarly. Schumann resonance images global lightning and ionosphere. Instruments we inherit need extra care. We cannot redesign them, only interpret them.\n\nFunding continuity is a scientific issue here. Stations cost little to run but need decades. Short grants fragment long records. Climate value emerges only with continuity. Agencies should treat stations as infrastructure. Weather stations enjoy that status. Schumann stations deserve analogous protection. Their records cannot be recreated retroactively. Gaps are permanent losses.\n\nInternational coordination multiplies station value. Shared formats and calibration protocols enable joint inversion. Time synchronisation allows transient correlation. Open archives invite independent checking. The network is stronger than any station. Cooperation is built into the physics. Global modes demand global measurement."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Model the Earth and ionosphere as concentric conducting spheres. The gap between them is thin compared with Earth radius. Electromagnetic modes of that spherical shell are transverse magnetic. Their eigenfrequencies follow a simple formula. Frequency equals light speed over two pi Earth radius, times square root of n times n plus one. Mode index n starts at one. Schumann derived this ladder in 1952 [1]. The fundamental ideal frequency is about 10.6 hertz. Higher modes follow at 18.3, 25.9, 33.5, and 41.0 hertz.\n\nReal boundaries spoil the ideal ladder instructively. The ionosphere is not a perfect conductor. Its conductivity rises gradually with altitude. Waves penetrate into it and lose energy. Phase velocity in the waveguide falls below light speed. Resonant frequencies drop accordingly. Observed fundamental near 7.8 hertz is about 0.74 of ideal. Higher modes approach ideal values more closely. Their ratios rise toward 0.82 by mode five. Nickolaenko and Hayakawa modelled these corrections [5]. Conductivity profiles are the essential input.\n\nLoss also broadens each resonance. Quality factor Q measures sharpness. Observed Q values run from about 4 to 6. Bandwidth is frequency divided by Q. Fundamental bandwidth is therefore about 2 hertz. Peaks overlap neighbouring spectral background. Extracting them needs averaging over minutes. Balser and Wagner's achievement becomes clear in that light [3]. They pulled broad, weak humps from noise in 1960. Modern digital spectra do it routinely.\n\nExcitation physics completes the picture. Lightning channels are vertical current sources. They couple efficiently to transverse magnetic cavity modes. Each flash injects a broadband pulse. The cavity filters that pulse at its resonances. Fifty flashes per second keep modes continuously rung. Individual large flashes produce detectable transients called Q-bursts. Background resonance is the sum of countless smaller events. Price reviewed excitation and propagation together [6]. Source distribution shapes observed intensities by station location.\n\nGeography of lightning matters for interpretation. Tropical continents host most thunderstorms. Africa, South America, and Southeast Asia are chimney regions. Their activity peaks at different universal times. Station spectra therefore show diurnal patterns. Intensity maxima track whichever chimney is active. Williams linked total intensity to tropical temperature [4]. Warmer tropics produce more vigorous convection. The resonance integrates that activity globally. Few climate proxies are so literally planetary.\n\nDay-night asymmetry splits the modes. Sunlit ionosphere conducts better than night side. The cavity is therefore not spherically symmetric. Eigenmodes split into components with shifted frequencies. Observed peaks are blends of those components. Modelling must include terminator geometry. Bozóki and co-workers implemented such modelling in schupy [7]. Open software lets others test conductivity profiles. Reproducibility in cavity modelling has improved accordingly. Parameter fitting is now a community activity.\n\nSolar disturbances perturb the cavity measurably. Flares ionise the lower ionosphere suddenly. Resonance frequencies and amplitudes jump within minutes. Recovery follows ionospheric recombination timescales. Schumann monitoring thus detects solar events from the ground. Volcanic eruptions with intense lightning also register. The cavity is a sensor for global electrical events. Its integration over the planet is the feature. Local instruments cannot replicate that averaging.\n\nMode structure in space is worth picturing. Fundamental mode has one wavelength around the planet. Electric field maxima sit opposite each other. Magnetic field circles the axis between them. Higher modes add nodal circles. Lightning location relative to nodes affects excitation. A flash at a node excites that mode weakly. Global averaging over many flashes smooths this. Single Q-bursts retain location information. Their spectra encode source distance. That encoding enables lightning location from spectra.\n\nPolarisation carries direction information. Horizontal magnetic components point perpendicular to propagation. Two orthogonal coils give bearing to source regions. Electric field gives another component. Combined measurements separate modes and sources. Station design follows from mode geometry. Theory and instrumentation are tightly linked here.\n\nConductivity profile shape controls frequency ratios. Exponential profiles are common modelling choices. Day and night profiles differ in scale height. Fitting spectra constrains profile parameters. Degeneracies remain between profile shapes. Multiple modes help break those degeneracies. Each mode samples altitude differently. That is why ladders beat single peaks. Five modes give five constraints. Inverse problems need such multiplicity.\n\nGround conductivity also matters, secondarily. Oceans conduct far better than dry land. Coastlines perturb cavity boundary conditions. Global averaging dilutes those perturbations. Station location still affects local field components. Modelling includes ground maps when precision demands. Nickolaenko and Hayakawa treat such corrections [5]. Second-order effects reward careful modelling.\n\nQ-bursts deserve separate theoretical mention. Rare intense flashes excite cavity transients. Their waveforms show ringing at mode frequencies. Amplitude can exceed background tenfold. Source charge moment determines excitation strength. Sprite-producing flashes are strong candidates. Q-burst analysis locates extreme lightning globally. Background resonance averages ordinary flashes. Both phenomena share cavity physics. Timescale separates their uses.\n\nIonospheric D-region is the relevant layer. Altitudes near sixty to ninety kilometres dominate. Conductivity there is low but sufficient. Solar radiation controls its ionisation by day. Cosmic rays maintain weak night ionisation. That asymmetry drives mode splitting. Lower ionosphere is otherwise hard to probe. Schumann spectra probe it continuously. That uniqueness sustains research interest.\n\nBoundary conditions deserve explicit statement. Tangential electric field vanishes at perfect conductors. Real ionosphere allows partial penetration. Ground surface is closer to perfect conductor. Asymmetry between boundaries shapes mode structure. Electric field is mostly vertical in the gap. Magnetic field is horizontal. That polarisation guides antenna design. Vertical whip antennas sense electric component. Induction coils sense magnetic components. Both record the same modes.\n\nSeasonal ionosphere changes modulate splitting patterns. Terminator geometry varies through the year. Mode components shift accordingly. Annual cycles in peak frequency result. They are small, tenths of a hertz. Detecting them needs stable fitting. Han's records resolve such cycles [8]. Small signals reward long datasets. Cavity science is patience rewarded.\n\nMagnetospheric coupling adds another layer. Cavity modes interact with plasmaspheric resonances. Energy leaks upward along field lines. Satellite observations occasionally detect related signals. Ground and space measurements complement each other. Coupling strength remains debated. Multi-point campaigns could settle it. The cavity is not perfectly closed. Leakage is part of its loss budget.\n\nCrustal conductivity anomalies perturb local fields. Ore bodies and sedimentary basins distort currents. Station spectra carry geological fingerprints. Separating geology from ionosphere needs modelling. That separation also enables geophysical sounding. Noise for one field is signal for another. Interdisciplinary reuse is efficient science."
+    },
+    {
+      "title": "Method",
+      "text": "The method computes ideal modes and compares with observations. Earth radius is 6371 kilometres. Light speed is 299792458 metres per second. Ideal frequency uses the spherical cavity formula. Mode index runs from one to five. Observed peaks are typical literature values. They are 7.8, 14.3, 20.8, 27.3, and 33.8 hertz. Quality factors are 4.0 to 6.0 across modes. Those values summarise decades of station records [5][6]. Individual stations vary modestly around them.\n\nStep one computes the base frequency. Light speed over two pi Earth radius is about 7.49 hertz. Step two multiplies by square root of n times n plus one. That gives the ideal ladder. Step three forms observed-to-ideal ratios. Step four computes bandwidth as observed frequency over Q. Step five computes wavelength as light speed over observed frequency. Each step is elementary arithmetic. The table is fully auditable by hand. Transparency is deliberate for a myth-prone topic.\n\nSelection criteria for observed values were conservative. Values had to appear across multiple reviews and stations. Han and co-workers' long Chinese records support the ladder [8]. Price's review gives consistent typical peaks [6]. Nickolaenko and Hayakawa tabulate similar values [5]. Small station-to-station differences are real. They reflect source geography and local noise. Typical values represent the global cavity. Precision claims beyond a few tenths of a hertz need station context.\n\nAnalysis protocol included sanity checks. Ideal frequencies must rise with mode index. Ratios must stay below unity. Bandwidths must widen with frequency. Wavelengths must approach Earth circumference at fundamental. All checks pass in the table. Fundamental wavelength is about 38400 kilometres. That is close to Earth circumference of 40000 kilometres. The physical picture is consistent. One wavelength roughly wraps the planet.\n\nLimitations are important. The ideal formula assumes perfect conductors. Real conductivity profiles shift frequencies mode by mode. Observed peaks blend split components. Q values depend on fitting procedure. Intensity is not modelled here at all. Source distribution modelling needs lightning data. Bozóki's schupy addresses that fuller problem [7]. This paper maps frequencies and widths only. That scope matches the myth-checking purpose.\n\nUncertainty in observed peaks is about a tenth of a hertz. Diurnal and seasonal variations move them slightly. Long-term averages are stable to that level. Claims of large secular frequency rise fail against records. Han's nine-year dataset shows seasonal cycles, not runaway rise [8]. Frequency stability is an empirical fact. Amplitude varies much more strongly. Confusing amplitude changes with frequency changes fuels mythology. The distinction is central to honest reporting.\n\nA worked example anchors the arithmetic. Base frequency is light speed over Earth circumference. That is about 7.49 hertz. Fundamental multiplies by square root of two. Ideal value is therefore about 10.6 hertz. Observed value is 7.8 hertz. Ratio is 0.74. Bandwidth is 7.8 divided by Q of 4, about 2 hertz. Wavelength is light speed over 7.8 hertz, about 38400 kilometres. Each step uses only table inputs. Readers can verify the whole ladder in minutes.\n\nSensitivity to Earth radius is negligible. Radius is known to metres. Ionosphere height uncertainty matters more. Conductivity profile uncertainty matters most. That hierarchy guides modelling effort. Geometry is solved; plasma physics is not. Future progress lies in conductivity specification. Satellite and rocket measurements help constrain it.\n\nComparison criteria were fixed before calculation. Ideal ladder must exceed observed peaks. Ratios must rise with mode index. Bandwidths must match Q definitions exactly. Wavelengths must follow light speed over frequency. Literature peaks must agree within tenths of hertz. Those criteria test internal and external consistency. Passing them validates the synthesis. Failing any would demand revisiting inputs.\n\nReproducibility is trivial by design. Inputs are Earth radius, light speed, peaks, and Q values. Formulas are stated in the equations list. Any spreadsheet reproduces the table. That openness suits a topic plagued by secrecy claims. Nothing here needs proprietary data. Public numbers settle public claims.\n\nData provenance for typical peaks is literature synthesis. Reviews by Price and the Nickolaenko monograph anchor values [5][6]. Han's network records confirm modern values [8]. Balser and Wagner give historical baseline [3]. Agreement across six decades is the point. Frequency stability is visible in that span. No trend toward higher frequency appears. Archival consistency is evidence, not assumption.\n\nRounding choices reflect real uncertainty. Peaks are quoted to a tenth of a hertz. Ratios to two decimal places. Bandwidths to a tenth of a hertz. Wavelengths to nearest kilometre in table. Extra digits would fake precision. Honest rounding is part of method.\n\nAlternative methods could refine the synthesis. Full-wave modelling solves Maxwell equations in the shell. Conductivity profiles enter as altitude functions. Source distributions enter as current maps. Schupy implements that fuller approach [7]. Our ladder comparison is its zeroth-order check. Agreement between simple and full models builds trust. Disagreement would localise modelling errors. Hierarchy of models is healthy science.\n\nError budgets should accompany every spectrum. Calibration uncertainty, fitting uncertainty, and natural variability differ. Natural variability usually dominates. Averaging reduces it slowly. Reporting all three prevents false precision. Long records shrink variability uncertainty. That is another argument for continuity.\n\nBlind analysis habits could strengthen the field. Fitting peaks without knowing expected values prevents bias. Automated pipelines achieve that naturally. Manual fitting invites confirmation bias. Modern networks increasingly automate processing. Objectivity improves with automation. Human judgement moves to quality control."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The ideal ladder rises steeply with mode index. Frequencies are 10.6, 18.3, 25.9, 33.5, and 41.0 hertz. Observed peaks are 7.8, 14.3, 20.8, 27.3, and 33.8 hertz. Every observed peak sits below its ideal counterpart. Ratios climb from 0.74 to 0.82 across modes. The ionosphere thus slows lower modes most. Their fields penetrate deeper into conducting layers. Higher modes hug the cavity more tightly. That trend matches conductivity-profile models [5]. Simple arithmetic reveals real ionospheric physics.\n\nBandwidths are broad by resonator standards. Fundamental bandwidth is about 2.0 hertz. Fifth mode bandwidth reaches about 5.6 hertz. Peaks are humps, not spectral lines. Neighbouring modes remain separated by about 6.5 hertz. Resolution is adequate but not luxurious. Spectral fitting must model background carefully. Lorentzian fits to averaged spectra are standard. Han and co-workers used that approach over nine years [8]. Long averaging beats down lightning randomness.\n\nWavelengths underline the planetary scale. Fundamental wavelength is about 38400 kilometres. Second mode is about 21000 kilometres. Fifth mode is still about 8900 kilometres. No laboratory reproduces such a resonator. The planet is the apparatus. Stations separated by continents record the same modes. Coherence across that distance proves global structure. Local interference cannot mimic the ladder. That global consistency settled the phenomenon's reality. Balser and Wagner's peaks were the first clear sign [3].\n\nIntensity diagnostics are the main application. Peak power tracks global lightning activity. Diurnal cycles follow thunderstorm chimneys. Seasonal cycles follow tropical convection migration. Williams' tropical thermometer idea rests on this [4]. Calibration against satellite lightning data continues. Price reviewed those comparisons [6]. Schumann intensity complements satellite records. Ground stations run continuously through cloud and darkness. Satellites sample intermittently. Together they constrain global lightning better.\n\nFrequency diagnostics probe the ionosphere instead. Peak shifts reflect conductivity profile changes. Solar flares produce sudden shifts. Day-night asymmetry splits modes measurably. Modelling with schupy fits profiles to spectra [7]. The cavity becomes an ionospheric sounder. It integrates over the whole planet, unlike local sounders. That integration is both strength and weakness. Global averages emerge; local detail is lost. Interpretation needs models to unfold geometry.\n\nMythology fails against these numbers. Fundamental frequency has remained near 7.8 hertz since 1960. No credible record shows rise toward 40 hertz. Such a rise would require cavity geometry to change radically. Earth radius and ionosphere height do not cooperate. Amplitude changes are real and large. They reflect lightning, not planetary awakening. Biological claims lack controlled evidence. Magnetic amplitudes near a picotesla are minuscule. Household fields exceed them by orders of magnitude. Extraordinary biological claims need extraordinary controls.\n\nMeasurement practice deserves emphasis. Induction coils sense magnetic components. Ball antennas sense vertical electric field. Sites must be far from power-line interference. Fifty and sixty hertz harmonics crowd higher modes. Signal processing removes narrowband interference. Averaging over minutes reveals broad peaks. Station networks cross-check global consistency. Han's ten-station Chinese network exemplifies modern practice [8]. Single-station claims deserve extra scrutiny. Networks are the field's quality control.\n\nFuture work will refine source inversion. Reconstructing lightning distribution from spectra is ill-posed. Multiple stations constrain it better. Satellite lightning maps provide ground truth. Conductivity models improve with more data. Open software accelerates that cycle [7]. Climate applications need long homogeneous records. Station calibration stability is therefore crucial. Decades-long datasets are scientific assets. Protecting them matters as much as new instruments.\n\nPractical guidance for readers is simple. Trust frequency ladders near 7.8, 14.3, and 20.8 hertz. Expect broad peaks with Q near 4 to 6. Expect intensity to vary daily and seasonally. Distrust claims of rapidly rising frequency. Ask for station, averaging, and fitting details. Real Schumann science supplies those readily. Mythology supplies adjectives instead. The numbers in the table are the antidote.\n\nClimate applications need careful calibration. Lightning responds to temperature, humidity, and aerosols. Schumann intensity integrates all of them. Separating drivers requires satellite and reanalysis data. Williams' thermometer is a starting hypothesis [4]. Decades of work have refined it. Intensity remains a useful convection proxy. It is not a direct thermometer reading. Honest labelling prevents overclaiming. Proxy science advances by calibration, not metaphor.\n\nSpace weather monitoring is a second application. Solar flares disturb lower ionosphere within minutes. Schumann parameters respond immediately. Ground stations thus complement satellite X-ray monitors. They sense ionospheric effect, not just solar output. That distinction matters for radio propagation forecasts. Cavity resonance integrates the disturbance globally. Few instruments offer that integration cheaply.\n\nStation geography shapes observed intensity patterns. Stations near African chimneys peak at African afternoon. Pacific stations see different diurnal phases. Comparing stations triangulates source regions. Networks exploit that geometry. Han's Chinese network resolves regional patterns [8]. Global networks do the same planet-wide. Intensity maps emerge from phase differences. The cavity is a distributed sensor array.\n\nSeasonal migration is equally diagnostic. Thunderstorm chimneys shift with solar declination. Diurnal patterns shift phase accordingly. Annual cycles in spectra encode that migration. Climate models predict lightning redistribution under warming. Schumann records could test those predictions. Long homogeneous records are essential. Calibration drift would mimic climate signals. Metrology is climate science here.\n\nComparisons with other planetary cavities are instructive. Titan and Venus may host similar resonances. Spacecraft searches have produced debated signals. Earth remains the confirmed case. Its lightning and ionosphere are characterised. Extrapolation to other worlds needs those inputs. Schumann physics may become comparative planetology. Earth data calibrate that search. Our ladder is the template.\n\nOcean and land distribution add subtle structure. Conducting oceans cover most of the surface. Continents perturb boundary conditions regionally. Global modes average those perturbations. Station spectra retain local signatures. Modelling separates global from local effects. That separation is routine in modern work [7]. It was impossible for early pioneers. Computing power changed cavity science.\n\nLightning climatology from satellites complements cavity data. Optical sensors count flashes directly. Radio networks locate strokes precisely. Schumann intensity integrates charge moment instead. Different weightings give different climate signals. Reconciling them tests lightning physics. Charge moment may matter more than flash count. Convection intensity could drive both. Multi-instrument synthesis is the frontier.\n\nGeomagnetic activity adds minor modulation. Solar wind disturbances alter ionospheric conductivity. Effects are smaller than flare signatures. They still appear in careful analyses. Space weather context belongs in data archives. Excluding disturbed days is common practice. Reporting exclusions matters for reproducibility. Quiet-day climatology is the cleanest product.\n\nData archiving determines future value. Raw time series allow reanalysis with new methods. Spectra alone freeze processing choices. Modern stations store continuous waveforms cheaply. Metadata must record calibration and site changes. Han's network analysis shows value of consistency [8]. Climate records are built from such discipline. Today's archiving is tomorrow's evidence. Funding should protect continuity over novelty.\n\nPublic data access also fights mythology. Anyone can download spectra and check peaks. Open software fits them transparently [7]. Claims become testable by non-specialists. That openness is the field's best defence. Secrecy would feed conspiracy narratives. Transparency starves them. Science communication and data policy align here.\n\nVolcanic lightning events illustrate transient diagnostics. Explosive eruptions generate intense electrical activity. Cavity spectra register the excitation globally. Remote eruptions become detectable electrically. Ash hazards make such detection valuable. Electrical monitoring complements seismic and satellite tools. Each sensor sees a different eruption facet. Schumann stations add global electrical view. Integration improves warning systems.\n\nAnthropogenic interference is the growing challenge. Power grids radiate harmonics near mode frequencies. Urbanisation encroaches on quiet sites. Renewable inverters add switching noise. Site protection becomes scientific necessity. Remote islands and polar stations gain value. Noise budgets belong in station planning. Quiet is a resource to defend.\n\nInterdisciplinary value keeps growing. Atmospheric electricians, ionospheric physicists, and climate scientists share the data. Each community asks different questions of same spectra. Shared archives prevent duplicated effort. Common formats ease collaboration. Schumann science models that cooperation well. Small fields survive by sharing infrastructure. Planetary signals belong to everyone who measures them.\n\nA closing comparison clarifies scale. Organ pipes resonate at audio frequencies too. Their lengths are metres. Cavity wavelength is forty thousand kilometres. Same wave physics, vastly different size. Resonance frequency scales inversely with size. That single scaling explains the ladder's location. Physics unifies organ loft and ionosphere. Elegance is not evidence, but coherence helps learning.\n\nElectromagnetic cleanliness of sites is increasingly rare. Remote stations in Antarctica and islands anchor the network. Their noise floors define detection limits. Comparing clean and noisy sites calibrates interference removal. Network design balances geography against quiet. Both matter for source inversion. Gaps over oceans remain the largest weakness. Island stations partially fill them. Shipborne measurements could help further.\n\nCitizen science receivers now record these frequencies. Inexpensive coils and sound cards suffice for detection. Quality varies, but education value is high. Coordinated amateur networks could supplement professional stations. Calibration remains the hard part. Even uncalibrated records teach spectral analysis. Participation builds public understanding. Folklore loses ground when people measure themselves."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to quantify Schumann mode frequencies and widths. The method compared ideal spherical-cavity modes with observed peaks. Results show observed frequencies near three quarters of ideal values. Quality factors of 4 to 6 give bandwidths of 2 to 6 hertz. Lightning excites the cavity continuously. Intensity diagnoses global thunderstorms. Frequency diagnoses ionospheric conductivity. Conclusion: Schumann resonances are real planetary electromagnetic modes with stable frequencies near 7.8 hertz and harmonics. They are valuable geophysical diagnostics. They are not evidence of rising planetary frequency or biological effects. The Earth rings like a bell struck by lightning. That true statement needs no embellishment.\n\nRecommendations for communicators close the paper. State frequencies with uncertainties. Distinguish amplitude from frequency changes. Cite station records, not anonymous websites. Explain lightning excitation plainly. Acknowledge wonder without endorsing mythology. Those habits keep a beautiful phenomenon credible. Schumann resonance deserves better than folklore. It also deserves better than dismissal. Quantitative respect is the middle path.\n\nThe five numbers to remember are simple. Fundamental near 7.8 hertz. Mode spacing near 6.5 hertz. Quality factors near 4 to 6. Wavelength near Earth circumference. Intensity tracking global lightning. Those facts organise everything else. They fit on an index card. They refute most folklore immediately. Quantitative memory beats vague impression.\n\nFuture stations should prioritise calibration stability. Decades-long comparability is the scientific asset. Open data and open software multiply value [7]. Lightning climatology needs exactly that continuity. The cavity will keep ringing regardless. Our job is recording it honestly.\n\nTeaching with Schumann resonance is rewarding. Students compute ideal modes from Earth radius. They compare with observed peaks. Ratio discussion introduces lossy boundaries. Lightning excitation connects weather to electromagnetism. Mythology discussion teaches evidence standards. One phenomenon spans four physics topics. Few examples integrate so much. Planetary scale captures imagination honestly.\n\nFinal summary is deliberately plain. Earth-ionosphere cavity resonates near 7.8 hertz and harmonics. Lightning keeps it ringing. Frequencies are stable; intensities vary. Diagnostics serve climate and ionosphere science. Claims beyond that need evidence they do not have. Wonder survives the correction intact.\n\nLimitations should travel with conclusions. Typical peaks hide station variation. Q values depend on fitting choices. Intensity was discussed, not modelled. Conductivity profiles were not inverted here. Those limits bound the claims made. Frequency ladder and stability claims remain robust. They rest on six decades of records. Modest claims, strongly supported, are the goal.\n\nRecommendations are threefold. Maintain calibrated station networks without gaps. Publish data and fitting software openly. Communicate frequencies, uncertainties, and stability plainly. Those steps serve climate, ionosphere, and literacy goals together. The cavity resonance is a shared planetary signal. Treating it as shared infrastructure fits its nature. Lightning will keep ringing the Earth. Our records should keep pace, honestly and continuously.\n\nIn one line: lightning rings a planetary cavity at stable, measurable frequencies. Everything else is interpretation built on that line. Keep the line clear and the interpretations honest. The resonance will outlast every claim made about it. Measurements ensure our claims deserve to last too.\n\nAcknowledging predecessors matters. Schumann predicted, König searched, Balser and Wagner measured. Williams, Nickolaenko, Hayakawa, and Price built interpretation. Modern networks and open software continue their work. This synthesis stands on that chain. Citations are the chain made visible.\n\nA checklist for evaluating claims follows. Ask which station recorded the spectrum. Ask how peaks were fitted and averaged. Ask whether amplitude or frequency changed. Ask for uncertainty and comparison baseline. Real research answers all four readily. Folklore answers none. That asymmetry is the fastest diagnostic available. Use it before sharing sensational claims.\n\nFuture networks should publish calibrated spectra openly and promptly. Openness serves climate science and public literacy together. The planetary signal belongs in public archives. Stewardship, not secrecy, is the right posture for a resonance everyone lives inside.\n\nOne last practical tip for readers: check live spectra from public stations. Watching peaks near 7.8 hertz persist through the day teaches more than any claim. Measurement, repeated daily, is the strongest argument. The planet keeps ringing; records keep proving it.\n\nThat daily persistence is the final evidence. Frequencies stay near 7.8 hertz while intensities breathe with global thunderstorms. Stability plus variation, measured together, define the phenomenon. No mythology survives contact with that record."
+    }
+  ],
+  "slug": "schumann-resonance-earth-ionosphere-cavity-modes-lightning",
+  "tables": [
+    {
+      "caption": "Ideal versus observed Schumann mode frequencies, quality factors, bandwidths, and wavelengths",
+      "rows": [
+        [
+          "Mode n",
+          "Ideal cavity (Hz)",
+          "Observed peak (Hz)",
+          "Observed/ideal",
+          "Quality factor Q",
+          "Bandwidth (Hz)",
+          "Wavelength (km)"
+        ],
+        [
+          "1",
+          "10.6",
+          "7.8",
+          "0.74",
+          "4.0",
+          "1.9",
+          "38435"
+        ],
+        [
+          "2",
+          "18.3",
+          "14.3",
+          "0.78",
+          "4.5",
+          "3.2",
+          "20965"
+        ],
+        [
+          "3",
+          "25.9",
+          "20.8",
+          "0.80",
+          "5.0",
+          "4.2",
+          "14413"
+        ],
+        [
+          "4",
+          "33.5",
+          "27.3",
+          "0.82",
+          "5.5",
+          "5.0",
+          "10981"
+        ],
+        [
+          "5",
+          "41.0",
+          "33.8",
+          "0.82",
+          "6.0",
+          "5.6",
+          "8870"
+        ]
+      ],
+      "source": "Author calculations for ideal modes; observed peaks and Q from cited literature"
+    },
+    {
+      "caption": "Influences on Schumann resonance parameters and their diagnostic uses",
+      "rows": [
+        [
+          "Influence",
+          "Effect on resonance",
+          "Timescale",
+          "Use as diagnostic"
+        ],
+        [
+          "Global lightning rate",
+          "Peak intensity rises and falls",
+          "Hours to seasons",
+          "Tropical thunderstorm activity"
+        ],
+        [
+          "Day-night ionosphere asymmetry",
+          "Mode splitting and frequency shifts",
+          "Daily",
+          "Ionospheric conductivity models"
+        ],
+        [
+          "Solar flares",
+          "Sudden frequency and amplitude changes",
+          "Minutes",
+          "Lower ionosphere disturbance monitor"
+        ],
+        [
+          "Seasonal thunderstorm migration",
+          "Diurnal pattern phase shifts",
+          "Months",
+          "Climate and lightning climatology"
+        ],
+        [
+          "Major volcanic eruptions",
+          "Transient excitation and parameter changes",
+          "Hours to days",
+          "Global event detection"
+        ],
+        [
+          "Geomagnetic activity",
+          "Modest parameter modulation",
+          "Days",
+          "Space weather context"
+        ]
+      ],
+      "source": "Author synthesis of the cited Schumann resonance literature"
+    }
+  ],
+  "title": "The planet as a resonant cavity: Schumann modes, lightning and the Earth-ionosphere waveguide"
+}
