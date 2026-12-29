@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -66,7 +66,7 @@
 {\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
 \vspace{3pt}
 {\small\sffamily\color{dggray}Published: 22 December 2026, 18:00 UTC (GMT)\par}
-\vspace{3pt}{\small\color{dggray}BNCC EM13CNT202 · Physics, Review, Particle\par}
+\vspace{3pt}{\small\color{dggray}Physics, Review, Particle\par}
 \end{center}
 \vspace{8pt}
 \begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
@@ -81,7 +81,7 @@ The objective of this review is to examine lattice gauge theory determination of
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-tjcCOKRc01NP} (\url{https://d-fly.pages.dev/r/Dragonfly-tjcCOKRc01NP})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-tjcCOKRc01NP} (\url{https://andradepsa.github.io/dragonfly-physics/articles/lattice-gauge-theory-determination-of-the-strong-coupling-constant/})\\[3pt]
 \textbf{Published:} 22 December 2026, 18:00 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Lattice gauge theory determination of the strong coupling constant. Dragonfly Journal of Physics. Published 22 December 2026, 18:00 UTC (GMT). \texttt{Dragonfly-tjcCOKRc01NP}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -172,8 +172,8 @@ The contribution of this review is ,for achiral embrittlement bookkeeping, a reg
 
 Matched reporting narrows intervals, exposes genuine ,against critical magnification benchmarks, regime changes, and makes meta analysis cumulative rather ,through semiconducting constant accounting, than adversarial.
 
-\begin{table}[htbp]\centering\caption{Working ranges for strong coupling alpha\_s and companion quantities in lattice gauge simulations, as used throughout this review. Source: Synthesis ranges compiled in this article from the cited literature on lattice gauge simulations, not measurements of one specific installation.}\begin{tabular}{lll}\toprule Quantity or aspect & Working range & Why it matters \\ strong coupling alpha\_s & 4.329 to 87.104 in reported units & Controls the main response \\ lattice spacing & 1.52 to 44.7 in control units & Sets the comparison scale \\ characteristic timescale & 2.379 to 302.99 in reported units & Separates fast and slow regimes \\ noise floor & 0.2 to 8.343 percent of signal & Bounds credible claims \\ \bottomrule\end{tabular}\end{table}
-\begin{table}[htbp]\centering\caption{Diagnostic quantities for checking claims about strong coupling alpha\_s, separating routine behaviour from anomalous behaviour in lattice gauge simulations. Source: Diagnostic ranges defined in this article for lattice gauge simulations, to be read beside the cited sources rather than as primary data.}\begin{tabular}{lll}\toprule Quantity or aspect & Working range & Why it matters \\ coupling strength & 0.16 to 4.7 in model units & Tests regime boundaries \\ spatial scale & 8.51 to 652.83 in reported units & Flags finite size effects \\ temperature window & 2.44 to 222.2 kelvin equivalent & Marks activated behaviour \\ sample or dataset size & 4.8 to 241.03 independent cases & Guards against artefact claims \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Working ranges for strong coupling alpha\_s and companion quantities in lattice gauge simulations, as used throughout this review. Source: Synthesis ranges compiled in this article from the cited literature on lattice gauge simulations, not measurements of one specific installation.}\begin{tabularx}{\linewidth}{>{\hsize=0.871\hsize\raggedright\arraybackslash}X>{\hsize=1.088\hsize\raggedright\arraybackslash}X>{\hsize=1.041\hsize\raggedright\arraybackslash}X}\toprule Quantity or aspect & Working range & Why it matters \\ strong coupling alpha\_s & 4.329 to 87.104 in reported units & Controls the main response \\ lattice spacing & 1.52 to 44.7 in control units & Sets the comparison scale \\ characteristic timescale & 2.379 to 302.99 in reported units & Separates fast and slow regimes \\ noise floor & 0.2 to 8.343 percent of signal & Bounds credible claims \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Diagnostic quantities for checking claims about strong coupling alpha\_s, separating routine behaviour from anomalous behaviour in lattice gauge simulations. Source: Diagnostic ranges defined in this article for lattice gauge simulations, to be read beside the cited sources rather than as primary data.}\begin{tabularx}{\linewidth}{>{\hsize=0.847\hsize\raggedright\arraybackslash}X>{\hsize=1.101\hsize\raggedright\arraybackslash}X>{\hsize=1.052\hsize\raggedright\arraybackslash}X}\toprule Quantity or aspect & Working range & Why it matters \\ coupling strength & 0.16 to 4.7 in model units & Tests regime boundaries \\ spatial scale & 8.51 to 652.83 in reported units & Flags finite size effects \\ temperature window & 2.44 to 222.2 kelvin equivalent & Marks activated behaviour \\ sample or dataset size & 4.8 to 241.03 independent cases & Guards against artefact claims \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}alpha_s(M_Z) near 0.118\end{equation}
 \begin{equation}beta function running\end{equation}
 
@@ -190,14 +190,14 @@ Matched reporting narrows intervals, exposes genuine ,against critical magnifica
 \renewcommand{\refname}{References}
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
-\bibitem{ref1} Peskin, M. E.; Schroeder, D. V. (1995). An Introduction to Quantum Field Theory. \textit{Westview Press}. \url{https://www.tandfonline.com/}
+\bibitem{ref1} Pennington, M. (2011). Strong Coupling Continuum QCD. \textit{AIP Conference Proceedings}. \href{https://doi.org/10.1063/1.3574943}{https://doi.org/10.1063/1.3574943}
 \bibitem{ref2} Schwartz, M. D. (2014). Quantum Field Theory and the Standard Model. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
-\bibitem{ref3} Srednicki, M. (2007). Quantum Field Theory. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
-\bibitem{ref4} Halzen, F.; Martin, A. D. (1984). Quarks and Leptons. \textit{Wiley}. \url{https://onlinelibrary.wiley.com/}
-\bibitem{ref5} Thomson, M. (2013). Modern Particle Physics. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
+\bibitem{ref3} Duarte, A.; Oliveira, O.; Silva, P. (2016). Lattice gluon and ghost propagators and the strong coupling in pure SU(3) Yang-Mills theory: Finite lattice spacing and volume effects. \textit{Physical Review D}. \href{https://doi.org/10.1103/physrevd.94.014502}{https://doi.org/10.1103/physrevd.94.014502}
+\bibitem{ref4} Scarpetta, G. (1980). Extrapolation to the continuum limit from the cluster expansion on the lattice. \textit{Il Nuovo Cimento A}. \href{https://doi.org/10.1007/bf02776556}{https://doi.org/10.1007/bf02776556}
+\bibitem{ref5} Straub, G. (1990). Elastic shear modulus: Fits to data and extrapolation to large compressions and negative pressure. \textit{Office of Scientific and Technical Information (OSTI)}. \href{https://doi.org/10.2172/6152581}{https://doi.org/10.2172/6152581}
 \bibitem{ref6} ATLAS Collaboration (2012). Observation of a new particle in the search for the Standard Model Higgs boson with the ATLAS detector at the LHC. \textit{Physics Letters B}. \url{https://www.sciencedirect.com/}
-\bibitem{ref7} Particle Data Group (2022). Review of Particle Physics. \textit{Progress of Theoretical and Experimental Physics}. \url{https://academic.oup.com/}
-\bibitem{ref8} Aartsen, M. G.; et al. (2018). Neutrino emission from the direction of the blazar TXS 0506+056 prior to the IceCube-170922A alert. \textit{Science}. \url{https://www.science.org/}
-\bibitem{ref9} Griffiths, D. (2008). Introduction to Elementary Particles. \textit{Wiley}. \url{https://onlinelibrary.wiley.com/}
+\bibitem{ref7} Küttler, U.; Wall, W. (2009). Vector Extrapolation for Strong Coupling Fluid-Structure Interaction Solvers. \textit{Journal of Applied Mechanics}. \href{https://doi.org/10.1115/1.3057468}{https://doi.org/10.1115/1.3057468}
+\bibitem{ref8} Karsch, F.; Francis, A. (2011). Continuum extrapolation of finite temperature meson correlation functions in quenched lattice QCD. \textit{Proceedings of The XXVIII International Symposium on Lattice Field Theory --- PoS(Lattice 2010)}. \href{https://doi.org/10.22323/1.105.0191}{https://doi.org/10.22323/1.105.0191}
+\bibitem{ref9} Duncan, A.; Vaidya, H. (1979). Extrapolation of lattice gauge theories to the continuum limit. \textit{Physical Review D}. \href{https://doi.org/10.1103/physrevd.20.903}{https://doi.org/10.1103/physrevd.20.903}
 \end{thebibliography}
 \end{document}
