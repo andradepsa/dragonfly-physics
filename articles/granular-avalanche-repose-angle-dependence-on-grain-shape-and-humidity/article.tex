@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -66,7 +66,7 @@
 {\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
 \vspace{3pt}
 {\small\sffamily\color{dggray}Published: 23 December 2026, 13:17 UTC (GMT)\par}
-\vspace{3pt}{\small\color{dggray}BNCC EM13CNT304 · Physics, Review, Soft Matter\par}
+\vspace{3pt}{\small\color{dggray}Physics, Review, Soft Matter\par}
 \end{center}
 \vspace{8pt}
 \begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
@@ -81,7 +81,7 @@ The objective of this review is to examine granular avalanche repose angle depen
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-zv22quZTPB1K} (\url{https://d-fly.pages.dev/r/Dragonfly-zv22quZTPB1K})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-zv22quZTPB1K} (\url{https://andradepsa.github.io/dragonfly-physics/articles/granular-avalanche-repose-angle-dependence-on-grain-shape-and-humidity/})\\[3pt]
 \textbf{Published:} 23 December 2026, 13:17 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Granular avalanche repose angle dependence on grain shape and humidity. Dragonfly Journal of Physics. Published 23 December 2026, 13:17 UTC (GMT). \texttt{Dragonfly-zv22quZTPB1K}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -162,8 +162,8 @@ For fundamental tests, the objective, method, outcome and conclusion as a pair s
 
 Under controlled conditions, for the grain cases surveyed, the objective, method, conclusion and conclusion jointly support cautious use of the avalanche repose angle in ballistic decisions.
 
-\begin{table}[htbp]\centering\caption{Working ranges for the avalanche repose angle and companion quantities in granular piles in rotating drums, as used throughout this review. Source: Synthesis ranges compiled in this article from the cited literature on granular piles in rotating drums, not measurements of one specific installation.}\begin{tabular}{lll}\toprule Quantity or aspect & Working range & Why it matters \\ repose angle & 25 to 50 degrees & Controls the main response \\ humidity & 5 to 95 percent & Sets the comparison scale \\ grain size & 0.1 to 3 millimetres & Separates fast and slow regimes \\ drum speed & 0.1 to 10 revolutions per minute & Bounds credible claims \\ \bottomrule\end{tabular}\end{table}
-\begin{table}[htbp]\centering\caption{Diagnostic quantities for checking claims about the avalanche repose angle, separating routine behaviour from anomalous behaviour. Source: Diagnostic ranges defined in this article for granular piles in rotating drums, to be read beside the cited sources rather than as primary data.}\begin{tabular}{lll}\toprule Quantity or aspect & Working range & Why it matters \\ laser profilometry of the free surface during avalanches & compared across independent samples & Tests regime boundaries \\ grain interlocking from angular particle shapes & bounded or modelled explicitly & Flags confounding effects \\ capillary bridges between neighbouring grains & varied in models and natural experiments & Identifies the leading mechanism \\ sample size & tens to hundreds of independent cases & Guards against artefact claims \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Working ranges for the avalanche repose angle and companion quantities in granular piles in rotating drums, as used throughout this review. Source: Synthesis ranges compiled in this article from the cited literature on granular piles in rotating drums, not measurements of one specific installation.}\begin{tabularx}{\linewidth}{>{\hsize=0.790\hsize\raggedright\arraybackslash}X>{\hsize=1.117\hsize\raggedright\arraybackslash}X>{\hsize=1.093\hsize\raggedright\arraybackslash}X}\toprule Quantity or aspect & Working range & Why it matters \\ repose angle & 25 to 50 degrees & Controls the main response \\ humidity & 5 to 95 percent & Sets the comparison scale \\ grain size & 0.1 to 3 millimetres & Separates fast and slow regimes \\ drum speed & 0.1 to 10 revolutions per minute & Bounds credible claims \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Diagnostic quantities for checking claims about the avalanche repose angle, separating routine behaviour from anomalous behaviour. Source: Diagnostic ranges defined in this article for granular piles in rotating drums, to be read beside the cited sources rather than as primary data.}\begin{tabularx}{\linewidth}{>{\hsize=1.217\hsize\raggedright\arraybackslash}X>{\hsize=0.961\hsize\raggedright\arraybackslash}X>{\hsize=0.822\hsize\raggedright\arraybackslash}X}\toprule Quantity or aspect & Working range & Why it matters \\ laser profilometry of the free surface during avalanches & compared across independent samples & Tests regime boundaries \\ grain interlocking from angular particle shapes & bounded or modelled explicitly & Flags confounding effects \\ capillary bridges between neighbouring grains & varied in models and natural experiments & Identifies the leading mechanism \\ sample size & tens to hundreds of independent cases & Guards against artefact claims \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}the avalanche repose angle as a function of the relative humidity of the surrounding air with a correction from grain interlocking from angular particle shapes\end{equation}
 \begin{equation}capillary bridges between neighbouring grains scaling relation for granular piles in rotating drums normalised by particle size distribution\end{equation}
 
@@ -180,15 +180,15 @@ Under controlled conditions, for the grain cases surveyed, the objective, method
 \renewcommand{\refname}{References}
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
-\bibitem{ref1} Lohse, D. (2018). Bubble Puzzles: From Fundamentals to Applications. \textit{Physical Review Fluids}. \url{https://doi.org/10.1103/PhysRevFluids.3.110504}
-\bibitem{ref2} Brenner, M. P.; Chong, S.; Nagel, S. R. (2019). Dynamics of Singularities. \textit{Annual Review of Fluid Mechanics}. \url{https://doi.org/10.1146/annurev-fluid-010518-040424}
-\bibitem{ref3} Landau, L. D.; Lifshitz, E. M. (1987). Fluid Mechanics. \textit{Elsevier}. \url{https://www.sciencedirect.com/}
-\bibitem{ref4} Batchelor, G. K. (1967). An Introduction to Fluid Dynamics. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
-\bibitem{ref5} Acheson, D. J. (1990). Elementary Fluid Dynamics. \textit{Oxford University Press}. \url{https://academic.oup.com/}
-\bibitem{ref6} Drazin, P. G.; Reid, W. H. (2004). Hydrodynamic Stability. \textit{Cambridge University Press}. \url{https://www.cambridge.org/}
-\bibitem{ref7} Guyon, E.; Hulin, J.-P.; Petit, L.; Mitescu, C. D. (2015). Physical Hydrodynamics. \textit{Oxford University Press}. \url{https://academic.oup.com/}
-\bibitem{ref8} de Gennes, P.-G.; Brochard-Wyart, F.; Quere, D. (2004). Capillarity and Wetting Phenomena. \textit{Springer}. \url{https://link.springer.com/}
-\bibitem{ref9} Israelachvili, J. N. (2011). Intermolecular and Surface Forces. \textit{Elsevier}. \url{https://www.sciencedirect.com/}
-\bibitem{ref10} Eggers, J.; Villermaux, E. (2008). Physics of Liquid Jets. \textit{Reports on Progress in Physics}. \url{https://doi.org/10.1088/0034-4885/71/3/036601}
+\bibitem{ref1} Larter, R. (2022). Improved Model for Granular Avalanches. \textit{Scilight}. \href{https://doi.org/10.1063/10.0014866}{https://doi.org/10.1063/10.0014866}
+\bibitem{ref2} Samadani, A.; Kudrolli, A. (2001). Angle of repose and segregation in cohesive granular matter. \textit{Physical Review E}. \href{https://doi.org/10.1103/physreve.64.051301}{https://doi.org/10.1103/physreve.64.051301}
+\bibitem{ref3} Kost, P.; Güttler, C.; Bannemann, L.; Gundlach, B. (2026). Avalanches on asteroid (99942) Apophis: static angle of repose of granular material under reduced gravity. \textit{Copernicus GmbH}. \href{https://doi.org/10.5194/epsc2026-146}{https://doi.org/10.5194/epsc2026-146}
+\bibitem{ref4} Kolusz, A.; Gallina, A.; Młynarczyk, P. (2026). Identification of the critical angle of repose of cohesive granular materials by continuous heap measurements. \textit{Measurement}. \href{https://doi.org/10.1016/j.measurement.2026.122253}{https://doi.org/10.1016/j.measurement.2026.122253}
+\bibitem{ref5} Hu, Z.; Liu, X.; Chu, C. (2020). DEM data-driven modeling of repose angle of granular materials. \textit{2020 2nd International Conference on Industrial Artificial Intelligence (IAI)}. \href{https://doi.org/10.1109/iai50351.2020.9262219}{https://doi.org/10.1109/iai50351.2020.9262219}
+\bibitem{ref6} Lee, J.; Herrmann, H. (1993). Angle of repose and angle of marginal stability: molecular dynamics of granular particles. \textit{Journal of Physics A: Mathematical and General}. \href{https://doi.org/10.1088/0305-4470/26/2/021}{https://doi.org/10.1088/0305-4470/26/2/021}
+\bibitem{ref7} Bhat, M.; Sharma, P.; Sitharam, T.; Murthy, T. (2023). Force transmission during repose of flexible granular chains. \textit{Soft Matter}. \href{https://doi.org/10.1039/d3sm00526g}{https://doi.org/10.1039/d3sm00526g}
+\bibitem{ref8} Dai, B.; Yang, J.; Zhou, C. (2017). Micromechanical origin of angle of repose in granular materials. \textit{Granular Matter}. \href{https://doi.org/10.1007/s10035-017-0709-6}{https://doi.org/10.1007/s10035-017-0709-6}
+\bibitem{ref9} Pipatpongsa Thirapong; Heng Sokbil; Iizuka Atsushi; Ohta Hideki (2011). Static pressure distribution beneath granular wedges sloped at angle of repose. \textit{Deformation Characteristics of Geomaterials}. \href{https://doi.org/10.3233/978-1-60750-822-9-924}{https://doi.org/10.3233/978-1-60750-822-9-924}
+\bibitem{ref10} Lemaître, A. (2002). Origin of a Repose Angle: Kinetics of Rearrangement for Granular Materials. \textit{Physical Review Letters}. \href{https://doi.org/10.1103/physrevlett.89.064303}{https://doi.org/10.1103/physrevlett.89.064303}
 \end{thebibliography}
 \end{document}
