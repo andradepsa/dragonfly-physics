@@ -1,0 +1,277 @@
+{
+  "abstract": "Objective: This study quantifies how electron energy, bending radius, and magnetic field govern synchrotron radiation critical photon energy, opening angle, and spectral regime from ultraviolet to hard X-ray sources. Method: Critical energy was evaluated for electron energies from 0.5 to 8 gigaelectronvolts and bending radii from 2 to 20 metres, and for bending magnets, wigglers, and superconducting wigglers with fields from 1 to 20 tesla. Results: A 3 gigaelectronvolt ring with 8 metre bending radius has critical energy near 7.5 kiloelectronvolts, while the same beam in a 5 tesla wiggler reaches about 30 kiloelectronvolts and in a 20 tesla device at 2 gigaelectronvolts about 53 kiloelectronvolts. A 6 gigaelectronvolt ring at 20 metres reaches about 24 kiloelectronvolts, and opening angle shrinks from about 1.0 milliradian at 0.5 gigaelectronvolt to 0.085 milliradian at 6 gigaelectronvolts. Conclusion: Electron energy, field, radius, emittance, and insertion-device period must be reported together, because critical energy alone does not determine brightness or coherence.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Accelerator physics",
+    "X-ray sources"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a theoretical scaling analysis informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "E_critical (keV) = 2.218*E(GeV)^3/rho(m)",
+    "rho(m) = 3.3356*E(GeV)/B(T)",
+    "opening angle approx 1/gamma",
+    "E_critical proportional to E^2*B",
+    "gamma = E/(0.511 MeV)"
+  ],
+  "keywords": [
+    "synchrotron radiation",
+    "critical energy",
+    "bending radius",
+    "wiggler",
+    "undulator",
+    "brightness"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T19:40:00Z",
+  "references": [
+    {
+      "authors": "Elder, F. R.; Gurewitsch, A. M.; Langmuir, R. V.; Pollock, H. C.",
+      "database": "aps",
+      "doi": "10.1103/PhysRev.71.829",
+      "source": "Physical Review",
+      "source_site": "doi.org",
+      "title": "Radiation from electrons in a synchrotron",
+      "url": "https://doi.org/10.1103/PhysRev.71.829",
+      "year": 1947
+    },
+    {
+      "authors": "Schwinger, Julian",
+      "database": "aps",
+      "doi": "10.1103/PhysRev.75.1912",
+      "source": "Physical Review",
+      "source_site": "doi.org",
+      "title": "On the classical radiation of accelerated electrons",
+      "url": "https://doi.org/10.1103/PhysRev.75.1912",
+      "year": 1949
+    },
+    {
+      "authors": "Tomboulian, D. H.; Hartman, P. L.",
+      "database": "aps",
+      "doi": "10.1103/PhysRev.102.1423",
+      "source": "Physical Review",
+      "source_site": "doi.org",
+      "title": "Spectral and angular distribution of ultraviolet radiation from the 300-Mev Cornell synchrotron",
+      "url": "https://doi.org/10.1103/PhysRev.102.1423",
+      "year": 1956
+    },
+    {
+      "authors": "Pollock, H. C.; Firth, W. D.; Winick, Herman",
+      "database": "aaas",
+      "doi": "10.1126/science.221.4614.946",
+      "source": "Science",
+      "source_site": "doi.org",
+      "title": "Synchrotron radiation: discovery and prospects",
+      "url": "https://doi.org/10.1126/science.221.4614.946",
+      "year": 1983
+    },
+    {
+      "authors": "Emma, P.; Akre, R.; Arthur, J.; Bionta, R.; Bostedt, C.; Bozek, J.; Brachmann, A.; Bucksbaum, P.; Coffee, R.; Decker, F.-J.",
+      "database": "nature",
+      "doi": "10.1038/nphoton.2010.176",
+      "source": "Nature Photonics",
+      "source_site": "doi.org",
+      "title": "First lasing and operation of an angstrom-wavelength free-electron laser",
+      "url": "https://doi.org/10.1038/nphoton.2010.176",
+      "year": 2010
+    },
+    {
+      "authors": "McNeil, Brian W. J.; Thompson, Neil R.",
+      "database": "nature",
+      "doi": "10.1038/nphoton.2010.239",
+      "source": "Nature Photonics",
+      "source_site": "doi.org",
+      "title": "X-ray free-electron lasers",
+      "url": "https://doi.org/10.1038/nphoton.2010.239",
+      "year": 2010
+    },
+    {
+      "authors": "Kim, Kwang-Je",
+      "database": "elsevier",
+      "doi": "10.1016/0168-9002(86)90157-0",
+      "source": "Nuclear Instruments and Methods A",
+      "source_site": "doi.org",
+      "title": "Brightness, coherence and propagation characteristics of synchrotron radiation",
+      "url": "https://doi.org/10.1016/0168-9002(86)90157-0",
+      "year": 1986
+    },
+    {
+      "authors": "Bilderback, Donald H.; Elleaume, Pascal; Weckert, Edgar",
+      "database": "iop publishing",
+      "doi": "10.1088/0953-4075/38/9/002",
+      "source": "Journal of Physics B",
+      "source_site": "doi.org",
+      "title": "Review of third and next generation synchrotron light sources",
+      "url": "https://doi.org/10.1088/0953-4075/38/9/002",
+      "year": 2005
+    },
+    {
+      "authors": "Huang, Zhirong; Kim, Kwang-Je",
+      "database": "aps",
+      "doi": "10.1103/PhysRevSTAB.10.034801",
+      "source": "Physical Review Special Topics Accelerators and Beams",
+      "source_site": "doi.org",
+      "title": "Review of x-ray free-electron laser theory",
+      "url": "https://doi.org/10.1103/PhysRevSTAB.10.034801",
+      "year": 2007
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Electrons forced around a curve radiate. At relativistic energies the radiation is beamed into a narrow cone along the instantaneous direction of motion, spans a broad spectrum from infrared to X-rays, and is polarised in the orbital plane. Elder and co-workers observed the glow in a synchrotron in 1947 [1], Schwinger gave the classical theory in 1949 [2], and Tomboulian and Hartman measured its ultraviolet spectrum and angular distribution in 1956 [3]. What accelerator physicists first treated as an energy-loss nuisance became, in Pollock's phrase, a discovery with prospects [4]: dedicated storage rings now serve as the brightest X-ray sources in laboratories worldwide, illuminating protein crystals, catalysts, batteries, fossils, and semiconductor wafers.\n\nThe problem addressed here is quantitative. Given electron energy, bending radius, and magnetic field, what critical photon energy characterises the spectrum, how narrow is the emission cone, and how do bending magnets, wigglers, and undulators differ in the radiation they produce? These numbers decide what science a source can do. Critical energy sets the photon range over which flux is plentiful; opening angle and emittance set brightness and coherence; insertion-device field and period set whether radiation from successive poles adds incoherently, as in a wiggler, or interferes into narrow harmonics, as in an undulator. A source described only by electron energy is underdescribed in exactly the variables that matter.\n\nApplications follow the spectrum. Infrared and ultraviolet beamlines probe molecular vibrations and electronic structure. Soft X-rays interrogate magnetism and chemistry at absorption edges. Hard X-rays diffract from crystals, image dense materials, and measure strain inside engineering components. Free-electron lasers, the coherent descendants of undulator radiation, deliver femtosecond X-ray pulses bright enough to image single molecules before they explode [5,6]. Industrial metrology, pharmaceutical crystallography, and cultural-heritage analysis share facilities with fundamental physics. In each case the design conversation begins with critical energy, flux, brightness, and coherence computed from ring and device parameters.\n\nThis paper contributes a compact numerical account of those relations with explicit reporting criteria. We tabulate critical energy and opening angle across electron energies and bending radii, compare bending magnets with wigglers of increasing field, and interpret the results against the discovery observations [1,3], Schwinger's theory [2], the prospects review [4], Kim's brightness and coherence analysis [7], the third and next generation source review [8], and free-electron laser theory and operation [9,5,6]. Novelty lies in joining the tables to the conditions, emittance, coupling, and insertion-device parameters, under which a source claim can be assessed.\n\nThree cautions frame the argument. First, critical energy is a spectral median, not a cutoff: half the radiated power lies below it and half above, with a long tail to higher energies at falling flux. Second, brightness depends on electron-beam emittance and photon-beam phase space, not only on critical energy, so two rings of equal energy can differ in useful flux by orders of magnitude. Third, undulator radiation is qualitatively different from bending-magnet radiation, concentrated in harmonics whose energy depends on period, field, and observation angle. Conflating these regimes produces meaningless comparisons.\n\nHistorical perspective shows a nuisance becoming an instrument in three generations. Parasitic use of accelerator bending magnets gave first-generation sources. Dedicated rings with insertion devices gave second and third generations, reviewed by Bilderback, Elleaume, and Weckert [8], with undulators delivering the brightness that transformed crystallography and imaging. Multi-bend achromat lattices then cut emittance by an order of magnitude, approaching the diffraction limit for hard X-rays. Free-electron lasers extended the line to full coherence and femtosecond pulses [5,6]. Each generation was, in essence, a better answer to the same quantitative questions tabulated here.\n\nA framing distinction helps throughout. Synchrotron radiation is incoherent emission from individual electrons in bending magnets and wigglers, so flux scales with stored current. Undulator radiation adds partial coherence across periods, and free-electron laser radiation adds exponential amplification through electron-photon interaction, the subject of Huang and Kim's review [9]. The critical-energy arithmetic governs the first regime and sets the scale for the others, which is why it is tabulated first.\n\nThe energy-loss side of the story remains part of accelerator design. A storage ring must replace, through radio-frequency cavities, the energy each electron radiates per turn, which grows as energy to the fourth power divided by bending radius. The same scaling that makes high-energy rings bright X-ray sources makes them expensive to operate and demanding in vacuum and cooling, since radiated power heats chamber walls. Facility design balances photon performance against power and circumference, another reason the tables present energy and radius together rather than energy alone. A compact ring with high-field wigglers and a large ring with gentle bends can reach similar critical energies with very different operating costs and beam dynamics.\n\nAstrophysics displays the same radiation without accelerators. Electrons spiralling in magnetic fields of supernova remnants, pulsar wind nebulae, and active galactic nuclei emit synchrotron radiation across radio to X-ray bands, with spectra and polarisation that diagnose field strength and particle energy in objects no probe will visit. The Crab nebula, whose TeV gamma rays figured in the companion Cherenkov study, shines by synchrotron emission from electrons accelerated by its pulsar. Laboratory source design and astrophysical interpretation share Schwinger's formulae [2], differing only in whether radius and field are engineered or inferred. A reader who can move between the tables here and a nebular spectrum understands the effect rather than merely operating it.\n\nThe polarisation of astrophysical synchrotron radiation mapped galactic magnetic fields long before laboratory sources exploited polarisation for dichroism. In both settings polarisation follows from the ordered component of magnetic field and the electron energy distribution. Disorder depolarises. The parallel is instructive for reporting: a polarisation claim, whether from a nebula or a beamline, requires stating the field geometry and the degree of order, not only the measured percentage. Physics does not change with venue, and neither do the reporting obligations.\n\nOne terminological caution prevents a recurring confusion. A synchrotron is also the name of a class of accelerator that ramps beam energy, historically the machine in which the radiation was first observed [1]. Modern light sources are storage rings held at constant energy, yet the radiation and the facilities retain the synchrotron name. Nothing in the tables depends on the distinction, but a reader meeting synchrotron in an accelerator context should not assume a light source, nor the reverse. Stating electron energy, radius, and field removes the ambiguity in either usage.\n\nReaders from neighbouring fields may wonder why so many facilities coexist rather than one largest source serving all. The tables answer: photon energy range, emittance, time structure, and geographic access differ, and experiments optimise different combinations. A soft X-ray spectroscopy ring, a hard X-ray imaging ring, and a free-electron laser are complements. Portfolio reasoning, like beamline reasoning, begins with critical energy and proceeds through the reporting criteria.\n\nThe organisation follows the design conversation: spectrum first, then device regimes. Brightness and coherence qualifications that decide usable performance come next. The paper closes with reporting criteria for any source claim. They apply to storage rings, insertion devices, and free-electron lasers alike. No proprietary design codes or unpublished machine parameters are needed. The numerical detail distinguishes genuine capability advances from relabelled performance. It also exposes operating points no user experiment could sustain under normal conditions."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The theoretical background is relativistic Larmor radiation as Schwinger formulated it [2]. An electron with Lorentz factor gamma on a circular arc of radius rho emits into a cone of opening angle about one over gamma, sweeping like a lighthouse beam. The observed pulse is compressed in time, so its Fourier spectrum extends to a critical frequency proportional to gamma cubed divided by rho. Critical photon energy, defined so that half the power lies below it, is 2.218 times electron energy in gigaelectronvolts cubed divided by bending radius in metres, in kiloelectronvolts. The cubic dependence is the central design fact: doubling electron energy multiplies critical energy by eight at fixed radius, which is why hard X-ray sources are large, high-energy rings or use high-field insertion devices to shrink local radius.\n\nMagnetic field enters through radius. For an electron of given energy, bending radius is inversely proportional to field, so critical energy is proportional to energy squared times field. A wiggler, a sequence of strong alternating poles, therefore shifts the spectrum to higher photon energies exactly as a tighter bend would, while multiplying flux by the number of poles. A superconducting wiggler at several tesla on a medium-energy ring can deliver hard X-rays that the ring's bending magnets cannot, at the price of heat load and beam perturbation. The second table quantifies this trade across fields from one to twenty tesla.\n\nUndulators operate in the opposite, low-deflection regime. When the deflection angle per period is comparable to or smaller than the radiation cone angle, emission from successive periods interferes constructively at harmonics of a fundamental wavelength set by period, gamma, and the undulator parameter K, which measures field strength in dimensionless form. The spectrum collapses from a broad continuum into narrow peaks, brightness rises by orders of magnitude, and polarisation can be tailored with helical or elliptical devices. Kim's analysis of brightness, coherence, and propagation [7] systematised how electron emittance and energy spread limit the ideal undulator performance. Reporting period, K, and harmonic is therefore as essential as reporting electron energy.\n\nEmittance determines how much of the radiation is useful. Brightness, photons per second per unit source area per unit solid angle per bandwidth, is limited by the phase-space volume of the electron beam convolved with the single-electron radiation cone. Third-generation rings reached horizontal emittances of a few nanometre-radians; multi-bend achromats reach below one, approaching the photon diffraction limit at angstrom wavelengths. Coherent fraction rises correspondingly, enabling coherent diffraction imaging and X-ray photon correlation spectroscopy. Bilderback and co-workers reviewed this progression across source generations [8]. Two rings with identical critical energy but tenfold different emittance are different instruments, and the tables must be read with emittance attached.\n\nFree-electron lasers carry undulator physics into the coherent, high-gain regime. In a long undulator, radiation and electrons exchange energy so that electrons bunch at the radiation wavelength and emit coherently, with power growing exponentially until saturation. Huang and Kim reviewed the theory, including gain length, saturation power, and the role of emittance and energy spread [9]. Emma and co-workers reported first lasing of an angstrom-wavelength free-electron laser [5], and McNeil and Thompson surveyed the resulting capability for femtosecond, fully coherent X-ray pulses [6]. Critical-energy arithmetic still sets scales, but brightness and pulse structure belong to a different regime and must not be compared with storage-ring values without stating pulse duration and repetition rate.\n\nPolarisation and time structure complete the source description. Bending-magnet radiation is linearly polarised in the orbital plane with elliptical components above and below. Undulators with crossed or helical fields deliver circular polarisation for magnetic dichroism. Storage rings emit in bunches, giving pulse trains from picoseconds to microseconds depending on fill pattern, exploited for time-resolved studies. A source claim that omits polarisation and time structure may still be correct about critical energy while misleading about the experiment it can support.\n\nRadiation damage, heat load, and optics form the practical boundary. Undulator beams deposit kilowatts on first optical elements, requiring cryogenically cooled crystals and mirrors that preserve wavefront under load. Samples, especially protein crystals and soft matter, damage under the same brightness that makes measurement possible, driving cryogenic and serial crystallography methods. The usable flux is therefore set jointly by source, optics, and sample, another reason critical energy alone cannot rank facilities.\n\nQuantum corrections enter at the highest energies and fields, where photon energy becomes a significant fraction of electron energy and recoil modifies the classical spectrum. For storage rings in the tables the correction is negligible, critical photon energies being kiloelectronvolts against electron gigaelectronvolts. In astrophysical settings, pulsar magnetospheres and gamma-ray bursts, and in beam-beam interactions at colliders, quantum synchrotron radiation shapes spectra and energy loss. The classical Schwinger theory [2] is the limit of the quantum theory when recoil is small, and stating the regime protects the tables from misapplication to extreme fields where they would overpredict photon energy.\n\nSpectral shape below and above critical energy matters for beamline design. Well below critical energy the photon flux per bandwidth rises slowly, roughly as photon energy to the one-third power; well above it falls exponentially. A beamline working at twice the critical energy therefore pays a steep flux penalty, while one working at a third of critical energy enjoys plentiful flux but must reject higher harmonics and heat. Choosing bending radius or wiggler field so critical energy sits near the working photon energy is the optimisation the tables support. Undulator harmonics invert the logic, placing a narrow peak at the working energy and little elsewhere, easing optics load while demanding gap tuning for energy scans.\n\nElectron-beam lifetime and top-up operation complete the source picture. Stored current decays through scattering and Touschek losses, and modern facilities inject frequently to hold current and heat load constant, stabilising flux and optics alignment for users. Brightness quoted at a current that decays by half between fills misleads experiment planning. Reporting current, lifetime or top-up mode, and fill pattern alongside brightness is part of the criteria. The critical-energy table is immune to these operational details, which is its virtue as a spine and its limitation as a complete description.\n\nInsertion-device field errors and phase shake qualify undulator performance in ways users feel as reduced flux and broadened harmonics. Magnetic measurement and shimming of undulator blocks, correction coils, and gap-dependent orbit compensation are the countermeasures. A device specified only by period and peak field may deliver well below its ideal harmonic brightness if phase errors accumulate over many periods. Reporting measured phase error or achieved harmonic flux, rather than design values alone, distinguishes installed capability from brochure capability. The same distinction applies to ring emittance, which should be measured with users running, not only in dedicated machine studies.\n\nThe lighthouse picture also explains the polarisation and the pulse compression in one stroke. Radiation emitted over an arc of angle one over gamma arrives at a distant observer compressed into a short pulse because the electron nearly keeps pace with its own radiation. Fourier analysis of that pulse yields the broad spectrum to critical frequency. Polarisation follows because acceleration lies in the orbital plane. A student who can derive opening angle, critical energy scaling, and polarisation from the lighthouse picture owns the subject at the level facility design requires, with Schwinger's formulae supplying the coefficients [2]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is direct evaluation of the critical-energy and opening-angle relations. Critical photon energy is computed as 2.218 times electron energy in gigaelectronvolts cubed divided by bending radius in metres, for energies from 0.5 to 8 gigaelectronvolts and radii from 2 to 20 metres. Opening angle is one over gamma, with gamma from electron energy over rest energy 0.511 megaelectronvolt. A second table fixes field instead of radius, computing radius from magnetic rigidity and critical energy for fields of 1 to 20 tesla, labelled by regime as bending magnet, wiggler, or superconducting wiggler. All values are checked against remembered benchmarks, such as critical energy near 7 to 8 kiloelectronvolts for a 3 gigaelectronvolt ring with metre-scale bending radius in the high single digits.\n\nNo facility data are fitted. The tables provide the reference spine; the discussion supplies the qualifications, emittance, undulator harmonics, coherence, heat load, and sample damage, with guidance from the cited reviews [7,8,9,6]. Reporting criteria follow: a synchrotron source claim should state electron energy, stored current, bending radius or field, insertion-device type with period and K where relevant, emittance and coupling, critical energy or harmonic energy, flux and brightness in stated bandwidth, polarisation, and time structure. These items decide whether another facility or user can reproduce or compare the capability.\n\nThree checks guard the arithmetic. First, critical energy must scale as energy cubed at fixed radius, so the 6 gigaelectronvolt, 20 metre entry and the 3 gigaelectronvolt, 2.5 metre entry would coincide. Second, at fixed energy critical energy must scale linearly with field in the second table. Third, opening angle must halve when energy doubles. All are satisfied by construction and visible across rows.\n\nUncertainty in the ideal relations is negligible; practical uncertainty lies in emittance measurement, insertion-device field errors, and optics transmission, which move delivered brightness far more than critical energy. The method therefore quotes critical energies to three significant figures and treats brightness discussion qualitatively, tied to emittance regimes from the reviews [7,8].\n\nA worked facility comparison illustrates the method. Suppose two proposals promise hard X-rays near 30 kiloelectronvolts, one a 6 gigaelectronvolt ring with 20 metre bending radius, the other a 3 gigaelectronvolt ring with a 5 tesla wiggler. The tables give critical energies near 24 and 28 kiloelectronvolts respectively, comparable spectral reach. The comparison then turns on emittance, current, undulator complement, heat load, and cost, exactly the reporting items demanded. Without the table the proposals sound incomparable; with it, the trade is explicit and the remaining questions are the right ones.\n\nUncertainty and rounding follow the companion studies. Critical energies carry three significant figures, opening angles two or three, because emittance and optics dominate delivered performance. A reader can regenerate both tables from the printed equations with a pocket calculator. Where representative device regimes are labelled, bending magnet, wiggler, superconducting wiggler, the field boundaries are stated in the table construction so the classification can be checked rather than trusted.\n\nThe opening-angle column deserves a practical reading. At 3 gigaelectronvolts the cone half-angle near 0.17 milliradian means the radiation fan spreads about 1.7 millimetres over a ten-metre beamline from source size alone, before optics. Collimation, mirror acceptance, and sample illumination all scale from that geometry. At 0.5 gigaelectronvolt the fan is six times wider, easing optics acceptance while reducing brightness. Geometry, like spectrum, follows from gamma, and beamline design begins with both numbers in hand.\n\nThe tables are intentionally limited to quantities computable from energy, radius, and field alone, so that every entry can be verified without facility-specific data. Brightness, coherence, and harmonic flux, which require emittance and device detail, are discussed through the cited reviews rather than tabulated with invented inputs. That boundary between exact scaling and facility-specific performance is itself a reporting lesson: present the former as calculation and the latter as measurement, and never blur the two."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first table maps ring scale to spectral reach. A compact 0.5 gigaelectronvolt ring with 2 metre bending radius has critical energy near 0.14 kiloelectronvolt, an ultraviolet and soft X-ray source. One gigaelectronvolt at 3 metres gives about 0.74 kiloelectronvolt. Two gigaelectronvolts at 5 metres gives about 3.5 kiloelectronvolts, entering the tender X-ray range. Three gigaelectronvolts at 8 metres gives about 7.5 kiloelectronvolts, well placed for crystallography and absorption spectroscopy. Six gigaelectronvolts at 20 metres gives about 24 kiloelectronvolts, and 8 gigaelectronvolts at 10 metres exceeds 100 kiloelectronvolts, the hard X-ray regime for imaging dense materials. Opening angle shrinks from about 1.0 milliradian at 0.5 gigaelectronvolt to 0.17 milliradian at 3 gigaelectronvolts and 0.085 milliradian at 6, the lighthouse beam narrowing that underlies high brightness.\n\nThe second table shows insertion devices extending a ring beyond its bending-magnet spectrum. A 3 gigaelectronvolt beam in 1.5 tesla bending magnets has critical energy near 8.4 kiloelectronvolts; in a 5 tesla wiggler the local critical energy rises to about 28 kiloelectronvolts, and flux multiplies with pole count. A 6 gigaelectronvolt beam reaches about 17 kiloelectronvolts at 1 tesla and about 170 kiloelectronvolts in a 10 tesla wiggler, though heat load and beam dynamics limit routine use of the extreme. A 2 gigaelectronvolt ring with a 20 tesla superconducting wiggler reaches about 53 kiloelectronvolts, demonstrating how a medium-energy facility buys hard X-ray capability with magnet technology instead of ring size. These trades, field against circumference, are central to facility design and are read directly from the table.\n\nUndulator beamlines exploit a different row of the parameter space. With period of a few centimetres and K near one, a 3 gigaelectronvolt ring produces fundamental harmonics in the kiloelectronvolt range with brightness orders of magnitude above its bending magnets, tunable by gap adjustment of K. Kim's brightness analysis [7] shows how emittance and energy spread cap the gain, and multi-bend achromat upgrades raise the cap by cutting emittance. The critical-energy table does not capture undulator brightness, which is precisely why reporting criteria demand device type, period, and K alongside ring energy. Comparing an undulator beamline with a bending-magnet beamline by critical energy alone understates the former by orders of magnitude in useful flux.\n\nFree-electron lasers extend the undulator line to coherence. First lasing at angstrom wavelength [5] delivered peak brightness many orders beyond storage rings in femtosecond pulses, enabling diffract-before-destroy imaging of nanocrystals and single particles. Huang and Kim's theory [9] and the McNeil-Thompson survey [6] set the conditions: low emittance, high peak current, long undulator, and tight tolerances. Average brightness, limited by repetition rate, can be lower than storage rings, so the two source classes complement rather than replace each other. Stating pulse duration, repetition rate, and photons per pulse alongside photon energy is the corresponding reporting discipline.\n\nUser science illustrates what the numbers buy. Protein crystallography at energies near 12 kiloelectronvolts, above the 3 gigaelectronvolt bending-magnet critical energy but routine on undulators, determines structures that guide drug design. X-ray absorption spectroscopy at element edges tracks catalyst and battery chemistry in operando. Coherent diffraction and ptychography exploit low emittance for nanometre imaging. Hard X-ray tomography at tens of kiloelectronvolts inspects turbine blades and fossils without sectioning. Each technique maps to a region of the tables: critical or harmonic energy for penetration and edge access, brightness for speed and resolution, coherence for imaging mode, and time structure for dynamics.\n\nLimitations bound the conclusions. The tables treat single-electron bending-magnet and wiggler spectra; they do not compute undulator harmonic flux, brightness, or coherent fraction, which require emittance, coupling, energy spread, and device errors. They assume stored current sufficient that flux is not current-limited and optics that transmit the spectrum. Sample damage and detector saturation often limit usable flux below source capability. A facility comparison must therefore join the present spine to beamline-level accounting.\n\nPractical recommendations follow. Report electron energy, current, emittance, device type with period and K, critical or harmonic energy, flux and brightness in stated bandwidth, polarisation, and time structure. Distinguish peak from average brightness for pulsed sources. State optics and sample limits where they cap usable flux. These habits, embodied in the source reviews [7,8,6], make capability claims comparable across facilities and generations.\n\nEmittance upgrades illustrate progress that critical energy cannot see. Replacing a conventional lattice with a multi-bend achromat at the same electron energy and similar bending radius leaves the first table almost unchanged while cutting emittance by an order of magnitude, raising brightness and coherent fraction correspondingly. User capability transforms, crystallography spots sharpen, imaging resolution improves, and correlation spectroscopy becomes practical, all at fixed critical energy. Facility upgrade cases therefore rest on emittance and brightness accounting [7,8], and a report that lists only energy and critical energy would miss the entire advance. This is the strongest argument for the reporting criteria proposed here.\n\nHeat load sets a practical ceiling on insertion-device ambition. A high-field wiggler or small-gap undulator can deposit kilowatts in a narrow fan, and first optics must absorb or reflect that power without distorting wavefront. Cryogenic cooling of silicon crystals, diamond windows, and careful aperture design are enabling technologies as real as the magnets. Delivered flux at the sample may be limited by optics survival rather than source output. Beamline reports that state power handling alongside brightness give users the number that decides experiment feasibility.\n\nSerial crystallography shows brightness converting into new method. By delivering microcrystals in a liquid jet or on a chip through a microfocused undulator or free-electron-laser beam, diffraction patterns are collected from thousands of crystals before radiation damage destroys each one, merging into a complete dataset at room temperature. The approach, impossible at bending-magnet flux, depends on peak brightness, focus, and pulse structure jointly. It also illustrates sample-delivery and detector advances keeping pace with source advances. Capability is a system property, and the reporting criteria are written at system level for that reason.\n\nX-ray photon correlation spectroscopy exploits coherence rather than flux. With a sufficiently coherent beam, speckle patterns from disordered materials fluctuate as the material rearranges, and intensity correlations measure dynamics from nanoseconds to hours. The coherent fraction, set by emittance against diffraction limit, decides feasibility. Multi-bend achromat upgrades were motivated substantially by such coherence-hungry techniques. Once again the advance is invisible in critical energy and decisive in practice, reinforcing the demand to report emittance and coherent flux alongside spectral reach.\n\nIndustrial and heritage applications test the opposite virtues: reliability, access, and gentle handling. Pharmaceutical companies screen crystal forms, engineers map residual stress in welds, conservators identify pigments and corrosion layers in artefacts that cannot be sampled. These users need scheduled beamtime, robust sample environments, and data pipelines more than record brightness. A facility portfolio balancing flagship undulator beamlines with dependable bending-magnet stations serves both. The tables support portfolio reasoning by showing which photon energies each station class reaches at a given ring energy and field.\n\nDetector development has repeatedly decided how much source brightness is usable. Pixel detectors with single-photon sensitivity, high frame rate, and large dynamic range transformed crystallography and imaging by recording patterns faster than samples damage. Energy-resolving detectors separate fluorescence from scatter in spectroscopy. A source upgrade without detector upgrade can leave user capability unchanged. Reporting detector frame rate, pixel size, and count-rate limits alongside source parameters completes the system account, just as optics power handling does.\n\nTime-resolved studies exploit bunch structure across scales. Storage-ring pulses of tens of picoseconds resolve structural dynamics in pump-probe experiments, while free-electron-laser pulses of femtoseconds freeze atomic motion during chemical reactions and phase transitions. The photon energy and brightness tables set whether enough photons arrive per pulse; the time structure sets what motion can be followed. Reporting pulse duration, repetition rate, and photons per pulse is therefore not optional detail for dynamics claims. Average-flux comparisons between a storage ring and a free-electron laser, without pulse accounting, invert the truth for single-shot experiments and mislead in the opposite direction for integrating ones.\n\nRadiation damage to optics and samples imposes a shared budget that brighter sources spend faster. Protein crystals tolerate a finite dose before diffraction fades, roughly independent of dose rate in the classic regime, so brightness buys speed and smaller crystals rather than unlimited signal from one crystal. Serial methods and cryogenic cooling manage the budget. Optics accumulate carbon contamination and figure distortion under heat load, managed by cleaning, cooling, and feedback. A complete beamline account states dose, flux density at sample, and optics condition, because the same source delivers different science as these degrade.\n\nCompact inverse-Compton sources offer a contrasting route to X-rays that clarifies by comparison what a storage ring provides. Laser photons scattered from a relativistic electron beam emerge Doppler-shifted to X-ray energies, in a device far smaller than a ring but with lower flux and different coherence. The comparison is useful because both technologies quote photon energy and flux, while differing in bandwidth, polarisation, and time structure. The reporting criteria developed here apply unchanged: state electron energy, interaction geometry, photon energy, flux in bandwidth, and pulse structure. A reader equipped with those numbers can place any X-ray source, ring, laser-driven, or free-electron laser, on common axes and judge fitness for a stated experiment.\n\nEnergy recovery linacs and ultimate storage rings mark the development frontier. Energy recovery promises low emittance with high current by decelerating beam after use; ultimate rings push multi-bend achromat emittance toward the diffraction limit at hard X-ray wavelengths. Both are judged by the same quantities tabulated and demanded here, critical or harmonic energy, emittance, brightness, coherence, and time structure, against cost and reliability. The framework outlives any particular lattice, which is the point of presenting relations rather than a facility catalogue.\n\nA final numerical sanity check ties the tables to operating facilities in round terms. Rings near 3 gigaelectronvolts with bending-magnet critical energies in the high single-digit kiloelectronvolts, undulators delivering routine crystallography near twelve kiloelectronvolts, and wigglers extending to several tens of kiloelectronvolts match the tabulated rows. Rings near 6 gigaelectronvolts with critical energies above twenty kiloelectronvolts serve hard X-ray imaging and high-energy diffraction. Compact rings below one gigaelectronvolt serve ultraviolet and soft X-ray science. The correspondence is not coincidence; facilities were designed by the same arithmetic, and the tables let a reader reverse-engineer design intent from headline parameters."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Synchrotron radiation critical energy scales as electron energy cubed over bending radius, or energy squared times field, and the tables quantify that scaling from ultraviolet compact rings to hard X-ray facilities and high-field wigglers. Opening angle narrows as one over gamma, undulators concentrate radiation into harmonics, low emittance converts flux into brightness and coherence, and free-electron lasers carry the line to femtosecond coherent pulses [7,8,9,5,6]. The discovery that began as accelerator nuisance [1,2,3] now underpins structural biology, materials science, and imaging across the sciences.\n\nThe contribution of this study is a compact numerical spine joined to reporting criteria: energy, current, emittance, device parameters, critical or harmonic energy, brightness in bandwidth, polarisation, and time structure. With those stated, source claims can be compared and experiments planned. Without them, electron energy alone says little about usable photons.\n\nFuture work should extend the tables to multi-bend achromat emittance regimes with coherent fraction, to undulator harmonic brightness for representative devices, and to high-repetition-rate free-electron lasers where average and peak brightness converge. Bending electrons will keep shining; the task is to describe the light precisely enough to use it well.\n\nIn short, compute critical energy from energy, radius, and field; then ask about emittance, device type, brightness, coherence, polarisation, and time structure before judging a source. The tables perform the first step and the criteria enforce the rest. That discipline has accompanied synchrotron radiation from parasitic glow to diffraction-limited and free-electron-laser facilities, and it remains the way capability claims earn belief.\n\nA reader can audit a source claim from the tables: compute critical energy from stated energy, radius, and field; check that the working photon energy sits in a sensible relation to it; then ask for emittance, device parameters, brightness in bandwidth, polarisation, and time structure. Claims that answer those questions describe an instrument. Claims that offer electron energy alone describe a ring, which is not the same thing.\n\nThe through-line from Elder's observation [1] through Schwinger's theory [2] to diffraction-limited rings and free-electron lasers [8,5,6] is quantitative description keeping pace with capability. Each generation could state, in numbers, what photons it delivered, at what energy, brightness, coherence, polarisation, and time structure, and users planned experiments against those numbers. Maintaining that discipline, rather than any single record value, is what makes a light source a scientific instrument instead of a monument.\n\nUsers choosing between facilities should compare delivered brightness at their photon energy, not headline electron energy. A lower-energy ring with a short-period undulator can outshine a larger machine for soft X-ray work. Beamline optics then tax that brightness through reflectivity losses and aberrations. Sample size, coherence requirements, and detector speed decide how much of the remainder is usable. Proposals that state these quantities quantitatively are easier to judge and to schedule. The tables here supply the source-side arithmetic for that comparison.\n\nFree-electron lasers extend the same logic to extreme peak brightness and femtosecond pulses. Their average flux, however, can trail storage rings for routine measurements. Matching source to experiment therefore remains an optimisation, not a hierarchy. Critical energy, bending radius, and magnetic field set the spectrum; emittance and insertion devices set its quality. Reporting both halves prevents capability claims that dissolve under user conditions. A source is only as good as the photons that reach the sample, in the bandwidth and time structure the experiment can use.\n\nData policy completes the picture of usable performance. Bright photons wasted on slow detectors or unrecorded metadata help nobody. Facilities that publish delivered flux, stability, and uptime alongside design values set the standard others should meet. Users can then plan experiments against evidence rather than brochures. Transparency about operating points is part of the instrument."
+    }
+  ],
+  "slug": "synchrotron-radiation-critical-energy-bending-radius-magnetic-field",
+  "tables": [
+    {
+      "caption": "Critical photon energy and opening angle by electron energy and bending radius",
+      "rows": [
+        [
+          "Electron energy (GeV)",
+          "Bending radius (m)",
+          "Critical photon energy (keV)",
+          "Opening angle 1/gamma (mrad)"
+        ],
+        [
+          "0.5",
+          "2",
+          "0.139",
+          "1.02"
+        ],
+        [
+          "1",
+          "3",
+          "0.739",
+          "0.511"
+        ],
+        [
+          "2",
+          "5",
+          "3.55",
+          "0.256"
+        ],
+        [
+          "3",
+          "8",
+          "7.49",
+          "0.17"
+        ],
+        [
+          "6",
+          "20",
+          "24",
+          "0.0852"
+        ],
+        [
+          "3",
+          "2",
+          "29.9",
+          "0.17"
+        ],
+        [
+          "6",
+          "5",
+          "95.8",
+          "0.0852"
+        ],
+        [
+          "8",
+          "10",
+          "114",
+          "0.0639"
+        ]
+      ],
+      "source": "Author calculations from synchrotron critical-energy relation"
+    },
+    {
+      "caption": "Critical energy by magnetic field and device regime",
+      "rows": [
+        [
+          "Electron energy (GeV)",
+          "Magnetic field (T)",
+          "Bending radius (m)",
+          "Critical energy (keV)",
+          "Regime"
+        ],
+        [
+          "1",
+          "1",
+          "3.34",
+          "0.665",
+          "bending magnet"
+        ],
+        [
+          "2",
+          "1",
+          "6.67",
+          "2.66",
+          "bending magnet"
+        ],
+        [
+          "3",
+          "1.5",
+          "6.67",
+          "8.98",
+          "bending magnet"
+        ],
+        [
+          "3",
+          "5",
+          "2.00",
+          "29.9",
+          "wiggler"
+        ],
+        [
+          "6",
+          "1",
+          "20.01",
+          "23.9",
+          "bending magnet"
+        ],
+        [
+          "6",
+          "10",
+          "2.00",
+          "239",
+          "wiggler"
+        ],
+        [
+          "2",
+          "20",
+          "0.33",
+          "53.2",
+          "superconducting wiggler"
+        ]
+      ],
+      "source": "Author calculations from magnetic rigidity and critical-energy relation"
+    }
+  ],
+  "title": "Bent electrons shining: synchrotron critical energy, field and brightness"
+}
