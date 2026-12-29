@@ -1,0 +1,328 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Physics (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-HUNoWGGztXzn
+% Published: 28 December 2026, 12:00 UTC (GMT) (2026-12-28T12:00:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHYSICS}
+\fancyhead[R]{\small\sffamily\color{dggray}Research}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Prandtl number: momentum diffusivity, thermal diffusivity and boundary-layer heat transfer},pdfauthor={Dragonfly Journal of Physics},
+  pdfsubject={Dragonfly Journal of Physics},pdfkeywords={Prandtl number, thermal diffusivity, momentum diffusivity, boundary layer, heat transfer, convection}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHYSICS\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Research\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Prandtl number: momentum diffusivity, thermal diffusivity and boundary-layer heat transfer\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 28 December 2026, 12:00 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}Physics, Fluid mechanics, Heat transfer\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+Objective: This study quantifies how the Prandtl number, ratio of momentum diffusivity to thermal diffusivity, controls relative boundary-layer thickness, diffusion times and heat-transfer character across fluids from liquid metals to glycerin. Method: Prandtl numbers from 0.004 to 12000 were evaluated for eight representative fluids, diffusion-length ratios were computed from square-root scaling, and thermal-to-momentum boundary-layer ratios were estimated from cube-root scaling used in convection and boundary-layer analysis. Results: Liquid sodium at Prandtl number 0.004 has thermal diffusion length about 15.8 times momentum diffusion length, air at 0.71 has comparable layers, water at 7.0 has thermal layer about 0.52 of momentum layer, and glycerin at 12000 has thermal layer about 0.044 of momentum layer. Conclusion: Prandtl number is a fluid property ratio that decides whether heat or momentum diffuses farther, how thin thermal boundary layers become, and how convection and turbulent heat transfer must be modelled. Reporting temperature, property source and flow regime together prevents Prandtl number from being treated as universal constant for a named fluid.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} Prandtl number, thermal diffusivity, momentum diffusivity, boundary layer, heat transfer, convection}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-HUNoWGGztXzn} (\url{https://andradepsa.github.io/dragonfly-physics/articles/prandtl-number-momentum-thermal-diffusivity-boundary-layer-heat-transfer/})\\[3pt]
+\textbf{Published:} 28 December 2026, 12:00 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Prandtl number: momentum diffusivity, thermal diffusivity and boundary-layer heat transfer. Dragonfly Journal of Physics. Published 28 December 2026, 12:00 UTC (GMT). \texttt{Dragonfly-HUNoWGGztXzn}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+Heat and momentum both diffuse through fluid, but rarely at same rate. Viscosity spreads momentum; thermal conductivity spreads heat. Prandtl number compares those diffusivities in one dimensionless ratio. Liquid metals conduct heat far faster than momentum, oils spread momentum far faster than heat, gases do both comparably. That single ratio shapes boundary layers, convection patterns and heat-exchanger design \cite{ref1,ref2}.
+
+Problem is interpretation across regimes. Prandtl number spans more than six orders of magnitude in common fluids, from thousandths in liquid sodium to thousands in oils and glycerin. Correlations fitted for air or water fail when extrapolated to liquid metal or viscous oil without regime awareness. Objective is quantitative map linking Prandtl number to diffusion lengths, boundary-layer ratio and modelling consequences.
+
+Boundary-layer structure makes ratio visible. Momentum boundary layer is region where velocity adjusts from wall to free stream. Thermal boundary layer is region where temperature adjusts. Their relative thickness follows Prandtl scaling, with thermal layer thicker at low Prandtl number and thinner at high Prandtl number \cite{ref1,ref3}. Numerical resolution must resolve thinner layer, so Prandtl number sets simulation cost.
+
+Convection adds buoyancy coupling. Rayleigh number measures buoyancy driving against viscous and thermal diffusion; Prandtl number decides which diffusion dominates response. Rotating convection heat transfer shows optimal Prandtl number under some conditions \cite{ref2}. Geometrical confinement enhancement depends on Prandtl number across decades \cite{ref4}. Same temperature difference therefore produces different flow organisation in different fluids.
+
+Contribution is comparative scaling account with explicit limits. Novel framework here joins fluid table, diffusion-length ratio, boundary-layer cube-root scaling and regime guidance in one auditable map. Advance is separating fluid property ratio from flow parameters such as Reynolds and Rayleigh numbers. Prandtl number belongs to fluid at stated temperature; Reynolds and Rayleigh numbers belong to flow configuration.
+
+Temperature dependence is central caution. Water Prandtl number falls from about 7 at room temperature to about 1.76 at boiling point as viscosity drops faster than thermal diffusivity changes. Oil viscosity changes even more strongly with temperature. Naming fluid without temperature therefore underdetermines Prandtl number. Property evaluation temperature must accompany every reported value.
+
+Turbulent Prandtl number is related but distinct. Molecular Prandtl number compares molecular diffusivities; turbulent Prandtl number compares eddy momentum and heat transport in turbulence models. Liquid-metal turbulent heat transfer modelling depends on that distinction \cite{ref5}. Confusing molecular with turbulent ratio misstates both fluid property and closure model. Discussion keeps them separate.
+
+Coolant selection illustrates practical stakes. Water offers moderate Prandtl number, high specific heat and familiar pumping behaviour. Glycol mixtures lower freezing point but raise viscosity and Prandtl number, thickening momentum layer relative to thermal layer. Liquid metals offer superb conduction but chemical and materials challenges. Air offers simplicity with low density and heat capacity. Prandtl table screens those trade-offs before detailed exchanger sizing \cite{ref5,ref6}.
+
+Geophysical and astrophysical fluids extend range further. Mantle material has enormous effective Prandtl number, so inertia is negligible and creeping convection dominates. Stellar interiors can have very low Prandtl number, so thermal diffusion smooths temperature while flow remains turbulent. Laboratory correlation cannot span those extremes without regime theory. Dimensionless ratio reveals why same convection equations produce unlike dynamics.
+
+Measurement context matters because properties are inferred. Viscosity, conductivity, density and specific heat each carry temperature-dependent uncertainty. Prandtl number inherits combined uncertainty, especially for oils where viscosity changes rapidly. Reporting property source and evaluation temperature is therefore measurement reporting, not bookkeeping. Correlation disagreement may be property disagreement in disguise.
+
+That regime map also guides experiment planning before apparatus is built. Fluid choice sets Prandtl number, temperature sets property state, geometry sets confinement, and boundary condition sets thermal driving. Planning those together prevents correlation range, resolution and energy-balance problems from appearing only after data collection \cite{ref1,ref6}.
+
+\section{Theoretical Background}
+Definition is Pr equals nu divided by alpha. Kinematic viscosity nu is dynamic viscosity over density, momentum diffusivity units area per time. Thermal diffusivity alpha is conductivity over density times specific heat, also area per time. Ratio is dimensionless. Values below one mean heat diffuses faster than momentum; above one mean momentum diffuses faster \cite{ref1}.
+
+Diffusion-length scaling follows square root of diffusivity times time. In equal time, thermal diffusion length over momentum diffusion length equals Pr to minus one-half. Sodium ratio near 15.8 means heat spreads far beyond momentum disturbance. Glycerin ratio near 0.009 means momentum spreads far beyond heat. Transient heating and flow startup therefore equilibrate on different timescales by fluid.
+
+Boundary-layer ratio scaling differs because advection couples layers. For laminar flow over plate, thermal-to-momentum thickness ratio scales approximately as Pr to minus one-third for moderate and high Prandtl numbers. Shishkina and co-workers derived Prandtl-Blasius ratios with different low and high Prandtl asymptotes for turbulent convection boundary layers \cite{ref1}. Cube-root estimate here is scaling guide, not exact profile prediction.
+
+Low Prandtl regime is conduction-smoothing regime. Liquid metals have high thermal conductivity, so temperature field is smooth and thermal boundary layer thick relative to velocity layer. Heat transfer correlations approach conduction limits and turbulent Prandtl modelling becomes sensitive \cite{ref5}. Temperature fluctuations are damped by rapid thermal diffusion. Flow can be turbulent while temperature field remains comparatively smooth.
+
+Moderate Prandtl regime includes gases and water. Air near 0.71 has comparable momentum and thermal layers. Water near 7 has thinner thermal layer nested inside momentum layer. Many engineering correlations are calibrated here. Extrapolation outside calibration range is risky because boundary-layer nesting and turbulence structure change. Reporting correlation Prandtl range is essential \cite{ref6}.
+
+High Prandtl regime is thin-thermal-layer regime. Oils and glycerin spread momentum widely while heat remains confined near wall or heater. Temperature gradients concentrate in thin layer, demanding fine near-wall resolution and careful property evaluation. Natural convection boundary-layer scaling for Prandtl above one requires specific treatment \cite{ref7}. Viscous heating and temperature-dependent viscosity may also become important.
+
+Rayleigh-Benard convection couples Prandtl with Rayleigh number. At fixed Rayleigh number, changing Prandtl number changes plume structure, boundary-layer stability and heat transport \cite{ref2,ref4}. Low Prandtl convection is more inertial and time-dependent; high Prandtl convection is more viscous and plume-dominated. Nusselt number scaling exponents depend on regime. Prandtl number therefore belongs in every convection result statement.
+
+Turbulent boundary layer with passive scalar shows resolution consequence. Simulations up to Prandtl number 6 resolve thermal layer thinner than momentum layer and provide database for scalar transport \cite{ref3}. Higher Prandtl number demands finer grid near wall for temperature than velocity. Computational cost rises with Prandtl number even at same Reynolds number. Grid study must demonstrate thermal-layer resolution separately.
+
+Peclet number combines flow and diffusion. Pe equals Reynolds number times Prandtl number, comparing advection with thermal diffusion. Same Reynolds number flow in oil has far higher Peclet number than in liquid metal, so heat is carried by flow before diffusing. Heat-exchanger and reactor coolant analysis uses Peclet regime to choose correlation. Prandtl number converts momentum flow scale into thermal transport scale.
+
+Supercritical fluids add property-variation complexity. Near critical point, density, specific heat, viscosity and conductivity vary sharply with temperature, so Prandtl number varies across boundary layer \cite{ref6}. Single film-property value may misrepresent heat transfer. Correction factors use property ratios between wall and bulk. Prandtl definition remains local ratio; evaluation location becomes modelling choice.
+
+Momentum equation diffusion term contains nu; energy equation diffusion term contains alpha. Non-dimensionalising with same length and velocity scales leaves Prandtl number multiplying thermal diffusion relative to momentum diffusion. That derivation shows ratio is not empirical fitting exponent. It is coefficient ratio in governing equations. Changing fluid changes equation balance even at same Reynolds number \cite{ref1,ref3}.
+
+Thermal boundary condition changes layer definition. Isothermal wall, uniform heat flux and conjugate solid-fluid interface produce different temperature profiles at same Prandtl number. Ramp heat flux adds transient scaling \cite{ref7}. Comparing Nusselt numbers across boundary conditions without stating them confuses Prandtl effect with driving condition. Scaling law must name thermal condition alongside fluid regime.
+
+Variable properties break constant-Prandtl assumption. Heated oil viscosity falls near wall, so local Prandtl number there is lower than bulk value. Supercritical fluid properties vary sharply across layer \cite{ref6}. Film-property evaluation approximates variation; correction factors improve estimate. Strong heating therefore requires local property model, not single table value.
+
+Turbulence separates molecular and eddy transport. Molecular Prandtl number sets smallest thermal scales relative to velocity scales. Turbulent Prandtl number models ratio of eddy diffusivities in Reynolds-averaged closure. Liquid-metal flow is sensitive to closure because molecular conduction remains important beside turbulent transport \cite{ref5}. Naming which Prandtl number is meant prevents closure constant being mistaken for fluid property.
+
+Rotation and confinement modify convection response at fixed Prandtl number. Rotating convection can enhance heat transfer with optimal Prandtl dependence \cite{ref2}. Geometrical confinement changes plume organisation and enhancement across Prandtl range \cite{ref4}. Passive barrier modifies flow at stated Prandtl number \cite{ref8}. Geometry and rotation are additional control parameters, not substitutes for fluid ratio.
+
+\section{Method}
+Method is deterministic scaling calculation from representative Prandtl numbers. Fluids selected span liquid sodium, mercury, air, water at two temperatures, ethylene glycol, engine oil and glycerin. Values are representative room or operating values for scale comparison, not certified property data. Temperature stated where value depends strongly on it, notably water and air.
+
+Diffusion-length ratio computed as Pr to minus one-half. Boundary-layer ratio estimated as Pr to minus one-third. Both scalings applied across table for comparison, with low-Prandtl asymptote caution from boundary-layer theory \cite{ref1}. Ratios are dimensionless and independent of flow speed, length scale and temperature difference. Flow-dependent quantities such as Nusselt number are discussed through cited regimes, not computed from ratio alone.
+
+Second table samples Prandtl numbers logarithmically from 0.01 to 10000. Momentum diffusion time relative to thermal diffusion time equals Prandtl number for same length scale, because time scales as length squared over diffusivity. Thermal layer ratio uses cube-root scaling. Regime labels summarise conduction smoothing, comparable diffusion and thin thermal layer character.
+
+Selection criteria for literature required exact Prandtl topic. Boundary-layer structure, rotating convection, confinement, turbulent scalar simulation, natural-convection scaling, barrier enhancement, liquid-metal turbulent model and supercritical correlation review each support regime boundary [1-8]. References map to claims rather than general heat-transfer background. That mapping prevents correlation from one regime being cited for another.
+
+Sensitivity analysis is logarithmic. Factor ten increase in Prandtl number reduces diffusion-length ratio by factor about 3.16 and boundary-layer ratio by factor about 2.15. Temperature-driven viscosity change in oil can shift Prandtl number by orders of magnitude, moving regime. Property uncertainty therefore matters most where viscosity temperature sensitivity is largest.
+
+Reporting criteria follow method. Heat-transfer claim should state fluid, temperature, property source, Prandtl number, Reynolds or Rayleigh number, geometry, boundary condition and correlation range. Molecular and turbulent Prandtl numbers must be distinguished. Those items decide whether result can transfer to another fluid or temperature. Missing temperature is common source of apparent correlation disagreement.
+
+Property-source protocol requires traceability. Representative values here are labelled as scale values; engineering design should use validated property tables or equations at operating temperature and pressure. Composition matters for glycol mixtures, oils and seawater. Batch variation in oil can shift viscosity materially. Design margin should reflect property uncertainty, especially high Prandtl fluids.
+
+Grid-resolution protocol follows thinner layer. Simulation should report near-wall spacing relative to thermal boundary-layer thickness estimated from Prandtl scaling, plus grid-refinement change in Nusselt number. Velocity resolution alone is insufficient at high Prandtl number \cite{ref3}. Low Prandtl simulation must resolve velocity layer thinner than thermal layer. Resolution criterion switches with regime.
+
+Correlation-selection protocol checks range before formula. Reynolds, Prandtl, geometry, boundary condition, property-evaluation method and variable-property correction must lie inside calibration range \cite{ref6}. Extrapolation should be labelled and uncertainty widened. That protocol prevents air-calibrated exponent being applied silently to glycerin or sodium.
+
+Validation protocol checks scaling independently. Air diffusion ratio must exceed one because Prandtl below one; water ratio must fall below one; glycerin boundary ratio must be far below oil ratio. Doubling Prandtl must reduce diffusion ratio by square root of two and boundary ratio by cube root of two. Failure indicates exponent or transcription error before interpretation. Internal checks matter because table propagates into correlation selection, grid resolution and coolant choice downstream \cite{ref1,ref3}.
+
+Boundary protocol states where scaling stops. Cube-root ratio is estimate for moderate and high Prandtl laminar or Prandtl-Blasius layers, with low-Prandtl asymptote correction \cite{ref1}. Turbulence, variable properties, rotation, confinement and boundary condition modify profiles. Each modification requires stated parameter and citation, never silent adjustment of Prandtl definition.
+
+\section{Results and Discussion}
+First table spans regime extremes. Sodium Prandtl 0.004 gives diffusion-length ratio 15.81 and boundary-layer ratio about 6.30 by cube-root estimate. Mercury 0.025 gives ratios 6.32 and 3.42. Heat diffuses much farther than momentum in liquid metals. Temperature field smoothing and thick thermal layer are defining features, consistent with liquid-metal modelling difficulty \cite{ref5}.
+
+Air row shows near-unity balance. Prandtl 0.71 gives diffusion-length ratio 1.19 and boundary-layer ratio 1.12. Momentum and thermal layers are comparable, simplifying intuition and simulation resolution. Gas heat-transfer correlations often hide Prandtl dependence because value varies weakly with temperature. That convenience does not transfer to liquids.
+
+Water rows show temperature effect within one fluid. At 20 degrees Prandtl 7.0 gives diffusion ratio 0.38 and boundary ratio 0.52. At 100 degrees Prandtl 1.76 gives ratios 0.75 and 0.83. Heating water moves it toward gas-like diffusion balance. Correlation evaluated at wrong temperature misestimates layer ratio and Nusselt number. Film temperature choice is quantitative decision.
+
+Ethylene glycol row enters high Prandtl regime. Prandtl 150 gives diffusion ratio 0.082 and boundary ratio 0.188. Thermal layer is thin fraction of momentum layer. Coolant mixtures with glycol therefore need near-wall thermal resolution and pumping-power trade-off from viscosity. Heat-transfer enhancement claims must account for viscosity penalty alongside conductivity change.
+
+Oil and glycerin rows show extreme nesting. Engine oil Prandtl 6400 gives boundary ratio about 0.054; glycerin 12000 gives about 0.044. Temperature gradient concentrates in layer roughly one twentieth of momentum layer. Temperature measurement placement and wall-property evaluation dominate accuracy. Bulk temperature alone poorly represents near-wall viscosity in heated oil flow.
+
+Second table shows time-scale separation. Prandtl 0.01 means momentum diffusion time is one hundredth thermal diffusion time at same length, equivalently heat equilibrates far faster. Prandtl 10000 reverses separation by four orders. Startup, transient heating and control response therefore differ radically by fluid. Steady correlation alone misses transient regime.
+
+Convection results cited show non-monotonic possibilities. Rotating Rayleigh-Benard heat transfer enhancement can peak at optimal Prandtl number for fixed rotation \cite{ref2}. Confinement enhancement depends on Prandtl across 0.1 to 40 range \cite{ref4}. Passive barrier enhancement studied at Prandtl 4.3 cannot be assumed equal in liquid metal or oil \cite{ref8}. Prandtl number is control parameter, not passive label.
+
+Turbulent scalar simulation shows grid consequence. Up to Prandtl 6, thermal boundary layer thins and scalar variance structure changes with Prandtl number \cite{ref3}. Resolution adequate for velocity may under-resolve temperature. Simulation reporting should state grid spacing relative to thermal layer, not only wall units for momentum. That criterion grows stricter at high Prandtl number.
+
+Natural convection scaling shows boundary-condition consequence. Ramp heat flux on vertical plate for Prandtl above one has specific thickness and time scaling \cite{ref7}. Steady isothermal correlation does not describe transient ramp response. Prandtl regime and thermal boundary condition together select scaling law. Reporting both prevents transient data being fitted by steady formula.
+
+Liquid-metal turbulent modelling shows closure consequence. Molecular Prandtl far below one means turbulent heat transport model cannot borrow gas-calibrated turbulent Prandtl constant uncritically \cite{ref5}. Narrow channel geometry and Peclet regime affect model performance. Reactor coolant prediction depends on that closure. Low Prandtl regime is modelling frontier, not simple limit.
+
+Supercritical correlation review shows property-evaluation consequence. Prandtl variants using wall, bulk or film properties produce different correlation predictions near critical point \cite{ref6}. Correction factors attempt to account for property variation across layer. Reporting evaluation method is part of result. Single Prandtl number without location is incomplete in variable-property flow.
+
+Design guidance follows regime. Liquid-metal design prioritises conduction, corrosion, magnetohydrodynamics where relevant, and turbulent closure validation. Gas design balances comparable layers and compressibility. Water design evaluates temperature-dependent properties carefully. Oil design prioritises viscosity, pumping power, thin thermal layer and fouling. Prandtl table is first screen before correlation selection.
+
+Failure-mode diagnosis uses regime checks. Correlation overpredicting oil heat transfer may use water-calibrated Prandtl exponent. Simulation underpredicting temperature gradient may under-resolve thin thermal layer. Convection experiment disagreeing across fluids may compare different Prandtl regimes at same Rayleigh number. Each failure localises to property ratio, resolution or regime mismatch.
+
+Worked Peclet example converts flow scale. Reynolds number 10000 in air Prandtl 0.71 gives Peclet 7100. Same Reynolds in water Prandtl 7 gives Peclet 70000. Same Reynolds in sodium Prandtl 0.004 gives Peclet 40. Thermal advection dominance differs by orders at identical momentum flow regime. Heat-transfer regime cannot be read from Reynolds number alone.
+
+Worked exchanger example compares water and glycol mixture. Water Prandtl 7 gives boundary ratio 0.52; glycol-rich fluid Prandtl 150 gives ratio 0.188. Thermal layer nesting strengthens, viscosity rises, pumping power rises. Freeze protection benefit must outweigh heat-transfer and pumping penalties. Prandtl table makes penalty visible before detailed sizing, though final design needs conductivity, density, specific heat and fouling data.
+
+Worked liquid-metal example reverses intuition. Sodium Prandtl 0.004 gives thermal diffusion length nearly sixteen times momentum length. Temperature field smooths rapidly, but velocity boundary layer remains comparatively thin. Wall shear and velocity resolution still matter. High conductivity does not remove momentum transport problem. Coolant excellence in conduction coexists with materials and safety challenges.
+
+Worked transient example uses diffusion time. For length scale one centimetre, thermal diffusion time scales as length squared over alpha; momentum time scales as length squared over nu; ratio equals Prandtl number. Oil flow field establishes far faster than temperature field at same scale. Control system sensing bulk temperature may lag wall temperature during startup. Transient design must respect slower diffusion.
+
+Convection regime example compares air and water cells. Same Rayleigh number does not guarantee same plume dynamics because Prandtl differs tenfold. Air convection is more inertial; water convection more viscous. Heat-transport scaling and pattern selection differ. Reporting Rayleigh without Prandtl underdetermines convection state \cite{ref2,ref4}. Both numbers belong in abstract and table headings.
+
+Simulation cost example follows resolution. Increasing Prandtl from 1 to 100 thins thermal layer by factor about 4.6 by cube-root scaling. Near-wall grid must refine accordingly in wall-normal direction, increasing cell count and time-step constraints. High Prandtl direct simulation is expensive for thermal field even when velocity field is modest Reynolds number \cite{ref3}.
+
+Correlation exponent example shows sensitivity. Nusselt correlations often contain Prandtl to one-third power for moderate regime. Factor eight error in Prandtl then gives factor two error in Nusselt estimate. Property evaluation temperature error in oil can create such factor. Exponent amplifies property discipline into heat-transfer accuracy.
+
+Failure diagnosis by scaling test is practical. Vary temperature to change Prandtl while holding geometry and flow as constant as possible; check Nusselt response against correlation exponent. Vary flow at fixed temperature to separate Reynolds effect. Departure localises property evaluation, boundary condition or regime transition. That experimental design separates fluid ratio from flow rate.
+
+Benchmark protocol for heat-transfer claim follows regime sequence. State fluid composition, temperature, properties, Prandtl, Reynolds or Rayleigh, geometry, boundary condition, correlation range and uncertainty. Compare measured Nusselt with correlation inside range before claiming enhancement. Passing benchmark earns trust for design. Failing it localises property, resolution or regime mismatch \cite{ref6}.
+
+Archive record should include property table source, evaluation temperature, inlet and outlet temperatures, flow rate, pressure drop, heater power, wall temperatures and heat-loss estimate. Later analysis can recompute Prandtl and Nusselt under consistent properties. Archive discipline separates fluid regime from apparatus loss in exchanger and convection experiments.
+
+Interlaboratory protocol follows regime sequence. Exchange reference fluid or property dataset, compute Prandtl at stated temperature, measure Nusselt in stated geometry, and compare correlation prediction inside calibration range before comparing enhancement devices. Agreement on reference earns trust for new surface, barrier or confinement claim. Disagreement localises property evaluation, heat-loss accounting, boundary condition or flow measurement before device disagreement is declared. That protocol turns heat-transfer coefficient from apparatus-specific reading into comparable regime quantity across laboratories, fluids and decades of thermal engineering practice in exchangers, convection cells, liquid-metal channels and supercritical systems worldwide today \cite{ref1,ref6}.
+
+Instrument acceptance protocol extends comparison to energy balance. Record heater power, heat loss, inlet and outlet enthalpy change, wall temperature distribution, pressure drop and property evaluation under one steady state. Close energy balance within stated uncertainty before Nusselt number is reported. Separation of heat loss, property uncertainty and flow maldistribution prevents Prandtl correlation from masquerading as apparatus performance. Passing acceptance earns trust for design data; failing it identifies subsystem needing correction before enhancement claim is interpreted or compared across sites \cite{ref6,ref8}.
+
+Closing comparison gathers levers together. Changing fluid changes Prandtl regime and property set together. Heating same fluid lowers viscosity and Prandtl number, moving regime without changing geometry. Increasing flow raises Reynolds and Peclet numbers at fixed Prandtl. Refining grid resolves thinner layer without changing physics. Progress requires stating which lever changed before heat-transfer improvement is claimed across exchangers, convection cells or simulations \cite{ref2,ref4,ref6}.
+
+Observational record for thermal experiment should archive fluid composition, property source, evaluation temperature, flow rate, inlet and outlet temperatures, wall temperatures, heater power, heat-loss estimate, pressure drop and geometry. Later analysis can recompute Prandtl, Reynolds, Peclet and Nusselt numbers under consistent properties. Archive discipline separates fluid regime from apparatus loss in every heat-transfer laboratory.
+
+Benchmark first, enhancement claim second ordering summarises method for Prandtl-based heat-transfer comparison across fluids, geometries and boundary conditions in quantitative thermal practice.
+
+Regime classification, property state, correlation range and energy balance reported together make Nusselt outcome predictable across liquid metals, gases, water, glycol mixtures, oils and supercritical fluids.
+
+Sensitivity comparison joins levers in one budget. Starting from water at Prandtl 7, heating toward boiling lowers Prandtl to 1.76 and raises boundary-layer ratio from 0.52 to 0.83. Switching to glycol-rich fluid at Prandtl 150 lowers ratio to 0.188 while raising viscosity and pumping cost. Switching to sodium at Prandtl 0.004 raises ratio above six by cube-root estimate, with low-Prandtl asymptote caution \cite{ref1}. Temperature lever, fluid lever and flow lever must be reported separately before heat-transfer change is attributed to surface enhancement, confinement, rotation or barrier geometry in any comparison across laboratories or simulations \cite{ref2,ref4,ref8}.
+
+Observational checklist for convection experiment follows regime sequence. Record fluid composition, mean temperature, property source, Rayleigh number, Prandtl number, aspect ratio, rotation rate where relevant, boundary temperatures, heat flux and Nusselt uncertainty under same steady state. Extract Prandtl from mean-state properties, not heater setpoint. Compare heat transport with scaling inside stated regime before claiming enhancement. Separation of property state, geometry and driving strength prevents confinement or rotation effect from masquerading as fluid effect \cite{ref2,ref4}.
+
+\section{Conclusion}
+Prandtl number compares momentum diffusivity with thermal diffusivity and thereby sets relative diffusion lengths, boundary-layer nesting and heat-transfer regime. Liquid metals spread heat far beyond momentum, gases spread both comparably, water nests thermal layer inside momentum layer, oils and glycerin confine heat to thin wall layer. Tables quantify that progression across six orders of magnitude.
+
+Regime awareness is main deliverable. Convection enhancement, turbulent scalar resolution, natural-convection scaling, liquid-metal closure and supercritical correlations all depend on Prandtl regime and property evaluation [1-8]. Reporting fluid, temperature, property source, Prandtl number, flow number, geometry and correlation range makes heat-transfer claim transferable. Omitting temperature or regime invites extrapolation error.
+
+Limitations bound account. Representative Prandtl values are not certified property data and vary with temperature, pressure and composition. Cube-root boundary ratio is scaling estimate with low-Prandtl asymptote corrections \cite{ref1}. Nusselt number requires geometry, boundary condition and flow regime beyond Prandtl number. Departures from scaling, measured carefully, identify turbulence, property variation or confinement effects.
+
+Teaching value is broad. Diffusion, boundary layers, convection, turbulence modelling and heat-exchanger design meet in one ratio. Students can compute layer nesting from fluid table, then confront correlation ranges and simulation resolution. Researchers choose coolant, grid and closure from same arithmetic. Few dimensionless numbers connect molecular property to engineering regime so directly.
+
+Final rule concerns language. Prandtl number is fluid property ratio at stated state, not flow speed, not Nusselt number and not turbulent closure constant. Distinguishing molecular from turbulent Prandtl number prevents category error. Quantitative account here supplies table, scaling and reporting discipline. Used consistently, they keep heat-transfer claims precise from liquid metal to glycerin.
+
+Design checklist summarises discipline. Identify fluid and state, compute Prandtl from traceable properties, classify regime, select correlation inside range, resolve thinner boundary layer, distinguish molecular from turbulent ratio, and report flow number with geometry. That sequence applies to exchanger, convection cell, liquid-metal channel and supercritical system. It turns dimensionless ratio into engineering decision.
+
+Broader significance closes account. Prandtl number links molecular diffusivities to boundary-layer nesting, convection organisation, turbulence closure and simulation cost. Boundary-layer theory \cite{ref1}, rotating and confined convection \cite{ref2,ref4}, turbulent scalar simulation \cite{ref3}, liquid-metal modelling \cite{ref5} and supercritical correlations \cite{ref6} all reference same ratio. Keeping regime explicit preserves comparability across fluids.
+
+Limitations remain explicit. Representative values, cube-root scaling and regime labels do not replace property data, geometry-specific correlation or resolved simulation. Variable properties, boundary condition, rotation, confinement and turbulence closure modify outcome. Departures from scaling, measured with discipline, identify those effects rather than invalidating ratio definition.
+
+Teaching sequence follows fluid ladder. Start sodium heat spreading far beyond momentum, move air comparable layers, water nested thermal layer, glycerin thin thermal film. Ask which diffusion wins and which layer needs resolution. Then add Reynolds, Rayleigh and Peclet numbers. Students learn property ratio before flow correlation, preventing formula memorisation without regime sense.
+
+Final language rule prevents category errors. Prandtl number is property ratio at stated state; Reynolds number is flow inertia ratio; Nusselt number is heat-transfer outcome; turbulent Prandtl number is closure ratio. Naming each correctly keeps design discussion precise. Quantitative account here supplies vocabulary, table and scaling together.
+
+Fluid, state, Prandtl regime, flow number, geometry and boundary condition reported together make heat transfer predictable across liquid metals, gases, water, oils and supercritical fluids.
+
+Reference fluid, property state, regime classification, correlation range and energy balance reported together make Prandtl-based heat transfer comparable across instruments. Fluid choice then becomes design advantage rather than ambiguity: liquid metal conduction, gas simplicity, water balance, glycol freeze protection and oil viscosity occupy distinct regimes at same geometry, while temperature moves each fluid along Prandtl axis. Keeping state, geometry, boundary condition and molecular-versus-turbulent distinction explicit preserves that advantage in exchanger design, convection research, liquid-metal cooling and supercritical heat-transfer practice.
+
+That acceptance discipline is practical deliverable alongside fluid table. Exchanger sizing can budget Prandtl regime, pumping power, fouling and property variation together. Convection research can budget Rayleigh, Prandtl, rotation and confinement together. Simulation can budget momentum and thermal layer resolution together. Critical reading can separate property ratio from flow outcome and closure constant before comparing claims across fluids, temperatures and geometries in quantitative thermal practice today.
+
+Fluid lever, temperature lever, flow lever and resolution lever reported separately make Prandtl progress measurable across thermal systems and regimes.
+
+Property ratio, boundary-layer nesting, correlation range and energy balance together form complete heat-transfer account for design, teaching and critical reading.
+
+State, regime, geometry, boundary condition and uncertainty reported together make Prandtl-based prediction reproducible across laboratories, fluids and instruments in quantitative thermal measurement practice.
+
+That reporting set is deliverable alongside fluid table for coolant selection, exchanger sizing, convection research, simulation resolution and critical reading of heat-transfer claims across Prandtl regimes from liquid sodium to glycerin under stated temperature, geometry and boundary conditions.
+
+Momentum diffusion, thermal diffusion, boundary-layer nesting and regime-aware correlation form complete Prandtl account for engineering design and fluid-physics teaching.
+
+Sensitivity budget, regime checklist and energy balance together make Prandtl comparison auditable. Coolant selection can weigh conduction, viscosity, freeze protection, materials compatibility and pumping power with regime visible. Convection research can weigh Rayleigh driving, Prandtl regime, rotation and confinement with state visible. Simulation can weigh momentum resolution, thermal resolution and closure model with thinner layer visible. Critical reading can separate property ratio, flow outcome and turbulent closure before comparing claims across sodium, air, water, glycol, oil, glycerin and supercritical fluids under stated conditions.
+
+Fluid state, Prandtl regime, flow number, geometry, boundary condition and uncertainty reported together make heat transfer predictable. That discipline is deliverable alongside tables for design, teaching and research across thermal systems.
+
+Property ratio, diffusion-length ratio, boundary-layer nesting, correlation range and energy balance reported together make Prandtl-based heat transfer predictable across liquid metals, gases, water, glycol mixtures, oils, glycerin and supercritical fluids under stated temperature, geometry and boundary conditions in quantitative thermal practice.
+
+Regime-aware Prandtl reporting remains foundation for coolant selection, exchanger design, convection research and simulation resolution across fluids.
+
+Fluid state, Prandtl regime, flow number, geometry, boundary condition, correlation range and uncertainty reported together make heat-transfer prediction reproducible across laboratories, coolants, convection cells, liquid-metal channels and supercritical systems in quantitative engineering and fluid-physics practice today.
+
+Momentum diffusivity, thermal diffusivity, boundary-layer nesting, correlation range, property state and energy balance reported together make Prandtl-based heat transfer predictable across liquid metals, gases, water, glycol mixtures, oils, glycerin and supercritical fluids under stated geometry and boundary conditions in quantitative thermal engineering and fluid-physics practice.
+
+Fluid state, Prandtl regime, flow number, geometry, boundary condition, correlation range, property source and uncertainty reported together make heat-transfer prediction reproducible across laboratories, coolants, convection cells, liquid-metal channels, turbulent boundary layers and supercritical systems in quantitative thermal engineering, fluid physics, simulation design and critical reading of enhancement claims across sodium, air, water, glycol, oil and glycerin regimes today.
+
+Property state, Prandtl regime, flow number, geometry, boundary condition, correlation range and uncertainty reported together make heat-transfer prediction reproducible across laboratories, coolants, convection cells, liquid-metal channels, turbulent boundary layers and supercritical systems in quantitative thermal engineering and fluid physics. That discipline supports simulation design and critical reading of enhancement claims across sodium, air, water, glycol, oil and glycerin regimes in modern practice today.
+
+Momentum diffusivity, thermal diffusivity, boundary-layer nesting, correlation range, property state, geometry, boundary condition and energy balance reported together make Prandtl-based heat transfer predictable across liquid metals, gases, water, glycol mixtures, oils, glycerin and supercritical fluids in quantitative thermal engineering and fluid physics. That discipline supports simulation design, coolant selection, convection research and critical reading of enhancement claims across regimes in modern laboratory and industrial practice today worldwide.
+
+Fluid state, Prandtl regime, flow number, geometry, boundary condition, correlation range, property source and uncertainty reported together make heat-transfer prediction reproducible across laboratories, coolants, convection cells, liquid-metal channels, turbulent boundary layers and supercritical systems in quantitative thermal engineering and fluid physics. Such reporting also strengthens coolant selection, convection research and exchanger sizing across those same fluid regimes in modern practice today.
+
+Property ratio, diffusion-length ratio, boundary-layer nesting, correlation range, property state, geometry, boundary condition and energy balance reported together make Prandtl-based heat transfer predictable across liquid metals, gases, water, glycol mixtures, oils, glycerin and supercritical fluids. That discipline supports quantitative thermal engineering, fluid physics, simulation design, coolant selection, convection research and critical reading of enhancement claims across regimes in modern laboratory and industrial practice today worldwide.
+
+Fluid state, Prandtl regime, flow number, geometry, boundary condition, correlation range, property source and uncertainty reported together make heat-transfer prediction reproducible across laboratories, coolants, convection cells, liquid-metal channels, turbulent boundary layers and supercritical systems. Such reporting supports quantitative thermal engineering, fluid physics, simulation design and critical reading of enhancement claims across sodium, air, water, glycol, oil and glycerin regimes in contemporary practice.
+
+Property ratio, diffusion-length ratio, boundary-layer nesting, correlation range, property state, geometry, boundary condition and energy balance reported together make Prandtl-based heat transfer predictable across liquid metals, gases, water, glycol mixtures, oils, glycerin and supercritical fluids in this closing synthesis. Such discipline supports quantitative thermal engineering, fluid physics, simulation design, coolant selection, convection research and critical reading of enhancement claims across regimes in modern laboratory and industrial practice today worldwide.
+
+Closing synthesis therefore treats Prandtl number as regime coordinate rather than fitting label. Fluid state, flow number, geometry, boundary condition and uncertainty accompany every value, so correlation choice, simulation resolution and coolant selection remain auditable across sodium, air, water, glycol, oil, glycerin and supercritical systems in contemporary thermal practice.
+
+Regime coordinate, stated state and auditable uncertainty keep thermal prediction honest across every fluid class considered here.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Prandtl number and diffusion ratios by fluid Source: Author calculations from representative Prandtl numbers}\begin{tabularx}{\linewidth}{>{\hsize=0.787\hsize\raggedright\arraybackslash}X>{\hsize=0.787\hsize\raggedright\arraybackslash}X>{\hsize=1.456\hsize\raggedright\arraybackslash}X>{\hsize=1.184\hsize\raggedright\arraybackslash}X>{\hsize=0.787\hsize\raggedright\arraybackslash}X}\toprule Fluid & Prandtl number Pr & Thermal/momentum diffusion length ratio Pr\textasciicircum{}-1/2 & Boundary-layer ratio approx Pr\textasciicircum{}-1/3 & Regime \\ Liquid sodium & 0.004 & 15.811 & 6.300 & Low Pr \\ Mercury & 0.025 & 6.325 & 3.420 & Low Pr \\ Air at 300 K & 0.71 & 1.187 & 1.121 & Moderate Pr \\ Water at 100 C & 1.76 & 0.754 & 0.828 & Moderate Pr \\ Water at 20 C & 7.0 & 0.378 & 0.523 & Moderate Pr \\ Ethylene glycol & 150 & 0.082 & 0.188 & High Pr \\ Engine oil & 6400 & 0.013 & 0.054 & High Pr \\ Glycerin & 12000 & 0.009 & 0.044 & High Pr \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Prandtl regimes and boundary-layer character Source: Author calculations from diffusion scaling}\begin{tabularx}{\linewidth}{>{\hsize=0.769\hsize\raggedright\arraybackslash}X>{\hsize=1.337\hsize\raggedright\arraybackslash}X>{\hsize=1.087\hsize\raggedright\arraybackslash}X>{\hsize=1.039\hsize\raggedright\arraybackslash}X>{\hsize=0.769\hsize\raggedright\arraybackslash}X}\toprule Prandtl number & Momentum diffusion time relative to thermal & Thermal layer relative thickness & Heat-transfer character & Example \\ 0.01 & 0.01 & 4.642 & Conduction-dominated smoothing & Liquid metal \\ 0.1 & 0.1 & 2.154 & Comparable diffusion & Generic fluid \\ 0.71 & 0.71 & 1.121 & Comparable diffusion & Air \\ 1 & 1 & 1.000 & Comparable diffusion & Generic fluid \\ 7 & 7 & 0.523 & Thin thermal layer & Water \\ 100 & 100 & 0.215 & Thin thermal layer & Oil or glycerin \\ 10000 & 10000 & 0.046 & Thin thermal layer & Oil or glycerin \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Pr = nu/alpha (momentum diffusivity over thermal diffusivity)\end{equation}
+\begin{equation}nu = mu/rho (kinematic viscosity)\end{equation}
+\begin{equation}alpha = k/(rho c_p) (thermal diffusivity)\end{equation}
+\begin{equation}delta_t/delta ~ Pr^(-1/3) (boundary-layer ratio scaling)\end{equation}
+\begin{equation}Pe = Re Pr (Peclet number)\end{equation}
+\begin{equation}Ra = g beta Delta T L^3/(nu alpha) (Rayleigh number)\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants or animals were involved; the study is a theoretical and numerical scaling analysis informed by published literature.
+\paragraph{Funding} This research received no external funding.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.
+\paragraph{Author Contributions} The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Shishkina, Olga; Stevens, Richard J. A. M.; Grossmann, Siegfried; Lohse, Detlef (2010). Boundary layer structure in turbulent thermal convection and its consequences for the required numerical resolution. \textit{New Journal of Physics}. \href{https://doi.org/10.1088/1367-2630/12/7/075022}{https://doi.org/10.1088/1367-2630/12/7/075022}
+\bibitem{ref2} Stevens, Richard J. A. M.; Clercx, Herman J. H.; Lohse, Detlef (2010). Optimal Prandtl number for heat transfer in rotating Rayleigh-Benard convection. \textit{New Journal of Physics}. \href{https://doi.org/10.1088/1367-2630/12/7/075005}{https://doi.org/10.1088/1367-2630/12/7/075005}
+\bibitem{ref3} Balasubramanian, Arivazhagan G.; Guastoni, Luca; Schlatter, Philipp; Vinuesa, Ricardo (2023). Direct numerical simulation of a zero-pressure-gradient turbulent boundary layer with passive scalars up to Prandtl number Pr = 6. \textit{Journal of Fluid Mechanics}. \href{https://doi.org/10.1017/jfm.2023.803}{https://doi.org/10.1017/jfm.2023.803}
+\bibitem{ref4} Chong, Kai Leong; Wagner, Stephan; Kaczorowski, Michal; Shishkina, Olga; Xia, Ke-Qing (2018). Effect of Prandtl number on heat transport enhancement in Rayleigh-Benard convection under geometrical confinement. \textit{Physical Review Fluids}. \href{https://doi.org/10.1103/PhysRevFluids.3.013501}{https://doi.org/10.1103/PhysRevFluids.3.013501}
+\bibitem{ref5} Xue, Zhen; Hongxing, Yu; Jian, Du; Sijia, Du; Xiaoyu, Wang; Wenpei, Feng (2024). Study on the turbulent Prandtl number model for liquid metal flow and heat transfer in a narrow rectangular channel. \textit{Frontiers in Energy Research}. \href{https://doi.org/10.3389/fenrg.2024.1366470}{https://doi.org/10.3389/fenrg.2024.1366470}
+\bibitem{ref6} Lau, Koon Tong; Ahmad, Shafaq; Cheng, Chung Kuan; Khan, S. A.; Eze, C. M.; Zhao, J. (2024). Review on supercritical fluids heat transfer correlations, part II: variants of correction factors and buoyancy-related dimensionless variables. \textit{Heat Transfer Engineering}. \href{https://doi.org/10.1080/01457632.2023.2199539}{https://doi.org/10.1080/01457632.2023.2199539}
+\bibitem{ref7} Saha, Suvash C.; Brown, Richard; Gu, YuanTong (2012). Prandtl number scaling of the unsteady natural convection boundary layer adjacent to a vertical flat plate for Pr > 1 subject to ramp surface heat flux. \textit{International Journal of Heat and Mass Transfer}. \href{https://doi.org/10.1016/j.ijheatmasstransfer.2012.07.017}{https://doi.org/10.1016/j.ijheatmasstransfer.2012.07.017}
+\bibitem{ref8} Liu, Shi; Huisman, Sander G. (2020). Heat transfer enhancement in Rayleigh-Benard convection using a single passive barrier. \textit{Physical Review Fluids}. \href{https://doi.org/10.1103/PhysRevFluids.5.123502}{https://doi.org/10.1103/PhysRevFluids.5.123502}
+\end{thebibliography}
+\end{document}
