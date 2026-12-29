@@ -1,12 +1,109 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "janssen-effect-silo-pressure-saturation-wall-friction-screening-length",
+      "title": "Weight the walls carry: Janssen pressure saturation, wall friction and screening length in silos",
+      "discipline": "Physics",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T02:05:00Z",
+      "published_long": "29 December 2026, 02:05 UTC (GMT)",
+      "abstract": "Objective: To determine how fill height, silo diameter, wall friction, and stress redirection govern Janssen pressure saturation in a granular silo. Method: The slice equilibrium balance was solved exactly, giving screening length from diameter, friction, and redirection; apparent mass was computed across seven dimensionless heights and saturation pressure across five diameters. Results: Apparent mass fraction fell from 0.885 at one quarter of a screening length to 0.125 at eight screening lengths, while saturation pressure rose from 2.62 to 52.32 kilopascals as diameter grew from 0.2 to 4 metres. Conclusion: Saturation is exponential screening by wall friction, organised by one length scale, with overshoot and reverse effects marking fabric-dependent limits of the classical model, which therefore contributes a reliable mean-field map for silo design, provided wall surface, filling protocol, and fluctuation margins are specified alongside geometry in every application, from laboratory tubes of twenty centimetres to industrial bins four metres across and beyond.",
+      "keywords": [
+        "Janssen effect",
+        "granular silo",
+        "pressure saturation",
+        "wall friction",
+        "screening length",
+        "apparent mass"
+      ],
+      "code": "w9rzTmEAbh3i"
+    },
+    {
+      "slug": "liquid-rope-coiling-fall-height-viscosity-frequency-regime",
+      "title": "Honey that loops: fall height, viscosity and frequency regimes in liquid rope coiling",
+      "discipline": "Physics",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T02:06:00Z",
+      "published_long": "29 December 2026, 02:06 UTC (GMT)",
+      "abstract": "Objective: To determine how fall height, flow rate, viscosity, and nozzle size govern liquid rope coiling regimes, coiling frequency, and coil radius for a honey-like viscous thread. Method: Published thin-rope regime theory was combined with scaling calculations sweeping fall height from 2 to 40 centimetres and flow rate across two orders of magnitude, evaluating speed bounds, thread radius, gravitational frequency scale, and the dimensionless viscosity group. Results: Speed bounds rose from 0.627 to 2.802 metres per second, gravitational frequency scale fell from 3.52 to 0.79 hertz, and the dimensionless group stayed near 100, placing the thread on the viscous-to-gravitational path with history-dependent frequency in the inertio-gravitational regime. Conclusion: Coiling is organised by regime rather than one scaling law, so predicting regime before frequency, and controlling temperature and start-up history, contributes a reliable map for observation and industrial deposition of viscous threads, from honey on toast to polymer melts in additive manufacturing and syrups in food processing lines everywhere.",
+      "keywords": [
+        "liquid rope coiling",
+        "viscous thread",
+        "buckling instability",
+        "coiling frequency",
+        "fall height",
+        "regime diagram"
+      ],
+      "code": "FQChuj8Ar9Uh"
+    },
+    {
+      "slug": "plateau-rayleigh-jet-breakup-wavelength-droplet-diameter-growth-rate",
+      "title": "Why streams bead: wavelength, droplet size and growth rate in Plateau-Rayleigh jet breakup",
+      "discipline": "Physics",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T02:07:00Z",
+      "published_long": "29 December 2026, 02:07 UTC (GMT)",
+      "abstract": "Objective: To determine how jet radius, surface tension, density, and viscosity govern Plateau-Rayleigh breakup wavelength, growth rate, and droplet diameter in a liquid jet. Method: Rayleigh's dispersion relation was evaluated across jet diameters from 0.1 to 5 millimetres and dimensionless wavenumbers across the stability boundary, computing fastest wavelength, droplet diameter, maximum growth rate, and growth time for water. Results: Fastest wavelength was 4.51 jet diameters, droplet diameter was 1.89 diameters, growth rate fell from about 13000 to 37 per second across the sweep, and perturbations shorter than the jet circumference were stable. Conclusion: Classical inviscid theory remains the quantitative skeleton of jet breakup, with viscosity, satellite pinch-off, forcing, and nanoscale thermal fluctuations supplying identifiable corrections, which therefore contributes a reliable map for inkjets, sprays, raindrops, and microfluidic droplet manufacture, provided viscosity, forcing, and substrate conditions are specified alongside jet diameter and fluid properties in every application considered here today in practice.",
+      "keywords": [
+        "Plateau-Rayleigh instability",
+        "liquid jet breakup",
+        "droplet diameter",
+        "surface tension",
+        "growth rate",
+        "capillary instability"
+      ],
+      "code": "MUSuP6xA6Ula"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "hong-ou-mandel-interference-delay-visibility-indistinguishability.json",
+      "reasons": [
+        "theme already published or too similar to published 'hong-ou-mandel-interference-visibility-using-weak-coherent-pulse-pairs' title 'Hong Ou Mandel interference visibility using weak coherent pulse pairs' (title word overlap 62%/38%, must be under 40%; shared words: ['hong', 'interference', 'mandel', 'ou', 'visibility']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: hong-ou-mandel-interference-delay-visibility-indistinguishability | discipline: Physics | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'hong-ou-mandel-interference-visibility-using-weak-coherent-pulse-pairs' title 'Hong Ou Mandel interference visibility using weak coherent pulse pairs' (title word overlap 62%/38%, must be under 40%; shared words: ['hong', 'interference', 'mandel', 'ou', 'visibility']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "landau-zener-transition-gap-sweep-rate-diabatic-probability.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xfc in position 16649: invalid start byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: landau-zener-transition-gap-sweep-rate-diabatic-probability | discipline: Physics | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xfc in position 16649: invalid start byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "mach-zehnder-interferometer-single-photon-paths-model-assumptions-limiting-behaviour-and-empirical-t.json",
+      "reasons": [
+        "abstract too similar to published 'friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mach-zehnder-interferometer-single-photon-paths-model-assumptions-limiting-behaviour-and-empirical-t | discipline: Physics | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "marangoni-flow-surface-tension-gradients-model-assumptions-limiting-behaviour-and-empirical-tests.json",
+      "reasons": [
+        "abstract too similar to published 'friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: marangoni-flow-surface-tension-gradients-model-assumptions-limiting-behaviour-and-empirical-tests | discipline: Physics | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 334674,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-w9rzTmEAbh3i",
+    "Dragonfly-FQChuj8Ar9Uh",
+    "Dragonfly-MUSuP6xA6Ula"
+  ]
 }
