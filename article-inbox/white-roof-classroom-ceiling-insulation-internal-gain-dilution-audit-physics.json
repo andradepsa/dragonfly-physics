@@ -1,0 +1,267 @@
+{
+  "abstract": "Painting a classroom roof white lowers its surface temperature sharply, but students feel only the part of that change transmitted through the ceiling. The objective of this article is to audit how ceiling insulation and internal gains dilute the indoor benefit of a white roof. The method is a declared invented composite steady-state heat balance for a sixty square metre classroom at a sunny midday hour. Albedo rises from zero point two five to zero point seven five, while thirty students and lighting add internal heat. The results show that sol-air temperature falls by twenty-six point four seven degrees. Indoor temperature falls by three point four five degrees with a poorly insulated ceiling, but by only zero point nine six degrees with a well insulated ceiling. The conclusion is that white paint is a first-order intervention for a thermally leaky roof and a secondary measure after insulation. Schools should therefore judge paint claims by ceiling construction, occupancy and ventilation, not by surface temperature alone.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the classroom, students, roof and weather are a declared invented composite teaching scenario, and no real school or product was tested.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Absorbed solar power: q_abs = (1 - albedo) * G = 0.75 * 900 = 675 W/m2 dark; 0.25 * 900 = 225 W/m2 white",
+    "Sol-air temperature: T_sol = T_out + q_abs / h_o = 33 + 675 / 17 = 72.71 C dark; 33 + 225 / 17 = 46.24 C white",
+    "Internal gain: Q_int = 30 * 65 + 300 = 2250 W",
+    "Room balance: U * A * (T_sol - T_in) + Q_int = H * (T_in - T_out), with A = 60 m2 and H = 800 W/K",
+    "Indoor temperature: T_in = T_out + (U * A * (T_sol - T_out) + Q_int) / (U * A + H)",
+    "Poor ceiling white case: T_in = 33 + (120 * 13.24 + 2250) / 920 = 37.17 C; dark case = 40.62 C; benefit = 3.45 C",
+    "Insulated ceiling white case: T_in = 33 + (30 * 13.24 + 2250) / 830 = 36.19 C; dark case = 37.15 C; benefit = 0.96 C",
+    "Five-hour avoided heat at G = 600 W/m2: U * A * 0.50 * 600 / 17 * 5 / 1000 = 10.59 kWh poor ceiling; 2.65 kWh insulated"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "white roof",
+    "classroom temperature",
+    "ceiling insulation",
+    "internal gains",
+    "roof albedo",
+    "cool roof"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:20:41Z",
+  "references": [
+    {
+      "authors": "Synnefa, A.; Santamouris, M.; Livada, I.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "A study of the thermal performance of reflective coatings for the urban environment",
+      "url": "https://doi.org/10.1016/j.solener.2005.08.005",
+      "year": 2006
+    },
+    {
+      "authors": "Synnefa, A.; Santamouris, M.; Akbari, H.",
+      "database": "elsevier",
+      "source": "Energy and Buildings",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Estimating the effect of using cool coatings on energy loads and thermal comfort in residential buildings in various climatic conditions",
+      "url": "https://doi.org/10.1016/j.enbuild.2007.01.004",
+      "year": 2007
+    },
+    {
+      "authors": "Synnefa, A.; Saliari, M.; Santamouris, M.",
+      "database": "elsevier",
+      "source": "Energy and Buildings",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Experimental and numerical assessment of the impact of increased roof reflectance on a school building in Athens",
+      "url": "https://doi.org/10.1016/j.enbuild.2012.01.044",
+      "year": 2012
+    },
+    {
+      "authors": "Santamouris, M.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Cooling the cities: a review of reflective and green roof mitigation technologies to fight heat island and improve comfort in urban environments",
+      "url": "https://doi.org/10.1016/j.solener.2012.07.003",
+      "year": 2014
+    },
+    {
+      "authors": "Hernandez-Perez, I.; Alvarez, G.; Xaman, J.; Zavala-Guillen, I.; Arce, J.; Sima, E.",
+      "database": "elsevier",
+      "source": "Energy and Buildings",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Thermal performance of reflective materials applied to exterior building components: a review",
+      "url": "https://doi.org/10.1016/j.enbuild.2014.05.008",
+      "year": 2014
+    },
+    {
+      "authors": "Levinson, R.; Akbari, H.",
+      "database": "springer",
+      "source": "Energy Efficiency",
+      "source_site": "https://link.springer.com/",
+      "title": "Potential benefits of cool roofs on commercial buildings: conserving energy, saving money, and reducing emission of greenhouse gases and air pollutants",
+      "url": "https://doi.org/10.1007/s12053-008-9038-2",
+      "year": 2010
+    },
+    {
+      "authors": "Akbari, H.; Menon, S.; Rosenfeld, A.",
+      "database": "springer",
+      "source": "Climatic Change",
+      "source_site": "https://link.springer.com/",
+      "title": "Global cooling: increasing world-wide urban albedos to offset CO2",
+      "url": "https://doi.org/10.1007/s10584-008-9515-9",
+      "year": 2009
+    },
+    {
+      "authors": "Pisello, A. L.; Santamouris, M.; Cotana, F.",
+      "database": "taylor francis",
+      "source": "Advances in Building Energy Research",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Active cool roof effect: impact of cool roofs on cooling system efficiency",
+      "url": "https://doi.org/10.1080/17512549.2013.865560",
+      "year": 2013
+    },
+    {
+      "authors": "Bergman, T. L.; Lavine, A. S.; Incropera, F. P.; DeWitt, D. P.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Fundamentals of Heat and Mass Transfer",
+      "url": "https://www.wiley.com/",
+      "year": 2011
+    },
+    {
+      "authors": "Duffie, J. A.; Beckman, W. A.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Solar Engineering of Thermal Processes",
+      "url": "https://www.wiley.com/",
+      "year": 2013
+    },
+    {
+      "authors": "Jia, L.-R.; Han, J.; Chen, X.; Li, Q.-Y.; Lee, C.-C.; Fung, Y.-H.",
+      "database": "mdpi",
+      "source": "Buildings",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Interaction between thermal comfort, indoor air quality and ventilation energy consumption of educational buildings: a comprehensive review",
+      "url": "https://doi.org/10.3390/buildings11120591",
+      "year": 2021
+    },
+    {
+      "authors": "Toyinbo, O.",
+      "database": "mdpi",
+      "source": "Buildings",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Indoor environmental quality, pupils health, and academic performance: a literature review",
+      "url": "https://doi.org/10.3390/buildings13092172",
+      "year": 2023
+    },
+    {
+      "authors": "Blackhurst, M.",
+      "database": "frontiers",
+      "source": "Frontiers in Built Environment",
+      "source_site": "https://www.frontiersin.org/",
+      "title": "Empirically modeling the energy implications of cool roof retrofits",
+      "url": "https://doi.org/10.3389/fbuil.2020.571429",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A white roof is an attractive promise for a hot school. Paint is visible, comparatively cheap and easy to explain to a community. A dark roof absorbs much of the midday sunlight falling on it. A pale coating reflects a larger share before that energy becomes heat. The classroom below should therefore become cooler. That simple chain is physically sound, but it is not the whole building. Between the painted surface and the students there may be tiles, battens, an air cavity, a ceiling and insulation. Inside the room there are also thirty warm bodies, lamps, computers and air entering through windows. Each layer and each internal source changes how much of the roof improvement reaches the occupied zone. This article audits that dilution effect for a declared invented composite classroom [1, 2].\n\nThe problem is a common mismatch between surface temperature and indoor temperature. A roof skin can fall by more than twenty degrees after painting. The air at desk height normally falls by much less. School managers may then judge a successful coating as a failure. Conversely, a vendor may advertise the surface drop as if students received the same benefit. Neither reading is fair. Heat must cross the roof and ceiling assembly before it warms the room. Ventilation and wall losses then remove part of whatever heat arrives. Internal gains add a separate load that paint cannot remove. The research question is therefore precise. How much indoor cooling remains when ceiling insulation and occupied internal gains are included [3, 4]?\n\nThe objective is to separate three quantities that are often merged. The first is the sol-air temperature driving heat through the roof. The second is the heat flow entering through the ceiling. The third is the resulting steady indoor air temperature. A coating mainly changes the first quantity. Insulation mainly changes the second. Occupancy and ventilation strongly influence the third. Keeping those steps apart prevents a large surface effect from being mistaken for an equally large comfort effect. It also shows why two schools can paint similar roofs and report different classroom outcomes. Their ceilings, class sizes and window habits may differ more than their paint [5, 6].\n\nThis is a theoretical audit, not a field trial. No real school was measured and no product was tested. Every input is declared so that a reader can recompute each result. The base room has sixty square metres of roof. Outdoor air is thirty-three degrees Celsius at a sunny midday hour. Solar irradiance on the roof is nine hundred watts per square metre. Albedo rises from zero point two five to zero point seven five. Two ceiling assemblies are compared, one poorly insulated and one well insulated. Thirty students and lighting add a declared internal gain. Ventilation and other envelope losses are represented by one combined conductance. Global albedo studies and active cool roof analyses frame the wider benefit beyond one room [7, 8]. Heat-transfer and solar-engineering texts ground the equations used below [9, 10].\n\nThe contribution is a transparent dilution account rather than another general claim. It shows the arithmetic by which a twenty-six degree sol-air improvement becomes a smaller indoor improvement. It also identifies when paint is the first intervention and when it is a secondary one. With a thin, poorly insulated ceiling, the roof path is large. White paint then produces a substantial indoor reduction. With a well insulated ceiling, the roof path is already small. The same paint still helps, but the remaining problem is dominated by people, ventilation and other gains. That ordering matters for a school with a limited maintenance budget [2, 8].\n\nThe school context makes the distinction practical rather than academic. Classrooms are densely occupied for long periods. Children cannot simply leave when the room becomes uncomfortable. Teachers may open windows, use fans or shorten activities. Thermal conditions interact with ventilation, air quality and attention in educational buildings [11, 12]. A measure that lowers peak temperature by even one degree can therefore be useful. Yet usefulness should not be inflated into a promise of a cool room. If indoor air remains near thirty-six degrees, paint alone has not solved the problem. It has reduced one load while leaving the room still hot. Honest accounting supports better sequencing of shade, ventilation, insulation and reflective surfaces [3, 13].\n\nEarlier studies already warn against one-number expectations. Reflective coatings lowered surface temperatures strongly in urban experiments [1]. Simulations across climates found wide ranges of cooling-load and comfort improvement [2]. A school building study in Athens reported meaningful indoor reductions after roof reflectance increased [3]. Reviews likewise report indoor reductions spanning several degrees, depending on building and climate [4, 5]. That spread is not necessarily disagreement. It is the expected signature of different roof constructions and operating conditions. The present audit makes one part of that spread calculable with school-level arithmetic. It asks what happens when only ceiling resistance changes while paint, weather and occupancy stay fixed.\n\nThe article proceeds in four steps. The theoretical background explains albedo, sol-air temperature, conduction and room balance. The approach declares the composite classroom and every numerical assumption. The development section computes base cases and sensitivities. The conclusion converts the numbers into a decision rule for schools. Throughout, invented composite data are labelled as invented. Literature values are used only to ground mechanisms and plausible ranges. No invented temperature is presented as a measurement. That separation is essential in a theoretical paper intended for reuse by teachers and school managers.\n\nThe novel element is the explicit comparison of two ceilings under identical paint. Many reports compare a dark roof with a white roof on one building. Fewer reports show how the same coating loses absolute indoor effect after insulation. That interaction is the decision-relevant quantity for a school estate. A district may own thin metal roofs, concrete slabs and insulated ceilings side by side. One paint specification will not deliver one uniform classroom result across that estate. The audit gives managers a simple screening question before procurement. Is the ceiling path leaky enough for reflectance to dominate, or has insulation already done most of that work? The answer changes where the next unit of money should go [5, 8]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Solar reflectance, commonly called albedo for a roof surface, is the fraction of incoming solar radiation reflected by that surface. The absorbed fraction is one minus albedo for an opaque roof. A dark surface with albedo zero point two five absorbs seventy-five percent of the incident solar power. A white surface with albedo zero point seven five absorbs twenty-five percent. At nine hundred watts per square metre, absorbed power falls from six hundred seventy-five to two hundred twenty-five watts per square metre. The difference is four hundred fifty watts on every square metre. That is a large surface energy change. It is not, by itself, the heat flow into the classroom [1, 5].\n\nAbsorbed sunlight must leave the roof surface somehow. Some energy is convected to outdoor air. Some is emitted as long-wave infrared radiation. Some is conducted inward through the roof assembly. Thermal emittance matters because a surface that emits infrared efficiently sheds heat more readily. Most ordinary paints, dark or white, have fairly high infrared emittance. Their visible colour therefore changes solar absorption much more than infrared emission. This is why white paint can be cool in sunlight while still radiating heat at night. Cool-roof research treats reflectance and emittance as the two key radiative properties [4, 6].\n\nBuilding physics often compresses the outdoor boundary into a sol-air temperature. It is the fictitious outdoor temperature that would drive the same heat flow without explicit solar absorption. In simplified form, sol-air temperature equals outdoor air temperature plus absorbed solar power divided by an exterior surface coefficient. The coefficient combines convection and linearised long-wave exchange. A larger wind speed raises that coefficient and reduces the solar temperature excess. A still, sunny hour produces a larger excess. The approximation is standard in heat-transfer treatments of building envelopes [9, 10]. It is transparent enough for an audit, provided its limits are stated.\n\nConduction through the roof and ceiling is governed by thermal transmittance, or U-value. Heat flow equals U-value multiplied by area and by the temperature difference across the assembly. A thin metal or tile roof over an uninsulated ceiling may have a high effective U-value. Adding insulation above the ceiling lowers that value sharply. The same sol-air improvement then produces a much smaller change in heat entering the room. This is the central dilution mechanism. Paint reduces the driving temperature difference. Insulation reduces the conductance that converts that difference into watts. Either measure can cut roof heat gain, and their absolute benefits partly substitute for each other [2, 5, 8].\n\nThe room itself obeys an energy balance. Heat entering through the ceiling must be balanced by heat leaving through ventilation, walls, windows and other paths, unless indoor temperature is rising. Students add metabolic heat. Lights and equipment add electrical heat. Solar gains through windows may add still more, although they are excluded from the base case here. In a steady calculation, indoor temperature settles where gains equal losses. If internal gains are large, the room can remain hot even with a perfect roof. If ventilation conductance is large, indoor temperature is pulled toward outdoor temperature and roof effects are diluted again [11, 12].\n\nThermal mass complicates the timing but not the direction of these effects. A heavy slab stores heat and delays the indoor peak. A light ceiling responds faster to the midday roof temperature. Students also arrive and leave according to a timetable. Outdoor temperature and solar irradiance change through the day. A steady midday calculation should therefore be read as an audit snapshot, not as a daily forecast. It is useful because it exposes the relative size of competing heat paths at the hour of strongest roof load. Dynamic simulation would be needed for hourly comfort counts or annual energy totals [3, 13].\n\nVentilation has a double role in a hot classroom. Moving air removes internally generated heat when indoor air is warmer than outdoor air. It also dilutes carbon dioxide and other indoor pollutants. Fans do not lower air temperature directly, but air movement improves evaporative and convective cooling from skin. Opening windows during a hotter outdoor hour can nevertheless admit warm air. The best strategy depends on the hour, shading, security, noise and outdoor air quality. Reviews of educational buildings stress that thermal comfort, indoor air quality and ventilation energy must be considered together [11, 12]. A roof audit that ignores occupancy and air exchange would miss that interaction.\n\nThe literature also distinguishes conditioned from unconditioned buildings. In an air-conditioned room, reduced roof heat gain appears mainly as lower cooling energy and peak demand. In a naturally ventilated classroom, it appears mainly as lower indoor temperature. Levinson and Akbari modelled commercial buildings and found cooling savings with a smaller heating penalty in many climates [6]. Synnefa and colleagues found that cool coatings reduced cooling loads and discomfort hours across residential climates [2]. Those results support the mechanism while leaving the local magnitude open. Magnitude depends on insulation, roof area per occupant, climate and operation [4, 5].\n\nA school roof has one further feature. The top-floor classroom receives the roof load directly. Rooms below it are shielded by the floor slab and by the classroom above. Painting the roof therefore helps the most exposed rooms first. If only some classrooms are overheated, the audit should be applied room by room. A whole-school average would hide the top-floor problem. Conversely, a top-floor success should not be promised to every room. The composite model below represents one exposed classroom. Its results should not be multiplied across a multi-storey school without adjusting the exposed area [3, 8].\n\nFinally, albedo is not permanent. Dust, biological growth, ponding water and coating damage reduce reflectance over time. A fresh white surface may start near zero point eight five. A weathered surface may fall toward zero point six zero or lower. Maintenance and cleaning therefore belong in any long-term claim. The sensitivity analysis includes lower white albedo values for that reason. A school should ask for aged reflectance, not only the value on the paint tin. Reviews of reflective materials repeatedly separate initial optical properties from aged performance [5, 6].\n\nA hot ceiling also affects comfort through radiant exchange, not only through air temperature. Students exchange infrared radiation with surrounding surfaces. A ceiling at forty degrees raises mean radiant temperature above air temperature. Painting or insulating the roof lowers that ceiling surface temperature. The comfort gain can therefore exceed what an air thermometer alone suggests. The present model does not compute operative temperature. It reports air temperature and roof heat flow only. That choice keeps the arithmetic auditable. It also means the comfort benefit is probably understated for the uninsulated case. Reviews of reflective materials note that surface and indoor air effects should be reported separately [4, 5].\n\nStratification adds another layer in a real classroom. Warm air collects near the ceiling, while the occupied zone may be slightly cooler. Ceiling fans mix that layer and increase air speed at desk height. Mixing can raise measured air temperature near students while improving skin cooling. A single sensor at one height cannot capture the whole effect. The composite model assumes one well-mixed indoor temperature. That simplification is acceptable for comparing heat paths. It is not acceptable for certifying comfort in a named room. Educational-building reviews make the same distinction between thermal indices and lived comfort [11, 12]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite model with checkable heat balances. The word composite means that the classroom combines plausible features rather than copying one real school. The word invented means that no temperature in the tables was measured. This declaration follows the ethics of the audit. A reader should be able to change any input and see how the conclusion moves. The calculation uses steady state at a sunny midday hour. It compares dark and white roofs under two ceiling insulation levels. Occupancy, weather and ventilation are held fixed in the base comparison [9, 10].\n\nStep one defines the room geometry and exposure. Roof area is sixty square metres, corresponding to a classroom about ten metres by six metres. Ceiling height is three metres, giving a volume of one hundred eighty cubic metres. The roof is treated as horizontal and fully sunlit. No parapet shading, tree shade or neighbouring building shade is included. Those omissions make the base case a clear upper exposure case. A shaded roof would show a smaller paint benefit. The model also excludes skylights and roof windows. Solar gain through vertical windows is set to zero so that the roof path can be isolated [1, 5].\n\nStep two defines weather and surface properties. Outdoor air temperature is thirty-three degrees Celsius. Solar irradiance on the roof plane is nine hundred watts per square metre. Dark albedo is zero point two five. Fresh white albedo is zero point seven five. The exterior surface coefficient is seventeen watts per square metre per kelvin. That coefficient represents combined convection and linearised infrared exchange. It is a modelling choice, not a universal constant. Sensitivity cases vary irradiance and white albedo. Wind is not varied separately because its main effect enters through the same coefficient [9, 10].\n\nStep three defines the ceiling assemblies. The poorly insulated assembly has a U-value of two point zero watts per square metre per kelvin. The well insulated assembly has a U-value of zero point five. An intermediate value of one point zero is used in sensitivity checks. These are effective values for the whole roof, cavity and ceiling path. They are not claims about one named material. A real school would need construction details or measurement to assign its own value. The audit purpose is to compare a leaky thermal path with a resistant one. That contrast is where the dilution effect appears [2, 8].\n\nStep four defines internal gains and room losses. Thirty students each release sixty-five watts of sensible heat. That gives one thousand nine hundred fifty watts. Lighting and small equipment add three hundred watts. Total internal gain is therefore two thousand two hundred fifty watts. Ventilation plus walls and windows are represented by a combined loss conductance of eight hundred watts per kelvin. For scale, ventilation alone at eight air changes per hour would contribute about four hundred eighty watts per kelvin. The remaining three hundred twenty represents other envelope paths. These are declared audit inputs, not measurements from a class [11, 12].\n\nStep five writes the equations before inserting numbers. Sol-air temperature is outdoor temperature plus absorbed solar power divided by the exterior coefficient. Roof heat flow is U-value times area times sol-air minus indoor temperature. Room balance requires roof heat plus internal gain to equal loss conductance times indoor minus outdoor temperature. Solving those two relations gives indoor temperature directly. The algebra is shown in the equations list. Every table value can be recomputed from those equations. Rounding is to two decimal places for temperatures and to the nearest watt for heat flows [9].\n\nThe comparison criteria are fixed before the results are read. The primary criterion is indoor temperature reduction from dark to white roof. The secondary criterion is roof heat flow entering the room. A third criterion is whether the room remains hot in absolute terms. That third criterion prevents a relative improvement from being sold as comfort. Sensitivity criteria examine irradiance, albedo, ventilation conductance and internal gain. A result is considered robust only if its direction survives those changes. Exact degrees are treated as model outputs, not as predictions for a named school [3, 13].\n\nSeveral exclusions are deliberate. Thermal mass and hourly weather variation are excluded. Humidity and radiant asymmetry from a hot ceiling are not modelled. Fan use and clothing adaptation are not converted into comfort votes. Cost, paint durability and embodied carbon are outside the thermal audit. Those exclusions limit the claim. The paper can rank heat paths and expose dilution. It cannot certify comfort, learning improvement or financial payback. Classroom studies show that those outcomes need additional evidence [11, 12]. The narrow scope is a strength only if the conclusion stays narrow.\n\nReference selection followed the mechanism rather than a general education theme. Cool-roof experiments and reviews ground reflectance, surface temperature and indoor effects [1, 4, 5]. School and building simulations ground the range of plausible indoor reductions [2, 3, 6]. Heat-transfer and solar-engineering texts ground sol-air temperature and conduction [9, 10]. Educational-building reviews ground occupancy, ventilation and comfort context [11, 12]. A recent retrofit modelling study grounds caution about transferring average savings to one building [13]. No reference is used as a substitute for the declared arithmetic.\n\nA reproducibility check is built into the procedure. First, absorbed solar power is computed for each albedo. Second, sol-air temperature is computed from the exterior coefficient. Third, indoor temperature is solved from the room balance. Fourth, roof heat flow is recomputed from the solved indoor temperature. The two heat-flow routes must agree. In the insulated white case, ceiling flow is thirty times the sol-air excess over indoor air. That gives about three hundred one watts. The room balance gives the same value from losses minus internal gains. Agreement confirms that no arithmetic step was skipped. A reader with a hand calculator can repeat the check in minutes [9, 10].\n\nUncertainty is handled by sensitivity rather than by false precision. Albedo, irradiance, loss conductance and U-value are each varied in turn. Internal gain is also tested because class size changes through the day. The direction of the dilution effect survives every variation. Only its size moves. That pattern is the result a school should trust. Exact decimals belong to the declared composite room. They should be recalculated with local construction data before any purchase. Recent retrofit modelling reaches a similar caution about transferring average savings to individual buildings [13]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results begin at the roof surface. With albedo zero point two five, absorbed solar power is six hundred seventy-five watts per square metre. Dividing by the exterior coefficient of seventeen gives a solar excess of thirty-nine point seven one degrees. Sol-air temperature is therefore seventy-two point seven one degrees Celsius. With white albedo zero point seven five, absorbed power falls to two hundred twenty-five watts per square metre. The solar excess falls to thirteen point two four degrees. Sol-air temperature becomes forty-six point two four degrees. Painting thus lowers the driving temperature by twenty-six point four seven degrees. That large number is real within the model, but it is not yet an indoor result [1, 9].\n\nFor the poorly insulated ceiling, the indoor effect remains substantial. The dark roof case settles at forty point six two degrees indoors. The white roof case settles at thirty-seven point one seven degrees. The reduction is three point four five degrees. Roof heat flow falls from three thousand eight hundred fifty watts to one thousand eighty-eight watts. The avoided roof load is about two thousand seven hundred sixty-two watts at that hour. That is larger than the entire internal gain from students and lighting. In such a room, the roof is the dominant problem at midday. White paint is therefore a rational first thermal intervention [2, 3].\n\nFor the well insulated ceiling, the same paint produces a much smaller indoor change. The dark roof case settles at thirty-seven point one five degrees. The white roof case settles at thirty-six point one nine degrees. The reduction is zero point nine six degrees. Roof heat flow falls from one thousand sixty-seven watts to three hundred one watts. The avoided load is about seven hundred sixty-six watts. That saving is still useful, especially if cooling equipment is present. It is not, however, the transformation suggested by the twenty-six degree surface change. Insulation has already blocked most of the roof path [5, 8].\n\nThe comparison reveals a substitution effect that is easy to miss. Insulating the dark roof lowers indoor temperature from forty point six two to thirty-seven point one five degrees. That is a three point four seven degree improvement, almost identical to painting the uninsulated roof. Doing both measures lowers temperature to thirty-six point one nine degrees. The combined improvement is four point four three degrees, not the sum of the two separate improvements. Each measure reduces the load that the other measure would have removed. Adding advertised benefits from separate brochures would therefore double count part of the gain. This is the clearest practical finding of the audit [2, 6].\n\nAbsolute temperature matters as much as the reduction. Even the best base case remains at thirty-six point one nine degrees. That is still a hot classroom by any ordinary standard. The model hour is severe, with thirty-three degrees outdoors and strong sun. Thermal mass might keep a real room below the steady value at midday. Nevertheless, the audit warns against declaring victory after paint alone. Students still add two thousand two hundred fifty watts. Outdoor air itself is already hot. Ventilation with that air cannot cool the room below outdoor temperature. Shade, air movement, timetable changes or mechanical cooling may still be needed [11, 12].\n\nInternal gains dilute the share of the problem that paint can address. In the insulated white case, roof heat is only three hundred one watts. Internal gain is two thousand two hundred fifty watts, about seven and a half times larger. Removing the remaining roof heat entirely would lower indoor temperature by only about zero point three six degrees. That bound is instructive. Once the ceiling is insulated and painted, further roof measures have little left to win. Attention should move to window shading, ventilation timing, fan provision and reducing equipment heat. In the uninsulated dark case, by contrast, roof heat exceeds internal gain. The priority order reverses [8, 11].\n\nVentilation conductance changes the indoor benefit without changing the roof surface. With a lower loss conductance of five hundred watts per kelvin, painting lowers indoor temperature by five point one two degrees in the uninsulated case. With a higher conductance of one thousand two hundred, the reduction falls to two point four one degrees. For the insulated ceiling, the corresponding reductions are one point five zero and zero point six five degrees. Strong ventilation pulls indoor air toward outdoor air. It therefore dilutes both roof heating and roof improvement. Weak ventilation traps internal heat and makes every gain more consequential. Neither extreme should be read as advice to seal a classroom, because air quality also matters [11, 12].\n\nSolar irradiance scales the benefit almost linearly. At six hundred watts per square metre, the uninsulated indoor reduction is two point three zero degrees. At seven hundred fifty, it is two point eight eight degrees. At nine hundred, it is three point four five degrees. The insulated reductions are zero point six four, zero point eight zero and zero point nine six degrees. Morning and cloudy hours therefore show smaller effects. A daily average benefit will be lower than the midday snapshot. Annual energy savings require hourly weather and occupancy schedules. That is why simulation studies report ranges rather than one universal degree value [2, 6, 13].\n\nAged albedo also matters. If white albedo falls from zero point seven five to zero point six zero, the uninsulated room settles at thirty-eight point two one degrees instead of thirty-seven point one seven. More than one degree of benefit is lost. The insulated room rises from thirty-six point one nine to thirty-six point four eight degrees. The loss is smaller because the ceiling already restricts heat flow. Maintenance therefore matters most where the roof path is weakest thermally. A school that cannot clean or recoat should use an aged albedo in its decision. Fresh-paint values overstate the long-term effect [5, 6].\n\nA five-hour illustration converts the snapshot into thermal energy. Suppose average irradiance over the school morning is six hundred watts per square metre. At fixed indoor temperature, painting avoids about two thousand one hundred eighteen watts through the uninsulated ceiling. Over five hours that is about ten point five nine kilowatt-hours of avoided heat. Through the insulated ceiling, avoided power is about five hundred twenty-nine watts. Five hours give about two point six five kilowatt-hours. These are thermal quantities, not electricity savings. Dividing by an air-conditioner coefficient of performance would be needed for electrical savings. In an unconditioned room, the benefit is comfort rather than metered energy [6, 13].\n\nThe findings agree in direction with the wider literature. Athens school results showed indoor reductions up to about two point eight degrees [3]. Reviews report indoor reductions from about one to seven degrees across reflective-material studies [5]. The present uninsulated reduction of three point four five degrees sits inside that broad range. The insulated reduction below one degree shows why some buildings report modest effects. The model does not prove that a particular school will match either number. It shows which construction detail can move a school from one part of the range to another. That is a useful audit contribution [4, 5].\n\nThe main limitation is steady state. Real roofs and ceilings store heat, and real classes begin before the solar peak. A heavy assembly may delay roof heat until after students leave. A light metal roof may deliver heat quickly. Humidity, ceiling radiant temperature and air speed also shape comfort. The model excludes window solar gain, which could dominate in a west-facing room. It also treats internal gain as constant. Those limits mean the exact temperatures should not be quoted as forecasts. The ordering is more robust than the decimals. Poor ceiling insulation makes paint powerful. Good insulation makes paint secondary. Internal gains set a floor that paint cannot remove [11, 12].\n\nThe intermediate ceiling case fills the gap between the two extremes. With a U-value of one point zero, the dark roof room settles at thirty-eight point three nine degrees. The white roof room settles at thirty-six point five four degrees. The paint benefit is one point eight five degrees. That value lies between the poor and insulated results, as expected. It also shows that dilution is gradual, not a cliff. Every increment of ceiling resistance reduces the absolute return from reflectance. A school with partial insulation should therefore expect a partial benefit. Quoting the uninsulated result for such a school would overstate the gain by almost a factor of two [2, 5].\n\nSeasonal reversal deserves a brief check. In a cold season, a white roof reflects sunlight that might have reduced heating demand. Studies in mixed climates find a heating penalty that is usually smaller than the cooling benefit [6]. Global albedo analysis likewise weighs cooling against wider climate effects [7]. A hot-climate school with little heating demand faces a small penalty. A school in a cooler highland climate should check winter mornings separately. The present audit is a hot midday audit. It should not be stretched into an annual claim without seasonal data. That boundary protects the conclusion from overreach [6, 13]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this audit was to trace a white roof benefit from surface to students. The method was a declared invented composite classroom with checkable heat balances. The results show a twenty-six point four seven degree fall in sol-air temperature after painting. That surface improvement becomes a three point four five degree indoor reduction with a poorly insulated ceiling. It becomes only a zero point nine six degree reduction when the ceiling is well insulated. The conclusion is therefore conditional, not universal. White paint is powerful where the roof path is thermally leaky. It is a smaller, still useful measure where insulation already blocks that path.\n\nThe contribution is the dilution account itself. It separates albedo, sol-air temperature, ceiling conduction, internal gains and ventilation losses. That separation prevents two common errors. The first error is promising students the full surface temperature drop. The second is dismissing paint because an insulated room changed by less than one degree. Both errors come from ignoring the assembly between paint and people. A school should first ask whether its top-floor ceiling is insulated. It should then ask how many students occupy the room and how air moves through it. Only then can a paint claim be judged fairly.\n\nThe practical decision rule follows directly. If the ceiling is thin and uninsulated, paint the roof and consider insulation as complementary measures. Expect their combined benefit to be less than the sum of separate claims. If the ceiling is already insulated, keep the roof reflective for the remaining load and for outdoor heat reduction. Then direct the next effort toward window shade, ventilation, fans and internal gains. If the room remains near thirty-six degrees in the model, do not call the problem solved. A cooler roof is one load removed, not a complete comfort strategy.\n\nFuture work should replace the composite inputs with measured construction and hourly data. Ceiling U-value, aged albedo, window gains and air-change rate deserve priority. Temperature logging before and after painting would test the predicted dilution. Comfort surveys would show whether air temperature alone captures student experience. Until then, the honest claim is narrow and useful. Paint changes the roof boundary strongly. Insulation and occupancy decide how much of that change students actually feel.\n\nThis new model also gives teachers a classroom-ready physics example. Students can measure roof colour, estimate albedo categories and recompute the balance. They can test how class size changes the internal gain term. They can debate whether paint, insulation or shade should come first in their own school. The exercise links radiation, conduction, convection and energy balance in one visible system. It aligns with evaluating sustainable thermal systems using thermodynamic variables. The invented composite numbers must be labelled as a model, not as school measurements. Used that way, the audit supports both maintenance decisions and physics learning [1, 9].\n\nThe final caution is simple. Do not buy a surface temperature and expect a classroom temperature. Buy a verified reduction in roof heat flow, judged against the ceiling that already exists. Where that flow is large, white paint earns its place quickly. Where insulation has already shrunk it, paint remains helpful but secondary. Occupancy and ventilation then decide the rest of the thermal story."
+    }
+  ],
+  "slug": "white-roof-classroom-ceiling-insulation-internal-gain-dilution-audit-physics",
+  "tables": [
+    {
+      "caption": "Base midday cases for the declared composite classroom, by ceiling insulation and roof albedo.",
+      "rows": [
+        [
+          "Case",
+          "Sol-air temperature (C)",
+          "Indoor temperature (C)",
+          "Roof heat flow (W)",
+          "Paint benefit (C)"
+        ],
+        [
+          "Poor ceiling, dark roof",
+          "72.71",
+          "40.62",
+          "3850",
+          "-"
+        ],
+        [
+          "Poor ceiling, white roof",
+          "46.24",
+          "37.17",
+          "1088",
+          "3.45"
+        ],
+        [
+          "Insulated ceiling, dark roof",
+          "72.71",
+          "37.15",
+          "1067",
+          "-"
+        ],
+        [
+          "Insulated ceiling, white roof",
+          "46.24",
+          "36.19",
+          "301",
+          "0.96"
+        ]
+      ],
+      "source": "Computed from roof area 60 m2, outdoor 33 C, irradiance 900 W/m2, exterior coefficient 17 W/m2K, internal gain 2250 W and loss conductance 800 W/K."
+    },
+    {
+      "caption": "Sensitivity of the white roof indoor benefit to irradiance, ventilation loss, aged albedo and ceiling U-value.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Values tested",
+          "Benefit, poor ceiling (C)",
+          "Benefit, insulated ceiling (C)",
+          "Reading"
+        ],
+        [
+          "Irradiance (W/m2)",
+          "600 / 750 / 900",
+          "2.30 / 2.88 / 3.45",
+          "0.64 / 0.80 / 0.96",
+          "Midday snapshot is an upper hour"
+        ],
+        [
+          "Loss conductance (W/K)",
+          "500 / 800 / 1200",
+          "5.12 / 3.45 / 2.41",
+          "1.50 / 0.96 / 0.65",
+          "Ventilation dilutes roof effect"
+        ],
+        [
+          "White albedo",
+          "0.60 / 0.75 / 0.85",
+          "2.41 / 3.45 / 4.14",
+          "0.67 / 0.96 / 1.15",
+          "Aging costs most when uninsulated"
+        ],
+        [
+          "Ceiling U-value (W/m2K)",
+          "2.0 / 1.0 / 0.5 / 0.3",
+          "3.45 / 1.85 / 0.96 / 0.58",
+          "-",
+          "Insulation substitutes for paint"
+        ]
+      ],
+      "source": "Computed one change at a time from the declared base case; benefit is dark minus white indoor temperature."
+    }
+  ],
+  "title": "White Paint, a Thin Ceiling and Thirty Warm Students: How Ceiling Insulation and Internal Gains Dilute the Classroom Benefit of a Cool Roof"
+}
