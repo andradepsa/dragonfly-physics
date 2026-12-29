@@ -1,0 +1,297 @@
+{
+  "abstract": "A foil-lined solar box cooker cooking rice in a backyard slowly fogs its own glass cover. The objective of this article is to audit whether wiping that condensation away is worth the disturbance it causes. The method is a declared composite energy balance with a 0.25 square metre aperture, an effective irradiance of 780 watts per square metre, a dry optical efficiency of 0.72 and a loss coefficient of 5.4 watts per square metre kelvin. Condensation coverage grows after minute 15 toward 55 percent of the glass, and each covered fraction cuts the optical efficiency in proportion. The results show that never wiping reaches 95 degrees Celsius in 70.7 minutes, while an internal wiper used every 15 minutes reaches it in 61.2 minutes. Opening the lid to wipe by hand keeps part of that gain only when each opening costs less than about 2.3 kelvin of load temperature. Frequent opening every 10 minutes with a 2 kelvin penalty is slower than never wiping at all. The conclusion is that the fog is a real optical tax, but the cure must not repeatedly throw away the hot air that the box worked to keep.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the cooker, rice load and irradiance profile are a declared invented composite teaching scenario, and no real product was tested.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Dry optical efficiency: eta_0 = tau_glass * alpha_pot = 0.80 * 0.90 = 0.72",
+    "Fogged optical efficiency: eta(f) = eta_0 * (1 - 0.30 * f), with coverage fraction f between 0 and 0.55",
+    "Load heat capacity: C = 0.75 * 4186 + 0.50 * 1800 + 0.80 * 900 = 4759.5 J/K",
+    "Energy balance: C * dT/dt = A * [eta(f) * G - U * (T - T_ambient)], with A = 0.25 m2, G = 780 W/m2 and U = 5.4 W/m2K",
+    "Equilibrium temperature: T_eq = T_ambient + eta(f) * G / U = 30 + 0.72 * 780 / 5.4 = 134.0 C for a dry cover",
+    "Thermal time constant: tau_th = C / (U * A) = 4759.5 / (5.4 * 0.25) = 3526 s = 58.8 min",
+    "Constant-coverage heating time: t(T) = -tau_th * ln[(T_eq - T) / (T_eq - T_0)], giving t(95 C) = 58.8 min when dry",
+    "Cooking power at 50 K difference: P_50 = A * [eta(f) * G - U * 50] = 72.9 W dry and 49.7 W at 55 percent coverage",
+    "Sensible heat to finish: Q = C * (95 - 28) = 4759.5 * 67 = 319 kJ"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "solar box cooker",
+    "glass cover condensation",
+    "glazing wiper",
+    "rice cooking",
+    "optical efficiency",
+    "opening penalty"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:05:51Z",
+  "references": [
+    {
+      "authors": "Saxena, A.; Varun; Pandey, S. P.; Srivastav, G.",
+      "database": "elsevier",
+      "source": "Renewable and Sustainable Energy Reviews",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "A thermodynamic review on solar box type cookers",
+      "url": "https://doi.org/10.1016/j.rser.2011.04.017",
+      "year": 2011
+    },
+    {
+      "authors": "Ademe, Z.; Hameer, S.",
+      "database": "aims press",
+      "source": "AIMS Energy",
+      "source_site": "https://www.aimspress.com/",
+      "title": "Design, construction and performance evaluation of aBox type solar cooker with a glazing wiper mechanism",
+      "url": "https://doi.org/10.3934/energy.2018.1.146",
+      "year": 2018
+    },
+    {
+      "authors": "Pollet, I. V.; Pieters, J. G.; Verschoore, R.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Impact of water drops on the visible radiation transmittance of glazings under outside radiant conditions",
+      "url": "https://doi.org/10.1016/S0038-092X(02)00118-4",
+      "year": 2002
+    },
+    {
+      "authors": "Briffaz, A.; Mestres, C.; Matencio, F.; Pons, B.; Dornier, M.",
+      "database": "elsevier",
+      "source": "Journal of Cereal Science",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Modelling starch phase transitions and water uptake of rice kernels during cooking",
+      "url": "https://doi.org/10.1016/j.jcs.2013.08.001",
+      "year": 2013
+    },
+    {
+      "authors": "Mullick, S. C.; Kandpal, T. C.; Saxena, A. K.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Thermal test procedure for box-type solar cookers",
+      "url": "https://doi.org/10.1016/S0038-092X(87)80021-X",
+      "year": 1987
+    },
+    {
+      "authors": "Funk, P. A.; Larson, D. L.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Parametric model of solar cooker performance",
+      "url": "https://doi.org/10.1016/S0038-092X(97)00074-1",
+      "year": 1998
+    },
+    {
+      "authors": "Zhu, K.; Huang, Y.; Pruvost, J.; Legrand, J.; Pilon, L.",
+      "database": "elsevier",
+      "source": "Journal of Quantitative Spectroscopy and Radiative Transfer",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Transmittance of transparent windows with non-absorbing cap-shaped droplets condensed on their backside",
+      "url": "https://doi.org/10.1016/j.jqsrt.2017.03.012",
+      "year": 2017
+    },
+    {
+      "authors": "Simsek, E.; Zhu, K.; Kashanchi, G. N.; Williams, M. J.; Galy, T.; Marszewski, M.; Tolbert, S. H.; Pilon, L.",
+      "database": "elsevier",
+      "source": "Journal of Quantitative Spectroscopy and Radiative Transfer",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Light transfer through semi-transparent glass panes supporting pendant droplets",
+      "url": "https://doi.org/10.1016/j.jqsrt.2020.107493",
+      "year": 2021
+    },
+    {
+      "authors": "Al-Kayeim, H. H.; Aurybi, M. A.; Gilani, S. I. U.",
+      "database": "elsevier",
+      "source": "Renewable Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Influence of canopy condensate film on the performance of solar chimney power plant",
+      "url": "https://doi.org/10.1016/j.renene.2019.01.067",
+      "year": 2019
+    },
+    {
+      "authors": "Ebersviller, S. M.; Jetter, J. J.",
+      "database": "pubmed central",
+      "source": "Solar Energy",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Evaluation of performance of household solar cookers",
+      "url": "https://doi.org/10.1016/j.solener.2020.07.056",
+      "year": 2020
+    },
+    {
+      "authors": "Funk, P. A.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Evaluating the international standard procedure for testing solar cookers and reporting performance",
+      "url": "https://doi.org/10.1016/S0038-092X(99)00059-6",
+      "year": 2000
+    },
+    {
+      "authors": "Mealla Sánchez, L. E.; Bonaveri Arangoa, P. D.",
+      "database": "scielo",
+      "source": "Revista ION",
+      "source_site": "https://www.scielo.org.co/",
+      "title": "Alternativas de construcción utilizando materiales de bajo costo para la evaluación térmica de cocinas solares tipo caja",
+      "url": "https://revistas.uis.edu.co/index.php/revistaion/article/view/2764",
+      "year": 2012
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A solar box cooker is a patient machine. It does not roar, glow or demand attention, and its whole promise rests on a quiet bargain with sunlight. A black pot sits inside an insulated box, a sheet of glass lets the radiation in, and a foil-lined reflector flap throws extra light through that same glass. Reviews of box-type cookers describe this arrangement as a small flat-plate collector whose useful output is governed by optical gain on one side and heat loss on the other [1]. The bargain looks simple from outside, yet the cook watching through the glass soon sees a complication that no leaflet photograph shows. The inside of the cover fogs.\n\nThat fog is not dirt and it is not a defect of the glass. It is water that left the rice pot as vapour, travelled through the warm air of the box and condensed on the coolest surface it could find. The glass cover is exactly that surface, because it faces the sky and the breeze while its inner face touches humid air. Every droplet that forms there sits directly in the path of the incoming sunlight. The cooker therefore taxes itself with its own cooking moisture, and the tax grows precisely when the food begins to steam in earnest.\n\nThis self-taxing behaviour has been noticed by builders. One published design added a glazing wiper mechanism to a double-glazed box cooker so that vapour droplets could be swept from the underside of the cover during cooking [2]. The reported gains in that study were large, with standard cooking power rising from 36 to 51 watts when the wiper was used. A result of that size invites an obvious household imitation. If a built-in wiper helps so much, why not simply lift the lid every few minutes and wipe the glass with a cloth?\n\nThe imitation is not the same operation, and the difference is the subject of this audit. A wiper that works from inside, or through a sealed slot, removes droplets while the hot air stays in the box. A hand that opens the lid removes droplets and also releases the warm, humid air, cools the pot surface by evaporation and convection, and interrupts the radiation balance for as long as the cover is raised. The question is therefore not whether condensation costs energy, because it plainly does. The question is how large that cost is, how much of it a wipe can recover, and at what point the cure becomes more expensive than the fog.\n\nMeasurements on glazing materials give the fog a believable size. Experiments and calculations for single glass under a clear sky found that condensate reduced transmittance by roughly 6 to 15 percent, depending on date, time and orientation [3]. Those numbers came from greenhouse-type glazing rather than from a cooker, so they cannot be copied into a cooker balance without care. They do, however, set the scale of the effect. A loss near one tenth of the incoming light is neither negligible nor catastrophic, and a model that treats it as either extreme would mislead the cook.\n\nRice makes the problem concrete because rice announces its own progress through steam. Starch gelatinisation in rice kernels proceeds through a temperature interval rather than at a single point, with the main transition reported between about 60 and 75 degrees Celsius in excess water [4]. A pot that stalls in the seventies is therefore not merely slow in an abstract sense. It lingers in the very interval where grains swell, absorb water and turn from hard to edible, so extra minutes there change texture as well as the clock. The audit accordingly tracks two milestones, the arrival at 85 degrees as a sign that gelatinisation is well advanced, and the arrival at 95 degrees as a near-boiling finish.\n\nThe scenario examined here is a declared invented composite, not a measurement campaign. A foil-lined box with a 0.25 square metre glass aperture cooks half a kilogram of rice in three quarters of a kilogram of water in a backyard at midday. Every input is stated in the Approach section, and every result can be recomputed from the equations given there. That transparency is deliberate. A household decision about wiping should rest on arithmetic that the reader can challenge line by line, not on a single dramatic temperature quoted without its assumptions.\n\nThree strategies are compared against the same sunlight and the same load. The first strategy never touches the cover and lets the fog grow to its declared maximum. The second uses an internal wiper that clears the glass without opening the box, at intervals from 10 to 30 minutes. The third opens the lid and wipes by hand, paying a declared temperature penalty at each opening. The comparison produces a break-even penalty for each wiping interval, which is the most useful number in the article. It tells a builder how gentle an opening must be before frequent wiping stops being a favour and becomes a leak.\n\nThe contribution of this article is a novel way of pricing a familiar household gesture. Instead of asking whether wiping is good or bad in general, the audit converts each opening into a temperature penalty and finds the penalty at which the gesture stops paying. That break-even framing can travel to other cookers, other loads and other climates, because a builder can estimate a personal opening penalty far more easily than a full optical model. A slow cook with a heavy lid and a windy yard sits on one side of the threshold, while a quick cook with a light cover sits on the other. The same fog therefore deserves different answers in different backyards, and the article supplies the arithmetic that separates those answers. Nothing in the argument requires the reader to buy a mechanism before understanding the trade."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The thermal behaviour of a box cooker can be written as a contest between absorbed sunlight and losses that grow with temperature. Mullick, Kandpal and Saxena built their thermal test procedure for box-type cookers around exactly this contest, defining figures of merit that separate optical performance from heat loss [5]. Their first figure of merit is the ratio of optical efficiency to the overall loss coefficient, and it can be read from the stagnation temperature rise divided by irradiance. In the present composite that ratio is 0.72 divided by 5.4, which gives 0.133 square metre kelvin per watt. A reader who knows that single number already knows the ceiling of the machine, because multiplying it by irradiance gives the greatest temperature rise the empty box could sustain.\n\nA parametric view adds the load to the picture. Funk and Larson modelled solar cooker performance through controlled parameters such as intercept area and overall heat transfer coefficient, together with uncontrolled variables such as insolation and temperature difference [6]. That framing suits the present audit, because condensation changes one controlled parameter, the optical efficiency, while the cook changes another, the loss term, each time the lid is opened. Nothing in the sunlight needs to change for the outcome to move. The whole drama plays out inside two coefficients that a household can, in principle, influence.\n\nCondensation enters the balance through the transmittance of the cover. Dry glass in this composite transmits 0.80 of the effective irradiance, and the black pot absorbs 0.90 of what arrives, giving the dry optical efficiency of 0.72. A droplet layer does not simply block a matching fraction of light, because droplets scatter, refract and reflect in ways that depend on their shape. Studies of cap-shaped droplets condensed on the backside of transparent windows show that transmittance depends strongly on droplet contact angle and surface coverage [7]. Flat droplets with a small contact angle can be almost harmless, while rounded droplets beyond a critical angle near 42 degrees back-scatter a growing share of the light.\n\nExperiments with pendant droplets on semi-transparent glass panes confirm that geometry, not mere wetness, decides the penalty [8]. For contact angles below the critical value, the measured normal-hemispherical transmittance barely changed even at substantial coverage. Above that value, transmittance fell and reflectance rose as coverage increased toward half the surface. A cooker lid is nearly horizontal, so its droplets hang as pendant shapes and grow until gravity or vibration pulls them down. The composite model therefore treats coverage as the visible variable and folds droplet shape into one declared proportionality constant, rather than pretending to resolve the optics of each drop.\n\nThat constant is chosen to sit inside the range reported for real condensate. The model writes the optical efficiency as the dry value multiplied by one minus 0.30 times the covered fraction. At the declared maximum coverage of 55 percent, the multiplier is 0.835, a 16.5 percent optical cut. This is slightly above the clear-sky range reported for single glazing, which is reasonable for a horizontal lid carrying pendant droplets over a steaming pot [3]. Sensitivity cases with constants of 0.15 and 0.45 are carried through the discussion so that the conclusion does not depend on one chosen value.\n\nA second body of evidence comes from large solar collectors, where condensate films have been measured over whole mornings. On a solar chimney canopy, the transmittance difference between dry and wet conditions reached about 9 to 10 percent, and the film needed two to three hours to evaporate [9]. A rice pot is far smaller and far wetter than a chimney canopy, so its fog forms in minutes rather than hours. The shared lesson is that condensate is a persistent optical state, not a momentary mist. Once the glass is fogged, it stays fogged until something removes the water or the vapour supply stops.\n\nThe vapour supply in a cooker has a clear timetable. While the load is below about 60 degrees, evaporation from the pot is modest and the glass may stay almost clear. As the water approaches the gelatinisation interval and beyond, vapour pressure rises steeply and the underside of the cover crosses the dew point of the box air. For box air at 80 degrees and 50 percent relative humidity, the Magnus relation places the dew point near 64 degrees, well above the temperature of glass cooled by outside air. Condensation is therefore not an accident of a badly built box. It is the expected fate of any cover that is cooler than the dew point of the air beneath it.\n\nHeat loss completes the background. The composite loss coefficient of 5.4 watts per square metre kelvin, referred to the aperture, bundles conduction through insulation, convection at the cover and radiation exchange into one number. With an aperture of 0.25 square metres, the box loses 1.35 watts for every kelvin the load stands above ambient. At a load temperature of 95 degrees with ambient air at 30 degrees, that loss is about 88 watts. The absorbed sunlight must first pay this bill before a single joule remains to raise the temperature of the rice, which is why late-stage heating is slow and why small optical cuts stretch the final minutes so much.\n\nThe load itself stores the energy that the balance delivers. Three quarters of a kilogram of water contribute about 3140 joules per kelvin, half a kilogram of rice about 900, and the aluminium pot about 720, for a total near 4760 joules per kelvin. Raising that load from 28 to 95 degrees needs about 319 kilojoules of sensible heat. Divided by the loss conductance of 1.35 watts per kelvin, the heat capacity gives a thermal time constant near 59 minutes. That constant is the heartbeat of the audit, because every strategy is judged by how it bends a heating curve whose natural timescale is about one hour.\n\nThe load side of the balance also carries a phase-change subtlety that a water-only test would miss. Rice kernels take up water as their starch gelatinises, so part of the delivered energy supports structural change inside the grain rather than a simple temperature rise [4]. The composite folds that effect into the declared heat capacity of the rice, which is an approximation rather than a full cooking model. A more detailed treatment would track moisture content and gelatinisation level as separate state variables. For the wiping question, however, the approximation is conservative, because it affects all strategies through the same load. What differs between strategies is the optical income and the opening losses, and those are the terms the audit resolves with care.\n\nOne more distinction protects the model from a common misunderstanding. Condensation does not destroy the latent heat carried by the vapour, because that heat is released when droplets form on the glass. The released heat warms the cover, from where much of it escapes to the outside air instead of returning to the pot. The fog is thus both an optical screen and a small heat leak, moving energy from the load to the sky by a watery detour. The composite counts the optical screen explicitly and lets the declared loss coefficient absorb the leak. Separating the two effects in a measurement campaign would be valuable, but merging them here keeps every assumption visible on one page."
+    },
+    {
+      "title": "Approach",
+      "text": "The audit uses a declared invented composite scenario, stated here in full so that any reader can recompute it. The cooker is a foil-lined box with a glass aperture of 0.25 square metres, corresponding to a cover about half a metre square. A single foil reflector flap raises the effective irradiance on the aperture to 780 watts per square metre at midday, and that value is held constant so that strategy, not weather, explains the differences. Ambient temperature is 30 degrees Celsius, the load starts at 28 degrees, and the pot holds 0.50 kilograms of rice with 0.75 kilograms of water.\n\nDry optical efficiency is 0.72, from a glass transmittance of 0.80 and a pot absorptance of 0.90. The overall loss coefficient is 5.4 watts per square metre kelvin referred to the aperture. These choices give a first figure of merit of 0.133 and a dry stagnation temperature of 134 degrees, both in the family of values reported for real box cookers [1][5]. The standardised cooking power at a temperature difference of 50 kelvin comes out at 72.9 watts for the dry cover. That figure is a little above the box-cooker value of about 65 watts measured in a household cooker evaluation, which is expected because the composite includes a reflector boost in its effective irradiance [10].\n\nCondensation is modelled as a coverage fraction that begins to grow at minute 15, when the load is warm enough to steam visibly. Coverage then rises linearly toward a maximum of 55 percent over the following 45 minutes and stays there. Optical efficiency at any moment equals the dry value multiplied by one minus 0.30 times the coverage. The linear growth is a simplification, chosen because it is auditable, and the sensitivity analysis tests both weaker and stronger optical coupling. No claim is made that a real lid fogs in a perfectly straight line.\n\nThe heating curve follows the standard lumped balance in which absorbed power minus loss power raises the load temperature. For constant coverage the solution is an exponential approach to an equilibrium temperature, and the article reports those closed-form times in its first table. For growing coverage and for wiping strategies, the same balance is integrated in two-second steps until the load reaches 95 degrees. Absorbed energy is accumulated along the way, so strategies can be compared by energy spent as well as by minutes saved. Both calculations use identical inputs, which keeps the comparison honest.\n\nWiping is represented in two distinct ways, because the physical operations differ. An internal wiper resets coverage to zero at each scheduled interval and charges no other penalty, matching the idea of a mechanism that works without opening the box [2]. Opening the lid also resets coverage to zero, but it subtracts a declared temperature penalty from the load at each opening. Penalties of 1, 2 and 3 kelvin are tested, spanning a quick, careful lift through to a slow wipe with the cover held open. The penalty bundles air exchange, evaporative cooling and interrupted gain into one transparent number.\n\nThat bundling deserves a physical check, since a penalty invented from nothing would poison the audit. The air inside the box occupies roughly 0.06 cubic metres, and replacing it with ambient air discards only a few kilojoules, worth about one kelvin of load temperature. Evaporation from the exposed pot surface during a half-minute opening adds a comparable loss, because each gram of water that escapes carries about 2.4 kilojoules with it. A penalty between 1 and 3 kelvin is therefore the right order for openings lasting from a few seconds to about a minute. Readers with a slower hand or a windier yard should read the higher rows of the second table.\n\nPerformance language follows the established testing tradition rather than inventing new metrics. Funk evaluated the international standard procedure for testing solar cookers, which reports cooking power against temperature difference under stated conditions [11]. The present audit borrows that discipline by quoting power at a fixed temperature difference and by stating irradiance, ambient temperature and load beside every result. It does not claim to be a standard test, because the scenario is theoretical and the irradiance is held constant. The borrowed discipline simply prevents the common trick of comparing a sunny strategy against a cloudy one.\n\nLow-cost construction evidence keeps the composite grounded in what households actually build. A SciELO-indexed comparison of box cookers built from low-cost materials found that iron absorber plates with compacted newspaper insulation performed comparably to more expensive combinations [12]. A foil-lined cardboard or wooden box with a glass lid belongs to that same family of frugal construction. The audit therefore assumes no exotic anti-fog coating, no double glazing and no powered fan. If the conclusion required equipment that a backyard builder does not have, it would fail the purpose of the exercise.\n\nThree checks guard the arithmetic. First, the dry closed-form heating time is compared with the integrated curve at zero coverage, and they agree. Second, the sensible heat needed to reach 95 degrees is compared with the absorbed energy minus integrated losses, and the books balance. Third, every strategy is run with the weaker and stronger optical coupling constants to confirm that the ranking of strategies, not only the exact minutes, survives. A result that flipped under a plausible constant would be reported as fragile rather than as advice.\n\nThe procedure follows a fixed sequence of steps so that no strategy receives a hidden advantage. First, the dry closed-form curve establishes the ideal heating time and the equilibrium ceiling. Second, the constant-coverage sweep prices the fog at four declared levels. Third, the growing-coverage integration produces the realistic baseline and each wiping strategy under identical sunlight. Fourth, the break-even penalty for each interval is found by raising the penalty until the strategy matches the baseline. The selection criteria for reporting are the two temperature milestones, the absorbed energy and the number of interventions, chosen before any results were examined. This protocol mirrors the analysis discipline of standard cooker testing while remaining a theoretical comparison [11].\n\nData handling is deliberately plain, because the scenario is invented and its numbers must stay traceable. Every input appears in this section, every equation appears with the article, and every table states the inputs that produced it. No external dataset was searched, sampled or filtered, so there are no inclusion or exclusion decisions to defend. The review of published evidence serves only to bound the declared constants, such as the optical coupling and the cooking power scale. A reader who distrusts any constant can substitute another value and rerun the same steps. That reproducibility is the method, and it is why the conclusions are stated as thresholds rather than as universal minutes."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first table isolates the fog by holding coverage constant from the start, which no real lid does, but which prices the optical tax cleanly. With a dry cover the load reaches 75 degrees in 34.4 minutes, 85 degrees in 45.3 minutes and 95 degrees in 58.8 minutes. At 20 percent coverage those times stretch to 37.4, 49.8 and 65.4 minutes. At 40 percent coverage they become 41.0, 55.3 and 74.1 minutes, and at the maximum 55 percent they reach 44.2, 60.3 and 82.4 minutes. The equilibrium temperature falls from 134.0 to 116.8 degrees across the same sweep, while cooking power at a 50 kelvin difference falls from 72.9 to 49.7 watts.\n\nTwo features of that sweep matter for the cook. The first is that the penalty grows as the target temperature rises, because the loss bill grows while the optical income shrinks. Reaching 75 degrees costs an extra 9.8 minutes at maximum coverage, but reaching 95 degrees costs an extra 23.6 minutes. The second feature is that the fogged cooker still cooks. Its equilibrium temperature of 116.8 degrees remains comfortably above boiling, so condensation in this composite delays lunch rather than cancelling it. Advice that treats any fog as failure would push households toward frantic lid-opening, which the second table shows to be its own failure mode.\n\nReal fog grows during the run, so the realistic no-wipe baseline sits between the dry and fully fogged rows. With coverage rising from minute 15 toward 55 percent, the load reaches 85 degrees in 49.3 minutes and 95 degrees in 70.7 minutes, absorbing about 549 kilojoules along the way. The dry ideal would have finished in 58.8 minutes, so the growing fog costs 11.9 minutes against perfection. That is the prize pool that any wiping strategy can compete for. No strategy can win back more than those 11.9 minutes, and a strategy that spends several kelvin per opening is bidding against a limited purse.\n\nAn internal wiper collects most of that purse. Wiping every 30 minutes finishes in 63.1 minutes, every 20 minutes in 61.8, every 15 minutes in 61.2 and every 10 minutes in 60.3 minutes. The gains over never wiping are therefore 7.6, 8.9, 9.5 and 10.4 minutes respectively. Absorbed energy falls at the same time, from 549 kilojoules down to about 501 kilojoules at the 10 minute interval, because a clearer cover finishes sooner and pays the loss bill for fewer minutes. The pattern shows diminishing returns with unusual clarity. Halving the interval from 30 to 15 minutes buys only 1.9 extra minutes, and the step from 15 to 10 buys less than one.\n\nThese modelled gains are smaller than the dramatic improvement reported for the wiper-equipped cooker in the literature, where boiling time fell by about 35 minutes [2]. The difference is not a contradiction, because the machines, loads and climates differ, and that cooker combined three reflectors with double glazing. The comparison instead warns against importing a headline number into a different backyard. In this composite the fog costs about 12 minutes against the dry ideal, so a wiper cannot honestly promise 35. An audit that states its prize pool before praising a device protects the reader from exactly that import error.\n\nOpening the lid to wipe by hand tells a sharper story. With a gentle 1 kelvin penalty per opening, wiping every 30 minutes finishes in 65.4 minutes and every 20 minutes in 65.1 minutes, still clearly better than never wiping. With a 2 kelvin penalty, the 30 minute interval finishes in 67.7 minutes and the 20 minute interval in 68.3 minutes, keeping only a small part of the gain. With a 3 kelvin penalty, even the 30 minute interval needs 70.0 minutes, barely ahead of the 70.7 minute baseline. The hand wipe is therefore a real but fragile improvement, and its value depends less on enthusiasm than on how briefly the cover is raised.\n\nFrequency is where the hand wipe turns against the cook. At a 2 kelvin penalty, opening every 15 minutes finishes in 69.4 minutes and opening every 10 minutes finishes in 74.8 minutes, which is slower than never touching the lid. At a 3 kelvin penalty, opening every 10 minutes stretches the run to 85.5 minutes and absorbs about 710 kilojoules, the worst outcome in the table. Each opening buys a clear cover whose benefit decays as fog regrows, while the temperature penalty is paid in full and immediately. When openings come faster than the fog can regrow, the cook is mostly paying penalties to remove condensation that has not yet formed.\n\nThe break-even penalties summarise this contest in one row of numbers. Opening every 30 minutes remains worthwhile if each opening costs less than about 3.3 kelvin. The break-even falls to about 2.8 kelvin at a 20 minute interval, 2.3 kelvin at 15 minutes and only 1.6 kelvin at 10 minutes. A builder can use these thresholds without trusting the rest of the model in detail. If a quick lift, wipe and close costs roughly one kelvin, as the air-exchange estimate suggests, then wiping every 20 to 30 minutes is sound. If the ritual involves propping the lid, stirring, tasting and admiring, the cost plausibly exceeds the threshold and the lid should stay shut.\n\nSensitivity to the optical coupling constant changes the size of the prize but not the ranking. With the weaker constant of 0.15, maximum constant coverage gives an equilibrium of 125.4 degrees and a 95 degree arrival in 68.4 minutes. With the stronger constant of 0.45, the same coverage gives 108.3 degrees and 105.8 minutes, a run that would miss a midday meal entirely. In the strong case an internal wiper is worth far more, and even hand wiping survives a larger penalty. In the weak case the fog is a minor tax and almost any opening wastes the gain. The practical reading is that droplet shape matters, exactly as the droplet optics literature predicts [7][8].\n\nThat dependence suggests a design response cheaper than any wiper. A cover treatment or material that keeps droplets flat, with a small contact angle, can neutralise much of the optical penalty without moving parts [8]. A slight tilt of the lid also helps twice, by encouraging droplets to run to one edge and by shedding them away from the centre of the aperture. Neither measure appears in the tables, because the audit compares wiping strategies on a fixed box. Both measures nevertheless follow from the same physics and deserve a builder's attention before a mechanism is added.\n\nThe rice itself adds a final consideration that pure temperature curves hide. Gelatinisation proceeds through the 60 to 75 degree interval and continues to shape texture as water uptake proceeds toward equilibrium [4]. A strategy that reaches 85 degrees sooner but then stalls through repeated openings may produce worse rice than a slower, steadier curve. In the tables, opening every 10 minutes at a 2 kelvin penalty reaches 85 degrees in 55.2 minutes, later than the 49.3 minutes of never wiping. The frequent opener therefore loses on texture timing as well as on the finish. Steady heat, once the grains are swelling, is worth more than a briefly clear view of them.\n\nSeveral limits bound these conclusions and should travel with them. Irradiance is held constant, so a passing cloud, which punishes a fogged cover and an open lid differently, is outside the model. Wind is folded into the loss coefficient, although a gusty yard would raise the opening penalty and cool the glass into faster condensation at the same time. The coverage growth law is linear and declared, not measured, and a real lid may fog in patches that a single fraction only approximates. None of these limits overturns the central ranking, because each one pushes in the direction of fewer, gentler openings. They do mean that the exact minutes belong to the composite, while the break-even logic belongs to any similar box.\n\nFor teaching, the audit offers a clean example of a coupled system that students can rebuild with a spreadsheet. The BNCC skill behind the scenario asks learners to predict and evaluate interventions in sustainable thermal systems while considering thermodynamic variables. Here the intervention is humble, a cloth and a lifted lid, yet evaluating it requires optics, phase change, heat capacity and loss coefficients in one balance. That humility is the point. A sustainable technology earns its place not when it works in a photograph, but when its small daily decisions survive arithmetic.\n\nThe results also indicate where a builder should spend effort first. A sealed internal wiper, a tilted lid that sheds droplets, or a cover surface that keeps droplets flat all attack the optical tax without paying the opening penalty. Each of those findings points away from user discipline and toward design, which is usually the more reliable place to solve a recurring problem. A household that must remember to wipe gently every twenty minutes will sometimes forget, sometimes rush and sometimes open the box to check the rice anyway. A design that makes the fog harmless removes the decision from the cook altogether. The evidence in the tables therefore supports a clear ordering of improvements, with passive droplet management first, an internal wiper second and disciplined hand wiping last.\n\nThere is also a measurement lesson hidden in the numbers. A test that reports only the final temperature after a fixed hour would compress all these strategies into a few degrees and hide the mechanism entirely. Reporting the time to two milestones, the absorbed energy and the number of interventions shows where each strategy wins or loses. That richer reporting follows the spirit of the standard procedure, which plots power against temperature difference instead of quoting one heroic temperature [11]. Teachers can use the same lesson with students who build small cookers from cardboard and foil. The students learn that a result is a curve with conditions attached, not a single number torn from its context."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Condensation on the glass cover of a foil-lined solar box cooker is a measurable optical tax, not a cosmetic nuisance. In the declared composite it stretches the time for a rice load to reach 95 degrees from a dry ideal of 58.8 minutes to 70.7 minutes when the fog is left alone. An internal wiper that clears the glass without opening the box recovers most of that loss, finishing in 61.2 minutes when used every 15 minutes. The mechanism reported in the literature and the mechanism modelled here agree on the direction of the effect, even though their magnitudes belong to different machines [2].\n\nOpening the lid to wipe by hand is a narrower bargain. It helps when openings are spaced 20 to 30 minutes apart and each one costs about a kelvin, and it stops helping when the penalty approaches the break-even values of 3.3 kelvin at 30 minutes and 1.6 kelvin at 10 minutes. Frequent, leisurely opening is worse than doing nothing, reaching 74.8 minutes at a 2 kelvin penalty every 10 minutes. The cook's rule that follows is simple to state and easy to obey. Wipe rarely, wipe fast, or build the wipe into the box.\n\nThe wider lesson concerns how small interventions should be judged in sustainable thermal systems. A clear cover and a closed box are both goods, and the audit shows them trading against each other through one energy balance [5][6]. Counting only the recovered light, without charging for the escaped hot air, would recommend exactly the behaviour that the full balance condemns. Future work with a real cooker could measure coverage growth, droplet contact angle and opening penalty directly, replacing the declared values used here. Until then, the fog should be respected, the lid should mostly stay shut, and the rice should be left to its quiet hour in the sun.\n\nThe break-even thresholds deserve one final emphasis, because they are the part of the audit most likely to be reused. A single gentle opening every half hour is almost certainly worth its cost, while a curious opening every ten minutes almost certainly is not. Between those poles, the deciding variable is the cook's own hand, measured in kelvin lost per lift of the lid. That is an unusual but honest place for a physics result to land. The sunlight, the glass and the fog obey their equations, and then a human habit enters the balance as one more coefficient. Naming that coefficient, instead of pretending the cook is invisible, is what makes the advice usable in a real backyard.\n\nFor builders, the ordering of responses is equally clear. Passive measures that keep droplets flat, shed them to one edge or keep the cover above the dew point remove the tax without any recurring cost. An internal wiper recovers most of the loss where passive measures fall short, as both the literature and this model show [2]. Hand wiping remains a fallback for boxes that have neither feature, provided it is rare and quick. Each option can be judged by the same balance used here, with local values substituted for the declared composite. The framework, more than any single minute count, is the durable product of the audit.\n\nA last word belongs to the rice. It does not know whether the cover was fogged, wiped or opened, and it responds only to the temperature and moisture history it actually experienced [4]. A steady curve that lingers a little longer in the gelatinisation interval can serve the grain better than a faster curve broken by repeated cooling. The best strategy is therefore the one that delivers calm, sufficient heat with the fewest disturbances. In this composite that strategy is a closed box, a clear cover maintained from inside, and a cook who resists the temptation to peek. The sun does the work, the glass lets it in, and the fog, properly managed, is only a small tax on lunch."
+    }
+  ],
+  "slug": "solar-box-cooker-glass-cover-condensation-wiping-opening-penalty-rice-audit-physics",
+  "tables": [
+    {
+      "caption": "Constant condensation coverage sweep for the declared composite solar box cooker cooking rice.",
+      "rows": [
+        [
+          "Glass coverage (%)",
+          "Optical efficiency",
+          "Equilibrium (C)",
+          "Time to 75 C (min)",
+          "Time to 85 C (min)",
+          "Time to 95 C (min)",
+          "Power at 50 K difference (W)"
+        ],
+        [
+          "0",
+          "0.7200",
+          "134.0",
+          "34.4",
+          "45.3",
+          "58.8",
+          "72.9"
+        ],
+        [
+          "20",
+          "0.6768",
+          "127.8",
+          "37.4",
+          "49.8",
+          "65.4",
+          "64.5"
+        ],
+        [
+          "40",
+          "0.6336",
+          "121.5",
+          "41.0",
+          "55.3",
+          "74.1",
+          "56.1"
+        ],
+        [
+          "55",
+          "0.6012",
+          "116.8",
+          "44.2",
+          "60.3",
+          "82.4",
+          "49.7"
+        ]
+      ],
+      "source": "Computed from aperture 0.25 m2, effective irradiance 780 W/m2, dry optical efficiency 0.72, loss coefficient 5.4 W/m2K, ambient 30 C, load heat capacity 4759.5 J/K starting at 28 C, optical coupling constant 0.30."
+    },
+    {
+      "caption": "Wiping strategies with growing condensation, comparing an internal wiper against opening the lid by hand.",
+      "rows": [
+        [
+          "Strategy",
+          "Time to 85 C (min)",
+          "Time to 95 C (min)",
+          "Wipes or openings",
+          "Absorbed energy (kJ)"
+        ],
+        [
+          "Never wipe",
+          "49.3",
+          "70.7",
+          "0",
+          "549"
+        ],
+        [
+          "Internal wiper every 30 min",
+          "47.0",
+          "63.1",
+          "2",
+          "514"
+        ],
+        [
+          "Internal wiper every 15 min",
+          "46.8",
+          "61.2",
+          "4",
+          "505"
+        ],
+        [
+          "Internal wiper every 10 min",
+          "46.2",
+          "60.3",
+          "6",
+          "501"
+        ],
+        [
+          "Open and wipe every 30 min, 2 K penalty",
+          "49.0",
+          "67.7",
+          "2",
+          "552"
+        ],
+        [
+          "Open and wipe every 15 min, 2 K penalty",
+          "52.2",
+          "69.4",
+          "4",
+          "573"
+        ],
+        [
+          "Open and wipe every 10 min, 2 K penalty",
+          "55.2",
+          "74.8",
+          "7",
+          "622"
+        ],
+        [
+          "Open and wipe every 10 min, 3 K penalty",
+          "59.3",
+          "85.5",
+          "8",
+          "710"
+        ]
+      ],
+      "source": "Integrated in two-second steps from the declared composite; coverage grows from minute 15 toward 55 percent over 45 minutes; opening rows subtract the stated kelvin penalty at each opening."
+    }
+  ],
+  "title": "Wiping the Fog or Opening the Box: Condensation on the Glass Cover of a Foil-Lined Solar Box Cooker Cooking Rice"
+}
