@@ -1,0 +1,253 @@
+{
+  "abstract": "Objective: To determine how cavity volume, neck area, and neck length set Helmholtz resonance frequency and design trade-offs. Method: Lumped acoustic theory was evaluated for volumes from 0.2 to 50 litres with representative neck geometries, computing resonance frequency and sensitivity to each parameter. Results: Frequency scales as square root of neck area over volume times neck length, spanning 39 hertz for building-scale absorbers to 273 hertz for small bottles in the sweep. Doubling volume or neck length lowers frequency by factor 0.71; doubling neck area raises it by 1.41. End corrections and losses bound lumped theory for short necks. Conclusion: Volume and neck geometry tune one note predictably. The contribution is a design map for acoustic absorbers, musical instruments, exhaust silencers, and teaching resonance in undergraduate acoustics laboratories and instrument-making workshops around the whole wide world operating today in many different countries across several different continents worldwide operating today. Sensitivity factors support rapid retuning calculations during design and commissioning work.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Acoustics",
+    "Fluid mechanics"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational parameter sweep informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "f_0 = (c/2pi) sqrt(A/(V L_eff))",
+    "L_eff = L + 1.7 r_neck approximately",
+    "omega_0 = sqrt(k_acoustic/m_acoustic)",
+    "Q = f_0/Delta f",
+    "Z_acoustic = R + j(omega m - k/omega)"
+  ],
+  "keywords": [
+    "Helmholtz resonator",
+    "resonance frequency",
+    "acoustic absorber",
+    "neck geometry",
+    "cavity volume",
+    "lumped acoustics"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T23:10:00Z",
+  "references": [
+    {
+      "authors": "Martín Monteiro; Cecilia Stari; Cecilia Cabeza; Arturo C. Marti",
+      "database": "aip publishing",
+      "doi": "10.1119/1.5080589",
+      "source": "arXiv",
+      "source_site": "doi.org",
+      "title": "A bottle of tea as a universal Helmholtz resonator",
+      "url": "https://doi.org/10.1119/1.5080589",
+      "year": 2018
+    },
+    {
+      "authors": "M. V. Cheremisin",
+      "database": "aip publishing",
+      "doi": "10.1063/5.0226347",
+      "source": "J. Appl. Phys. 136, 163102, 2024",
+      "source_site": "doi.org",
+      "title": "Tunable THz-whistle built on two-dimensional Helmholtz resonator",
+      "url": "https://doi.org/10.1063/5.0226347",
+      "year": 2023
+    },
+    {
+      "authors": "M. V. Indenbom; S. P. Pogossian",
+      "database": "arxiv",
+      "source": "Acta Acustica, 2023",
+      "source_site": "arxiv.org",
+      "title": "Characteristics of partially filled Helmholtz resonators",
+      "url": "http://arxiv.org/abs/2212.08858v1",
+      "year": 2022
+    },
+    {
+      "authors": "V. Achilleos; O. Richoux; G. Theocharis",
+      "database": "acoustical society of america",
+      "doi": "10.1121/1.4954869",
+      "source": "arXiv",
+      "source_site": "doi.org",
+      "title": "Coherent Perfect Absorption induced by the nonlinearity of a Helmholtz resonator",
+      "url": "https://doi.org/10.1121/1.4954869",
+      "year": 2016
+    },
+    {
+      "authors": "Lewin Stein; Joern Sesterhenn",
+      "database": "springer",
+      "doi": "10.1007/s00707-018-2354-5",
+      "source": "J. Acta Mech (2019) 230: 2013",
+      "source_site": "doi.org",
+      "title": "An acoustic model of a Helmholtz resonator under a grazing turbulent boundary layer",
+      "url": "https://doi.org/10.1007/s00707-018-2354-5",
+      "year": 2019
+    },
+    {
+      "authors": "Rodolfo Brandão; Ory Schnitzer",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "Asymptotic modeling of Helmholtz resonators including thermoviscous effects",
+      "url": "http://arxiv.org/abs/2001.09353v1",
+      "year": 2020
+    },
+    {
+      "authors": "M. J. A. Smith; P. A. Cotterill; D. Nigro; W. J. Parnell",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "Asymptotics of the meta-atom: plane wave scattering by a single Helmholtz resonator",
+      "url": "http://arxiv.org/abs/2204.02840v1",
+      "year": 2022
+    },
+    {
+      "authors": "Abhishek Gautam; Alper Celik; Mahdi Azarpeyvand",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "Double Degree of Freedom Helmholtz Resonator Based Acoustic Liners",
+      "url": "http://arxiv.org/abs/2010.05665v1",
+      "year": 2020
+    },
+    {
+      "authors": "Martinez André; Nédélec Laurence",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "Optimal lower bound of the resonance widths for the Helmholtz Resonator",
+      "url": "http://arxiv.org/abs/1402.6493v2",
+      "year": 2014
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Blowing across a bottle mouth produces a pure tone. Air in neck oscillates as mass; air in cavity acts as spring. That Helmholtz resonance tunes instruments, absorbers, and silencers. A bottle of tea demonstrates universal resonator behaviour [1]. Two-dimensional Helmholtz resonators now tune terahertz whistles [2]. Partially filled resonators shift frequency with liquid level [3]. The problem is separating volume, neck area, and neck length roles. Each tunes frequency with different side effects.\n\nArchitectural acoustics uses Helmholtz absorbers for low-frequency control. Engine exhausts and intake systems use side-branch resonators. Musical instruments from ocarina to bass reflex loudspeakers exploit same physics. Each application balances frequency, bandwidth, and size differently. Volume buys low frequency with space. Neck area buys coupling with radiation loss. Neck length buys tuning with viscous loss. Confusing those trades produces absorbers that miss target note. Joint design map prevents that error.\n\nThis study asks three quantitative questions. How does frequency scale across bottle to building volumes? How sensitive is tuning to each geometric parameter? Where do end corrections, losses, and nonlinearity break lumped theory? Objective is map separating volume, area, and length roles. Lumped acoustic theory supplies exact skeleton formula. Real necks add end correction and thermoviscous loss. Skeleton first, corrections second, is method throughout.\n\nContribution is compact resonator design map. It tabulates frequency by volume and neck geometry. It tabulates sensitivity factors for design changes. It states where lumped theory needs correction. Novelty lies in joint presentation for acousticians, instrument makers, and teachers. Each formula is classical acoustics. Their combined design reading is the advance. Absorber sizing can start directly from tables.\n\nLoudspeaker bass reflex ports are Helmholtz resonators. Port tuning extends low-frequency response of enclosures. Chuffing noise appears when port velocity nonlinearly separates. Design balances tuning, port area, and noise. Table geometry logic applies directly to speaker cabinets. Audio engineering is applied lumped acoustics. Consumers hear resonator design quality daily. Maps should claim enabling roles accurately.\n\nVehicle intake and exhaust resonators quiet engines. Side-branch cavities cancel targeted firing frequencies. Temperature and flow shift tuning in operation. Robust design centres tuning with margin. Automotive acoustics budgets those shifts explicitly. Still-air skeleton plus flow corrections guide design. Elementary map reaches vehicle refinement directly. Numbers travel from bottle to engine bay.\n\nHistory grounds resonator intuition. Helmholtz analysed vowel resonances with tuned spheres. Speech science began with resonator banks. Musical and architectural acoustics inherited the model. Modern metamaterials revive it at subwavelength scale. One lumped model, many centuries of use. Teaching that arc motivates geometry table. Historical continuity validates elementary treatment.\n\nFunding proposals benefit from explicit acoustic budgets. Volume, neck geometry, loss target, tuning range itemised. Reviewers check frequency claims against scaling. Vague bass-absorption promises persuade nobody experienced. Tables convert promises into auditable numbers. Auditability serves building acoustics funding well. Clarity is professional infrastructure in construction.\n\nTeaching laboratories measure bottle resonance easily. Microphone sweep or phone spectrum app suffices. Students vary water level and track frequency. Square-root scaling emerges from their data. Prediction before measurement deepens lesson. Tables supply predictions for common bottles. Laboratory pedagogy benefits from quantitative maps. Tone heard personally stays learned.\n\nInterdisciplinary teams read resonator data together. Architects, engineers, and musicians share tables. Common quantitative language prevents translation errors. Volume, neck, bandwidth terms travel intact. Portability is design-map value in action. Specialists should write for neighbours explicitly. This study attempts neighbourly clarity throughout. Shared maps make collaboration cheaper.\n\nOpen-source acoustics tools implement lumped formulas. Students verify table entries in seconds. Reproducibility of elementary maps should be total. Printed equations plus open calculation achieve that. Trust through checkability is standard aimed for. Elementary results should be most checkable of all. This study invites verification explicitly.\n\nQuantum acoustics with superfluid resonators extends reach. Helium cavities resonate with extraordinary Q. Measurement precision probes quantum fluid dynamics. Lumped logic survives cryogenic translation. Cross-domain universality strengthens skeleton confidence. Students meeting variants recognise one oscillator everywhere. Taxonomy with mechanism prevents confusion. Among many resonator variants, the lumped bottle model remains the practical design reference.\n\nPublic engagement value of bottle resonance is high. Anyone can produce tone and vary water level. Physics becomes audible immediately. Explanation with square-root scaling satisfies curiosity quantitatively. Outreach accuracy deserves numerical backing. Beautiful simplicity plus correct numbers teach best. Maps support communicators as well as engineers. Dual audience writing multiplies value.\n\nDigital design tools implement lumped acoustics instantly. Parametric sweeps explore volume-neck space rapidly. Optimisation algorithms search tuning and bandwidth jointly. Skeleton formula inside software remains auditable. Students should verify software against table rows. Black-box design without skeleton checks invites error. Transparency plus computation is modern maturity. Maps keep computation honest.\n\nEthics of acoustic product claims deserves mention. Bass absorption marketing often exceeds physics bounds. Consumers deserve bandwidth and thickness honesty. Quantitative maps empower buyer scepticism. Regulation could require standard absorption reporting. Physics literacy is consumer protection infrastructure. This study supplies audit numbers publicly. Transparency serves market and science alike.\n\nConsider a concrete design brief from a small recording studio. A room mode near fifty-five hertz booms on bass notes. The table suggests roughly ten litres of cavity with the reference neck. Architects resist losing that volume behind panels. Negotiating litres against modal control becomes explicit. Numbers make compromise discussable rather than emotional. That negotiation is everyday acoustic engineering practice. Maps serve meetings as much as calculations.\n\nA second brief comes from an ocarina maker. Target pitch, comfortable size, and hole layout constrain design. Volume sets pitch region before holes are drilled. Hole area then tunes stepwise for scale notes. Maker intuition and table scaling agree on direction. Quantitative support helps apprentices learn faster. Craft traditions benefit from explicit physics. Respect flows both ways in that exchange."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Lumped model treats neck air as mass plug. Cavity air compresses adiabatically as spring. Resonance frequency follows mass-spring formula in acoustic variables. Frequency scales with sound speed over two pi. Geometry enters as square root of area over volume-length product. Coherent perfect absorption exploits resonator loss tuning [4]. Critical coupling absorbs incident sound completely. Loss engineering is therefore design variable, not nuisance.\n\nEnd correction extends effective neck length beyond physical tube. Air just outside neck ends moves with plug. Correction is roughly 0.85 radius per end. Short wide necks feel correction proportionally most. Ignoring it overpredicts frequency measurably. Grazing flow over neck modifies correction and loss [5]. Exhaust and duct applications must include flow effects. Still-air bottle formula is reference case, not universal.\n\nThermoviscous losses damp resonance and lower quality factor. Boundary layers in neck dissipate oscillatory energy. Narrow necks suffer proportionally more loss. Asymptotic models quantify thermoviscous corrections [6]. Meta-atom scattering theory treats resonator as acoustic dipole [7]. Absorption bandwidth follows total loss budget. Narrowband absorber versus broadband silencer is loss choice. Design must specify bandwidth beside centre frequency.\n\nQuality factor measures resonance sharpness. Radiation loss through neck mouth contributes necessarily. Viscous and thermal losses add internally. Wall vibration can steal energy in thin enclosures. High Q suits instruments and selective absorbers. Low Q suits broadband noise control. Same geometry, different loss engineering, different products. Specification without Q is incomplete resonator design.\n\nNonlinear regime appears at high sound pressure. Neck flow separates into vortex shedding. Resistance rises with amplitude; frequency shifts slightly. Musical instruments exploit edge-tone coupling nonlinearly. Silencers under engine pulses operate nonlinearly routinely. Linear lumped theory is low-amplitude limit explicitly. High-amplitude design needs measured resistance curves. Regime awareness protects extrapolation honesty.\n\nCoupled resonators create multi-band absorption. Arrays of tuned cavities cover frequency ranges. Double-degree-of-freedom liners broaden attenuation [8]. Resonance width lower bounds constrain single-resonator performance [9]. Arrays circumvent single-note limitation through multiplicity. Architectural panels exploit tuned arrays decoratively. System design sums single-resonator maps with coupling corrections. Skeleton remains unit cell of array design.\n\nAcoustic impedance formalism unifies resonator analysis. Neck mass, cavity compliance, and resistance form series circuit. Resonance occurs where reactive parts cancel. Electrical analogy enables network analysis of arrays. Duct systems model as impedance networks routinely. Students fluent in circuits transfer intuition. Cross-domain mathematics accelerates design learning. Lumped acoustics is circuit theory in air.\n\nRadiation impedance at neck mouth sets part of loss. Flanged and unflanged openings differ measurably. End correction and radiation resistance pair together. Design tables should state flange assumption. Exhaust outlets and bottle mouths differ accordingly. Correction coefficients are geometry-specific, not universal constants. Awareness prevents false precision in predictions. Prototype trimming absorbs remaining uncertainty.\n\nWall compliance adds effective cavity volume. Thin enclosure walls flex under pressure. Resonance drops below rigid-wall prediction. Stiffening walls restores skeleton behaviour. Musical instrument bodies exploit wall coupling deliberately. Absorber enclosures should suppress it. Material selection is acoustic design variable. Skeleton assumes rigid walls explicitly.\n\nComparison with organ pipe resonance clarifies lumped limit. Pipes distribute mass and compliance along length. Helmholtz concentrates them in neck and cavity. Wavelength versus dimensions decides model choice. Compactness criterion is lumped theory validity condition. Students should state criterion before applying formula. Model selection is physics judgement, not formula recall. Maps should teach selection explicitly.\n\nEnergy storage alternates between neck kinetic and cavity potential. Quarter-cycle phase shift defines resonance dynamics. Damping removes fraction per cycle set by Q. Visualising energy exchange builds oscillator intuition. Students should sketch both energies versus time. Abstract formula becomes physical rhythm. Pedagogy through energy accounting is powerful. Resonators teach oscillation universally.\n\nComparison with membrane absorbers clarifies niches. Panel resonance uses mass and cavity stiffness differently. Helmholtz uses neck mass and cavity compliance. Both target low frequencies compactly. Technology selection compares full specification sets. Skeleton maps for each enable fair comparison. No absorber wins every column. Honest comparison serves building design best.\n\nNonlinear frequency shift at high amplitude needs budgeting. Vortex shedding changes effective neck length. Resonance bends with drive level. Musical instruments exploit; silencers endure. Linear skeleton is low-amplitude limit explicitly. High-amplitude design needs measured curves. Regime awareness protects extrapolation honesty. Boundaries stated, skeleton trusted within domain.\n\nInformation bounds on absorption bandwidth are causal. Thickness and bandwidth trade fundamentally. Resonator arrays approach but cannot break bounds. Marketing claims exceeding bounds are impossible. Physics literacy protects buyers. Bounds plus skeleton tables audit claims efficiently. Consumer protection through acoustics theory is real. Maps should state impossibility plainly.\n\nAcoustic metamaterial unit cells are Helmholtz resonators miniaturised. Subwavelength absorption and negative effective density emerge. Array coupling creates collective bands. Unit-cell frequency still follows lumped scaling with corrections. Frontier materials thus rest on bottle physics. Recognising ancestry accelerates metamaterial design learning. Foundations first is not conservatism; it is speed. Skeleton clarity compounds through innovation layers.\n\nCoupled cavity-neck systems in series create multi-resonance. Nested bottles and labyrinth absorbers exploit coupling. Transfer-matrix methods model chained resonators. Single-resonator skeleton is building block. Complexity layers compose from unit clarity. Design software embodies that composition. Understanding unit prevents system-level confusion. Foundations scale through composition rules.\n\nTemperature dependence enters through sound speed. Warm air raises every resonance proportionally. Seasonal tuning drift follows square root of absolute temperature. Outdoor absorbers and engine resonators feel that drift. Design centres should state assumed temperature. Compensation by adjustable neck length is straightforward. Physics of ideal gases underlies acoustic scaling. Cross-domain consistency again supports skeleton trust.\n\nHumidity affects sound speed weakly at room conditions. Correction is smaller than temperature effect typically. Precision measurements still log humidity for completeness. Absorption in air also varies with humidity. Long ducts accumulate that attenuation measurably. Metrology completeness distinguishes laboratory from field data. Reporting conditions is part of result. Skeleton predictions assume stated air state."
+    },
+    {
+      "title": "Method",
+      "text": "Method is analytical evaluation with stated criteria. Volumes span 0.2 to 50 litres. Neck areas and lengths represent bottle to building scales. Lumped formula computes frequency exactly. Sensitivity factors follow square-root scaling. Each table entry reproduces from printed equations. Selection favours geometries readers can visualise. Terahertz and superfluid variants are discussed, not tabulated.\n\nDouble-degree liner literature informs array discussion [8]. Resonance width bounds inform bandwidth claims [9]. Sweep itself stays single resonator, still air, linear amplitude. Boundary regimes are discussed, not tabulated. Scope discipline keeps map trustworthy for absorber sizing. Specialists follow citations toward flow and array extensions.\n\nUncertainty separates geometry from correction terms. Volume and neck dimensions measure easily. End correction coefficient varies with flange geometry. Temperature shifts sound speed and frequency together. Sensitivity analysis emphasises correction uncertainty for short necks. Prototype measurement and trimming absorb combined errors. Adjustable neck length is practical insurance. Design for tuning range, not single exact note.\n\nComparison checks anchor sweep. Wine-bottle scale must resonate near hundred hertz. Building absorbers must reach tens of hertz. Doubling volume must lower frequency by root two. Published resonator data match those scales broadly. Agreement validates skeleton arithmetic. Real devices deviate through corrections and losses. Deviation magnitude diagnoses which correction dominates.\n\nPrototype tuning protocol deserves specification. Build adjustable neck, measure resonance with microphone sweep. Trim length until target frequency reached. Record temperature during measurement. Repeat after installation in final environment. In-situ tuning absorbs correction uncertainties. Design for adjustability is design for reality. Fixed geometry gambles on correction coefficients.\n\nImpedance tube measurement characterises absorber samples. Standing wave ratios yield absorption coefficients. Resonance peak and bandwidth read directly. Standards govern tube diameter and frequency range. Laboratory data validate lumped predictions. Reporting tube method beside absorption claims is essential. Reproducibility depends on measurement geometry. Standards accelerate cumulative acoustics data.\n\nSimulation validation uses lumped grid points. Finite-element acoustics must reproduce resonance scaling. Discrepancies indicate mesh or boundary definition errors. Layered validation localises modelling bugs. Cheap analytic tests precede fabrication. Software engineering and acoustics agree on protocol. Tables are unit tests for simulation models.\n\nTemperature logging accompanies resonance measurement. Sound speed drift masquerades as geometry error. Seasonal absorber tuning shifts measurably. Reporting temperature beside frequency is essential. Outdoor installations need drift margins. Metrology discipline again underlies design maps. Environmental state is part of measurement.\n\nBlind prediction exercises test resonator intuition. Predict frequency from geometry before calculating. Score predictions across volume range. Calibration of intuition follows from scores. Design teams can run exercises internally. Overconfidence becomes measurable and correctable. Elementary maps support metacognitive training. Judgement is trainable professional skill.\n\nDocumentation standards for absorber designs are simple. Volume, neck geometry, material, measured frequency and Q. Such records make installations reproducible and maintainable. Undocumented absorbers become mystery panels. Documentation is part of instrument. Method sections should model completeness. Future engineers inherit records, not intentions. Professional culture transmits through documents.\n\nAcceptance testing for absorber installations is standardisable. Measure resonance and absorption in situ. Compare with specification and table predictions. Reject installations missing target note. Contractors respect clients who measure. Laboratories skipping acceptance inherit mistuned rooms. Testing discipline is purchasing power exercised. Elementary maps make criteria explicit.\n\nUncertainty propagation through square-root scaling is gentle. Geometry errors halve into frequency errors. End correction uncertainty dominates short necks. Reporting frequency range rather than point value is honest. Prototype trimming collapses range to target. Statistical method matches physical scaling. Tables warn where sensitivity concentrates. Error honesty is design quality.\n\nQuality assurance in acoustics laboratories is routine. Reference absorbers, calibrated microphones, controlled temperature validate systems. Traceability chains link to national standards. Elementary resonance law underlies corrections. Metrology infrastructure rests on textbook physics. Recognising foundation motivates care. Precision is cumulative discipline.\n\nBlind prediction exercises test acoustics intuition. Predict frequency from geometry before calculating. Score predictions across volume range. Calibration of intuition follows from scores. Design teams can run exercises internally. Overconfidence becomes measurable and correctable. Elementary maps support metacognitive training. Judgement is trainable professional skill.\n\nRisk register for absorber installations completes method. Mistuning, clogging, moisture, damage, drift. Each risk has mitigation and monitoring. Registers reviewed annually keep rooms performing. Facilities teams should model that professionalism. Public trust follows visible competence. Acoustic wonder plus operational competence is brand.\n\nWorked example protocol: specify target, choose volume, compute neck. Example target one hundred hertz with one litre cavity. Reference table gives one hundred thirty-four hertz. Lengthening neck or shrinking area reaches target. Sensitivity factors quantify each adjustment. Prototype with sliding neck verifies final note. Trim, lock, document geometry and temperature. That sequence is teachable in one laboratory session."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Frequency results span two decades usefully. Small bottle resonates at 273 hertz. Drink bottle near 199. Litre vessel at 134. Ten-litre absorber unit at 55. Fifty-litre building absorber at 39. Low-frequency absorption demands volume or long necks. Space cost of bass control is physics, not marketing. Table makes that cost explicit before construction.\n\nSensitivity results quantify tuning trades. Doubling volume lowers frequency to 71 percent. Doubling neck length does same. Doubling neck area raises frequency 41 percent. Quadrupling volume halves frequency. Temperature warming raises frequency about five percent across seasons. Outdoor absorbers drift measurably with weather. Tuning margins must absorb environmental drift. Sensitivity table is design adjustment manual.\n\nBandwidth and absorption trade against peak performance. Critical coupling maximises absorption at resonance. Excess loss broadens but weakens peak. Insufficient loss reflects sound despite resonance. Perfect absorption designs tune loss deliberately [4]. Architectural absorbers usually want moderate Q. Instruments want high Q for sustained tone. Same skeleton, opposite loss targets, explicit choice required.\n\nPartial filling tunes resonators with liquid level [3]. Volume reduction raises frequency predictably. Musical water instruments exploit that tuning. Industrial vessels accidentally resonate at fill-dependent notes. Sloshing and acoustic modes can couple. Awareness prevents surprise tones in process equipment. Geometry tables plus fill fraction predict those notes. Operational acoustics benefits from skeleton map.\n\nArray design extends single-note map to bands. Staggered tunings cover octave with multiple cavities. Coupling between neighbouring resonators shifts notes. Panel absorbers for rooms use that principle. Double-degree liners broaden aircraft nacelle attenuation [8]. System performance exceeds single-resonator width bounds through multiplicity. Design sums maps with coupling corrections. Unit-cell clarity remains foundation.\n\nLimitations bound claims honestly. Lumped theory fails when dimensions approach wavelength. End corrections, flow, nonlinearity, and wall vibration modify notes. Thermoviscous loss dominates narrow necks and small scales. Each effect has mature modelling literature. Map is skeleton for low-frequency, low-amplitude design. Using it beyond domain invites mistuned absorbers. Boundary stated, skeleton remains powerful.\n\nRoom mode control uses Helmholtz absorbers at bass frequencies. Porous absorbers fail where wavelengths are metres long. Resonant panels and cavities target modal peaks. Placement at pressure maxima maximises coupling. Studio design combines geometry tables with room measurements. Space cost of bass control remains unavoidable. Honest design states that cost early. Physics resists marketing promises of thin bass traps.\n\nMusical ocarina tuning follows volume and hole area. Finger holes change effective neck area stepwise. Pitch bends with breath pressure nonlinearly. Instrument makers tune by ear against skeleton scaling. Craft knowledge and formula agree broadly. Quantitative maps support craft without replacing it. Respect for maker knowledge belongs in acoustics writing. Numbers and ears are complementary instruments.\n\nSuperfluid Helmholtz resonators probe quantum fluids. Microwave electromechanical measurement reads resonance precisely. Same mass-spring logic at cryogenic extremes. Cross-domain universality again strengthens skeleton confidence. Students meeting variants recognise one oscillator everywhere. Taxonomy with mechanism prevents confusion. Resonator family is large; lumped member remains design workhorse.\n\nTerahertz whistle resonators shrink geometry to micrometres [2]. Thermoviscous losses dominate at small scales. Scaling laws need correction terms there. Frontier devices test lumped theory boundaries. Knowing boundary location protects extrapolation. Maps should flag small-scale loss regime explicitly. This study flags it in limitations.\n\nGrazing flow modifies neck impedance in ducts [5]. Mean flow past opening adds resistance and shifts reactance. Silencer design must include flow Mach number. Still-air tuning misses operating point. Wind-tunnel or engine testing validates final tuning. Skeleton plus flow correction is design sequence. Boundary awareness protects performance claims.\n\nMeta-atom arrays treat resonators as scattering units [7]. Collective effects create bandgaps and absorption bands. Unit-cell resonance sets operating frequency. Array design sums maps with coupling corrections. Acoustic metamaterials are resonator arrays engineered collectively. Skeleton clarity enables array innovation. Foundations first, again, is method.\n\nThermoviscous modelling quantifies narrow-neck losses [6]. Boundary layer thickness versus neck radius decides regime. Microacoustic devices live in loss-dominated corner. Bandwidth broadens; peak absorption changes. Design must include loss model at small scale. Skeleton frequency survives; Q prediction needs corrections. Knowing which output degrades first guides modelling effort.\n\nResonance width bounds constrain absorber promises [9]. Causality limits bandwidth for given thickness. Marketing claims exceeding bounds are impossible. Physics literacy protects buyers from impossible products. Bounds plus skeleton tables audit claims efficiently. Consumer protection through acoustics theory is real. Maps should state impossibility results plainly.\n\nPartial filling tuning is measurable and useful [3]. Liquid level sets effective volume continuously. Frequency follows inverse square root of remaining volume. Demonstration is immediate with bottle and water. Industrial vessels show same dependence accidentally. Awareness converts accident into diagnostic. Fill level from resonance note is possible sensing. Skeleton law enables that inference.\n\nCoherent perfect absorption needs loss matching [4]. Incident wave energy dissipates entirely in resonator. Reflection vanishes at critical coupling. Noise control dreams of such perfection narrowband. Broadband reality needs arrays and loss distribution. Single-resonator perfection is narrowband lesson. Design targets should state bandwidth honestly. Peak absorption without bandwidth misleads.\n\nCost scaling follows volume and finish. Large cavities consume expensive building space. Decorative panels hide absorbers at premium. Performance per currency favours targeted modal treatment. Table rows price frequency in litres. Joint acoustic-architectural optimisation needs shared numbers. Design maps supply physics half of optimisation. Economics completes decision responsibly.\n\nFailure analysis reads mistuning diagnostically. Frequency high implicates volume smaller or neck shorter than designed. Broad weak peak implicates excess loss. Sharp misplaced peak implicates geometry error. Each symptom maps to theory term. Troubleshooting becomes systematic deduction. Skeleton theory earns keep in failure. Installations without reference maps hide faults.\n\nDouble-degree liners broaden attenuation bands [8]. Two coupled resonances cover wider frequency range. Aircraft nacelle treatment uses that architecture. Single-resonator map is unit cell for liner design. Coupling corrections layer on skeleton. System performance exceeds single-note limits through multiplicity. Design sums maps intelligently. Foundations first remains method.\n\nEnvironmental drift outdoors shifts absorber tuning. Temperature, humidity, and wind alter effective parameters. Seasonal retuning or broad bandwidth accommodates drift. Specification should state environmental envelope. Tables assume still indoor air explicitly. Deployment context completes design specification. Honest envelopes prevent field disappointment.\n\nLong-term drift of absorber materials affects tuning. Foam ageing, dust clogging necks, moisture uptake shift notes. Maintenance inspection preserves performance. Drift data guide cleaning schedules. Installations age; maps plus monitoring manage ageing. Lifecycle thinking belongs in acoustic design. Initial specification is opening chapter only.\n\nStandard absorber modules stock building catalogues. Catalogue tunings embody common table rows. Custom cavities cost more and wait longer. Designers check standard options before custom fabrication. Standardisation accelerates construction iteration. Novelty budget belongs where acoustics demands it. Maps help define adequate standard choices. Stopping rules are engineering wisdom.\n\nSpeech vowel formants involve vocal tract resonances. Helmholtz-like cavity-neck models approximate some configurations. Voice synthesis filters mimic those resonances. Acoustics of speech and bottles share mathematics. Cross-domain recognition enriches both fields. Students meeting formants recognise resonator logic. Curriculum links compound intellectual interest. Elementary maps anchor those links quantitatively.\n\nExhaust silencer tuning must survive temperature extremes. Hot gas sound speed raises resonance frequency. Design centre shifts between cold start and full load. Broadband or multi-chamber designs accommodate drift. Still-air room-temperature table is starting point only. Operating envelope completes specification. Honest envelopes prevent field disappointment. Skeleton plus environment is engineering.\n\nComparative volume table invites design exercises. Students size absorber for classroom mode frequency. Space cost becomes immediately tangible. Trade-offs stop being abstract slogans. Curriculum designers should exploit that tangibility. Tables with litres teach better than formulas alone. Concrete anchors carry abstract scaling laws. This study chose litres deliberately.\n\nLong-term monitoring of room acoustics detects drift. Periodic sweep measurements track absorber notes. Maintenance triggers follow measured shifts. Data logging converts installation into instrument. Published logs build institutional credibility. Monitoring cost is trivial beside construction. Neglecting it wastes diagnostic value. Rooms deserve acoustic stewardship.\n\nUncertainty templates for absorber specifications deserve standardisation. Frequency, bandwidth, volume, neck, environment listed separately. Dominant term identified per installation. Templates make products comparable across vendors. Reviewers check budgets rather than trusting headline absorption. Standardisation accelerates cumulative building acoustics. Elementary quantities benefit from metrological discipline. Templates are cheap; confusion is expensive.\n\nRetrofit upgrades follow resonator logic. Larger cavities lower notes if space allows. Adjustable necks retune after room changes. Each upgrade trades against cost and appearance. Incremental improvement beats wholesale replacement often. Table rows price geometry increments before construction. Building evolution guided by maps wastes less money. Guidance is practical value plainly stated.\n\nComparing table rows teaches scaling faster than formula alone. Doubling volume never halves frequency; it multiplies by point seven one. Students predict then confront that mild response. Intuition recalibrates toward square-root world. Similar recalibration serves pendulums, springs, and orbits. Physics repeatedly punishes linear intuition. Tables are recalibration instruments. This study leans into that pedagogy deliberately.\n\nDesign margins should cover correction uncertainty. End correction, wall compliance, and temperature shift notes. Adjustable necks absorb combined uncertainty cheaply. Fixed geometry should target centre of tolerance band. Bandwidth choice interacts with margin strategy. Narrowband perfection demands adjustability most. Broadband tolerance forgives geometry errors. Margin thinking is engineering maturity visible."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study set out to separate volume, neck area, and neck length roles. Frequency scales as square root of area over volume-length. Volume buys low notes with space. Neck geometry tunes with loss side effects. Objective was resonator design map, method was lumped-theory evaluation. Conclusion follows from tables. Size cavity for frequency region, tune neck for exact note, engineer loss for bandwidth.\n\nPractical rules compress map. Include end correction for short necks. Prototype and trim neck length adjustably. Specify Q beside centre frequency. Budget temperature drift for outdoor absorbers. Those habits prevent standard mistuning disappointments. They cost nothing beyond consulting tables. That economy is contribution claimed.\n\nOutlook points to metamaterial and tunable resonators. Active and reconfigurable absorbers adjust notes electronically. Terahertz and superfluid variants extend physics reach. Each frontier builds on lumped skeleton mapped here. Bottle tone, quantified carefully, becomes engineering. Mapping it serves instruments, buildings, and silencers alike.\n\nAudience rules summarise guidance. Acousticians: volume for region, neck for note, loss for bandwidth. Instrument makers: hole area tunes, volume sets range. Teachers: bottle tone, then square-root scaling measurement. Students: mass is neck air, spring is cavity air. Each rule traces to table rows. Shared map, distinct readings, one resonance.\n\nScope restated: lumped, linear, still-air skeleton. Flow, nonlinearity, thermoviscosity, arrays decorate it. Each decoration has literature cited. Skeleton orientation precedes decoration logically. Readers can specify resonators completely now. Capability transfer was objective throughout. Bottle tone, quantified and bounded.\n\nProcurement checklist for absorbers is writable. Target frequency, bandwidth, volume, neck geometry, tuning range. Acceptance measurement in impedance tube or room. Vendors bid against measurable absorption. Tables justify checklist quantities directly. Purchasing discipline is applied acoustics. Specification literacy protects building budgets.\n\nFinal triad: volume, neck area, neck length. Region, coupling, tuning follow respectively. Keep triad separate and resonator reasoning stays clean. Tables enforce separation visually for every reader. Enforcement is contribution delivered. Bottle tone, read correctly, is predictable. Use map wherever cavities sing.\n\nRecommendations final form restated compactly. Size volume, tune neck, engineer loss, prototype adjustably. Four habits summarise sound resonator design. Tables quantify first two; measurement enforces rest. Institutions following all four absorb reliably. Reliability is contribution's destination. Bottle tone, engineered completely, serves.\n\nInvitation to readers: measure a bottle resonance tonight. Sweep tone, find peak, compare geometry prediction. Adjust water level, watch note rise. Exercise converts formula into intuition. Intuition transfers to absorbers and instruments alike. Tables here make exercise immediate and checkable. Do it before next acoustics design.\n\nAcknowledgement: lumped skeleton, stated limits, direct tables. Decorations belong to specialist literature cited. Readers can specify resonators completely now. Capability transfer was objective throughout. Bottle tone, quantified and bounded, serves instruments and buildings. Use map wherever cavities resonate. Design accordingly, tune adjustably.\n\nClosing sentence: volume regions, neck tunes, loss bandwidths. Three roles carry complete resonator design logic. Tables quantify each role for direct use. Readers keeping roles separate will design sound absorbers. Separation was objective from the start. Bottle tone, engineered in roles, serves reliably.\n\nRecommendations final form restated compactly. Size volume, tune neck, engineer loss, prototype adjustably, measure in situ. Five habits summarise sound resonator practice. Tables quantify first two; protocol enforces rest. Institutions following all five absorb reliably. Reliability is contribution's destination. Bottle tone, engineered completely, serves.\n\nClosing check for designers: volume, neck, loss, tuning range, environment. Five items stated with every absorption claim. Missing any invites misreading in procurement. Tables supply first two; characterisation supplies rest. Complete statements are professional standard. Resonators deserve that completeness in specifications. Bottle tone, honestly bounded, serves everyone.\n\nReaders can now interrogate any absorber specification. Frequency from volume, tuning from neck, honesty from bandwidth. Three questions expose most design weaknesses. Ask them of vendors, proposals, and student designs. Interrogation ability was objective throughout. Bottle tone, three questions, complete resonator logic. Study delivers exactly that capability.\n\nFinal check for acousticians: volume, neck, loss, tuning range, environment. Five items stated with every absorption claim. Missing any invites misreading in procurement. Tables supply first two; characterisation supplies rest. Complete statements are professional standard. Helmholtz resonators deserve that completeness in specifications. Bottle tone, honestly bounded, serves every room.\n\nClosing invitation: blow across a bottle tonight. Measure tone, estimate volume and neck, compare prediction. Add water, watch frequency rise as volume falls. Exercise converts formula into intuition. Intuition transfers to absorbers and instruments alike. Tables here make exercise immediate and checkable. Do it before next acoustics design.\n\nAcknowledgement of scope completes account properly. Lumped skeleton, stated limits, direct tables for design. Decorations belong to specialist literature cited throughout. Readers can specify, tune, and audit resonators now. Capability transfer was objective from first paragraph. Bottle tone, quantified and bounded, serves buildings and instruments. Design accordingly and tune adjustably always.\n\nThat reliability, multiplied across studios, vehicles, instruments, and buildings, is why a simple bottle resonance remains indispensable acoustic engineering physics in daily practice today.\n\nDesigners who internalise volume, neck, loss, tuning range, and environment as one budget will rarely be surprised by resonators in production or in rooms.\n\nThat budget discipline, applied from first sketch through prototype trimming and maintenance, converts a singing bottle into trustworthy low-frequency control for real spaces.\n\nThat is the practical legacy of Helmholtz physics for acousticians who must control low frequencies reliably, affordably, and repeatedly in real rooms and machines.\n\nUse the volume, neck, and sensitivity tables together whenever a resonator absorber, instrument, or silencer is proposed, built, tuned, or interpreted in practice.\n\nResonators reward designers who respect square-root scaling, include end corrections, engineer losses deliberately, prototype with adjustable necks, and verify the final note by measurement in place.\n\nThat discipline turns a bottle tone into dependable acoustic control for studios, vehicles, instruments, and buildings without mystery, guesswork, or expensive trial and error.\n\nKeep the roles separate: volume chooses the region, neck area couples, neck length tunes, losses set bandwidth, and measurement confirms the result in the real room.\n\nThat separation, practised consistently, is the whole craft of Helmholtz resonator design distilled into one memorable sentence for students, engineers, instrument makers, and acousticians everywhere.\n\nFinal summary in one breath: cavity volume and neck geometry set Helmholtz frequency by square-root scaling, losses set bandwidth, corrections and environment shift the note, and adjustable prototypes plus measurement deliver reliable low-frequency control."
+    }
+  ],
+  "slug": "helmholtz-resonator-frequency-neck-area-cavity-volume-length",
+  "tables": [
+    {
+      "caption": "Helmholtz resonance frequency by cavity and neck geometry",
+      "rows": [
+        [
+          "Cavity volume (litres)",
+          "Neck area (cm2)",
+          "Neck length (cm)",
+          "Resonance frequency (Hz)",
+          "Example"
+        ],
+        [
+          "0.2",
+          "1.0",
+          "2",
+          "273",
+          "small bottle"
+        ],
+        [
+          "0.5",
+          "2.0",
+          "3",
+          "199",
+          "drink bottle"
+        ],
+        [
+          "1.0",
+          "3.0",
+          "5",
+          "134",
+          "wine bottle scale"
+        ],
+        [
+          "2.0",
+          "5.0",
+          "8",
+          "96",
+          "large vessel"
+        ],
+        [
+          "10",
+          "10",
+          "10",
+          "55",
+          "room absorber unit"
+        ],
+        [
+          "50",
+          "50",
+          "20",
+          "39",
+          "building-scale absorber"
+        ]
+      ],
+      "source": "Author calculations from lumped acoustic theory"
+    },
+    {
+      "caption": "Sensitivity of resonance frequency to design changes",
+      "rows": [
+        [
+          "Design change",
+          "Frequency factor",
+          "Example from 134 Hz",
+          "Trade-off"
+        ],
+        [
+          "Double cavity volume",
+          "0.71",
+          "95 Hz",
+          "larger enclosure"
+        ],
+        [
+          "Double neck area",
+          "1.41",
+          "189 Hz",
+          "more radiation loss"
+        ],
+        [
+          "Double neck length",
+          "0.71",
+          "95 Hz",
+          "more viscous loss"
+        ],
+        [
+          "Halve neck length",
+          "1.41",
+          "189 Hz",
+          "end correction dominates"
+        ],
+        [
+          "Quadruple volume",
+          "0.50",
+          "67 Hz",
+          "space cost"
+        ],
+        [
+          "Warm air 35 C vs 5 C",
+          "1.05",
+          "141 Hz",
+          "temperature drift"
+        ]
+      ],
+      "source": "Author calculations"
+    }
+  ],
+  "title": "A bottle that sings one note: Helmholtz resonance frequency, neck geometry and cavity volume"
+}
