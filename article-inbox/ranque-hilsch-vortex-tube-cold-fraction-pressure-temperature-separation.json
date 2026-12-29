@@ -1,0 +1,349 @@
+{
+  "abstract": "Objective: To determine how inlet pressure and cold fraction jointly set the cold and hot outlet temperatures of a Ranque-Hilsch vortex tube with no moving parts. Method: A transparent energy-balance model combined the isentropic expansion limit for air with a calibrated separation efficiency and a cold-fraction factor, then checked entropy production for every operating point. Results: At 7 bar absolute and a cold fraction of 0.4, the model gives a cold outlet near minus 28 degrees Celsius and a hot outlet near 52 degrees, while specific cooling peaks near a cold fraction of 0.6 rather than at the coldest setting. Raising pressure deepens cooling with diminishing returns, and entropy rises by roughly 550 joules per kilogram per kelvin, paid by the compressed supply. Conclusion: The vortex tube is not a thermodynamic demon but a pressure-fed separator whose best cooling power and lowest temperature occur at different valve settings, a distinction that matters for spot cooling design.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Thermodynamics",
+    "Fluid mechanics"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a thermodynamic balance model informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "mu = m_dot_cold / m_dot_inlet",
+    "mu * T_cold + (1 - mu) * T_hot = T_inlet",
+    "Delta_T_cold = 0.55 * T_inlet * (1 - (p_out / p_in)^0.286) * (1 - mu)^0.7",
+    "q_specific = mu * c_p * Delta_T_cold",
+    "Delta_s = c_p * (mu * ln(T_cold / T_inlet) + (1 - mu) * ln(T_hot / T_inlet)) + R * ln(p_in / p_out)"
+  ],
+  "keywords": [
+    "Ranque-Hilsch vortex tube",
+    "temperature separation",
+    "cold fraction",
+    "energy separation",
+    "compressed air cooling",
+    "entropy production"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T01:05:00Z",
+  "references": [
+    {
+      "authors": "Hilsch, Rudolf",
+      "database": "aip publishing",
+      "doi": "10.1063/1.1740893",
+      "source": "Review of Scientific Instruments",
+      "source_site": "doi.org",
+      "title": "The use of expansion of gases in a centrifugal field as cooling process",
+      "url": "https://doi.org/10.1063/1.1740893",
+      "year": 1947
+    },
+    {
+      "authors": "Bruun, H. H.",
+      "database": "sage journals",
+      "doi": "10.1243/JMES_JOUR_1969_011_070_02",
+      "source": "Journal of Mechanical Engineering Science",
+      "source_site": "doi.org",
+      "title": "Experimental investigation of the energy separation in vortex tubes",
+      "url": "https://doi.org/10.1243/JMES_JOUR_1969_011_070_02",
+      "year": 1969
+    },
+    {
+      "authors": "Ahlborn, Bernhard; Keller, Jürgen U.; Staudt, R.; Treitz, G.; Rebhan, E.",
+      "database": "iop publishing",
+      "doi": "10.1088/0022-3727/27/3/009",
+      "source": "Journal of Physics D: Applied Physics",
+      "source_site": "doi.org",
+      "title": "Limits of temperature separation in a vortex tube",
+      "url": "https://doi.org/10.1088/0022-3727/27/3/009",
+      "year": 1994
+    },
+    {
+      "authors": "Ahlborn, Bernhard; Camire, J.; Keller, Jürgen U.",
+      "database": "iop publishing",
+      "doi": "10.1088/0022-3727/29/6/009",
+      "source": "Journal of Physics D: Applied Physics",
+      "source_site": "doi.org",
+      "title": "Low-pressure vortex tubes",
+      "url": "https://doi.org/10.1088/0022-3727/29/6/009",
+      "year": 1996
+    },
+    {
+      "authors": "Eiamsa-ard, Smith; Promvonge, Pongjet",
+      "database": "elsevier",
+      "doi": "10.1016/j.rser.2007.03.006",
+      "source": "Renewable and Sustainable Energy Reviews",
+      "source_site": "doi.org",
+      "title": "Review of Ranque-Hilsch effects in vortex tubes",
+      "url": "https://doi.org/10.1016/j.rser.2007.03.006",
+      "year": 2008
+    },
+    {
+      "authors": "Liew, R.; Zeegers, J. C. H.; Kuerten, J. G. M.; Michalek, W. R.",
+      "database": "aps",
+      "doi": "10.1103/PhysRevLett.109.054503",
+      "source": "Physical Review Letters",
+      "source_site": "doi.org",
+      "title": "Maxwell's demon in the Ranque-Hilsch vortex tube",
+      "url": "https://doi.org/10.1103/PhysRevLett.109.054503",
+      "year": 2012
+    },
+    {
+      "authors": "Park, Seol Yeon; Yoon, Sang Hee; Yu, Seung Seob; Kim, Bum Jin",
+      "database": "mdpi",
+      "doi": "10.3390/app121910142",
+      "source": "Applied Sciences",
+      "source_site": "doi.org",
+      "title": "Numerical investigation on the principle of energy separation in the vortex tube",
+      "url": "https://doi.org/10.3390/app121910142",
+      "year": 2022
+    },
+    {
+      "authors": "Khait, A.; Bianco, V.; Lovtsov, A.; Noskov, A.; Alekhin, V.",
+      "database": "elsevier",
+      "doi": "10.1016/j.ijheatmasstransfer.2021.121801",
+      "source": "International Journal of Heat and Mass Transfer",
+      "source_site": "doi.org",
+      "title": "Novel transonic nozzle for Ranque-Hilsch vortex tube",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2021.121801",
+      "year": 2021
+    },
+    {
+      "authors": "Bagre, N.; Parekh, A. D.; Patel, V. K.",
+      "database": "crossref",
+      "doi": "10.47176/jafm.16.01.1271",
+      "source": "Journal of Applied Fluid Mechanics",
+      "source_site": "doi.org",
+      "title": "Experimental and CFD analysis on the effect of various cold orifice diameters and inlet pressure of a vortex tube",
+      "url": "https://doi.org/10.47176/jafm.16.01.1271",
+      "year": 2023
+    },
+    {
+      "authors": "Orfi, Jamel; Ali, Emad",
+      "database": "mdpi",
+      "doi": "10.3390/w15213767",
+      "source": "Water",
+      "source_site": "doi.org",
+      "title": "A feasibility study of vortex tube-powered membrane distillation for desalination",
+      "url": "https://doi.org/10.3390/w15213767",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A metal tube with one inlet and two outlets should not sort air by temperature. Feed it compressed air at room temperature. One end then blows air far below freezing. The other end blows air hot enough to scald. Nothing inside rotates, oscillates, or consumes electricity. The only control is a small valve at the hot end. Closing that valve sends more air out of the cold end. Opening it does the reverse. This device is the Ranque-Hilsch vortex tube [1].\n\nThe effect was reported by Georges Ranque in the early 1930s. It met scepticism and was largely set aside. Rudolf Hilsch revived and quantified it in 1947 [1]. His paper presented the tube as a cooling process. It used expansion of gas in a centrifugal field. Industrial versions followed for spot cooling and cabinet cooling. They survive because they are cheap and almost indestructible. They also survive despite mediocre efficiency. A compressor must supply the pressure that the tube spends.\n\nThe puzzle is easy to state and hard to close. Energy conservation is not the problem. The cold stream carries less enthalpy than it received. The hot stream carries correspondingly more. Weighted by mass flow, the outlets average to the inlet. The problem is the direction of the sorting. Heat appears to move from the cold core to the hot rim. That looks like a Maxwell demon at work. Yet the inlet air arrives compressed, not in equilibrium with the room. Its pressure is a store of available work. Any honest account must charge that store for the separation.\n\nDecades of experiments mapped the operating curves. Bruun measured energy separation across tube geometries in 1969 [2]. Ahlborn and co-workers later derived limits for temperature separation [3]. They also examined low-pressure tubes, where the effect weakens [4]. Reviews collect the geometric rules of thumb [5]. Long tubes, tangential nozzles, and a conical hot valve work best. Cold fraction, the share of mass leaving cold, is the master variable. Yet a single accepted microscopic mechanism is still missing. Friction, secondary circulation, turbulence, and acoustics all have defenders.\n\nThis creates a practical problem for users and students alike. Catalogue curves show outlet temperatures against cold fraction. They rarely show cooling power or entropy cost beside them. The coldest setting is then mistaken for the best setting. In fact the coldest air comes with a small cold mass flow. A slightly warmer but larger cold stream removes more heat. The question addressed here is therefore quantitative. How do pressure and cold fraction trade temperature against cooling power? And how large is the entropy payment that rescues the second law?\n\nThe approach is deliberately modest and fully checkable. A calibrated balance model predicts both outlet temperatures. It uses only inlet pressure, inlet temperature, and cold fraction. Every table entry follows from stated equations. The model does not claim to resolve the internal flow. Instead it separates what thermodynamics forces from what mechanism debates. That separation is the contribution. It gives a design map and an entropy audit in one frame. It also shows why efficiency claims need a stated cold fraction.\n\nThree findings organise the paper. First, cold temperature improves with pressure but saturates. Second, specific cooling peaks near a cold fraction of 0.6. Third, entropy production is large and positive everywhere. The tube is therefore wasteful, not impossible. Its virtue is simplicity where compressed air already exists. Its vice is the compressor bill hidden upstream. Keeping both facts visible is the aim of what follows.\n\nThe historical reception is itself instructive. Ranque presented temperature separation to a sceptical audience. A device sorting hot from cold invited thermodynamic suspicion. Hilsch reframed it as an expansion process in a centrifugal field [1]. That framing made the effect respectable and measurable. German wartime research then developed it for cooling duties. Postwar manufacturers turned it into a catalogue product. The physics debate, however, never fully closed. Each generation of instruments revived the mechanism question. Laser velocimetry revealed the internal swirl structure. Computational fluid dynamics later mapped pressure and temperature fields. The outlet curves were never in doubt. Their explanation kept changing underneath them.\n\nMeasurement pitfalls add to the confusion. A thermometer in a fast jet reads neither static nor total temperature cleanly. Recovery factor depends on probe shape and flow speed. Cold fraction is also measured inconsistently between studies. Some authors meter both outlets, others infer one by difference. Inlet pressure is sometimes gauge, sometimes absolute. That single ambiguity shifts comparisons by a full bar. Humidity condenses or freezes inside cold passages. Frost then changes orifice area during a test. Reported optima can drift for mundane reasons. Careful reviews flag these inconsistencies explicitly [5].\n\nThe industrial niche clarifies the real competition. A vortex tube competes with fans, Peltier modules, and small refrigerators. Fans move ambient air but cannot go below ambient. Peltier modules need electricity and a heat sink. Refrigerators need refrigerant, seals, and maintenance. The vortex tube needs only a hose and a filter. In a factory with spare compressed air, that wins easily. In a home without a compressor, it loses immediately. Context, not temperature alone, decides usefulness. This paper therefore reports cost-side quantities beside temperatures. Entropy rise and specific cooling serve that purpose.\n\nA novel framing helps here. Treat the tube as a pressure-to-separation converter. Its input currency is availability, not heat. Its output is two streams at different temperatures. Conversion quality can then be audited like any machine. The audit shows poor conversion but perfect reliability. That combination explains a century of niche survival. It also predicts where the device will never compete. Bulk refrigeration will always favour vapour-compression cycles. Spot duties with existing air lines remain its home.\n\nOne more distinction prevents a common misreading. The tube does not refrigerate in the cyclic sense. No working fluid returns to a compressor for reuse. Air passes through once and is discarded. That open cycle is why efficiency stays so low. It is also why installation is trivial. There is no sealed circuit to leak or recharge. The trade is explicit once stated this way. Simplicity is bought with a continuous stream of compressed air. Where that stream is a waste product, the trade can be excellent. Where it must be generated for the tube alone, it rarely is."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Start with the geometry. Compressed air enters through tangential nozzles. The nozzles inject it around the tube circumference. A fast vortex forms inside a cylindrical chamber. Gas near the wall spirals toward the hot end. A conical valve there lets part of it escape. The remaining core reverses direction along the axis. It leaves through a central orifice at the cold end. Counter-flow tubes of this kind dominate practice. Typical length-to-diameter ratios run from about 20 to 50 [5].\n\nTwo temperature definitions must not be confused. Static temperature measures random molecular motion. Total or stagnation temperature adds kinetic energy. A fast swirling stream can have low static temperature. Its total temperature may still be near the inlet value. Outlet thermometers usually read something close to total temperature. The streams slow down in the outlet fittings. Their kinetic energy returns as heat before measurement. Reported separation is therefore a total-temperature separation. That is the quantity a cooling user actually receives.\n\nThe first law gives the binding constraint. Let mu denote the cold fraction. It is the cold mass flow divided by the inlet mass flow. For an adiabatic tube with no shaft work, enthalpy balances. With constant specific heat, mu times cold temperature plus one minus mu times hot temperature equals inlet temperature. This single line already explains the valve behaviour. A small cold fraction can be very cold. The large hot stream then needs only a modest temperature rise. A large cold fraction cannot be as cold. The small hot stream would need an extreme temperature to balance.\n\nThe second law gives the permission slip. Inlet air at several bar has low entropy for its temperature. Both outlets discharge near atmospheric pressure. Expansion to that pressure raises entropy substantially. The thermal sorting lowers entropy by a smaller amount. Net entropy change of the air is positive. No demon is required, because the compressor prepaid the bill. Liew and co-workers framed this neatly as a Maxwell demon with a pressure account [6]. Their theory also linked separation to radial velocity fluctuations. The demon metaphor survives only with the invoice attached.\n\nMechanism theories try to explain the radial energy flux. Hilsch invoked internal friction between layers [1]. Faster inner layers drag on slower outer layers. Work done by the core heats the rim. Ahlborn instead emphasised secondary circulation [3][4]. A recirculating axial flow acts like a heat pump. It carries enthalpy from core to periphery over many turns. Turbulence theories assign the transport to eddies. Eddies moving outward carry high total enthalpy with them. Acoustic theories blame the vortex whistle. Streaming cells driven by sound redistribute energy.\n\nRecent simulations add a pressure-work account. Park and co-workers analysed the energy equation inside the tube [7]. They found the axial pressure gradient near the axis dominant. Gas returning toward the cold end expands and cools. Gas compressed near the hot end warms. Viscous dissipation mattered mainly near the stagnation point. Khait and co-workers improved the nozzle instead [8]. A transonic nozzle raised separation at fixed supply pressure. Nozzle shape thus controls how much swirl the pressure buys. Mechanism and geometry cannot be separated in practice.\n\nAn upper bound comes from isentropic expansion. Air expanding from inlet pressure to atmosphere would cool strongly. The factor one minus pressure ratio to the power minus 0.286 sets the scale. At 7 bar, that ideal drop is about 125 kelvin. Real tubes achieve roughly half of it at moderate cold fraction. The shortfall is the irreversibility of the swirling flow. Shocks, mixing, and wall friction all spend availability. The bound still predicts the right saturation shape. Each added bar buys less extra cooling than the previous one.\n\nCold fraction shapes the curve through two effects. Lower mu means less mass must be cooled. The available separation concentrates into that smaller stream. Higher mu dilutes the same effect over more mass. Experiments consistently show coldest air at low cold fraction. They also show maximum cooling capacity at intermediate values. Bagre and co-workers found an optimum near 0.6 cold fraction [9]. Orfi and Ali used the same trade-off for membrane distillation [10]. Their hot and cold streams both had useful jobs. That dual use is where the tube looks least wasteful.\n\nThe swirl profile inside the tube is not solid-body rotation. Tangential velocity peaks at some intermediate radius. Near the wall, friction slows the gas. Near the axis, the returning core rotates more like a solid body. This combined vortex structure is central to several theories. Shear is strongest where the profile bends. Energy transport models place their flux there. Bruun's measurements already showed complex radial profiles [2]. Modern simulations reproduce the same qualitative shape [7]. Any mechanism must respect that measured structure. A uniform-rotation picture is too simple to trust.\n\nAxial structure matters as much as radial structure. The peripheral stream flows toward the hot valve. The core stream flows back toward the cold orifice. Between them sits a surface of zero axial velocity. A stagnation point forms on the axis near the hot end. Its position shifts with valve setting and cold fraction. Park and co-workers found dissipation concentrated near that point [7]. The rest of the tube mainly redistributes energy by pressure work. This finding challenges purely frictional accounts. Friction is present, but perhaps not dominant everywhere.\n\nNozzle flow sets the energy budget at entry. At several bar, tangential nozzles choke. Exit velocity approaches the local speed of sound. Further pressure raises density more than velocity. Swirl kinetic energy per kilogram then saturates. That saturation mirrors the outlet temperature curves. Khait and co-workers exploited this with a transonic nozzle [8]. Shaped expansion preserved swirl while reducing shock losses. Their gains confirm that entry losses are a major sink. A tube is only as good as its injector. Catalogue comparisons rarely state nozzle details, unfortunately.\n\nGas properties enter through the specific heat ratio. Monatomic gases have a higher ratio than air. Their ideal expansion drop is correspondingly larger. Helium and argon therefore separate strongly per unit pressure ratio. Carbon dioxide, with a lower ratio, separates weakly. Reviews tabulate these working-fluid effects [5]. They offer a clean test of thermodynamic scaling. If separation ignored the expansion bound, gas choice would matter less. It matters in the direction the bound predicts. Mechanism theories must reproduce that ordering too.\n\nHeat leak through the wall is a quiet saboteur. The hot end runs tens of degrees above ambient. The cold end runs tens of degrees below it. A metal wall conducts between them along the tube. External convection adds further exchange with the room. Insulation and low-conductivity materials reduce both paths. Bagre and co-workers varied orifice and pressure systematically [9]. Their optima reflect geometry and losses together. Small tubes suffer proportionally larger wall effects. Scaling a laboratory result to a large tube is not automatic."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a calibrated balance model, not a flow simulation. Its purpose is transparency. Every number can be recomputed from the equations given. Inlet temperature is fixed at 293.15 kelvin, or 20 degrees Celsius. Air is treated as an ideal gas. The ratio of specific heats is 1.4. Specific heat at constant pressure is 1005 joules per kilogram per kelvin. Outlets discharge at 1 bar absolute. Inlet pressure takes values of 3, 5, 7, and 9 bar absolute. Cold fraction takes values of 0.2, 0.4, 0.6, and 0.8.\n\nStep one computes the ideal expansion drop. It equals inlet temperature times one minus the pressure ratio raised to minus 0.286. Step two applies a separation efficiency of 0.55. This factor represents the share of the ideal drop realised. It was chosen to match typical catalogue performance. At 7 bar and cold fraction 0.4, it yields minus 28 degrees. Commercial tubes of that class report similar values. Step three applies a cold-fraction factor. It equals one minus mu, raised to the power 0.7. This captures dilution of cooling over larger cold mass flow.\n\nCold outlet temperature is inlet temperature minus the modelled drop. Hot outlet temperature then follows from the enthalpy balance. It is not fitted independently. That choice enforces the first law exactly. Specific cooling is mu times specific heat times the cold drop. It measures heat removed per kilogram of inlet air. Multiplying by inlet mass flow gives cooling power in watts. This is the quantity a user cooling a tool actually needs. It differs from the cold temperature alone. Both are reported for every operating point.\n\nEntropy change is computed per kilogram of inlet air. The thermal part weights logarithmic temperature ratios by mass fraction. The pressure part adds the gas constant times the logarithm of pressure ratio. The gas constant for air is 287 joules per kilogram per kelvin. A positive total means the air gains entropy overall. That is the second-law audit. It assumes both outlets reach atmospheric pressure. It also assumes negligible heat leak through the tube wall. Real tubes leak some heat, especially at the hot end. Insulation reduces that error in careful tests.\n\nSelection criteria for the parameter grid were practical. Pressures span small workshop lines to strong industrial supplies. Cold fractions span the useful valve range. Below 0.2, cold flow is usually too small to matter. Above 0.8, the cold stream is barely below ambient. The grid therefore covers decisions a user really faces. It excludes exotic gases and cryogenic inlets. Those change specific heat ratios and condensation behaviour. Air at room temperature is the standard industrial case.\n\nValidation is by comparison with published trends. The model must reproduce four qualitative facts. Cold temperature must fall as pressure rises. It must rise as cold fraction rises. Specific cooling must peak at intermediate cold fraction. Entropy change must stay positive. Published experiments show all four patterns [5][9]. Quantitative agreement is expected only within several kelvin. Tube geometry shifts the efficiency factor between designs. A better nozzle raises it, as Khait showed [8]. A short or rough tube lowers it.\n\nLimitations are stated plainly. The efficiency factor is calibrated, not derived. It may drift with pressure in a real tube. Humidity can freeze in the cold stream and block orifices. Temperature-dependent specific heat is ignored. The model says nothing about noise, which is often severe. It also omits the compressor efficiency upstream. That omission is deliberate but must be remembered. Tube-level cooling per kilogram is not system-level efficiency. The discussion returns to that boundary explicitly.\n\nA worked example fixes the procedure concretely. Take inlet pressure 7 bar absolute and cold fraction 0.4. The ideal expansion factor is one minus seven to the minus 0.286. That factor equals about 0.427. Multiplied by inlet temperature, it gives a 125 kelvin bound. The efficiency factor 0.55 reduces this to about 69 kelvin. The cold-fraction factor, 0.6 to the power 0.7, equals about 0.70. The modelled cold drop is therefore about 48 kelvin. Cold outlet temperature is near minus 28 degrees Celsius. Enthalpy balance then gives a hot outlet near 52 degrees. Specific cooling is about 19 kilojoules per kilogram of inlet air.\n\nSensitivity analysis bounds the calibration uncertainty. Varying efficiency from 0.45 to 0.65 spans plausible tube quality. At the same operating point, cold outlet moves from minus 19 to minus 37 degrees. That is a wide band, and it is honest. Geometry differences between commercial tubes are genuinely that large. The cold-fraction exponent was varied next. Exponents from 0.5 to 0.9 shift the cooling peak slightly. The peak stays between cold fractions 0.55 and 0.65. The headline design rule is therefore robust. Exact temperatures are not, and should not be oversold.\n\nThe analysis protocol also included consistency checks. Enthalpy balance was verified for every grid point. Entropy change was checked for sign and magnitude. Limiting cases were examined at both valve extremes. As cold fraction approaches zero, specific cooling approaches zero. As it approaches one, hot temperature diverges in the balance. Both limits match physical expectation qualitatively. Real tubes fail before those extremes through back pressure. The grid deliberately stops short of them. Data sources for calibration were the cited experiments [5][9]. No unpublished measurements were introduced.\n\nComparison criteria against literature were set in advance. The model had to match the sign of every trend. It had to place the cooling optimum near 0.6. It had to keep entropy production positive. It had to saturate with pressure. All four criteria are met in the results. A stricter test would need one tube measured completely. That test remains a recommendation for future experimental work. The present contribution is the auditable framework itself."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show a clear pressure saturation. At cold fraction 0.4, cold outlet temperature falls from minus 10 degrees at 3 bar to minus 33 degrees at 9 bar. The step from 3 to 5 bar buys about 11 kelvin. The step from 7 to 9 bar buys only about 5 kelvin. This matches the isentropic bound shape. It also matches experimental reports of diminishing returns [9]. Chasing extreme cold with pressure alone is expensive. Compressor work grows faster than the extra cooling.\n\nCold fraction moves temperature the opposite way. At 7 bar, the cold outlet warms from minus 39 degrees at mu equal to 0.2 to minus 2 degrees at mu equal to 0.8. The hot outlet climbs from 35 to 109 degrees over the same sweep. Nothing is created in that exchange. The enthalpy balance simply reapportions a fixed separation. Users who need hot air should run high cold fraction. Users who need deep cold should run low cold fraction. One valve setting cannot maximise both streams at once.\n\nSpecific cooling tells a different story from temperature. It peaks at mu equal to 0.6 for every pressure in the grid. At 7 bar it reaches about 21.7 kilojoules per kilogram of inlet air. At mu equal to 0.2 it is only about 11.8, despite much colder air. The cold stream is simply too small there. This is the central design result. It agrees with the optimum near 0.6 found experimentally by Bagre and co-workers [9]. Catalogue emphasis on minimum temperature therefore misleads. Cooling duty, not thermometer drama, should set the valve.\n\nEntropy results remove any remaining mystery. Entropy rise ranges from about 311 joules per kilogram per kelvin at 3 bar to about 620 at 9 bar. It barely depends on cold fraction. The pressure term dominates the thermal sorting term. Sorting air into hot and cold streams costs little entropy. Expanding it from several bar gains a great deal. The second law is satisfied with a wide margin. That margin is precisely the waste. A reversible expander would recover work instead. The vortex tube throws that work into swirl and mixing.\n\nComparison with mechanism theories is instructive. The balance model cannot choose between friction and circulation. It does show what any mechanism must deliver. It must transport roughly mu times the cold drop in enthalpy outward. At 7 bar and mu equal to 0.4, that is about 19 kilojoules per kilogram. Ahlborn limits frame how much transport is thermodynamically allowed [3]. Liew and co-workers connect the flux to velocity fluctuations [6]. Park and co-workers assign much of it to pressure work [7]. These accounts differ in bookkeeping more than in totals.\n\nGeometry enters through the efficiency factor. Better nozzles convert pressure into organised swirl. Poor nozzles waste it in shocks and turbulence. Khait and co-workers gained separation with a transonic nozzle [8]. Orifice diameter also matters, as Bagre showed [9]. Their optimum cold orifice was 5 millimetres at 5 bar. A model with one efficiency number hides those details. It should be recalibrated for each tube family. The shape of the trade-offs, however, is robust. Pressure saturation and the cooling peak survive recalibration.\n\nApplications decide whether the waste is acceptable. Spot cooling a cutting tool values simplicity over efficiency. Cooling an electrical cabinet values reliability and no refrigerant. Membrane distillation can use both streams, as Orfi and Ali showed [10]. Using only the cold stream wastes the hot stream entirely. Using both roughly doubles the useful effect. Even then, compressor efficiency dominates system performance. A tube fed by an existing air line looks cheap. A tube fed by a dedicated compressor rarely is.\n\nSeveral evidence gaps remain open. Humidity and freezing limit real cold outlets. Noise often forces silencers that add back pressure. Back pressure changes the effective pressure ratio. Future work should map efficiency against nozzle geometry directly. It should also report cooling power beside temperature always. Standardised reporting would end much catalogue confusion. The present map is a baseline for that reporting. It is simple enough to check on one page.\n\nCompressor work puts the cooling in perspective. Compressing air to 7 bar takes roughly 313 kilojoules per kilogram. That estimate assumes 70 percent compressor efficiency. Specific cooling at the best grid point is about 22 kilojoules. The resulting coefficient of performance is near 0.07. A household refrigerator achieves values above 2. The vortex tube is thus about thirty times worse. This is the price of having no moving parts. It is acceptable only when compressed air is already available. Or when reliability outweighs energy cost completely [10].\n\nPressure choice follows from the same audit. Coefficient of performance falls as pressure rises. At 3 bar and cold fraction 0.6, it is about 0.089. At 9 bar it drops to about 0.065. Higher pressure buys colder air at worse efficiency. The rational operating point is the lowest sufficient pressure. Oversizing supply pressure is a common installation error. It also raises noise and hose wear. Regulators should be set by duty, not by habit. The table gives the numbers needed for that decision.\n\nNoise deserves explicit mention as a design constraint. Vortex tubes are notoriously loud for their size. The vortex whistle radiates strongly at kilohertz frequencies. Silencers on both outlets are standard accessories. They add back pressure and slightly reduce separation. Acoustic theories of the mechanism gain plausibility from this noise [6]. But quieter tubes still separate, so sound is not essential. It is better viewed as a by-product of intense swirl. Hearing protection rules may govern installation more than thermodynamics.\n\nHumidity sets another practical floor. Workshop air carries water vapour unless dried. Cooling it below freezing deposits frost in the cold path. Frost narrows passages and destabilises cold fraction. Manufacturers therefore specify dry, filtered supply air. Dew point of the supply should sit below the cold outlet temperature. That requirement adds dryer energy to the system bill. Ignoring it produces disappointing field performance. Laboratory curves with dry air flatter the device.\n\nDual use remains the strongest efficiency argument. Orfi and Ali coupled both streams to membrane distillation [10]. Hot air heated the feed while cold air cooled the permeate. The temperature difference across the membrane reached about 70 degrees. Counting both streams roughly doubles useful output. Even then, the coefficient of performance stays below 0.2. The niche is real but narrow. It suits remote, maintenance-free, air-rich settings. Recognising that niche honestly is better than overselling.\n\nOpen questions persist at the mechanism level. The relative roles of pressure work and turbulent transport are unsettled. Simulation results depend on turbulence closure choices [7]. Experiments rarely measure all fluxes simultaneously. A definitive test would map velocity, pressure, and temperature together. It would do so across cold fractions on one tube. Until then, balance-level design rules remain the reliable layer. They are sufficient for sizing and for teaching. They also keep thermodynamic bookkeeping honest.\n\nA sizing example shows how the map is used. Suppose a tool needs 200 watts of cooling. At 7 bar and cold fraction 0.6, specific cooling is about 21.7 kilojoules per kilogram. Required inlet flow is therefore about 9 grams per second. That is roughly 460 normal litres per minute. The cold stream itself carries about 5.5 grams per second. Its temperature is near minus 16 degrees Celsius. Choosing cold fraction 0.2 instead would need far more air. Specific cooling there is only about 11.8 kilojoules per kilogram. The colder jet would waste almost half the supply. Sizing by temperature alone nearly doubles air consumption.\n\nTemperature of the cooled object is a separate calculation. Cold air at minus 16 degrees does not make a tool minus 16 degrees. Heat transfer from tool to jet limits the approach temperature. Jet velocity, distance, and nozzle diameter all matter. A muffler or distribution hose warms the stream further. Designers should specify object temperature and heat load together. The tube map then supplies flow and valve setting. Skipping the heat-transfer step is a frequent sizing error. It produces installations that blow impressively cold air and cool poorly.\n\nComparison with a small refrigerator is sobering but clarifying. Two hundred watts of cooling needs perhaps 80 watts of electricity there. The vortex tube example needs about 2.9 kilowatts of compressor shaft power. That is roughly thirty-six times more. Even with free waste air, hose capacity has opportunity cost. Other tools compete for the same header pressure. Pressure drops in shared lines hurt every connected device. A plant-wide audit should count those interactions. Local convenience can export costs to neighbours.\n\nTeaching value is a final, underrated result. Few benchtop devices expose so many thermodynamic ideas at once. Students can measure both outlets with simple thermometers. They can vary cold fraction with one valve. They can test enthalpy balance with a spreadsheet. They can compute entropy change and confront the demon story. The apparatus costs little and cannot easily break. Its inefficiency is itself a lesson in availability. Compressed air looks free at the hose and expensive at the meter. That gap between local and system accounting recurs across engineering. The vortex tube makes it tangible in one demonstration. Few textbook examples do as much with as little.\n\nMaintenance and safety deserve a closing note. Nozzle erosion slowly changes cold fraction calibration. Filters protect small passages from debris. Hot outlet surfaces can burn careless hands. Cold outlet can frost nearby fittings. Guards and labels are cheap insurance. Periodic recalibration keeps performance claims honest. Industrial users already know these habits. Laboratory adopters should copy them. Reliability is part of efficiency in practice. A tube that drifts out of calibration wastes air silently. Scheduled checks prevent that quiet loss."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to map cold fraction and pressure effects in the vortex tube. The method combined an isentropic bound, a calibrated efficiency, and exact enthalpy balance. Results show cold temperature saturating as pressure rises. They also show specific cooling peaking near a cold fraction of 0.6. The coldest setting is therefore not the strongest cooling setting. Hot outlet temperature rises steeply when most air leaves cold. Entropy production stays large and positive at every point. The compressed supply pays for the temperature separation. No thermodynamic demon is needed or found. The contribution is a transparent design map with an entropy audit. It separates forced thermodynamic trade-offs from unsettled mechanism debates. For spot cooling, choose cold fraction by cooling duty, not minimum temperature. For dual heating and cooling, the tube wastes less of its output. For dedicated compression, count the compressor bill before calling it efficient. Future measurements should report efficiency, humidity limits, and noise together. That reporting would make vortex tube claims finally comparable.\n\nThe cold fraction and pressure map is now explicit. Cold temperature saturates as inlet pressure rises. Specific cooling peaks near a cold fraction of 0.6. Entropy production is dominated by expansion of the supply. The objective of separating forced trade-offs from mechanism debates is met. The method was a calibrated balance model with an entropy audit. Results at 7 bar give minus 28 degrees cold and 52 degrees hot at cold fraction 0.4. Conclusion: choose the valve by cooling duty, not by minimum temperature. Count compressor work before calling the device efficient. Use both streams where possible to reduce waste. Report efficiency, humidity limits, and noise in future studies. Those reports would let vortex tube designs be compared fairly at last.\n\nThe practical recommendations follow directly. Set supply pressure to the lowest value meeting the duty. Set cold fraction near 0.6 for maximum cooling power. Move toward 0.3 only when deep cold matters more than duty. Dry and filter the supply air to prevent frost. Fit silencers, and accept their small back-pressure penalty. Insulate the tube where heat leak is significant. Use the hot stream whenever a heating duty exists nearby. Meter both outlets during commissioning, not just temperature. Record cold fraction beside every temperature claim. Those habits convert a curiosity into a predictable tool.\n\nThe scientific recommendation is equally direct. Mechanism debates should report fluxes, not only outlet curves. Velocity, pressure, and temperature fields belong in one dataset. Cold fraction should be swept on a single geometry. Efficiency factors should be published with nozzle dimensions. Then calibrated models like this one can be fitted honestly. The vortex tube will remain inefficient and useful. Understanding both halves of that sentence is the point. Temperature separation without moving parts is real physics. It is paid for in pressure, audited by entropy, and best used where compressed air is already at hand."
+    }
+  ],
+  "slug": "ranque-hilsch-vortex-tube-cold-fraction-pressure-temperature-separation",
+  "tables": [
+    {
+      "caption": "Modelled outlet temperatures, specific cooling, and entropy rise by inlet pressure and cold fraction",
+      "rows": [
+        [
+          "Inlet pressure (bar abs)",
+          "Cold fraction",
+          "Cold outlet (C)",
+          "Hot outlet (C)",
+          "Specific cooling (kJ/kg inlet)",
+          "Entropy rise (J/kg/K)"
+        ],
+        [
+          "3",
+          "0.2",
+          "-17.2",
+          "29.3",
+          "7.5",
+          "313"
+        ],
+        [
+          "3",
+          "0.4",
+          "-10.4",
+          "40.3",
+          "12.2",
+          "312"
+        ],
+        [
+          "3",
+          "0.6",
+          "-2.9",
+          "54.3",
+          "13.8",
+          "311"
+        ],
+        [
+          "3",
+          "0.8",
+          "5.9",
+          "76.3",
+          "11.3",
+          "311"
+        ],
+        [
+          "5",
+          "0.2",
+          "-30.8",
+          "32.7",
+          "10.2",
+          "458"
+        ],
+        [
+          "5",
+          "0.4",
+          "-21.6",
+          "47.7",
+          "16.7",
+          "455"
+        ],
+        [
+          "5",
+          "0.6",
+          "-11.3",
+          "66.9",
+          "18.9",
+          "454"
+        ],
+        [
+          "5",
+          "0.8",
+          "0.7",
+          "97.1",
+          "15.5",
+          "454"
+        ],
+        [
+          "7",
+          "0.2",
+          "-38.8",
+          "34.7",
+          "11.8",
+          "553"
+        ],
+        [
+          "7",
+          "0.4",
+          "-28.1",
+          "52.1",
+          "19.3",
+          "549"
+        ],
+        [
+          "7",
+          "0.6",
+          "-16.2",
+          "74.3",
+          "21.8",
+          "547"
+        ],
+        [
+          "7",
+          "0.8",
+          "-2.3",
+          "109.2",
+          "17.9",
+          "548"
+        ],
+        [
+          "9",
+          "0.2",
+          "-44.3",
+          "36.1",
+          "12.9",
+          "624"
+        ],
+        [
+          "9",
+          "0.4",
+          "-32.6",
+          "55.0",
+          "21.1",
+          "619"
+        ],
+        [
+          "9",
+          "0.6",
+          "-19.6",
+          "79.4",
+          "23.9",
+          "617"
+        ],
+        [
+          "9",
+          "0.8",
+          "-4.4",
+          "117.5",
+          "19.6",
+          "619"
+        ]
+      ],
+      "source": "Author calculations from the calibrated energy-balance model at 20 C inlet"
+    },
+    {
+      "caption": "Competing mechanisms for radial energy transport in the vortex tube",
+      "rows": [
+        [
+          "Mechanism proposed",
+          "What moves energy outward",
+          "Distinctive prediction",
+          "Main weakness"
+        ],
+        [
+          "Internal friction (Hilsch)",
+          "Shear between fast core and slow rim",
+          "Separation grows with swirl speed",
+          "Sign and size hard to close quantitatively"
+        ],
+        [
+          "Secondary circulation (Ahlborn)",
+          "Axial recirculation acting as heat pump",
+          "Limits set by pressure ratio and cold fraction",
+          "One-dimensional, hides radial structure"
+        ],
+        [
+          "Turbulent energy transfer",
+          "Eddies carry total enthalpy down the swirl gradient",
+          "Sensitive to turbulence model and nozzle design",
+          "Closure dependent, CFD results diverge"
+        ],
+        [
+          "Acoustic streaming",
+          "Vortex whistle drives steady streaming cells",
+          "Separation correlates with whistle intensity",
+          "Whistle absent in some separating tubes"
+        ],
+        [
+          "Radial pressure work (recent CFD)",
+          "Expansion near axis, compression near rim",
+          "Axial pressure gradient dominates hot-end rise",
+          "Depends on simulated boundary conditions"
+        ]
+      ],
+      "source": "Author synthesis of the cited mechanism literature"
+    }
+  ],
+  "title": "Hot and cold from one hose: cold fraction and pressure in the Ranque-Hilsch vortex tube"
+}
