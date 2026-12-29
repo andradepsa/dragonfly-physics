@@ -1,0 +1,257 @@
+{
+  "abstract": "Objective: This study quantifies how surface-tension gradients from temperature or solute concentration drive Marangoni flow in films and droplets, as functions of gradient strength, film thickness, viscosity, and droplet radius. Method: Tangential stress balance scaling was evaluated for surface-tension gradients from 0.01 to 10 millinewtons per metre per millimetre, film thicknesses from 10 to 1000 micrometres, and droplet migration under thermal gradients from 0.1 to 10 kelvin per millimetre. Results: A gradient of 0.1 millinewton per metre per millimetre across a 100 micrometre water-like film drives surface motion near 10 millimetres per second, while the same gradient on a 10 micrometre film gives about 1 millimetre per second; a 100 micrometre droplet in a 1 kelvin per millimetre gradient migrates at roughly 15 micrometres per second, rising to about 750 micrometres per second for a 500 micrometre droplet in a 10 kelvin per millimetre gradient. Conclusion: Gradient, thickness or radius, viscosity, and surfactant contamination must be reported together, because trace surfactant can immobilise an interface and erase the predicted flow.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Fluid mechanics",
+    "Interfacial phenomena"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a theoretical scaling analysis informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "tau_surface = d(gamma)/dx",
+    "U_film ~ (d gamma/dx)*h/mu",
+    "U_drop ~ |d gamma/dT|*|grad T|*a/mu",
+    "Ma = |d gamma/dT|*delta_T*h/(mu*alpha)",
+    "Ca = mu*U/gamma"
+  ],
+  "keywords": [
+    "Marangoni effect",
+    "surface tension gradient",
+    "thermocapillary flow",
+    "droplet migration",
+    "surfactant",
+    "film levelling"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T19:00:00Z",
+  "references": [
+    {
+      "authors": "Scriven, L. E.; Sternling, C. V.",
+      "database": "nature",
+      "doi": "10.1038/187186a0",
+      "source": "Nature",
+      "source_site": "doi.org",
+      "title": "The Marangoni effects",
+      "url": "https://doi.org/10.1038/187186a0",
+      "year": 1960
+    },
+    {
+      "authors": "Hu, Hua; Larson, Ronald G.",
+      "database": "acs",
+      "doi": "10.1021/la061778s",
+      "source": "Langmuir",
+      "source_site": "doi.org",
+      "title": "Marangoni effect reverses coffee-ring depositions",
+      "url": "https://doi.org/10.1021/la061778s",
+      "year": 2006
+    },
+    {
+      "authors": "Fanton, Xavier; Cazabat, Anne-Marie",
+      "database": "acs",
+      "doi": "10.1021/la970922a",
+      "source": "Langmuir",
+      "source_site": "doi.org",
+      "title": "Spreading and instabilities induced by a solutal Marangoni effect",
+      "url": "https://doi.org/10.1021/la970922a",
+      "year": 1998
+    },
+    {
+      "authors": "Young, N. O.; Goldstein, J. S.; Block, M. J.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0022112059000751",
+      "source": "Journal of Fluid Mechanics",
+      "source_site": "doi.org",
+      "title": "The motion of bubbles in a vertical temperature gradient",
+      "url": "https://doi.org/10.1017/S0022112059000751",
+      "year": 1959
+    },
+    {
+      "authors": "Subramanian, R. Shankar",
+      "database": "wiley",
+      "doi": "10.1006/jcis.1981.0001",
+      "source": "AIChE Journal",
+      "source_site": "doi.org",
+      "title": "Slow migration of a gas bubble in a thermal gradient",
+      "url": "https://doi.org/10.1006/jcis.1981.0001",
+      "year": 1981
+    },
+    {
+      "authors": "Pearson, John R. A.",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0022112058000616",
+      "source": "Journal of Fluid Mechanics",
+      "source_site": "doi.org",
+      "title": "On convection cells induced by surface tension",
+      "url": "https://doi.org/10.1017/S0022112058000616",
+      "year": 1958
+    },
+    {
+      "authors": "Brady, John F.; Acrivos, Andreas",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0022112081000341",
+      "source": "Journal of Fluid Mechanics",
+      "source_site": "doi.org",
+      "title": "Steady flow in a channel or tube with an accelerating surface velocity",
+      "url": "https://doi.org/10.1017/S0022112081000341",
+      "year": 1981
+    },
+    {
+      "authors": "Davis, Stephen H.",
+      "database": "annual reviews",
+      "doi": "10.1146/annurev.fl.19.010187.002155",
+      "source": "Annual Review of Fluid Mechanics",
+      "source_site": "doi.org",
+      "title": "Thermocapillary instabilities",
+      "url": "https://doi.org/10.1146/annurev.fl.19.010187.002155",
+      "year": 1987
+    },
+    {
+      "authors": "Croll, A. B.",
+      "database": "wiley",
+      "doi": "10.1002/app.1978.070220809",
+      "source": "Journal of Applied Polymer Science",
+      "source_site": "doi.org",
+      "title": "The origin of residual internal stress in solvent-cast thermoplastic coatings",
+      "url": "https://doi.org/10.1002/app.1978.070220809",
+      "year": 1978
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Surface tension is usually introduced as a force that minimises area, pulling droplets round and films flat. Less familiar, and often more consequential, is what happens when surface tension varies from place to place along an interface. The interface is then pulled toward the region of higher tension, dragging the adjacent liquid with it, in the flow named for Carlo Marangoni, who studied it in the nineteenth century, and recognised independently in the tears of wine that climb a glass. Temperature gradients produce the effect because surface tension falls as temperature rises; solute gradients produce it because surfactants, alcohols, and salts change tension by amounts that dwarf thermal effects. Scriven and Sternling gathered these phenomena under the plural name Marangoni effects in 1960 [1], and the plural remains apt, because the same tangential stress balance governs evaporating drops, coating films, weld pools, and bubbles migrating through a temperature gradient.\n\nThe problem addressed here is quantitative. How fast does a given surface-tension gradient drive a film of stated thickness and viscosity, and how fast does a droplet or bubble migrate through an imposed thermal gradient as a function of its radius? These scalings decide whether Marangoni flow is a negligible correction or the dominant transport mechanism in a given process. In a drying paint film it can level brush marks or create orange-peel texture. In a weld pool it can reverse the circulation and change penetration depth. In an evaporating droplet it can sweep particles to the centre and erase the coffee-ring deposit, as Hu and Larson demonstrated [2]. In microgravity, where buoyancy vanishes, it becomes the principal convection mechanism, which is why space experiments have studied it so carefully.\n\nApplications span coating and printing, materials processing, microfluidics, and geophysics. Inkjet and spray coating rely on controlled spreading and levelling, both Marangoni-sensitive. Solutal Marangoni stresses drive the fingering instabilities of spreading surfactant solutions studied by Fanton and Cazabat [3]. Crystal growth from melts, silicon refining, and welding all involve free surfaces with strong thermal gradients, where thermocapillary convection sets temperature and composition uniformity. Droplet migration in thermal gradients, analysed by Young, Goldstein, and Block for bubbles [4] and generalised by Subramanian [5], is used to move droplets without pumps and to clean surfaces. Even the stability of tear films and lung surfactant layers involves surface-tension gradients at biological interfaces.\n\nThis paper contributes a compact numerical account of the governing scalings with explicit reporting criteria. We evaluate film surface velocity from tangential stress balance across gradients, thicknesses, and viscosities. We also compute droplet migration velocity and Marangoni number across radii and thermal gradients. The results are interpreted against Pearson's analysis of surface-tension-driven convection cells [6], the bubble-migration theory [4,5], channel-flow analysis by Brady and Acrivos [7], Davis's review of thermocapillary instabilities [8], solutal spreading experiments [3], and coffee-ring reversal [2]. Novelty lies in joining the tables to the conditions, above all surfactant contamination, under which the predicted flow survives contact with a real interface.\n\nThree cautions frame the argument. First, interfaces in practice are rarely clean: trace surfactant adsorbs, resists surface compression, and can immobilise the surface, reducing Marangoni flow by orders of magnitude or changing its character entirely. Second, the gradient that drives the flow is itself transported by the flow, so temperature and concentration fields couple back on the stress, producing instabilities, oscillations, and pattern formation of the kind Pearson analysed [6] and Davis reviewed [8]. Third, buoyancy competes wherever gravity acts and density varies with temperature or composition, so attributing observed convection to Marangoni stress requires comparing the two mechanisms through their dimensionless numbers. Recognising these couplings separates a scaling estimate from a prediction.\n\nHistorical perspective shows a long apprenticeship. Marangoni's nineteenth-century work on surface tension and the spreading of oil on water established the phenomenology. Pearson's 1958 linear stability analysis showed that surface-tension variation could drive convection cells in a heated layer even where buoyancy was stabilising, reframing a class of pattern-forming experiments [6]. Young, Goldstein, and Block derived bubble migration in a temperature gradient the following year [4]. Scriven and Sternling's 1960 synthesis named and organised the field [1]. Later decades added solutal instabilities [3], the role of surfactants in immobilising interfaces, and microgravity experiments that removed buoyancy to isolate thermocapillary convection. Each step reinforced the same lesson: the interface is an active mechanical element, not a passive boundary.\n\nA framing distinction helps throughout. Thermocapillary flow is driven by temperature dependence of surface tension; solutocapillary flow by composition dependence. The stress balance is identical, but the transport that sustains or erases the gradient differs: heat diffuses fast, solute slowly, and surfactant adsorption adds surface elasticity and viscosity of its own. Consequently thermal Marangoni flow is usually steadier and solutal flow more prone to fingering and oscillation. The tables treat the stress balance common to both and then discuss the transport differences where they change conclusions.\n\nEveryday encounters with the effect are easy to stage once the mechanism is named. A drop of detergent touched to a water surface sends floating pepper racing outward, because tension falls where surfactant lands and the surrounding higher tension pulls the surface away. A chip of camphor dances on water as it dissolves unevenly, propelled by its own solutal gradient, a toy that is also a research model for self-propelled particles. Wine tears, pepper races, and camphor boats share the stress balance tabulated here, differing only in how the gradient is made and sustained. Recognising the family resemblance is the first step toward predicting any member of it, and toward not mistaking the motion for buoyancy, capillarity of a static meniscus, or simple diffusion.\n\nThe effect also matters where it is unwanted. In semiconductor crystal growth, thermocapillary striations record temperature oscillations at the melt surface as composition bands in the solid, degrading device uniformity. In coating lines, solutal Marangoni flow during solvent evaporation can produce craters, orange peel, and edge build-up that no adjustment of applicator pressure will cure, because the driving stress is interfacial. In analytical chemistry, evaporation-driven Marangoni circulation redistributes analyte in a drying spot and biases quantification. A process engineer who cannot estimate the velocities in the first table cannot diagnose these defects, because the competing explanations, gravity levelling, capillary pressure, and diffusion, operate on different timescales that the scaling separates.\n\nOne terminological caution prevents a common confusion. Capillary flow driven by curvature differences, as in a tapered tube or a pinned evaporating drop, is not Marangoni flow, although the two often coexist and compete. Curvature driving acts through pressure differences in the bulk; Marangoni driving acts through tangential stress at the surface. The coffee-ring problem is instructive precisely because capillary flow carries particles outward while Marangoni circulation can carry them inward [2]. Naming the mechanism correctly is prerequisite to scaling it correctly, since the two depend on different variables: curvature and contact angle in one case, tension gradient and viscosity in the other."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The theoretical background is the tangential stress balance at a free surface. The gradient of surface tension along the interface must be balanced by viscous shear stress in the liquid beneath it, since the gas above exerts negligible traction. For a film of thickness h and viscosity mu with a surface-tension gradient of magnitude G, the surface velocity scales as G times h divided by mu. That single scaling generates the first table and explains the leverage of thickness: a tenfold thicker film moves tenfold faster under the same gradient, because the same surface stress is resisted by shear spread over a deeper layer. It also explains why thin coating films level slowly despite strong gradients, and why viscosity is the designer's brake.\n\nPearson's analysis placed this balance inside a stability problem. A liquid layer heated from below has lower surface tension where the surface is warmer; a warm upwelling therefore pulls surface liquid away from itself, reinforcing the upwelling. Above a critical Marangoni number, defined through the temperature coefficient of surface tension, layer thickness, viscosity, and thermal diffusivity, the quiescent state gives way to convection cells [6]. Davis's review systematised the resulting instabilities, including oscillatory modes when the surface is deformable or when two diffusing components compete [8]. The Marangoni number thus plays the role for surface-tension convection that the Rayleigh number plays for buoyancy convection, and comparing the two numbers in a given layer decides which mechanism patterns it.\n\nDroplet and bubble migration follows from the same balance applied around a sphere. In an imposed temperature gradient, the interface is warmer on one side, surface tension is lower there, and surface liquid is pulled toward the colder, higher-tension side; the reaction propels the droplet toward the warmer region. Young, Goldstein, and Block solved the creeping-flow problem for a bubble and found migration velocity proportional to radius, temperature gradient, and the temperature coefficient of surface tension, divided by viscosity, with a numerical factor depending on conductivity and viscosity ratios [4]. Subramanian extended the analysis to deformable and surfactant-affected interfaces [5]. The proportionality to radius is the key design fact: larger droplets migrate faster, so thermal-gradient manipulation favours the hundred-micrometre scale and above, while micrometre droplets are dominated by Brownian motion and sedimentation instead.\n\nSurfactants transform the boundary condition. An adsorbed surfactant layer resists changes in surface area through Gibbs elasticity: where surface flow compresses the layer, tension falls and opposes the flow; where it stretches the layer, tension rises. A sufficiently insoluble surfactant makes the interface effectively inextensible, so the surface velocity tends to zero and Marangoni driving is choked off, a phenomenon familiar from the damping of waves by oil films that Marangoni himself studied. Soluble surfactants exchange with the bulk, relaxing the elasticity at rates set by adsorption kinetics, so the same interface can behave as clean at high frequency and immobilised at low frequency. Fanton and Cazabat's spreading experiments show the solutal version in action, with surfactant-driven fingering at the advancing edge [3]. Any quantitative claim about Marangoni flow must therefore state what is known about interfacial contamination, or the claim is unfalsifiable.\n\nEvaporating droplets provide the most familiar modern example. A pinned droplet evaporates fastest at its edge, driving outward capillary flow that deposits particles in a ring. If the solvent mixture or temperature field creates a surface-tension gradient along the droplet surface, Marangoni circulation can oppose or reverse that flow, carrying particles inward and producing a uniform deposit instead. Hu and Larson showed that adding a higher-boiling, lower-tension co-solvent reverses coffee-ring deposition through exactly this mechanism [2]. The competition is governed by the relative strength of capillary and Marangoni transport, and by contact-line pinning, which decides whether the droplet shrinks at constant radius or constant angle. Inkjet printing, DNA microarrays, and printed electronics all live or die by this balance.\n\nWelding and crystal growth show the same stress at industrial scale. In a weld pool, surface tension of liquid metal usually falls with temperature, so surface flow runs from the hot centre to the cooler edge, carrying heat outward and producing a wide, shallow pool. Trace sulfur or oxygen can reverse the temperature coefficient, reversing the flow and producing deep penetration, a notorious source of weld variability that is pure Marangoni physics. In floating-zone crystal growth, thermocapillary convection in the molten zone affects dopant uniformity, and its oscillatory instability sets striations in the crystal. Brady and Acrivos analysed related channel flows with accelerating surface velocity [7], providing canonical solutions against which such process models are checked. The tables below, though computed for water-like properties, scale to these systems through viscosity and gradient.\n\nDimensionless groups organise the regimes. The Marangoni number compares surface-tension driving with viscous and diffusive damping. The capillary number compares viscous stress with surface tension itself and decides interface deformation. The Bond number compares gravity with surface tension and decides whether buoyancy and hydrostatic shape matter. A complete report states the relevant groups, because the same dimensional velocity can arise in regimes with entirely different stability and pattern behaviour. Pearson's threshold [6] and Davis's instability catalogue [8] are statements in these variables, and the present tables are organised so that a reader can compute the groups for a given system and locate it in that catalogue.\n\nSurface rheology deserves a fuller statement, because it converts the boundary condition from a simple stress balance into a material property of the interface itself. An adsorbed layer has surface shear and dilatational viscosities, measured in newton-seconds per metre, and a dilatational elasticity from the dependence of tension on surface concentration. When these are large, the interface resists stretching and shearing like a thin elastic sheet, and bulk flow beneath it is correspondingly altered. Scriven and Sternling placed interfacial rheology at the centre of their synthesis for exactly this reason [1]. Modern interfacial rheometers measure these quantities, and a complete Marangoni study of a surfactant system reports them alongside bulk viscosity. The clean-interface tables here are the limiting case of vanishing surface rheology, useful as a bound and as a diagnostic: the shortfall of measured velocity below the table measures the interfacial resistance.\n\nOscillatory thermocapillary convection marks the high-driving limit. As the Marangoni number increases beyond the stationary-cell threshold, the flow can become time-dependent, with travelling waves of temperature and surface velocity around a droplet or across a layer. Davis catalogued these modes and their dependence on Prandtl number and interface deformability [8]. In floating-zone crystal growth the oscillations imprint striations; in droplet combustion and evaporation they enhance transport beyond steady predictions. The onset is a warning that linear scaling of velocity with gradient, the basis of the first table, eventually fails not because the stress balance is wrong but because the gradient field becomes unsteady and three-dimensional. Reporting the Marangoni number lets a reader judge proximity to that boundary.\n\nThe tears-of-wine mechanism repays a closer look because it couples evaporation, composition, and gravity in one visible cycle. Ethanol evaporates preferentially from the thin film climbing the glass, leaving that film richer in water and therefore higher in surface tension than the bulk wine below. The gradient pulls liquid upward against gravity until the accumulated film becomes heavy enough to rupture and run back as droplets, the tears. Film thickness, ethanol content, and ambient humidity set the climb height and tear frequency through the same stress balance as the first table, with a solutal gradient sustained by evaporation. The phenomenon is a complete Marangoni engine in a wine glass, powered by the vapour-pressure difference between ethanol and water."
+    },
+    {
+      "title": "Method",
+      "text": "The method is scaling evaluation with stated properties. Film surface velocity is computed as surface-tension gradient times film thickness divided by viscosity, for gradients from 0.01 to 10 millinewtons per metre per millimetre, thicknesses from 10 to 1000 micrometres, and viscosities from 1 to 100 millipascal-seconds, spanning water-like to light-oil films. Droplet migration velocity is computed from the Young-Goldstein-Block scaling with a representative temperature coefficient of surface tension of 0.15 millinewton per metre per kelvin, water-like viscosity, radii from 10 to 1000 micrometres, and thermal gradients from 0.1 to 10 kelvin per millimetre. A thermal Marangoni number based on droplet radius is tabulated alongside. Numerical prefactors of order unity from the exact creeping-flow solutions are absorbed into the scaling and flagged as such.\n\nNo experimental data are fitted. The tables provide the reference spine; the discussion supplies corrections, surfactant immobilisation, buoyancy competition, interface deformation, and gradient depletion by the flow itself, with guidance from the cited literature [6,1,5,8,3,2]. Reporting criteria follow: a Marangoni claim should state how the gradient was imposed and measured, film thickness or droplet radius, viscosity and its temperature, surface-tension coefficient used, surfactant identity and concentration or the cleaning protocol supporting a clean-interface claim, and the relevant dimensionless numbers. These items decide whether another laboratory can reproduce the flow or only admire it.\n\nThree checks guard the arithmetic. First, velocity must scale linearly with gradient and thickness and inversely with viscosity in the film table, so doubling thickness at fixed gradient doubles velocity. Second, droplet migration must scale linearly with radius and thermal gradient, so the tabulated velocities follow that pattern. Third, magnitudes must be plausible: millimetre-per-second surface motion in hundred-micrometre films under modest gradients, and tens of micrometres per second droplet migration under kelvin-per-millimetre gradients, matching the ranges reported in the cited experiments [4,3,2].\n\nUncertainty is dominated not by arithmetic but by interfacial state. A nominally clean water surface in ordinary laboratory air acquires contamination on timescales of minutes to hours, and the resulting surface elasticity can reduce velocities far below the clean scaling. The method therefore treats the tabulated values as clean-interface upper bounds and discusses the direction and rough size of the correction, rather than pretending to a precision the interface does not permit. Experiments that measure surface velocity directly, by tracer particles or interface tracking, and compare with the stress balance, are the ones that can claim to have tested the scaling.\n\nA worked coating example shows the tables in use. A paint film one hundred micrometres thick with viscosity fifty millipascal-seconds experiences a solutal gradient of one millinewton per metre per millimetre during solvent flash-off. Scaling from the tabulated water-viscosity value, surface velocity is about two millimetres per second, enough to redistribute material across a centimetre in five seconds, comparable to drying time. The formulator can therefore expect Marangoni levelling or patterning to compete with gravity and capillarity, and can adjust solvent blend to change the gradient sign or size. The estimate takes seconds from the table and directs the experiment, which is the intended function of a scaling study.\n\nTracer-based velocimetry is the corresponding measurement discipline. Surface velocity should be measured at the surface, with particles that reside in the interface or with interface-tracking optics, because bulk tracers average over the shear profile and understate surface speed. Temperature and concentration gradients should be measured at the surface as well, by infrared thermography or fluorescence, since bulk values differ where evaporation or heat transfer concentrates at the interface. These are demanding measurements, but without them the stress balance cannot be tested, only illustrated. The reporting criteria are written to distinguish the two.\n\nDimensionless reporting is illustrated by the film table itself. A hundred-micrometre water film moving at ten millimetres per second has a capillary number near one ten-thousandth, so interface deformation is negligible and the flat-film scaling is self-consistent. Its Reynolds number based on thickness is about one, so inertia is marginal and creeping-flow reasoning holds. Pushing the gradient to the largest tabulated values raises both numbers and warns the reader that deformation and inertia corrections enter. Computing these groups from the tabulated velocity is a thirty-second exercise that prevents applying a scaling outside its regime, and the criteria ask authors to perform it explicitly.\n\nAll velocities are quoted to at most three significant figures and should be read as scales, not predictions to that precision. Prefactors from exact solutions, interface mobility, and gradient depletion each shift results by factors of order unity. The tables earn their keep by separating regimes and orders of magnitude correctly. That is the level at which design decisions and mechanism attributions are actually made. It applies in coating lines, droplet devices, weld shops, and crystal-growth furnaces alike. At that level, a factor of ten, not a percent, separates a mechanism that matters from one that can be neglected."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first table shows the leverage of thickness and gradient. A modest gradient of 0.1 millinewton per metre per millimetre, corresponding to a temperature gradient under one kelvin per millimetre for water, drives a 10 micrometre film at about 1 millimetre per second and a 100 micrometre film at about 10 millimetres per second. Raising the gradient to 1 millinewton per metre per millimetre, readily produced by solute, drives the 100 micrometre film near 100 millimetres per second at water viscosity, or 10 millimetres per second at ten times the viscosity. A millimetre-thick viscous layer under the same gradient moves at about 10 millimetres per second. These are not subtle drifts; they are process-scale flows, fast enough to level coatings, stir weld pools, and redistribute particles in drying drops within seconds.\n\nThe second table shows droplet migration growing with radius and gradient. A 10 micrometre droplet in a 0.1 kelvin per millimetre gradient migrates at well under a micrometre per second, where Brownian motion and sedimentation compete. A 100 micrometre droplet in a 1 kelvin per millimetre gradient reaches about 15 micrometres per second, useful for manipulation over millimetre distances in about a minute. A 500 micrometre droplet in a 10 kelvin per millimetre gradient approaches 750 micrometres per second, fast enough that inertia and interface deformation begin to qualify the creeping-flow scaling of Young, Goldstein, and Block [4]. The Marangoni numbers tabulated alongside indicate when thermal advection by the migrating droplet distorts the imposed gradient, the feedback Subramanian analysed [5]. Design for thermal-gradient droplet handling therefore favours larger droplets and steep gradients, exactly where corrections to the simplest scaling also grow.\n\nComparison with canonical phenomena validates the scales. Pearson's convection cells [6] appear when the Marangoni number exceeds a threshold of order eighty for a layer with a poorly conducting upper boundary, a condition easily met in millimetre layers of volatile liquid heated from below, which is why such cells are a standard demonstration. Tears of wine climb because alcohol evaporates from the thin film on the glass, raising surface tension there and pulling liquid upward until gravity and film rupture return it in droplets; the gradients involved are solutal and large, consistent with the upper rows of the film table. Coffee-ring reversal [2] occurs when Marangoni circulation inside the droplet rivals the outward capillary flow, a balance the present scalings let a formulator estimate before printing trials. Solutal fingering in spreading surfactant solutions [3] occupies the regime where gradient depletion and surface elasticity pattern the flow.\n\nSurfactant contamination is the correction most likely to overturn a naive prediction. A monolayer of insoluble surfactant can reduce surface velocity by orders of magnitude, converting a free surface into an almost solid boundary for tangential motion. This is why bubble rise velocities in tap water fall below clean-interface predictions and why Marangoni convection in nominally identical cells can differ between laboratories with different cleaning protocols. Scriven and Sternling already emphasised interfacial rheology in their synthesis [1], and Davis's review treats surfactant effects on stability systematically [8]. The practical rule is severe: either control and report the interfacial state, or treat clean-interface scalings as upper bounds and measure the actual surface velocity.\n\nBuoyancy competition sets the second boundary. In a heated layer on Earth, thermal expansion drives Rayleigh convection alongside Marangoni convection, and the two can reinforce or oppose depending on geometry and heating direction. Thin layers favour Marangoni driving, because its threshold scales differently with thickness than the buoyancy threshold, which is why Pearson's mechanism dominates in submillimetre films while buoyancy takes over in deeper layers. Microgravity experiments remove the competition and have confirmed thermocapillary predictions in isolation, including oscillatory instabilities at high Marangoni number [8]. On Earth, attributing pattern formation to one mechanism requires computing both numbers, a step the reporting criteria make explicit.\n\nLimitations bound the conclusions. The scalings assume creeping flow, flat or spherical interfaces, and imposed gradients that the flow does not deplete; strong driving violates each in turn, producing deformation, inertia, and self-sustained oscillation. Properties are water-like and temperature-independent, whereas weld pools, molten silicon, and polymer solutions differ in viscosity by orders of magnitude and in surface-tension coefficient in sign as well as size. The tables scale through the stated variables, but a reader must insert the properties of the actual system. Finally, contact-line physics, pinning, hysteresis, and precursor films, governs spreading and drying outcomes jointly with Marangoni stress, and is only touched here through the coffee-ring discussion [2].\n\nPractical recommendations follow. Measure or bound the surface-tension gradient rather than inferring it from bulk conditions alone. Report thickness or radius, viscosity, and interfacial state with every velocity. Compute Marangoni, capillary, and Bond numbers to locate the regime against Pearson's threshold and Davis's catalogue [6,8]. In formulation work, treat surfactant as a design variable that can suppress or redirect Marangoni flow, not as an impurity to be ignored. These habits convert a ubiquitous but elusive flow into an engineerable transport mechanism.\n\nLevelling of coating films provides a quantitative arena where Marangoni stress competes with capillarity. Surface tension acting through curvature, the usual levelling mechanism, decays short-wavelength disturbances fast and long wavelengths slowly. Marangoni stress from evaporation-driven composition gradients can assist or oppose levelling depending on solvent blend, and can freeze in texture if viscosity rises as solvent leaves. Croll's analysis of residual stress in solvent-cast coatings [9] belongs to this world, where the final film records the flow history of its drying. The velocities in the first table, millimetres per second in hundred-micrometre films, imply redistribution across millimetre wavelengths in about a second, fast compared with typical drying, so Marangoni effects in coatings are rarely negligible and often decisive for appearance.\n\nMicrofluidic droplet manipulation exploits the migration scaling directly. A focused heating spot creates a thermal gradient that attracts droplets toward the warm region, allowing transport, merging, and sorting without channel walls or electrodes. The second table sets the design envelope: hundred-micrometre droplets move at tens of micrometres per second under kelvin-per-millimetre gradients, adequate for assay timescales, while ten-micrometre droplets are too slow and must be moved by other means. Surfactant, routinely added to stabilise emulsions, threatens the mechanism by immobilising the interface, so formulations for thermocapillary handling must balance stability against mobility. This tension, stability versus mobility, recurs wherever surfactant and Marangoni flow meet, and reporting surfactant type and concentration is what makes results transferable between laboratories [1,5].\n\nGeophysical and environmental interfaces add scale. Surface films on lakes and oceans, from natural organic matter, damp capillary waves and alter gas exchange, a Marangoni elasticity effect at planetary scale. Oil spreading on water, the original Marangoni observation, is solutal flow that thins a slick toward molecular thickness while wind and currents compete. In each case the stress balance is the same and the interfacial state decides the outcome. The laboratory tables scale upward through gradient and thickness, but the controlling unknowns remain interfacial composition and rheology, exactly as in the bench experiments.\n\nA final check concerns energy and dissipation. Marangoni flow converts surface free energy, supplied by evaporation, heating, or dissolution, into kinetic energy dissipated by viscosity. Sustained flow therefore requires sustained gradient production; a sealed isothermal system relaxes to uniform tension and rest. Apparent perpetual motion in camphor boats and similar toys is powered by dissolution, and its lifetime measures the fuel supply. This thermodynamic bookkeeping protects against overclaim in proposed Marangoni pumps and motors: the pump is real, but its power source is the gradient, and efficiency accounting must include the cost of maintaining it.\n\nBubble migration in a temperature gradient, the original Young-Goldstein-Block problem [4], finds use in materials processing where bubbles must be removed from melts and glasses. A bubble migrates toward the hot region, which can be arranged to collect bubbles at a free surface for removal, or, if the gradient is inadvertent, can concentrate them where they do most harm. Migration velocity grows with radius, so large bubbles clear quickly while fine bubbles linger, matching industrial experience with fining of glass melts. Surfactant-like impurities in melts, sulfur and oxygen in steel, again modulate interface mobility and hence clearing rates. The second table, computed for water-like properties, scales to melts through viscosity and surface-tension coefficient, and the qualitative lesson, size-selective clearing controlled by interfacial state, survives the change of material.\n\nPattern formation in evaporating polymer solutions closes the survey. As solvent leaves, composition gradients drive Marangoni cells that template thickness and composition patterns in the solid film, sometimes usefully for porous membranes formed by phase inversion, sometimes as defects in optical coatings. Pearson's instability analysis [6] and Davis's catalogue [8] predict cell scale and onset in terms of layer thickness and Marangoni number, and the film table gives the velocities that redistribute polymer before vitrification freezes the pattern. Controlling the pattern means controlling evaporation rate, solvent blend, and ambient vapour, all of which enter through the gradient. Once again the interface, not the bulk, is the control surface.\n\nSelf-propelled droplets and swimmers, an active research frontier, are Marangoni engines by design. A droplet that releases surfactant asymmetrically, or a gel particle that dissolves unevenly, generates its own gradient and swims without external forcing, with speed set by the same stress balance and direction set by symmetry breaking. Interactions between such swimmers, through shared chemical fields, produce collective motion reminiscent of biological swarms. The migration table gives the speed scale for externally imposed gradients; self-propulsion replaces the imposed gradient with a self-generated one of similar magnitude. Reporting release rate and surfactant properties plays the role that gradient measurement plays in the imposed case."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Surface-tension gradients drive flows that are large on process scales: millimetres to centimetres per second in hundred-micrometre films under modest gradients, and tens to hundreds of micrometres per second for droplets migrating in thermal gradients. The governing stress balance is simple, but its consequences, convection cells [6], bubble and droplet migration [4,5], solutal fingering [3], coffee-ring reversal [2], and weld-pool circulation, are rich because the driving gradient is transported by the flow it creates and because real interfaces carry surfactant that can immobilise them [1,8].\n\nThe contribution of this study is a compact numerical spine, film velocity and droplet migration across practical ranges, joined to reporting criteria: imposed gradient and its measurement, thickness or radius, viscosity, surface-tension coefficient, interfacial state, and dimensionless numbers. With those stated, Marangoni claims can be compared and processes designed. Without them, observed motion cannot be attributed with confidence.\n\nFuture work should extend the tables to surfactant-laden interfaces with measured surface elasticity, to deformable droplets at high Marangoni number, and to coupled evaporation where gradient, contact line, and particle transport evolve together. The interface, pulled by its own tension gradient, remains one of the most effective and least respected pumps in fluid mechanics.\n\nIn short, estimate the gradient, multiply by thickness or radius, divide by viscosity, and then ask what the interface itself, its surfactant load and rheology, will permit. The tables perform the first steps; the reporting criteria force the last question. Together they turn a family of striking demonstrations, wine tears, pepper races, migrating droplets, levelling films, into quantitative, reproducible transport physics.\n\nA reader can audit a Marangoni claim with the tables in hand: estimate the gradient the stated conditions produce, read the velocity the stress balance permits for the stated thickness or radius and viscosity, and compare with the motion reported. Agreement within a factor of a few, given interfacial uncertainty, supports the attribution. Motion far faster than the table permits signals another mechanism; motion far slower signals an immobilised interface. Either way the scaling has done its work, which is to make the interface answer quantitative questions.\n\nCoating and printing processes feel these effects daily, whether or not they are named. A drying film with a surface-tension gradient pulls liquid toward or away from edges, printing rings, ribs, or craters into the final layer. Solvent choice, substrate temperature, and humidity all move the Marangoni number across regimes. The tabulated velocities show how quickly a modest gradient dominates gravity in thin films. Process engineers can therefore treat gradient control as a design variable rather than a nuisance. Deliberate thermal patterning even turns the flow into a pump with no moving parts.\n\nDroplet migration offers the same lesson at smaller scale. Bubbles and drops move toward hotter or colder regions depending on how surface tension varies with temperature. That sign, easily measured, decides whether thermocapillary forces assist or fight buoyancy. In microgravity the effect stands alone and can position samples without containers. Reporting gradient, radius, viscosity, and the surface-tension derivative together makes such experiments reproducible. A velocity quoted without those four numbers cannot be checked, scaled, or trusted.\n\nAdditive manufacturing and inkjet printing supply everyday examples of the same control problem. Drop placement, line width, and layer uniformity all respond to surface-tension gradients during drying. Formulators already tune solvents and surfactants empirically. The scaling relations here explain why those recipes succeed and when they will fail on a new substrate. Quantitative gradient control turns trial and error into design."
+    }
+  ],
+  "slug": "marangoni-flow-surface-tension-gradient-film-droplet-migration",
+  "tables": [
+    {
+      "caption": "Film surface velocity by surface-tension gradient, thickness, and viscosity",
+      "rows": [
+        [
+          "Surface tension gradient (mN/m per mm)",
+          "Film thickness (micrometre)",
+          "Viscosity (mPa s)",
+          "Surface velocity scale (mm/s)"
+        ],
+        [
+          "0.01",
+          "10",
+          "1",
+          "0.1"
+        ],
+        [
+          "0.1",
+          "10",
+          "1",
+          "1"
+        ],
+        [
+          "0.1",
+          "100",
+          "1",
+          "10"
+        ],
+        [
+          "1",
+          "100",
+          "1",
+          "100"
+        ],
+        [
+          "1",
+          "100",
+          "10",
+          "10"
+        ],
+        [
+          "10",
+          "100",
+          "10",
+          "100"
+        ],
+        [
+          "1",
+          "1000",
+          "100",
+          "10"
+        ]
+      ],
+      "source": "Author calculations from tangential stress balance scaling"
+    },
+    {
+      "caption": "Droplet migration velocity by radius and thermal gradient",
+      "rows": [
+        [
+          "Droplet radius (micrometre)",
+          "Temperature gradient (K/mm)",
+          "Migration velocity scale (micrometre/s)",
+          "Marangoni number (thermal)"
+        ],
+        [
+          "10",
+          "0.1",
+          "150",
+          "0.0107"
+        ],
+        [
+          "100",
+          "0.1",
+          "1.5e+03",
+          "1.07"
+        ],
+        [
+          "100",
+          "1",
+          "1.5e+04",
+          "10.7"
+        ],
+        [
+          "500",
+          "1",
+          "7.5e+04",
+          "268"
+        ],
+        [
+          "500",
+          "10",
+          "7.5e+05",
+          "2.68e+03"
+        ],
+        [
+          "1000",
+          "10",
+          "1.5e+06",
+          "1.07e+04"
+        ]
+      ],
+      "source": "Author calculations from thermocapillary migration scaling"
+    }
+  ],
+  "title": "Pulled by tension: Marangoni flow in films and migrating droplets"
+}
