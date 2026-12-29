@@ -1,0 +1,257 @@
+{
+  "abstract": "A solar mini-grid serving an isolated forest school can look generous on a clear day and still fail during a cloudy sequence. The objective of this article is to audit that failure mode with explicit energy accounting. The method is a declared invented composite model using a 3.0 kilowatt-peak array, a 15 kilowatt-hour battery and tiered school loads. Four cloudy days deliver 1.2, 0.8, 1.5 and 2.2 peak sun hours at a performance ratio of 0.72. Results show normal demand of 7.2 kilowatt-hours per day crossing the 20 percent battery floor during day three. Essential demand of 4.8 kilowatt-hours per day ends day four at 44 percent state of charge. A 50 percent larger array barely survives, while a 50 percent larger battery still crosses its scaled floor. The conclusion is that early load tiering protects teaching better than nameplate expansion alone. This contribution offers a new approach based on sequence auditing rather than average-day sizing.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the school, weather sequence and loads are a declared invented composite teaching scenario, and no real system was tested.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Clear-day delivery: E = 3.0 * 4.8 * 0.72 = 10.37 kWh",
+    "Cloudy delivery: E = 3.0 * PSH * 0.72 = 2.59, 1.73, 3.24 and 4.75 kWh",
+    "Storage update: S_next = S + E_solar - E_load",
+    "Usable start energy: 15 * (0.90 - 0.20) = 10.5 kWh",
+    "Normal day-three supply above floor: 0.42 + 3.24 = 3.66 kWh against 7.2 kWh demand",
+    "Essential final state of charge: 6.61 / 15 = 0.44 = 44 percent",
+    "Enlarged battery usable start energy: 22.5 * (0.90 - 0.20) = 15.75 kWh"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "solar mini-grid",
+    "forest school",
+    "battery floor",
+    "cloudy sequence",
+    "load tiering",
+    "state of charge"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:12:12Z",
+  "references": [
+    {
+      "authors": "International Renewable Energy Agency",
+      "database": "irena",
+      "source": "IRENA",
+      "source_site": "https://www.irena.org/",
+      "title": "Innovation Outlook: Renewable Mini-grids",
+      "url": "https://www.irena.org/publications",
+      "year": 2016
+    },
+    {
+      "authors": "Energy Sector Management Assistance Program",
+      "database": "world bank",
+      "source": "World Bank",
+      "source_site": "https://www.worldbank.org/",
+      "title": "Mini Grids for Half a Billion People: Market Outlook and Handbook for Decision Makers",
+      "url": "https://esmap.org/mini_grids_for_half_a_billion_people",
+      "year": 2019
+    },
+    {
+      "authors": "Khatib, T.; Ibrahim, I. A.; Mohamed, A.",
+      "database": "elsevier",
+      "source": "Energy Conversion and Management",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "A review on sizing methodologies of photovoltaic array and storage battery in a standalone photovoltaic system",
+      "url": "https://doi.org/10.1016/j.enconman.2016.05.011",
+      "year": 2016
+    },
+    {
+      "authors": "Ministerio da Educacao",
+      "database": "ministerio da educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "https://www.gov.br/mec/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "https://www.gov.br/mec/",
+      "year": 2018
+    },
+    {
+      "authors": "Duffie, J. A.; Beckman, W. A.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Solar Engineering of Thermal Processes",
+      "url": "https://doi.org/10.1002/9781118671603",
+      "year": 2013
+    },
+    {
+      "authors": "Notton, G.; Muselli, M.; Poggi, P.; Louche, A.",
+      "database": "elsevier",
+      "source": "Renewable Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Autonomous photovoltaic systems: Influences of some parameters on the sizing: Simulation timestep, input and output power profile",
+      "url": "https://doi.org/10.1016/0960-1481(96)00017-1",
+      "year": 1996
+    },
+    {
+      "authors": "Muselli, M.; Notton, G.; Poggi, P.; Louche, A.",
+      "database": "elsevier",
+      "source": "Renewable Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "PV-hybrid power systems sizing incorporating battery storage: an analysis via simulation calculations",
+      "url": "https://doi.org/10.1016/S0960-1481(99)00094-4",
+      "year": 2000
+    },
+    {
+      "authors": "Ibrahim, I. A.; Khatib, T.; Mohamed, A.",
+      "database": "elsevier",
+      "source": "Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Optimal sizing of a standalone photovoltaic system for remote housing electrification using numerical algorithm and improved system models",
+      "url": "https://doi.org/10.1016/j.energy.2017.03.053",
+      "year": 2017
+    },
+    {
+      "authors": "Benavente, F.; Lundblad, A.; Campana, P. E.; Zhang, Y.; Cabrera, S.; Lindbergh, G.",
+      "database": "elsevier",
+      "source": "Applied Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Photovoltaic/battery system sizing for rural electrification in Bolivia: Considering the suppressed demand effect",
+      "url": "https://doi.org/10.1016/j.apenergy.2018.10.084",
+      "year": 2019
+    },
+    {
+      "authors": "Zsoldos, E. S.; Thompson, D. T.; Black, W.; Azam, S. M.; Dahn, J. R.",
+      "database": "iop publishing",
+      "source": "Journal of The Electrochemical Society",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "The Operation Window of Lithium Iron Phosphate/Graphite Cells Affects their Lifetime",
+      "url": "https://doi.org/10.1149/1945-7111/ad6cbd",
+      "year": 2024
+    },
+    {
+      "authors": "Simolka, M.; Heger, J.-F.; Traub, N.; Kaess, H.; Friedrich, K. A.",
+      "database": "iop publishing",
+      "source": "Journal of The Electrochemical Society",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Influence of Cycling Profile, Depth of Discharge and Temperature on Commercial LFP/C Cell Ageing: Cell Level Analysis with ICA, DVA and OCV Measurements",
+      "url": "https://doi.org/10.1149/1945-7111/ab9cd1",
+      "year": 2020
+    },
+    {
+      "authors": "International Energy Agency",
+      "database": "iea",
+      "source": "IEA",
+      "source_site": "https://www.iea.org/",
+      "title": "Batteries and Secure Energy Transitions",
+      "url": "https://www.iea.org/reports/batteries-and-secure-energy-transitions/executive-summary",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An isolated forest school depends on electricity in a way that a grid-connected building rarely notices. Lighting extends the usable classroom day during heavy rain. A refrigerator protects food and some medicines. A pump moves water without a long walk to a stream. A radio or satellite terminal keeps the school connected to a distant town. Each service looks modest when listed alone. Together, those services form a daily energy obligation that must be met through cloud, shade and equipment loss.\n\nRenewable mini-grids were developed for exactly this kind of setting. Guidance from the International Renewable Energy Agency describes autonomous mini-grids as integrated systems with generation, storage, conversion and control equipment [1]. The World Bank handbook on mini-grids likewise treats reliability, cost and productive use as linked design questions rather than separate purchases [2]. That framing matters for a school. A panel array, a battery bank and a timetable either work as one system or fail as one system.\n\nThe catalogue scene behind this study is a solar mini-grid with batteries serving an isolated forest school. The scene is familiar in energy access planning. It is also easy to describe badly. A brochure can quote peak watts, battery kilowatt-hours and average sunshine. None of those three numbers, taken alone, tells a head teacher whether classes can run on the third grey morning. The missing object is a sequence. Energy arrives unevenly, demand repeats daily, and storage carries a memory from one day into the next.\n\nSizing reviews for standalone photovoltaic systems stress that array size and battery size must be chosen together [3]. The reason is simple arithmetic with a state variable. A larger array changes daily inflow. A larger battery changes the size of the reservoir and also changes the absolute energy hidden below a percentage floor. Load management changes outflow, often within hours and without new hardware. Comparing those three levers on an average day hides their different behaviour during a run of poor days.\n\nThe Brazilian curriculum skill EM13CNT106 asks students to evaluate technologies for generation, transport, distribution and consumption of electric energy [4]. Efficiency, cost, geography, environment and social impact all enter that evaluation. A forest school mini-grid is therefore a strong teaching case. Students can compute every number with school mathematics. They can also debate which loads deserve protection when energy becomes scarce. Physics supplies the accounting. The school community supplies the priorities.\n\nThis article audits one declared composite school through a four-day cloudy sequence. The school, the weather sequence and every load value are invented for analysis. No real school was measured. No product was tested. The value of the exercise lies in transparent arithmetic that any reader can repeat, challenge and adapt. Invented inputs are stated once, used consistently and separated from claims drawn from published literature.\n\nThe central question is narrow. When a modest solar mini-grid meets four cloudy days, which response protects essential teaching with the greatest margin? Three candidate responses receive equal treatment. The first response sheds discretionary load early and keeps an essential tier running. The second response enlarges the photovoltaic array by 50 percent. The third response enlarges the battery bank by 50 percent. Each response is tested against the same weather, the same starting charge and the same battery floor rule.\n\nA battery floor needs a plain definition before any result can be trusted. The floor in this audit is 20 percent state of charge. Energy below that line is treated as protected reserve rather than usable supply. Crossing the floor does not mean that a battery instantly breaks. It means that the operating rule has been violated and that further discharge borrows from reserve, cycle life or emergency margin. A school that plans to cross its own floor every rainy week has not really set a floor.\n\nThe contribution of this article is a sequence-first audit for a small educational mini-grid. Average sunshine still matters for annual energy and cost. It does not decide survival during the worst week of a term. The new approach here is to rank design responses by their behaviour across a declared cloudy sequence, with the battery floor treated as a hard accounting boundary. That ranking can differ from a ranking based on nameplate size alone, and the difference is the point.\n\nReaders should expect three kinds of statement in the pages that follow. Published sources support general claims about mini-grids, sizing methods and battery ageing. Declared composite inputs support the numerical case. Arithmetic connects the two without pretending that the composite school is field evidence. Keeping those categories apart is part of the audit. A clear boundary between literature, assumption and calculation protects both the physics and the reader.\n\nA school timetable turns energy scarcity into an educational decision rather than a purely electrical event. Morning light affects reading. Fan operation affects attention during humid heat. Device charging affects digital lessons and teacher preparation. Water pumping affects hygiene, cooking and cleaning. Each service carries a different urgency at a different hour. A single daily total cannot capture that ranking, yet a daily total can reveal whether the ranking must be invoked at all.\n\nForest geography sharpens every part of the problem. Tree shade moves across an array during the day. Rain arrives in intense bursts and then leaves heavy cloud behind. Transport of replacement equipment may depend on a river, a rough road or a long carry. A technician visit can take days to arrange. Under those conditions, an operating rule that a local teacher can apply without specialist software has practical value beyond its mathematical elegance.\n\nThe audit therefore speaks to three audiences at once. Students meet energy conservation, proportional reasoning and graphical thinking in a concrete setting. School operators meet a decision rule for grey mornings. Designers meet a screening test that can precede detailed hourly simulation. Those audiences need the same numbers stated plainly. Hidden assumptions would serve none of them."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Solar engineering begins with irradiance, orientation and the distinction between peak power and delivered energy [5]. A module rating in kilowatt-peak describes output under standard test conditions. A school roof in humid forest air rarely offers those conditions for a full day. Cell temperature rises under strong sun. Cloud and tree shade cut the beam component. Dust, pollen and moisture films reduce transmission through the glass. Wiring, charge control and inversion each take a further share.\n\nPeak sun hours compress that messy reality into one useful number. One peak sun hour equals one kilowatt-hour per square metre of irradiation at the reference irradiance of one kilowatt per square metre. Multiplying array peak power by peak sun hours gives an ideal daily energy before system losses. Multiplying again by a performance ratio gives a more honest delivered energy. The performance ratio in this audit is 0.72 in the base case, a declared composite value rather than a measured site value.\n\nStandalone photovoltaic sizing has a long methodological literature. Early simulation work showed that time step, load profile shape and input data resolution can move the optimal size in a material way [6]. Hybrid sizing studies then added backup generation and storage management to the same optimisation problem [7]. Those studies share a warning that remains current. A design that balances on annual average energy can still accumulate deficits during correlated poor weather.\n\nReliability language gives that warning a precise form. Loss of load probability measures the share of demand energy that a system fails to supply over a chosen period [8]. A single four-day sequence cannot estimate an annual probability. It can, however, expose the mechanism that creates unmet energy. Deficits add. Storage state carries forward. A floor converts a gradual decline into a visible failure date. That mechanism is what a school operator actually experiences.\n\nRural electrification research adds a second warning about demand growth. A Bolivian photovoltaic and battery sizing study found that suppressed demand can erode reliability after installation [9]. The same study reported different preferred remedies for household, school and health centre scenarios. That context dependence matters here. A school load is scheduled, tiered and partly deferrable. A health centre load carries a different moral weight. One sizing rule cannot serve both buildings without asking which loads must never stop.\n\nBattery state of charge is the memory variable of the whole system. State of charge states the fraction of nominal capacity currently stored. Depth of discharge states the fraction already removed from full. The two fractions sum to one in simple accounting. A floor at 20 percent state of charge therefore permits an 80 percent depth of discharge from full. Starting at 90 percent rather than 100 percent reduces the usable window to 70 percent of nominal capacity before any weather arrives.\n\nLithium iron phosphate chemistry is common in modern stationary storage, and its ageing behaviour depends on the operating window. Recent cell research found that cycling across a lower average state of charge reduced capacity fade in lithium iron phosphate and graphite cells [10]. Earlier ageing work on commercial lithium iron phosphate cells also linked cycling profile, depth of discharge and temperature to capacity fade [11]. Those findings do not set one universal floor for every product. They do justify treating the floor as a real operating boundary rather than a decorative line on a display.\n\nThe International Energy Agency has described battery storage as a fast-growing part of power systems, including mini-grids and solar home systems for electricity access [12]. Growth in deployment does not remove the local arithmetic. A battery bank still holds a finite number of kilowatt-hours. A cloudy sequence still subtracts more than it adds. Policy enthusiasm cannot recharge a school battery at midnight.\n\nLoad tiering is the third physical lever, and it acts directly on outflow. Critical load covers lighting for safe movement, communications and refrigeration that cannot pause. Essential load adds classroom lighting, fans, device charging and water pumping on a reduced schedule. Normal load adds discretionary uses such as extra computing, longer fan hours and non-urgent equipment. Discretionary load is not worthless. It is simply the first candidate for postponement when the reservoir is falling.\n\nThree equations organise the theory. Delivered solar energy equals peak power multiplied by peak sun hours and performance ratio. Stored energy tomorrow equals stored energy today plus delivered solar energy minus load energy. Usable energy above the floor equals nominal capacity multiplied by the gap between current state of charge and floor state of charge. Every result in this article follows from those three relations and the declared inputs. No hidden simulation step intervenes between assumption and conclusion.\n\nOne subtlety deserves emphasis before the method begins. Enlarging a battery while keeping a percentage floor also enlarges the protected reserve in absolute kilowatt-hours. A 15 kilowatt-hour bank with a 20 percent floor protects 3.0 kilowatt-hours. A 22.5 kilowatt-hour bank with the same percentage floor protects 4.5 kilowatt-hours. The larger bank therefore does not offer its full extra 7.5 kilowatt-hours as usable energy. At a 90 percent start, the usable gain is 5.25 kilowatt-hours, and the sequence must be checked against the higher floor.\n\nArray enlargement behaves differently. Extra peak power raises inflow on every day, including cloudy days, in proportion to available irradiation. During deep cloud the absolute gain stays small because the multiplier is small. During recovery weather the gain becomes large and refills storage quickly. That asymmetry explains why array size can look weak inside a storm and strong immediately after it. Sequence auditing captures both phases instead of averaging them away.\n\nEnergy, power and capacity must remain distinct throughout the analysis. Power states a rate in kilowatts. Energy states an accumulated quantity in kilowatt-hours. Battery capacity states a stored energy limit, not a promise that every stored unit should be used. Confusing those quantities produces the familiar claim that a large battery rating alone guarantees autonomy. Autonomy emerges only after load, floor, starting charge and weather sequence enter the same account.\n\nTime correlation is the statistical heart of the problem. Cloudy days in a rainy spell are not independent draws from an annual distribution. One grey morning raises the chance that the next morning also starts grey. Storage integrates that correlation physically. Each deficit lowers the starting point for the following day. A design method based on independent average days therefore misses the exact mechanism that empties the bank.\n\nDemand shape adds a second correlation. Evening lighting demand arrives after solar input has ended. Morning demand can begin before the array reaches useful output. A daily balance that looks neutral can still contain an overnight trough. The present daily audit cannot see that trough. Its floor test should therefore be read as a necessary condition rather than a sufficient guarantee. Passing the daily test earns the right to run an hourly test. Failing the daily test settles the matter earlier and more cheaply."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a deterministic energy balance audit over four consecutive cloudy days. Deterministic means that each input is a single declared value rather than a probability distribution. The choice suits a teaching article and a first design screen. It does not replace hourly simulation, site measurement or a full reliability study. Limits of that kind are stated here so that later conclusions stay inside their evidence.\n\nThe composite school starts with a 3.0 kilowatt-peak photovoltaic array. The base performance ratio is 0.72. A clear reference day offers 4.8 peak sun hours. Delivered energy on that reference day is therefore 3.0 multiplied by 4.8 and by 0.72, giving 10.37 kilowatt-hours. That clear-day figure explains why the system can feel generous in fair weather. It also sets the recovery rate after cloud clears.\n\nThe cloudy sequence offers 1.2, 0.8, 1.5 and 2.2 peak sun hours on days one to four. Delivered solar energy is 2.59, 1.73, 3.24 and 4.75 kilowatt-hours on those days. The four-day solar total is 12.31 kilowatt-hours. Each daily value comes from the same formula with only the peak sun hours changing. Rounding is applied for display, while the audit logic uses the stated products.\n\nThe battery bank has a nominal capacity of 15 kilowatt-hours. The sequence begins at 90 percent state of charge, so stored energy begins at 13.5 kilowatt-hours. The operating floor is 20 percent, equal to 3.0 kilowatt-hours. Usable energy above the floor at the start is therefore 10.5 kilowatt-hours. Stored energy in this audit is expressed in alternating-current-equivalent terms, with conversion loss already absorbed into the declared performance ratio and load accounting. That simplification is explicit and conservative enough for comparing levers.\n\nThree load tiers define demand. Normal demand is 7.2 kilowatt-hours per day. Essential demand is 4.8 kilowatt-hours per day. Critical demand is 3.6 kilowatt-hours per day. The essential tier is exactly two thirds of normal demand. The critical tier is exactly one half of normal demand. Those clean ratios are deliberate teaching choices. A real school would build tiers from an appliance inventory, a timetable and a community decision about priorities.\n\nFour cases receive the same weather sequence. Case one keeps normal demand with the base array and base battery. Case two sheds to essential demand from the first cloudy morning. Case three keeps normal demand and enlarges the array to 4.5 kilowatt-peak. Case four keeps normal demand and enlarges the battery to 22.5 kilowatt-hours, starting again at 90 percent with a 20 percent floor. A critical-demand variant is reported as an additional reference point.\n\nSuccess has a strict definition. A case succeeds only if stored energy stays at or above the floor at the end of every day. Ending day four above the floor after crossing it on day three still counts as failure. That rule mirrors operations. A school cannot borrow Tuesday reserve and repay it on Friday without consequence. The end-of-day test is coarse, and hourly dips inside a day could be worse. Coarseness therefore favours the system rather than the audit.\n\nSensitivity checks vary one input at a time around the essential-demand case. Performance ratio takes values of 0.62, 0.72 and 0.80. Starting state of charge takes values of 70, 90 and 100 percent. Essential demand grows by 20 percent and also rises to 6.0 kilowatt-hours per day. Each sensitivity case keeps the same weather sequence. One-change-at-a-time testing cannot capture every interaction. It can show which assumptions carry the conclusion and which merely decorate it.\n\nPublished literature plays a bounded role in the method. Mini-grid guidance frames the system boundary [1][2]. Sizing reviews justify joint treatment of array, battery and reliability [3][8]. Battery ageing studies justify respect for the operating window [10][11]. Curriculum guidance justifies the educational framing [4]. No published value is smuggled into the composite inputs without a declared label. That separation keeps the arithmetic auditable.\n\nA reader can reproduce every number with a hand calculator. Daily solar energy needs one multiplication chain. Daily stored energy needs one addition and one subtraction. State of charge needs one division by nominal capacity. The audit deliberately avoids proprietary software. Transparency is a feature for a school context, where a teacher, a technician and a funding officer may need to check the same page together.\n\nTwo exclusions also belong in the method. Cost is discussed qualitatively rather than priced, because transport to an isolated forest site can dominate hardware price. Carbon accounting is likewise left outside the numerical audit. Diesel backup, hydro input and grid arrival are excluded as well. Each excluded option could change a real procurement decision. None of them changes the energy balance lesson inside the declared sequence.\n\nThe procedure followed five explicit steps. Step one selected the catalogue scene and fixed the system boundary at one school mini-grid. Step two defined load tiers by service priority, using inclusion criteria for critical and essential demand and exclusion criteria for discretionary demand. Step three set the weather sample as a four-day cloudy sequence with declared peak sun hours. Step four applied the same energy balance analysis to each design case. Step five compared outcomes against the battery floor criterion and reviewed sensitivity to the main assumptions.\n\nData sources were separated by role during the review. Published sources supplied system framing, sizing context and battery ageing evidence. Composite data supplied the school loads, array size, battery size and weather sequence. No field sample was claimed. No search result was converted into a site measurement. That protocol protects the conclusion from a common category error in teaching articles, where an illustrative number slowly acquires the authority of an observation.\n\nSelection of the four-day sequence also needs justification. A four-day window is long enough for storage memory to dominate and short enough for hand checking. A one-day test would flatter every design. A thirty-day test would hide the failure mechanism inside a long table. The chosen sample sits between those extremes. It shows the crossing date, the margin and the recovery condition in one readable account."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The clear reference day delivers 10.37 kilowatt-hours against normal demand of 7.2 kilowatt-hours. The daily surplus is 3.17 kilowatt-hours. On fair days the composite school therefore charges its battery, runs discretionary load and still ends ahead. That surplus is real within the model. It is also the source of a common misunderstanding. A system with a clear-day surplus can still be fragile, because fragility lives in sequences rather than averages.\n\nDay one of cloud delivers only 2.59 kilowatt-hours. Normal demand creates a deficit of 4.61 kilowatt-hours. Stored energy falls from 13.5 to 8.89 kilowatt-hours, equal to 59 percent state of charge. Nothing looks alarming on a display that evening. The battery still holds more than half its nominal capacity. Yet the school has spent 44 percent of its usable energy above the floor in a single day. The percentage display understates the speed of travel toward the boundary.\n\nDay two is darker, with 0.8 peak sun hours and 1.73 kilowatt-hours delivered. The normal-demand deficit grows to 5.47 kilowatt-hours. Stored energy falls to 3.42 kilowatt-hours, equal to 23 percent state of charge. Only 0.42 kilowatt-hours remain above the floor. A teacher watching only the state of charge might see 23 percent and think of a phone battery. The correct reading is harsher. One more ordinary day cannot be served.\n\nDay three delivers 3.24 kilowatt-hours, a clear improvement over day two. Improvement arrives too late for normal demand. Available energy above the floor plus new solar energy totals 3.66 kilowatt-hours. Normal demand needs 7.2 kilowatt-hours. Unmet energy on day three is therefore 3.54 kilowatt-hours if the floor is respected. The failure is not marginal. Almost half the normal school day lacks supply under the operating rule.\n\nThat result answers the first part of the audit. The base system with normal demand fails during day three of the declared sequence. The failure date matters for planning. A school that waits for a low-battery alarm on day two has already lost the chance to spread sacrifice evenly. Early tiering works because it changes outflow while the reservoir still holds usable energy. Late panic shedding must cut deeper to achieve the same protection.\n\nEssential demand changes the story from the first morning. Daily deficits under essential demand are 2.21, 3.07, 1.56 and 0.05 kilowatt-hours. Stored energy ends the four days at 11.29, 8.22, 6.66 and 6.61 kilowatt-hours. Final state of charge is 44 percent. The margin above the floor is 3.61 kilowatt-hours, roughly three quarters of an essential day. Teaching continues at a reduced service level through the whole sequence.\n\nCritical demand leaves an even larger margin. Stored energy ends day four at 11.41 kilowatt-hours, equal to 76 percent state of charge. Day four actually adds energy under critical demand, because delivered solar energy of 4.75 kilowatt-hours exceeds critical demand of 3.6 kilowatt-hours. The critical tier is therefore a survival mode rather than a teaching mode. It protects safety, communication and refrigeration while sacrificing much of the educational programme. Naming that trade honestly helps a community choose before crisis chooses for it.\n\nArray enlargement produces a narrower escape. A 4.5 kilowatt-peak array delivers 3.89, 2.59, 4.86 and 7.13 kilowatt-hours across the sequence. Normal-demand deficits shrink to 3.31, 4.61, 2.34 and 0.07 kilowatt-hours. Stored energy ends at 10.19, 5.58, 3.24 and 3.17 kilowatt-hours. Final state of charge is 21 percent. The case succeeds by 0.17 kilowatt-hours above the floor, a margin smaller than one hour of essential load.\n\nThat narrow margin deserves scepticism. A slightly lower performance ratio, a dirtier array or one extra evening class could erase it. The enlarged array does offer a powerful recovery advantage after the sequence. Clear-day delivery rises to 15.55 kilowatt-hours, giving a normal-demand surplus of 8.35 kilowatt-hours. Storage refills quickly once sun returns. Array enlargement is therefore a recovery investment and a partial storm investment, but a fragile sole defence inside the declared sequence.\n\nBattery enlargement tells a different story. A 22.5 kilowatt-hour bank starts at 20.25 kilowatt-hours and protects a floor of 4.5 kilowatt-hours. Normal-demand deficits remain 4.61, 5.47, 3.96 and 2.45 kilowatt-hours. Stored energy ends the days at 15.64, 10.17, 6.21 and 3.76 kilowatt-hours. The bank crosses its floor during day four, ending 0.74 kilowatt-hours below the protected reserve. A 50 percent larger battery delays failure by roughly one day and still fails.\n\nThe battery result surprises readers who equate nominal capacity with usable capacity. Extra nominal capacity helps, yet the percentage floor scales with it. At a 90 percent start, each extra nominal kilowatt-hour adds only 0.70 kilowatt-hours above the floor. The four-day normal-demand deficit totals 16.49 kilowatt-hours after solar input. Even the enlarged bank offers only 15.75 kilowatt-hours above its floor at the start. Arithmetic therefore guarantees the crossing before any detailed simulation begins.\n\nSensitivity testing shows how robust the essential-demand success really is. A performance ratio of 0.62 lowers four-day solar delivery and ends storage at 4.90 kilowatt-hours, still above the floor. A performance ratio of 0.80 ends storage at 7.98 kilowatt-hours. The essential case survives the full tested performance range. That robustness matters in humid forest conditions, where soiling and temperature can erode the tidy base value.\n\nStarting charge matters more sharply. Beginning at 70 percent rather than 90 percent ends the essential case at 3.61 kilowatt-hours, only 0.61 kilowatt-hours above the floor. Beginning full at 100 percent ends at 8.11 kilowatt-hours. The lesson is operational. Entering a forecast cloudy spell with a depleted battery converts a manageable sequence into a near failure. Charge discipline before bad weather is a genuine reliability measure.\n\nDemand growth is the sharpest threat in the sensitivity set. Essential demand raised by 20 percent, to 5.76 kilowatt-hours per day, ends storage at 2.77 kilowatt-hours and crosses the floor. Essential demand at 6.0 kilowatt-hours per day ends at 1.81 kilowatt-hours. Small additions such as a freezer, extra fans or unmanaged device charging can therefore consume the entire safety margin. Demand governance belongs in the same conversation as hardware procurement [9].\n\nRecovery arithmetic completes the picture. After the essential-demand sequence, storage sits at 6.61 kilowatt-hours. One clear day at essential demand adds a surplus of 5.57 kilowatt-hours and restores storage to about 12.18 kilowatt-hours. A second clear day can refill the bank toward its starting point while discretionary load returns gradually. Recovery is fast when load stays disciplined for one extra day. Immediate return to normal demand slows recovery and leaves the school exposed to a second cloudy spell.\n\nCost and logistics reinforce the ranking without deciding it. Load tiering costs organisation, signage, switching discipline and honest communication. Array enlargement costs modules, mounting, transport and roof or ground space. Battery enlargement costs the heaviest and most replacement-prone component in the system. Mini-grid guidance consistently treats storage as a major cost and replacement concern [1][2]. A response that protects teaching before new hardware arrives deserves first place in an operating plan, even when hardware upgrades remain desirable later.\n\nEnvironmental reading also favours early tiering. Avoided diesel runtime protects air quality and reduces fuel transport into forest areas. Longer battery life delays replacement, shipping and disposal burdens. Ageing evidence links operating window choices to capacity fade [10][11]. Respecting the floor is therefore both a reliability rule and a materials rule. A school that drains its bank to keep discretionary load running may pay twice, once in blackout risk and again in early battery replacement.\n\nThe audit has limits that must travel with its conclusions. Hourly shape is absent, so midday solar use and evening peaks are compressed into daily totals. Temperature, ageing and self-discharge are represented only through declared ratios and sensitivity values. Weather is a single invented sequence rather than a local record. Load tiers are clean fractions rather than an appliance inventory. Each limit points toward a next study. None of them reverses the central ranking inside the declared case, because the margins differ by whole kilowatt-hours rather than rounding error.\n\nUsable autonomy offers a useful way to read the outcome. At the start, usable energy above the floor is 10.5 kilowatt-hours. Normal demand minus average cloudy solar input drains roughly 4.12 kilowatt-hours per day across the sequence. Simple division suggests failure in under three days, matching the day-three crossing. Essential demand drains roughly 1.72 kilowatt-hours per day on the same average. Division then suggests more than six days of autonomy, matching the comfortable four-day survival. The sequence calculation refines that estimate by respecting the order of dark and brighter days.\n\nOrder matters because the darkest day arrives second rather than last. An early deep deficit removes the buffer before partial recovery begins. Had the 2.2 peak-sun-hour day arrived first, normal demand would still fail, yet the crossing would move later. Operators cannot reorder weather. They can reorder demand. That asymmetry is the practical core of load tiering. Human scheduling is the one sequence variable under local control."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A solar mini-grid for an isolated forest school should be judged by its worst sequence, not by its clear-day surplus. In the declared composite case, normal demand of 7.2 kilowatt-hours per day crossed the battery floor during day three of four cloudy days. The base array and battery were adequate for fair weather. They were not adequate for an unmanaged load through correlated cloud.\n\nEarly shedding to essential demand protected the school with a clear margin. Storage ended day four at 44 percent state of charge. Critical demand preserved even more energy while sacrificing teaching quality. A 50 percent larger array survived by only 0.17 kilowatt-hours above the floor. A 50 percent larger battery still crossed its scaled floor during day four. Hardware enlargement helped, yet neither enlargement matched early load discipline inside the sequence.\n\nThe contribution of this article is a transparent ranking method that a school community can inspect. The new approach is sequence auditing with a hard battery floor, tiered demand and one-change sensitivity checks. That approach fits the curriculum demand to evaluate generation, distribution and consumption together [4]. It also fits mini-grid practice, where generation, storage, control and user behaviour form one system [1][2].\n\nPractical guidance follows directly. Define critical, essential and discretionary loads before the rainy season. Enter forecast cloudy spells with storage as full as operations allow. Shed discretionary load on the first grey morning rather than after a low-battery alarm. Treat demand growth as a reliability decision requiring new energy arithmetic. Size future array and battery upgrades against cloudy sequences and recovery days, not against annual averages alone [3][8].\n\nFuture work should replace composite inputs with measured school loads and local irradiation records. Hourly simulation would reveal evening peaks that daily totals hide. Battery ageing models would connect floor discipline to replacement timing [10][11]. Cost analysis would include transport, maintenance skills and spare parts in an isolated setting. Until those data arrive, the present audit offers a checkable warning. Sunshine averages comfort planners. Sequences decide whether classes run.\n\nThree numbers summarise the audit for a classroom wall. Normal demand fails on day three. Essential demand ends day four with 3.61 kilowatt-hours above the floor. Battery enlargement alone still fails, despite adding 7.5 kilowatt-hours of nominal capacity. Those three numbers challenge the instinct that storage size is the only serious variable. They also give students a memorable lesson in state variables, thresholds and proportional reasoning.\n\nA school applying this method should begin with an appliance inventory rather than with the composite tiers used here. Each device needs a power rating, a daily operating time and a priority class. The inventory then produces local critical, essential and discretionary totals. Weather records or satellite estimates can replace the invented cloudy sequence. Battery datasheets can replace the generic floor with a manufacturer-supported operating window. The arithmetic structure remains unchanged while every input becomes local.\n\nDesigners should treat a passed sequence audit as an invitation to deeper modelling, not as a final certificate. Hourly simulation can test evening peaks, pump starting currents and inverter limits. Economic analysis can compare array expansion, battery expansion and demand management over replacement cycles. Social analysis can ask who decides which loads count as discretionary. Those later studies gain focus from the present screening result, because they know which lever carried the survival margin.\n\nThe final lesson is modest and durable. A mini-grid is a promise repeated every morning. Panels collect a variable income. Batteries hold a finite reserve with a protected floor. Loads present a daily bill that a community can rank and reduce. Reliability appears when those three statements are checked together across the worst plausible sequence. Anything less is a fair-weather description of a system that must also work in the rain."
+    }
+  ],
+  "slug": "forest-school-solar-mini-grid-cloudy-sequence-battery-floor-audit-physics",
+  "tables": [
+    {
+      "caption": "Four-day cloudy sequence audit for the declared composite forest school mini-grid.",
+      "rows": [
+        [
+          "Case",
+          "Demand (kWh/day)",
+          "End day 2 stored (kWh)",
+          "End day 4 stored (kWh)",
+          "Floor verdict"
+        ],
+        [
+          "Normal load, base system",
+          "7.2",
+          "3.42",
+          "Crosses day 3",
+          "Fails"
+        ],
+        [
+          "Essential load from day 1",
+          "4.8",
+          "8.22",
+          "6.61",
+          "Survives at 44 percent"
+        ],
+        [
+          "Critical load from day 1",
+          "3.6",
+          "10.62",
+          "11.41",
+          "Survives at 76 percent"
+        ],
+        [
+          "Normal load, 4.5 kWp array",
+          "7.2",
+          "5.58",
+          "3.17",
+          "Survives by 0.17 kWh"
+        ],
+        [
+          "Normal load, 22.5 kWh battery",
+          "7.2",
+          "10.17",
+          "3.76",
+          "Fails below 4.5 kWh floor"
+        ]
+      ],
+      "source": "Computed from 3.0 kWp array, performance ratio 0.72, peak sun hours 1.2/0.8/1.5/2.2, 15 kWh battery starting at 90 percent with a 20 percent floor, unless a case states otherwise."
+    },
+    {
+      "caption": "Sensitivity of the essential-load case to performance ratio, starting charge and demand growth.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Values tested",
+          "End day 4 stored (kWh)",
+          "Margin above floor (kWh)",
+          "Reading"
+        ],
+        [
+          "Performance ratio",
+          "0.62 / 0.72 / 0.80",
+          "4.90 / 6.61 / 7.98",
+          "1.90 / 3.61 / 4.98",
+          "Survives tested range"
+        ],
+        [
+          "Starting charge (percent)",
+          "70 / 90 / 100",
+          "3.61 / 6.61 / 8.11",
+          "0.61 / 3.61 / 5.11",
+          "Low start nearly fails"
+        ],
+        [
+          "Essential demand (kWh/day)",
+          "4.8 / 5.76 / 6.0",
+          "6.61 / 2.77 / 1.81",
+          "3.61 / -0.23 / -1.19",
+          "Demand growth breaks case"
+        ]
+      ],
+      "source": "Computed one change at a time from the declared base case with essential demand of 4.8 kWh per day and the same cloudy sequence."
+    }
+  ],
+  "title": "Four Grey Mornings at a Forest School: Cloudy-Sequence Battery Floor and Load Tiering Audit for a Solar Mini-Grid"
+}
