@@ -1,0 +1,273 @@
+{
+  "abstract": "A small wind turbine charging farm batteries rarely points exactly into the wind. The objective of this article is to audit yaw misalignment, the angle between rotor axis and wind. The method is a declared invented composite model with checkable power and charging arithmetic. A 2.4 metre rotor in 7 metres per second wind delivers about 243 watts when aligned. Results show 30 degrees of misalignment cutting output to roughly 182 watts under a cosine squared rule. Charging a usable 1.2 kilowatt hour battery bank then stretches from 4.94 to 6.59 hours. A simultaneous 60 watt house load amplifies the delay from 6.57 to 9.83 hours. A fixed 15 degree offset steals about 130 watt hours over one windy night. Direction scatter leaves net storage near or below the usable target. The conclusion is that geometry, load timing and storage size must be judged together. This contribution offers a new framework pricing crooked rotors in charging hours.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the turbine, farm and battery bank are a declared invented composite teaching scenario, and no real product was tested.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Rotor area: A = pi * 1.2^2 = 4.524 m2",
+    "Wind power: P_wind = 0.5 * 1.15 * 4.524 * 7^3 = 892 W",
+    "Aligned electrical power: P0 = 892 * 0.32 * 0.85 = 243 W",
+    "Yaw model: P(gamma) = P0 * cos(gamma)^p, with p = 2 central and p = 3 pessimistic",
+    "At 30 degrees: P = 243 * 0.750 = 182 W (cosine squared) or 243 * 0.650 = 158 W (cosine cubed)",
+    "Usable storage: E = 12 V * 200 Ah * 0.50 = 1200 Wh",
+    "Fill time with load: t = 1200 / (P(gamma) - 60), giving 6.57 h aligned and 9.83 h at 30 degrees",
+    "Scatter factor: 0.50*cos(5)^2 + 0.30*cos(20)^2 + 0.20*cos(35)^2 = 0.895"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "small wind turbine",
+    "yaw misalignment",
+    "cosine power loss",
+    "battery charging",
+    "tail vane",
+    "farm energy"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:04:52Z",
+  "references": [
+    {
+      "authors": "Manwell, J. F.; McGowan, J. G.; Rogers, A. L.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Wind Energy Explained: Theory, Design and Application",
+      "url": "https://doi.org/10.1002/9781119994367",
+      "year": 2009
+    },
+    {
+      "authors": "Burton, T.; Jenkins, N.; Sharpe, D.; Bossanyi, E.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Wind Energy Handbook",
+      "url": "https://doi.org/10.1002/9781119992714",
+      "year": 2011
+    },
+    {
+      "authors": "Tamaro, S.; Campagnolo, F.; Bottasso, C. L.",
+      "database": "copernicus publications",
+      "source": "Wind Energy Science",
+      "source_site": "https://wes.copernicus.org/",
+      "title": "On the power and control of a misaligned rotor: beyond the cosine law",
+      "url": "https://doi.org/10.5194/wes-9-1547-2024",
+      "year": 2024
+    },
+    {
+      "authors": "Fleming, P.; Churchfield, M.; Scholbrock, A.; Clifton, A.; Schreck, S.; Johnson, K.",
+      "database": "iop publishing",
+      "source": "Journal of Physics: Conference Series",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Detailed field test of yaw-based wake steering",
+      "url": "https://doi.org/10.1088/1742-6596/753/5/052003",
+      "year": 2016
+    },
+    {
+      "authors": "Gebraad, P.; Thomas, J. J.; Ning, A.; Fleming, P.; Dykes, K.",
+      "database": "wiley",
+      "source": "Wind Energy",
+      "source_site": "https://www.wiley.com/",
+      "title": "Maximization of the annual energy production of wind power plants by optimization of layout and yaw-based wake control",
+      "url": "https://doi.org/10.1002/we.1993",
+      "year": 2017
+    },
+    {
+      "authors": "Heck, K. S.; Johlas, H. M.; Howland, M. F.",
+      "database": "cambridge core",
+      "source": "Journal of Fluid Mechanics",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Modelling the induction, thrust and power of a yaw-misaligned actuator disk",
+      "url": "https://doi.org/10.1017/jfm.2023.129",
+      "year": 2023
+    },
+    {
+      "authors": "Betz, A.",
+      "database": "sage journals",
+      "source": "Wind Engineering",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "The maximum of the theoretically possible exploitation of wind by means of a wind motor",
+      "url": "https://doi.org/10.1260/0309-524X.37.4.441",
+      "year": 2013
+    },
+    {
+      "authors": "Halliday, D.; Resnick, R.; Walker, J.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Fundamentals of Physics",
+      "url": "https://www.wiley.com/",
+      "year": 2021
+    },
+    {
+      "authors": "Whale, J.; McHenry, M. P.; Malla, A.",
+      "database": "elsevier",
+      "source": "Renewable Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Scheduling and conducting power performance testing of a small wind turbine",
+      "url": "https://doi.org/10.1016/j.renene.2012.11.032",
+      "year": 2013
+    },
+    {
+      "authors": "Bowen, A. J.; Zakay, N.; Ives, R. L.",
+      "database": "elsevier",
+      "source": "Renewable Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The field performance of a remote 10 kW wind turbine",
+      "url": "https://doi.org/10.1016/S0960-1481(02)00011-3",
+      "year": 2003
+    },
+    {
+      "authors": "Reddy, T. B.",
+      "database": "mcgraw hill",
+      "source": "McGraw Hill",
+      "source_site": "https://www.mheducation.com/",
+      "title": "Linden's Handbook of Batteries",
+      "url": "https://www.mheducation.com/",
+      "year": 2011
+    },
+    {
+      "authors": "International Electrotechnical Commission",
+      "database": "iec",
+      "source": "IEC",
+      "source_site": "https://webstore.iec.ch/",
+      "title": "IEC 61400-2: Wind turbines - Part 2: Small wind turbines",
+      "url": "https://webstore.iec.ch/",
+      "year": 2013
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A small wind turbine on a windy farm rarely points exactly into the wind. Its tail vane hunts from side to side as gusts arrive from shifting directions. Trees, a barn roof and warm ground currents keep bending the local flow. The owner usually watches only the battery voltage at breakfast. That single reading hides a geometric problem that repeats all night. Every degree of yaw misalignment, meaning the angle between rotor axis and wind, taxes the harvest. Standard wind textbooks define that angle before they discuss any power curve [1]. A farm machine charging batteries therefore deserves a closer audit. How much charging time does a crooked rotor quietly add? That question is the problem examined in this article.\n\nThe objective is to audit yaw misalignment for one declared small turbine. The machine charges a house battery bank on a windy smallholding. No claim is made about a named commercial product or a real farm. Instead, a transparent composite case exposes the arithmetic that owners seldom see. Wind energy handbooks treat rotor area, air density and wind speed as the starting quantities [2]. Recent rotor research warns that simple cosine rules are only approximations [3]. Those two facts frame the present contribution. The audit separates geometric loss from weak wind, tired batteries and optimistic nameplates. It also shows why a modest percentage loss can become a large delay. A house load running during charging amplifies the penalty in a nonlinear way.\n\nFarmers often blame the battery when morning voltage looks disappointing. Sometimes the battery truly is old, sulfated or undersized for the load. Sometimes the wind simply blew below the useful range for hours. Yet a bent tail vane can steal energy on every single gust. A loose yaw bearing can do the same while looking harmless from the ground. Cable twist after repeated rotations may hold the nacelle away from the wind. Even a healthy free-yaw machine lags behind rapid direction changes. The gap in everyday advice is that these causes are rarely priced in watt-hours. This article prices them with checkable numbers rather than folklore. The result is a practical diagnostic order for a small off-grid system.\n\nYaw is familiar in large wind farms for a different reason. Operators deliberately misalign an upstream turbine to steer its wake sideways. Field tests have measured that intentional strategy on utility machines [4]. A lone farm turbine gains nothing from such steering, because no neighbour waits downwind. For the lone machine, misalignment is pure loss plus extra unsteady loading. Wake steering studies still help here, since they quantify how power falls with yaw angle [5]. Their exponents and uncertainties transfer cautiously to a small rotor. The scale differs, the tail vane differs, and turbulence near the ground is stronger. Those differences argue for a bracket of models rather than one false precision. This audit therefore compares a cosine-squared rule with a cosine-cubed rule.\n\nThe distinction between those exponents matters more than it first appears. A naive argument cubes the wind component perpendicular to the rotor disc. That gives a cosine-cubed penalty and a dramatic loss at thirty degrees. Momentum theory and experiments often find a gentler fall, because induction changes with yaw [6]. A cosine-squared rule sits inside that gentler family for moderate angles. Neither rule should be worshipped as a law of nature. The honest approach reports both and watches whether decisions change. If a repair is worthwhile under both rules, the decision is robust. If only the harsher rule justifies action, measurement should come before spending. That decision discipline is a novel feature of this small-turbine audit.\n\nBattery charging adds a second nonlinearity that pure aerodynamics misses. A turbine does not charge into an empty bucket at a fixed rate. The house draws lights, a refrigerator and a router while the wind blows. Only power above that simultaneous load actually raises stored energy. When yaw loss pushes generation closer to the load, net charging collapses faster than gross power. A twenty-five percent gross loss can halve the surplus available for storage. Owners feel that collapse as a battery that never quite fills. The same effect explains quarrels between neighbours with identical turbines. One house runs a freezer all night, while the other switches loads off. Geometry, load timing and storage size must be audited together.\n\nThe article proceeds through theory, method, results and practical interpretation. Theoretical Background derives the power equation and the yaw factors from first principles. Approach declares every invented input, so any reader can recompute each figure. Development and Discussion tests angles, wind speeds, direction scatter and a rated-power cap. Conclusion restates the objective, method and results in compact form. The contribution is a new framework for pricing crooked rotors in charging hours. It extends textbook power curves into the battery room, where owners actually judge success. All numerical scenarios are invented composites, openly labelled as such. No turbine was climbed, no battery was cycled, and no farm was visited.\n\nA concrete evening makes the abstraction visible. Suppose the wind freshens after supper and the refrigerator cycles through the night. The owner expects the battery to recover before morning milking or school departure. If the rotor sits thirty degrees off, recovery quietly slips beyond dawn. Nothing dramatic breaks, and no alarm sounds in the house. The loss appears only as a lower voltage and a shorter reserve. Repeated across a season, those small deficits decide whether a generator runs. Fuel, noise and battery wear then enter a story that began with geometry. Pricing the angle is therefore an economic act as well as a physical one. It tells the owner which repair buys back the most mornings.\n\nThe stakes are modest in watts and large in lived experience. A few dozen watts decide whether lights stay bright through a winter evening. They decide whether a freezer holds temperature during a calm, cloudy week. Small systems live close to their margins, so geometry deserves respect. This audit gives that respect a number, an angle and a clock."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Wind power begins with kinetic energy carried through the rotor disc. Air of density rho crosses area A at speed v each second. The mass flow is rho times A times v. Each kilogram carries one half v squared of kinetic energy. Multiplying mass flow by specific energy gives one half rho A v cubed. Manwell, McGowan and Rogers present this relation as the foundation of wind resource analysis [1]. The cubic speed term dominates every practical judgement about a site. Doubling wind speed multiplies available power by eight, before any losses. A small error in measured speed therefore becomes a large error in expected energy. Yaw enters later, but it multiplies this already sensitive quantity.\n\nA rotor cannot extract all the kinetic power crossing its disc. Air must keep moving downstream, or fresh air could not enter. Betz derived the ideal ceiling of sixteen twenty-sevenths, about fifty-nine percent [7]. Real small rotors operate far below that ceiling, especially in turbulent farm air. The power coefficient, written Cp, states the fraction captured as shaft power. Blade shape, tip speed ratio, pitch setting and Reynolds number all move Cp. Burton and co-authors describe these aerodynamic dependencies in engineering detail [2]. A Cp near 0.32 is a plausible declared value for a decent small rotor. It is neither a promise nor a measurement in this theoretical audit. Generator, rectifier, cable and charge-controller losses then reduce shaft power further.\n\nElectrical power to the battery can be written as a product of factors. One half rho A v cubed gives the wind power through the disc. Multiplying by Cp gives shaft power at the hub. Multiplying by an electrical efficiency gives power delivered toward storage. That efficiency bundles generator, rectifier, wiring and controller behaviour into one declared number. Real efficiency varies with current, temperature and battery voltage. A constant 0.85 keeps the audit readable while staying within a credible range. Halliday, Resnick and Walker treat such efficiency chains as ordinary energy accounting [8]. The accounting identity matters because yaw loss multiplies the whole chain. A crooked rotor cannot be rescued by a slightly better cable. Conversely, fixing yaw raises every downstream watt at once.\n\nYaw misalignment tilts the rotor disc away from the incoming flow. Only the velocity component normal to the disc drives the classical streamtube. That component equals v times the cosine of the yaw angle. Cubing it suggests power should fall as cosine cubed. Tamaro, Campagnolo and Bottasso show why that naive reading is incomplete [3]. A yawed rotor behaves partly like a finite lifting wing, not a simple sieve. Induction, thrust coefficient and control strategy all reshape the loss curve. Heck, Johlas and Howland likewise find power above the cosine-cubed prediction [6]. Their actuator-disc analysis ties the penalty to how hard the rotor works. A lightly loaded rotor loses less to yaw than the naive cube suggests.\n\nEngineering practice often compresses this physics into a cosine exponent. Power at yaw angle gamma is modelled as aligned power times cosine to the power p. Fitted exponents in the literature commonly fall between about 1.7 and 3. Wake steering research reports values near 1.88 for some large turbines [5]. Wind tunnel and field studies find different exponents for different machines [4]. A small tail-vane rotor in ground turbulence may sit elsewhere in that range. This audit adopts p equals 2 as its central, deliberately moderate rule. It also carries p equals 3 as a pessimistic bracket throughout the discussion. Reporting both prevents a single exponent from masquerading as certainty. Decisions that survive both brackets deserve more confidence than either number alone.\n\nSmall turbines differ from utility machines in how yaw is controlled. A tail vane provides passive restoring torque, with no motor or sensor. Its authority depends on vane area, boom length and local turbulence. Friction in the yaw bearing creates a dead band around the true wind direction. The rotor can sit several degrees off while the vane still looks centred. Whale, McHenry and Malla document how hard small-turbine power testing can be [9]. Their work warns that manufacturer curves and field results often diverge at higher speeds. Bowen, Zakay and Ives recorded fifteen months of remote small-turbine operation [10]. Such field studies ground this audit in real operating messiness. A declared angle distribution is therefore more honest than assuming perfect alignment.\n\nBattery storage converts power into time, and time is what owners feel. Stored energy equals voltage times ampere-hours, adjusted for usable depth of discharge. Lead-acid banks are commonly cycled to about half their nameplate capacity. Linden's handbook explains why deeper discharge shortens cycle life [11]. A twelve-volt, two-hundred ampere-hour bank stores 2.4 kilowatt-hours on paper. Half of that, 1.2 kilowatt-hours, is the usable target adopted here. Charging time equals that target divided by net charging power. Net power subtracts the simultaneous house load from turbine output. This subtraction is where yaw loss gains its surprising leverage. The closer generation sits to the load, the longer the final filling takes.\n\nSafety and rating limits bound the model at high wind speeds. Small turbines furl, pitch or brake to protect themselves in strong gusts. The international standard for small wind turbines covers design and safety requirements [12]. A rated cap near 400 watts is declared for the composite machine. Above the cap, extra wind no longer raises electrical output. Yaw loss then looks smaller, because the aligned machine was already clipped. Below cut-in, the opposite distortion appears at the low end. The generator must exceed battery voltage before any charging current flows. Yaw raises the effective cut-in wind speed for a given electrical threshold. Both bounds remind readers that a single percentage loss cannot describe every hour.\n\nTurbulence complicates the tidy picture without removing its core. Gusts arrive with direction changes faster than a tail vane can follow. The rotor then samples a distribution of angles rather than one steady offset. Because cosine squared curves downward, large excursions cost disproportionately more. Averaging the angle first and applying the cosine afterwards understates the loss. Correct accounting averages the cosine factor over time instead. That distinction, a form of Jensen inequality in work clothes, matters on sheltered farms. Buildings and tree lines generate exactly the swirling flow that produces scatter. Raising the tower can therefore help twice, through speed and steadier direction. Siting and alignment are partners, not rival explanations for weak charging.\n\nOne further distinction separates yaw from simple area projection. A tilted disc also presents an elliptical silhouette to the flow. Projected area falls only as cosine, far gentler than power itself. Owners who reason from silhouette alone therefore underestimate the penalty badly. The cubic speed law, not the silhouette, governs the energy at stake."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit built on a declared invented composite dataset. No turbine, battery, farm or owner was measured for this article. Every input is stated here, following the method transparency that peer review expects. The rotor diameter is 2.4 metres, giving a swept area of 4.524 square metres. Air density is 1.15 kilograms per cubic metre, typical of warm inland conditions. The reference wind speed is 7 metres per second at hub height. The power coefficient is 0.32, and electrical efficiency is 0.85. These criteria were selected to represent a competent, not miraculous, small machine. Sensitivity cases later move wind speed and angle to test robustness. A reader with different inputs can substitute them into the same equations.\n\nThe base calculation proceeds in four transparent steps. First, wind power through the disc equals one half rho A v cubed. With the declared inputs, that product is about 892 watts. Second, multiplying by Cp 0.32 gives roughly 286 watts at the shaft. Third, multiplying by efficiency 0.85 gives about 243 watts toward the battery. Fourth, yaw factors scale that aligned electrical power downward. Cosine squared is the central rule, and cosine cubed is the pessimistic bracket. Angles tested are 0, 10, 15, 20, 30 and 40 degrees. Each angle represents a sustained average misalignment, not a momentary gust swing. Sustained angles model a bent vane, bearing friction or persistent direction scatter.\n\nCharging time uses a declared usable storage target of 1.2 kilowatt-hours. That target equals half of a twelve-volt, two-hundred ampere-hour lead-acid bank. Two charging situations are compared for every yaw angle. In the first, the whole turbine output goes into storage. In the second, a steady 60 watt house load runs during charging. The load represents lights, a small refrigerator average and network equipment. Net charging power is turbine output minus those 60 watts. Charging time is 1200 watt-hours divided by net power in watts. This procedure exposes the amplification that gross percentages conceal. It also mirrors the real complaint that a battery never quite fills.\n\nA direction-scatter scenario replaces one fixed angle with a time distribution. Half the windy hours sit near 5 degrees of misalignment. Thirty percent sit near 20 degrees, as the vane lags shifting flow. Twenty percent sit near 35 degrees during turbulent direction swings. The weighted yaw factor averages cosine powers over those shares. Energy over an eight-hour windy night follows from mean power times duration. The same 60 watt load is subtracted for the net storage figure. This sample of hours is invented, and it is labelled as invented. Its purpose is to show why average angle alone misleads owners. Because cosine curves bend, scattered angles cost more than their mean suggests.\n\nSensitivity analysis varies one influence at a time from the base case. Wind speeds of 3, 4, 5, 7 and 9 metres per second are tested. The cubic law rescales aligned power at each speed before yaw factors apply. A 400 watt rated cap is imposed in the high-wind case. That cap represents furling or controller limiting on the composite machine. A charging threshold near 25 watts illustrates cut-in behaviour at low wind. Effective cut-in speed under yaw follows from inverting the cosine factor. Each sensitivity case keeps rotor, density, Cp and efficiency unchanged. Comparing cases therefore isolates geometry from site and hardware differences. The analysis deliberately avoids inventing a full annual wind distribution.\n\nReference selection followed explicit inclusion and exclusion criteria. Textbooks were included for the power equation, Betz limit and battery practice [1][2][7][11]. Peer-reviewed yaw studies were included for exponent evidence and model limits [3][6][4][5]. Small-turbine field and testing studies were included for operating realism [9][10]. The small-turbine safety standard was included for rating and protection context [12]. A general physics text supports the energy-accounting treatment [8]. Marketing pages, anonymous calculators and unsourced forums were excluded from the reference list. Every listed reference is cited in the text at least once. Citation numbers follow first appearance, so readers can trace each claim. Sources span several publishers and databases, reducing dependence on one tradition.\n\nLimitations are declared before results, not buried after them. Constant Cp ignores how yaw changes blade loading across each revolution. Constant efficiency ignores rectifier behaviour at low current and high temperature. The model omits turbulence intensity, vertical shear and tower shadow effects. It also omits battery charge acceptance, which falls as the bank approaches full. Real charging therefore slows near the top in a way this audit understates. Angle distributions are illustrative, not measured at any farm. Exponents are brackets drawn from larger machines and theory, not small-rotor certainties. These exclusions keep the arithmetic checkable at the price of realism. The conclusions are accordingly framed as diagnostic guidance, not site predictions.\n\nReproducibility is the final methodological commitment of this audit. Equations are listed separately with numbers substituted, not merely symbols. Tables report the same quantities that the prose interprets, without hidden rounding tricks. Rounding is to three significant figures, matching the precision of declared inputs. A reader with a pocket calculator can verify every headline figure. Disagreement can then focus on inputs and exponents, where it belongs. That is the proper scientific use of an invented composite scenario. It cannot prove what one farm will harvest next winter. It can prove how geometry, load and storage interact in principle. The Development and Discussion section now applies that principle to the numbers.\n\nTwo worked checks guard against arithmetic slips in the headline figures. First, the aligned power was recomputed from area, density and speed independently. The product 0.5 times 1.15 times 4.524 times 343 equals about 892 watts. Applying Cp and efficiency in either order gives the same 243 watts. Second, every fill time was checked by multiplying net power by duration. Each product returns the declared 1200 watt-hours within rounding. Scatter factors were likewise recomputed from the three angle shares. These cross-checks are mundane, and that is precisely their value. A theoretical audit earns trust through boring consistency, not rhetorical flourish. Readers should demand the same discipline from any energy claim.\n\nRounding follows the precision of the declared inputs throughout. Powers are reported to the nearest watt, times to two decimal places. Percentages are rounded to whole numbers in prose for readability. Tables keep one extra digit where comparison between angles benefits. No conclusion in this audit depends on the final rounded digit."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Results show a gentle penalty at small angles and a steep one later. Aligned output at 7 metres per second is about 243 watts. At 10 degrees, cosine squared leaves 235 watts, a loss near 3 percent. At 20 degrees, output falls to about 214 watts. At 30 degrees, only about 182 watts reach the battery circuit. At 40 degrees, output drops to roughly 142 watts. The cosine-cubed bracket is harsher at every nonzero angle. It gives 201 watts at 20 degrees and 158 watts at 30 degrees. Even the gentler rule removes a quarter of gross power at 30 degrees. A visibly crooked rotor is therefore never a cosmetic issue [3][6].\n\nCharging time translates those watts into owner experience. Filling the usable 1.2 kilowatt-hours takes 4.94 hours when aligned. At 20 degrees, the same filling needs about 5.60 hours. At 30 degrees, it needs roughly 6.59 hours of steady 7 metre wind. At 40 degrees, the wait stretches to about 8.43 hours. The extra hour and two-thirds at 30 degrees can consume the whole windy evening. Nothing about the battery changed during those calculations. Only the angle between rotor and wind moved. This finding explains why owners misdiagnose geometry as storage failure. Voltage at dawn reflects geometry accumulated over the entire night. Checking tail-vane straightness belongs before buying a larger bank.\n\nThe simultaneous house load amplifies every figure in a striking way. With 60 watts drawn during charging, aligned net power is 183 watts. Filling time rises from 4.94 to about 6.57 hours. At 20 degrees, net power is 154 watts and filling takes 7.78 hours. At 30 degrees, net power falls to 122 watts. Filling then needs about 9.83 hours, longer than most windy nights. At 40 degrees, only 82 net watts remain, stretching filling to 14.6 hours. Gross power fell by a quarter at 30 degrees, yet filling time grew by half. Evidence of this amplification is the central practical result. Load timing can matter as much as rotor condition on marginal nights [11].\n\nA fixed 15 degree offset deserves separate attention, because it looks innocent. Cosine squared at 15 degrees is 0.933, a loss of about 7 percent. That removes roughly 16 watts from the aligned 243 watt output. Over an eight-hour windy night, the shortfall totals about 130 watt-hours. That energy equals more than two hours of the declared house load. A bent tail boom or twisted cable can easily hold such an offset. From the ground, the rotor still appears to face the wind. Only a compass check against a windsock reveals the error. The audit therefore recommends measuring alignment, not eyeballing it. Small persistent errors beat large rare errors in annual energy theft.\n\nDirection scatter costs more than a single average angle suggests. The declared distribution spends half its hours near 5 degrees. Thirty percent sit near 20 degrees, and twenty percent near 35 degrees. Its weighted cosine-squared factor is about 0.895. Mean output over the windy night is therefore near 217 watts. Eight hours deliver roughly 1.74 kilowatt-hours gross. After the 60 watt load, net storage gain is about 1.26 kilowatt-hours. That barely covers the usable bank target in one good night. Under cosine cubed, the weighted factor falls to about 0.853. Net storage then drops near 1.18 kilowatt-hours, short of the target. Scatter, not just mean angle, decides whether morning voltage looks healthy [9][10].\n\nWind speed changes the meaning of the same yaw angle. At 5 metres per second, aligned output is only about 88 watts. A 30 degree error cuts that to roughly 66 watts. After the house load, almost nothing remains for storage. At 4 metres per second, aligned output is about 45 watts. The yawed machine delivers near 34 watts, below the house load itself. The battery then discharges while the turbine visibly spins. At 3 metres per second, output near 19 watts may not charge at all. Rectifier and controller thresholds swallow such small power. Yaw raises effective cut-in from 3.5 to about 3.85 metres per second at 30 degrees. Marginal winds are where crooked rotors do their worst damage.\n\nStrong wind reverses the story through the rated-power cap. At 9 metres per second, uncapped aligned output would reach about 516 watts. The declared 400 watt cap clips that surplus for protection [12]. A 30 degree yaw error reduces uncapped output to about 387 watts. Compared with the capped 400 watts, the visible loss is only 3 percent. Owners may therefore see fine charging on stormy nights despite misalignment. The fault hides precisely when energy is abundant. It reappears on ordinary nights, when every watt counts. Testing alignment only in strong wind is a diagnostic trap. Moderate wind, near 6 to 7 metres per second, exposes geometry best. Power-curve testing standards exist partly to prevent such selective impressions [9].\n\nComparing exponents shows which decisions are robust and which are not. At 20 degrees, cosine squared predicts 214 watts, cosine cubed 201 watts. Both rules agree that roughly an eighth of power is missing. Repairing a 20 degree offset is justified under either bracket. At 40 degrees, the rules diverge sharply, giving 142 against 109 watts. Both still demand urgent mechanical attention, so the decision again survives. Disagreement matters mainly for forecasting energy, not for choosing repairs. Wake steering literature shows similar exponent uncertainty on large machines [4][5]. A farm owner should therefore fix angles first and argue exponents later. Measurement of actual current, paired with angle logging, can settle the local exponent. Until then, the bracket is the honest forecast.\n\nSeveral rival explanations must be excluded before blaming yaw alone. A tired battery accepts charge poorly and sags early under load [11]. Undersized cables waste power as heat, especially at twelve volts. A charge controller with wrong voltage settings can throttle a healthy turbine. Shading by a new barn or grown trees can spoil the wind itself. Blade damage, bearing drag and loose magnets also cut output. The audit does not claim yaw is the usual culprit on every farm. It claims yaw is cheap to check and expensive to ignore. A compass, a windsock and a clamp meter form the first diagnostic kit. Battery replacement, by contrast, is expensive and often premature. Order of investigation should follow cost, not frustration.\n\nPractical recommendations follow directly from the numbers presented. First, verify tail-vane alignment against the rotor axis on a calm day. Second, free the yaw bearing and check cable twist through full rotation. Third, log charging current beside wind direction for several ordinary nights. Fourth, shift discretionary loads away from marginal charging hours. Fifth, judge the battery only after geometry and loads are cleared. These steps cost little and attack the amplification mechanism directly. They also respect the safety standard governing small turbines [12]. Climbing a tower in wind to chase degrees is never recommended. Lowering the machine or waiting for calm weather is the sane procedure. Physics rewards patience here, because the loss repeats every night until fixed.\n\nLimitations qualify every recommendation without dissolving them. Real Cp varies with yaw, turbulence and blade condition in complex ways [2][3]. Charge acceptance falls near full, lengthening real filling beyond these estimates. Direction scatter at a sheltered farm could exceed the declared distribution. Exponents borrowed from larger rotors may misstate a tail-vane machine. None of these caveats reverses the sign of the yaw penalty. All of them argue for local measurement after mechanical correction. The audit contribution is a framework, not a substitute for that measurement. It tells owners which quantities to log and why they interact. Future field work could fit exponents for specific small rotors. Such data would turn this bracketed audit into a calibrated tool.\n\nTower height interacts with yaw in a way owners rarely consider. Higher placement usually finds faster and steadier wind above roofs and trees. Faster wind raises power through the cubic law, masking a fixed angle error. Steadier direction reduces scatter, attacking the loss from the other side. A short tower in turbulent air suffers both penalties at once. Its rotor sees slower wind and wider angle excursions every night. Comparing two farms without noting tower height therefore misleads judgement. The declared model holds height implicit inside the 7 metre wind speed. A real diagnosis should log speed and direction at hub height together. Only paired records can separate a poor site from a crooked machine.\n\nBattery size changes the visibility of yaw loss, not its existence. A larger bank absorbs a bad night without obvious voltage collapse. The owner may then credit storage for what geometry is quietly taxing. A smaller bank exposes the same loss immediately, sometimes unfairly blaming the battery. Oversizing storage to hide misalignment is an expensive anaesthetic. It also risks chronic undercharging, which sulfates lead-acid plates over time [11]. Correct order remains alignment first, load timing second, storage last. Each step is cheaper than the next and clarifies the following decision. The numbers in the first table let owners test that order with their own inputs. Substituting local load and bank size takes minutes with a calculator.\n\nA seasonal view sharpens the same point for planning. Winter nights are long, loads are heavy and recovery time matters most. A crooked rotor then taxes exactly the hours with least margin. Summer abundance can forgive the same fault for months. Seasonal forgiveness is another reason misalignment survives undetected for years."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit yaw misalignment on a small farm wind turbine. The method used a declared invented composite model with checkable arithmetic. A 2.4 metre rotor in 7 metre wind delivers about 243 watts aligned. Results show 30 degrees of misalignment cutting output to roughly 182 watts. Charging the usable 1.2 kilowatt-hour bank then stretches from 4.94 to 6.59 hours. With a 60 watt house load running, filling stretches from 6.57 to 9.83 hours. That amplification is the conclusion owners should remember. Gross percentage loss understates the delay felt at the battery. Geometry, load timing and storage size must be judged together.\n\nDirection scatter and fixed offsets reinforce the same conclusion. A modest 15 degree offset steals about 130 watt-hours over one windy night. Scattered angles leave net storage near the usable target, or below it. Marginal winds suffer most, because yaw raises effective cut-in speed. Strong winds hide the fault behind the rated-power cap. Both cosine brackets agree on the repair decision at practical angles. The contribution is a new framework pricing crooked rotors in charging hours. It extends power-curve thinking into the battery room. Owners should check vane alignment, bearing freedom and cable twist first. Battery replacement belongs after geometry and loads are cleared. A straight rotor is the cheapest capacity a farm can buy.\n\nThe practical message survives every sensitivity case examined here. Small angles cost little, moderate angles cost evenings, and large angles cost nights. A simultaneous house load converts percentage loss into disproportionate delay. Direction scatter punishes sheltered sites beyond what average angle suggests. Strong wind conceals the fault, while marginal wind exposes it cruelly. None of these findings requires exotic equipment to act upon. A compass, a windsock, a clamp meter and a calm day suffice. Mechanical straightness is a form of stored energy that never self-discharges. Farms that guard it harvest more from the same wind, rotor and battery. That is the quiet dividend of pointing exactly where the wind comes from.\n\nFuture work should measure yaw exponents on real tail-vane rotors. Paired logging of angle, current, wind speed and battery voltage would calibrate this framework. Several rotor sizes and tower heights would show where the bracket narrows. Until such data exist, the honest forecast remains a range, not a point. The present audit supplies the questions and the arithmetic for that fieldwork. Its invented composite numbers are a scaffold, openly labelled and easily replaced. Replacing them with measured values is the natural next step for any owner. The physics will not change, but the confidence attached to each figure will. That progression from bracket to calibration is how small energy systems mature.\n\nOwners who remember one sentence should remember the amplification. Net charging power, not gross turbine power, sets the filling clock. Every watt lost to yaw comes straight out of that small surplus. Straightening the rotor therefore buys time at a leveraged rate. Few repairs on a small farm offer so much for so little. The wind was already there, waiting to be faced squarely. Facing it is the whole secret, and it costs almost nothing. That simple habit protects every windy night of the year ahead."
+    }
+  ],
+  "slug": "small-wind-turbine-yaw-misalignment-cosine-loss-battery-charging-audit-physics",
+  "tables": [
+    {
+      "caption": "Yaw angle, electrical power and battery filling time for the declared small wind turbine at 7 m/s.",
+      "rows": [
+        [
+          "Yaw angle (degrees)",
+          "Cosine squared factor",
+          "Power (W)",
+          "Fill time, no load (h)",
+          "Fill time, 60 W load (h)"
+        ],
+        [
+          "0",
+          "1.000",
+          "243",
+          "4.94",
+          "6.57"
+        ],
+        [
+          "10",
+          "0.970",
+          "235",
+          "5.10",
+          "6.84"
+        ],
+        [
+          "15",
+          "0.933",
+          "226",
+          "5.30",
+          "7.21"
+        ],
+        [
+          "20",
+          "0.883",
+          "214",
+          "5.60",
+          "7.78"
+        ],
+        [
+          "30",
+          "0.750",
+          "182",
+          "6.59",
+          "9.83"
+        ],
+        [
+          "40",
+          "0.587",
+          "142",
+          "8.43",
+          "14.6"
+        ]
+      ],
+      "source": "Computed from rotor diameter 2.4 m, air density 1.15 kg/m3, Cp 0.32, efficiency 0.85, usable storage 1.2 kWh and optional 60 W house load."
+    },
+    {
+      "caption": "Sensitivity of yaw loss to wind speed, direction scatter, exponent choice and rated cap.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Values tested",
+          "Result",
+          "Reading"
+        ],
+        [
+          "Wind speed (m/s)",
+          "5 / 7 / 9",
+          "88 / 243 / 516 W aligned",
+          "Cubic law dominates site judgement"
+        ],
+        [
+          "30 degree yaw at low wind",
+          "4 m/s",
+          "34 W, below 60 W load",
+          "Battery discharges while rotor spins"
+        ],
+        [
+          "Direction scatter, 8 h",
+          "cosine squared / cubed",
+          "1.26 / 1.18 kWh net",
+          "Scatter decides morning voltage"
+        ],
+        [
+          "Exponent at 30 degrees",
+          "p = 2 / p = 3",
+          "182 / 158 W",
+          "Repair decision survives both"
+        ],
+        [
+          "Rated cap at 9 m/s",
+          "400 W cap, 30 degrees",
+          "387 W visible",
+          "Strong wind hides misalignment"
+        ]
+      ],
+      "source": "Computed one change at a time from the declared base case; scatter shares are 50 percent near 5 degrees, 30 percent near 20 degrees and 20 percent near 35 degrees."
+    }
+  ],
+  "title": "The Crooked Rotor on a Windy Farm: Yaw Misalignment, Cosine Power Loss and Battery Charging Time Audit"
+}
