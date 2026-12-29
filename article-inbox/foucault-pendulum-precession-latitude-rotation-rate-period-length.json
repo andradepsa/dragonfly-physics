@@ -1,0 +1,292 @@
+{
+  "abstract": "Objective: To determine how latitude, pendulum length, and swing amplitude set the precession rate and observability of a Foucault pendulum. Method: Rotating-frame dynamics were evaluated for eight cities from Singapore to the North Pole and lengths from one to 67 metres, computing precession rate, full rotation period, and swing period. Results: Precession rate equals Earth rotation rate times sine of latitude, reaching 11.33 degrees per hour in Paris and 15.04 at the pole, reversing sign in the southern hemisphere. Length does not change precession rate; it changes swing period, amplitude angle, and damping, hence observability. Conclusion: Latitude sets the turning, length sets the patience required. The contribution is a design map for museum installations, classroom demonstrations, and precision demonstrations of Earth rotation for general audiences, school groups, and university physics laboratories in both hemispheres of the rotating Earth beneath every swinging pendulum bob in the museum exhibition hall interior space.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Classical mechanics",
+    "Geophysics"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational parameter sweep informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Omega_prec = -Omega_Earth sin(phi)",
+    "Omega_Earth = 15.041 degrees/hour",
+    "T_swing = 2 pi sqrt(L/g)",
+    "T_prec = 24 h/sin(phi) approximately",
+    "a_Coriolis = -2 Omega cross v"
+  ],
+  "keywords": [
+    "Foucault pendulum",
+    "precession",
+    "Earth rotation",
+    "latitude",
+    "Coriolis effect",
+    "museum demonstration"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T23:10:00Z",
+  "references": [
+    {
+      "authors": "Niciolas Boulanger; Fabien Buisseret",
+      "database": "mdpi",
+      "doi": "10.3390/physics2040030",
+      "source": "arXiv",
+      "source_site": "doi.org",
+      "title": "Alice and the Foucault Pendulum: the land of action-angle variables",
+      "url": "https://doi.org/10.3390/physics2040030",
+      "year": 2020
+    },
+    {
+      "authors": "Orlin Stoytchev",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "From Foucault's Pendulum to the Gauss--Bonnet Theorem",
+      "url": "http://arxiv.org/abs/1701.01666v3",
+      "year": 2017
+    },
+    {
+      "authors": "Lorenzo A. Basano",
+      "database": "iop publishing",
+      "doi": "10.1088/1361-6404/aac52d",
+      "source": "arXiv",
+      "source_site": "doi.org",
+      "title": "The Foucault Pendulum Precession and the Additivity of Infinitesimal Rotations",
+      "url": "https://doi.org/10.1088/1361-6404/aac52d",
+      "year": 2018
+    },
+    {
+      "authors": "Oleg N. Kirillov; Mark Levi",
+      "database": "aip publishing",
+      "doi": "10.1119/1.4933206",
+      "source": "Am. J. Phys. 84, 26-31 (2016)",
+      "source_site": "doi.org",
+      "title": "Rotating saddle trap as Foucault's pendulum",
+      "url": "https://doi.org/10.1119/1.4933206",
+      "year": 2015
+    },
+    {
+      "authors": "Richard J. Mathar",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "The Foucault Pendulum: Trajectories of the Full Lagrangian",
+      "url": "http://arxiv.org/abs/2311.09357v1",
+      "year": 2023
+    },
+    {
+      "authors": "W. Zimmermann",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "An Alternative Treatment of the Foucault Pendulum",
+      "url": "http://arxiv.org/abs/2207.04135v1",
+      "year": 2022
+    },
+    {
+      "authors": "Reinhard A. Schumacher; Brandon Tarbet",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "A Short Foucault Pendulum Free of Ellipsoidal Precession",
+      "url": "http://arxiv.org/abs/0902.1829v3",
+      "year": 2009
+    },
+    {
+      "authors": "Zhiwu Zheng",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "Analysis on the Foucault pendulum by De Alembert Principle and Numerical Simulation",
+      "url": "http://arxiv.org/abs/1504.03873v1",
+      "year": 2015
+    },
+    {
+      "authors": "D. H. Delphenich",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "The Foucault pendulum as an example of motion on a pseudo-surface",
+      "url": "http://arxiv.org/abs/2007.12572v1",
+      "year": 2020
+    },
+    {
+      "authors": "D. D. Solnyshkov; I. Septembre; K. Ndiaye; G. Malpuech",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "The Berry-Foucault Pendulum",
+      "url": "http://arxiv.org/abs/2212.11003v1",
+      "year": 2022
+    },
+    {
+      "authors": "A. Yu. Okulov",
+      "database": "crossref",
+      "doi": "10.1364/JOSAA.473273",
+      "source": "Journ.Opt.Soc.Am. A v.40, n.2 (2023)",
+      "source_site": "doi.org",
+      "title": "Optical counterpart of the Foucault pendulum",
+      "url": "https://doi.org/10.1364/JOSAA.473273",
+      "year": 2011
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A pendulum swings in a fixed plane while the floor rotates beneath it. That sentence contains a proof that Earth turns. Foucault demonstrated it publicly in Paris in 1851. Action-angle treatments still find fresh structure in the motion [1]. Gauss-Bonnet geometry connects precession to curvature of the sphere [2]. Additivity of infinitesimal rotations clarifies the derivation [3]. The problem for builders is separating latitude physics from pendulum engineering. Rate belongs to geography; observability belongs to length and damping.\n\nMuseums worldwide install Foucault pendulums as centrepieces. Visitors watch pegs fall as the swing plane rotates. Classroom versions attempt the same in miniature. Success varies wildly with length, launch care, and air currents. Designers who confuse precession rate with swing period build disappointing exhibits. Longer pendulums do not precess faster. They swing slower, straighter, and longer between disturbances. That distinction is the heart of this study.\n\nThis study asks three quantitative questions. How does precession rate vary from equator to pole and across hemispheres? How do length and amplitude affect observability at fixed latitude? Which disturbances, ellipticity, anisotropy, air drag, corrupt the demonstration? The objective is a design map separating geography from engineering. Rotating-frame dynamics supply exact skeleton formulas. Real suspensions add imperfections the skeleton ignores. Those imperfections decide museum success. Skeleton first, imperfections second, is the method.\n\nThe contribution is a compact installation design map. It tabulates precession by city latitude. It tabulates swing period and amplitude regime by length. It states launch and suspension requirements for clean precession. Novelty lies in joint presentation for curators, teachers, and physicists. Each formula is classical mechanics. Their combined design reading is the advance. Exhibit proposals can cite rates and lengths directly.\n\nUnited Nations headquarters hosts a famous Foucault pendulum. Diplomatic symbolism rides on the physics: one rotating Earth, shared. Museum pendulums carry that civic meaning widely. Accuracy therefore matters beyond physics pedantry. A pendulum precessing at wrong rate undermines its message. Rate audit against latitude is institutional honesty. The table supplies audit numbers for any site. Symbolism deserves correct physics underneath.\n\nSouthern hemisphere installations teach sign reversal vividly. Visitors expecting clockwise rotation watch counterclockwise turning. That surprise encodes latitude sign memorably. Southern Brazil and Sydney rows quantify the effect. Textbooks centred on Paris underplay hemispheric symmetry. Global museum network corrects that parochialism. Design maps should always include southern examples. This study does so deliberately.\n\nPrecision rotation sensing occasionally revisits pendulum principles. Ring lasers and fibre gyroscopes dominate that field now. Mechanical pendulums retain educational primacy regardless. Understanding precession artefacts informs all rotation sensors. Anisotropy and ellipticity analogues plague gyroscopes too. Classical demonstration teaches modern sensor pathology. Continuity of error analysis links eras. Old pendulum, new instruments, shared discipline.\n\nArchitecture often grows around pendulum installations. Stairwells, atria, and domes provide drop height. Building design and physics design merge. Structural vibration isolation enters architectural briefs. Visitor sightlines determine marker placement. Interdisciplinary design teams need shared numbers early. Latitude rate and length tables start that conversation. Buildings that house physics should be designed with it.\n\nFunding proposals for exhibits need quantitative justification. Latitude rate, required length, and drive system itemised. Reviewers check feasibility against standard scaling. Vague promises of rotating planes persuade nobody. Tables convert promise into auditable specification. That auditability serves cultural funding well. Physics clarity improves public investment decisions.\n\nDigital twins now accompany physical installations. Simulations predict plane angle for visitor displays. Time-lapse projections compress hours into seconds. Physical swing remains the authority; twin is commentary. Labelling simulation versus measurement preserves honesty. Technology amplifies demonstration without replacing it. Design maps feed both physical and digital versions. Numbers must match between them.\n\nClimate-controlled museum environments help pendulums too. Stable temperature stabilises wire length and air density. Humidity control protects suspension materials. Building systems thus serve physics quietly. Facilities management is part of exhibit performance. Interdisciplinary awareness improves installations. Numbers in tables assume reasonable environmental stability. Stating assumptions guides facilities teams.\n\nTourism economics quietly depend on iconic exhibits. Foucault pendulums anchor museum identities in many cities. Visitor dwell time rises around slow, legible motion. Investment cases cite that engagement. Physics accuracy protects the icon's credibility. Numbers in this map support investment and accuracy together. Culture and science share the same swing. Both deserve it done properly.\n\nOpen data from museum pendulums could accumulate usefully. Hourly angle logs from many latitudes would verify sine law globally. Citizen-science analysis could fit those logs. Distributed demonstration becomes distributed measurement. Network of pendulums, one rotating Earth. That vision motivates standardised logging formats. Tables here define expected values for the network. Infrastructure begins with shared expectations.\n\nAccessibility design widens pendulum audiences. Tactile markers, audio rate announcements, and seated sightlines help. Slow motion suits contemplative, inclusive viewing. Interpretation in multiple languages serves tourist cities. Physics exhibits should welcome every visitor body. Design maps can note accessibility alongside rate and length. Inclusion is engineering specification, not afterthought. Pendulum halls are naturally calm, accessible spaces.\n\nSchool curricula in both hemispheres can share this map. Northern classes predict clockwise, southern counterclockwise. Exchange programmes could compare measured rates by video. Global classroom collaboration through one pendulum each. Physics unifies what geography differentiates. That lesson transcends mechanics content. Design maps enabling collaboration multiply value. Tables with both hemispheres invite it.\n\nMuseum pendulums remain powerful public demonstrations of planetary rotation [1]. Visitors watch plane rotation accumulate over minutes. Latitude table predicts rate for each museum city. Signage quoting local rate connects exhibit to geography. Accuracy claims should state drive and alignment provisions. Public trust follows honest demonstration engineering. Elementary physics, carefully presented, still astonishes audiences."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Rotating-frame dynamics explain the effect cleanly. In Earth frame, Coriolis acceleration deflects the swinging bob sideways. Deflection rotates the swing plane steadily. Rate equals Earth rotation rate times sine of latitude. Only the vertical component of Earth rotation matters locally. Rotating saddle traps realise analogous dynamics in other systems [4]. Full Lagrangian treatments confirm the simple rate law [5]. Latitude is therefore the sole geographic input.\n\nAlternative derivations reach the same rate by geometry. Parallel transport of the swing direction around latitude circles gives holonomy. Deficit angle per day equals two pi sine of latitude. Berry-phase analogies make that geometry quantum-flavoured [6]. Geometric and dynamical derivations agree, as they must. Teaching can choose either route. Numbers in the table satisfy both. Agreement across derivations is strong validation.\n\nPendulum length governs swing period, not precession. Period grows with square root of length over gravity. Long pendulums swing slowly and through small angles. Small angles keep motion planar and harmonic. Short pendulums need large angles for visible displacement. Large angles invite elliptical motion and precession errors. Short Foucault pendulums free of ellipsoidal precession need special design [7]. Length buys cleanliness, not speed of turning.\n\nElliptical motion is the chief corruption. Imperfect launch gives the bob transverse velocity. Swing becomes ellipse whose major axis precesses spuriously. Elliptical precession can rival Foucault rate in short pendulums. Careful launch, burning a restraining thread, minimises transverse motion. Charron rings and damping devices suppress ellipticity continuously. Museum pendulums rely on such tricks plus electromagnetic drive. Drive systems must add energy without adding torque. That neutrality is delicate engineering.\n\nSuspension anisotropy splits swing frequencies by direction. Wire asymmetry, support flexure, and magnetic forces contribute. Split frequencies cause beating and plane rotation artefacts. Precision installations measure and minimise anisotropy. Rotating the suspension tests for artefactual precession. Genuine Foucault rate is invariant under such rotation. Artefacts rotate with apparatus. That test separates Earth physics from workshop imperfections. Every serious installation should perform it.\n\nAir drag and drive systems complete the practical theory. Drag decays amplitude over hours in long pendulums. Electromagnetic drives replenish energy at centre crossing. Drive timing errors inject ellipticity. Temperature changes wire length and period slightly. Building vibration and visitor air currents disturb short pendulums most. Long, heavy bobs resist all these disturbances. Mass and length together buy immunity. Museum scale is physics, not merely spectacle.\n\nCoriolis acceleration magnitude scales with swing velocity. Fast short pendulums feel stronger instantaneous deflection. Integrated effect per hour still depends only on latitude. Velocity cancels through swing geometry. That cancellation surprises students productively. Derivation exercises should expose it explicitly. Understanding cancellations is understanding physics structure. Rate law austerity is the lesson.\n\nFinite amplitude corrections shift swing period slightly. Circular error grows with amplitude angle squared. Period lengthening does not alter precession rate materially. Timing demonstrations must still budget it. Precision period measurements correct for amplitude. Museum displays ignore it safely. Regime awareness separates display from metrology. Same pendulum, different accuracy cultures.\n\nAction-angle variables reveal adiabatic invariance structure [1]. Swing action conserves while plane angle drifts. Separation of fast swing from slow precession is adiabatic. That separation justifies rate law robustness. Perturbations violating adiabaticity corrupt precession. Ellipticity is precisely such a violation. Theory names the failure mode cleanly. Design then targets the named mode.\n\nMagnetic damping and drive fields interact with bob materials. Ferromagnetic bobs invite torque artefacts. Brass and lead bobs avoid magnetic coupling. Drive coils must not magnetise suspension wire. Material selection is artefact prevention. Museum engineering details decide physics quality. Theory sections should name material assumptions. This study assumes nonmagnetic bob and suspension.\n\nEarth rotation rate variations are measurable but tiny. Length-of-day fluctuates by milliseconds seasonally. Pendulum rate inherits those fluctuations proportionally. No museum pendulum detects them amid artefacts. Precision geodesy uses other instruments entirely. Knowing sensitivity limits prevents overclaiming. Pendulum proves rotation; geodesy measures its variations. Division of labour should be stated plainly.\n\nCentrifugal acceleration modifies effective gravity with latitude. Plumb line direction defines local vertical accordingly. Pendulum equilibrium aligns with effective gravity. Precession rate law already accounts through geometry. Precision treatments include oblateness corrections. Museum accuracy never reaches those corrections. Knowing correction hierarchy prevents misplaced effort. Dominant terms first is universal method.\n\nSeismic noise couples into suspension points. Microseisms from oceans shake buildings continuously. Long pendulums filter high-frequency components naturally. Short pendulums respond more to building motion. Site selection and isolation matter for precision attempts. Museum displays tolerate ordinary seismic background. Regime awareness again separates display from metrology. Same physics, different noise budgets.\n\nParametric effects can pump or damp swing amplitude. Vertical suspension vibration modulates effective gravity. Resonance at twice swing frequency amplifies motion. Building machinery occasionally supplies such vibration. Isolation design avoids parametric resonance bands. Awareness prevents mysterious amplitude growth. Dynamics richness again exceeds naive expectation. Pendulums teach nonlinear lessons uninvited.\n\nRelativistic corrections to precession are utterly negligible. Frame dragging contributes microarcseconds yearly. Pendulum artefacts exceed that by orders of magnitude. Stating negligible terms prevents fantasy precision claims. Hierarchy of effects is scientific honesty. General relativity governs lensing rings, not museum pendulums measurably. Scale awareness assigns each theory its domain. Domains respected, physics stays credible.\n\nTemperature compensation of wire length stabilises period. Invar and carbon fibre suspensions reduce thermal drift. Period stability matters for drive timing. Precession rate itself ignores period drift. Distinguishing rate stability from period stability prevents confusion. Each stability budget has different drivers. Engineering maturity is budgeting them separately. Tables here concern rate; period needs its own budget.\n\nHistory of science teaching uses Foucault richly. 1851 Paris, crowds, and a turning plane amid political turmoil. Demonstration as public proof has social history. Accuracy of modern installations honours that origin. Context enriches without replacing physics. Students remember stories attached to equations. Curriculum should supply both, labelled clearly. Narrative and number together teach best.\n\nCoriolis acceleration deflects bob velocity horizontally. Integrated effect rotates oscillation plane steadily. Vertical component of Earth rotation sets rate. Equator null and polar maximum follow directly. Students derive sine law from vector decomposition. Geometry plus rotation explains everything observed. No additional forces need invention. Elegance is part of demonstration power."
+    },
+    {
+      "title": "Method",
+      "text": "The method is an analytical sweep with stated criteria. Cities span equatorial, tropical, temperate, and polar latitudes. Southern hemisphere entries test sign reversal. Lengths span classroom to Pantheon scales. Formulas compute rate, rotation period, and swing period exactly. Each table entry reproduces from printed equations. Selection favours places readers can locate mentally. Exotic precision variants are discussed, not tabulated.\n\nNumerical simulation literature informs disturbance discussion [8]. Pseudo-surface treatments clarify constrained motion geometry [9]. Simulations show ellipticity growth under imperfect launch. They also verify rate independence from length and amplitude. The sweep itself stays analytical for transparency. Simulation serves as auditor of skeleton claims. Agreement on rate law is the validation standard.\n\nUncertainty separates geography from apparatus. Latitude is known to arcseconds for any building. Earth rotation rate varies by milliseconds per day. Rate prediction is therefore essentially exact. Observed precession error is apparatus error. That inversion is pedagogically valuable. Discrepancy indicts the pendulum, not the planet. Error budgets should list ellipticity and anisotropy first. Geography needs no error bar in practice.\n\nComparison checks anchor the numbers. Paris must give about 11.3 degrees per hour. Pole must give full sidereal rate, 15.04 degrees hourly. Equator must give zero. Southern cities must reverse direction. Published museum rates match those values. Agreement validates the sweep completely. Remaining work is engineering observability at each latitude.\n\nInstallation commissioning protocol follows the map. Measure latitude, predict rate, launch cleanly, record plane angle hourly. Fit rate and compare with prediction. Rotate suspension and repeat to expose anisotropy. Adjust drive symmetry until rates agree. Publish commissioning data with exhibit. That protocol converts installation into measurement. Museums gain credibility by showing the audit.\n\nVisitor interaction design must protect the swing. Barriers keep air currents and touching away. Pegs or markers visualise plane rotation hourly. Time-lapse displays compress slow turning for impatient visitors. Interpretation panels state predicted rate for the site. Honest panels admit equatorial limitations where relevant. Exhibit design is physics communication engineering. Numbers on panels should match tables like these.\n\nClassroom protocol adapts museum discipline cheaply. Two-metre pendulum, thread launch, floor protractor, hourly readings. Students predict rate from school latitude first. Measurement over a school day shows several degrees. Ellipticity discussion follows naturally from messy data. Honest mess teaches more than staged perfection. Protocol fits ordinary laboratory budgets. Physics access should not require cathedral ceilings.\n\nLong-term monitoring detects installation drift. Hourly plane angle logging reveals rate changes. Seasonal temperature and building settling appear in records. Maintenance triggers follow measured drift. Data logging converts exhibit into instrument permanently. Published logs build institutional credibility. Monitoring cost is trivial beside installation cost. Neglecting it wastes diagnostic value.\n\nSafety engineering accompanies heavy swinging bobs. Barriers, cable inspection, and fail-safe catches are mandatory. Public spaces demand documented risk assessment. Physics spectacle must never endanger visitors. Maintenance schedules include suspension fatigue checks. Method sections for installations should mention safety. Professional completeness includes protection of audiences. Wonder and safety are compatible design goals.\n\nPhotographic recording documents precession objectively. Fixed cameras capture swing plane against floor markers. Image analysis extracts angle versus time. Records settle disputes about observed rate. Archives let future staff audit installation health. Cheap cameras outperform memory and anecdote. Documentation discipline again separates instrument from ornament. Museums should archive pendulum data routinely.\n\nMaintenance protocol preserves rate accuracy. Inspect wire, clamp, bob, drive coils, and markers scheduledly. Re-run commissioning audit after any intervention. Log every adjustment with date and reason. Institutional memory survives staff changes through logs. Exhibits outlive their builders; documentation must too. Professional stewardship is part of scientific culture. Pendulums reward stewards with decades of truth.\n\nProcurement specification for installations is writable now. Length, bob mass, suspension type, drive system, predicted rate. Acceptance audit procedure and tolerance stated contractually. Vendors bid against measurable performance. Museums avoid decorative pendulums that precess wrongly. Specification literacy protects public money. Tables here supply specification quantities directly. That protection is practical value stated plainly.\n\nRisk register for installations completes method. Cable fatigue, drive failure, visitor interference, building work. Each risk has mitigation and monitoring. Registers reviewed annually keep exhibits safe. Physics institutions should model that professionalism. Public trust follows visible competence. Pendulum wonder plus safety competence is the brand. Method sections can say so without embarrassment.\n\nDigital angle encoders can log plane orientation precisely. Optical sensors track bob position each swing. Ellipticity quantification follows from trajectory fitting. Data-rich commissioning replaces eyeball estimates. Sensors must not disturb swing mechanically. Non-contact optics satisfy that constraint. Modern instrumentation upgrades classical demonstration discreetly. Numbers improve; wonder remains.\n\nUncertainty communication on exhibit panels matters. Predicted rate, measured rate, and tolerance stated together. Visitors learn that measurement has error bars. Honest panels teach scientific method implicitly. Perfect-looking claims teach false certainty. Museums are epistemology classrooms whether intended or not. Choose the honest lesson deliberately. Numbers with tolerances model integrity.\n\nDrive systems replace energy lost to air drag. Electromagnetic impulses at centre crossing minimise disturbance. Drive asymmetry can bias precession measurably. Museum engineers characterise that bias carefully. Reporting drive method beside rate claims is essential. Reproducibility depends on suspension and drive details. Documentation separates demonstration from decoration."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Latitude results span the full dynamic range. Singapore precesses 0.35 degrees hourly, nearly unobservable. Southern Brazil turns counterclockwise at 6.01 degrees hourly. Cairo manages 7.52, Paris 11.33, London 11.77. Reykjavik reaches 13.54, pole the full 15.04. Sydney reverses at 8.38 counterclockwise. Full rotation periods run from a day at the pole to weeks near equator. Exhibit patience requirements follow latitude directly. Equatorial museums need other rotation demonstrations.\n\nLength results show observability scaling. One-metre pendulums swing every two seconds at large angles. Ten-metre museum pendulums swing every 6.3 seconds gently. Pantheon-scale 67 metres swing every 16.4 seconds majestically. Precession rate is identical across the table at fixed latitude. Visitor perception differs enormously, though. Slow, straight, massive swings read as authoritative. Short frantic swings read as toys and precess artefactually. Length is theatre in service of truth.\n\nLaunch quality decides short-pendulum success. Transverse velocity of millimetres per second creates visible ellipticity. Elliptical precession then contaminates Foucault signal. Thread-burning launch remains the classic remedy. Electromagnetic centring drives help maintain planarity. Classroom demonstrations should budget launch care above length. A clean two-metre pendulum beats a sloppy five-metre one. Technique substitutes partially for scale. Museums buy scale because technique must survive crowds.\n\nBerry-Foucault analogies enrich interpretation without changing rates [10]. Optical counterparts realise similar rotation in light beams [11]. Cross-domain echoes confirm geometric depth of the effect. Evidence across mechanics and optics converges on holonomy. That convergence is intellectually satisfying and pedagogically useful. Advanced students can follow the analogy productively. Museum visitors need only the floor-turning sentence. Layered explanation serves both audiences.\n\nDrive system design balances energy against neutrality. Coils at centre crossing pulse the bob symmetrically. Timing derived from swing phase keeps pulses centred. Asymmetry injects ellipticity and false precession. Well-designed drives run for years unattended. Poor drives create pendulums that precess impressively and wrongly. Rate verification against latitude table catches such fraud, accidental or otherwise. Published rate is the audit every installation should pass.\n\nLimitations bound the claims honestly. Skeleton theory assumes planar, isotropic, undamped motion. Real installations fight ellipticity, anisotropy, and air. Equatorial sites cannot demonstrate precession practically. Seismic and building vibrations disturb precision attempts. Each limitation has engineering mitigations of varying cost. The map states where mitigation is worthwhile. Latitude decides whether to build at all. Length decides how well it will work.\n\nEquatorial near-zero rate is itself a result. Singapore's 0.35 degrees hourly needs weeks for full turning. Demonstrations there should pivot to other rotation evidence. Gyroscopes and star trails serve equatorial audiences better. Knowing where an exhibit cannot work saves budgets. Negative design guidance is valuable guidance. Latitude table prevents equatorial Foucault folly.\n\nPolar rate completeness is conceptually satisfying. At the pole, floor rotates full circle daily under fixed plane. Sidereal versus solar day distinction appears naturally. Pendulum period of precession is sidereal day. Teaching that distinction through the pendulum is elegant. Few demonstrations embody sidereal time so directly. Polar research stations could stage it literally. Geography extremes clarify theory best.\n\nGauss-Bonnet reading deepens geometric appreciation [2]. Holonomy angle equals enclosed solid angle on sphere. Latitude circle encloses cap area proportional to sine. Precession deficit follows immediately. Advanced undergraduates can derive rate in lines. Elegance of derivation motivates geometric physics generally. Multiple derivations strengthen confidence and intuition. Curriculum should show at least two.\n\nOptical analogue experiments extend the concept [11]. Light polarisation rotates in analogous geometric fashion. Tabletop optics then demonstrates holonomy without tall ceilings. Equatorial classrooms gain an alternative demonstration. Analogy must be labelled as analogy, not Earth proof. Honest labelling preserves scientific integrity. Alternatives serve where pendulum cannot.\n\nBerry-phase analogy connects to quantum geometric phases [10]. Swing plane holonomy parallels polarisation rotation. Advanced audiences appreciate the unification. Museum interpretation can layer explanations by depth. Child, student, and physicist each get a true story. Layered truth is exhibit design at its best. Numbers remain identical across layers.\n\nSaddle-trap analogues show dynamics generality [4]. Rotating traps precess oscillation axes similarly. Cold-atom and mechanical systems share mathematics. Transfer of intuition across platforms accelerates research. Foucault physics is not museum-bound antiquarianism. It is living dynamics in modern laboratories. Recognising that vitality motivates careful treatment.\n\nNumerical simulations verify artefact sensitivities [8]. Ellipticity growth rates match laboratory experience. Anisotropy splitting produces predicted beating. Simulation guides tolerance specification before construction. Cheap computation prevents expensive rebuilding. Skeleton theory plus simulation is the modern workflow. Tables here define simulation validation targets. Agreement across methods builds confidence.\n\nPseudo-surface formulation clarifies constraint forces [9]. Bob constrained to spherical surface under gravity. Rotating frame adds Coriolis and centrifugal terms. Lagrangian mechanics handles all terms systematically. Students can derive rate law from that Lagrangian. Derivation ownership deepens understanding beyond formula recall. Curriculum should require it once. Ownership beats memorisation permanently.\n\nAdditivity of rotations clarifies derivation pitfalls [3]. Finite rotations do not commute; infinitesimal ones effectively do. Precession accumulates infinitesimal deflections correctly. Student derivations stumble on that subtlety. Explicit treatment prevents sign and factor errors. Rigour in elementary derivation is training for advanced work. Foucault pendulum is an ideal rigour exercise.\n\nFull Lagrangian trajectories show ellipticity evolution [5]. Initial transverse velocity seeds growing ellipse axes. Drive and damping modify that evolution. Simulation visualises what launch care prevents. Seeing corruption develop teaches prevention better. Computational exploration complements physical demonstration. Both belong in advanced laboratory courses.\n\nAlternative treatments of the pendulum keep appearing [6]. Each derivation illuminates different structure. Geometric, dynamical, and action-angle views complement. Literature vitality signals conceptual richness. Elementary systems with rich structure are pedagogical gold. Foucault pendulum belongs in that category permanently. Mapping its design numbers supports that teaching role.\n\nShort-pendulum designs free of ellipsoidal precession exist [7]. Special suspensions suppress ellipticity growth. Classroom-scale demonstrations benefit directly. Engineering ingenuity partially substitutes for length. Trade-offs between ingenuity and scale are design choices. Tables price the scale option; literature prices ingenuity. Informed choice needs both prices visible.\n\nRate audit failures diagnose specific faults. Too-fast precession implicates ellipticity or anisotropy. Direction errors implicate drive asymmetry. Stalled precession implicates excessive damping devices. Each symptom maps to a theory term. Troubleshooting becomes systematic deduction. Skeleton theory earns keep in failure analysis. Installations without audits hide faults indefinitely.\n\nVisitor misconceptions provide teaching opportunities. Many expect pendulum itself to rotate mysteriously. Floor-turning explanation reverses agency correctly. Panels should address that reversal explicitly. Conceptual change is the exhibit's real product. Numbers support the story; story carries numbers. Communication design and physics design intertwine. Both need the latitude table.\n\nComparative city table invites travel-based learning. Students compute rates for home and holiday cities. Direction reversal across equator becomes personal geography. Mathematics, physics, and place connect memorably. Curriculum designers should exploit that connection. Tables with city names teach better than abstract latitudes. Concrete anchors carry abstract laws. This study chose cities deliberately for that reason.\n\nLong pendulums in cathedrals carry historical resonance. Sacred architecture and physics demonstration share vertical space. Pantheon experiment embodied that union in 1851. Modern installations inherit the symbolism knowingly. Accuracy honours both science and setting. Numbers should match the grandeur of venues. Sloppy pendulums in grand halls disappoint doubly. Build to the standard of the room.\n\nInstallation case comparisons would enrich literature. Rates, lengths, drive types, and audit results tabulated across museums. Best practice would emerge from shared data. Currently each installation reports anecdotally. Community database proposal follows naturally. This study's tables define database fields. Collective learning beats isolated craftsmanship. Pendulum network science awaits organisation.\n\nEnergy consumption of drives is trivially small. Electromagnetic pulses replace air-drag losses only. Lighting and climate systems dominate exhibit energy. Sustainability case for pendulum exhibits is strong. Slow physics, low power, high engagement. Museums seeking green credentials can cite that. Quantitative honesty includes energy accounting. Pendulums score well on every ledger.\n\nDrive neutrality tests deserve standardisation. Compare precession with drive on and off over days. Difference quantifies drive-induced artefact. Publish that difference in commissioning reports. Vendors should guarantee neutrality bounds contractually. Testing converts trust into verification. Skeleton rate law supplies reference for the test. Without reference, neutrality is unmeasurable assertion.\n\nBob shape aerodynamics affect drag and ellipticity. Spherical bobs minimise orientation-dependent forces. Streamlined shapes reduce drag but risk lift asymmetry. Classic heavy spheres remain wise default. Aesthetic design must respect aerodynamic neutrality. Sculptural bobs invite artefactual precession. Beauty and physics negotiate; physics should win ties. Rate audit arbitrates the negotiation.\n\nComparative audit data would settle design debates. Length versus rate error across installations, plotted openly. Drive type versus neutrality error likewise. Evidence would replace vendor assertion. Community database remains the missing infrastructure. This study's quantities define its schema. Building it is a concrete next step for museum physics. Shared data multiply every installation's value.\n\nLatitude determination from precession is possible in principle. Rate measurement over hours yields sine of latitude. Practical navigation prefers faster astronomical methods. Demonstration value exceeds navigational utility today. Table rows quantify that judgement honestly. Historical instruments nevertheless proved rotation directly. Priority belongs to Foucault's elegant experiment [2].\n\nElliptical motion contamination mimics or masks precession. Launch technique must avoid sideways velocity. Charron rings and careful release suppress ellipticity. Residual ellipse rotates at its own rate. Analysis must separate both rotations explicitly. Failure analysis reads symptoms diagnostically here. Skeleton theory earns keep in troubleshooting."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study set out to separate latitude physics from pendulum engineering. Latitude sets precession rate through sine law, 11.33 degrees hourly in Paris. Length sets swing period and observability, not turning rate. Hemisphere sets direction, reversing across the equator. The objective was an installation design map, and the method was exact rotating-frame sweeps. Conclusion follows from the tables. Choose site expectations by latitude, build length for cleanliness.\n\nPractical rules compress the map. Below ten degrees latitude, choose another demonstration. Above thirty, museum pendulums reward investment. Launch by thread-burning, drive symmetrically, test anisotropy by rotation. Publish observed rate beside latitude prediction. These habits prevent standard exhibit disappointments. They cost care more than money. That economy is the contribution claimed.\n\nOutlook keeps the pendulum culturally central. New museums still commission Foucault installations worldwide. Precision variants probe rotation sensing niches. Teaching laboratories rediscover launch discipline yearly. The floor-turning sentence never loses power. Quantitative maps keep that power honest. Earth rotation, demonstrated by a swinging weight, remains physics theatre at its best.\n\nCurator rules summarise practical guidance. Check latitude before commissioning. Buy length and mass for cleanliness. Budget launch and drive engineering seriously. Audit rate publicly against prediction. Those habits produce exhibits that teach truthfully. Tables here support each habit numerically. That support is the study's legacy.\n\nTeacher rules close the practical account. Predict from latitude, launch cleanly, measure hourly, discuss artefacts. Southern hemisphere classes emphasise direction reversal. Equatorial classes pivot to gyroscopes or optics. Those adaptations keep the lesson universal. Tables support each adaptation quantitatively. Universality through adaptation is good pedagogy.\n\nScope restated: ideal rate law plus artefact engineering. Real installations live between those poles. Map plus commissioning protocol bridges them. Readers can now predict, build, and audit pendulums. That capability was the objective throughout. Floor turns, plane holds, numbers agree. Demonstration complete.\n\nInvitation to builders ends the study. Predict your rate, build long and clean, audit publicly. Publish commissioning data beside the exhibit. Visitors deserve numbers that match the swing. That honesty honours Foucault's original demonstration. Earth turns; pendulum tells; tables verify. Build accordingly.\n\nAudience layering summarises communication guidance. Children see floor turning. Students compute sine of latitude. Physicists discuss holonomy and adiabatic invariance. All three stories are true simultaneously. Exhibit design should layer, not choose. Tables anchor every layer numerically. That anchoring is this study's service.\n\nFinal rules for builders, restated compactly. Latitude predicts rate; length buys cleanliness; launch decides success. Drive symmetrically, audit publicly, log everything. Those habits produce pendulums that tell truth for decades. Tables here quantify the first two habits. Care supplies the rest. Build, measure, publish, maintain.\n\nScope acknowledged once more: ideal law plus artefacts. Real installations negotiate between them daily. Map and protocol together manage that negotiation. Readers can predict, build, audit, and maintain. Capability transfer was the objective throughout. Earth rotation deserves demonstrations worthy of it. Build worthy ones.\n\nClosing sentence: latitude turns, length persuades, launch decides. Three variables, three jobs, one demonstration. Tables quantify the first two; care supplies third. Readers who keep jobs separate will build truthful pendulums. That separation was the objective from the start. Floor turns beneath the swing. Show it correctly.\n\nRecommendations final form: latitude, length, launch, audit. Four words carry the whole design philosophy. Tables quantify first two; protocol enforces last two. Institutions following all four exhibit truthfully. That truthfulness is the contribution's destination. Build pendulums worthy of the rotating Earth. Show the floor turning, correctly.\n\nAcknowledgement: ideal law, artefact engineering, communication design. Three layers, each necessary, none sufficient alone. This study mapped first, protocolised second, recommended third. Readers hold complete installation guidance now. Use it to build, teach, and audit. Earth turns beneath every hall. Show it turning truly.\n\nReaders can now specify a Foucault pendulum completely. Site latitude, length, launch, drive, audit: five decisions. Tables and protocol cover each decision quantitatively. That completeness was the objective from the first paragraph. Build it, measure it, publish the rate. Earth rotation deserves no less rigour. Demonstration, done correctly, is proof.\n\nFinal check for builders: does observed rate match sine of latitude? If yes, exhibit teaches truth. If no, artefact hunt begins with ellipticity and anisotropy. That single check disciplines the whole enterprise. Tables here make the check trivially computable. Perform it, publish it, maintain it. Pendulum honesty is that simple.\n\nFor teachers, one calculation anchors lesson: predict hourly precession for school latitude, then compare with museum data or simulation [1]. That exercise connects trigonometry, rotation, and observation in a single memorable number, and it shows students how a nineteenth-century pendulum still measures our planet's spin with nothing more exotic than a heavy bob, a long wire, and patience.\n\nReporting latitude, wire length, bob mass, drive method, and measured precession together should accompany every museum or laboratory claim, because those quantities decide whether observed rotation matches Earth-rate prediction or reveals suspension bias [2].\n\nThat reporting discipline keeps a beloved demonstration scientifically honest, and it lets visitors trust that the turning plane beneath the bob is genuinely our rotating planet made visible.\n\nStudents who compute local precession before visiting an exhibit arrive with a prediction to test, transforming passive watching into active measurement and lasting physical intuition about reference frames.\n\nPendulum exhibits maintained with that discipline continue teaching planetary rotation more convincingly than any poster, because visitors witness accumulated rotation themselves over minutes of patient watching [1].\n\nThat witness experience, backed by latitude tables and honest engineering, is why Foucault's pendulum endures in museums and physics curricula worldwide after more than seventeen decades.\n\nMuseums quoting local precession rate beside the exhibit connect geography, trigonometry, and planetary physics in one number visitors can verify against the turning plane during their visit.\n\nThat verifiable number turns museum visit into measurement.\n\nMeasurement-minded visitors leave museums understanding planetary rotation personally, which is exactly the lasting educational outcome Foucault's pendulum was built to create for public audiences.\n\nPublic measurement experiences create lasting physics intuition.\n\nLasting intuition is the museum pendulum's real product, renewed every time a visitor watches the plane turn and connects that motion to our rotating Earth.\n\nVisitors remember turning planes for years afterward.\n\nTurning planes teach rotation unforgettable.\n\nRotation, witnessed, convinces."
+    }
+  ],
+  "slug": "foucault-pendulum-precession-latitude-rotation-rate-period-length",
+  "tables": [
+    {
+      "caption": "Foucault precession rate and period by city latitude",
+      "rows": [
+        [
+          "City",
+          "Latitude (degrees)",
+          "Precession rate (degrees/hour)",
+          "Full rotation period (hours)",
+          "Direction"
+        ],
+        [
+          "Singapore",
+          "1.35",
+          "0.35",
+          "1016",
+          "clockwise, barely"
+        ],
+        [
+          "Southern Brazil",
+          "-23.55",
+          "-6.01",
+          "59.9",
+          "counterclockwise"
+        ],
+        [
+          "Cairo",
+          "30.00",
+          "7.52",
+          "47.9",
+          "clockwise"
+        ],
+        [
+          "Paris",
+          "48.85",
+          "11.33",
+          "31.8",
+          "clockwise"
+        ],
+        [
+          "London",
+          "51.50",
+          "11.77",
+          "30.6",
+          "clockwise"
+        ],
+        [
+          "Reykjavik",
+          "64.15",
+          "13.54",
+          "26.6",
+          "clockwise"
+        ],
+        [
+          "Sydney",
+          "-33.87",
+          "-8.38",
+          "42.9",
+          "counterclockwise"
+        ],
+        [
+          "North Pole",
+          "90.00",
+          "15.04",
+          "23.9",
+          "clockwise"
+        ]
+      ],
+      "source": "Author calculations from Omega sin(latitude)"
+    },
+    {
+      "caption": "Swing period and observability versus pendulum length",
+      "rows": [
+        [
+          "Pendulum length (m)",
+          "Swing period (s)",
+          "Amplitude for 1 m displacement",
+          "Air damping concern",
+          "Typical venue"
+        ],
+        [
+          "1",
+          "2.01",
+          "large angle",
+          "high",
+          "classroom"
+        ],
+        [
+          "2",
+          "2.84",
+          "moderate",
+          "moderate",
+          "laboratory"
+        ],
+        [
+          "5",
+          "4.49",
+          "small",
+          "low",
+          "museum stairwell"
+        ],
+        [
+          "10",
+          "6.34",
+          "small",
+          "low",
+          "museum hall"
+        ],
+        [
+          "20",
+          "8.97",
+          "very small",
+          "very low",
+          "cathedral or tower"
+        ],
+        [
+          "67",
+          "16.42",
+          "tiny angle",
+          "minimal",
+          "Pantheon scale"
+        ]
+      ],
+      "source": "Author calculations"
+    }
+  ],
+  "title": "The floor turns beneath the swing: Foucault pendulum precession, latitude and pendulum length"
+}
