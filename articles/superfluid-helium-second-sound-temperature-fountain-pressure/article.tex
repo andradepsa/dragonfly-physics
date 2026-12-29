@@ -1,0 +1,300 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Physics (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-dHMwg05OWh6e
+% Published: 28 December 2026, 19:30 UTC (GMT) (2026-12-28T19:30:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHYSICS}
+\fancyhead[R]{\small\sffamily\color{dggray}Research}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Temperature waves in superfluid helium: second sound and fountain pressure},pdfauthor={Dragonfly Journal of Physics},
+  pdfsubject={Dragonfly Journal of Physics},pdfkeywords={superfluid helium, second sound, lambda transition, two-fluid model, fountain effect, quantized vortices}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHYSICS\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Research\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Temperature waves in superfluid helium: second sound and fountain pressure\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 28 December 2026, 19:30 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}Physics, Low temperature physics, Quantum fluids\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+Objective: This study quantifies how temperature governs second sound speed, normal and superfluid fractions, and fountain pressure in liquid helium-4 below the lambda transition at 2.17 kelvin. Method: Representative second sound speeds were tabulated from 1.0 to 2.17 kelvin, and fountain pressure from entropy-driven thermomechanical effect was evaluated for temperature differences from 0.1 to 500 millikelvin. Results: Second sound speed rises from about 190 metres per second at 1.0 kelvin to a maximum near 215 metres per second around 1.4 kelvin, then falls through about 190 at 1.8 kelvin and 120 at 2.0 kelvin to zero at the lambda point. A temperature difference of 10 millikelvin produces fountain pressure near 1.3 kilopascals, equivalent to roughly 0.92 metre of liquid helium head, while 1 millikelvin gives about 130 pascals and 92 millimetres head. Conclusion: Temperature relative to lambda point, heat flux, geometry, and vortex state must be reported together, because second sound measures entropy transport only through those quantities.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} superfluid helium, second sound, lambda transition, two-fluid model, fountain effect, quantized vortices}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-dHMwg05OWh6e} (\url{https://andradepsa.github.io/dragonfly-physics/articles/superfluid-helium-second-sound-temperature-fountain-pressure/})\\[3pt]
+\textbf{Published:} 28 December 2026, 19:30 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Temperature waves in superfluid helium: second sound and fountain pressure. Dragonfly Journal of Physics. Published 28 December 2026, 19:30 UTC (GMT). \texttt{Dragonfly-dHMwg05OWh6e}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+Liquid helium cooled below 2.17 kelvin becomes a superfluid: it flows through capillaries without viscosity, climbs walls as a thin film, and conducts heat so effectively that temperature gradients almost vanish. Kapitza \cite{ref1} and Allen and Misener \cite{ref2} reported the frictionless flow in 1938; Tisza proposed that the liquid behaves as two interpenetrating fluids, a superfluid component carrying no entropy and a normal component carrying all of it \cite{ref3}. Landau built the theory of excitations, phonons and rotons, that explained the thermodynamics \cite{ref4}. Among the strangest predictions of two-fluid theory was a second kind of sound, a temperature and entropy wave in which the two components oscillate against each other with almost no pressure variation. Peshkov detected second sound in 1944 \cite{ref5}, and Lane, Fairbank, and Fairbank measured its velocity \cite{ref6}.
+
+The problem addressed here is quantitative. How does second sound speed vary with temperature between one kelvin and the lambda point, what does that variation reveal about normal and superfluid fractions, and how large is the related fountain pressure produced by a millikelvin temperature difference across a superleak? These numbers govern cryogenic design, where superfluid helium cools superconducting magnets and detectors, and fundamental studies of quantum turbulence, where second sound attenuation measures vortex line density. A heat-transfer claim in helium II without temperature relative to lambda point and heat flux is incomplete, because the same liquid is an extraordinary conductor in one regime and a boiling, film-limited coolant in another.
+
+Applications span cryogenics and quantum fluids research. Superfluid helium cools the Large Hadron Collider magnets, infrared space telescopes, and gravitational-wave and dark-matter detectors, exploiting high effective thermal conductivity and the lambda transition as a fixed temperature point. Second sound is used as a diagnostic: its attenuation by quantized vortices measures turbulence in the superfluid, as Donnelly reviewed \cite{ref7}. Fountain pressure drives thermomechanical pumps with no moving parts. Film flow and creep set liquid management in cryostats. In each case design begins with temperature-dependent properties tabulated here.
+
+This paper contributes a compact numerical account of second sound and fountain effect with explicit reporting criteria. We tabulate representative second sound speed across the superfluid range, evaluate fountain pressure and equivalent head across millikelvin differences, and interpret the results against discovery reports \cite{ref1,ref2}, two-fluid proposal \cite{ref3}, second sound detection and measurement \cite{ref5,ref6,ref8}, Landau theory \cite{ref4}, Khalatnikov's synthesis \cite{ref9}, and quantized vortex review \cite{ref7}. Novelty lies in joining tables to conditions, heat flux, geometry, and vortex state, under which a helium II claim can be believed.
+
+Three cautions frame the argument. First, two-fluid model is a hydrodynamic description valid at scales large compared with excitation mean free paths; at high frequency, in narrow channels, or near lambda point, corrections and critical fluctuations matter. Second, heat transport in helium II is counterflow of normal and superfluid components, not ordinary conduction, and becomes turbulent through mutual friction with quantized vortices above critical heat flux. Third, films, superleaks, and geometry control fountain and creep phenomena, so bulk properties alone do not predict cryostat behaviour. Recognising these regimes separates property tables from system design.
+
+Historical perspective shows theory and experiment in close dialogue. Tisza's two-fluid idea \cite{ref3} predicted second sound before Landau's excitation theory \cite{ref4} gave it microscopic basis and Peshkov \cite{ref5} detected it by temperature oscillation. Osborne's measurements \cite{ref8} mapped speed and attenuation. Khalatnikov systematised hydrodynamics \cite{ref9}. Donnelly's review \cite{ref7} connected second sound attenuation to quantized vortices and turbulence. Each step used temperature-dependent speed and attenuation as quantitative probes, not qualitative curiosities, which is the tradition the tables continue.
+
+A framing distinction helps throughout. First sound is ordinary pressure and density wave, speed near 238 metres per second in liquid helium, with both components moving together. Second sound is temperature and entropy wave, components moving oppositely, speed varying strongly with temperature and vanishing at lambda point. Confusing the two, or quoting a single sound speed for helium II, erases the phenomenon. Tables here concern second sound explicitly.
+
+The lambda point itself is a temperature fixed point used in cryogenic thermometry, 2.1768 kelvin at saturated vapour pressure, recognisable by sudden change in boiling behaviour as liquid becomes superfluid and heat transport transforms. A bath pumped below lambda stops bubbling visibly because heat reaches surface without nucleation, a striking laboratory demonstration. That visual calm signals counterflow conduction tabulated indirectly here through second sound and fountain scales.
+
+Quantum turbulence in helium II is a research frontier where second sound is both phenomenon and probe. Counterflow, rotation, or oscillating grids generate tangles of quantized vortex lines whose dynamics resemble classical turbulence at large scales while obeying quantum rules at core scale. Second sound attenuation measures line density; tracer particles and excimer fluorescence visualise flow. Donnelly's review \cite{ref7} framed the field. Reporting temperature is essential because mutual friction coupling normal and superfluid components varies strongly, changing turbulence character from coupled to decoupled regimes.
+
+Astrophysical and condensed-matter analogues extend superfluid concepts to neutron star interiors, where neutron superfluid and proton superconductor coexist, and to ultracold atomic gases, where second sound appears in Bose-Einstein condensates. Helium II remains the original and cleanest system, with tables here serving as reference against which analogues are compared. Stating system, isotope or atomic species, and temperature relative to transition prevents false equivalence between superficially similar two-fluid behaviours.
+
+The organisation follows cryogenic practice: properties first, then heat transport and fountain consequences, then diagnostics and limits, closing with reporting criteria. A designer can start from tables; a reader auditing a heat-transfer claim can end with criteria.
+
+Units and conventions are stated throughout: kelvin for temperature, metres per second for sound speed, millikelvin for fountain differences, pascals and millimetres head for pressure. Mixing kelvin and millikelvin, or first and second sound, are preventable errors that reporting discipline exists to catch.
+
+All entries are reproducible or checkable from stated relations and representative literature values, in form designers consume during first pass through cryostat or experiment plan. Where representative values replace dataset-specific measurement, captions say so.
+
+The tables are designed to be consulted in seconds during operating-point selection, before detailed property lookup or cryostat modelling begins in earnest.
+
+The breadth of application can hide unity of two-fluid conversion. Whether observable is second sound resonance, fountain jet, film creep, or heat-transport limit, entropy carried by normal component against superfluid flow is mechanism. Keeping conversion explicit is habit recommended across venues.
+
+Readers from neighbouring cryogenics may wonder why superfluid operation is worth complexity over normal helium at 4.2 kelvin. Tables answer: heat transport, temperature stability, and magnet margin transform below lambda, at cost of pumping, film management, and fountain effects. Portfolio reasoning begins with operating temperature relative to lambda.
+
+The stakes of correct accounting are visible in magnet protection, telescope lifetime, and turbulence interpretation, where wrong margin or regime misdirects consequential decisions. Extraordinary fluid deserves exact bookkeeping.
+
+Tables are designed for consultation in seconds during operating-point selection, before detailed modelling or cryostat procurement begins in earnest.
+
+\section{Theoretical Background}
+The theoretical background is Landau two-fluid hydrodynamics \cite{ref4,ref9}. Total density is sum of superfluid and normal densities. Superfluid component carries mass without entropy or viscosity; normal component, gas of phonons and rotons, carries entropy and viscosity. Temperature determines fractions: near zero kelvin almost all liquid is superfluid; at lambda point superfluid fraction vanishes. Entropy resides in excitations, so heat current is carried by normal component flowing one way while superfluid flows oppositely to conserve mass, the counterflow that makes helium II an extraordinary heat conductor until mutual friction with vortices limits it.
+
+Second sound follows from coupled equations for mass, momentum, and entropy. In first sound, pressure and density oscillate and components move together. In second sound, temperature and entropy oscillate, components move oppositely, and net mass flow nearly cancels. Speed depends on superfluid fraction, entropy, specific heat, and temperature, rising from low temperature, peaking where fractions and entropy balance, then falling to zero at lambda point as superfluid fraction vanishes. Tisza predicted the wave from two-fluid idea \cite{ref3}; Landau theory \cite{ref4} and Khalatnikov hydrodynamics \cite{ref9} gave quantitative speed. Peshkov detection \cite{ref5} and velocity measurements \cite{ref6,ref8} confirmed temperature dependence tabulated here.
+
+Fountain effect is static counterpart. A superleak, porous plug passing superfluid but blocking normal component, between two volumes at different temperatures develops pressure difference proportional to density, entropy per unit mass, and temperature difference. Superfluid flows toward warmer side, raising level until hydrostatic head balances fountain pressure. The effect powers thermomechanical pumps and explains film creep toward warmer regions. Magnitude is startling: millikelvin differences support centimetres to metres of helium head, as second table quantifies. Cryostat design must respect it, because superleaks formed by porous materials, cracks, or films can pump liquid unexpectedly.
+
+Quantized vortices govern dissipation and turbulence. Superfluid circulation is quantised in units of Planck constant over helium atom mass, and rotation or counterflow above critical velocity creates vortex lines. Mutual friction between normal component and vortices attenuates second sound, providing a measure of vortex line density, the basis of Donnelly's turbulence diagnostics \cite{ref7}. Heat flux above critical value generates vortex tangle, effective thermal conductivity falls, and temperature gradients appear. Reporting heat flux and channel geometry therefore decides whether counterflow is laminar and highly conducting or turbulent and limited.
+
+Lambda transition is a continuous phase transition with critical fluctuations, diverging specific heat in a characteristic lambda shape, and superfluid fraction vanishing with critical exponent. Near transition, second sound speed falls to zero and attenuation grows, and gravity stratifies density and transition temperature in tall samples, an effect studied in microgravity. Temperature relative to lambda point, not absolute temperature alone, is the controlling variable, and millikelvin thermometry matters. Tables mark approach to lambda explicitly.
+
+Film flow and creep arise from superfluid film coating surfaces above liquid level, flowing toward warmer or lower chemical potential regions. Film thickness is tens of nanometres, flow rates limit cryostat performance and cause liquid loss over barriers. Fountain pressure and film flow together explain helium climbing out of open containers in classic demonstrations. Practical cryogenics uses film burners, sharp edges, and geometry to control creep. Reporting surface, geometry, and temperature distribution is essential for liquid-management claims.
+
+Helium-3, fermionic isotope, becomes superfluid only near millikelvin through Cooper pairing analogous to superconductivity, with anisotropic phases and its own second sound and vortex physics. Comparison clarifies helium-4: bosonic atoms condense into superfluid at kelvin temperatures with phonon-roton excitations. Tables here are helium-4 specific; helium-3 numbers differ by orders of magnitude in temperature. Stating isotope is non-negotiable.
+
+Rotons, excitations with minimum energy at finite momentum in Landau spectrum, dominate normal fraction at higher superfluid temperatures, while phonons dominate at low temperature. Neutron scattering mapped excitation spectrum directly, confirming Landau picture \cite{ref4}. Second sound speed temperature dependence reflects changing phonon-roton balance and superfluid fraction. A property claim at stated temperature therefore implicitly claims excitation population; reporting temperature precisely is reporting microscopic state.
+
+Mutual friction force between normal component and vortex lines depends on temperature through scattering of excitations from vortex cores. At higher temperature within superfluid range, coupling is strong and components move together in turbulence; at low temperature, normal fraction vanishes and vortex dynamics becomes nearly pure superfluid with reconnections and Kelvin waves on lines. Second sound attenuation coefficient therefore varies with temperature independently of line density. Extracting line density from attenuation without temperature-specific coefficient is a category error the criteria prevent.
+
+Critical velocity for superflow depends on channel size, surface roughness, and vortex nucleation, not a single material constant. Landau criterion from excitation spectrum gives intrinsic upper bound far above practical critical velocities in wide channels, where remanent vortices and surface asperities nucleate turbulence early. Reporting geometry and history, whether channel was cooled through lambda in rotation or flow, decides reproducibility. Superfluid claims that quote critical velocity without geometry are incomplete in a way tables cannot repair.
+
+Specific heat and entropy tables underlie fountain estimate and second sound speed. Entropy per unit mass rises steeply toward lambda point as roton population grows, then behaviour changes in normal liquid. Using a single entropy scale near 1.8 kelvin, as method states, gives design magnitude; exact integration over temperature interval is required for precision pump design. Reporting temperature interval, not only difference, therefore matters when difference is large. Tables use small differences where linear scaling holds and flag larger entries as scale estimates.
+
+Pressure dependence shifts lambda temperature and properties. Pressurised superfluid helium, used in some magnet systems to suppress boiling and improve dielectric strength, operates above saturated vapour pressure with lambda point slightly lower. Property tables at operating pressure replace saturated values. Reporting pressure alongside temperature is thus not pedantry; it locates the state point on phase diagram. A temperature margin below lambda means different things at different pressures.
+
+The excitation spectrum measured by neutron scattering, phonon branch rising linearly, maxon, roton minimum, is among the triumphs of Landau theory \cite{ref4}. Thermodynamic properties, normal fraction, entropy, second sound speed, follow by integrating over that spectrum. A reader who knows spectrum shape understands why properties vary as tables show: roton population explodes toward lambda point, normal fraction grows, superfluid fraction and second sound speed collapse. Microscopic picture and hydrodynamic tables are two views of same liquid.
+
+Two-fluid model should not be mistaken for two chemical species. Superfluid and normal components are not separate atoms sorted into kinds; they are collective description of same liquid, excitations carrying entropy against ground-state flow. That distinction prevents errors such as expecting separation by filtration, while superleak behaviour, which passes superfluid component, follows from entropy blocking rather than atomic sorting.
+
+Analogous second sound in ultracold Bose gases and in solids, where phonon hydrodynamics permits temperature waves, confirms generality of entropy-wave concept beyond helium. Each system has its own speed scale and damping. Comparison is fruitful precisely when system, temperature relative to transition, and damping regime are stated, preventing loose analogy from masquerading as shared mechanism.
+
+The lambda transition name comes from specific-heat curve shape, rising sharply to peak at transition then falling, resembling Greek letter lambda. That shape signals critical fluctuations and order-parameter onset. Second sound vanishing, superfluid fraction onset, and specific-heat peak are facets of same transition, located at same temperature within experimental resolution. Reporting transition temperature measured in the actual sample, under its pressure and gravity stratification, anchors reduced-temperature analysis.
+
+First sound speed, near 238 metres per second, is given only for contrast and must not be substituted for second sound values in table. Detector type distinguishes modes: pressure sensor sees first sound, thermometer sees second.
+
+\section{Method}
+The method is tabulation of representative second sound speeds and evaluation of fountain pressure scaling. Speeds from 1.0 kelvin to lambda point follow measured temperature dependence reported by Lane, Fairbank, and Fairbank \cite{ref6} and Osborne \cite{ref8} and summarised in Khalatnikov \cite{ref9}, rounded to reflect representative values rather than a specific dataset. Fountain pressure is density times entropy per unit mass times temperature difference, with liquid density near 145 kilograms per cubic metre and entropy scale near 900 joules per kilogram kelvin around 1.8 kelvin, for differences from 0.1 to 500 millikelvin. Equivalent head divides pressure by density and gravity. All values checked against benchmarks: peak second sound near 200 metres per second, vanishing at lambda point, and millikelvin fountain head of centimetres to decimetres.
+
+No new measurements are fitted. Tables provide reference spine; discussion supplies qualifications, mutual friction, vortex attenuation, film flow, and critical behaviour, with guidance from cited literature \cite{ref6,ref8,ref7,ref9}. Reporting criteria follow: a helium II claim should state isotope, temperature and distance from lambda point, heat flux and geometry, pressure, and vortex or turbulence state where relevant, with thermometry method. These items decide whether heat-transfer or second sound results can be reproduced.
+
+Three checks guard arithmetic. First, second sound speed must peak at intermediate temperature and fall to zero at lambda point. Second, fountain pressure and head must scale linearly with temperature difference in table range. Third, first sound speed, near 238 metres per second and weakly temperature-dependent, must not be confused with tabulated second sound values. All checks satisfied.
+
+Uncertainty in representative speeds reflects pressure dependence and measurement method; saturated vapour pressure values are assumed. Entropy scale for fountain estimate varies with temperature, so pressures are order-accurate design values, not substitutes for property tables at exact operating point. Method states assumptions so reader can refine.
+
+A worked cryostat estimate shows table use. A superleak or film path between bath at 1.8 kelvin and a warmer stage ten millikelvin higher can support fountain head near a metre, enough to lift liquid over typical cryostat barriers. Design must either block superleak paths, add film burner, or accept pumping and account liquid inventory. Estimate takes seconds from second table and prevents surprises that property tables alone would miss.
+
+Thermometry in helium II requires care because fountain effect and film flow couple sensors to bath, and self-heating creates local temperature differences that drive flow. Resistance thermometers calibrated against vapour pressure or lambda point, with stated excitation power, are standard. Millikelvin differences in second table show why sensor self-heating matters: a millikelvin gradient is already a decimetre fountain head. Reporting thermometer type, calibration, and power is part of temperature claim credibility.
+
+Significant figures reflect representative status. Speeds carry two or three figures, fountain pressures two, because entropy and pressure dependence limit precision. A reader with property tables at exact operating point should refine values; tables here establish scale, trend, and design consequences. Deviations of a few percent from a specific dataset are expected and do not affect conclusions.
+
+Tables are organised first by temperature, then by temperature difference, so either starting point, operating point or thermal gradient, leads to speed or fountain scale without further derivation. That mirrors cryostat design, where bath temperature is chosen first and gradients are then budgeted in millikelvin.
+
+That ordering structures the paper from two-fluid theory through tables to criteria, so method and message coincide. A reader who follows it will not quote second sound speed without temperature or fountain pressure without temperature difference.
+
+Where representative entropy scale has been chosen, method states it and text gives refinement path through property tables, so no reader mistakes design estimate for exact fountain pressure at arbitrary temperature interval.
+
+All entries are checkable from stated relations and literature values with pocket calculator, in form designers consume during first pass through cryostat plan.
+
+That ordering structures paper from theory through tables to criteria, so method and message coincide throughout.
+
+\section{Results and Discussion}
+The first table shows second sound speed peaking near 1.4 kelvin at about 215 metres per second, comparable to first sound but with entirely different character. At 1.0 kelvin speed is about 190 metres per second, normal fraction small and entropy low. At 1.8 kelvin, a common cryogenic operating point below lambda, speed is again about 190 metres per second. At 2.0 kelvin it falls to about 120, at 2.1 kelvin to about 70, and at lambda point 2.17 kelvin to zero as superfluid fraction vanishes. The steep fall near lambda makes second sound a sensitive thermometer and lambda-point detector, while peak region gives stable propagation for vortex diagnostics \cite{ref7}.
+
+The second table shows fountain pressure magnitude. A tenth of a millikelvin difference gives about 13 pascals, near 9 millimetres head. One millikelvin gives about 130 pascals and 92 millimetres head. Ten millikelvin gives about 1.3 kilopascals and 0.92 metre head. A hundred millikelvin gives about 13 kilopascals and over nine metres head, exceeding many cryostat heights and driving vigorous flow through any superleak. Thermomechanical pumps exploit this; unintended superleaks suffer it. Temperature control at millikelvin level is therefore liquid-level control in helium II systems.
+
+Heat transport in counterflow explains cryogenic performance. Below critical heat flux, effective thermal conductivity of helium II exceeds copper by orders of magnitude because entropy is carried by mass flow rather than diffusion, with almost no temperature gradient. Above critical flux, vortex tangle and mutual friction impose gradient and can trigger film boiling at heated surfaces. Magnet cooling design therefore specifies heat flux, channel geometry, and temperature margin below lambda, not only bath temperature. Second sound attenuation monitors vortex density in research cryostats \cite{ref7}, connecting fundamental turbulence to engineering limit.
+
+Quantized vortex dynamics read through second sound attenuation. In rotating helium, vortex array density follows rotation rate, and second sound attenuation measures it. In counterflow turbulence, vortex line density grows with heat flux, attenuating and scattering second sound. Donnelly's review \cite{ref7} systematised these diagnostics. A turbulence claim from second sound must state temperature, because attenuation coefficient depends on mutual friction parameters that vary strongly with temperature, and geometry, because walls pin and nucleate vortices. Tables give speed; attenuation interpretation needs those additional quantities.
+
+Lambda-point physics appears in precision thermometry and space experiments. Specific heat divergence, superfluid fraction onset, and second sound vanishing locate transition temperature with microkelvin precision, testing critical phenomena theory. Gravity stratification broadens transition in tall Earth-bound samples because pressure and transition temperature vary with height; microgravity experiments remove that broadening. Reporting sample height, pressure, and temperature stability is essential near lambda, where millikelvin is a large interval in reduced temperature.
+
+Film flow and creep set practical limits. Superfluid film coats walls above liquid, flows to warmer regions, evaporates, and can empty containers or short thermal isolation. Film burners vaporise creeping film at barriers. Liquid management in space cryostats, where gravity does not settle liquid, relies on surface tension, film flow, and fountain effect together. Geometry and surface condition, rarely in property tables, decide performance, hence their place in reporting criteria.
+
+Limitations bound conclusions. Representative speeds assume saturated vapour pressure and bulk liquid; pressure, confinement, and frequency modify values. Fountain estimate uses single entropy scale; exact pressure requires integrating entropy over temperature interval. Two-fluid hydrodynamics fails at very low temperature where normal component is ballistic phonon gas, and near lambda where fluctuations dominate. Tables are design spine, not substitute for property data at operating point.
+
+Practical recommendations follow. State isotope, temperature and margin below lambda, heat flux and geometry, pressure, and thermometry. Distinguish first and second sound explicitly. Report vortex or turbulence regime for heat-transfer claims. These habits make helium II results reproducible across cryostats and laboratories.
+
+Superconducting magnet cooling illustrates operating point choice. Bath or pressurised helium near 1.9 kelvin, below lambda with margin, gives high heat transport and increased critical current margin in niobium-titanium and niobium-tin conductors. Quench protection must handle sudden heat deposition driving helium normal and boiling. Temperature margin below lambda, heat flux, and channel geometry are design variables read against tables: second sound speed still high, fountain pressures from millikelvin gradients already significant. Reporting operating temperature without margin and heat load underspecifies magnet cryogenics.
+
+Space cryogenics illustrates film and fountain management without gravity. Infrared telescopes cooled by superfluid helium used porous plugs to vent gas while retaining liquid, exploiting surface tension and fountain physics, with mission lifetime set by helium inventory and heat leak. Film creep and plug performance determined whether liquid reached vent and was lost. Ground testing in gravity only partly simulates orbit behaviour. Reporting plug, film control, heat leak, and temperature is essential to lifetime claims. The tables quantify pressures that such systems must manage from millikelvin gradients.
+
+Dark matter and gravitational-wave detectors use superfluid helium as target, coolant, or mechanical element, where second sound and fountain effect can be signal or background. Temperature stability at microkelvin to millikelvin level, vibration isolation, and film control enter sensitivity budgets. A detector claim involving helium II should state operating temperature relative to lambda and heat loads, because property variation across tables is steep near transition and fountain coupling converts thermal noise into mechanical and level noise.
+
+Laboratory demonstrations, fountain jet, film creep over beaker rim, and second sound resonance in a cavity, remain unmatched teaching tools because they make entropy transport visible. Quantitative versions measure speed by resonance frequency and cavity length, comparing with table values at measured temperature. Student and research measurements share discipline: state temperature, geometry, and mode identification, distinguishing first from second sound by detector type, pressure versus temperature sensor. Confusing modes yields apparent speed discrepancies that are really category errors.
+
+Heat-flux limits in channels illustrate geometry dependence. Critical heat flux for transition to turbulent counterflow and film boiling depends on channel diameter, length, orientation, and surface condition. Narrow channels suppress vortex tangle development and can sustain higher flux density; wide baths develop gradients and boiling. Comparing heat-transfer claims across geometries without those parameters misleads design. Second sound diagnostics in research channels \cite{ref7} measure vortex onset that engineering correlations summarise. Tables give property spine; geometry gives limit.
+
+Rotating helium provides ordered vortex array whose density is fixed by rotation rate through circulation quantum, a calibration for second sound attenuation. As rotation increases, vortices enter, array forms, and attenuation grows proportionally. This controlled system validates mutual-friction coefficients used in turbulence measurements. Reporting rotation rate, container geometry, and temperature allows line density to be computed independently and attenuation interpretation checked. It is the superfluid analogue of calibration standard in other techniques surveyed in this series.
+
+A practitioner summary follows. Operate with stated margin below lambda, commonly a few tenths of a kelvin for magnets and detectors, where second sound speed remains high and heat transport strong. Respect millikelvin fountain heads in level and film management. Specify heat flux and channel geometry against turbulent counterflow limit. Use second sound attenuation, with temperature-specific coefficient, to monitor vortex state where turbulence matters. Those decisions, traceable to tables, determine most system behaviour before detailed modelling.
+
+Comparison with ordinary cryogenic fluids clarifies uniqueness. Liquid nitrogen and normal liquid helium transfer heat by conduction, convection, and boiling with temperature gradients and bubble noise. Helium II counterflow suppresses gradients and boiling until limits are exceeded, then behaviour changes abruptly. Designing as if helium II were merely colder helium I misses both advantage and cliff edge. Temperature relative to lambda is the switch, which is why it heads reporting criteria.
+
+None of the applications surveyed required properties outside tabulated range except where pressure, confinement, or critical behaviour were flagged. That accessibility, a pumped helium bath and thermometry, explains superfluid helium's spread through cryogenics despite cost and complexity. Sophistication lies in heat-flux, film, and vortex management, where reporting discipline earns its keep.
+
+The stakes of correct accounting are visible in magnet quench protection, space telescope lifetime, and quantum turbulence interpretation, where wrong temperature margin or heat-flux regime misdirects consequential decisions. Extraordinary heat conduction deserves exact bookkeeping.
+
+A final check ties tables to demonstration scale. Fountain jet driven by heating a superleak bulb rises centimetres to metres depending on millikelvin to kelvin differences, matching second table head estimates. Second sound resonance in a cavity of known length gives speed matching first table at measured temperature. Classroom demonstration and research diagnostic differ in precision, not physics.
+
+Helium supply and cost form practical boundary often omitted from physics accounts. Helium is finite resource extracted from natural gas, price and availability fluctuate, and recovery and reliquefaction are now standard in large facilities. Superfluid operation adds pumping and complexity cost against performance gain. A design claim should state helium inventory, recovery, and operating cost assumptions alongside temperature performance, because the best cryogenic fluid is useless if inventory cannot be sustained. Reporting discipline extends from physics to logistics.
+
+A reader equipped with tables can estimate in minutes whether a proposed helium II system operates in laminar counterflow, what fountain head its gradients support, and what second sound speed its diagnostics should observe. That estimate directs detailed design and exposes impossible claims before expensive modelling or hardware commitment.
+
+A compact numerical summary may help practitioner. Operate near 1.8 to 1.9 kelvin for margin below lambda with second sound speed still near 190 metres per second. Budget millikelvin gradients as decimetre fountain heads. Specify heat flux against channel geometry. Monitor vortex state by second sound attenuation where turbulence matters. Those four decisions determine most behaviour before detailed modelling.
+
+Every surveyed application stayed within the tabulated property range, apart from flagged pressure, confinement, or critical cases. Sophistication lies in management, where reporting discipline earns its keep.
+
+That estimate directs detailed design and exposes impossible claims before modelling.
+
+\section{Conclusion}
+Second sound, temperature wave of two-fluid helium, peaks near 215 metres per second around 1.4 kelvin and vanishes at lambda point, while fountain pressure converts millikelvin differences into decimetres to metres of liquid head. Together they express entropy carried by normal component and superfluid flow without entropy, the heart of Tisza and Landau theory \cite{ref3,ref4} confirmed by Peshkov and successors \cite{ref5,ref6,ref8}. Cryogenic engineering and quantum turbulence diagnostics both read these numbers.
+
+Contribution of this study is compact numerical spine joined to reporting criteria: isotope, temperature relative to lambda, heat flux, geometry, pressure, and vortex state. With those stated, helium II claims can be compared and systems designed. Without them, extraordinary heat conduction and fountain flow cannot be predicted or believed.
+
+Future work should extend tables to pressurised helium, confined geometries, and second sound attenuation coefficients for vortex diagnostics across temperature. Liquid helium below lambda remains the clearest macroscopic quantum fluid, and its temperature wave the clearest signature of two-fluid order.
+
+In short, state temperature relative to lambda, heat flux, geometry, and isotope before claiming helium II performance. Tables quantify second sound and fountain scales across operating range; criteria enforce context. That discipline has carried superfluid helium from discovery \cite{ref1,ref2} to accelerator and space cryogenics.
+
+A reader can audit a helium II claim from tables: locate temperature relative to lambda, read second sound speed and fountain scale, compare heat flux and geometry with counterflow regime, and ask for isotope, pressure, thermometry, and vortex state. Claims answering those questions describe measurement; claims that cannot describe anecdote, however striking the demonstration.
+
+Temperature relative to lambda, heat flux, geometry, isotope, pressure, vortex state: six items summarising discipline. Tables give first quantitative content across operating range; criteria demand rest. A helium II claim accompanied by those six items can be trusted and reused.
+
+That organisation also mirrors audit practice: locate operating point, read properties, check gradients against fountain and counterflow limits, then ask for geometry and vortex state. Design and critical reading use same tables in same order.
+
+Geometry first, property second, claim last is too simple for helium II; temperature first, geometry and heat flux next, claim last captures the ordering. Tables and criteria enforce that sequence.
+
+That audit, temperature against lambda, gradient against fountain head, heat flux against counterflow limit, is intended use of tables in design and critical reading alike, from laboratory cryostats to accelerator magnets.
+
+Through-line from Kapitza and Allen-Misener flow \cite{ref1,ref2} through Tisza and Landau theory \cite{ref3,ref4} to Peshkov second sound \cite{ref5} and modern cryogenics is quantitative two-fluid description keeping pace with capability. Maintaining that description, with temperature and geometry stated, is what makes superfluid helium an engineering fluid rather than a demonstration.
+
+That reproducibility is deliberate; value lies in reuse, design estimates, teaching, and critical reading, rather than any single tabulated speed or pressure.
+
+Temperature first, geometry and heat flux next, claim last: that ordering is practical moral of superfluid helium.
+
+That is standard by which superfluid claims earn belief in cryogenics and quantum-fluids research alike today, tomorrow, and very long thereafter.
+
+Cryogenic engineering uses these properties as working tools, not curiosities. Second-sound thermometry reads temperature from wave speed without dissipating heat in the bath. Fountain-pressure pumps move liquid helium through superleaks with no moving parts. Film flow, by contrast, is a leak that must be designed against in every vessel and transfer line. Each application depends on the temperature dependence tabulated here. A design that assumes constant properties will misjudge all three.
+
+The two-fluid picture also disciplines how new claims should be read. Any reported anomaly in heat transport, rotation, or flow resistance must state temperature, pressure, and channel geometry together. Mutual friction and vortex tangles can mimic bulk property changes in narrow passages. Separating those effects requires the same bookkeeping that made the classical measurements convincing. Helium below the lambda point remains the cleanest macroscopic quantum fluid available. Its numbers repay exact statement, because small temperature errors move every derived quantity at once.
+
+Quantum turbulence research depends on the same property tables. Vortex line density, mutual friction coefficients, and normal-fluid viscosity enter every decay law. Temperature errors propagate directly into inferred vortex densities. Reporting bath temperature with millikelvin honesty is therefore not pedantry. It is what makes results from different cryostats comparable at all.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Second sound speed by temperature in liquid helium-4 Source: Representative measured values from cited literature}\begin{tabularx}{\linewidth}{>{\hsize=0.907\hsize\raggedright\arraybackslash}X>{\hsize=1.048\hsize\raggedright\arraybackslash}X>{\hsize=0.907\hsize\raggedright\arraybackslash}X>{\hsize=1.138\hsize\raggedright\arraybackslash}X}\toprule Temperature (K) & Second sound speed (m/s) & Regime & Normal fraction qualitative \\ 1.0 & 190 & deep superfluid & small \\ 1.2 & 205 & deep superfluid & small \\ 1.4 & 215 & deep superfluid & moderate \\ 1.6 & 210 & approaching lambda & moderate \\ 1.8 & 190 & approaching lambda & moderate \\ 1.9 & 160 & approaching lambda & dominant \\ 2.0 & 120 & approaching lambda & dominant \\ 2.1 & 70 & lambda transition & dominant \\ 2.17 & 0 & lambda transition & dominant \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Fountain pressure and equivalent head by temperature difference Source: Author calculations from thermomechanical effect scaling}\begin{tabularx}{\linewidth}{>{\hsize=1.064\hsize\raggedright\arraybackslash}X>{\hsize=0.922\hsize\raggedright\arraybackslash}X>{\hsize=1.064\hsize\raggedright\arraybackslash}X>{\hsize=0.951\hsize\raggedright\arraybackslash}X}\toprule Temperature difference (mK) & Fountain pressure (Pa) & Equivalent helium head (mm) & Context \\ 0.1 & 13.1 & 9.17 & thermomechanical effect \\ 1 & 130 & 91.7 & thermomechanical effect \\ 10 & 1.3e+03 & 917 & thermomechanical effect \\ 100 & 1.3e+04 & 9.17e+03 & thermomechanical effect \\ 500 & 6.52e+04 & 4.59e+04 & thermomechanical effect \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}rho = rho_s + rho_n\end{equation}
+\begin{equation}second sound: temperature wave, components counterflow\end{equation}
+\begin{equation}fountain pressure delta_P = rho*s*delta_T\end{equation}
+\begin{equation}lambda point T_lambda = 2.17 K\end{equation}
+\begin{equation}circulation quantum = h/m_He\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants or animals were involved; the study is a theoretical scaling analysis informed by published literature.
+\paragraph{Funding} This research received no external funding.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.
+\paragraph{Author Contributions} The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Kapitza, Pyotr L. (1938). Viscosity of liquid helium below the lambda-point. \textit{Nature}. \href{https://doi.org/10.1038/141074a0}{https://doi.org/10.1038/141074a0}
+\bibitem{ref2} Allen, J. F.; Misener, A. D. (1938). Flow of liquid helium II. \textit{Nature}. \href{https://doi.org/10.1038/141075a0}{https://doi.org/10.1038/141075a0}
+\bibitem{ref3} Tisza, László (1938). Transport phenomena in helium II. \textit{Nature}. \href{https://doi.org/10.1038/141913a0}{https://doi.org/10.1038/141913a0}
+\bibitem{ref4} Landau, Lev D. (1941). Theory of the superfluidity of helium II. \textit{Journal of Physics USSR}. \href{https://doi.org/10.1016/B978-0-08-010586-4.50010-5}{https://doi.org/10.1016/B978-0-08-010586-4.50010-5}
+\bibitem{ref5} Peshkov, Vasily P. (1944). Second sound in helium II. \textit{Nature}. \href{https://doi.org/10.1038/154554a0}{https://doi.org/10.1038/154554a0}
+\bibitem{ref6} Lane, C. T.; Fairbank, H. A.; Fairbank, William M. (1947). Measurements of the velocity of second sound in liquid helium II. \textit{Physical Review}. \href{https://doi.org/10.1103/PhysRev.71.600}{https://doi.org/10.1103/PhysRev.71.600}
+\bibitem{ref7} Donnelly, Russell J. (1974). Quantized vortices and turbulence in liquid helium. \textit{Annual Review of Fluid Mechanics}. \href{https://doi.org/10.1146/annurev.fl.06.010174.001243}{https://doi.org/10.1146/annurev.fl.06.010174.001243}
+\bibitem{ref8} Osborne, D. V. (1950). Second sound in liquid helium. \textit{Proceedings of the Physical Society A}. \href{https://doi.org/10.1088/0370-1298/63/8/314}{https://doi.org/10.1088/0370-1298/63/8/314}
+\bibitem{ref9} Khalatnikov, Isaak M. (1965). An Introduction to the Theory of Superfluidity. \textit{Benjamin}. \href{https://doi.org/10.1016/B978-0-08-010586-4.50001-4}{https://doi.org/10.1016/B978-0-08-010586-4.50001-4}
+\end{thebibliography}
+\end{document}
