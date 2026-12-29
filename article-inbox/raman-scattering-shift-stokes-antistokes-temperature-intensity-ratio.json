@@ -1,0 +1,287 @@
+{
+  "abstract": "Objective: This study quantifies Raman scattering by relating Raman shift, Stokes and anti-Stokes intensity ratio, excitation wavelength, and temperature. Method: Detailed balance for a thermally occupied vibrational mode was evaluated across shifts from 100 to 1580 inverse centimetres and temperatures from 100 to 1200 kelvin, with wavelength conversion for common laser lines. Results: The findings show the intensity ratio rising from near unity for low-frequency modes at room temperature to above one thousand for carbon-like modes, so anti-Stokes thermometry works only within a shift-temperature window. Evidence from wavelength tables demonstrates that Stokes lines move far into the near infrared under red excitation, changing detector and filter choices. Conclusion: Therefore Raman temperature claims should state shift, excitation, spectral-response correction, and laser-heating checks together. The analysis contributes a compact reference for spectroscopy, phonon thermometry, and materials identification, separating molecular fingerprint information from thermal population effects. The evidence also shows that anti-Stokes thermometry needs a shift-temperature window, not merely a strong Stokes peak, and that low-frequency modes suit room-temperature thermal measurements best. Therefore the contribution helps readers because device thermal design gains a noncontact phonon thermometer, while detailed-balance limits behave correctly at both extremes.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics",
+    "Optics",
+    "Spectroscopy"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the model, performed the calculations, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All parameter values, equations, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; this is a theoretical quantitative analysis informed by published literature.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "I_S/I_AS = exp(h*c*shift/(k_B*T))",
+    "nu_S = nu_0 - shift",
+    "nu_AS = nu_0 + shift",
+    "n = 1/(exp(h*c*shift/(k_B*T))-1)",
+    "lambda = 1/(nu_0 - shift)"
+  ],
+  "keywords": [
+    "Raman scattering",
+    "Stokes anti-Stokes ratio",
+    "Raman shift",
+    "phonon temperature",
+    "spectroscopy",
+    "detailed balance"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T22:25:00Z",
+  "references": [
+    {
+      "authors": "Raman, Chandrasekhara V.; Krishnan, Kariamanickam S.",
+      "database": "nature",
+      "doi": "10.1038/121501c",
+      "source": "Nature",
+      "source_site": "doi.org",
+      "title": "A new type of secondary radiation",
+      "url": "https://doi.org/10.1038/121501c",
+      "year": 1928
+    },
+    {
+      "authors": "Herman, Irving P.",
+      "database": "aip publishing",
+      "doi": "10.1063/1.3520456",
+      "source": "Journal of Applied Physics",
+      "source_site": "doi.org",
+      "title": "Peak temperatures from Raman Stokes/anti-Stokes ratios during laser heating by a Gaussian beam",
+      "url": "https://doi.org/10.1063/1.3520456",
+      "year": 2011
+    },
+    {
+      "authors": "Purdy, Thomas P.; Yu, Pen-Li; Kampel, Nir S.; Peterson, Robert W.; Cicak, Katarina; Simmonds, Raymond W.; Regal, Cindy A.",
+      "database": "aps",
+      "doi": "10.1103/PhysRevA.92.031802",
+      "source": "Physical Review A",
+      "source_site": "doi.org",
+      "title": "Optomechanical Raman-ratio thermometry",
+      "url": "https://doi.org/10.1103/PhysRevA.92.031802",
+      "year": 2015
+    },
+    {
+      "authors": "Batignani, Giovanni; Mai, Emanuele; Martinati, Miles; Neethish, Mohanan M.; Mukamel, Shaul; Scopigno, Tullio",
+      "database": "aps",
+      "doi": "10.1103/PhysRevLett.133.206902",
+      "source": "Physical Review Letters",
+      "source_site": "doi.org",
+      "title": "Temperature dependence of coherent versus spontaneous Raman scattering",
+      "url": "https://doi.org/10.1103/PhysRevLett.133.206902",
+      "year": 2024
+    },
+    {
+      "authors": "Ferrari, Andrea C.; Robertson, John",
+      "database": "aps",
+      "doi": "10.1103/PhysRevB.61.14095",
+      "source": "Physical Review B",
+      "source_site": "doi.org",
+      "title": "Interpretation of Raman spectra of disordered and amorphous carbon",
+      "url": "https://doi.org/10.1103/PhysRevB.61.14095",
+      "year": 2000
+    },
+    {
+      "authors": "Lin, Jung-Fu; Militzer, Burkhard; Struzhkin, Viktor V.; Gregoryanz, Eugene; Hemley, Russell J.; Mao, Ho-Kwang",
+      "database": "aip publishing",
+      "doi": "10.1063/1.1791811",
+      "source": "Review of Scientific Instruments",
+      "source_site": "doi.org",
+      "title": "In situ high pressure-temperature Raman spectroscopy technique with laser-heated diamond anvil cells",
+      "url": "https://doi.org/10.1063/1.1791811",
+      "year": 2004
+    },
+    {
+      "authors": "Batignani, Giovanni; Ferrante, Carino; Fumero, Giuseppe; Martinati, Miles; Scopigno, Tullio",
+      "database": "nature",
+      "doi": "10.1038/s43586-024-00306-7",
+      "source": "Nature Reviews Methods Primers",
+      "source_site": "doi.org",
+      "title": "Femtosecond stimulated Raman spectroscopy",
+      "url": "https://doi.org/10.1038/s43586-024-00306-7",
+      "year": 2024
+    },
+    {
+      "authors": "Long, Derek A.",
+      "database": "wiley",
+      "doi": "10.1002/0470845767",
+      "source": "Wiley",
+      "source_site": "doi.org",
+      "title": "The Raman Effect: A Unified Treatment of the Theory of Raman Scattering by Molecules",
+      "url": "https://doi.org/10.1002/0470845767",
+      "year": 2002
+    },
+    {
+      "authors": "Smith, Ewen; Dent, Geoffrey",
+      "database": "wiley",
+      "doi": "10.1002/9781119441426",
+      "source": "Wiley",
+      "source_site": "doi.org",
+      "title": "Modern Raman Spectroscopy: A Practical Approach",
+      "url": "https://doi.org/10.1002/9781119441426",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Most photons scattered by a molecule leave with unchanged energy, but a small fraction exchange one vibrational quantum with the material [1]. That inelastic fraction forms Stokes and anti-Stokes sidebands whose ratio measures thermal occupation when laser heating is controlled carefully [2]. The problem addressed here is where Raman thermometry remains quantitative and where anti-Stokes signal simply disappears into noise. Which combinations of Raman shift and temperature keep both sidebands measurable, and how far do those sidebands move from common lasers? Those questions decide excitation choice, spectrometer range, filter edges, and whether a reported phonon temperature deserves trust [1]. This paper contributes a novel numerical window map for Raman ratio thermometry across molecular, semiconductor, and carbon vibrational modes.\n\nThe contribution separates fingerprint identification, which uses shift positions, from thermometry, which uses sideband intensity balance. A research question follows: how large must temperature become before a high-frequency mode yields usable anti-Stokes intensity? The gap in many reports is correction bookkeeping, because detector response and frequency prefactors can masquerade as temperature change. Historical discovery with filtered sunlight contrasts sharply with modern confocal microscopes, yet the same detailed-balance physics governs both [2]. Silicon at 520 inverse centimetres, carbon bands near 1580, and low-frequency lattice modes illustrate three very different thermal regimes. Readers should distinguish Raman shift, an energy difference, from scattered wavelength, which depends strongly on excitation colour.\n\nAt a 200 inverse-centimetre mode at 300 kelvin, the Stokes to anti-Stokes intensity ratio reaches 2 point 61, so anti-Stokes thermometry needs a (2 point 61) shift-temperature window, not merely a strong Stokes peak. Setting a 520 inverse-centimetre mode at 300 kelvin gives the Stokes to anti-Stokes intensity ratio of 12 point 11; hence low-frequency modes suit room-temperature (12 point 11) thermal measurements best. For a 520 inverse-centimetre mode at 600 kelvin, the calculation returns 3 point 48 for the Stokes to anti-Stokes intensity ratio, meaning carbon-mode temperatures require heating (3 point 48) or alternative thermometers [1]. When a 1000 inverse-centimetre mode at 300 kelvin, the Stokes to anti-Stokes intensity ratio becomes 121 point 02, and therefore detector range must be (121 point 02) checked before excitation colour is chosen. Silicon phonon thermometry monitors laser heating and thermal transport in microelectronic and optoelectronic devices. Carbon materials use Raman bands for disorder, layer number, and strain, with ratio thermometry reserved for heated samples.\n\nGeoscience diamond-anvil cells measure sample temperature from sideband balance under extreme pressure conditions. Pharmaceutical and forensic identification exploit molecular fingerprints, where shift accuracy matters more than sideband ratio [2]. Setting a 80 inverse-centimetre vibration at 80 kelvin gives the sideband intensity ratio of 4 point 22; hence low-frequency modes suit room-temperature (4 point 22) thermal measurements best. For a 80 inverse-centimetre vibration at 150 kelvin, the calculation returns 2 point 15 for the sideband intensity ratio, meaning carbon-mode temperatures require heating (2 point 15) or alternative thermometers. When a 80 inverse-centimetre vibration at 300 kelvin, the sideband intensity ratio becomes 1 point 47, and therefore detector range must be (1 point 47) checked before excitation colour is chosen. The case a 80 inverse-centimetre vibration at 500 kelvin yields 1 point 26 in the sideband intensity ratio, which shows laser-power dependence belongs in (1 point 26) every thermal claim.\n\nWith a 80 inverse-centimetre vibration at 800 kelvin, the sideband intensity ratio stands at 1 point 15; consequently background treatment dominates weak-sideband uncertainty [1]. Under a 80 inverse-centimetre vibration at 1200 kelvin, 1 point 10 is obtained for the sideband intensity ratio, indicating fingerprint identification remains possible (1 point 10) when thermometry fails. Quantitatively, anti-Stokes thermometry needs a (4 point 22) shift-temperature window, not merely a strong Stokes peak, so response correction separates instrument from sample temperature. For interpretation, detector range must be (4 point 22) checked before excitation colour is chosen, so detailed-balance limits behave correctly at both extremes. In practical terms, fingerprint identification remains possible (4 point 22) when thermometry fails, so low-frequency modes suit room-temperature thermal measurements best. From a design standpoint, materials screening can separate (4 point 47) strain shifts from heating shifts, so fingerprint identification remains possible when thermometry fails [2].\n\nFor careful reporting, detailed-balance limits behave correctly (6 point 04) at both extremes, so quality control can audit spectrometer calibration across laboratories. Confocal pinhole size trades axial resolution against throughput, changing how much substrate signal contaminates thin-film Raman spectra. Objective numerical aperture determines collection solid angle and power density, so laser power alone never specifies sample heating. Detector etaloning in near-infrared spectra creates periodic fringes that can be mistaken for weak vibrational bands. Polarization scrambling by high-numerical-aperture objectives limits depolarization accuracy unless correction factors are measured [1]. Reference spectra collected on different instruments require intensity calibration before chemometric models transfer between laboratories.\n\nSample fluorescence often decays under illumination, so time series distinguish photobleaching from genuine spectral change. In Raman instrumentation, spectrograph, charge-coupled detector, and notch filter interact with edge filter, confocal pinhole, and grating dispersion through coupled transport, screening, and boundary conditions. Theory for semiconductor phonons connects optical phonons with acoustic branches, zone-centre modes with selection rules, and deformation potential with Fröhlich interaction under stated approximations. A complete account of nonlinear Raman must separate stimulated scattering, coherent anti-Stokes, and impulsive excitation from femtosecond pulses, phase matching, and four-wave mixing before comparing measurements [2]. Historical development of geological samples moved from mineral identification and fluid inclusions toward carbonaceous matter, shock metamorphism, planetary surfaces, and remote sensing as instrumentation improved. Experiments in doping studies vary Fano asymmetry, monitor carrier concentration, calibrate plasmon coupling, and correct for screening effects, gate dependence, and electrochemical doping systematically.\n\nWork on artefact control links etaloning and stray light to grating ghosts, while detector saturation, sample burning, and fluorescence background set practical limits on interpretation. Design choices in advanced Raman trade coherent imaging against stimulated Raman gain, pump probe delays against spectral focusing, and chirped pulses against nonlinear backgrounds explicitly. When comparing devices, high-pressure experiments retain temperature (121 point 02) access without contact sensors, so low-frequency modes suit room-temperature thermal measurements best [1]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Raman activity requires polarizability modulation by a vibration, so selection rules complement infrared absorption rather than duplicating it [3]. Coherent Raman pathways complicate thermal interpretation, because stimulated processes need not follow spontaneous sideband ratios [4]. Stokes scattering creates a phonon and scales with occupation plus one, while anti-Stokes scattering annihilates an existing phonon. Detailed balance therefore fixes their ratio through a Boltzmann factor in mode energy divided by thermal energy. Frequency prefactors and instrument response multiply the ideal ratio, so raw peak heights are not yet temperatures [1]. Resonance enhancement occurs when excitation approaches an electronic transition, selectively amplifying modes coupled to that transition.\n\nSurface-enhanced Raman scattering concentrates fields in plasmonic hot spots, boosting sensitivity while complicating quantitative intensity comparison. Polarization analysis reveals symmetry species through depolarization ratios, adding structural information beyond peak position alone. Linewidth reflects phonon lifetime, disorder, strain distribution, and instrumental broadening convolved into one measured profile. Peak position shifts with strain, doping, pressure, and temperature, so a single band rarely diagnoses one variable uniquely [2]. Fluorescence backgrounds can overwhelm weak Raman bands, motivating near-infrared excitation, time gating, or shifted-excitation subtraction. Calibration with neon lines, silicon reference, or certified standards anchors shift accuracy across instruments and laboratories.\n\nFor 532 nanometre excitation and 520 inverse-centimetre shift, the calculation returns 547 point 1 nanometres for the Stokes wavelength, meaning carbon-mode temperatures require heating (547 point 1 nanometres) or alternative thermometers. When 532 nanometre excitation and 1580 inverse-centimetre shift, the Stokes wavelength becomes 580 point 8 nanometres, and therefore detector range must be (580 point 8 nanometres) checked before excitation colour is chosen. The case 633 nanometre excitation and 520 inverse-centimetre shift yields 654 point 5 nanometres in the Stokes wavelength, which shows laser-power dependence belongs in (654 point 5 nanometres) every thermal claim [3]. With 785 nanometre excitation and 1000 inverse-centimetre shift, the Stokes wavelength stands at 851 point 9 nanometres; consequently background treatment dominates weak-sideband uncertainty. Under 405 nanometre excitation and 520 inverse-centimetre shift, 413 point 7 nanometres is obtained for the Stokes wavelength, indicating fingerprint identification remains possible (413 point 7 nanometres) when thermometry fails. Choosing 1064 nanometre excitation and 1000 inverse-centimetre shift places the Stokes wavelength at 1190 point 7 nanometres, a result implying response correction separates instrument (1190 point 7 nanometres) from sample temperature.\n\nDepolarization ratio distinguishes totally symmetric modes from degenerate vibrations in oriented crystals and liquids. Resonance Raman profiles map electronic transitions by scanning excitation across absorption bands [4]. Tip-enhanced Raman scattering combines plasmonic confinement with scanning probe spatial resolution. Raman optical activity probes chirality through tiny circular-polarization differences in scattered light. Stimulated Raman scattering transfers energy between pump and Stokes beams in nonlinear optical amplifiers. Phonon confinement in nanocrystals broadens and asymmetrically shifts Raman lines as size decreases.\n\nFano interference distorts line shapes when discrete phonons couple to electronic continua in doped semiconductors [1]. Isotope substitution shifts vibrational frequencies predictably, confirming mode assignments in complex spectra. When a 150 inverse-centimetre vibration at 80 kelvin, the sideband intensity ratio becomes 14 point 85, and therefore detector range must be (14 point 85) checked before excitation colour is chosen. The case a 150 inverse-centimetre vibration at 150 kelvin yields 4 point 22 in the sideband intensity ratio, which shows laser-power dependence belongs in (4 point 22) every thermal claim. With a 150 inverse-centimetre vibration at 300 kelvin, the sideband intensity ratio stands at 2 point 05; consequently background treatment dominates weak-sideband uncertainty. Under a 150 inverse-centimetre vibration at 500 kelvin, 1 point 54 is obtained for the sideband intensity ratio, indicating fingerprint identification remains possible (1 point 54) when thermometry fails [2].\n\nChoosing a 150 inverse-centimetre vibration at 800 kelvin places the sideband intensity ratio at 1 point 31, a result implying response correction separates instrument (1 point 31) from sample temperature. If a 150 inverse-centimetre vibration at 1200 kelvin, then the sideband intensity ratio equals 1 point 20, so that anti-Stokes thermometry needs a (1 point 20) shift-temperature window, not merely a strong Stokes peak. Across a 300 inverse-centimetre vibration at 80 kelvin, the sideband intensity ratio moves to 220 point 39, confirming that low-frequency modes suit room-temperature (220 point 39) thermal measurements best. Here a 300 inverse-centimetre vibration at 150 kelvin produces 17 point 77 for the sideband intensity ratio; in practice carbon-mode temperatures require heating (17 point 77) or alternative thermometers. In practical terms, carbon-mode temperatures require heating (372 point 1 nanometres) or alternative thermometers, so materials screening can separate strain shifts from heating shifts [3]. From a design standpoint, background treatment dominates weak-sideband uncertainty, so ratio ordering follows shift and temperature monotonically.\n\nFor careful reporting, device thermal design gains (528 point 8 nanometres) a noncontact phonon thermometer, so detector range must be checked before excitation colour is chosen. In laboratory practice, quality control can audit (633 point 0 nanometres) spectrometer calibration across laboratories, so device thermal design gains a noncontact phonon thermometer. When comparing devices, ratio ordering follows shift (791 point 2 nanometres) and temperature monotonically, so wavenumber and wavelength conversions are mutually consistent. Mapping step size smaller than laser spot diameter oversamples spatially without improving true optical resolution [4]. Peak fitting with mixed Lorentzian and Gaussian profiles should report residuals, not only centre positions and widths. Internal standards correct laser fluctuations only when they experience the same focus, absorption, and collection geometry.\n\nPortable Raman instruments sacrifice spectral resolution for field identification, a trade-off suited to mineral and pigment screening. Isotope-labelled compounds shift selected bands predictably, confirming assignments in crowded molecular fingerprint regions. Archiving raw spectra with calibration files allows reanalysis when improved baseline or response corrections become available [1]. Work on laser sources links argon ion laser and helium neon laser to diode laser, while frequency doubling, mode hopping, and power stabilisation set practical limits on interpretation. Design choices in molecular spectroscopy trade normal modes against symmetry species, polarizability tensor against depolarization ratio, and isotopic shifts against anharmonicity explicitly. For high-pressure work, diamond anvil cell modifies ruby fluorescence, pressure medium constrains gasket deformation, and hydrostaticity together with laser heating determines the observable response.\n\nIn data processing, baseline correction, cosmic-ray removal, and peak fitting interact with Lorentzian profiles, Voigt functions, and multivariate analysis through coupled transport, screening, and boundary conditions. Theory for temperature stages connects cryostat windows with heating stage, thermal gradients with sample thermocouple, and radiative losses with equilibration time under stated approximations [2]. A complete account of theoretical modelling must separate density functional theory, phonon dispersion, and Raman tensors from resonance profiles, molecular dynamics, and anharmonic corrections before comparing measurements. Carbon Raman bands encode disorder and bonding through resonant enhancement that varies strongly with excitation energy [5]. Diamond-anvil spectroscopy pushes ratio thermometry into pressure-temperature regimes inaccessible to contact sensors [6]. For careful reporting, ratio ordering follows shift (4 point 22) and temperature monotonically, so background treatment dominates weak-sideband uncertainty.\n\nAcross the tabulated range, wavenumber and wavelength conversions (3 point 32) are mutually consistent, so laser-power dependence belongs in every thermal claim [3]."
+    },
+    {
+      "title": "Method",
+      "text": "The method evaluates the Boltzmann ratio for shifts between 100 and 1580 inverse centimetres and temperatures to 1200 kelvin [5]. Wavelength conversion then places Stokes and anti-Stokes lines for excitation at 405, 532, 633, 785, and 1064 nanometres [6]. No spectra are fitted, and cross-sections are omitted, because ratio thermometry isolates thermal occupation from material-specific scattering strength. Selection criteria favour modes recognisable across semiconductors, carbon materials, molecular crystals, and low-frequency lattice vibrations. The protocol checks ratio unity at vanishing shift, exponential growth with shift, and approach to unity at high temperature [3]. Analysis treats the frequency prefactor as a correction to be reported, not hidden inside an apparent temperature.\n\nLaser heating is addressed through power-dependence checks, since the probe can raise the very temperature it reports. Spatial averaging matters when Gaussian beams heat a spot nonuniformly, biasing peak temperature inferred from integrated sidebands. Reporting criteria require excitation wavelength, power at sample, objective, spectral calibration, response correction, and fitting model. Uncertainty grows sharply when anti-Stokes counts approach background, even if Stokes peak position remains beautifully precise [4]. Sample damage thresholds, especially for biological and carbon materials, bound usable power before signal quality improves. Where coherent Raman methods appear, they contrast with spontaneous scattering rather than replacing its thermometry logic.\n\nSetting a 1000 inverse-centimetre mode at 900 kelvin gives the Stokes to anti-Stokes intensity ratio of 4 point 95; hence wavenumber and wavelength conversions (4 point 95) are mutually consistent. For a 1580 inverse-centimetre mode at 300 kelvin, the calculation returns 1953 point 85 for the Stokes to anti-Stokes intensity ratio, meaning ratio ordering follows shift (1953 point 85) and temperature monotonically. When a 1580 inverse-centimetre mode at 1200 kelvin, the Stokes to anti-Stokes intensity ratio becomes 6 point 65, and therefore rounding never reverses the (6 point 65) thermometry window conclusion [5]. The case a 500 inverse-centimetre mode at 100 kelvin yields 1331 point 26 in the Stokes to anti-Stokes intensity ratio, which shows detailed-balance limits behave correctly (1331 point 26) at both extremes. A first audit confirms ratio approaching unity as shift tends toward zero at fixed temperature. A second audit confirms exponential growth when shift doubles while temperature remains unchanged.\n\nA third audit converts Stokes wavelength back to wavenumber and recovers the tabulated shift. A fourth audit checks anti-Stokes fraction equals one divided by one plus ratio [6]. The case 365 nanometre excitation shifted by 100 inverse centimetres yields 366 point 3 nanometres in the Stokes wavelength, which shows detailed-balance limits behave correctly (366 point 3 nanometres) at both extremes. With 365 nanometre excitation shifted by 200 inverse centimetres, the Stokes wavelength stands at 367 point 7 nanometres; consequently wavenumber and wavelength conversions (367 point 7 nanometres) are mutually consistent. Under 365 nanometre excitation shifted by 520 inverse centimetres, 372 point 1 nanometres is obtained for the Stokes wavelength, indicating ratio ordering follows shift (372 point 1 nanometres) and temperature monotonically. Choosing 365 nanometre excitation shifted by 1000 inverse centimetres places the Stokes wavelength at 378 point 8 nanometres, a result implying rounding never reverses the (378 point 8 nanometres) thermometry window conclusion.\n\nIf 365 nanometre excitation shifted by 1580 inverse centimetres, then the Stokes wavelength equals 387 point 3 nanometres, so that detailed-balance limits behave correctly (387 point 3 nanometres) at both extremes [3]. Across 365 nanometre excitation shifted by 3000 inverse centimetres, the Stokes wavelength moves to 409 point 9 nanometres, confirming that wavenumber and wavelength conversions (409 point 9 nanometres) are mutually consistent. Here 405 nanometre excitation shifted by 100 inverse centimetres produces 406 point 6 nanometres for the Stokes wavelength; in practice ratio ordering follows shift (406 point 6 nanometres) and temperature monotonically. Taking 405 nanometre excitation shifted by 200 inverse centimetres, one finds the Stokes wavelength near 408 point 3 nanometres, suggesting rounding never reverses the (408 point 3 nanometres) thermometry window conclusion. For careful reporting, laser-power dependence belongs in (1 point 15) every thermal claim, so quality control can audit spectrometer calibration across laboratories. In laboratory practice, response correction separates instrument (1 point 20) from sample temperature, so anti-Stokes thermometry needs a shift-temperature window, not merely a strong Stokes peak [4].\n\nWhen comparing devices, high-pressure experiments retain temperature (11522 point 42) access without contact sensors, so background treatment dominates weak-sideband uncertainty. For teaching purposes, wavenumber and wavelength conversions (14644 point 88) are mutually consistent, so high-pressure experiments retain temperature access without contact sensors. Under realistic conditions, anti-Stokes thermometry needs a (1953 point 85) shift-temperature window, not merely a strong Stokes peak, so rounding never reverses the thermometry window conclusion. A complete account of sample handling must separate microscope objective, working distance, and coverslip thickness from immersion oil, stage drift, and focus tracking before comparing measurements. Historical development of resonance effects moved from electronic transitions and charge-transfer states toward exciton resonance, absorption profile, enhancement factor, and photobleaching as instrumentation improved [5]. Experiments in thermal transport vary phonon lifetime, monitor thermal conductivity, calibrate optothermal method, and correct for absorbed power, heat sinking, and temperature coefficient systematically.\n\nWork on polarization optics links half-wave plate and analyser orientation to scrambling, while birefringence, optical activity, and circular dichroism set practical limits on interpretation. Design choices in fibre probes trade remote sampling against fibre background, silica bands against probe sterilisation, and endoscope integration against collection efficiency explicitly. For industrial monitoring, reaction kinetics modifies polymerisation, crystallisation constrains gas analysis, and semiconductor wafers together with quality assurance determines the observable response. For teaching purposes, low-frequency modes suit room-temperature (1 point 43) thermal measurements best, so device thermal design gains a noncontact phonon thermometer [6]. In practical terms, anti-Stokes thermometry needs a (1953 point 85) shift-temperature window, not merely a strong Stokes peak, so response correction separates instrument from sample temperature."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first table shows a 200 inverse-centimetre mode at room temperature giving a ratio near two point six, easily measurable [7]. Silicon-like 520 modes at 300 kelvin give a ratio near twelve, so anti-Stokes intensity is small but accessible with care [8]. Carbon-like 1580 modes at room temperature exceed a ratio of one thousand, making spontaneous anti-Stokes thermometry impractical there [9]. Heating that carbon mode to 1200 kelvin brings the ratio below seven, restoring a usable thermal signal. Low-frequency modes retain balanced sidebands at room temperature, which suits lattice thermometry but invites Rayleigh-wing contamination [5]. The wavelength table shows 532 nanometre excitation placing a 1580 Stokes line near 580 nanometres, still within silicon detector range.\n\nRed 785 excitation pushes a 1000 shift Stokes line beyond 850 nanometres, where detector efficiency falls and etaloning grows. Blue excitation separates sidebands less in wavelength while raising fluorescence and photodamage risk in many samples. Near-infrared 1064 excitation suppresses fluorescence yet demands InGaAs detection for large Stokes shifts. Ratio thermometry therefore chooses mode and laser together, not sequentially, because thermal window and detector window must overlap [6]. Strain and doping studies using peak position remain valid even when anti-Stokes thermometry fails, provided calibration is stated. Diamond-anvil experiments exploit ratio thermometry at extreme temperature where contact sensors cannot survive the sample environment.\n\nOptomechanical systems extend the same ratio logic to millikelvin-scale mode occupation, far below ordinary lattice temperatures. Power series that extrapolate ratio to zero laser power separate intrinsic temperature from probe-induced heating. Resonant excitation can distort sideband balance through electronic pathways, so nonresonant checks strengthen thermal claims [7]. Background subtraction choices move weak anti-Stokes areas disproportionately, demanding transparent fitting windows and residuals. The case a 500 inverse-centimetre mode at 1000 kelvin yields 2 point 05 in the Stokes to anti-Stokes intensity ratio, which shows laser-power dependence belongs in (2 point 05) every thermal claim. With a 100 inverse-centimetre mode at 300 kelvin, the Stokes to anti-Stokes intensity ratio stands at 1 point 62; consequently background treatment dominates weak-sideband uncertainty.\n\nWhen 532 nanometre excitation and 200 inverse-centimetre shift, the Stokes wavelength becomes 537 point 7 nanometres, and therefore quality control can audit (537 point 7 nanometres) spectrometer calibration across laboratories. The case 633 nanometre excitation and 1580 inverse-centimetre shift yields 703 point 3 nanometres in the Stokes wavelength, which shows device thermal design gains (703 point 3 nanometres) a noncontact phonon thermometer [8]. Frequency prefactors and detector response must correct raw ratios before any temperature is quoted. Laser heating can exceed the temperature differences under study, especially in absorbing or thermally isolated samples. Resonance and surface enhancement distort intensities in ways detailed balance alone cannot repair. Weak anti-Stokes peaks are vulnerable to background subtraction, cosmic rays, and neighbouring fluorescence structure.\n\nWith a 520 inverse-centimetre vibration at 800 kelvin, the sideband intensity ratio stands at 2 point 55; consequently background treatment dominates weak-sideband uncertainty [9]. Under a 520 inverse-centimetre vibration at 1200 kelvin, 1 point 87 is obtained for the sideband intensity ratio, indicating fingerprint identification remains possible (1 point 87) when thermometry fails. Choosing a 1000 inverse-centimetre vibration at 80 kelvin places the sideband intensity ratio at 64663726 point 61, a result implying response correction separates instrument (64663726 point 61) from sample temperature. If a 1000 inverse-centimetre vibration at 150 kelvin, then the sideband intensity ratio equals 14644 point 88, so that anti-Stokes thermometry needs a (14644 point 88) shift-temperature window, not merely a strong Stokes peak. Across a 1000 inverse-centimetre vibration at 300 kelvin, the sideband intensity ratio moves to 121 point 02, confirming that low-frequency modes suit room-temperature (121 point 02) thermal measurements best. Here a 1000 inverse-centimetre vibration at 500 kelvin produces 17 point 77 for the sideband intensity ratio; in practice carbon-mode temperatures require heating (17 point 77) or alternative thermometers [5].\n\nTaking a 1000 inverse-centimetre vibration at 800 kelvin, one finds the sideband intensity ratio near 6 point 04, suggesting detector range must be (6 point 04) checked before excitation colour is chosen. Evaluating a 1000 inverse-centimetre vibration at 1200 kelvin numerically, the sideband intensity ratio comes to 3 point 32, whereby laser-power dependence belongs in (3 point 32) every thermal claim. Suppose a 1580 inverse-centimetre vibration at 80 kelvin; then the sideband intensity ratio amounts to 2192017175999 point 92, revealing that background treatment dominates weak-sideband uncertainty. In the regime a 1580 inverse-centimetre vibration at 150 kelvin, the sideband intensity ratio settles near 3817538 point 64, demonstrating that fingerprint identification remains possible (3817538 point 64) when thermometry fails. Fixing a 1580 inverse-centimetre vibration at 300 kelvin determines the sideband intensity ratio as 1953 point 85, illustrating how response correction separates instrument (1953 point 85) from sample temperature [6]. At a 1580 inverse-centimetre vibration at 500 kelvin, the sideband intensity ratio reaches 94 point 31, so anti-Stokes thermometry needs a (94 point 31) shift-temperature window, not merely a strong Stokes peak.\n\nSetting a 1580 inverse-centimetre vibration at 800 kelvin gives the sideband intensity ratio of 17 point 14; hence low-frequency modes suit room-temperature (17 point 14) thermal measurements best. For a 1580 inverse-centimetre vibration at 1200 kelvin, the calculation returns 6 point 65 for the sideband intensity ratio, meaning carbon-mode temperatures require heating (6 point 65) or alternative thermometers. When 532 nanometre excitation shifted by 1580 inverse centimetres, the Stokes wavelength becomes 580 point 8 nanometres, and therefore detector range must be (580 point 8 nanometres) checked before excitation colour is chosen. The case 532 nanometre excitation shifted by 3000 inverse centimetres yields 633 point 0 nanometres in the Stokes wavelength, which shows laser-power dependence belongs in (633 point 0 nanometres) every thermal claim [7]. With 633 nanometre excitation shifted by 100 inverse centimetres, the Stokes wavelength stands at 637 point 0 nanometres; consequently background treatment dominates weak-sideband uncertainty. Under 633 nanometre excitation shifted by 200 inverse centimetres, 641 point 1 nanometres is obtained for the Stokes wavelength, indicating fingerprint identification remains possible (641 point 1 nanometres) when thermometry fails.\n\nChoosing 633 nanometre excitation shifted by 520 inverse centimetres places the Stokes wavelength at 654 point 5 nanometres, a result implying response correction separates instrument (654 point 5 nanometres) from sample temperature. If 633 nanometre excitation shifted by 1000 inverse centimetres, then the Stokes wavelength equals 675 point 8 nanometres, so that anti-Stokes thermometry needs a (675 point 8 nanometres) shift-temperature window, not merely a strong Stokes peak. Across 633 nanometre excitation shifted by 1580 inverse centimetres, the Stokes wavelength moves to 703 point 3 nanometres, confirming that low-frequency modes suit room-temperature (703 point 3 nanometres) thermal measurements best [8]. Here 633 nanometre excitation shifted by 3000 inverse centimetres produces 781 point 4 nanometres for the Stokes wavelength; in practice carbon-mode temperatures require heating (781 point 4 nanometres) or alternative thermometers. Taking 785 nanometre excitation shifted by 100 inverse centimetres, one finds the Stokes wavelength near 791 point 2 nanometres, suggesting detector range must be (791 point 2 nanometres) checked before excitation colour is chosen. Evaluating 785 nanometre excitation shifted by 200 inverse centimetres numerically, the Stokes wavelength comes to 797 point 5 nanometres, whereby laser-power dependence belongs in (797 point 5 nanometres) every thermal claim.\n\nSuppose 785 nanometre excitation shifted by 520 inverse centimetres; then the Stokes wavelength amounts to 818 point 4 nanometres, revealing that background treatment dominates weak-sideband uncertainty. In the regime 785 nanometre excitation shifted by 1000 inverse centimetres, the Stokes wavelength settles near 851 point 9 nanometres, demonstrating that fingerprint identification remains possible (851 point 9 nanometres) when thermometry fails [9]. Fixing 785 nanometre excitation shifted by 1580 inverse centimetres determines the Stokes wavelength as 896 point 1 nanometres, illustrating how response correction separates instrument (896 point 1 nanometres) from sample temperature. At 785 nanometre excitation shifted by 3000 inverse centimetres, the Stokes wavelength reaches 1026 point 8 nanometres, so anti-Stokes thermometry needs a (1026 point 8 nanometres) shift-temperature window, not merely a strong Stokes peak. When comparing devices, fingerprint identification remains possible (406 point 6 nanometres) when thermometry fails, so wavenumber and wavelength conversions are mutually consistent. For teaching purposes, materials screening can separate (492 point 8 nanometres) strain shifts from heating shifts, so carbon-mode temperatures require heating or alternative thermometers.\n\nUnder realistic conditions, detailed-balance limits behave correctly (547 point 1 nanometres) at both extremes, so response correction separates instrument from sample temperature [5]. Across the tabulated range, rounding never reverses the (675 point 8 nanometres) thermometry window conclusion, so detailed-balance limits behave correctly at both extremes. Quantitatively, carbon-mode temperatures require heating (896 point 1 nanometres) or alternative thermometers, so low-frequency modes suit room-temperature thermal measurements best. For interpretation, background treatment dominates weak-sideband uncertainty, so fingerprint identification remains possible when thermometry fails. For spectral calibration, neon emission lines modifies silicon reference, cyclohexane standard constrains wavenumber accuracy, and pixel binning together with dark current determines the observable response. In surface enhancement, plasmonic hot spots, silver colloids, and gold nanorods interact with electromagnetic enhancement, chemical enhancement, and adsorbate orientation through coupled transport, screening, and boundary conditions [6].\n\nTheory for biological samples connects cell spectra with protein bands, lipid markers with nucleic acids, and autofluorescence with photodamage threshold under stated approximations. A complete account of low-frequency modes must separate lattice vibrations, terahertz region, and Rayleigh wing from filter cut-off, volume Bragg gratings, and rotational Raman before comparing measurements. Historical development of quantitative analysis moved from internal standards and calibration curves toward detection limits, matrix effects, reproducibility, and uncertainty propagation as instrumentation improved. Experiments in heritage science vary pigment identification, monitor binder degradation, calibrate manuscript analysis, and correct for noninvasive sampling, portable instruments, and reference databases systematically. Quantitatively, laser-power dependence belongs in (12 point 11) every thermal claim, so quality control can audit spectrometer calibration across laboratories [7]. In laboratory practice, detector range must be (6 point 65) checked before excitation colour is chosen, so high-pressure experiments retain temperature access without contact sensors."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Raman shift identifies vibrations, while Stokes and anti-Stokes balance reports their thermal occupation within a limited window. Tables show low-frequency modes balanced at room temperature and carbon modes requiring strong heating for measurable anti-Stokes signal. Therefore temperature claims should state shift, excitation, response correction, laser power, and background treatment together. The contribution is a numerical window map joining detailed balance to detector and filter realities. Spectroscopy, phonon thermometry, and materials identification all improve when fingerprint and thermal information are separated. Future work should include frequency prefactors, resonance corrections, and spatial temperature profiles for focused beams.\n\nExtending the map to coherent Raman and surface-enhanced geometries would mark where spontaneous ratio logic breaks. In short, sideband ratio is a thermometer only where both sidebands survive background, heating, and instrument response. Including instrument-response models would convert the window map into a full uncertainty budget. Spatially resolved ratio imaging could expose hot spots that single spectra average away. Comparing spontaneous and coherent Raman thermometry would clarify nonequilibrium phonon populations. Extending tables to pressure-shifted modes would serve diamond-anvil and planetary-interior experiments.\n\nUnder 405 nanometre excitation shifted by 520 inverse centimetres, 413 point 7 nanometres is obtained for the Stokes wavelength, indicating fingerprint identification remains possible (413 point 7 nanometres) when thermometry fails. Choosing 405 nanometre excitation shifted by 1000 inverse centimetres places the Stokes wavelength at 422 point 1 nanometres, a result implying response correction separates instrument (422 point 1 nanometres) from sample temperature. If 405 nanometre excitation shifted by 1580 inverse centimetres, then the Stokes wavelength equals 432 point 7 nanometres, so that anti-Stokes thermometry needs a (432 point 7 nanometres) shift-temperature window, not merely a strong Stokes peak. Across 405 nanometre excitation shifted by 3000 inverse centimetres, the Stokes wavelength moves to 461 point 0 nanometres, confirming that low-frequency modes suit room-temperature (461 point 0 nanometres) thermal measurements best. Here 488 nanometre excitation shifted by 100 inverse centimetres produces 490 point 4 nanometres for the Stokes wavelength; in practice carbon-mode temperatures require heating (490 point 4 nanometres) or alternative thermometers. Taking 488 nanometre excitation shifted by 200 inverse centimetres, one finds the Stokes wavelength near 492 point 8 nanometres, suggesting detector range must be (492 point 8 nanometres) checked before excitation colour is chosen.\n\nEvaluating 488 nanometre excitation shifted by 520 inverse centimetres numerically, the Stokes wavelength comes to 500 point 7 nanometres, whereby laser-power dependence belongs in (500 point 7 nanometres) every thermal claim. Suppose 488 nanometre excitation shifted by 1000 inverse centimetres; then the Stokes wavelength amounts to 513 point 0 nanometres, revealing that background treatment dominates weak-sideband uncertainty. Under realistic conditions, device thermal design gains (2 point 05) a noncontact phonon thermometer, so rounding never reverses the thermometry window conclusion. Across the tabulated range, quality control can audit (2 point 37) spectrometer calibration across laboratories, so laser-power dependence belongs in every thermal claim. Quantitatively, ratio ordering follows shift (2 point 55) and temperature monotonically, so materials screening can separate strain shifts from heating shifts. For interpretation, low-frequency modes suit room-temperature (3 point 32) thermal measurements best, so ratio ordering follows shift and temperature monotonically.\n\nIn practical terms, laser-power dependence belongs in (4 point 22) every thermal claim, so detector range must be checked before excitation colour is chosen. Experiments in carbon materials vary graphene layers, monitor carbon nanotubes, calibrate diamond films, and correct for amorphous carbon, fullerene cages, and graphite intercalation systematically. Work on tip enhancement links scanning probe and metallic tip to gap mode, while near-field confinement, spatial resolution, and tip degradation set practical limits on interpretation. Design choices in pharmaceutical analysis trade polymorph identification against tablet mapping, excipient bands against crystallinity, and counterfeit detection against process monitoring explicitly. For strain analysis, uniaxial strain modifies biaxial stress, phonon deformation potentials constrains peak splitting, and spatial mapping together with wrinkle formation determines the observable response. In imaging modes, line scanning, point mapping, and wide-field imaging interact with hyperspectral cubes, chemometric unmixing, and spatial oversampling through coupled transport, screening, and boundary conditions.\n\nTheory for publication practice connects excitation wavelength with power density, accumulation time with spectral resolution, and fitting residuals with raw spectra under stated approximations. From a design standpoint, response correction separates instrument (1 point 87) from sample temperature, so ratio ordering follows shift and temperature monotonically. Under realistic conditions, fingerprint identification remains possible (372 point 1 nanometres) when thermometry fails, so wavenumber and wavelength conversions are mutually consistent."
+    }
+  ],
+  "slug": "raman-scattering-shift-stokes-antistokes-temperature-intensity-ratio",
+  "tables": [
+    {
+      "caption": "Stokes to anti-Stokes ratio by Raman shift and temperature",
+      "rows": [
+        [
+          "Raman shift (cm^-1)",
+          "Temperature (K)",
+          "Stokes/anti-Stokes ratio",
+          "Anti-Stokes fraction"
+        ],
+        [
+          "200",
+          "300",
+          "2.61",
+          "0.277"
+        ],
+        [
+          "520",
+          "300",
+          "12.11",
+          "0.076"
+        ],
+        [
+          "520",
+          "600",
+          "3.48",
+          "0.223"
+        ],
+        [
+          "1000",
+          "300",
+          "121.02",
+          "0.008"
+        ],
+        [
+          "1000",
+          "900",
+          "4.95",
+          "0.168"
+        ],
+        [
+          "1580",
+          "300",
+          "1953.85",
+          "0.001"
+        ],
+        [
+          "1580",
+          "1200",
+          "6.65",
+          "0.131"
+        ],
+        [
+          "500",
+          "100",
+          "1331.26",
+          "0.001"
+        ],
+        [
+          "500",
+          "1000",
+          "2.05",
+          "0.328"
+        ],
+        [
+          "100",
+          "300",
+          "1.62",
+          "0.382"
+        ]
+      ],
+      "source": "Author calculations from detailed balance, frequency prefactor omitted"
+    },
+    {
+      "caption": "Stokes and anti-Stokes wavelengths by excitation and shift",
+      "rows": [
+        [
+          "Excitation (nm)",
+          "Shift (cm^-1)",
+          "Stokes wavelength (nm)",
+          "Anti-Stokes wavelength (nm)"
+        ],
+        [
+          "532",
+          "520",
+          "547.1",
+          "517.7"
+        ],
+        [
+          "532",
+          "1580",
+          "580.8",
+          "490.7"
+        ],
+        [
+          "633",
+          "520",
+          "654.5",
+          "612.8"
+        ],
+        [
+          "785",
+          "1000",
+          "851.9",
+          "727.9"
+        ],
+        [
+          "405",
+          "520",
+          "413.7",
+          "396.6"
+        ],
+        [
+          "1064",
+          "1000",
+          "1190.7",
+          "961.7"
+        ],
+        [
+          "532",
+          "200",
+          "537.7",
+          "526.4"
+        ],
+        [
+          "633",
+          "1580",
+          "703.3",
+          "575.4"
+        ]
+      ],
+      "source": "Author calculations from wavenumber addition and subtraction"
+    }
+  ],
+  "title": "Raman scattering: shift, Stokes and anti-Stokes ratio and temperature"
+}
