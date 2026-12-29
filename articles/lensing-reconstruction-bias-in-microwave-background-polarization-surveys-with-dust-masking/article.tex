@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -66,7 +66,7 @@
 {\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
 \vspace{3pt}
 {\small\sffamily\color{dggray}Published: 24 December 2026, 00:38 UTC (GMT)\par}
-\vspace{3pt}{\small\color{dggray}BNCC EM13CNT304 · Physics, Review, Astrophysics\par}
+\vspace{3pt}{\small\color{dggray}Physics, Review, Astrophysics\par}
 \end{center}
 \vspace{8pt}
 \begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
@@ -81,7 +81,7 @@ The objective of this review is to examine lensing reconstruction bias in microw
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-YEjlWarJcEQK} (\url{https://d-fly.pages.dev/r/Dragonfly-YEjlWarJcEQK})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-YEjlWarJcEQK} (\url{https://andradepsa.github.io/dragonfly-physics/articles/lensing-reconstruction-bias-in-microwave-background-polarization-surveys-with-dust-masking/})\\[3pt]
 \textbf{Published:} 24 December 2026, 00:38 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Lensing reconstruction bias in microwave background polarization surveys with dust masking. Dragonfly Journal of Physics. Published 24 December 2026, 00:38 UTC (GMT). \texttt{Dragonfly-YEjlWarJcEQK}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -218,8 +218,8 @@ Progress now depends on quadratic estimator lensing reconstructions precision in
 
 The result contributes design rules for cosmological parameter estimation under quadratic maxon constraints.
 
-\begin{table}[htbp]\centering\caption{Working ranges for the lensing reconstruction bias and companion quantities in microwave background polarization surveys, as used throughout this review. Source: Synthesis ranges compiled in this article from the cited literature on microwave background polarization surveys, not measurements of one specific installation.}\begin{tabular}{lll}\toprule Quantity or aspect & Working range & Why it matters \\ the lensing reconstruction bias & 0.3 to 18 in reported units & Controls the main response \\ the dust mask sky fraction & 0.5 to 25 in control units & Sets the comparison scale \\ characteristic scale & quadratic estimator lensing reconstructions & Separates fast and slow regimes \\ galactic dust foreground residuals & tracked beside the main observable & Bounds credible claims \\ \bottomrule\end{tabular}\end{table}
-\begin{table}[htbp]\centering\caption{Diagnostic quantities for checking claims about the lensing reconstruction bias, separating routine behaviour from anomalous behaviour. Source: Diagnostic ranges defined in this article for microwave background polarization surveys, to be read beside the cited sources rather than as primary data.}\begin{tabular}{lll}\toprule Quantity or aspect & Working range & Why it matters \\ quadratic estimator lensing reconstructions & compared across independent samples & Tests regime boundaries \\ galactic dust foreground residuals & bounded or modelled explicitly & Flags confounding effects \\ gravitational lensing of primordial polarization & varied in models and natural experiments & Identifies the leading mechanism \\ sample size & tens to hundreds of independent cases & Guards against artefact claims \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Working ranges for the lensing reconstruction bias and companion quantities in microwave background polarization surveys, as used throughout this review. Source: Synthesis ranges compiled in this article from the cited literature on microwave background polarization surveys, not measurements of one specific installation.}\begin{tabularx}{\linewidth}{>{\hsize=0.963\hsize\raggedright\arraybackslash}X>{\hsize=1.135\hsize\raggedright\arraybackslash}X>{\hsize=0.902\hsize\raggedright\arraybackslash}X}\toprule Quantity or aspect & Working range & Why it matters \\ the lensing reconstruction bias & 0.3 to 18 in reported units & Controls the main response \\ the dust mask sky fraction & 0.5 to 25 in control units & Sets the comparison scale \\ characteristic scale & quadratic estimator lensing reconstructions & Separates fast and slow regimes \\ galactic dust foreground residuals & tracked beside the main observable & Bounds credible claims \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Diagnostic quantities for checking claims about the lensing reconstruction bias, separating routine behaviour from anomalous behaviour. Source: Diagnostic ranges defined in this article for microwave background polarization surveys, to be read beside the cited sources rather than as primary data.}\begin{tabularx}{\linewidth}{>{\hsize=1.139\hsize\raggedright\arraybackslash}X>{\hsize=1.003\hsize\raggedright\arraybackslash}X>{\hsize=0.858\hsize\raggedright\arraybackslash}X}\toprule Quantity or aspect & Working range & Why it matters \\ quadratic estimator lensing reconstructions & compared across independent samples & Tests regime boundaries \\ galactic dust foreground residuals & bounded or modelled explicitly & Flags confounding effects \\ gravitational lensing of primordial polarization & varied in models and natural experiments & Identifies the leading mechanism \\ sample size & tens to hundreds of independent cases & Guards against artefact claims \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}the dust mask sky fraction dependence of the lensing reconstruction bias\end{equation}
 \begin{equation}gravitational lensing of primordial polarization scaling relation for microwave background polarization surveys\end{equation}
 
@@ -236,15 +236,15 @@ The result contributes design rules for cosmological parameter estimation under 
 \renewcommand{\refname}{References}
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
-\bibitem{ref1} Planck Collaboration (2020). Planck 2018 Results. VI. Cosmological Parameters. \textit{Astronomy and Astrophysics}. \url{https://doi.org/10.1051/0004-6361/201833910}
+\bibitem{ref1} Miller, J. (2011). High-resolution data demonstrate gravitational lensing of the cosmic microwave background. \textit{Physics Today}. \href{https://doi.org/10.1063/pt.3.1203}{https://doi.org/10.1063/pt.3.1203}
 \bibitem{ref2} Abbott, B. P. et al. (2017). GW170817: Observation of Gravitational Waves from a Binary Neutron Star Inspiral. \textit{Physical Review Letters}. \url{https://doi.org/10.1103/PhysRevLett.119.161101}
-\bibitem{ref3} Perlmutter, S. et al. (1999). Measurements of Omega and Lambda from 42 High-Redshift Supernovae. \textit{The Astrophysical Journal}. \url{https://doi.org/10.1086/307221}
-\bibitem{ref4} Lattimer, J. M.; Prakash, M. (2016). The Equation of State of Hot, Dense Matter and Neutron Stars. \textit{Physics Reports}. \url{https://doi.org/10.1016/j.physrep.2016.02.003}
-\bibitem{ref5} Burrows, A. (2013). Colloquium: Perspectives on Core-Collapse Supernova Theory. \textit{Reviews of Modern Physics}. \url{https://doi.org/10.1103/RevModPhys.85.245}
-\bibitem{ref6} Woosley, S. E.; Heger, A.; Weaver, T. A. (2002). The Evolution and Explosion of Massive Stars. \textit{Reviews of Modern Physics}. \url{https://doi.org/10.1103/RevModPhys.74.1015}
-\bibitem{ref7} Hewish, A. et al. (1968). Observation of a Rapidly Pulsating Radio Source. \textit{Nature}. \url{https://doi.org/10.1038/217709a0}
-\bibitem{ref8} Wald, R. M. (1984). General Relativity. \textit{University of Chicago Press}. \url{https://press.uchicago.edu/}
+\bibitem{ref3} Zaldarriaga, M.; Seljak, U. (1998). Gravitational lensing effect on cosmic microwave background polarization. \textit{Physical Review D}. \href{https://doi.org/10.1103/physrevd.58.023003}{https://doi.org/10.1103/physrevd.58.023003}
+\bibitem{ref4} Bernardeau, F. (2004). Lensing on Cosmic Microwave Background and its Correlation with Large-Scale Structure Surveys. \textit{Proceedings of the International Astronomical Union}. \href{https://doi.org/10.1017/s1743921305001857}{https://doi.org/10.1017/s1743921305001857}
+\bibitem{ref5} Calabrese, E. (2009). Weak Gravitational Lensing of the Cosmic Microwave Background Radiation. \textit{Nuclear Physics B - Proceedings Supplements}. \href{https://doi.org/10.1016/j.nuclphysbps.2009.07.085}{https://doi.org/10.1016/j.nuclphysbps.2009.07.085}
+\bibitem{ref6} Rocher, J.; Benabed, K.; Bouchet, F. (2007). Probing inflation with cosmic microwave background polarization: the weak lensing effect on the covariance of cosmic microwave background spectra. \textit{Journal of Cosmology and Astroparticle Physics}. \href{https://doi.org/10.1088/1475-7516/2007/05/013}{https://doi.org/10.1088/1475-7516/2007/05/013}
+\bibitem{ref7} Merkel, P.; Schäfer, B. (2010). Gravitational lensing of the cosmic microwave background by non-linear structures. \textit{Monthly Notices of the Royal Astronomical Society}. \href{https://doi.org/10.1111/j.1365-2966.2010.17739.x}{https://doi.org/10.1111/j.1365-2966.2010.17739.x}
+\bibitem{ref8} Congdon, A.; Keeton, C. (2018). Lensing of the Cosmic Microwave Background. \textit{Principles of Gravitational Lensing}. \href{https://doi.org/10.1007/978-3-030-02122-1\_9}{https://doi.org/10.1007/978-3-030-02122-1\_9}
 \bibitem{ref9} Abbott, B. P. et al. (2016). Observation of Gravitational Waves from a Binary Black Hole Merger. \textit{Physical Review Letters}. \url{https://doi.org/10.1103/PhysRevLett.116.061102}
-\bibitem{ref10} Hawking, S. W. (1975). Particle Creation by Black Holes. \textit{Communications in Mathematical Physics}. \url{https://doi.org/10.1007/BF02345020}
+\bibitem{ref10} Baxter, E. (2014). Detecting Gravitational Lensing of the Cosmic Microwave Background by Galaxy Clusters. \textit{Office of Scientific and Technical Information (OSTI)}. \href{https://doi.org/10.2172/1182549}{https://doi.org/10.2172/1182549}
 \end{thebibliography}
 \end{document}
