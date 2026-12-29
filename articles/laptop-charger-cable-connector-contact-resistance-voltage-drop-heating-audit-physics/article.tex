@@ -1,0 +1,286 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Physics (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-bqU3wx6DI9KS
+% Published: 29 December 2026, 14:09 UTC (GMT) (2026-12-29T14:09:22Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHYSICS}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Hot Plug or Warm Cord: Contact Resistance and Voltage Drop in Laptop Charger Cable Heating},pdfauthor={Dragonfly Journal of Physics},
+  pdfsubject={Dragonfly Journal of Physics},pdfkeywords={laptop charger cable, contact resistance, voltage drop, Joule heating, fast charging, connector temperature}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHYSICS\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Hot Plug or Warm Cord: Contact Resistance and Voltage Drop in Laptop Charger Cable Heating\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 14:09 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}Physics\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this theoretical audit is to separate two heating routes inside a laptop charger cable. One route spreads Joule heat along thin copper conductors. The other concentrates heat at worn connector contacts. The method builds a declared composite model with checkable arithmetic for cable resistance, contact resistance, voltage drop and plug temperature rise. Four invented cases share a 20 volt, 3.25 ampere fast charging contract. Results show that a sound thick cable with clean contacts loses 0.45 volt and 1.48 watt. A worn contact raises the loss to 2.32 watt and concentrates 1.06 watt in the plug. A thin worn cable loses 2.83 volt and 9.21 watt before any battery limit acts. At 5 ampere, a damaged contact alone can dissipate 6.25 watt in a small volume. The conclusion is that charger heat is a location problem as much as an amount problem. Distributed cable warmth and a hot connector tip carry different diagnostic meanings. This contribution gives a new approach for auditing claims about fast charging heat without blaming the battery first.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} laptop charger cable, contact resistance, voltage drop, Joule heating, fast charging, connector temperature}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-bqU3wx6DI9KS} (\url{https://andradepsa.github.io/dragonfly-physics/articles/laptop-charger-cable-connector-contact-resistance-voltage-drop-heating-audit-physics/})\\[3pt]
+\textbf{Published:} 29 December 2026, 14:09 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Hot Plug or Warm Cord: Contact Resistance and Voltage Drop in Laptop Charger Cable Heating. Dragonfly Journal of Physics. Published 29 December 2026, 14:09 UTC (GMT). \texttt{Dragonfly-bqU3wx6DI9KS}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A laptop charger can feel warm for ordinary reasons. The brick converts alternating current into direct current. Conversion losses warm its plastic shell. The cable and its two plugs form a second thermal system. That second system is easy to overlook. Yet a hot plug, a warm cord and a slow charge often appear together. Users then blame the battery, the brick or the software. Physics offers a sharper first question. Where exactly is electrical energy becoming heat?
+
+Modern charging contracts make that question important. USB Power Delivery revision 3.1 allows negotiated voltages and currents through a Type-C cable \cite{ref1}. The standard range reaches 20 volts at 5 ampere. That contract carries 100 watt before losses. A common laptop contract is gentler, near 20 volts and 3.25 ampere. Even there, small resistances matter. A tenth of an ohm is not small at several ampere. It removes voltage from the laptop and converts power into heat.
+
+Introductory physics gives the basic accounting tools \cite{ref2}. Resistance links voltage drop and current through Ohm's law. Electrical power delivered to a resistor becomes internal energy. The heating rate grows with the square of current. Doubling current therefore quadruples resistive heating. This square law explains why fast charging stresses every weak link. It also explains why a slightly higher voltage can help. For fixed power, higher voltage needs lower current. Lower current reduces cable loss sharply.
+
+A cable is not one resistor, however. Its copper path has distributed resistance along both conductors. Current travels out through one conductor and returns through another. Each metre adds a small voltage drop. Each metre also releases a small amount of heat. A long thin cord therefore warms along its length. The temperature pattern is broad and usually moderate. Surface area helps the cord shed that heat to air.
+
+Connector contacts behave differently. Metal surfaces meet only at microscopic spots. Films, dust, wear and weak spring force shrink those spots. Contact resistance then rises at a nearly point-like interface. The same current crosses a tiny volume. Heat generation becomes concentrated instead of distributed. A plug can feel sharply hot while the cord stays mild. Contact science treats this interface as a distinct physical object \cite{ref3}. That distinction is the centre of the present audit.
+
+The research problem is diagnostic confusion. Total loss alone cannot locate the fault. A thin cable and a worn connector can remove similar voltage. Their thermal signatures and remedies differ completely. Replacing a brick will not repair a damaged plug. Shortening a cable will not clean an oxidised contact. Blaming battery ageing may hide a simple series resistance. A useful audit must separate amount, location and consequence.
+
+This article therefore asks three linked questions. First, how much voltage can plausible cable and contact resistances remove? Second, how much heat appears in the cord compared with the plug? Third, which simple observations distinguish distributed heating from contact heating? The answers use declared composite numbers, not measurements of a real product. Every input is stated before use. Every result can be recomputed with a pocket calculator.
+
+The contribution is a new approach to a familiar complaint. It treats the charger lead as two resistors with different geometry. One resistor is long, thin and cooled by its surface. The other is short, hidden and cooled through a small shell. The novel step is to audit voltage drop and heat location together. Many informal explanations count watts but ignore where watts land. Location decides temperature, ageing and user risk.
+
+The scope is deliberately narrow. The brick converter is outside the model. Battery electrochemistry enters only as context. Radio interference, data signalling and protocol negotiation are excluded. The audit covers direct current after a contract exists. It assumes steady current during each comparison. Real chargers may reduce current when voltage sags or temperature rises. That protective response is discussed as a limit, not hidden inside the arithmetic.
+
+The catalogue theme behind the study is everyday electrical technology. Generators, motors and batteries meet in the charging chain. A wall supply delivers energy, conductors transport it and cells store it. Losses between supply and storage reduce efficiency. They also create heat where users touch equipment. Understanding that chain supports safer choices at home and school. It also turns a vague complaint into testable quantities.
+
+Everyday language often treats a charger as one object. The brick, cord, plugs and laptop port merge into a single accessory. That mental shortcut hides the series path. Energy must cross each interface in sequence. A failure at any interface taxes the whole chain. The weakest link may be the smallest and cheapest part. A spring finger inside a plug can govern a hundred watt system. Scale alone is therefore a poor guide to importance.
+
+Classroom physics can make the hidden path visible. Students already meet voltage, current and resistance as separate ideas. A charger lead joins them in one familiar circuit. Measuring voltage at both ends would show the missing headroom. Touching different locations would show where energy lands. Even without instruments, arithmetic predicts the pattern. The example also corrects a common misconception. Heat in a wire is not proof that current is being used up. Current is conserved around the loop. Energy per charge falls across resistive elements.
+
+The audit also speaks to repair culture. Replacing parts blindly wastes money and materials. Locating loss narrows the suspect list before purchase. A short substitute cable is a strong comparison test. A different brick is another controlled change. Changing everything at once destroys diagnostic information. Careful substitution mirrors good experimental design. One variable moves while the contract stays comparable.
+
+The stakes are modest in energy but real in trust. A charger that slows without explanation feels unreliable. A plug too hot to hold feels unsafe. Clear physics can separate normal warmth from warning signs. It can also prevent needless replacement of working equipment.
+
+\section{Theoretical Background}
+Electrical resistance begins with material and geometry. For a uniform conductor, resistance rises with length. It falls as cross-sectional area grows. Near room temperature, copper resistivity is roughly seventeen nano-ohm metre. That value anchors the composite cable calculations here. Temperature also matters because warm copper resists more. Its resistance coefficient is roughly 0.00393 per kelvin. A forty kelvin rise therefore adds about sixteen percent. Heating can thus feed back into further heating, within limits.
+
+The return conductor is not free. Charging current forms a complete loop. Voltage drops appear on the outward and return paths. Cable resistance in this audit always means loop resistance. That convention prevents a common factor-of-two error. A one-way calculation would flatter every cable. It would also understate heat by half. Careful bookkeeping matters before any claim about quality.
+
+Joule heating follows from energy conservation. Charge crossing a voltage drop loses electrical potential energy. In a resistor, that energy becomes thermal motion. Power equals voltage drop multiplied by current. Substituting Ohm's law gives current squared times resistance. The square law dominates fast charging behaviour. Raising current from 3.25 to 5 ampere multiplies heating by 2.37. The resistance need not change at all. A marginal plug can therefore pass at moderate load and fail when fast charging begins.
+
+Contact resistance has a different microscopic origin. Apparently smooth metal is rough at small scales. Load-bearing spots carry most of the current. Current lines squeeze through those spots, creating constriction resistance. Surface films add another barrier when present. Contact pressure, plating, corrosion and wear all change the result \cite{ref3}. Crimped joints show similar sensitivity to pressure and film condition \cite{ref4}. A connector is thus a mechanical device with electrical consequences.
+
+Sliding and repeated mating add further change. Each insertion wipes the contact surface. Wiping can clean films, but it also wears plating. Fretting motion can generate debris and oxide. Models of sliding contacts couple electrical, thermal and mechanical effects \cite{ref5}. Their shared lesson is that resistance is not a fixed label. It evolves with force, motion, temperature and surface chemistry. A cable that once charged well can degrade gradually.
+
+Temperature at a contact spot can exceed shell temperature. Heat is born in microscopic constriction zones. It then spreads into pins, solder joints, plastic and air. Simulations and bench tests link contact force, current and spot temperature \cite{ref6}. The shell reading is therefore a delayed and diluted signal. A merely warm exterior does not prove a cool interface. Conversely, a hot exterior signals substantial concentrated power. Thermal resistance connects dissipated power to temperature rise.
+
+Heat transfer theory supplies that connection \cite{ref7}. In steady state, temperature rise equals power times thermal resistance. Thermal resistance depends on conduction paths and surface cooling. Still air, bedding and coiled cable all impede heat escape. A plug buried under fabric loses its easiest cooling route. The same watt then produces a larger rise. Transient behaviour adds heat capacity and time. Short charging bursts may end before equilibrium arrives.
+
+Battery context explains why current changes during charging. Rechargeable cells store energy through electrochemical reactions \cite{ref8}. Better batteries remain a central materials challenge \cite{ref9}. Temperature affects capacity fade, power capability and safety margins \cite{ref10}. Charge controllers therefore taper current as cells fill or warm. A cable audit at fixed current is a snapshot, not a full charge curve. Early fast charging is usually the harshest interval for series resistance.
+
+Voltage drop also interacts with control electronics. The laptop sees source voltage minus cable and contact drops. Its converter may draw more current to maintain power. That response can increase resistive loss further. Alternatively, protection logic may reduce the charging rate. Either response makes the simple fixed-current model conservative or incomplete. Naming the assumption is better than pretending exactness. The audit seeks orders, comparisons and diagnostic thresholds.
+
+Three quantities must not be confused. Voltage drop measures lost electrical headroom. Power loss measures energy converted to heat each second. Temperature rise measures how poorly that heat escapes. A large distributed loss may stay tolerable along a cord. A smaller contact loss may overheat a plug. Efficiency claims usually report only total power. Safety and diagnosis need the spatial split as well.
+
+Constriction resistance can be pictured as traffic through narrow gates. Far from the contact, current spreads through the full conductor. Near a microscopic spot, streamlines crowd together. Crowding raises local current density. Local power density rises even faster because it follows density squared. The hottest region may be far smaller than the visible pin. Heat then diffuses outward into surrounding metal. This picture explains steep temperature gradients near interfaces.
+
+Surface films complicate the gate picture. Oxide and contamination layers may conduct poorly. Some films break down under voltage or pressure. Others persist and force current through fewer spots. Humidity and airborne pollutants alter film growth. Noble plating slows corrosion but can wear through. Base metal then oxidises at exposed points. Resistance becomes a history of environment and handling. Two identical-looking plugs can age very differently.
+
+Mechanical force is the other hidden variable. Spring contacts must press firmly enough to create spots. Excess force accelerates wear during insertion. Insufficient force leaves films and debris in control. Bent housings can tilt a plug and unload one side. Cable strain can lever the connector in its socket. A lead that works on a desk may fail when hanging. Intermittent charging often signals this mechanical sensitivity. Electrical symptoms can therefore have mechanical roots.
+
+Thermal time constants separate brief warmth from equilibrium. A tiny contact spot heats almost immediately. The plug shell responds over minutes. A coiled cord warms more slowly still. Short tests can miss the final temperature. Long fast-charging sessions reveal the steady pattern. Battery taper may reduce current before equilibrium arrives. Peak temperature then reflects a race between heating and control. Interpreting one touch at one moment needs that timing context.
+
+Parallel contact spots add another subtlety. Several springs may share current inside one connector. If one spring weakens, others carry more load. Their local heating rises while total resistance changes less. Redundancy can therefore mask early degradation. Failure may appear sudden after gradual redistribution.
+
+\section{Approach}
+The method is a declared composite audit. No real charger, cable, laptop or battery was measured. Invented cases combine plausible conductor sizes and contact states. The selection criteria favour transparent arithmetic over product realism. Each case can be checked from stated inputs alone. This protocol suits a theoretical article and a classroom discussion. It also avoids implying that one brand was tested.
+
+Step one defines the electrical contract. The base case uses 20 volts and 3.25 ampere at the source. Source power is therefore 65 watt. A high-current comparison uses 20 volts and 5 ampere. That comparison represents a 100 watt contract before losses. A low-voltage contrast uses 5 volts at 3 ampere. It shows why raising voltage protects cables. Current stays fixed inside each calculation.
+
+Step two defines cable geometry. Cable length is 1.8 metre from brick to laptop. Three copper areas represent thick, medium and thin conductors. Their areas are 0.518, 0.205 and 0.0804 square millimetre. These correspond roughly to 20, 24 and 28 AWG conductors. The chosen copper resistivity is 17.24 nano-ohm metre. Loop resistance uses twice the one-way length. Temperature correction is treated separately as sensitivity.
+
+Step three defines contact states. Total contact resistance includes both ends of the lead. A clean state contributes 0.020 ohm. A worn state contributes 0.100 ohm. A damaged state contributes 0.250 ohm. These are audit scenarios, not universal connector specifications. Their purpose is to span mild, serious and severe degradation. Real contacts could fall outside the range. The equations let readers substitute better local estimates.
+
+Step four computes four base cases. Case A pairs thick conductors with clean contacts. Case B keeps thick conductors but uses worn contacts. Case C pairs medium conductors with clean contacts. Case D pairs thin conductors with worn contacts. Each case reports total resistance and voltage drop. Each also reports laptop-side voltage and total heat. Cable heat and contact heat are separated in every case.
+
+Step five estimates plug temperature rise. The lumped thermal resistance is 18 kelvin per watt. That value represents a small plug in still air. It is an explicit modelling choice, not a measured constant. Temperature rise equals contact power multiplied by 18. Ambient temperature is added only when interpreting examples. A predicted rise above sixty kelvin signals model breakdown. Real protection, softening or failure would intervene first.
+
+Step six tests sensitivity one variable at a time. Current varies while resistance stays fixed. Cable length varies while conductor area stays fixed. Contact resistance varies at high current. Voltage varies at fixed delivered power in one contrast. Copper temperature varies in another contrast. This sample of scenarios reveals which lever dominates. It also prevents a single base case from carrying the whole argument.
+
+Fast charging research supports treating protocol and hardware together \cite{ref11}. Charge acceptance depends on cell limits, temperature and control strategy. Thermal switching studies likewise show that heat location and timing matter \cite{ref12}. Those findings motivate the audit design without supplying its numbers. All numerical inputs remain declared composites. Literature supplies mechanisms, while arithmetic supplies case results.
+
+The analysis criteria are stated before interpretation. A voltage drop below 0.5 volt is treated as modest headroom loss. A drop near 1 volt deserves attention at a 20 volt contract. A drop above 2 volt indicates a serious series problem. Contact heat below 0.25 watt is treated as mild. Contact heat near 1 watt should make a small plug noticeably hot. Several watt in one plug is a stop-and-inspect signal. These thresholds are audit conventions, not safety standards.
+
+Data handling is intentionally simple. Values are rounded after calculation, not before. Resistance appears to three decimal places in tables. Voltage appears to three decimal places where useful. Power appears to two decimal places. Small rounding differences may appear in hand checks. They do not change any conclusion. Equations in the article preserve the unrounded route.
+
+Uncertainty is handled by scenario bands rather than false precision. Contact resistance receives three discrete states. Conductor area receives three discrete sizes. Current receives three operating points. Together they form a small audit grid. The grid is not a statistical sample of products. It is a reasoning sample chosen to expose mechanisms. Readers can interpolate between neighbouring scenarios. They should not treat boundaries as certification limits.
+
+Rounding follows the same transparency rule. Inputs carry two or three significant figures. Outputs should not pretend to greater accuracy. Tables keep enough digits for checking multiplication. Interpretation uses rounded values such as half a volt. Conclusions depend on factors and rankings, not final digits. A small change in resistivity cannot rescue Case D. A modest change in thermal resistance cannot cool a damaged plug. Robustness comes from separation between scenarios.
+
+The protocol also defines what would falsify its reading. A hot plug with negligible measured contact drop would challenge the model. A uniformly hot cord with thick conductors would demand another heat source. Equal temperatures despite very different losses would implicate cooling differences. Such observations would force revision of inputs or mechanisms. Stating falsifiers keeps the audit honest. Composite arithmetic must remain answerable to physical evidence.
+
+A reader repeating the audit needs only four tools. Ohm's law gives voltage drop from current and resistance. The square law gives heat from current and resistance. Thermal resistance converts contact heat into temperature rise. Careful location labels keep the results interpretable.
+
+\section{Development and Discussion}
+The base cases already separate the two heating routes. Case A has total resistance 0.140 ohm. Its voltage drop is 0.454 volt at 3.25 ampere. The laptop receives 19.546 volt from a 20 volt source. Total resistive heat is 1.48 watt. Cable conductors release 1.27 watt along 1.8 metre. Clean contacts release only 0.21 watt. The plug rise estimate is 3.8 kelvin. Warmth should be diffuse and unremarkable.
+
+Case B changes only contact condition. Total resistance rises to 0.220 ohm. Voltage drop becomes 0.714 volt. Laptop-side voltage falls to 19.286 volt. Total heat rises to 2.32 watt. The cable still releases 1.27 watt. Worn contacts now release 1.06 watt. Their estimated plug rise is 19.0 kelvin. In a 25 degree room, the shell could approach 44 degrees. That is clearly warm to touch, without any cable change.
+
+The comparison exposes a diagnostic trap. Cases A and B use identical copper. A user comparing cord warmth might see little difference. The plug tells the real story. Extra heat is concentrated where fingers grip during removal. Slow charging also appears because headroom shrinks. Replacing the whole charger might accidentally fix the plug. The repair would then be credited to the brick. Location-aware auditing prevents that false attribution.
+
+Case C uses medium conductors and clean contacts. Loop cable resistance is 0.303 ohm. Total resistance becomes 0.323 ohm. Voltage drop reaches 1.049 volt. The laptop receives 18.951 volt. Total heat is 3.41 watt. Conductors release 3.20 watt along the cord. Contacts still release only 0.21 watt. The cord should feel broadly warm. The plug rise remains near 3.8 kelvin in the lumped estimate.
+
+Cases B and C lose voltage through different geography. Case B drops 0.714 volt, mostly at interfaces. Case C drops 1.049 volt, mostly along copper. Their total heat differs, but both can slow charging. Touch location separates them better than charge time alone. A hot tip points toward contact resistance. A uniformly warm cord points toward conductor resistance. A hot brick points back toward conversion loss. Three locations give three different first suspects.
+
+Case D combines thin conductors with worn contacts. Cable loop resistance reaches 0.772 ohm. Total resistance becomes 0.872 ohm. Voltage drop is 2.834 volt. Only 17.166 volt remains at the laptop. Total heat reaches 9.21 watt. Conductors release 8.15 watt along the cord. Contacts add another 1.06 watt at the plugs. Such a lead wastes about fourteen percent of source power. It should not sustain the assumed contract for long.
+
+Real electronics would probably react before Case D reached steady state. The laptop might request less current. The source might fold back or disconnect. Cable insulation and plug plastic would warm substantially. The fixed-current result is still useful as an audit bound. It shows why thin conductors cannot be rescued by a stronger brick. More source power would push more current through the same resistance. Heating would rise with current squared. The bottleneck is the path, not the reservoir.
+
+Current sensitivity sharpens the warning. With thick cable and worn contacts, total resistance is 0.220 ohm. At 1.5 ampere, drop is 0.330 volt and heat is 0.50 watt. At 3.25 ampere, drop is 0.714 volt and heat is 2.32 watt. At 5 ampere, drop is 1.100 volt and heat is 5.50 watt. Current rises by a factor of 3.33 from first to last. Heat rises by a factor of about eleven. Fast charging therefore reveals defects that slow charging hides.
+
+Contact-only sensitivity is even more dramatic. At 5 ampere, clean contacts dissipate 0.50 watt. Worn contacts dissipate 2.50 watt. Damaged contacts dissipate 6.25 watt. Estimated plug rises are 9, 45 and 112.5 kelvin. The last number is not a believable steady operating point. It is a red flag showing that protection must act. Plastic, solder and spring temper cannot ignore several watt. A model that predicts impossible equilibrium has still done useful work.
+
+Length sensitivity affects distributed resistance only. A thick clean lead of 0.9 metre has total resistance 0.080 ohm. Its drop at 3.25 ampere is 0.260 volt. Heat totals 0.85 watt. The 1.8 metre version drops 0.454 volt and releases 1.48 watt. A 3.0 metre version drops 0.714 volt and releases 2.32 watt. Extra length can mimic worn contacts in total loss. It cannot mimic their hot-tip signature. Geography again separates equal totals.
+
+Voltage choice explains modern charging design. Delivering 15 watt at 5 volt needs 3 ampere. Through the clean thick lead, drop is 0.420 volt. Heat reaches 1.26 watt, or 8.4 percent of delivered power. Delivering 15 watt at 20 volt needs 0.75 ampere. Drop falls to 0.105 volt. Heat falls to 0.08 watt. The heat ratio is sixteen, the square of the current ratio. Higher voltage is a cable-protection strategy.
+
+That protection has limits. Raising voltage does not repair a damaged contact. At fixed power, lower current does reduce contact heat. Yet users often spend the headroom on faster charging. Current returns to several ampere at the higher voltage. The weak interface again becomes the bottleneck. Standards can negotiate contracts, but they cannot polish metal. Physical condition remains part of electrical performance.
+
+Temperature feedback adds a modest correction. Warm copper at sixty degrees has resistance about 15.7 percent above its twenty-degree value. Thick cable loop resistance rises from 0.120 to 0.139 ohm. At 3.25 ampere, extra drop is about 0.062 volt. Extra cable heat is about 0.20 watt. This feedback matters for precision, not for the main ranking. Contact degradation can multiply resistance several-fold. Copper warming only adjusts it by a fraction.
+
+Coiling and covering change cooling rather than resistance. A straight cord exposes most of its surface. A tight coil traps warm air between turns. Bedding insulates both cord and plug. Thermal resistance rises, so temperature rise grows. The electrical loss may stay nearly unchanged at first. Users then report that the same charger became hotter. Placement, not a new electrical fault, may explain the change. Audit questions should include where the lead was lying.
+
+Battery ageing remains a competing explanation for slow charging. Rechargeable lithium cells face capacity and rate limits over life \cite{ref13}. Handbook treatments likewise separate cell performance from external circuit losses \cite{ref14}. A worn battery may accept less current from the start. A resistive cable may allow high current, then sag under load. Timing and location help distinguish those patterns. Immediate plug heating under load implicates the path. Cool hardware with early taper implicates cell or control limits.
+
+Several practical checks follow without opening equipment. First, note which part warms during the first minutes. Second, compare a short known-good cable at the same contract. Third, inspect plugs for looseness, discoloration or debris. Fourth, avoid charging under bedding or inside a tight coil. Fifth, stop using a lead with a sharply hot, damaged or intermittent plug. These steps are diagnostic, not repair instructions. Sealed chargers and damaged insulation belong to qualified service or replacement.
+
+The audit also clarifies marketing language. A cable rated for high power must carry current with acceptable drop. Conductor area, length and contact quality all contribute. A thick jacket can hide thin copper. A metal shell can look premium while springs lose force. Wattage printed on packaging is not a complete thermal description. Buyers should ask about conductor gauge and rated current. Length should be chosen for need, not excess.
+
+Limitations bound every conclusion. Contact states are invented scenarios, not population statistics. Thermal resistance is a lumped estimate for still air. Current is fixed while real controllers adapt. Skin effect is irrelevant for direct current, but strand construction may alter effective area. Connector geometry varies across designs. Ambient temperature and airflow vary across rooms. The model ranks mechanisms; it does not certify a product.
+
+Future work could measure four-wire resistance of real leads. Voltage taps at both ends would separate cable and contact drops. Thermal imaging would map heat location over time. Repeated mating cycles would track contact evolution. Such data would replace composite scenarios with distributions. Until then, declared arithmetic is preferable to invented measurements. Transparency is the audit standard.
+
+Energy accounting over a full hour makes losses tangible. Case A converts 1.48 watt into cable and contact heat. Over one hour, that is about 5.3 kilojoule. Case B converts about 8.4 kilojoule in the same interval. Case D converts about 33 kilojoule if current could persist. These energies are small beside household heating. Their importance lies in concentration and lost headroom. A kettle spreads far more power through water designed for it. A plug shell was never designed as a heater.
+
+Efficiency percentages tell a parallel story. Source power in the base contract is 65 watt. Case A loses about 2.3 percent in the lead. Case B loses about 3.6 percent. Case C loses about 5.2 percent. Case D loses about 14.2 percent before conversion inside the laptop. Such percentages matter for battery runtime and heat load. They also explain why cable quality becomes visible at high power. At phone-charging currents, the same resistances would matter far less.
+
+Contact physics literature supports the hot-tip interpretation \cite{ref3}. Heat-transfer theory supports separating power from temperature rise \cite{ref7}. Fast-charging protocol research supports watching control responses as well \cite{ref11}. Together they prevent a single-number diagnosis. Voltage drop locates lost headroom along the path. Power loss quantifies energy conversion. Temperature reveals cooling quality at each location. All three readings belong in a serious audit. Any one alone can mislead.
+
+A final comparison concerns intermittent faults. Suppose contact resistance jumps when the cable moves. Voltage at the laptop then fluctuates under load. Charging may pause, restart or renegotiate repeatedly. Heat pulses at the moving interface. Average current may look modest while peak heating stays high. Steady-state tables cannot capture that behaviour fully. They still identify the suspect mechanism. Movement-sensitive symptoms point toward contact force or damage.
+
+School laboratories could adapt the comparison safely at low voltage. Students could vary wire length and measure voltage at a load. They could compare thick and thin conductors under equal current. Temperature sensors would show distributed warming along each wire. A deliberately poor contact could demonstrate local heating. Low-voltage benches keep the lesson safe while preserving the mechanism. The laptop cases then become an extrapolation, clearly labelled as such.
+
+\section{Conclusion}
+A warm laptop charger cable is not one phenomenon. Distributed copper resistance warms the cord along its length. Contact resistance concentrates heat inside small plugs. Both remove voltage, but they imply different faults and remedies. The composite audit makes that separation quantitative. A sound thick clean lead lost 0.45 volt and 1.48 watt. Worn contacts raised loss to 2.32 watt and heated the plug. Thin worn construction lost 2.83 volt and 9.21 watt.
+
+The square law governs the risk. Higher current punishes every series resistance. Higher voltage protects the path only when current actually falls. Spending voltage headroom on faster charging restores the stress. Contact condition therefore remains decisive in fast charging. A hot tip deserves more suspicion than a mildly warm cord. Equal total losses can hide unequal temperatures.
+
+The contribution is a location-aware audit for everyday charging claims. It joins Ohm's law, Joule heating and thermal resistance in one checkable account. Teachers can reuse the cases with different lengths and currents. Users can ask where heat appears before replacing parts. Designers can see why conductor area and contact force both matter. The conclusion is simple. Follow the voltage drop, then follow where its energy lands.
+
+The audit began with a familiar warm accessory. It ends with a map of where energy can be lost. Copper conductors tax current along their whole length. Connector contacts tax current at hidden microscopic gates. The first tax warms a cord broadly. The second can heat a plug sharply. Both taxes grow with current squared. Fast charging makes small resistances consequential.
+
+For users, the practical message is observational. Notice which part warms first and most. Compare a short sound cable before condemning a battery. Keep leads uncoiled and uncovered while charging. Retire plugs that run sharply hot or connect intermittently. For teachers, the cases join circuit theory to daily technology. For designers, conductor area and contact force deserve equal respect. Neither can compensate indefinitely for neglect of the other.
+
+No composite model can certify a real charger. Its value is sharper questions and checkable bounds. Declared inputs invite substitution and disagreement. Measured resistance and temperature can then replace scenarios. That openness is a strength, not a weakness. The physics is plain once the path is divided. Follow the current, count the voltage drop and locate the heat. The hot plug and the warm cord will stop telling the same story.
+
+Three numbers summarise the whole argument. Clean thick construction dropped less than half a volt. Worn contacts pushed plug heating above one watt. Thin worn construction wasted more than nine watt. Those contrasts survive reasonable changes in assumptions. They give users a scale for judging symptoms. Mild diffuse warmth can be ordinary. Concentrated plug heat deserves prompt attention. Severe voltage sag means the path, not merely the source, needs scrutiny.
+
+The broader lesson reaches beyond one accessory. Energy systems fail at interfaces as often as inside main devices. Cables, plugs, joints and terminals are part of the machine. Ignoring them turns small resistances into mysterious behaviour. Auditing them restores cause and effect. That is the lasting contribution of this theoretical exercise.
+
+One last distinction protects against overclaiming. This audit explains resistive heating in the charging path. It does not diagnose every warm charger or slow laptop. Converter faults, battery ageing, firmware limits and ambient heat remain possible. The value of the model is ordering the investigation. Location, timing and substitution tests come first. Arithmetic then checks whether the suspected resistance is large enough. A mechanism that cannot produce the observed drop should be discarded. A mechanism that predicts the hot location deserves priority. Good diagnosis is disciplined elimination, not confident guessing.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared composite base cases at 20 volts and 3.25 ampere for a 1.8 metre laptop charger cable. Source: Computed in this article from copper resistivity 1.724e-8 ohm metre, stated conductor areas and stated total contact resistances; all cases are invented.}\begin{tabularx}{\linewidth}{>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X}\toprule Case & Cable loop (ohm) & Contact (ohm) & Voltage drop (V) & Laptop voltage (V) & Cable heat (W) & Contact heat (W) \\ A thick clean & 0.120 & 0.020 & 0.454 & 19.546 & 1.27 & 0.21 \\ B thick worn & 0.120 & 0.100 & 0.714 & 19.286 & 1.27 & 1.06 \\ C medium clean & 0.303 & 0.020 & 1.049 & 18.951 & 3.20 & 0.21 \\ D thin worn & 0.772 & 0.100 & 2.834 & 17.166 & 8.15 & 1.06 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Sensitivity of voltage drop and heating to current, length, contact state and voltage choice. Source: Computed one change at a time from the declared composite model; plug rise uses thermal resistance 18 kelvin per watt.}\begin{tabularx}{\linewidth}{>{\hsize=0.888\hsize\raggedright\arraybackslash}X>{\hsize=1.115\hsize\raggedright\arraybackslash}X>{\hsize=0.935\hsize\raggedright\arraybackslash}X>{\hsize=0.888\hsize\raggedright\arraybackslash}X>{\hsize=1.173\hsize\raggedright\arraybackslash}X}\toprule Sensitivity case & Values tested & Voltage drop (V) & Heat (W) & Reading \\ Current, thick worn & 1.5 / 3.25 / 5 A & 0.330 / 0.714 / 1.100 & 0.50 / 2.32 / 5.50 & Heat follows current squared \\ Length, thick clean & 0.9 / 1.8 / 3.0 m & 0.260 / 0.454 / 0.714 & 0.85 / 1.48 / 2.32 & Length mimics total loss only \\ Contact at 5 A & 0.020 / 0.100 / 0.250 ohm & 0.100 / 0.500 / 1.250 & 0.50 / 2.50 / 6.25 & Plug rise 9 / 45 / 112.5 K \\ 15 W voltage choice & 5 V at 3 A / 20 V at 0.75 A & 0.420 / 0.105 & 1.26 / 0.08 & Higher voltage protects cable \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Cable loop resistance: R_cable = 2 * L * rho / A\end{equation}
+\begin{equation}Thick cable: R_cable = 2 * 1.8 * 1.724e-8 / 0.518e-6 = 0.120 ohm\end{equation}
+\begin{equation}Thin cable: R_cable = 2 * 1.8 * 1.724e-8 / 0.0804e-6 = 0.772 ohm\end{equation}
+\begin{equation}Voltage drop: Delta V = I * (R_cable + R_contact) = 3.25 * 0.872 = 2.834 V in Case D\end{equation}
+\begin{equation}Joule heat: P = I^2 * R = 3.25^2 * 0.872 = 9.21 W in Case D\end{equation}
+\begin{equation}Contact heat: P_contact = 5^2 * 0.250 = 6.25 W for the damaged contact at 5 A\end{equation}
+\begin{equation}Plug temperature rise: Delta T = P_contact * 18 = 1.06 * 18 = 19.0 K in Case B\end{equation}
+\begin{equation}Warm copper factor: 1 + 0.00393 * 40 = 1.157 at sixty degrees Celsius\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved; the charger, cable, connector states and laptop are a declared invented composite teaching scenario, and no real product was tested.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.
+\paragraph{Author Contributions} The author conceived the audit, performed the calculations and wrote the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} USB Promoter Group (2021). USB Promoter Group Announces USB Power Delivery Specification Revision 3.1. \textit{USB Implementers Forum}. \url{https://www.usb.org/sites/default/files/2021-05/USB%20PG%20USB%20PD%203.1%20DevUpdate%20Announcement_FINAL.pdf}
+\bibitem{ref2} Halliday, D.; Resnick, R.; Walker, J. (2021). Fundamentals of Physics. \textit{Wiley}. \url{https://www.wileyplus.com/physics/halliday-fundamentals-of-physics-12e-eprof21332/}
+\bibitem{ref3} Slade, P. G. (ed.) (2013). Electrical Contacts: Principles and Applications. \textit{CRC Press}. \url{https://www.routledge.com/Electrical-Contacts-Principles-and-Applications-Second-Edition/Slade/p/book/9781138077102}
+\bibitem{ref4} Zhao, Y.; Zhang, L. (2026). Study on the Degradation and Failure Mechanisms of Electrical Contact in Crimped Connections under Electro-thermal Coupling. \textit{Lecture Notes in Electrical Engineering}. \url{https://doi.org/10.1007/978-981-95-7652-4_24}
+\bibitem{ref5} Dai, H. C.; Shen, F.; Li, Y. H. et al. (2024). Sliding Electrical Contact Model Considering Frictional and Joule Heating. \textit{Acta Mechanica Solida Sinica}. \url{https://doi.org/10.1007/s10338-024-00511-6}
+\bibitem{ref6} Zhang, C.; Zhao, Z.; Ren, W. (2021). Simulation and experimental investigation of contact spot temperature for electrical contact components. \textit{IOP Conference Series: Materials Science and Engineering}. \url{https://doi.org/10.1088/1757-899X/1207/1/012021}
+\bibitem{ref7} Bergman, T. L.; Lavine, A. S.; Incropera, F. P.; DeWitt, D. P. (2020). Fundamentals of Heat and Mass Transfer. \textit{Wiley}. \url{https://www.wileyplus.com/engineering-and-materials-science/bergman-fundamentals-heat-mass-transfer-8e-eprof18094/}
+\bibitem{ref8} Winter, M.; Brodd, R. J. (2004). What Are Batteries, Fuel Cells, and Supercapacitors?. \textit{Chemical Reviews}. \url{https://doi.org/10.1021/cr020730k}
+\bibitem{ref9} Armand, M.; Tarascon, J.-M. (2008). Building better batteries. \textit{Nature}. \url{https://doi.org/10.1038/451652a}
+\bibitem{ref10} Bandhauer, T. M.; Garimella, S.; Fuller, T. F. (2011). A Critical Review of Thermal Issues in Lithium-Ion Batteries. \textit{Journal of The Electrochemical Society}. \url{https://doi.org/10.1149/1.3515880}
+\bibitem{ref11} Dufek, E. J.; Abraham, D. P.; Bloom, I. et al. (2022). Developing extreme fast charge battery protocols: A review spanning materials to systems. \textit{Journal of Power Sources}. \url{https://doi.org/10.1016/j.jpowsour.2022.231129}
+\bibitem{ref12} Zeng, Y.; Zhang, B.; Fu, Y. et al. (2023). Extreme fast charging of commercial Li-ion batteries via combined thermal switching and self-heating approaches. \textit{Nature Communications}. \url{https://doi.org/10.1038/s41467-023-38823-9}
+\bibitem{ref13} Goodenough, J. B.; Kim, Y. (2010). Challenges for Rechargeable Li Batteries. \textit{Chemistry of Materials}. \url{https://doi.org/10.1021/cm901452z}
+\bibitem{ref14} Reddy, T. B. (ed.); Linden, D. (ed. emeritus) (2011). Linden's Handbook of Batteries. \textit{McGraw-Hill}. \url{https://www.accessengineeringlibrary.com/content/book/9780071624213/front-matter/preface4}
+\end{thebibliography}
+\end{document}
