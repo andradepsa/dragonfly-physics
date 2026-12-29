@@ -1,0 +1,271 @@
+{
+  "abstract": "A cheap multimeter measuring a fresh cell often shows a flickering last digit. The display jumps between 1.612 volts and 1.613 volts without settling. The objective of this article is to audit what averaging that flicker can honestly deliver. The method is a declared invented composite model of rounding, noise and accuracy limits. A 2000 count meter on its 2 volt range resolves steps of 1 millivolt. Two hundred invented readings split into 118 lower values and 82 upper values. Results show a mean of 1.61241 volts with a standard error near 0.035 millivolts. That tiny error describes only the flicker statistics of the repeated readings. The accuracy specification of plus or minus 0.5 percent plus 2 counts allows about 10.1 millivolts. Averaging therefore sharpens the reading far beyond the trust the instrument deserves. Noise acting as dither lets the upper digit fraction encode sub step position. Without such noise, the same average can stay stuck on one rounded value. The conclusion is that flicker averaging estimates the meter indication, not the true cell voltage. This contribution offers a new framework for separating digit statistics from accuracy in school measurement.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the multimeter, fresh cell and readings are a declared invented composite teaching scenario, and no real product was tested.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Display step: q = 2 V / 2000 counts = 0.001 V = 1 mV",
+    "Upper fraction: p = 82 / 200 = 0.41",
+    "Mean indication: V_mean = 1.612 + 0.41 * 0.001 = 1.61241 V",
+    "Standard error: SE = q * sqrt(p * (1 - p) / N) = 1 * sqrt(0.41 * 0.59 / 200) = 0.035 mV",
+    "Accuracy allowance: A = 0.005 * 1612 + 2 * 1 = 8.06 + 2 = 10.06 mV",
+    "Quantization standard deviation: sigma_q = q / sqrt(12) = 1 / 3.464 = 0.289 mV",
+    "Loading drop: V_drop = (1.612 / 10000000) * 0.15 = 0.000000024 V = 0.024 microvolts"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "cheap multimeter",
+    "last digit flicker",
+    "fresh cell voltage",
+    "quantization rounding",
+    "dither averaging",
+    "measurement uncertainty"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T04:00:04Z",
+  "references": [
+    {
+      "authors": "Fluke Corporation",
+      "database": "fluke",
+      "source": "Fluke Corporation Application Note",
+      "source_site": "https://media.fluke.com/",
+      "title": "ABCs of DMMs: Multimeter features and functions explained",
+      "url": "https://media.fluke.com/ade6b718-4577-4b57-903b-b10600664c67_original%20file.pdf",
+      "year": 2016
+    },
+    {
+      "authors": "Taylor, J. R.",
+      "database": "university science books",
+      "source": "University Science Books",
+      "source_site": "https://books.google.com/",
+      "title": "An Introduction to Error Analysis: The Study of Uncertainties in Physical Measurements",
+      "url": "https://books.google.com/books?id=giFQcZub80oC",
+      "year": 1997
+    },
+    {
+      "authors": "Joint Committee for Guides in Metrology",
+      "database": "bipm",
+      "source": "BIPM JCGM 100:2008",
+      "source_site": "https://www.bipm.org/",
+      "title": "Evaluation of measurement data: Guide to the expression of uncertainty in measurement",
+      "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+      "year": 2008
+    },
+    {
+      "authors": "Hughes, I. G.; Hase, T. P. A.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Measurements and their Uncertainties: A practical guide to modern error analysis",
+      "url": "https://wrap.warwick.ac.uk/id/eprint/39714/",
+      "year": 2010
+    },
+    {
+      "authors": "Gray, R. M.; Neuhoff, D. L.",
+      "database": "ieee",
+      "source": "IEEE Transactions on Information Theory",
+      "source_site": "https://ieeexplore.ieee.org/",
+      "title": "Quantization",
+      "url": "https://doi.org/10.1109/18.720541",
+      "year": 1998
+    },
+    {
+      "authors": "Bennett, W. R.",
+      "database": "wiley",
+      "source": "Bell System Technical Journal",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Spectra of Quantized Signals",
+      "url": "https://onlinelibrary.wiley.com/toc/15387305c/1948/27/3",
+      "year": 1948
+    },
+    {
+      "authors": "Widrow, B.; Kollar, I.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Quantization Noise: Roundoff Error in Digital Computation, Signal Processing, Control, and Communications",
+      "url": "https://assets.cambridge.org/97805218/86710/frontmatter/9780521886710_frontmatter.pdf",
+      "year": 2008
+    },
+    {
+      "authors": "Carbone, P.; Petri, D.",
+      "database": "ieee",
+      "source": "IEEE Transactions on Instrumentation and Measurement",
+      "source_site": "https://ieeexplore.ieee.org/",
+      "title": "Effect of additive dither on the resolution of ideal quantizers",
+      "url": "https://doi.org/10.1109/19.293456",
+      "year": 1994
+    },
+    {
+      "authors": "Skartlien, R.; Oyehaug, L.",
+      "database": "ieee",
+      "source": "IEEE Transactions on Instrumentation and Measurement",
+      "source_site": "https://ieeexplore.ieee.org/",
+      "title": "Quantization Error and Resolution in Ensemble Averaged Data With Noise",
+      "url": "https://doi.org/10.1109/TIM.2005.847116",
+      "year": 2005
+    },
+    {
+      "authors": "D'Antona, G.; Ferrero, A.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Digital Signal Processing for Measurement Systems: Theory and Applications",
+      "url": "https://books.google.ca/books?id=7rRx1tHUob4C&lr=&source=gbs_citations_module_r&cad=2",
+      "year": 2006
+    },
+    {
+      "authors": "Ahmad, S.; John, T.; Negi, P. S.; et al.",
+      "database": "iop publishing",
+      "source": "Metrologia",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Supplementary comparison on digital multimeter",
+      "url": "https://doi.org/10.1088/0026-1394/60/1A/01006",
+      "year": 2023
+    },
+    {
+      "authors": "Patan Alper, M.",
+      "database": "scientific reports",
+      "source": "Scientific Reports",
+      "source_site": "https://www.nature.com/",
+      "title": "Inter-laboratory comparison of a digital multimeter measurement in Turkey",
+      "url": "https://doi.org/10.1038/s41598-023-46617-8",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A cheap digital multimeter measuring a fresh cell looks reassuringly exact. The display offers four digits, a decimal point and a steady unit symbol. Then the last digit begins to flicker between two neighbouring values. One moment the fresh cell reads 1.612 volts, the next moment 1.613 volts. Nothing in the room appears to change between those two indications. The leads stay still, the cell rests on the bench, and nobody touches the dial. Yet the instrument seems unable to decide between two answers. Students naturally ask which value is the real voltage of the cell. That innocent question hides a problem about rounding, noise and accuracy. It also hides a tempting trick, because averaging many flickering readings gives extra decimal places. A calculator happily turns 200 readings into a mean with five decimal digits. The extra digits look like knowledge, although they may only describe the flicker. This article audits that temptation with declared invented composite numbers.\n\nResolution and accuracy are different properties of a digital multimeter. Resolution describes the smallest change that the display can show. Accuracy describes how close the indication may lie to the actual signal [1]. A 2000 count meter on a 2 volt range resolves steps of 1 millivolt. That fine step does not promise that the reading is correct within 1 millivolt. Manufacturer specifications usually combine a percentage of reading with a number of counts [1]. For a cheap meter, plus or minus 0.5 percent plus 2 counts is a plausible specification. At 1.612 volts, that allowance reaches about 10.1 millivolts in either direction. The flicker spans only 1 millivolt, ten times less than the accuracy allowance. Confusing those two scales is the central problem examined here. The question is not whether averaging changes the number on paper. The question is what physical claim the averaged number can support.\n\nError analysis begins by separating random scatter from systematic offset [2]. Random effects change from reading to reading and shrink under averaging. Systematic effects repeat in the same direction and survive every average. A flickering last digit belongs visibly to the random side of that divide. A calibration offset inside the meter belongs invisibly to the systematic side. The display shows the first effect and hides the second one completely. That asymmetry makes the flicker feel like the whole uncertainty story. Modern metrology instead treats uncertainty as a budget of several contributions [3]. Repeated observations give a Type A evaluation from their scatter. Specifications, calibration data and resolution give Type B evaluations from other information [3]. Both kinds enter the combined uncertainty of the reported result. Ignoring the Type B part because the Type A part looks small is a category mistake. Practical guides to measurement uncertainty warn against exactly that shortcut [4].\n\nThe fresh cell setting matters because the voltage is almost constant. An alkaline cell under the tiny load of a voltmeter changes very slowly. The meter input resistance near 10 megohms draws about 0.16 microamperes. Across an internal resistance of 0.15 ohms, that current drops only 0.024 microvolts. Loading therefore cannot explain a flicker of 1 millivolt. Contact resistance at the probes also drops almost nothing at such current. Temperature drift of the cell during a few minutes is likewise tiny. The flicker must come from the measurement chain inside the meter. Analog noise, converter behaviour and rounding thresholds all play a part. That makes the scene a clean audit of the instrument rather than the cell. The cell supplies a nearly fixed voltage, and the meter supplies the drama.\n\nAveraging flickering digits is not nonsense, and this audit does not claim otherwise. When noise pushes the internal signal across a rounding threshold, the upper digit appears sometimes. The fraction of upper readings then encodes where the signal sits between thresholds. This is the same principle that dither uses in quantizing systems. Skilled averaging can therefore estimate the meter indication below one display step. The estimate can be statistically sharp after a few hundred readings. Our composite case reaches a standard error near 0.035 millivolts. That is roughly twenty nine times finer than the 1 millivolt display step. The result is real information about the indication, within the model. The danger begins when that sharpness is sold as accuracy about the cell. A biased meter can flicker beautifully around the wrong voltage.\n\nThree rival readings of the flicker deserve a fair hearing here. The first reading says the last digit is meaningless and should be ignored. The second reading says averaging recovers the true voltage to many decimals. The third reading says averaging recovers the indication, while accuracy stays limited elsewhere. The calculations below support the third reading and reject the other two. Ignoring the digit wastes genuine statistical information about the threshold position. Averaging without an accuracy budget invents confidence that the specification forbids. The honest report keeps both facts in the same sentence. It states a mean indication near 1.6124 volts from the flicker statistics. It also states an accuracy allowance near plus or minus 0.010 volts. Those two statements answer different questions, and neither replaces the other.\n\nThe contribution of this article is a checkable audit framework for that distinction. It declares every invented input, so any reader can recompute each number. It separates resolution, rounding, dither, scatter and specification allowance. It tests how the conclusion changes with reading count and noise level. It also tests better meter specifications and a coarser voltage range. The aim is a rule that a school laboratory can apply without special equipment. Count the flicker if you wish, but report the accuracy allowance beside the mean. Extra decimal places must earn their place through calibration, not repetition. That rule protects both the value of averaging and the meaning of accuracy.\n\nA classroom version of the scene shows why the distinction matters daily. Two groups measure the same fresh cell with two cheap meters. One group reports 1.612 volts, and the other reports 1.619 volts. Each group watched its own last digit flicker around its own centre. Averaging inside each group only sharpens the disagreement between groups. The groups may then argue about whose cell handling was careless. In truth, both meters can sit inside their accuracy specifications. A difference of 7 millivolts fits comfortably inside a 10.06 millivolt allowance. The argument dissolves once the allowance enters the report. Without it, extra decimal places manufacture a conflict from calibration spread. With it, the two results agree within their stated uncertainty [3]. That agreement test is a basic habit of experimental physics [4]. The flicker audit therefore protects collaboration as well as accuracy.\n"
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Quantization turns a continuous voltage into one of a ladder of discrete values. The ladder spacing on the 2 volt range is the step size q of 1 millivolt. Rounding assigns each internal signal to the nearest ladder value. The rounding error then lies between minus half a step and plus half a step. Classical quantization theory studies that error as a signal in its own right [5]. For a busy signal crossing many steps, the error behaves almost like uniform noise. Its standard deviation approaches q divided by the square root of twelve [5]. With q equal to 1 millivolt, that standard deviation is about 0.289 millivolts. Early work on quantized signals already analysed the spectrum of such error [6]. Those results assumed a signal exploring many quantization levels. A fresh cell near one threshold is the opposite extreme of that picture. The signal sits inside a single step and only noise moves it across the boundary. Local behaviour near one threshold, not global noise power, governs the flicker.\n\nA threshold model makes the local behaviour precise and testable. Let the internal signal equal the cell voltage plus meter bias plus noise. The display shows the upper value whenever that sum crosses 1.6125 volts. It shows the lower value whenever the sum stays below that threshold. If noise has standard deviation sigma, the upper fraction follows a Gaussian tail probability. When the centre sits exactly at the threshold, the upper fraction is one half. When the centre sits below the threshold, the upper fraction falls below one half. The observed fraction therefore estimates the centre relative to the threshold. This is a probit estimate, familiar from threshold and dose response problems. It needs an assumed noise size to convert fraction into voltage distance. The plain arithmetic mean of the displayed values needs no such assumption. Both routes agree closely in the composite case examined later. Their agreement is a useful internal check on the model arithmetic.\n\nDither is the name for noise that makes quantization behave more smoothly. Adding a suitable random signal before quantization decorrelates the rounding error [7]. The average output then tracks the input below one quantization step. Widrow and Kollar treat dither as a central tool of quantization theory [7]. In a cheap multimeter, nobody adds dither on purpose for the user. Analog front end noise, reference noise and interference do the job accidentally. The flicker is visible evidence that some effective dither is present. Without noise, a signal below the threshold would display one value forever. Averaging a thousand identical readings would add no information at all. With too much noise, the display would wander across several steps instead. The useful regime is noise comparable to a fraction of one step. Our composite sigma of 0.4 millivolts sits inside that useful regime.\n\nResearch on dithered quantizers quantifies how resolution improves with averaging. Carbone and Petri showed that additive dither changes the resolution of ideal quantizers [8]. Their analysis links dither statistics to the mean and variance of the output. Ensemble averaging of noisy quantized data has a similar theory [9]. Skartlien and Oyehaug derived the mean square error for averaged quantized data [9]. They found an optimal noise level for a given number of averaged samples. Too little noise leaves a deterministic rounding bias in the average. Too much noise inflates the variance that averaging must suppress. The optimum sits near a noise size comparable to the step itself. That finding matches the intuition from the threshold model above. It also warns that more flicker is not automatically better flicker. The quality of the average depends on the noise that creates it.\n\nMeasurement systems theory places the converter inside a longer signal chain [10]. The chain includes input protection, range dividers, amplification and conversion. Each stage can add offset, gain error, drift and noise of its own. A dual slope converter, common in cheap meters, integrates the input over time. Integration rejects some mains interference but not every disturbance. The displayed count is the end of that chain, not a direct view of the cell. Gain error scales the reading in proportion to its size. Offset error shifts every reading by a similar amount. The specification format mirrors those two error families exactly. The percentage term covers gain like errors, and the counts term covers offset like errors [1]. Averaging repeated readings reduces neither family, because both repeat faithfully. Only calibration against a reference can estimate and correct them.\n\nUncertainty evaluation gives the bookkeeping rules for these contributions [3]. The scatter of repeated readings yields a standard uncertainty of the mean. That component shrinks with the square root of the reading count. Specification limits yield a Type B standard uncertainty through an assumed distribution. A rectangular distribution between the limits gives a divisor of square root three [3]. For a 10.1 millivolt half width, the standard uncertainty is about 5.8 millivolts. That dwarfs the 0.035 millivolt standard error of the flicker mean. Combining them in quadrature barely changes the larger component. The combined standard uncertainty stays near 5.8 millivolts either way. Expanded uncertainty with coverage factor two reaches about 11.6 millivolts. Reporting the mean to five decimals beside that interval looks absurd. The absurdity is the audit finding, stated in numbers rather than adjectives.\n\nSignificant figures offer a simpler classroom version of the same discipline [2]. Digits beyond the uncertainty of a result carry no information about the measurand. They may still describe the instrument indication for diagnostic purposes. A technician comparing two meters might legitimately track sub step means. A student reporting the cell voltage may not claim those digits. The audience and the claim decide which digits belong in the report. Taylor emphasises that uncertainty, not display length, sets honest precision [2]. Hughes and Hase make the same point for modern laboratory practice [4]. The flickering digit is therefore neither meaningless nor magical. It is a statistical signal about the indication, bounded by calibration reality. Keeping those two truths together is the theoretical core of this audit.\n\nThe threshold picture also explains why the flicker can look periodic. Mains interference at 50 or 60 hertz can modulate the internal signal. Converter integration windows may alias that interference into slow wandering. The display then drifts between values in a rhythm rather than randomly. Such structure violates the independence assumed by the binomial formula. It does not rescue accuracy, because interference is still not calibration. It merely means the effective sample size is smaller than the count. Spacing readings in time reduces that correlation in practice. Reversing the leads and averaging magnitudes can cancel some offset terms. That trick helps with thermal voltages in sensitive measurements. It cannot cancel gain error, which scales with the signal itself. Each remedy targets one term of the uncertainty budget [3]. No remedy turns repetition into traceability to a voltage standard.\n"
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit using a declared invented composite dataset. No multimeter was bought, borrowed or switched on for this article. No fresh cell was measured, discharged or even handled. Every number below is invented, declared and open to recomputation. That declaration matters because the argument concerns honest reporting itself. Invented data presented as measured data would betray the whole exercise. The composite scene instead isolates the arithmetic from any real instrument. Readers can substitute their own meter specification into the same formulas. The conclusions depend on ratios between scales, not on one brand. A cheap meter, a fresh cell and a flickering digit define the scene. The method then asks what averaging can and cannot prove there.\n\nThe declared base case fixes the instrument and the signal first. The meter has 2000 counts and sits on its 2 volt direct voltage range. Resolution q therefore equals 1 millivolt per count on that range. The accuracy specification is plus or minus 0.5 percent of reading plus 2 counts. Input resistance is 10 megohms, typical for a handheld digital multimeter [1]. The fresh cell has an invented true voltage near 1.6124 volts. Its internal resistance is declared as 0.15 ohms for the loading check. Meter bias is unknown, bounded only by the accuracy specification. Internal noise is modelled as Gaussian with sigma of 0.4 millivolts. Readings are treated as independent samples of the flickering display. Independence is an idealisation that the sensitivity checks will relax.\n\nThe invented reading count is 200 samples of the display. Exactly 118 readings show 1.612 volts in the composite dataset. Exactly 82 readings show 1.613 volts, and no other value appears. The upper fraction is therefore 82 divided by 200, which is 0.41. The arithmetic mean equals 1.612 plus 0.41 millivolts, giving 1.61241 volts. The standard error of that mean uses the binomial variance of the fraction. It equals q times the square root of p times one minus p over N. Substituting the declared values gives about 0.035 millivolts. A probit cross check uses the threshold at 1.6125 volts and sigma 0.4 millivolts. The inverse Gaussian value for 0.41 is about minus 0.228. Multiplying by sigma and adding the threshold gives 1.61241 volts again. Two independent routes landing together checks the internal arithmetic.\n\nThe accuracy account runs in parallel with the flicker statistics. Half a percent of 1.612 volts equals 8.06 millivolts. Two counts at 1 millivolt each add another 2 millivolts. The total allowance is therefore about 10.06 millivolts either way. The honest interval for the cell voltage runs roughly from 1.602 to 1.622 volts. That interval uses the specification as a bound, following the GUM approach [3]. A rectangular distribution converts the bound to a standard uncertainty near 5.8 millivolts. The flicker standard error of 0.035 millivolts adds almost nothing in quadrature. The ratio between the two scales is about 290 to one. That ratio, more than any single digit, is the result to remember. Averaging wins the statistical battle and loses the accuracy war.\n\nSensitivity checks vary one declared input at a time from the base case. Reading counts of 10, 50, 200 and 1000 test the averaging law. Noise sigma values of 0.1, 0.2, 0.4 and 0.8 millivolts test the dither regime. A 20 volt range with 10 millivolt steps tests coarser resolution. Better specifications test whether a finer meter changes the verdict. A fixed bias of plus 5 millivolts tests the invisible offset problem. Correlated readings test the independence idealisation behind the standard error. Each check keeps the remaining inputs at their base case values. The criteria for success are stated before the results appear. Averaging counts as useful if it estimates the indication below one step. It counts as misleading if the extra digits imply accuracy beyond specification. Both criteria can hold at once, and in the base case they do.\n\nSelection of references followed the same separation of questions. Manufacturer guidance explains resolution, counts and accuracy specification format [1]. Error analysis texts ground random and systematic distinctions [2] [4]. The GUM supplies Type A and Type B uncertainty bookkeeping [3]. Quantization theory explains rounding, thresholds and dither behaviour [5] [6] [7]. Dithered quantizer research quantifies resolution gain under averaging [8] [9]. Measurement systems literature places the converter in its signal chain [10]. Recent interlaboratory work shows how multimeter accuracy is checked in practice [11] [12]. No reference was asked to support the invented numbers themselves. Those numbers stand or fall by the declared arithmetic alone. The literature supports the framework, and the composite data test it.\n\nExclusion rules keep the audit inside its stated boundary. Alternating voltage, current ranges and resistance ranges stay outside the scene. True RMS behaviour and crest factor therefore play no role here. Safety categories and input protection also stay outside the argument. Battery discharge curves and cell chemistry enter only through the fixed voltage. The audit does not rank brands or recommend a purchase. It does not claim that every cheap meter flickers in this exact way. Some meters filter the display and hide the flicker entirely. Others update slowly and show a settled value by design. The framework still applies whenever repeated readings scatter across a threshold. Where no scatter exists, averaging identical digits proves nothing at all.\n\nA worked miniature example shows the counting method before the full case. Suppose ten readings split into six lower values and four upper values. The mean indication is 1.6124 volts from that small sample. Its standard error is about 0.155 millivolts by the binomial formula. A student might already feel tempted by the fourth decimal place. The audit asks that student to write the allowance beside the mean. The allowance of 10.06 millivolts immediately reframes the fourth decimal. Nothing about the counting was wrong, and nothing was wasted. The count estimated the indication, exactly as the method promises. The mistake would be naming that estimate the true cell voltage. Keeping the two labels apart is the whole procedural discipline. Labels cost nothing and prevent the most common reporting error.\n"
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base case results show a sharp mean living inside a wide interval. Two hundred invented readings average to 1.61241 volts exactly as declared. The standard error of that mean is about 0.035 millivolts. A two standard error band spans only about 0.07 millivolts in total. Judged by scatter alone, the indication looks known to five decimal places. The accuracy allowance tells a different story at 10.06 millivolts half width. The honest interval runs from about 1.602 volts to 1.622 volts. That interval is roughly 290 times wider than the standard error. Results therefore support two statements at two different scales. The meter indication centres near 1.61241 volts in this composite scene. The cell voltage is only warranted within about plus or minus 0.010 volts. Evidence for the first statement comes from counting the flicker. Evidence for the second comes from the specification and uncertainty budget [3].\n\nTable 1 collects the base case account in one place. It separates the display step, the flicker mean and the accuracy allowance. It also includes the loading drop, which turns out to be negligible. The current through 10 megohms at 1.612 volts is 0.161 microamperes. Across 0.15 ohms of internal resistance, the drop is 0.024 microvolts. That drop is about forty thousand times smaller than one display step. Loading cannot explain the flicker and cannot bias the mean meaningfully. Contact resistance would need to reach megohms to matter at this current. Dirty probes cause trouble in current mode, not in this voltage scene. The audit therefore assigns the flicker to the meter, not the cell. That assignment follows from arithmetic, not from suspicion about cheap instruments.\n\nThe probit cross check strengthens confidence in the flicker model itself. An upper fraction of 0.41 with sigma 0.4 millivolts implies a centre 0.091 millivolts below threshold. The threshold sits at 1.6125 volts, so the centre is 1.61241 volts. The arithmetic mean gave the same value to five decimal places. That agreement is partly built into the invented numbers, and we declare it. Real data would show small disagreements between the two estimators. The mean estimator needs no assumption about the noise distribution shape. The probit estimator needs sigma, which a user rarely knows directly. For classroom use, the plain mean of displayed values is the practical tool. Its standard error formula needs only the fraction and the count. Both estimators share the same blind spot about meter bias. Neither can see an offset that shifts every reading together.\n\nReading count sensitivity follows the square root law without surprises. Ten readings give a standard error near 0.156 millivolts. Fifty readings improve it to about 0.070 millivolts. Two hundred readings reach 0.035 millivolts, and one thousand reach 0.016 millivolts. Each fourfold increase in count halves the standard error, as theory predicts [9]. Even ten readings already estimate the indication below one display step. That early success makes the temptation understandable in a school laboratory. A student with ten readings and a calculator sees 1.6124 volts appear. The calculator display feels like a discovery about the cell. In fact it is a discovery about the threshold position of the meter. Patience improves the estimate of the indication, never the calibration. One thousand readings still leave the 10.06 millivolt allowance untouched.\n\nNoise level sensitivity shows where the flicker method breaks down. With sigma of 0.1 millivolts, the upper fraction falls to about 0.184. The mean still tracks the centre, but rare upper readings carry the information. With sigma of 0.05 millivolts, upper readings would almost vanish entirely. The display would sit at 1.612 volts and averaging would learn nothing. That stuck display is the no dither limit described by quantization theory [7] [8]. With sigma of 0.8 millivolts, the upper fraction rises to about 0.455. Readings would also begin appearing at 1.611 and 1.614 volts occasionally. The two value model then needs extension to neighbouring steps. Larger noise smooths the threshold but widens the scatter to be averaged. Skartlien and Oyehaug found an optimum between those failures [9]. Our sigma of 0.4 millivolts, or 0.4 steps, sits near that optimum. The composite scene was chosen in the regime where averaging works best. Even there, accuracy remains governed by the specification allowance.\n\nRange choice changes resolution without changing the underlying cell. On the 20 volt range, the step grows to 10 millivolts. The display would flicker between 1.61 and 1.62 volts instead. The same upper fraction would give a mean near 1.614 volts. Its standard error would grow tenfold to about 0.35 millivolts. That mean also sits 1.6 millivolts away from the finer range estimate. The discrepancy comes from the coarser threshold at 1.615 volts. Nothing physical changed except the ladder spacing of the display. Students sometimes trust the range showing more digits as more accurate. The extra digit improves resolution and the counts term of the specification. It does not improve the percentage term, which dominates here. Choosing the lowest safe range is still good practice [1]. It minimises the counts contribution and reveals the flicker clearly. It cannot turn a 0.5 percent meter into a 0.01 percent meter.\n\nBetter specifications shrink the allowance but preserve the lesson. A specification of 0.1 percent plus 2 counts allows about 3.61 millivolts. A specification of 0.05 percent plus 1 count allows about 1.81 millivolts. Even 0.025 percent plus 1 count allows about 1.40 millivolts. Each allowance still dwarfs the 0.035 millivolt flicker standard error. The ratio falls from 290 to about 40 for the best case. Only a calibrated laboratory meter closes the gap entirely. Interlaboratory comparisons exist precisely to verify such claims [11]. A supplementary comparison circulated a travelling multimeter among national laboratories [11]. Participants reported corrections with expanded uncertainties for each quantity. That is how accuracy is earned, through comparison with references. A separate interlaboratory study in Turkey reached consistent participant results [12]. Both studies treat the specification as a claim to be tested. Neither suggests that averaging flicker replaces calibration.\n\nThe bias test exposes the invisible failure mode most clearly. Suppose the meter carries a fixed bias of plus 5 millivolts. Every internal signal shifts upward by that amount before rounding. The flicker then centres near 1.61741 volts instead of 1.61241 volts. Two hundred readings would estimate that wrong centre very precisely. The standard error would still be about 0.035 millivolts. A student would report five decimal places of confident error. Nothing in the reading list reveals the bias, because it never varies. Comparing against a second meter or a reference source could reveal it. Averaging longer only polishes the wrong answer to a brighter shine. This is the systematic error warning from every error analysis text [2] [4]. The flicker statistics are honest about scatter and silent about offset. Reporting must therefore carry the specification allowance beside the mean.\n\nCorrelation between readings weakens even the statistical claim. Real meters update a few times per second with internal filtering. Successive displayed values may share converter cycles and noise history. If readings correlate, the effective sample size falls below the count. A correlation that halves the effective count inflates the standard error by root two. The 0.035 millivolt figure would grow to about 0.049 millivolts. That change matters for the indication estimate but not for the verdict. The accuracy allowance remains hundreds of times larger either way. Honest classroom practice can space readings a few seconds apart. It can also report the standard error as a lower bound estimate. Declaring the independence idealisation keeps the audit truthful. The framework survives because its main ratio is so large.\n\nA practical reporting rule emerges from all these checks together. Report the mean indication with its flicker standard error for diagnostics. Report the cell voltage rounded to the accuracy allowance for physics claims. In the base case that means 1.61 volts plus or minus 0.01 volts. The mean 1.61241 volts may appear in a laboratory notebook as indication data. It must not appear as the measured cell voltage without the allowance. Teachers can turn the flicker into a lesson rather than a nuisance. Counting upper and lower readings teaches binomial statistics with real stakes. Comparing the mean with the specification teaches uncertainty budgeting. The cheap meter becomes an instrument for learning metrology itself. That educational value survives even though the extra digits do not."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The flickering last digit of a cheap multimeter invites two opposite mistakes. One mistake dismisses the digit as meaningless noise to ignore. The other mistake averages the flicker into false accuracy about the cell. This audit of a fresh cell reading shows why both mistakes fail. The objective was to separate digit statistics from the accuracy limit. The method used a declared invented composite model with checkable arithmetic. Results gave a mean indication of 1.61241 volts from 200 readings. The standard error of that mean was only about 0.035 millivolts. The accuracy specification allowed about 10.06 millivolts in either direction. That allowance is roughly 290 times the flicker standard error. Averaging therefore estimates the indication sharply and the voltage loosely.\n\nNoise acting as dither explains why the average carries real information. The upper digit fraction encodes position relative to a rounding threshold. Without noise, the display sticks and averaging learns nothing new. With suitable noise, sub step estimation works as quantization theory predicts. Reading count, noise level and range choice all behave as expected. Better specifications shrink the allowance without removing the distinction. A fixed bias shifts the flicker centre invisibly and survives averaging. Correlated readings weaken the standard error but not the main verdict. Every sensitivity check points to the same two scale conclusion. Scatter shrinks with repetition, while calibration limits stay fixed.\n\nThe honest report keeps both scales visible in one statement. The indication centres near 1.6124 volts in the composite scene. The cell voltage is warranted only within about plus or minus 0.010 volts. Rounded for a physics claim, the fresh cell measures 1.61 volts plus or minus 0.01 volts. Extra decimal places belong in the notebook as indication diagnostics. They earn a place in the result only through calibration against references. This contribution offers a new framework for teaching that boundary. Count the flicker, compute the mean, and state the allowance beside it. The cheap multimeter then teaches measurement uncertainty better than a silent display. Its unstable last digit is not a defect to hide from students. It is the visible edge where rounding, noise and accuracy meet.\n\nFuture classroom work can test the framework with real instruments safely. Students can count flicker fractions on several cheap meters in parallel. They can compare mean indications against a calibrated reference meter. The spread of centres should sit inside the specification allowances. Any meter outside its allowance becomes a calibration discussion, not a scandal. Repeating the exercise after a month would show drift in the centres. That drift belongs to the accuracy story, not the flicker statistics. The exercise needs only fresh cells, cheap meters and careful notebooks. It teaches binomial counting, uncertainty budgets and honest rounding together. Few school experiments connect statistics and instrumentation so directly. The flickering digit, properly audited, becomes a teacher in its own right.\n"
+    }
+  ],
+  "slug": "multimeter-last-digit-flicker-rounding-average-true-voltage-audit-physics",
+  "tables": [
+    {
+      "caption": "Base case account for the declared cheap multimeter measuring a fresh cell with a flickering last digit.",
+      "rows": [
+        [
+          "Quantity",
+          "Value",
+          "Scale",
+          "Meaning"
+        ],
+        [
+          "Display step q",
+          "1 mV",
+          "Resolution",
+          "Smallest shown change"
+        ],
+        [
+          "Mean of 200 readings",
+          "1.61241 V",
+          "Indication",
+          "Flicker centre estimate"
+        ],
+        [
+          "Standard error of mean",
+          "0.035 mV",
+          "Scatter",
+          "Binomial flicker statistics"
+        ],
+        [
+          "Accuracy allowance",
+          "10.06 mV",
+          "Specification",
+          "0.5 percent plus 2 counts"
+        ],
+        [
+          "Honest voltage interval",
+          "1.602 to 1.622 V",
+          "Accuracy",
+          "Warranted cell voltage"
+        ],
+        [
+          "Loading drop",
+          "0.024 microvolts",
+          "Circuit",
+          "Negligible beside one step"
+        ]
+      ],
+      "source": "Computed from 118 readings at 1.612 V, 82 readings at 1.613 V, step 1 mV, specification plus or minus 0.5 percent plus 2 counts, input resistance 10 megohms and cell internal resistance 0.15 ohms."
+    },
+    {
+      "caption": "Sensitivity of the flicker average and the accuracy allowance to declared changes from the base case.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Values tested",
+          "Standard error (mV)",
+          "Allowance (mV)",
+          "Reading"
+        ],
+        [
+          "Reading count",
+          "10 / 50 / 200 / 1000",
+          "0.156 / 0.070 / 0.035 / 0.016",
+          "10.06",
+          "Scatter shrinks, allowance fixed"
+        ],
+        [
+          "Noise sigma (mV)",
+          "0.1 / 0.4 / 0.8",
+          "Upper fraction 0.184 / 0.410 / 0.455",
+          "10.06",
+          "Dither regime matters"
+        ],
+        [
+          "Voltage range",
+          "2 V / 20 V",
+          "0.035 / 0.35",
+          "10.06 / 28.06",
+          "Coarser step, coarser mean"
+        ],
+        [
+          "Specification grade",
+          "0.5%+2 / 0.1%+2 / 0.05%+1",
+          "0.035",
+          "10.06 / 3.61 / 1.81",
+          "Better meter, same lesson"
+        ],
+        [
+          "Fixed bias",
+          "0 / +5 mV",
+          "0.035",
+          "10.06",
+          "Centre shifts invisibly"
+        ]
+      ],
+      "source": "Computed one change at a time from the declared base case; standard errors use the binomial fraction formula and allowances use the stated specification at 1.612 V."
+    }
+  ],
+  "title": "The Flickering Last Digit: Averaging a Cheap Multimeter Reading of a Fresh Cell, Rounding, Dither and the Accuracy Limit"
+}
