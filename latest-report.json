@@ -1,12 +1,63 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "seesaw-balance-torque-unequal-masses-and-safe-landing-heights-in-parks",
+      "title": "Seesaw balance torque unequal masses and safe landing heights in parks",
+      "discipline": "Physics",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-19T15:37:00Z",
+      "published_long": "19 December 2026, 15:37 UTC (GMT)",
+      "abstract": "The objective of this review is to explain seesaw balance torque unequal masses and safe landing heights in parks through measurable physics rather than habit or marketing. The approach combines established theory, typical quantity ranges and field checks that athletes can repeat. Attention centres on the pivoted plank, the two seats and the riders shifting position within a park seesaw used by children of different sizes. Key quantities include plank length between 2 point 4 and 4 metres and rider mass ratio between 0 point 6 and 1 point 8 dimensionless ratio. Results show that operating point, maintenance and user behaviour often matter as much as equipment ratings. Evidence also indicates that cheap measurement before purchase prevents the most expensive mistakes. Safety findings emphasise inspection, correct installation and respect for stated limits during school terms. The conclusion is that seesaw, torque balance and unequal masses improve together when mechanisms are understood. Therefore this article contributes a practical framework linking landing height with decisions in ordinary buildings. Worked estimates use transparent ranges so readers can substitute local values and test sensitivity Recommendations are ordered from adjustment and maintenance toward replacement only when evidence justifies spending",
+      "keywords": [
+        "seesaw",
+        "torque balance",
+        "unequal masses",
+        "landing height",
+        "playground safety"
+      ],
+      "code": "0bojfStX7rN7",
+      "republished": true
+    }
+  ],
+  "rejected": [
+    {
+      "file": "superconductivity-particle-accelerator-reproducibility.json",
+      "reasons": [
+        "published_at '2027-02-09T10:25:40Z' is in the future (now 2026-12-30T22:54:51Z UTC): set it to a past UTC time",
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: writing quality 20.0/100 (ruim, minimum 55, separate from references); penalties {'frase_sem_sentido': 45.0, 'repeticao_molde': 35.0}; rewrite nonsense/broken/repeated mould sentences about this exact theme)",
+        "theme already published or too similar to published 'particle-accelerator-synchrotron-radiation-loss-bending-magnet-radius-and-beam-energy-limit' title 'Particle accelerator synchrotron radiation loss bending magnet radius and beam energy limit' (title word overlap 50%/15%, must be under 40%; shared words: ['accelerator', 'particle']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'superconducting-magnets-particle-accelerators' title 'Superconducting Magnets Steering Particle Accelerator Beams' (title word overlap 50%/25%, must be under 40%; shared words: ['accelerator', 'particle']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: superconductivity-particle-accelerator-reproducibility | discipline: Physics | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. published_at '2027-02-09T10:25:40Z' is in the future (now 2026-12-30T22:54:51Z UTC): set it to a past UTC time\n2. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: writing quality 20.0/100 (ruim, minimum 55, separate from references); penalties {'frase_sem_sentido': 45.0, 'repeticao_molde': 35.0}; rewrite nonsense/broken/repeated mould sentences about this exact theme)\n3. theme already published or too similar to published 'particle-accelerator-synchrotron-radiation-loss-bending-magnet-radius-and-beam-energy-limit' title 'Particle accelerator synchrotron radiation loss bending magnet radius and beam energy limit' (title word overlap 50%/15%, must be under 40%; shared words: ['accelerator', 'particle']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n4. theme already published or too similar to published 'superconducting-magnets-particle-accelerators' title 'Superconducting Magnets Steering Particle Accelerator Beams' (title word overlap 50%/25%, must be under 40%; shared words: ['accelerator', 'particle']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "under-cabinet-led-strip-driver-dimming-flicker-and-kitchen-task-lighting.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xa9 in position 16125: invalid start byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: under-cabinet-led-strip-driver-dimming-flicker-and-kitchen-task-lighting | discipline: Physics | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xa9 in position 16125: invalid start byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "wave-interference-bridge-deck-reproducibility.json",
+      "reasons": [
+        "published_at '2027-02-09T10:26:00Z' is in the future (now 2026-12-30T22:54:51Z UTC): set it to a past UTC time",
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: writing quality 20.0/100 (ruim, minimum 55, separate from references); penalties {'frase_sem_sentido': 45.0, 'repeticao_molde': 35.0}; rewrite nonsense/broken/repeated mould sentences about this exact theme)",
+        "theme already published or too similar to published 'wave-interference-optical-fibre-detection-limits' title 'Wave interference in optical fibre: detection limits' (title word overlap 40%/22%, must be under 40%; shared words: ['interference', 'wave']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: wave-interference-bridge-deck-reproducibility | discipline: Physics | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. published_at '2027-02-09T10:26:00Z' is in the future (now 2026-12-30T22:54:51Z UTC): set it to a past UTC time\n2. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: writing quality 20.0/100 (ruim, minimum 55, separate from references); penalties {'frase_sem_sentido': 45.0, 'repeticao_molde': 35.0}; rewrite nonsense/broken/repeated mould sentences about this exact theme)\n3. theme already published or too similar to published 'wave-interference-optical-fibre-detection-limits' title 'Wave interference in optical fibre: detection limits' (title word overlap 40%/22%, must be under 40%; shared words: ['interference', 'wave']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 188502,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-0bojfStX7rN7"
+  ]
 }
