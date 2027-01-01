@@ -1,0 +1,342 @@
+{
+  "abstract": "The objective of this article is to audit why a solar box cooker that looks impressive when empty can still cook rice slowly when loaded. The method is a declared invented composite calculation for a backyard box with aluminium foil reflectors, one glass cover, a black pot and a rice and water load, with absorbed power, glazing loss and evaporation separated at each temperature. The result is that the empty box reaches a stagnation temperature near 117 degrees Celsius with well aimed foil, yet only about 38 watts remain for the food at 95 degrees, while a misaimed foil flap or a shiny pot stalls the load near 95 degrees and a ten minute cloud removes about 5 degrees. The conclusion is that foil reflectors, glazing loss, pot absorptance and a closed lid decide the cooking time together, and this new model gives a checkable watt budget for rice instead of a single empty temperature. The contribution is a transparent audit that a school or household can recompute with its own box dimensions.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT102",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the pre-test and quality verification before delivery.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every absorbed power, loss, stagnation temperature, net cooking power and warming time is fully derived in the text, tables and equations from the declared composite inputs, so the audit can be recomputed without additional data.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the solar box cooker, foil reflectors, pot, rice, irradiance and loss coefficients are a declared invented composite model stated in the Approach section, and no real measurement was made.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a Creative Commons Attribution 4.0 International (CC BY 4.0) license."
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Absorbed power, no reflector: P = 750 x 0.16 x 0.80 x 0.85 = 81.6 W; foil gain 1.35 gives 110.2 W; misaimed foil gain 0.88 gives 71.8 W; mirror gain 1.60 gives 130.6 W",
+    "Loss: Q = (0.70 + 0.007 d) d, where d is load minus ambient in K; at d = 63 K, conductance = 1.14 W/K and Q = 71.9 W",
+    "Stagnation: solve P = (0.70 + 0.007 d) d; foil case d = 85.1 K, so T = 32 + 85.1 = 117.1 C; no reflector T = 101.0 C; misaimed foil T = 94.9 C",
+    "Net cooking power at 95 C: foil 110.2 - 71.9 = 38.3 W; no reflector 81.6 - 71.9 = 9.7 W; misaimed foil 71.8 - 71.9 = -0.1 W; mirror 130.6 - 71.9 = 58.7 W",
+    "Load heat capacity: C = 0.60 x 4180 + 0.40 x 1800 + 0.70 x 900 = 3858 J/K; warming 30 to 95 C needs 3858 x 65 = 250.8 kJ",
+    "Evaporation cost: 10 g/h of steam = 0.010 x 2260 kJ per hour = 6.3 W; 20 g/h = 12.6 W; 60 g/h = 37.7 W",
+    "Lid opening: 6 g of steam = 13.6 kJ; equivalent load cooling = 13600 / 3858 = 3.5 K",
+    "Double glazing crossover: 110.2 - (0.70 + 0.007 d) d = 93.6 - (0.52 + 0.005 d) d gives d = 56.6 K, so T = 88.6 C"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "solar box cooker",
+    "aluminium foil reflector",
+    "rice cooking",
+    "glazing heat loss",
+    "stagnation temperature",
+    "cooking power"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:14:46Z",
+  "references": [
+    {
+      "authors": "Wassie, H. M.; Getie, M. Z.; Alem, M. S.; Kotu, T. B.; Salehdress, Z. M.",
+      "database": "elsevier",
+      "source": "Heliyon",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Experimental investigation of the effect of reflectors on thermal performance of box type solar cooker",
+      "url": "https://doi.org/10.1016/j.heliyon.2022.e12324",
+      "year": 2022
+    },
+    {
+      "authors": "Geddam, S.; Dinesh, G. K.; Sivasankar, T.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Determination of thermal performance of a box type solar cooker",
+      "url": "https://doi.org/10.1016/j.solener.2015.01.014",
+      "year": 2015
+    },
+    {
+      "authors": "Ekechukwu, O.; Ugwuoke, N.",
+      "database": "elsevier",
+      "source": "Renewable Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Design and measured performance of a plane reflector augmented box-type solar-energy cooker",
+      "url": "https://doi.org/10.1016/s0960-1481(03)00004-1",
+      "year": 2003
+    },
+    {
+      "authors": "Mullick, S.",
+      "database": "elsevier",
+      "source": "Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Top heat-loss factor of double-glazed box-type solar cooker from indoor experiments",
+      "url": "https://doi.org/10.1016/s0360-5442(96)00156-9",
+      "year": 1997
+    },
+    {
+      "authors": "Harmim, A.; Merzouk, M.; Boukar, M.; Amar, M.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Design and experimental testing of an innovative building-integrated box type solar cooker",
+      "url": "https://doi.org/10.1016/j.solener.2013.09.019",
+      "year": 2013
+    },
+    {
+      "authors": "Kumar, S.",
+      "database": "elsevier",
+      "source": "Renewable Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Estimation of design parameters for thermal performance evaluation of box-type solar cooker",
+      "url": "https://doi.org/10.1016/j.renene.2004.09.004",
+      "year": 2005
+    },
+    {
+      "authors": "Goyal, R. K.; Eswaramoorthy, M.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Thermal performance enhancement on a box-type solar cooker using a triangular fin over a conventional cooking pot",
+      "url": "https://doi.org/10.1016/j.solener.2023.03.053",
+      "year": 2023
+    },
+    {
+      "authors": "Engoor, G. G.; Shanmugam, S.; Veerappan, A.",
+      "database": "taylor and francis",
+      "source": "Energy Sources, Part A: Recovery, Utilization, and Environmental Effects",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Experimental investigation of a box-type solar cooker incorporated with Fresnel lens magnifier",
+      "url": "https://doi.org/10.1080/15567036.2020.1826009",
+      "year": 2020
+    },
+    {
+      "authors": "Kumar, A.; Saxena, A.; Pandey, S. D.; Gupta, A.",
+      "database": "springer",
+      "source": "Environmental Science and Pollution Research",
+      "source_site": "https://link.springer.com/",
+      "title": "Cooking performance assessment of a phase change material integrated hot box cooker",
+      "url": "https://doi.org/10.1007/s11356-023-25340-x",
+      "year": 2023
+    },
+    {
+      "authors": "Law, V. J.; Lalor, J. F.; Dowling, D. P.",
+      "database": "scientific research publishing",
+      "source": "Journal of Power and Energy Engineering",
+      "source_site": "https://www.scirp.org/",
+      "title": "Inclined Window Solar Box Cooker with One External Reflector Designed for the Mediterranean Latitudes",
+      "url": "https://doi.org/10.4236/jpee.2024.1211001",
+      "year": 2024
+    },
+    {
+      "authors": "Briffaz, A.; Mestres, C.; Matencio, F.; Pons, B.; Dornier, M.",
+      "database": "elsevier",
+      "source": "Journal of Cereal Science",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Modelling starch phase transitions and water uptake of rice kernels during cooking",
+      "url": "https://doi.org/10.1016/j.jcs.2013.08.001",
+      "year": 2013
+    },
+    {
+      "authors": "Bello, M. O.; Tolaba, M. P.; Suarez, C.",
+      "database": "elsevier",
+      "source": "LWT - Food Science and Technology",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Water absorption and starch gelatinization in whole rice grain during soaking",
+      "url": "https://doi.org/10.1016/j.lwt.2005.09.017",
+      "year": 2007
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The catalogue variant behind this article is a solar box cooker with aluminium foil, cooking rice in a backyard. The scene is easy to picture and easy to misread. A cardboard or wooden box sits in strong sun, its inner walls are lined with foil, a sheet of glass closes the top, and a dark pot holds rice and water. After an hour the cook lifts the glass, feels a rush of hot air, and finds the rice still hard at the centre of the grain. The problem is not that the sun delivered no energy. The problem is that the temperature felt by a hand and the power delivered to a wet load are different quantities, and confusing them leads to wrong expectations about lunch.\n\nReflectors are the first place where that confusion grows. Wassie and coauthors tested a box type solar cooker with no reflector, aluminium foil reflectors and mirror glass reflectors, and found large differences in temperature, efficiency and cooking time between the three arrangements [1]. Their result matters here because foil is often treated as a free bonus that always helps. In a real backyard the flap must be aimed, it must stay aimed as the sun moves, and a badly angled flap can shade the glass instead of feeding it. A reflector is therefore a variable with a sign, not a decoration.\n\nThe second confusion concerns what a performance number describes. Geddam, Dinesh and Sivasankar determined the thermal performance of a box type solar cooker through its figures of merit and heat loss behaviour [2]. Those figures describe the cooker under stated test conditions, usually with a water load and a recorded irradiance. They do not promise that any pot of rice, at any hour, with any lid habit, will finish by a fixed clock time. This article asks a narrower question: given one declared box, one declared load and one declared noon sun, where do the watts go as the rice warms?\n\nPlane reflectors have a long design history in this kind of cooker. Ekechukwu and Ugwuoke designed and measured a plane reflector augmented box type solar energy cooker, treating the reflector as part of the optical design rather than as an afterthought [3]. That framing is adopted here. The foil flaps change the effective collecting area, the glass decides how much of that light enters and how much heat leaves, the pot surface decides how much is absorbed, and the rice decides how much energy must arrive before gelatinization can finish. Each element can be priced in watts.\n\nThe objective of this audit is to separate four numbers that are often merged into one claim. The first is the stagnation temperature of the empty box, where absorbed power exactly balances loss. The second is the net cooking power at the temperature where rice actually cooks. The third is the time needed to carry a stated load from room temperature to that cooking range. The fourth is the penalty paid for ordinary accidents: a misaimed flap, a shiny pot, wind on the glass, an open lid, extra water, or a passing cloud. The contribution is a new model in the modest sense that these four numbers are computed from one consistent budget, so a reader can change one input and see which conclusion moves.\n\nNothing in this article is a measurement. The box, the pot, the rice, the irradiance and the loss coefficients form a declared invented composite, stated in full in the Approach section. The value of the exercise is the opposite of a sales claim. If the composite is roughly fair, it shows why an empty box at 117 degrees can still offer only about 38 watts to rice at 95 degrees, and why small leaks that look harmless at noon decide whether lunch is ready or merely warm.\n\nThere is also a household reason to count carefully. A solar box cooker promises a meal without gas, firewood or electricity, and that promise is most attractive exactly where fuel is expensive or smoke is a daily burden. Reflector tests such as those of Wassie and coauthors [1] show that the promise is physically real under good sun. The disappointment begins when a demonstration with a small load at noon is read as a guarantee for a family pot at eleven in the morning. An audit in watts protects the idea from its own advertising, because it shows which conditions must hold for the meal to arrive on time.\n\nFor a school class, the same box is a compact lesson in sustainable thermal systems. Students can measure aperture area with a ruler, estimate irradiance from a weather report, and predict whether rice should cook before the end of the lesson. The prediction can then be checked against a thermometer in the pot, rather than against a hand waved over the glass. That classroom use needs the distinction developed here between equilibrium temperature and delivered power. Without it, a surprising result looks like a failure of physics instead of a lesson about heat loss."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A solar box cooker is a small greenhouse with a cooking load inside it. Sunlight passes through the glazing, strikes a dark absorber plate or a dark pot, and is converted into heat. The glazing is fairly transparent to incoming shortwave radiation and much less willing to let the warmed interior lose energy by convection and longwave radiation. Insulation in the walls and floor slows conduction outward. The whole device therefore sits between two balances: an optical balance that sets how much power enters, and a thermal balance that sets how much power escapes at a given interior temperature.\n\nThe top surface is usually the dominant loss path because it must be transparent. Mullick studied the top heat loss factor of a double glazed box type solar cooker from indoor experiments, isolating the loss through the cover system [4]. That separation is essential for the present audit. A second glass sheet reduces the loss coefficient, but it also reflects and absorbs part of the incoming light before that light reaches the pot. Whether double glazing helps depends on the temperature at which the comparison is made, a point quantified later in this article.\n\nDesign studies show how strongly geometry and integration change the balance. Harmim and coauthors designed and tested an innovative building integrated box type solar cooker, showing that the box, its insulation and its collecting surface form one thermal system [5]. A backyard cooker is smaller and cruder, yet the same coupling holds. Enlarging the glass without improving insulation raises both gain and loss. Deepening the box shades the pot at low sun angles. Foil on the inner walls redirects light, but it also changes which surface receives that light first.\n\nDesign parameters can be estimated before anything is built. Kumar estimated design parameters for thermal performance evaluation of a box type solar cooker, linking dimensions and materials to expected behaviour [6]. The present composite follows that spirit with deliberately simple parameters: an aperture area, a glazing transmittance, an effective absorptance, a reflector gain factor and a temperature dependent loss coefficient. Simple parameters are a virtue here because each one can be challenged. A reader who believes the foil gain is larger can insert a larger factor and recompute every table.\n\nThe pot is not a passive container. Goyal and Eswaramoorthy enhanced the thermal performance of a box type solar cooker with a triangular fin over a conventional cooking pot, improving heat transfer into the load [7]. Even without fins, the pot surface matters twice. A black exterior absorbs the light that reaches it, while a shiny exterior reflects much of that light back toward the glazing. The absorber plate beneath the pot recovers some of the reflected energy as hot air, so the penalty is partial rather than total, but it is not zero.\n\nConcentrating additions change the optical side of the budget. Engoor, Shanmugam and Veerappan incorporated a Fresnel lens magnifier into a box type solar cooker and reported improved figures of merit and cooking power [8]. A foil flap is a far weaker concentrator than a lens, and it adds no tracking mechanism. Its benefit is cheap and its failure mode is simple: when the angle is wrong, the flap stops sending light through the glass and may block light that would have entered directly. The audit therefore treats foil gain as a factor that can fall below one.\n\nStorage is another route to steadier cooking. Kumar and coauthors assessed a phase change material integrated hot box cooker and its cooking performance under changing conditions [9]. Stored heat smooths clouds and extends cooking after the peak sun, at the cost of extra mass that must first be melted. The backyard composite in this article has no storage material. Its only thermal inertia is the rice, the water and the pot, so a cloud shows up in the load temperature within minutes rather than being absorbed by a store.\n\nFood tests anchor the physics to actual meals. Law, Lalor and Dowling examined an inclined window solar box cooker with one external reflector and reported cooking metrics for foods including white rice cooked in water [10]. Their work underlines that rice is a sensible test load: it needs water, sustained heat and time, and it reveals weak cooking power through hard grain centres. A cooker that boils a small cup of water may still struggle with a family pot of rice, because the energy required scales with the mass of food and water.\n\nRice cooking itself is a starch transformation, not merely a temperature reading. Briffaz and coauthors modelled starch phase transitions and water uptake of rice kernels during cooking, linking gelatinization to temperature and water content [11]. Gelatinization in rice starch begins well below boiling, roughly in the range where granules swell and lose their ordered structure. That is why a solar cooker holding rice near 85 or 90 degrees can eventually cook it, even without a rolling boil. The process is slower at lower temperature because water must migrate into the kernel while the starch structure opens.\n\nWater absorption kinetics set the minimum patience required. Bello, Tolaba and Suarez studied water absorption and starch gelatinization in whole rice grain during soaking and found a break temperature near 60 degrees in the behaviour [12]. Below that region, hydration is slow and cooking barely advances. Above it, uptake and gelatinization accelerate together. For the solar audit, this means time spent warming from 30 to 60 degrees is mostly waiting, time between 70 and 90 degrees does real cooking work, and the final approach to 95 degrees is valuable but not magical.\n\nThree definitions keep the discussion honest. Stagnation temperature is the empty equilibrium where gain equals loss and no useful power remains. Cooking power is the net power delivered to the load at a stated temperature difference. Cooking time is the integral of the load heat capacity divided by the net power along the whole warming path. A high stagnation temperature with a small aperture can still mean low cooking power, because temperature is an equilibrium and power is a flow. Much of the disappointment around solar cooking comes from advertising the first quantity and eating according to the third.\n\nThe spectrum of the radiation explains why the glazing works at all. Sunlight arrives mostly as visible and near infrared radiation, to which ordinary glass is reasonably transparent. The warmed pot and absorber plate emit at much longer infrared wavelengths, where glass is far less transparent and where the cover itself becomes a warm surface losing heat to the outside air. The box is therefore not heated by trapped sunlight in a simple sense. It is heated because entry is easier than exit, and the interior temperature rises until the harder exit path carries away as much power as the easier entry path brings in.\n\nInside the box, convection is both helper and thief. Warm air rising from the absorber plate carries heat to the sides of the pot, which is useful when the pot bottom is shaded by its own contents. The same circulation carries heat to the underside of the glazing, where it is lost to the cover. A shallow box with the pot close to the glass strengthens both effects. A deep box weakens the loss to the glass but risks shading at low sun angles, which is one reason design parameter estimation treats depth as a thermal variable rather than a carpentry detail [6].\n\nWall insulation sets the floor under the loss coefficient. Cardboard, newspaper, foam, kapok wool and similar materials all slow conduction through the sides and base, and their performance depends on thickness, dryness and gaps at the corners. In the composite used here, wall and floor losses are folded into the base conductance together with the glazing term. That folding is honest for a ranking audit, but it hides a practical point: a wet or compressed insulation layer raises the base term every day, in every weather, whereas a misaimed flap only hurts until somebody walks outside and corrects the angle.\n\nReflector geometry adds a cosine penalty that foil cannot escape. A flap intercepts sunlight according to its projected area toward the sun, reflects it according to its angle toward the glass, and loses a fraction at the foil surface because household aluminium foil is a diffuse and imperfect mirror. Plane reflector design therefore balances flap size against the hours over which the reflected patch stays on the aperture [3]. A very large flap aimed for noon may shade the box in the morning. The gain factor of 1.35 used here should be read as a good hour near noon, not as a property of the material."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite calculation, not a measurement and not a simulation of a named commercial product. The composite box has a glazed aperture of 0.40 metres by 0.40 metres, giving an area of 0.16 square metres. The scene is a clear backyard noon with irradiance of 800 watts per square metre reduced to a working value of 750 watts per square metre on the glass, allowing for a sun angle that is good rather than perfect. Ambient temperature is 32 degrees Celsius, a warm day on which solar cooking is plausible.\n\nThe optical step uses three factors. Single glazing transmittance is taken as 0.80, effective absorptance of the black pot and absorber system as 0.85, and reflector gain as a multiplier on the absorbed power. With no reflector, absorbed power is 750 times 0.16 times 0.80 times 0.85, which equals 81.6 watts. Well aimed aluminium foil flaps give a gain factor of 1.35 and absorbed power of 110.2 watts. A misaimed flap that partly shades the glass gives a factor of 0.88 and only 71.8 watts. Mirror quality reflectors, included for comparison with the reflector tests of Wassie and coauthors [1], give a factor of 1.60 and 130.6 watts.\n\nThe thermal step uses a loss coefficient that grows with temperature difference. Total loss is written as the product of an overall conductance and the difference between load temperature and ambient temperature. The conductance itself is 0.70 plus 0.007 times that difference, in watts per kelvin, representing glazing, wall and floor losses that strengthen as the box gets hotter. This form follows the spirit of separating top loss from other paths [4] while keeping the arithmetic visible. At a difference of 63 kelvin, corresponding to rice at 95 degrees in 32 degree air, the conductance is 1.14 watts per kelvin and the loss is 71.9 watts.\n\nThe load is 0.40 kilograms of dry rice, 0.60 kilograms of water and a 0.70 kilogram aluminium pot. Heat capacity is built from water at 4180 joules per kilogram kelvin, dry rice at an assumed 1800, and aluminium at 900. The total is 3858 joules per kelvin. Warming the load from 30 to 95 degrees therefore needs about 251 kilojoules of sensible heat. Gelatinization enthalpy for the starch fraction is estimated near 3 kilojoules, about one percent of the sensible term, so it is noted but does not drive the cooking time [11].\n\nThe procedure has five steps, and the criteria for each comparison are stated before the results. First, stagnation temperature is solved for each reflector case. Second, net cooking power is evaluated at 70, 80, 90 and 95 degrees. Third, warming time is integrated in one second steps from 30 degrees to each target, using the net power at the current temperature. Fourth, single changes are tested one at a time: wind, double glazing, shiny pot, evaporation, lid opening, extra water and a ten minute cloud. Fifth, the rice interpretation is checked against gelatinization and water uptake behaviour [12].\n\nSelection of the sensitivity cases follows the accidents of an actual backyard rather than laboratory ideals. Wind is represented by raising the base conductance from 0.70 to 0.95 watts per kelvin, because moving air strips heat from the outer glass surface. Double glazing lowers transmittance to 0.68 while lowering the conductance to 0.52 plus 0.005 times the temperature difference. A shiny pot lowers effective absorptance to 0.55, allowing partial recovery by the absorber plate. Evaporation is priced at the latent heat of water, 2260 kilojoules per kilogram, so each 10 grams per hour of steam loss costs about 6.3 watts.\n\nThe limits of the method are explicit. Irradiance is held constant during each warming run, although a real noon peak rises and falls. The load is treated as one lumped temperature, although rice at the pot wall warms before rice at the centre. The reflector gain factor compresses geometry, foil roughness and sun movement into one number. These simplifications are acceptable for an audit whose purpose is ranking effects and exposing stalls. They would not be acceptable as a guarantee for a particular lunch, and no such guarantee is made.\n\nParameter uncertainty is treated by ranges rather than by false precision. The reflector gain is varied from 0.88 to 1.60, the loss conductance is raised for wind and lowered for double glazing, and absorptance is dropped for a shiny pot. Each variation is large enough to represent a real backyard difference and small enough to remain plausible for the same box. Readers who distrust any single value can follow the equations and substitute their own. The conclusions that survive the whole range, such as the stall under a misaimed flap, are the conclusions worth trusting.\n\nReproducibility is deliberately plain. Every number in the tables follows from the aperture, irradiance, transmittance, absorptance, gain factor, conductance relation and heat capacity stated above. No hidden weather file, proprietary simulation or unpublished calibration is involved. The warming integration uses one second steps, which is finer than the accuracy of any input, simply to avoid arithmetic drift. Rounding is applied only when values are reported, so a reader recomputing from the rounded table entries may differ by a minute or a watt from the values printed here.\n\nThe comparison criteria are also stated in advance. A change is called decisive if it moves the load across a stall, meaning net power at 95 degrees falls to zero or below. A change is called important if it alters warming time to 95 degrees by at least ten minutes. A change is called minor if it alters that time by less than five minutes without affecting the stall. These thresholds keep the discussion from treating every watt as equal. Near a stall, one watt is the difference between cooking and waiting; far from a stall, ten watts merely move lunch by a few minutes."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The empty box results explain the optimism that surrounds solar cookers. With no reflector, the composite stagnates near 101 degrees Celsius. With well aimed foil flaps, stagnation rises to about 117 degrees. With mirror quality reflectors it reaches about 128 degrees, and with a misaimed foil flap it falls back to about 95 degrees. These values sit in the familiar range reported for box cookers, including unloaded temperatures near 120 degrees in the inclined window design studied by Law and coauthors [10]. An empty thermometer therefore tells a true story about equilibrium and an incomplete story about dinner.\n\nThe loaded results tell the second story. At 95 degrees the box loses 71.9 watts through its surfaces, so the well aimed foil case keeps only 38.3 watts for the rice. The no reflector case keeps 9.7 watts, which is enough to hold temperature but barely enough to raise it. The misaimed foil case keeps essentially nothing, because its absorbed 71.8 watts match the loss almost exactly. The mirror case keeps 58.7 watts and still cooks with authority. The ranking by stagnation temperature and the ranking by cooking power agree, but the margins feel very different once a wet load is present.\n\nWarming times sharpen the point. The foil case carries the load from 30 to 70 degrees in about 28 minutes, to 80 degrees in 37 minutes, to 90 degrees in 49 minutes and to 95 degrees in 57 minutes. The no reflector case needs about 40, 57, 84 and 108 minutes for the same targets. The mirror case needs about 23, 30, 39 and 44 minutes. The misaimed foil case reaches 90 degrees only after about 118 minutes and never reaches 95 degrees, because its equilibrium sits just below that target. A flap angle error thus costs more than the entire benefit the flap was supposed to provide.\n\nThese times are warming times, not serving times. Rice must also spend time in the gelatinization range while water migrates into each kernel [11]. A reasonable reading of the composite is that foil cooked rice is ready roughly 25 to 35 minutes after reaching the high eighties, giving a total near 80 to 90 minutes from a cold start at noon. The no reflector pot, reaching 80 degrees in about 57 minutes and then creeping upward, may still produce edible rice after two hours or more. The difference between the cases is therefore not cooked against raw. It is lunch against a late afternoon snack.\n\nWind is a quiet tax on the glass. Raising the base conductance to represent a steady breeze drops foil stagnation from 117 to about 107 degrees and cuts net power at 95 degrees from 38.3 to 22.6 watts. Warming to 95 degrees stretches from 57 to about 69 minutes. The box has not changed, the sun has not changed, and the foil has not moved. Only the outer surface of the glazing is being cooled faster. A sheltered corner of the yard, or a windbreak that does not shade the aperture, is worth roughly twelve minutes in this composite.\n\nDouble glazing produces the most instructive crossover. The second glass sheet cuts absorbed power with foil from 110.2 to 93.6 watts, because less light enters. It also cuts loss at 95 degrees from 71.9 to 52.6 watts, so net power at that temperature rises slightly, from 38.3 to 41.0 watts, and stagnation rises to about 126 degrees. Yet warming from cold is slower, reaching 95 degrees in about 62 minutes instead of 57. The crossover temperature is near 89 degrees: below it, single glazing wins on entry of light; above it, double glazing wins on retention. This is exactly the trade that top loss studies isolate [4].\n\nThe shiny pot is the cheapest mistake to fix and one of the most expensive to keep. Lowering effective absorptance to 0.55 cuts absorbed power with foil to 71.3 watts, almost identical to the misaimed flap case. Net power at 95 degrees becomes slightly negative, stagnation falls to about 95 degrees, and the load creeps toward 90 degrees over about two hours. Heat transfer enhancements such as the finned pot of Goyal and Eswaramoorthy [7] address the step after absorption, but no fin can deliver energy that the surface reflected away. Matte black paint on the pot exterior is, watt for watt, among the best investments in the whole system.\n\nEvaporation is the leak that cooks create themselves. A tight lid losing 10 grams of steam per hour costs about 6.3 watts, which the foil case can afford. A loose lid losing 20 grams per hour costs 12.6 watts, one third of the net power at 95 degrees. A lid left ajar losing 60 grams per hour costs 37.7 watts, effectively cancelling the entire cooking power of the foil case at that temperature. The rice also loses the water it needs for gelatinization [12], so the penalty is doubled: less heat and less hydration. In a solar box, the lid is an energy component, not a cover.\n\nOpening the box to check the rice has a price that can be counted. Releasing 6 grams of steam carries away about 13.6 kilojoules of latent heat, equivalent to cooling the whole load by about 3.5 degrees. Reheating that amount at the foil net power near 90 degrees takes roughly five minutes, before counting the hot air exchanged and the minutes of lost sun while the glass is off. Three curious openings can therefore cost a quarter of an hour. The composite suggests a discipline that experienced solar cooks already practise: load the pot, close the box, aim the foil, and leave it alone.\n\nExtra water is a slower, steadier penalty. Adding 0.30 kilograms of water beyond the recipe raises heat capacity by 1254 joules per kelvin, about one third more than the original load. Warming that extra water to 95 degrees needs about 82 kilojoules, which at foil net powers adds roughly half an hour to the warming path. Some of that water may be wanted for texture, and rice varieties differ in absorption [11]. The audit point is narrower: water added for safety against burning is not free in a solar cooker, because there is no flame to turn up when the pot is heavy.\n\nA passing cloud tests the absence of storage. If irradiance falls so that absorbed power with foil drops to 36.7 watts for ten minutes while the rice sits at 95 degrees, the load cools to about 90 degrees. Recovery to 95 degrees then takes roughly another ten minutes of full sun, so a ten minute cloud costs about twenty minutes of schedule. Phase change storage, as assessed by Kumar and coauthors [9], exists precisely to soften this arithmetic. Without storage, the practical defence is timing: start the rice before the peak, so the load is already hot when the uncertain hour arrives.\n\nThe results also show where improvement effort pays best. Moving from no reflector to well aimed foil nearly halves the warming time to 95 degrees, from 108 to 57 minutes. Moving from foil to mirror quality reflectors saves a further 13 minutes. Correcting a shiny pot or a misaimed flap rescues the meal from a stall, which is worth more than either upgrade. Double glazing helps only the final degrees and the holding phase. Wind shelter and lid discipline protect gains already made. Ranked by effect in this composite, the order is aim, absorptance, lid, reflector quality, shelter, and only then extra glazing.\n\nA final caution concerns efficiency claims. At a temperature difference of 50 kelvin, the foil case delivers about 57.7 watts net to the load. Compared with the 120 watts of sunlight falling on the glass aperture alone, that looks like an efficiency near 48 percent. Compared with the larger stream intercepted by glass and foil together, the figure is lower and more honest. Figures of merit exist to prevent this ambiguity [2], and any household comparison should state which area is in the denominator. The watt budget avoids the trap by reporting power at the pot, which is the quantity the rice experiences.\n\nThe hour of starting matters as much as the hardware. If irradiance on the glass is 600 watts per square metre instead of 750, absorbed power with foil falls to 88.2 watts, stagnation falls to about 105 degrees, net power at 95 degrees falls to 16.3 watts, and warming stretches to about 88 minutes. At 550 watts per square metre the foil case behaves almost like the no reflector case at noon, needing about 112 minutes to reach 95 degrees. At 900 watts per square metre, by contrast, net power at 95 degrees rises to 60.4 watts and warming takes about 43 minutes. The same box is therefore three different cookers across one morning, which is why starting early and letting the load climb with the sun beats starting at the peak with a cold pot.\n\nPreheating is the cheapest way to borrow time from the peak. If the rice and water enter the box already at 50 degrees, perhaps from a kettle or from standing in the sun, warming to 95 degrees with foil takes about 45 minutes instead of 57. Starting at 60 degrees takes about 38 minutes. The saving is larger than the temperature difference alone suggests, because the early warming stage is where net power is high and every degree is cheap. Preheating the empty box before loading helps less, since the box air and absorber hold little heat compared with the wet load, and the benefit escapes while the glass is open for loading.\n\nLoad size changes the verdict without changing the cooker. A half load of 0.20 kilograms of rice and 0.30 kilograms of water in a smaller pot has a heat capacity near 2064 joules per kelvin and reaches 95 degrees with foil in about 31 minutes. A double load of 0.80 kilograms of rice and 1.20 kilograms of water in a heavier pot has a heat capacity near 7356 joules per kelvin and needs about 109 minutes for the same target. Demonstrations usually choose the first load and family lunches usually resemble the second. Reporting the mass beside every cooking time is therefore not pedantry; it is the difference between a claim and a measurement.\n\nFoil condition degrades the gain quietly. Fresh, flat foil at a gain factor of 1.35 gives the central case of 57 minutes to 95 degrees. Wrinkled, dusty or partly torn foil at a gain of 1.20 drops absorbed power to 97.9 watts, net power at 95 degrees to 26.0 watts, and stretches warming to about 70 minutes. At a gain of 1.10 the time reaches about 84 minutes, close to the no reflector behaviour that the flaps were meant to escape. Mirror reflectors resist this decay better, which matches the strong mirror advantage reported by Wassie and coauthors [1], but they cost more and break more easily in a yard with children and wind.\n\nFood safety sets a lower bound on patience. Rice held warm but not hot for many hours is a poor idea, because cooked rice can support bacterial growth when it lingers in the warm range after cooking. The solar schedule should therefore aim to pass through the warming range steadily, finish the gelatinization stage at a properly hot temperature [11], and serve or refrigerate the result rather than leaving it in a cooling box all afternoon. A cooker that stalls near 70 degrees is not merely slow. It holds food in exactly the range where waiting stops being harmless, which is another reason the stall cases in this audit deserve to be named plainly."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this audit was to explain why a solar box cooker can look impressive when empty and still cook rice slowly when loaded. The method was a declared invented composite calculation with aluminium foil reflectors, one glass cover, a black pot, and absorbed power, glazing loss and evaporation separated at each temperature. The result is a stagnation temperature near 117 degrees with well aimed foil, but only about 38 watts of cooking power for rice at 95 degrees. A misaimed foil flap or a shiny pot stalls the load near 95 degrees, wind and a loose lid tax the remaining watts, and a ten minute cloud removes about 5 degrees.\n\nThe conclusion is that foil reflectors, glazing loss, pot absorptance and a closed lid decide the cooking time together. No single empty temperature can stand in for that budget. The contribution of this new model is a checkable watt account for rice in a backyard solar box cooker, one that a school or household can recompute with its own dimensions before trusting lunch to the sun.\n\nFor the cook in the backyard, the practical order of operations follows from the numbers. Aim the foil before loading the pot, use a black pot with a tight lid, shelter the glass from steady wind, start before the sun peak, and resist opening the box to check. Those five habits protect the 38 watts that the foil case delivers at 95 degrees, and each one costs nothing. Upgrades come after habits: mirror reflectors for more power [1], double glazing for the holding phase [4], and storage material where clouds are frequent [9]. The sun supplies the energy either way; the audit shows how much of it the rice actually receives."
+    }
+  ],
+  "slug": "solar-box-cooker-foil-reflector-rice-stagnation-cooking-power-audit-physics",
+  "tables": [
+    {
+      "caption": "Stagnation temperature and net cooking power for the declared invented composite solar box cooker at 32 C ambient, by reflector and pot condition. Empty temperature and loaded power rank the cases alike but with very different margins.",
+      "rows": [
+        [
+          "Case",
+          "Absorbed power (W)",
+          "Stagnation temperature (C)",
+          "Net power at 80 C (W)",
+          "Net power at 95 C (W)"
+        ],
+        [
+          "No reflector, black pot",
+          "81.6",
+          "101.0",
+          "31.9",
+          "9.7"
+        ],
+        [
+          "Aluminium foil, well aimed",
+          "110.2",
+          "117.1",
+          "60.5",
+          "38.3"
+        ],
+        [
+          "Aluminium foil, misaimed",
+          "71.8",
+          "94.9",
+          "22.1",
+          "-0.1"
+        ],
+        [
+          "Mirror reflectors",
+          "130.6",
+          "127.5",
+          "80.9",
+          "58.7"
+        ],
+        [
+          "Foil with shiny pot",
+          "71.3",
+          "94.6",
+          "21.6",
+          "-0.6"
+        ],
+        [
+          "Foil with double glazing",
+          "93.6",
+          "126.4",
+          "57.1",
+          "41.0"
+        ],
+        [
+          "Foil in steady wind",
+          "110.2",
+          "106.8",
+          "48.5",
+          "22.6"
+        ]
+      ],
+      "source": "Author calculation from the declared composite inputs stated in the Approach section; no real cooker was measured."
+    },
+    {
+      "caption": "Warming time in minutes for 0.40 kg rice, 0.60 kg water and a 0.70 kg aluminium pot starting at 30 C, integrated from the net power at each temperature. A dash means the equilibrium temperature sits below the target.",
+      "rows": [
+        [
+          "Case",
+          "To 70 C (min)",
+          "To 80 C (min)",
+          "To 90 C (min)",
+          "To 95 C (min)"
+        ],
+        [
+          "No reflector",
+          "40.3",
+          "57.1",
+          "83.9",
+          "108.2"
+        ],
+        [
+          "Aluminium foil, well aimed",
+          "27.6",
+          "37.2",
+          "49.4",
+          "57.0"
+        ],
+        [
+          "Aluminium foil, misaimed",
+          "47.9",
+          "70.7",
+          "117.6",
+          "does not reach"
+        ],
+        [
+          "Mirror reflectors",
+          "22.6",
+          "30.0",
+          "38.7",
+          "43.9"
+        ],
+        [
+          "Foil with double glazing",
+          "31.7",
+          "42.1",
+          "54.5",
+          "61.9"
+        ],
+        [
+          "Foil in steady wind",
+          "29.4",
+          "40.8",
+          "57.1",
+          "69.1"
+        ]
+      ],
+      "source": "Author calculation from the heat capacity and net power relations stated in the Approach section; gelatinization holding time is additional."
+    },
+    {
+      "caption": "Penalty of ordinary backyard accidents for the foil case, expressed as lost power at 95 C, equivalent temperature drop, or added schedule time in the declared composite.",
+      "rows": [
+        [
+          "Accident",
+          "Power cost at 95 C (W)",
+          "Temperature or energy effect",
+          "Schedule effect"
+        ],
+        [
+          "Loose lid, 20 g/h steam",
+          "12.6",
+          "one third of net power",
+          "slower final approach"
+        ],
+        [
+          "Lid ajar, 60 g/h steam",
+          "37.7",
+          "cancels net power",
+          "stall near 95 C"
+        ],
+        [
+          "One lid opening, 6 g steam",
+          "not applicable",
+          "13.6 kJ, about 3.5 K",
+          "about 5 min reheat"
+        ],
+        [
+          "Extra 0.30 kg water",
+          "not applicable",
+          "82 kJ extra sensible heat",
+          "about 30 min warming"
+        ],
+        [
+          "Ten minute cloud at 95 C",
+          "35.2 deficit",
+          "cools to about 90 C",
+          "about 20 min total"
+        ],
+        [
+          "Steady wind on glass",
+          "15.7 extra loss",
+          "stagnation 117 to 107 C",
+          "57 to 69 min to 95 C"
+        ]
+      ],
+      "source": "Author calculation from the sensitivity inputs stated in the Approach and Development and Discussion sections."
+    }
+  ],
+  "title": "Empty at 117 Degrees, Loaded at 38 Watts: Foil Reflectors, Glazing Loss and Rice in a Solar Box Cooker"
+}
