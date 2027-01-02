@@ -1,0 +1,282 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Physics (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-EHn19wwdCAwF
+% Published: 30 December 2026, 02:44 UTC (GMT) (2026-12-30T02:44:54Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHYSICS}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={The Neap Window Shrinks Faster: M2-S2 Beat Threshold Sensitivity for a Harbour Tide Departure},pdfauthor={Dragonfly Journal of Physics},
+  pdfsubject={Dragonfly Journal of Physics},pdfkeywords={tidal window, M2 constituent, S2 constituent, spring neap cycle, threshold sensitivity, harbour tide departure}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHYSICS\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}The Neap Window Shrinks Faster: M2-S2 Beat Threshold Sensitivity for a Harbour Tide Departure\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 30 December 2026, 02:44 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT204 · Physics\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this article is to audit how the M2 and S2 tidal beat changes the duration of a safe harbour departure window, not only high water height. The method is a declared invented composite calculation with M2 amplitude 1.20 metres, S2 amplitude 0.45 metres, mean sea level 1.80 metres above chart datum and required tide height 2.30 metres. Window duration follows an inverse cosine threshold formula, with residual and requirement shifts priced in minutes. The result is a spring window of 4.99 hours and a neap window of 3.33 hours. Ten centimetres of lost height cost about fifteen minutes at springs but about forty two minutes at neaps. A negative residual of twenty centimetres makes the neap trip unusable after transit time. The conclusion is that harbours should publish spring and neap windows separately, by draft class, with an explicit residual allowance, because neap timing is fragile exactly when the crest is flat and the margin is smallest.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} tidal window, M2 constituent, S2 constituent, spring neap cycle, threshold sensitivity, harbour tide departure}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-EHn19wwdCAwF} (\url{https://andradepsa.github.io/dragonfly-physics/articles/harbour-tide-m2-s2-beat-neap-window-threshold-sensitivity-audit-physics/})\\[3pt]
+\textbf{Published:} 30 December 2026, 02:44 UTC (GMT)\\[3pt]
+\textbf{How to cite:} The Neap Window Shrinks Faster: M2-S2 Beat Threshold Sensitivity for a Harbour Tide Departure. Dragonfly Journal of Physics. Published 30 December 2026, 02:44 UTC (GMT). \texttt{Dragonfly-EHn19wwdCAwF}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A harbour tide table often answers the wrong question for a fishing boat. It lists the time and height of high water. The skipper needs a different quantity. The practical question is how long the water stays deep enough to leave and return. That duration is the tidal window. A window can shrink much faster than high water falls. This article audits that difference for a declared invented composite harbour.
+
+The physical setting is a semidiurnal coast. Two astronomical constituents dominate the local tide. The principal lunar constituent is called M2. The principal solar constituent is called S2. Their periods are close but not equal. M2 repeats every 12.4206 hours. S2 repeats every 12.0000 hours. The pair therefore drifts in and out of phase. Constructive interference gives spring tides. Destructive interference gives neap tides. Sea level science treats this beating as basic tidal structure \cite{ref1}.
+
+The monthly envelope is not a decorative detail. Byun and Hart showed that relative M2, S2 and N2 proportions classify semidiurnal tidal envelopes. Their classification was designed partly for maritime operation and planning \cite{ref2}. A departure rule that ignores the envelope discards the main fortnightly signal. It also hides a nonlinear threshold effect. Near neaps, the crest barely clears the required depth. A small loss of height then removes a large slice of time.
+
+Brazilian macrotidal coasts make the contrast concrete. Frota and coauthors analysed sea level on the northern Brazilian Northeast shelf. They found a semidiurnal regime dominated by M2, with S2 next in importance. Spring and neap heights differed by about one metre in their records \cite{ref3}. The composite harbour in this audit is smaller in range. It keeps the same constituent logic. No real harbour is represented or criticised.
+
+Modern port practice already searches for transit windows. Ding and coauthors built a refined bathymetry model for a large port. Their algorithm searched for feasible windows using available under keel clearance \cite{ref4}. A small fishing harbour rarely has that machinery. It may have only a painted mark, a tide table and local habit. The contribution of this article is a transparent threshold audit for that simpler setting.
+
+The novel element is the sensitivity ratio. The audit compares how many minutes of window are lost per ten centimetres of height. It makes that comparison at springs, at quadrature and at neaps. The same ten centimetres do not cost the same time. At neaps in the base case, they cost about forty two minutes. At springs, they cost about fifteen minutes. The ratio is about 2.8 to one. That single ratio changes how a cautious rule should be written.
+
+The new framework has three parts. First, the M2 and S2 amplitudes define an envelope. Second, a required tide height defines a threshold above mean sea level. Third, the window duration follows from the fraction of the cycle above that threshold. Weather residual, extra draft and omitted constituents enter as shifts of the threshold or envelope. Each shift can then be priced in minutes. The pricing is exact inside the declared model. It is not a forecast for any named place.
+
+Three questions organise the analysis. How long is the window at springs and at neaps? How fast does the window shrink when the water is lower than predicted? How many days in each fortnightly cycle fall below a usable duration? The answers matter because a boat needs transit time at both ends. A window that exists on paper may still be unusable. Subtracting two forty five minute transits exposes that gap.
+
+The article also separates two kinds of error. A height error moves the threshold relative to the crest. An envelope error changes the crest itself. Both errors look small in metres. Their time consequences differ sharply near neaps. This distinction is the main practical finding. It argues for neap specific opening times rather than one fixed mark.
+
+The scope is deliberately narrow. Waves, squat, currents, river flow and chart error are not modelled as separate forces. They appear only as equivalent height shifts in sensitivity cases. That simplification is declared rather than hidden. It keeps the beat mechanism visible. A harbour with local data should replace every composite number. The formulas remain usable after that replacement.
+
+A simple comparison shows why the question is not academic. Two mornings can share the same predicted high water time. One morning sits near springs and the other near neaps. Their usable durations differ by more than an hour and a half after transit. A skipper who plans by clock time alone treats them as equal. A skipper who plans by window duration treats them correctly. The tide table contains the raw material for the second plan. It rarely presents the answer in that form.
+
+The distinction also matters for fairness between boats. A shallow boat may leave through most of the cycle. A deeper boat may depend on a narrow crest interval. Both boats read the same high water height. Their thresholds differ, so their sensitivities differ. The deeper boat is exposed to the steep part of the inverse cosine. Any harbour rule that speaks of one safe hour for all boats hides that exposure. Draft class is therefore part of the physics, not an administrative extra.
+
+The audit speaks to a familiar harbour argument. One person says the tide was high enough yesterday. Another person says the boat still touched bottom. Both statements can be true. Yesterday may have been nearer springs. Today may be nearer neaps with a small negative residual. High water height changed little in casual memory. Window duration changed a great deal. Naming the mechanism settles the argument with arithmetic rather than blame.
+
+\section{Theoretical Background}
+Tidal height at a point is commonly represented as a sum of harmonic constituents. Each constituent has an amplitude, a period and a phase. The periods come from astronomy. The amplitudes and phases come from the local ocean response. Harmonic analysis estimates those local constants from observations. Pawlowicz and coauthors described classical analysis with error estimates in the T\_TIDE package \cite{ref5}. The method remains a standard route from gauge records to predictions.
+
+Prediction reverses the analysis. Known constituent periods are projected forward in time. Local amplitudes and phases scale and shift each cosine. Codiga unified analysis and prediction in the UTide functions \cite{ref6}. That framework also handles irregular sampling and nodal corrections. The present audit uses only two constituents. It therefore sits far below operational prediction standards. Its purpose is to isolate one mechanism, not to replace a tide table.
+
+M2 is the principal lunar semidiurnal constituent. Its period is half a lunar day, about 12.4206 hours. S2 is the principal solar semidiurnal constituent. Its period is exactly twelve solar hours in the usual approximation. The frequency difference is small. The beat period is the reciprocal of that difference. Numerically, it is about 354.4 hours, or 14.77 days. That interval carries the tide from springs to springs. Neaps occur near the middle of the interval.
+
+The envelope formula follows from adding two cosines. If the amplitudes are M and S, the squared envelope is M squared plus S squared. A cross term adds twice M times S times the cosine of the phase difference. At springs, the phase difference is near zero. The envelope approaches M plus S. At neaps, the phase difference is near pi. The envelope approaches the absolute difference of M and S. Between those extremes, quadrature gives the square root of M squared plus S squared.
+
+Regional studies confirm that M2 dominance with a substantial S2 is realistic. Czizeweski and coauthors modelled tidal circulation in a large Brazilian gulf. They reported M2 as the largest constituent and S2 as the next major semidiurnal term. Their spring to neap contrast was a central feature of the system \cite{ref7}. The composite amplitudes here are M2 equals 1.20 metres and S2 equals 0.45 metres. The spring envelope is therefore 1.65 metres. The neap envelope is 0.75 metres. The ratio of envelopes is 2.2 to one.
+
+A threshold converts height into time. Suppose mean sea level sits at height Z0 above chart datum. Suppose safe departure needs height h\_req above the same datum. The threshold above mean sea level is y equals h\_req minus Z0. A cycle with envelope A rises above the threshold only if A exceeds y. When it does, the duration above threshold depends on the ratio y over A. The dependence is an inverse cosine, not a straight line.
+
+That inverse cosine is the source of the sensitivity. Near the crest, the cosine curve is flat. A horizontal line near the crest cuts a short interval. Lowering the crest slightly, or raising the line slightly, shortens that interval quickly. The derivative of window duration with respect to threshold contains a square root in the denominator. The denominator is the square root of A squared minus y squared. As A approaches y, the denominator approaches zero. The time cost per metre therefore grows without bound in the ideal model.
+
+The same geometry explains edge timing. The slope of the tide at the threshold crossing sets the clock error from a height error. At springs, the crossing occurs on a steep flank. At neaps, the crossing occurs nearer the flat crest. A five centimetre height error shifts each edge by only a few minutes at springs. The same error shifts each neap edge by roughly eleven minutes in the base case. Both edges move inward together. The window loses twice the single edge shift.
+
+Real harbours also contain other constituents. N2 is the larger lunar elliptic semidiurnal constituent. Its period is about 12.658 hours. Diurnal constituents such as K1 and O1 can matter on some coasts. Shallow water generates overtides such as M4 and compound terms such as MS4. Gallo and Vinzon showed that M4 drives tidal asymmetry in the Amazon estuary. They also found that the compound term Msf can lower neap low waters \cite{ref8}. Those terms distort the symmetric window used here. They do not remove the threshold effect. They move its edges unevenly.
+
+Weather adds a non astronomical residual. Wind stress and air pressure raise or lower coastal sea level. River discharge can add a further offset in an estuary. The residual is not simply added to a fixed tide in shallow water. Guarneri and coauthors treated nonlinear tide surge interaction in shallow seas. Their method reduced residual errors by modelling that interaction before harmonic analysis \cite{ref9}. For a small harbour audit, the residual is still usefully priced as an equivalent height shift. The pricing must be labelled as an approximation.
+
+Timing of the residual matters as well. Lyddon and coauthors studied tide surge interaction in a hypertidal estuary. They found that concurrence of surge peak and high water strongly affected flood hazard \cite{ref10}. For departure, the sign of interest reverses. A negative residual near high water is the dangerous case. A negative residual at low water may matter little. Sensitivity cases should therefore state when the shift applies. Here every residual shift applies at the crest and both crossings.
+
+Under keel clearance links the tide to the boat. Charted depth plus tide height gives available depth. Draft plus required clearance gives needed depth. Their difference must stay positive during transit. Squat, heel, pitch and wave trough increase effective draft. Chart error and siltation reduce effective depth. In this audit, all such terms are folded into one required tide height. The folding is transparent and reversible. A user with separate estimates can rebuild the threshold from parts.
+
+The theory therefore predicts three signatures. First, neap windows should be much shorter than spring windows. Second, equal height losses should cost more minutes at neaps. Third, the fraction of days below a usable duration should grow quickly under a negative residual. The Development section tests those signatures numerically. The test is internal to the declared model. External validity depends on local constituents and local clearance practice.
+
+The beat can also be read as interference between two rotating vectors. Each constituent is a vector turning at its own angular speed. The M2 vector turns slightly more slowly than the S2 vector. Their relative angle advances steadily through the fortnight. The length of the vector sum is the envelope. That picture explains why the envelope minimum is the difference of amplitudes. It also explains why quadrature is not halfway in duration. Vector length at quadrature is already large.
+
+Phase lag deserves a separate note. Local M2 and S2 phases need not align at new or full moon. Shallow water and basin geometry delay the response. Springs can therefore lag the astronomical syzygy by days. That lag is sometimes called the age of the tide. It does not change the envelope formula. It changes the calendar date assigned to springs and neaps. A harbour must use local phases for dates. It can use amplitudes alone for sensitivity pricing.
+
+The threshold formula has a useful limiting case. When the threshold is far below the crest, the window approaches the full half cycle. Sensitivity to height error is then modest. When the threshold approaches the crest, the window approaches zero. Sensitivity grows sharply. Between those limits, the inverse cosine bends. The bend is where operational surprises live. Base case neaps sit on that bend. Base case springs sit on the flatter part.
+
+Uncertainty propagation follows the same derivative. A standard deviation in height becomes a standard deviation in duration. The conversion factor is the sensitivity in hours per metre. At neaps that factor is about 7.07 hours per metre. A height uncertainty of five centimetres becomes about twenty one minutes of duration uncertainty. At springs the same height uncertainty becomes about eight minutes. Reporting only height uncertainty therefore understates neap timing uncertainty.
+
+Astronomical forcing sets the periods, but geography sets the amplitudes. A basin can resonate near the semidiurnal band. Resonance amplifies M2 more than S2, or the reverse. Friction in shallow channels reduces both constituents. River flow can shift mean level seasonally. Those local effects explain why constituent ratios vary along a coast. They also explain why a neighbouring harbour cannot lend its window table safely. The formula travels well. The constants do not.
+
+\section{Approach}
+The method is a declared invented composite calculation. The sample is one composite harbour and one composite fishing boat. No gauge record was collected. No real port, vessel or skipper was measured. The scenario is invented and is stated as invented here. Its numbers were chosen to be ordinary rather than extreme. A reader can replace them with local values.
+
+The selection criteria were simplicity and auditability. The harbour needed a semidiurnal tide dominated by M2 and S2. The boat needed a draft that made neap departure possible but tight. The threshold needed to sit below the neap crest in the base case. That choice keeps a window at every high water. It also places neaps close enough to the threshold for sensitivity to appear. A threshold above the neap crest would give a trivial zero window. A threshold near mean sea level would hide the effect.
+
+The source data are the declared inputs in this section. Mean sea level Z0 is 1.80 metres above chart datum. The M2 amplitude is 1.20 metres. The S2 amplitude is 0.45 metres. The charted depth over the bar is 1.10 metres. The boat draft is 1.90 metres. The required static clearance is 0.50 metres. Required tide height is draft plus clearance minus charted depth. That gives 1.90 plus 0.50 minus 1.10, which is 2.30 metres. The threshold above mean sea level is 2.30 minus 1.80, which is 0.50 metres.
+
+The protocol has four steps. Step one computes the envelope for a given M2 S2 phase difference. Step two computes high water height as Z0 plus the envelope. Step three computes window duration from the inverse cosine formula. Step four subtracts transit time to obtain usable duration. The procedure is repeated for springs, quadrature and neaps. It is then repeated under residual and requirement shifts. Every table value comes from those steps, following harmonic prediction practice \cite{ref5}\cite{ref6}.
+
+The analysis uses the M2 period as the cycle period. That period is 12.4206 hours. Using the S2 period instead would change durations by about three percent. The choice is stated so the calculation can be checked. Envelope variation within one cycle is neglected. The envelope changes slowly over 14.77 days. Within twelve hours, its change is small compared with the semidiurnal swing. The approximation is standard for a beat audit.
+
+Window duration W equals T over pi times the inverse cosine of y over A. The formula requires A greater than y. If A equals y, the window is zero. If A is below y, no departure is possible at that high water. The half window is W over two. It gives the opening time before high water in the symmetric model. Closing occurs the same interval after high water. Real asymmetry would move opening and closing differently.
+
+Sensitivity is computed in two ways. The derivative gives minutes lost per ten centimetres at the base point. Finite shifts give exact window changes for residuals of plus fifteen to minus twenty five centimetres. Both views are reported. The derivative explains the mechanism. The finite shifts show the operational consequence. Compare the two before trusting either one alone.
+
+The review of omitted constituents is qualitative but bounded. N2 is discussed with an amplitude of 0.24 metres as a sensitivity scale. That value is twenty percent of M2. It is a declared scale, not a local measurement. M4 is discussed at 0.08 metres. Those scales show how much asymmetry and envelope error could move the edges. They are not added to the base tables. Adding them without phases would create false precision.
+
+Short records make constituent separation difficult. Wang and coauthors used regularised least squares for undersampled coastal tidal harmonics \cite{ref11}. Their work warns against treating brief observations as exact constants. The present audit avoids that trap by declaring its constants. A real harbour should estimate M2 and S2 from a long gauge record. It should also report uncertainty in amplitude and phase.
+
+Seasonal and synodical variability provide a further caution. Lago and Schettini analysed a Brazilian bay with harmonic analysis of water level. They found M2 dominance and a large spring to neap range contrast \cite{ref12}. Their setting also showed seasonal modulation. The composite harbour has no seasonal term. Sensitivity shifts stand in for such modulation. The substitution is acceptable for pricing minutes. It is not acceptable for issuing navigation advice.
+
+The criteria for a usable window are explicit. The boat needs forty five minutes to leave. It needs forty five minutes to return. The total transit charge is ninety minutes, or 1.50 hours. Usable duration is window duration minus 1.50 hours. A negative usable duration means the trip cannot be completed inside one window. That criterion is stricter than mere existence of deep water. It matches the practical question posed in the Introduction.
+
+Two checks guard the arithmetic. The first check recomputes spring and neap envelopes directly from amplitudes. Spring must equal 1.65 metres and neap must equal 0.75 metres. The second check recomputes window duration at zero threshold. That duration must equal half the M2 period, about 6.21 hours. Both checks pass in the tables. They catch sign errors and period errors before interpretation begins.
+
+The sample of cases is a grid, not a random draw. Envelope states are springs, quadrature and neaps. Residual shifts run from plus fifteen to minus twenty five centimetres. Requirement shifts run from 2.15 to 2.55 metres. The grid is coarse by design. Each cell can be verified with a hand calculator. Finer grids would add digits without adding insight. The derivative supplies the local slope between grid points.
+
+Data provenance is deliberately plain. Astronomical periods are standard constituent periods. Amplitudes, depths, draft and clearance are declared composite values. Literature values are used only as scales and context. No literature amplitude is copied into the base case. That separation keeps the audit honest. It also makes replacement easy when a real harbour supplies its own constants.
+
+The compare step is built into every table. Spring, quadrature and neap share one threshold. Residual cases share one envelope pair. Requirement cases share one weather assumption. Holding the other inputs fixed isolates each effect. That discipline prevents a common reporting error. The error is to change draft, weather and phase at once. Mixed changes produce dramatic numbers with no clear cause. Isolated changes produce prices that can be added later with care.
+
+\section{Development and Discussion}
+The base case result is clear. At springs, the envelope is 1.65 metres. High water reaches 3.45 metres above chart datum. The required height is 2.30 metres. The margin at the crest is 1.15 metres. The window lasts 4.99 hours. It opens about 2.50 hours before high water. After the transit charge, 3.49 usable hours remain. A spring departure is comfortable in this composite harbour.
+
+At quadrature, the envelope is 1.28 metres. High water reaches 3.08 metres. The crest margin is 0.78 metres. The window lasts 4.63 hours. Usable duration is 3.13 hours. Quadrature is much closer to springs than to neaps in time. That finding surprises intuition based on height alone. The envelope at quadrature is already well above the threshold. The inverse cosine rewards that headroom.
+
+At neaps, the envelope is 0.75 metres. High water reaches only 2.55 metres. The crest margin is 0.25 metres. The window lasts 3.33 hours. Usable duration falls to 1.83 hours. The neap window is two thirds of the spring window. The crest margin, by contrast, is less than one quarter of the spring margin. Height margin and time margin scale differently. That difference is the central evidence for a threshold audit.
+
+The derivative result sharpens the point. At springs, ten centimetres of lost height cost about fifteen minutes of window. At quadrature, the same loss costs about twenty minutes. At neaps, it costs about forty two minutes. The neap cost is 2.8 times the spring cost. This ratio is a property of geometry, not of seamanship. It follows from the flat crest and the small denominator in the derivative. Any rule that prices height error uniformly will underprice neap risk.
+
+Finite residual shifts show the same pattern without calculus. A positive residual of fifteen centimetres lengthens the spring window to 5.37 hours. It lengthens the neap window to 4.29 hours. The gains are 0.38 and 0.97 hours respectively. A negative residual of fifteen centimetres shortens springs to 4.61 hours. It shortens neaps to 2.07 hours. The losses are 0.38 and 1.26 hours. Loss exceeds gain at neaps because the threshold moves closer to the crest.
+
+A negative residual of twenty centimetres is decisive at neaps. The neap window falls to 1.45 hours. The transit charge alone is 1.50 hours. Usable duration becomes negative. The boat cannot leave and return inside that window. The spring window under the same residual is still 4.48 hours. Springs remain workable while neaps fail. A harbour notice based on spring experience would miss the failure.
+
+A negative residual of twenty five centimetres removes the neap window entirely. The effective threshold rises to 0.75 metres above mean sea level. That equals the neap envelope. High water just touches the required height. Duration above the requirement is zero. The spring window is still 4.34 hours. The contrast demonstrates why high water height alone is a weak safety indicator. The same weather shift is an inconvenience at springs and a closure at neaps.
+
+Requirement shifts behave identically to residual shifts. Loading the boat deeper raises required height. Siltation over the bar does the same. If required height rises from 2.30 to 2.45 metres, neap duration falls to 2.07 hours. If it rises to 2.55 metres, neap duration falls to zero. Spring duration at that higher requirement is still 4.34 hours. The equivalence is useful. Draft, siltation, chart error and weather can be added in metres. Their sum can then be priced in minutes at the relevant envelope.
+
+The fortnightly distribution adds a planning view. In the base case, the window is never below 3.00 hours. It falls below 3.50 hours for about 1.59 days per beat cycle. It falls below 4.00 hours for about 3.75 days per cycle. Those fractions come from the envelope distribution over phase difference. They count time near neaps, not individual high waters. Each such day normally contains two semidiurnal windows.
+
+Under a sustained negative residual of fifteen centimetres, the distribution worsens quickly. The window falls below 3.00 hours for about 3.19 days per cycle. It falls below 3.50 hours for about 4.67 days. It falls below 4.00 hours for about 6.77 days. The residual need not persist for a whole cycle to matter. The calculation shows exposure if it coincides with neaps. Coincidence of low residual and neap envelope is the hazardous combination \cite{ref9}\cite{ref10}.
+
+Edge slope gives a clock based interpretation. At the spring crossing, the tide rises or falls at about 0.80 metres per hour. A five centimetre height error shifts the edge by about four minutes. At the neap crossing, the slope is about 0.28 metres per hour. The same error shifts the edge by about eleven minutes. Opening and closing both move inward under a negative shift. Total window loss is roughly twice the edge shift for small errors. Skippers feel this as opening later and closing earlier than the table suggests.
+
+Omitted constituents can move those edges unevenly. An M4 overtide of 0.08 metres distorts rise and fall durations. It can advance one crossing and delay the other. The symmetric model cannot capture that sign. Local harmonic constants would be needed \cite{ref5}\cite{ref8}. The audit therefore treats M4 as an edge uncertainty scale. At neap slope, 0.08 metres corresponds to about seventeen minutes at one edge. That scale is large enough to matter for a ninety minute trip.
+
+N2 creates a slower envelope modulation. Its beat with M2 has a period near 27.6 days. Perigean springs and apogean springs therefore differ. An N2 amplitude of 0.24 metres can raise or lower the effective envelope. The effect is greatest when N2 aligns with the M2 S2 sum. A harbour that calibrates its rule on one spring may misjudge the next. The two constituent audit understates that monthly variation. It still identifies where the variation will hurt most, namely near neaps.
+
+The results also expose a reporting problem. Tide tables emphasise high water height and time. Neither number states duration above a boat specific threshold. Two harbours with the same high water can have different windows. Their envelopes and thresholds may differ \cite{ref2}\cite{ref7}. Even in one harbour, two boats with different drafts face different windows. A single painted mark cannot encode draft, residual and envelope together. Window tables by draft class would carry more information.
+
+A practical rule follows from the numbers. Publish opening and closing offsets separately for springs and neaps. State the residual allowance inside each offset. Require a larger height margin at neaps for the same time margin. In the base case, losing thirty minutes takes about twenty centimetres at springs. Losing the same thirty minutes takes only about seven centimetres at neaps. Protecting time therefore requires tighter height control at neaps. The rule should be stricter exactly when the water looks calmest.
+
+The evidence supports three operational changes. First, compute windows from constituents rather than from high water alone. Second, subtract transit time before declaring a window usable. Third, trigger extra caution when a negative residual forecast overlaps neaps. None of these changes needs new infrastructure. They need arithmetic, local constants and honest margins. The composite numbers must be replaced before operational use.
+
+Limitations remain substantial. The model is symmetric and has only two constituents. It ignores currents that may help or hinder transit. It ignores waves except as equivalent height. It treats residual as constant across the window. It assumes charted depth and draft are known. Each limitation can move real edges by minutes or tens of minutes. The direction of the main result is nevertheless robust. Threshold proximity amplifies time sensitivity in any smooth tidal curve.
+
+A draft class comparison makes the policy point concrete. Consider a shallower boat needing only 2.15 metres of tide. Its neap window is 4.29 hours. Its spring window is 5.37 hours. Now consider the base boat needing 2.30 metres. Its neap window is 3.33 hours. A fifteen centimetre increase in requirement removed almost an hour at neaps. The same increase removed only about twenty three minutes at springs. Deeper boats should therefore receive earlier neap warnings. Their margin erodes in minutes faster than the harbour average suggests.
+
+The timing of opening shows a related asymmetry in practice. In the symmetric model, neap opening is 1.66 hours before high water. Spring opening is 2.50 hours before high water. A crew arriving two hours before high water is early at springs. The same crew is late at neaps if transit must start at opening. Habit formed at springs misleads at neaps. Publishing opening offsets by phase removes the trap. The offset is a single number that a crew can use.
+
+There is also a return leg problem. Departure may succeed while return fails. The boat leaves near opening, fishes, and returns near closing. A negative residual developing during the trip shortens the closing side. The usable duration calculation already charges both transits. It does not model residual change during the trip. A forecast residual trend should therefore widen the safety margin. The widening matters most when the return coincides with neap closing.
+
+Comparison with large port practice is instructive. Large ports compute under keel clearance along a channel. They search for transit windows with bathymetry and tide models \cite{ref4}. Small harbours cannot copy that system directly. They can copy its logic at one bar crossing. One threshold, one envelope and one transit charge already capture the main risk. The audit is a scaled down version of the same idea. Its simplicity is a feature for places without modelling staff.
+
+The finding also clarifies what extra measurement would help most. A local residual gauge reading near high water is valuable at neaps. It converts forecast uncertainty into observed height. At springs, the same reading changes the decision less. Measurement effort should therefore concentrate near neap crests. That is counterintuitive because neaps look calmer. Calm water with a flat crest is exactly where timing is fragile.
+
+A final sensitivity concerns the transit charge itself. If each transit took only thirty minutes, usable neap duration would rise to 2.33 hours. If each transit took sixty minutes, usable neap duration would fall to 1.33 hours. The tide did not change in either case. The operation changed. Slow harbour traffic, a narrow channel or a cautious speed limit all raise the charge. Window policy should therefore state the assumed transit time. A window without that assumption is incomplete.
+
+The same point applies to waiting inside the harbour. A boat may leave the berth before the bar window opens. It may wait in a deeper basin near the bar. That staging reduces the effective transit charge against the window. Staging is a legitimate operational tool. It should be credited explicitly rather than assumed silently. Explicit credit keeps the safety margin visible. Silent credit spends the margin without recording the purchase.
+
+\section{Conclusion}
+The M2 S2 beat does more than raise and lower high water. It changes how expensive each centimetre of height becomes in time. In the declared composite harbour, the spring window lasts 4.99 hours. The neap window lasts 3.33 hours. Ten centimetres of lost height cost about fifteen minutes at springs. The same loss costs about forty two minutes at neaps \cite{ref2}. That ratio is the contribution of this audit.
+
+A negative residual of twenty centimetres makes the neap trip unusable. The window still exists for 1.45 hours. Transit alone needs 1.50 hours. Springs remain workable under the same shift. Harmonic prediction and residual awareness therefore belong in the same rule \cite{ref5}\cite{ref9}. Separating them understates neap closure risk.
+
+The conclusion is practical. Harbours should publish window duration by draft class and by spring neap phase. They should state the residual allowance explicitly. They should not infer neap safety from spring experience. Local constituents, charted depth and clearance practice must replace the composite inputs \cite{ref3}\cite{ref4}. With those replacements, the formulas here give a transparent first audit. Without them, the numbers are an illustration, not navigation advice.
+
+Three numbers summarise the audit for a harbour notice board. Spring usable duration is 3.49 hours in the base case. Neap usable duration is 1.83 hours. The sensitivity ratio between neaps and springs is about 2.8. Those numbers belong together. Duration without sensitivity invites false confidence. Sensitivity without duration invites abstract worry. Together they tell a crew how long they have and how fast that time can vanish \cite{ref10}\cite{ref12}.
+
+The broader lesson extends beyond fishing boats. Any threshold crossing on a flat crest has fragile timing. Flood gates, drying berths and tidal energy intakes share the geometry. The harbour case is simply the most human version. A crew, a bar and a returning tide make the mathematics visible. Pricing height error in minutes is the habit that prevents surprise.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Base case envelope states for the declared composite harbour. Neap crest margin is small and the window is two thirds of the spring window. Source: Author calculation from the declared composite inputs stated in the Approach section; no real harbour was measured.}\begin{tabularx}{\linewidth}{>{\hsize=0.988\hsize\raggedright\arraybackslash}X>{\hsize=0.988\hsize\raggedright\arraybackslash}X>{\hsize=0.988\hsize\raggedright\arraybackslash}X>{\hsize=0.988\hsize\raggedright\arraybackslash}X>{\hsize=0.988\hsize\raggedright\arraybackslash}X>{\hsize=0.988\hsize\raggedright\arraybackslash}X>{\hsize=1.074\hsize\raggedright\arraybackslash}X}\toprule State & Envelope A (m) & High water (m) & Crest margin (m) & Window (h) & Usable (h) & Minutes lost per 10 cm \\ Spring & 1.65 & 3.45 & 1.15 & 4.99 & 3.49 & 15 \\ Quadrature & 1.28 & 3.08 & 0.78 & 4.63 & 3.13 & 20 \\ Neap & 0.75 & 2.55 & 0.25 & 3.33 & 1.83 & 42 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Window duration under weather residual shifts applied at the crest. Negative residuals close the neap trip long before springs fail. Source: Author calculation varying the effective threshold from the base case stated in the Approach section.}\begin{tabularx}{\linewidth}{>{\hsize=0.963\hsize\raggedright\arraybackslash}X>{\hsize=1.146\hsize\raggedright\arraybackslash}X>{\hsize=0.963\hsize\raggedright\arraybackslash}X>{\hsize=0.963\hsize\raggedright\arraybackslash}X>{\hsize=0.963\hsize\raggedright\arraybackslash}X}\toprule Residual (m) & Effective threshold y (m) & Spring window (h) & Neap window (h) & Neap usable (h) \\ +0.15 & 0.35 & 5.37 & 4.29 & 2.79 \\ 0.00 & 0.50 & 4.99 & 3.33 & 1.83 \\ -0.10 & 0.60 & 4.74 & 2.54 & 1.04 \\ -0.15 & 0.65 & 4.61 & 2.07 & 0.57 \\ -0.20 & 0.70 & 4.48 & 1.45 & -0.05 \\ -0.25 & 0.75 & 4.34 & 0.00 & -1.50 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Days per 14.77 day beat cycle with window below stated durations, base case and sustained negative residual case. Source: Author calculation from the envelope distribution over M2 S2 phase difference stated in the Approach section.}\begin{tabularx}{\linewidth}{>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X}\toprule Case & Below 3.00 h (days) & Below 3.50 h (days) & Below 4.00 h (days) \\ Base & 0.00 & 1.59 & 3.75 \\ Residual -0.15 m & 3.19 & 4.67 & 6.77 \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Beat period: T_beat = 1 / (1/12.0000 - 1/12.4206) = 354.4 hours = 14.77 days\end{equation}
+\begin{equation}Envelope: A(delta) = sqrt(M2^2 + S2^2 + 2 x M2 x S2 x cos(delta)); spring A = 1.65 m, quadrature A = 1.28 m, neap A = 0.75 m\end{equation}
+\begin{equation}Required tide: h_req = draft + clearance - charted depth = 1.90 + 0.50 - 1.10 = 2.30 m; threshold y = h_req - Z0 = 0.50 m\end{equation}
+\begin{equation}Window duration: W = (T/pi) x arccos(y/A), T = 12.4206 h; spring W = 4.99 h, quadrature W = 4.63 h, neap W = 3.33 h\end{equation}
+\begin{equation}Sensitivity: dW/dy = -T / (pi x sqrt(A^2 - y^2)); spring -2.51 h/m, quadrature -3.35 h/m, neap -7.07 h/m\end{equation}
+\begin{equation}Edge slope: |dh/dt| = A x (2pi/T) x sin(arccos(y/A)); spring 0.80 m/h, neap 0.28 m/h\end{equation}
+\begin{equation}Usable duration: W_usable = W - 1.50 h transit charge; spring 3.49 h, quadrature 3.13 h, neap 1.83 h\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved in this article; the harbour, boat, tide constituents and weather residuals are a declared invented composite model stated in the Approach section, and no real measurement was made.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly available; every envelope, window and sensitivity value is fully derived in the text, tables and equations from the declared composite inputs, so the audit can be recomputed without additional data.
+\paragraph{Author Contributions} The author conceived, wrote and revised the article.
+\paragraph{License} This article is published under a Creative Commons Attribution 4.0 International (CC BY 4.0) license.
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Pugh, D.; Woodworth, P. (2014). Sea-Level Science: Understanding Tides, Surges, Tsunamis and Mean Sea-Level Changes. \textit{Cambridge University Press}. \url{https://doi.org/10.1017/CBO9781139235778}
+\bibitem{ref2} Byun, D.-S.; Hart, D. E. (2020). A monthly tidal envelope classification for semidiurnal regimes in terms of the relative proportions of the S2, N2, and M2 constituents. \textit{Ocean Science}. \url{https://doi.org/10.5194/os-16-965-2020}
+\bibitem{ref3} Frota, F. F.; Truccolo, E. C.; Schettini, C. A. F. (2016). Tidal and sub-tidal sea level variability at the northern shelf of the Brazilian Northeast Region. \textit{Anais da Academia Brasileira de Ciências}. \url{https://doi.org/10.1590/0001-3765201620150162}
+\bibitem{ref4} Ding, F.; Ma, Z.; Zheng, B.; Li, C.; Zhang, Y.; Miao, Q.; Wang, K.; Liu, Y. (2025). Development and application of a refined port bathymetry model based on the FVCOM model. \textit{Journal of Physics: Conference Series}. \url{https://doi.org/10.1088/1742-6596/3007/1/012026}
+\bibitem{ref5} Pawlowicz, R.; Beardsley, B.; Lentz, S. (2002). Classical tidal harmonic analysis including error estimates in MATLAB using T\_TIDE. \textit{Computers \& Geosciences}. \url{https://doi.org/10.1016/S0098-3004(02)00013-4}
+\bibitem{ref6} Codiga, D. L. (2011). Unified tidal analysis and prediction using the UTide Matlab functions. \textit{Graduate School of Oceanography, University of Rhode Island}. \url{https://doi.org/10.13140/RG.2.1.3761.2008}
+\bibitem{ref7} Czizeweski, A.; Pimenta, F. M.; Saavedra, O. R. (2020). Numerical modeling of Maranhão Gulf tidal circulation and power density distribution. \textit{Ocean Dynamics}. \url{https://doi.org/10.1007/s10236-020-01354-8}
+\bibitem{ref8} Gallo, M. N.; Vinzon, S. B. (2005). Generation of overtides and compound tides in Amazon estuary. \textit{Ocean Dynamics}. \url{https://doi.org/10.1007/s10236-005-0003-8}
+\bibitem{ref9} Guarneri, H.; Verlaan, M.; Slobbe, D. C.; Zijl, F.; Pietrzak, J.; Keyzer, L.; Afrasteh, Y.; Klees, R. (2025). Estimating tidal constituents in shallow waters from satellite altimetry using a 2D hydrodynamic model with nonlinear tide-surge interactions. \textit{Ocean Dynamics}. \url{https://doi.org/10.1007/s10236-025-01667-6}
+\bibitem{ref10} Lyddon, C.; Brown, J. M.; Leonardi, N.; Plater, A. J. (2018). Flood Hazard Assessment for a Hyper-Tidal Estuary as a Function of Tide-Surge-Morphology Interaction. \textit{Estuaries and Coasts}. \url{https://doi.org/10.1007/s12237-018-0384-9}
+\bibitem{ref11} Wang, R.-Q.; Golparvar, B.; Mark, M. (2022). Determining Undersampled Coastal Tidal Harmonics using Regularized Least Squares. \textit{arXiv}. \url{https://arxiv.org/abs/2206.07822}
+\bibitem{ref12} Lago, L. C. O.; Schettini, C. A. F. (2026). Seasonal and synodical variability in the distribution of physical water properties in São José de Ribamar Bay, Brazil. \textit{Ocean and Coastal Research}. \url{https://doi.org/10.1590/2675-2824074.25070}
+\end{thebibliography}
+\end{document}
