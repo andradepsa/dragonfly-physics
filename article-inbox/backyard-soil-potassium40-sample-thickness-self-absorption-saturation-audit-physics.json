@@ -1,0 +1,266 @@
+{
+  "abstract": "Adding more backyard soil to a counting container seems an obvious way to obtain more potassium-40 counts. The objective of this article is to audit that intuition when sample thickness, self-absorption and saturation act together. The method is a declared invented composite calculation for a cylindrical dry-soil sample counted from below. It varies thickness from 1 to 12 centimetres while holding density, activity concentration and detector response fixed. The results show that counts keep rising, but each added layer contributes less than the layer beneath it. At 5 centimetres the self-absorption factor is 0.849, so ignoring it understates activity by about 15 percent. At 12 centimetres the factor falls to 0.685 and the corresponding understatement reaches about 32 percent. Doubling thickness from 5 to 10 centimetres raises the modelled signal by 71 percent rather than 100 percent. The conclusion is that thicker backyard soil samples remain useful for detection, provided geometry corrections accompany any reported potassium-40 activity. This distinction protects background radiation comparisons from confusing a larger sample with richer soil.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT103",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the backyard soil, container and detector are a declared invented composite teaching scenario, and no real place was sampled.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Container area: A = pi * 3.75^2 = 44.18 cm2",
+    "Sample mass: m = rho * A * h = 1.30 * 44.18 * h grams",
+    "Linear attenuation: mu = 0.052 * 1.30 = 0.0676 per cm",
+    "Mean free path: lambda = 1 / 0.0676 = 14.8 cm",
+    "Escape factor: f(h) = (1 - exp(-mu h)) / (mu h)",
+    "Five-centimetre case: f(5) = (1 - exp(-0.338)) / 0.338 = 0.849",
+    "Apparent activity: A_app = 420 * f(h), giving 356 Bq/kg at h = 5 cm",
+    "Count rate: R = 420 * m_kg * 0.106 * 0.025 * f(h) counts per second"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "backyard soil",
+    "potassium-40",
+    "sample thickness",
+    "self-absorption",
+    "gamma spectrometry",
+    "background radiation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T18:24:00Z",
+  "references": [
+    {
+      "authors": "Menshikova, E.; Perevoshchikov, R.; Belkin, P.; Blinov, S.",
+      "database": "crossref",
+      "source": "Journal of Ecological Engineering",
+      "source_site": "https://www.jeeng.net/",
+      "title": "Concentrations of Natural Radionuclides (40K, 226Ra, 232Th) at the Potash Salts Deposit",
+      "url": "https://doi.org/10.12911/22998993/132544",
+      "year": 2021
+    },
+    {
+      "authors": "Dos Santos Junior, O. P.; Dos Santos Junior, J. A.; Moraes, A. S.; Amaral, R. S.; Simões Menezes, R. C.; Azevedo, A. J. I. A. R.",
+      "database": "pubmed",
+      "source": "Journal of Environmental Radioactivity",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Anthropogenic accumulation based on chemometrics of the radionuclide K-40 in tropical soils in the northeast Brazil",
+      "url": "https://doi.org/10.1016/j.jenvrad.2022.106981",
+      "year": 2022
+    },
+    {
+      "authors": "Garcêz, R. W. D.; Lopes, J. M.; Filgueiras, R. A.; Silva, A. X. da",
+      "database": "scielo",
+      "source": "Food Science and Technology",
+      "source_site": "https://www.scielo.br/",
+      "title": "Study of K-40, Ra-226, Ra-228 and Ra-224 activity concentrations in some seasoning and nuts obtained in Rio de Janeiro city, Brazil",
+      "url": "https://doi.org/10.1590/fst.27717",
+      "year": 2019
+    },
+    {
+      "authors": "Gilmore, G. R.",
+      "database": "wiley",
+      "source": "John Wiley and Sons",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Practical Gamma-ray Spectrometry",
+      "url": "https://doi.org/10.1002/9780470861981",
+      "year": 2008
+    },
+    {
+      "authors": "International Atomic Energy Agency",
+      "database": "iaea",
+      "source": "IAEA Technical Reports Series No. 295",
+      "source_site": "https://inis.iaea.org/",
+      "title": "Measurement of Radionuclides in Food and the Environment: A Guidebook",
+      "url": "https://inis.iaea.org/records/t96r9-z2w95",
+      "year": 1989
+    },
+    {
+      "authors": "Cutshall, N. H.; Larsen, I. L.; Olsen, C. R.",
+      "database": "elsevier",
+      "source": "Nuclear Instruments and Methods in Physics Research",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Direct analysis of 210Pb in sediment samples: self-absorption corrections",
+      "url": "https://doi.org/10.1016/0167-5087(83)91273-5",
+      "year": 1983
+    },
+    {
+      "authors": "Robu, E.; Giovani, C.",
+      "database": "romanian reports in physics",
+      "source": "Romanian Reports in Physics",
+      "source_site": "https://rrp.nipne.ro/",
+      "title": "Gamma-ray self-attenuation corrections in environmental samples",
+      "url": "https://rrp.nipne.ro/2009_61_2/art10Robu.pdf",
+      "year": 2009
+    },
+    {
+      "authors": "Jodłowski, P.",
+      "database": "springer",
+      "source": "Journal of Radioanalytical and Nuclear Chemistry",
+      "source_site": "https://link.springer.com/",
+      "title": "Determination of the self-attenuation based on the sample composition in gamma-ray spectrometry of 210Pb: requirements for the scope of chemical analyses",
+      "url": "https://doi.org/10.1007/s10967-016-5054-4",
+      "year": 2017
+    },
+    {
+      "authors": "Al-Masri, M. S.; Hasan, M.; Al-Hamwi, A.; Amin, Y.; Doubal, A. W.",
+      "database": "elsevier",
+      "source": "Journal of Environmental Radioactivity",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Mass attenuation coefficients of soil and sediment samples using gamma energies from 46.5 to 1332 keV",
+      "url": "https://doi.org/10.1016/j.jenvrad.2012.09.008",
+      "year": 2013
+    },
+    {
+      "authors": "Nabil, I. M.; El-Kourghly, K. M.; Mohamed, Y.; El-Gammal, W.; Ebaid, Y. Y.",
+      "database": "springer",
+      "source": "Radiation Detection Technology and Methods",
+      "source_site": "https://link.springer.com/",
+      "title": "Enhancing accuracy in gamma-ray spectrometry: mathematical methodology for self-attenuation correction in radioactive samples analysis",
+      "url": "https://doi.org/10.1007/s41605-024-00488-3",
+      "year": 2024
+    },
+    {
+      "authors": "Berger, M. J.; Hubbell, J. H.; Seltzer, S. M.; Chang, J.; Coursey, J. S.; Sukumar, R.; Zucker, D. S.; Olsen, K.",
+      "database": "nist",
+      "source": "NIST Standard Reference Database 8",
+      "source_site": "https://www.nist.gov/",
+      "title": "XCOM: Photon Cross Sections Database",
+      "url": "https://doi.org/10.18434/T48G6X",
+      "year": 2010
+    },
+    {
+      "authors": "Currie, L. A.",
+      "database": "acs publications",
+      "source": "Analytical Chemistry",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Limits for qualitative detection and quantitative determination: application to radiochemistry",
+      "url": "https://doi.org/10.1021/ac60259a007",
+      "year": 1968
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A bucket of backyard soil looks reassuringly ordinary beside a gamma detector. It contains mineral grains, organic fragments, trapped air and traces of fertiliser history. Among its atoms sits potassium, an element plants require and gardeners deliberately add. A tiny fraction of that potassium is potassium-40, a primordial radionuclide. Its decay therefore belongs to everyday background radiation rather than to exotic contamination. Soil surveys routinely report potassium-40 beside radium and thorium series activities [1]. Brazilian tropical soils likewise show wide potassium-40 activity ranges under different land uses [2]. Those measurements make a garden sample scientifically legible without making it alarming.\n\nThe practical question begins after someone fills a container for counting. Does doubling the soil thickness double the potassium-40 peak? A naive answer treats every added gram as equally visible to the detector. That answer ignores photons born deep inside the sample. Some photons scatter or are absorbed before escaping the soil matrix. Others travel obliquely and cross more material than the vertical thickness suggests. The container therefore acts simultaneously as source, absorber and geometric filter. Gamma spectrometry studies explicitly correct such self-absorption when sample density differs from calibration material [3].\n\nThis article isolates one narrow problem inside that familiar correction. The problem is not whether potassium-40 exists in backyard soil. Nor is it whether a thick sample produces more counts than a thin one. The sharper question concerns diminishing returns and biased activity estimates. How much extra signal does each additional centimetre actually buy? At what thickness does an uncorrected result become misleading for school or citizen-science comparisons? Those questions matter because simple advice often says to use the largest available sample. Largest may help detection while quietly harming quantification.\n\nBackground radiation invites two opposite errors in public discussion. One error treats any detected radioactivity as proof of danger. The other dismisses every natural source as automatically irrelevant. A thickness audit avoids both shortcuts by separating signal size from activity concentration. Counts describe what reached a detector during a chosen interval. Activity concentration describes decays per second in each kilogram of soil. Confusing those quantities can make identical soil appear richer merely because more of it was counted. It can also make a genuinely potassium-rich thin sample look unremarkable beside a bulky ordinary one.\n\nThe contribution here is an original saturation ledger for a transparent backyard geometry. It links thickness, mass, escape probability, apparent activity and counting gain in one set of checkable numbers. The approach extends standard self-attenuation reasoning to a concrete decision faced by students. Should they fill the pot halfway, to the brim, or beyond a calibration mark? A novel element is the paired reporting of detection benefit and quantification penalty. Thicker soil improves counting statistics, yet it also enlarges the correction that must be trusted. That trade-off is the centre of the audit.\n\nPotassium-40 is especially suitable for exposing the trade-off. Its 1460.8 kiloelectronvolt gamma ray is energetic enough to escape several centimetres of soil. Consequently, saturation develops gradually rather than abruptly. A student might therefore assume attenuation is negligible at such high energy. The calculations below challenge that assumption with modest but consequential percentages. At the same time, the line remains identifiable above many lower-energy background features. Published soil measurements commonly use that peak to estimate potassium-40 activity [1][2]. The audit asks what container depth does to that otherwise sound identification.\n\nScope limits deserve emphasis before any number appears. No real backyard was sampled for this theoretical article. No detector recorded a spectrum, and no household received a dose estimate. The soil is a declared invented composite with stated density and activity. Its purpose is to reveal the shape of a physical relationship, not to certify a place. Real gardens vary in moisture, stones, roots, compaction and mineral composition. Those variations can shift attenuation and activity independently. The model therefore supplies a reasoning instrument, not a substitute for calibrated measurement.\n\nReaders should also distinguish self-absorption from shielding by the container wall. Wall attenuation affects photons after they leave the soil. Self-absorption occurs inside the emitting material itself. Detector efficiency adds another layer, governed by crystal size, distance and solid angle. Background subtraction removes counts not originating in the sample. Each effect can mimic or mask the others in a single spectrum. Holding them fixed in the model lets thickness speak clearly. Later sections return to the complications that a laboratory must restore.\n\nThe argument proceeds from mechanism to arithmetic and then to judgement. Theoretical Background explains decay, photon transport and the slab escape factor. Approach declares every invented input and every simplifying assumption. Development and Discussion compares thicknesses, energies, densities and counting times. It also tests how sensitive conclusions remain when inputs move. Conclusion restates the practical rule in compact form. Throughout, citations support established methods while composite numbers remain openly invented. That separation is essential for honest theoretical work.\n\nClassroom demonstrations make the issue tangible without requiring a research reactor or a commercial laboratory. Students can compare a shallow tray, a filled beaker and a tall jar while discussing why peak areas refuse simple proportionality. Even a simulation using the equations here turns an abstract exponential into a visible ledger. The exercise also teaches that measurement design begins before counting starts. Container choice, fill height and sample preparation already shape the answer. Recognising those decisions early prevents later arguments about whose soil is supposedly more radioactive.\n\nGardeners may ask a simpler version of the same question. If fertiliser raises soil potassium, should the gamma peak rise in direct proportion? Only when geometry, moisture, density and counting time remain comparable. A richer but thinner sample can produce fewer counts than a poorer but deeper one. Activity concentration removes mass from the comparison, yet attenuation reintroduces depth through the back door. The audit therefore speaks to agricultural curiosity as well as physics education. It separates nutrient content from the optics of photon escape.\n\nThe audit also guards against a subtle reporting temptation. A dramatic count total can sound like a discovery when presented without sample mass. A modest activity concentration can sound dull beside that total. Scientific honesty requires both numbers, together with geometry and counting duration. Readers then see whether excitement comes from soil composition or merely from a deeper container. That discipline is especially valuable when natural radioactivity enters public conversation. Clear units prevent ordinary potassium from being dressed as an anomaly."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Potassium has three naturally occurring isotopes, only one of which is radioactive. Potassium-40 decays mainly by beta emission to calcium-40. A smaller branch proceeds through electron capture to excited argon-40. De-excitation of that nucleus emits the characteristic 1460.8 kiloelectronvolt gamma ray. Only roughly one decay in ten produces this useful photon. Activity therefore exceeds gamma emission rate by almost an order of magnitude. Practical gamma spectrometry texts treat emission probability as a core conversion factor [4]. Ignoring that factor would inflate inferred activity from any measured peak.\n\nEnvironmental gamma measurements usually report activity concentration in becquerels per kilogram. One becquerel means one nuclear decay each second. Dividing by dry sample mass allows soils from different containers to be compared. International guidance for radionuclides in food and the environment formalises such reporting [5]. The denominator, however, is not a passive bookkeeping detail. If upper layers contribute fewer detected photons per kilogram, mass normalisation exposes attenuation. A thick sample can yield more total counts and fewer counts per kilogram simultaneously. That apparent paradox is the mathematical signature of self-absorption.\n\nPhoton transport through matter follows an exponential attenuation law for a narrow beam. Intensity falls as exp(-mu x), where mu is the linear attenuation coefficient. The coefficient combines mass attenuation behaviour with material density. Composition and photon energy determine the mass attenuation part. At 1460.8 kiloelectronvolts, Compton scattering dominates in ordinary soil minerals. Photoelectric absorption, so important at low energy, contributes comparatively little. A photon scattered inside the sample usually leaves the full-energy peak. It may still reach the detector, but at reduced energy and outside the potassium window.\n\nA uniform emitting slab requires integration rather than a single exponential. Photons born at the bottom cross almost no soil before heading toward a detector below. Photons born near the top cross nearly the full thickness. Averaging escape probability over all depths gives the factor (1 - exp(-mu h))/(mu h). Here h denotes sample thickness and the detector is idealised beneath the slab. Cutshall and colleagues introduced a transmission correction grounded in this self-absorption logic [6]. Their sediment work showed why sample and standard matrices must be reconciled.\n\nThe slab factor has two instructive limits. For very small mu h, it approaches one minus mu h divided by two. Thin samples therefore lose only a modest fraction of their ideal signal. For very large mu h, the factor approaches one divided by mu h. Total signal then tends toward a ceiling set by attenuation length. Additional material mostly hides behind material already present. Between those limits lies the regime relevant to potassium-40 in garden soil. The sample is neither transparent nor opaque, so corrections are moderate and easily overlooked.\n\nEnergy dependence sharpens the lesson. Soil mass attenuation coefficients fall steeply from tens of kiloelectronvolts toward one megaelectronvolt. Robu and Giovani evaluated self-attenuation corrections across environmental matrices and geometries [7]. Their framework shows why low-energy lines demand especially careful matrix matching. A 46.5 kiloelectronvolt photon faces a far shorter mean free path than the potassium line. Consequently, lead-210 measurements saturate in much thinner samples. Potassium-40 permits deeper samples, but depth still exacts a measurable toll.\n\nComposition sensitivity also changes with energy. Jodlowski analysed how chemical composition affects self-attenuation corrections in cylindrical samples [8]. At low energy, heavier elements can alter attenuation dramatically. Near 1460.8 kiloelectronvolts, electron density per unit mass matters more than atomic number details. Density and thickness therefore carry most of the practical uncertainty for this audit. Moisture still matters because water adds mass, changes packing and dilutes dry-soil activity. Stones and dense mineral grains create local heterogeneity that a uniform slab cannot capture.\n\nMeasured soil coefficients provide a reality check for chosen inputs. Al-Masri and colleagues determined mass attenuation coefficients for soil and sediment samples [9]. Their average near 1332 kiloelectronvolts was about 0.055 square centimetres per gram. Extrapolating gently to 1460.8 kiloelectronvolts suggests roughly 0.052 in the same units. That value is adopted here as a declared modelling input, not as a new measurement. It aligns the composite soil with published environmental materials. Sensitivity cases later test whether plausible coefficient changes overturn conclusions.\n\nDetector geometry complicates the elegant slab integral. Real photons leave at many angles, not only vertically downward. Oblique paths lengthen material traversal and reduce escape probability. Upper layers also subtend a smaller solid angle at a nearby detector. Both effects strengthen saturation beyond the one-dimensional estimate. Conversely, a Marinelli beaker wraps sample around the crystal and changes the geometry entirely. The present audit deliberately uses a flat-bottom cylinder above a detector. Its numbers should be read as a clear lower-complexity benchmark, not universal calibration.\n\nCounting statistics pull in the opposite direction from attenuation bias. More detected peak counts reduce relative Poisson uncertainty. Longer counting also helps, although background accumulates during the same interval. Currie-style detection reasoning separates signal recognition from precise quantification. A thick sample may cross a detection threshold sooner than a thin one. Yet its activity estimate depends more heavily on the correction factor. Good experimental design balances statistical precision against systematic uncertainty. The optimum thickness is therefore a decision, not a physical constant.\n\nCalibration standards embody that balance in laboratory practice. Ideally, a standard matches sample geometry, density and composition. Then attenuation affects both similarly and largely cancels in the ratio. Garcêz and colleagues used software correction when densities differed among analysed materials [3]. Gilmore likewise stresses geometry and matrix effects in practical spectrometry [4]. A backyard comparison lacking matched standards needs explicit correction or fixed fill height. Keeping every sample at the same thickness can be safer than maximising each one separately. Consistency sometimes beats raw count rate.\n\nMean free path gives an intuitive scale for these effects. In the base soil, a 1460.8 kiloelectronvolt photon travels about 14.8 centimetres on average before interacting. A 5 centimetre sample is roughly one third of that distance. Attenuation is consequently noticeable without being overwhelming. A 12 centimetre sample approaches one mean free path in vertical thickness. Oblique rays experience even longer routes through grains and pore water. The exponential law thus explains both continued growth and progressive disappointment.\n\nBuildup deserves a brief distinction from full-energy escape. Scattered photons may reach the detector after one or more Compton interactions. They contribute to the continuum beneath and beside the potassium peak. Their presence can complicate background estimation in a real spectrum. The present factor counts only photons preserving full energy. That restriction matches peak-area analysis used in gamma spectrometry [4]. Ignoring buildup in the signal term is therefore appropriate, even though spectral fitting must handle the continuum.\n\nSecular equilibrium, often discussed for uranium and thorium progeny, is not the issue for potassium-40. The parent itself emits the measured line after electron capture. No waiting period for daughter ingrowth changes the potassium signal. Sealing a sample still helps control moisture and radon-related background lines. It does not create additional potassium-40 during storage. This distinction keeps attention on attenuation rather than decay-chain timing. Each radionuclide brings its own preparation logic to the same container."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit using a declared invented composite dataset. No soil was collected, dried, sieved or placed on a detector. No spectrum, household, garden or student observation is reported. Every numerical input is stated so readers can recompute each result. This declaration follows the distinction between modelled scenarios and empirical claims. Recent self-attenuation methodology likewise separates simulated efficiency from measured sample activity [10]. Here, simulation is reduced to transparent algebra rather than Monte Carlo transport. Simplicity is intentional because the target is conceptual auditing.\n\nThe composite container is a cylinder with diameter 7.5 centimetres. Its cross-sectional area is therefore 44.18 square centimetres. Dry soil density is fixed at 1.30 grams per cubic centimetre. Thickness takes values of 1, 2, 3, 5, 8 and 12 centimetres. Corresponding masses follow from area multiplied by thickness and density. A 5 centimetre fill contains about 0.287 kilograms of dry soil. A 12 centimetre fill contains about 0.689 kilograms. These masses resemble plausible laboratory pots without representing any commercial product.\n\nActivity concentration is declared as 420 becquerels per kilogram. That round value sits within ranges reported for ordinary soils in the cited literature [1][2]. It is not assigned to a real backyard or region. Gamma emission probability is set to 0.106 photons per decay. Detector response for an unattenuated bottom layer is set to 0.025. This dimensionless factor bundles solid angle and intrinsic peak efficiency. It remains constant across thicknesses to isolate self-absorption. Real efficiency would fall with source height, strengthening saturation further.\n\nMass attenuation coefficient is declared as 0.052 square centimetres per gram. Multiplying by density gives mu equal to 0.0676 per centimetre. The corresponding mean free path is about 14.8 centimetres. Photon cross-section databases such as XCOM support coefficient estimation for specified compositions [11]. No database query is claimed in this article, however. The coefficient is an openly chosen composite input informed by published soil values [9]. Sensitivity analysis varies it from 0.045 to 0.060. Density separately varies from 0.90 to 1.60 grams per cubic centimetre.\n\nThe first calculation step computes escape factor f for each thickness. The formula f equals (1 - exp(-mu h)) divided by mu h. It represents average full-energy escape relative to an unattenuated sample. The second step multiplies mass by f to obtain effective mass. Effective mass is the unattenuated mass that would produce the same signal. The third step converts activity, emission probability and detector response into count rate. Multiplying by 28,800 seconds gives expected peak counts in eight hours. Background counts are excluded from that signal-only ledger.\n\nApparent activity is calculated as true activity multiplied by f. This quantity shows what an analyst would infer while ignoring self-absorption. It assumes calibration corresponds to an unattenuated geometry. Real calibration standards introduce their own escape factor. The relevant bias then depends on the ratio between sample and standard factors. That refinement is discussed after the base case. Presenting the unattenuated reference first makes the direction of bias unmistakable. Thicker samples always appear less active per kilogram under this convention.\n\nSelection criteria for sensitivity cases were chosen before interpreting outcomes. Thickness spans a thin layer through an unusually deep pot. Density spans loose organic soil through compact mineral soil. Coefficient variation covers plausible composition and energy extrapolation uncertainty. Energy comparison uses published-style coefficients at several gamma energies. Those cases test robustness rather than search for a favourable result. Inclusion and exclusion rules are simple: vary one input at a time. Combined extremes are mentioned only qualitatively to avoid false precision.\n\nComparison metrics include marginal gain from doubling thickness. If signal were proportional to mass, doubling would give a ratio of exactly two. Attenuation reduces that ratio because new layers are farther from the detector. The audit also reports correction factor one divided by f. That factor tells analysts how strongly inferred activity must be scaled upward. Counting benefit is expressed through expected peak counts. Together, these metrics prevent a single percentage from carrying the whole argument. Each answers a different practical question.\n\nUncertainty treatment is deliberately elementary. Poisson counting uncertainty scales with the square root of detected counts. Systematic uncertainty enters through density, coefficient, geometry and calibration mismatch. The model does not assign probability distributions to those inputs. Instead, one-at-a-time sensitivity ranges show which assumptions matter most. Currie emphasised that detection decisions require explicit error risks [12]. This audit does not claim a detection limit for any real instrument. It uses counting totals only to illustrate diminishing statistical returns.\n\nSeveral exclusions define the boundary of validity. Moisture gradients, roots, stones and layered horizons are absent. Radon progeny, cosmic rays and detector background are not modelled. Container-wall attenuation and dead time are omitted. Angular path lengthening and height-dependent solid angle are also omitted. Those omissions generally make saturation look weaker, not stronger. Therefore, qualitative warnings about thick samples remain conservative. Quantitative transfer to a named laboratory would require its actual geometry and calibration. The composite numbers must not be copied as correction factors for real samples.\n\nReproducibility rests on equations rather than hidden software. A reader needs only exponentials, the declared inputs and basic arithmetic. Tables round masses to three decimal places and factors to three or four. Percentages are rounded to whole numbers in prose. Small discrepancies from rounding do not affect conclusions. The method is thus auditable by students with a spreadsheet. That accessibility aligns with the educational purpose behind the backyard scenario. It also exposes every assumption to challenge, which is the point of an audit.\n\nRounding rules were fixed to keep the ledger readable. Masses appear to the nearest gram in kilograms with three decimals. Escape factors appear to three decimals in tables and prose. Counts are rounded to whole events because fractional detections have no physical meaning. Percentages derived from those rounded values may differ by a tenth of a point. Such differences do not alter any recommendation. Readers recomputing with full precision should recover the same pattern. Transparency includes admitting where presentation rounding begins.\n\nA spreadsheet check was built into the reasoning rather than treated as an afterthought. Each thickness row recomputes mass, escape factor, apparent activity and counts from shared inputs. Changing density or coefficient then propagates consistently through every row. That structure prevents hand-copied numbers from drifting apart. It also lets students test their own container dimensions quickly. The declared composite remains fixed in the article, while the method travels to other geometries. Reuse is welcome provided new inputs are declared."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base-case result is neither full proportionality nor complete saturation. A 1 centimetre layer has escape factor 0.967, close to transparent behaviour. At 2 centimetres the factor is 0.935, already a 7 percent correction. At 3 centimetres it falls to 0.905, requiring multiplication by about 1.105. A 5 centimetre fill retains only 0.849 of its unattenuated signal per kilogram. These are not exotic corrections reserved for dense ores. They arise in ordinary soil at a familiar gamma energy. The finding challenges the intuition that megaelectronvolt photons simply pass through.\n\nTotal counts nevertheless keep increasing with thickness. Expected eight-hour peak counts rise from about 1,780 at 1 centimetre to 7,811 at 5 centimetres. They reach roughly 15,133 at 12 centimetres under the declared detector response. A teacher seeking a visible potassium peak would benefit from the deeper fill. Statistical fluctuation becomes proportionally smaller as counts accumulate. Detection confidence therefore improves even while quantification bias grows. This dual movement is the central result. Any recommendation mentioning only one side would mislead.\n\nApparent activity tells the complementary story. Ignoring attenuation makes the 420 becquerel per kilogram soil appear as 406 at 1 centimetre. It appears as 393 at 2 centimetres and 380 at 3 centimetres. At 5 centimetres the apparent value drops to about 356. At 12 centimetres it falls near 288, roughly 32 percent low. Two students using different fill heights could report substantially different activities for identical soil. Their disagreement would reflect geometry, not garden chemistry. Standardising thickness or applying correction removes that artificial contrast.\n\nMarginal gains quantify diminishing returns directly. Doubling from 1 to 2 centimetres multiplies signal by about 1.94. Doubling from 2 to 4 centimetres gives roughly 1.87. Doubling from 5 to 10 centimetres gives only about 1.71. Even doubling from 8 to 16 centimetres still adds signal, by a factor near 1.58. Saturation is gradual because the mean free path is almost 15 centimetres. The sample never reaches a hard ceiling within practical pot depths. Yet each doubling falls increasingly short of the naive expectation.\n\nEffective mass makes the same point in tangible units. A 5 centimetre fill weighs 0.287 kilograms but behaves like 0.244 unattenuated kilograms. A 12 centimetre fill weighs 0.689 kilograms yet behaves like 0.472 kilograms. Roughly 0.217 kilograms of the deepest sample is hidden by attenuation in signal terms. That hidden mass still matters for representativeness and sample handling. It may average local heterogeneity better than a thin layer. The audit therefore does not call thick samples wasteful. It asks users to recognise what the extra soil can and cannot do.\n\nDensity sensitivity is meaningful but not explosive. At 5 centimetres, loose soil at 0.90 grams per cubic centimetre has factor 0.892. Base soil gives 0.849, while compact soil at 1.60 gives 0.818. The spread is about seven percentage points across a wide density range. At 10 centimetres, corresponding factors are roughly 0.799, 0.727 and 0.679. Deeper samples amplify density mistakes. Weighing the filled container and recording volume therefore become more important as thickness grows. A nominal fill line without mass measurement leaves correction uncertain.\n\nCoefficient uncertainty behaves similarly. At 5 centimetres, changing mass attenuation from 0.045 to 0.060 moves f from 0.867 to 0.828. That range brackets the base value of 0.849. Resulting activity uncertainty is a few percent, not a factor of two. Published soil coefficients help narrow this input for real materials [9]. Composition databases can refine it further when elemental fractions are known [11]. For potassium-40, density and geometry usually deserve attention before exotic composition claims. This hierarchy is useful for school laboratories with limited analytical resources.\n\nEnergy comparison reveals why potassium-40 is a forgiving but deceptive case. At 46.5 kiloelectronvolts, a representative soil coefficient near 0.513 gives f of 0.432 at 3 centimetres. At 122 kiloelectronvolts, the factor is about 0.750 for the same thickness. At 662 kiloelectronvolts it rises near 0.864. Potassium-40 at 1460.8 kiloelectronvolts gives 0.905. Lower-energy radionuclides in the same soil saturate far more aggressively. A geometry acceptable for potassium may be poor for lead-210 or americium-241. Multi-nuclide analysis must correct each line separately.\n\nThat energy dependence also warns against transferring correction factors between peaks. A factor derived at 662 kiloelectronvolts would undercorrect a 122 kiloelectronvolt line. Applied to potassium-40, it would slightly overcorrect. Transmission measurements with an external source can estimate attenuation at selected energies [6][7]. Monte Carlo models can interpolate across geometry and composition when validated [8][10]. Simple slab algebra remains valuable as a sanity check on both approaches. If software returns a factor far from the slab estimate, assumptions deserve inspection. Transparency and sophistication should audit each other.\n\nCalibration matching can rescue thick-sample quantification. Suppose the standard has the same thickness and density as the sample. Their escape factors nearly cancel, even if each is well below one. Bias returns when sample density or fill height departs from the standard. For example, a 5 centimetre sample compared with a 2 centimetre standard carries ratio 0.849/0.935, or 0.908. Ignoring that mismatch understates activity by about 9 percent. The absolute factor matters less than the mismatch. Laboratory notebooks should therefore record geometry beside every spectrum.\n\nMoisture introduces a coupled complication absent from the base model. Wet soil packs differently and contains water that dilutes dry-mass activity. Drying to constant mass is standard before reporting becquerels per kilogram. Garcêz and colleagues prepared and sealed samples under controlled geometry for gamma analysis [3]. IAEA guidance likewise emphasises preparation and quality control [5]. A backyard sample counted wet in a tall pot combines several biases at once. Attributing its lower apparent activity to low potassium would be premature. Preparation discipline precedes sophisticated correction.\n\nRepresentativeness may justify a deeper sample despite attenuation. Backyard soil is heterogeneous over centimetres because roots, ash, compost and stones cluster unevenly. A larger mass averages some of that patchiness. Thin layers are easier to correct but easier to bias through unrepresentative scooping. Homogenising a larger collected sample, then counting a fixed geometry, resolves much of the tension. Collection mass and counting mass need not be identical. Students can mix thoroughly and fill to a calibrated mark. That procedure gains representativeness without uncontrolled thickness.\n\nCounting time offers another route around saturation. Extending measurement duration increases counts without adding hidden soil. Background also grows, so peak significance does not improve indefinitely at the same rate. Currie framework reminds analysts to state false-positive and false-negative risks [12]. For a strong potassium line, moderate thickness plus adequate time is attractive. For weak artificial radionuclides, larger geometry may be necessary despite correction complexity. The optimal design depends on the target line and decision threshold. No universal fill height follows from physics alone.\n\nRisk communication should keep these distinctions visible. A larger peak from a deeper pot does not mean the garden became more hazardous. It may simply mean more potassium atoms were placed near the detector. Conversely, a modest peak from a thin sample does not prove potassium absence. Activity concentration, dose rate and health risk are separate quantities. Soil surveys place potassium-40 within natural background context rather than treating detection as alarm [1][2]. Thickness auditing supports that calm interpretation with numbers. It shows how measurement choices shape the evidence before interpretation begins.\n\nLimitations remain substantial. The slab model ignores oblique paths, detector solid-angle variation and container walls. It assumes uniform activity, density and composition throughout the sample. It treats detector response as independent of photon birthplace. Real efficiency calibration would absorb some effects while introducing standard-specific ones. Monte Carlo transport or empirical transmission measurement would be needed for laboratory-grade correction [8][10]. Nevertheless, the direction and approximate magnitude of saturation are robust. Sensitivity cases show that plausible inputs do not restore proportionality. The qualitative conclusion survives the simplifications.\n\nA practical protocol emerges from the evidence. Homogenise dried soil and fill a container to a recorded height. Weigh the sample and calculate bulk density from filled volume. Use a standard matched in geometry and approximate density when possible. Otherwise apply an energy-specific self-absorption correction and state its inputs. Report counts, counting time, mass, thickness and activity concentration together. That bundle lets readers distinguish detection strength from soil composition. It also makes student results comparable across classrooms and gardens.\n\nA fixed-height protocol also simplifies quality control across repeated measurements. Operators can check fill line, mass and density before starting the count. Deviations become visible while correction is still possible. Archived spectra gain meaning because geometry metadata travel with them. Future analysts can recalculate activity if better coefficients become available. Without thickness records, that reconstruction becomes guesswork. Good metadata therefore extend the scientific life of an ordinary backyard measurement. They cost little compared with detector time."
+    },
+    {
+      "title": "Conclusion",
+      "text": "More backyard soil does produce more potassium-40 counts, but not in simple proportion to thickness. Self-absorption hides part of every deeper layer, so saturation grows gradually across practical container depths. In the declared composite, the escape factor falls from 0.967 at 1 centimetre to 0.849 at 5 centimetres. At 12 centimetres it reaches 0.685, making uncorrected activity about 32 percent too low. Doubling thickness from 5 to 10 centimetres raises signal by roughly 71 percent rather than 100 percent. Detection improves while quantification demands a larger correction.\n\nThe objective was to audit that trade-off with transparent, recomputable numbers. The method held density, activity concentration and detector response fixed while varying sample thickness. Results show effective mass lagging behind weighed mass as depth increases. They also show density and coefficient uncertainty mattering more in deep samples. Energy comparison explains why potassium-40 saturates gently compared with low-energy gamma emitters. Calibration matching can cancel much of the bias when standard and sample share geometry. Fixed fill height is therefore often wiser than maximum fill height.\n\nThe conclusion for backyard background radiation work is practical rather than alarmist. Use enough soil for a clear potassium-40 peak, homogenise it well and record mass with thickness. Correct self-absorption whenever comparing samples of different depth or density. Report activity concentration separately from raw counts and counting time. Those habits preserve the educational value of detecting natural potassium in garden soil. They also prevent container geometry from masquerading as a discovery about the garden itself.\n\nThickness should be treated as an experimental variable, never as an incidental detail of filling a pot. The same soil can present different apparent activities solely because one container was heaped higher than another. Recording height, mass and density turns that nuisance into correctable information. Applying the escape factor restores comparability across depths within the limits of the model. Matching a calibration standard to the sample geometry reduces reliance on theoretical correction [3]. Either route is defensible when stated openly. Silence about geometry is the only indefensible option.\n\nFor teaching, the saturation curve offers a memorable bridge between nuclear decay and everyday materials. Students see that radioactivity is not a label attached to a bucket. It is a rate emerging from atoms, photons, matter and detector arrangement together. Potassium-40 in backyard soil provides a safe conceptual entry into that system. Its gamma line is energetic, recognisable and tied to a nutrient gardeners already discuss. The numbers show why careful measurement can be calm without being casual. Natural background deserves neither fear nor dismissal, but competent accounting.\n\nFuture empirical work could test the slab benchmark against a real detector. Transmission measurements, matched standards and Monte Carlo models would refine each geometry. Moisture and mineralogical variation could then be mapped across actual gardens. Such work would replace composite inputs with measured density and composition. Until then, the declared model supplies the essential warning. Extra soil buys extra counts at a declining rate, and uncorrected activity falls as thickness rises. That sentence summarises the audit and its practical rule.\n\nThe final recommendation can fit on a laboratory label. Record thickness, mass, density, counting time and correction factor beside every potassium-40 result. Compare activities only after geometry has been matched or corrected. Treat extra depth as a statistical tool with a systematic price. With those habits, backyard soil becomes a clear teacher of background radiation. Without them, the container quietly writes part of the conclusion."
+    }
+  ],
+  "slug": "backyard-soil-potassium40-sample-thickness-self-absorption-saturation-audit-physics",
+  "tables": [
+    {
+      "caption": "Base-case thickness ledger for the declared invented composite backyard soil sample.",
+      "rows": [
+        [
+          "Thickness (cm)",
+          "Mass (kg)",
+          "Escape factor f",
+          "Apparent activity (Bq/kg)",
+          "Peak counts in 8 h"
+        ],
+        [
+          "1",
+          "0.057",
+          "0.967",
+          "406",
+          "1780"
+        ],
+        [
+          "2",
+          "0.115",
+          "0.935",
+          "393",
+          "3444"
+        ],
+        [
+          "3",
+          "0.172",
+          "0.905",
+          "380",
+          "4999"
+        ],
+        [
+          "5",
+          "0.287",
+          "0.849",
+          "356",
+          "7811"
+        ],
+        [
+          "8",
+          "0.459",
+          "0.772",
+          "324",
+          "11376"
+        ],
+        [
+          "12",
+          "0.689",
+          "0.685",
+          "288",
+          "15133"
+        ]
+      ],
+      "source": "Computed from diameter 7.5 cm, density 1.30 g/cm3, activity 420 Bq/kg, emission probability 0.106, detector response 0.025, mass attenuation 0.052 cm2/g and eight hours of counting."
+    },
+    {
+      "caption": "Sensitivity of the escape factor to density, attenuation coefficient and gamma energy.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Values tested",
+          "f at 2 cm",
+          "f at 5 cm",
+          "f at 10 cm"
+        ],
+        [
+          "Density (g/cm3)",
+          "0.90 / 1.30 / 1.60",
+          "0.955 / 0.935 / 0.921",
+          "0.892 / 0.849 / 0.818",
+          "0.799 / 0.727 / 0.679"
+        ],
+        [
+          "Mass attenuation (cm2/g)",
+          "0.045 / 0.052 / 0.060",
+          "0.944 / 0.935 / 0.926",
+          "0.867 / 0.849 / 0.828",
+          "0.757 / 0.727 / 0.694"
+        ],
+        [
+          "Gamma energy (keV)",
+          "46.5 / 122 / 662 / 1460.8",
+          "0.552 / 0.823 / 0.906 / 0.935",
+          "0.289 / 0.630 / 0.787 / 0.849",
+          "0.150 / 0.430 / 0.632 / 0.727"
+        ]
+      ],
+      "source": "Computed one change at a time from the declared base case; energy rows use density 1.30 g/cm3 and representative mass attenuation coefficients stated in the text."
+    }
+  ],
+  "title": "More Soil, Fewer Extra Counts: Sample Thickness, Potassium-40 Self-Absorption and Saturation in Backyard Background Radiation Audit"
+}
