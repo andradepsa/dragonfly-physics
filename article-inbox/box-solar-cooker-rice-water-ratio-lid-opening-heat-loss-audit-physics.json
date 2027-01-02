@@ -1,0 +1,344 @@
+{
+  "abstract": "The objective of this article is to audit how water ratio and lid opening affect the heating time of rice in a box solar cooker. The method is a declared invented composite calculation with a zero point three zero square metre aperture, eight hundred and fifty watts per square metre irradiance, optical efficiency of zero point five five, and a fixed two hundred grams of dry rice. Water mass varies from two hundred and fifty to six hundred grams, and each lid opening is modelled as a declared three-kelvin temperature drop near ninety degrees Celsius. The result is that each additional hundred grams of water adds about six point three minutes to the time needed to reach ninety-five degrees, while one disciplined opening adds about two point nine minutes. Four openings therefore rival the heaviest water load. Sensitivity cases show a stagnation cliff under weaker sun or higher heat loss. The conclusion is that cooks should first secure glazing, seals and insulation, then measure water and inspect rarely, because load discipline cannot rescue a cooker whose ceiling sits below the cooking target.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT102",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the pre-test and quality verification before delivery.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every heating time, energy and penalty value is fully derived in the text, tables and equations from the declared invented composite inputs, so the audit can be recomputed without additional data.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the cooker, pot and rice load are a declared invented composite model stated in the Approach section, and no real meal was cooked or measured.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a Creative Commons Attribution 4.0 International (CC BY 4.0) license."
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Absorbed power: P = eta x A x G = 0.55 x 0.30 x 850 = 140.3 W",
+    "Heat loss: Q_loss = UA x (T - T_ambient), with UA = 1.6 W per kelvin in the base case",
+    "Stagnation temperature: T_stag = T_ambient + P / UA = 28 + 140.3 / 1.6 = 115.7 degrees Celsius",
+    "Thermal capacitance: C = m_water x 4186 + m_rice x 1800 + m_pot x 900 J per kelvin",
+    "Base capacitance: C = 0.40 x 4186 + 0.20 x 1800 + 0.40 x 900 = 2394 J per kelvin",
+    "Lumped balance: C dT/dt = P - UA (T - T_ambient)",
+    "Time to target: t = (C / UA) x (-ln(1 - UA (T_target - T_ambient) / P))",
+    "Base time to 95 degrees: t = (2394 / 1.6) x 1.444 = 2163 s = 36.1 minutes",
+    "Net power at 90 degrees: P_net = 140.3 - 1.6 x 62 = 41.1 W",
+    "Lid opening penalty: delta_t = C x 3 / P_net = 2394 x 3 / 41.1 = 175 s = 2.9 minutes"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "solar box cooker",
+    "rice cooking",
+    "water ratio",
+    "lid opening",
+    "heat loss",
+    "thermal efficiency"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:45:14Z",
+  "references": [
+    {
+      "authors": "Mullick, S. C.; Kandpal, T. C.; Kumar, S.",
+      "database": "europe pmc",
+      "source": "Solar Energy",
+      "source_site": "https://doi.org/",
+      "title": "Testing of box-type solar cooker: second figure of merit F2 and its variation with load and number of pots",
+      "url": "https://doi.org/10.1016/s0038-092x(96)00116-8",
+      "year": 1996
+    },
+    {
+      "authors": "Grupp, M.; Montagne, P.; Wackernagel, M.",
+      "database": "europe pmc",
+      "source": "Solar Energy",
+      "source_site": "https://doi.org/",
+      "title": "A novel advanced box-type solar cooker",
+      "url": "https://doi.org/10.1016/0038-092x(91)90041-t",
+      "year": 1991
+    },
+    {
+      "authors": "Wassie, H. M.; Getie, M. Z.; Alem, M. S.; Kotu, T. B.; Salehdress, Z. M.",
+      "database": "europe pmc",
+      "source": "Heliyon",
+      "source_site": "https://doi.org/",
+      "title": "Experimental investigation of the effect of reflectors on thermal performance of box type solar cooker",
+      "url": "https://doi.org/10.1016/j.heliyon.2022.e12324",
+      "year": 2022
+    },
+    {
+      "authors": "Koshti, B.; Dev, R.; Bharti, A.; Narayan, A.",
+      "database": "europe pmc",
+      "source": "Environmental Science and Pollution Research",
+      "source_site": "https://doi.org/",
+      "title": "Experimental investigation and performance analysis of box-type standard solar cooker with an inclined cover (BTSCIC)",
+      "url": "https://doi.org/10.1007/s11356-023-30120-8",
+      "year": 2023
+    },
+    {
+      "authors": "Bhavani, S.; Nandini, K.; Muthucumaraswamy, R.; Chithambaram, V.; Shanmugan, S.",
+      "database": "europe pmc",
+      "source": "Environmental Science and Pollution Research",
+      "source_site": "https://doi.org/",
+      "title": "Precise Fourier series and fuzzification method analysis of standardized thermal energy of solar box cooker performance: economic and environmental studies",
+      "url": "https://doi.org/10.1007/s11356-023-27531-y",
+      "year": 2023
+    },
+    {
+      "authors": "Bhavani, S.; Shanmugan, S.; Chithambaram, V.; Essa, F. A. E.; Kabeel, A. E.; Selvaraju, P.",
+      "database": "europe pmc",
+      "source": "Environmental Science and Pollution Research",
+      "source_site": "https://doi.org/",
+      "title": "Simulation study on thermal performance of a solar box cooker using nanocomposite for natural food invention",
+      "url": "https://doi.org/10.1007/s11356-021-14194-w",
+      "year": 2021
+    },
+    {
+      "authors": "Kumar, A.; Saxena, A.; Pandey, S. D.; Gupta, A.",
+      "database": "europe pmc",
+      "source": "Environmental Science and Pollution Research",
+      "source_site": "https://doi.org/",
+      "title": "Cooking performance assessment of a phase change material integrated hot box cooker",
+      "url": "https://doi.org/10.1007/s11356-023-25340-x",
+      "year": 2024
+    },
+    {
+      "authors": "Ebersviller, S. M.; Jetter, J. J.",
+      "database": "europe pmc",
+      "source": "Solar Energy",
+      "source_site": "https://doi.org/",
+      "title": "Evaluation of performance of household solar cookers",
+      "url": "https://doi.org/10.1016/j.solener.2020.07.056",
+      "year": 2020
+    },
+    {
+      "authors": "Anilkumar, B. C.; Maniyeri, R.; Anish, S.",
+      "database": "europe pmc",
+      "source": "Environmental Science and Pollution Research",
+      "source_site": "https://doi.org/",
+      "title": "Design, fabrication and performance assessment of a solar cooker with optimum composition of heat storage materials",
+      "url": "https://doi.org/10.1007/s11356-020-11024-3",
+      "year": 2021
+    },
+    {
+      "authors": "Dev, A.; Amatya, S.; Dumre, Y.; Shah, M.; Baral, B.",
+      "database": "europe pmc",
+      "source": "Heliyon",
+      "source_site": "https://doi.org/",
+      "title": "Exploring aluminum as a solid thermal storage medium for solar cooking application: An experimental investigation coupled with numerical modeling using OpenFOAM",
+      "url": "https://doi.org/10.1016/j.heliyon.2024.e39855",
+      "year": 2024
+    },
+    {
+      "authors": "Khatri, R.; Goyal, R.; Sharma, R. K.",
+      "database": "europe pmc",
+      "source": "F1000Research",
+      "source_site": "https://doi.org/",
+      "title": "Analysis of energy storage materials for developments in solar cookers",
+      "url": "https://doi.org/10.12688/f1000research.126864.2",
+      "year": 2022
+    },
+    {
+      "authors": "Prabu, A. S.; Chithambaram, V.; Shanmugan, S.; Cavaliere, P.; Gorjian, S.; Aissa, A.; Mourad, A.; Pardhasaradhi, P.; Muthucumaraswamy, R.; Essa, F. A. E.; Elsheikh, A. H.",
+      "database": "europe pmc",
+      "source": "Environmental Science and Pollution Research",
+      "source_site": "https://doi.org/",
+      "title": "The performance enhancement of solar cooker integrated with photovoltaic module and evacuated tubes using ZnO/Acalypha Indica leaf extract: response surface study analysis",
+      "url": "https://doi.org/10.1007/s11356-022-23126-1",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A box solar cooker cooking rice in a backyard looks disarmingly simple. Sunlight enters through a glazed lid, a dark pot absorbs it, and the water slowly warms. Yet two cooks using the same box on the same clear noon can report very different waiting times. One adds only enough water to cover the grain. The other fills the pot generously, lifts the lid several times to check progress, and wonders why the rice is late. This article audits that difference with declared numbers rather than anecdotes. The load inside the pot, not only the box around it, sets the clock.\n\nThe point is old in the solar cooking literature, even when it is not the headline. Testing of box-type cookers has long treated load size and number of pots as variables that change the measured figure of merit, not as incidental details [1]. Advanced box designs likewise tried to improve the enclosure while keeping the cooking load realistic [2]. More recent experiments still vary reflectors, covers and storage materials, and each change interacts with the mass being heated [3][4]. A heavier water load can therefore mask a better box, while a lighter load can flatter a mediocre one. Separating load effects from enclosure effects is the first task of any honest comparison.\n\nRice makes the separation unusually visible. Unlike a litre of test water, rice needs enough water to hydrate and gelatinise the grain, but every extra hundred grams must also be heated through the same temperature rise. Water has a high specific heat capacity, so the penalty is not trivial. At the same time, too little water risks a dry, scorched bottom layer before the top grains soften. The practical question is therefore not whether extra water costs time. It plainly does. The question is how many minutes each increment costs, and how that cost compares with the cost of opening the lid to look.\n\nLid opening is the second, quieter penalty. Each inspection releases hot air and steam, cools the pot surface, and forces the cooker to replace the lost energy at exactly the stage when net heating power is smallest. Near ninety degrees Celsius, most absorbed sunlight is already balancing heat loss through the box walls and glazing. Only a modest surplus remains to reheat the load. A temperature drop that looks small on a thermometer can thus cost several minutes. Curiosity, repeated four times, can rival the effect of a much larger water load. That comparison is rarely made explicit in household advice.\n\nThe contribution of this article is a new framework that puts both penalties on one minute scale. A declared invented composite cooker, pot and rice load are defined in full, with no claim that any real meal was cooked or measured. The water mass is then varied from two hundred and fifty to six hundred grams for a fixed two hundred grams of dry rice. Separately, a declared three-kelvin drop per lid opening is converted into reheating time at the net power available near cooking temperature. Sensitivity cases vary irradiance, heat loss and optical efficiency, because a penalty quoted only for perfect noon sun would mislead.\n\nThree questions organise the audit. First, how long does the declared cooker need to bring each water load to seventy and to ninety-five degrees Celsius? Second, how many minutes does one lid opening cost, and how does that compare with adding one hundred grams of water? Third, under weaker sun or a leakier box, does the ranking of these penalties survive, or does the cooker approach a threshold where near-boiling becomes impractical? The answers are deliberately narrow. They concern one invented composite scenario, stated completely enough that any reader can recompute every number and disagree with the inputs rather than with hidden arithmetic.\n\nThe catalogue variant behind this audit is the familiar foil-lined box cooking rice in a yard. Aluminium foil reflectors are cheap, replaceable and easy to angle toward the sun. Their promise is also easy to oversell, because a brighter box still heats whatever mass the cook puts inside it. Reflector experiments confirm real gains in thermal performance for box cookers [3]. Those gains, however, are usually reported for a specified test load. A household that doubles the water and checks the pot four times may spend the entire reflector gain without noticing. Pricing household habits against hardware gains is therefore a practical, not merely academic, exercise.\n\nThere is also a fairness issue in comparing cookers between households, schools and field trials. A design tested with a small water load will appear faster than a better design tested with a generous rice load. Standardised cooking power was developed partly to prevent exactly this confusion [1]. Yet standardisation can hide the decisions that real cooks actually control. Nobody chooses the irradiance at noon, and few can rebuild a leaky box before lunch. Almost everybody chooses how much water to add and how often to lift the lid. This article therefore treats those two choices as engineering variables with measurable minute costs."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The thermal behaviour of a box solar cooker can be reduced, at first order, to a balance between absorbed sunlight and heat loss. Absorbed power depends on aperture area, incident irradiance and an optical efficiency that bundles glazing transmittance, absorber absorptance and reflector gains. Heat loss grows with the temperature difference between the load and the ambient air. It is commonly lumped into an overall loss coefficient multiplied by area, written here as a single conductance in watts per kelvin. Standardised thermal energy analyses of solar box cookers use exactly this kind of balance to compare designs on common terms [5]. The simplification hides spatial gradients, but it preserves the competition that decides cooking time.\n\nWhen absorbed power equals heat loss, the temperature stops rising. That equilibrium is the stagnation temperature, and it sets a ceiling that no waiting can cross under fixed conditions. Simulation studies of box cookers show how strongly this ceiling depends on materials, insulation and absorber treatment [6]. For rice, the ceiling matters more than the initial heating rate. A cooker that warms quickly to seventy degrees but stagnates at eighty-six will gelatinise starch slowly and never approach a boil. A slower cooker with a higher ceiling may finish sooner in any practical sense. Heating curves must therefore be read against their asymptote, not only against their early slope.\n\nThe load enters through its thermal capacitance, the product of mass and specific heat capacity summed over water, grain and pot. Doubling the water does not double the total capacitance, because the pot and rice contribute a fixed share. Still, water dominates the sum in any realistic rice load. Its specific heat capacity, about four thousand one hundred and eighty-six joules per kilogram per kelvin, is roughly twice that of dry grain and more than four times that of aluminium. This is why test protocols specify water loads so carefully, and why the second figure of merit was examined as a function of load and pot number [1]. Capacitance converts power into patience.\n\nWith constant absorbed power and a linear loss term, the temperature follows an exponential approach to stagnation. The time constant is capacitance divided by loss conductance. A larger load stretches the time constant in direct proportion, while a leakier box shortens it even as it lowers the ceiling. This double role of the loss coefficient explains a common confusion. Better insulation slows the exponential approach in a formal sense, yet raises the final temperature so much that useful thresholds are reached earlier. Phase change materials exploit a related idea, storing heat near a chosen temperature to sustain cooking through fluctuations [7]. The present audit keeps the load sensible only, so that water mass effects remain transparent.\n\nHousehold solar cooker evaluations warn against judging by a single temperature reading [8]. Cooking power depends on the temperature difference at which it is delivered, and standardised comparisons therefore report power across a range of differences. The same warning applies here. At thirty degrees above ambient, the declared cooker below retains most of its absorbed power as net heating. At sixty degrees above ambient, more than two thirds is already leaking away. Any extra energy demanded late in the process, whether from extra water or from reheating after an inspection, is bought at the expensive end of the curve. Timing penalties are thus not linear in energy alone; they depend on when the energy must be supplied.\n\nRice adds a food-side threshold structure on top of the physics. Starch granules absorb water and gelatinise over a temperature range rather than at one sharp point, with the exact range depending on variety and prior treatment. This article therefore uses operational thresholds instead of pretending to a universal cooking temperature. Seventy degrees Celsius marks entry into a zone where gelatinisation can proceed at a meaningful rate in the declared scenario. Ninety-five degrees marks a near-boiling state where cooking is rapid and evaporation losses also grow. Neither threshold guarantees a finished texture. They are audit markers that let water ratio and lid opening be compared without claiming culinary authority over every rice variety.\n\nEvaporation is the third energy channel, distinct from conduction through the box. Converting liquid water to steam costs about two thousand two hundred and sixty kilojoules per kilogram at boiling point. Ten grams of steam therefore carry away roughly twenty-three kilojoules, comparable to heating the whole base load by nine kelvin. A well-fitted lid returns most vapour as condensate, but an opened or ajar lid exports it. This is why a brief inspection can cost more than the sensible cooling of the pot surface suggests. The audit treats the declared three-kelvin drop as the total sensible equivalent of one opening, and then examines additional steam loss as a separate, clearly labelled scenario.\n\nOptical efficiency and irradiance set the income side of the budget. Reflectors raise effective aperture, inclined covers change incidence and loss area, and absorber coatings change absorptance, as recent box cooker experiments demonstrate in different ways [3][4]. None of these improvements abolishes the load penalty. They raise absorbed power, which shortens every heating time and also raises the stagnation ceiling. The interaction is nonlinear near the ceiling: a modest power increase can turn an almost unreachable ninety-five degrees into a routine target. Sensitivity analysis is therefore not decoration. It shows whether advice derived at strong noon sun survives a hazier sky or a poorer seal around the glazing.\n\nFinally, the lumped model has known limits that should be stated before any numbers appear. The pot, water and grain are treated as one temperature, although real rice develops gradients, especially before convection mixes the water. Irradiance and ambient temperature are held constant, although a real noon drifts. The loss conductance is constant, although radiative loss grows faster than linearly at high temperature. Specific heat capacities are fixed at round declared values. These simplifications are acceptable for comparing penalties inside one scenario, because each variant shares the same simplifications. They would not be acceptable for predicting the minute a particular family's lunch is ready, and no such prediction is offered.\n\nRadiative exchange complicates the linear loss picture in a way that favours the present audit's caution. The hot pot radiates toward the glazing, and the glazing radiates toward the sky, with fluxes growing as the fourth power of absolute temperature. A selective absorber coating suppresses emission while keeping solar absorptance high. Ordinary black paint, by contrast, absorbs and emits generously at the same time. Lumping radiation into a constant conductance therefore understates loss growth at the highest temperatures. The stagnation ceilings computed here are, if anything, slightly optimistic. That bias strengthens the cliff warning, because a real box may fall short of ninety-five degrees a little earlier than the linear model suggests.\n\nThermal mass outside the pot plays a double role that storage research makes explicit. A heavy absorber plate or added storage material slows the first warming, because sunlight must heat the store as well as the food. Later, the same store releases heat during cloud passages and after the sun weakens. Energy storage materials for solar cookers are reviewed precisely for this smoothing effect [7]. In the present audit, extra water behaves like accidental storage without the benefit of a designed release temperature. It absorbs energy throughout heating and returns it only as hotter rice. Distinguishing useful storage from mere load is another reason to price water by the hundred grams."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite calculation, and every step is stated so that the analysis can be repeated from this section alone. The sample is not a measured cooker and no data were collected from a real backyard, kitchen or laboratory. Instead, one composite scenario is fixed by criteria chosen to be ordinary rather than optimal. The aperture area is zero point three zero square metres. Incident irradiance in the base case is eight hundred and fifty watts per square metre. Optical efficiency is zero point five five, giving an absorbed power of about one hundred and forty watts. Ambient temperature is twenty-eight degrees Celsius, and the load starts at ambient temperature.\n\nThe loss conductance of the base box is one point six watts per kelvin. This single source term represents conduction through insulation, convection and radiation from the glazing, and leakage around seals, lumped into one linear coefficient. It implies a stagnation temperature near one hundred and sixteen degrees Celsius under base sun. That ceiling is plausible for a decent glazed box without concentrating reflectors, and it is deliberately not heroic. Design and fabrication studies of solar cookers with heat storage show how widely realised performance spreads around such nominal values [9]. The audit therefore treats the base case as a reference, then varies the loss conductance in both directions.\n\nThe pot is declared as zero point four zero kilograms of aluminium, with specific heat capacity nine hundred joules per kilogram per kelvin. Dry rice mass is fixed at zero point two zero kilograms, with a declared specific heat capacity of one thousand eight hundred joules per kilogram per kelvin. Water mass is the first experimental variable in the model, taking values of zero point two five, zero point three zero, zero point four zero, zero point five zero and zero point six zero kilograms. The base load uses zero point four zero kilograms of water, a water-to-rice mass ratio of two to one. Water specific heat capacity is four thousand one hundred and eighty-six joules per kilogram per kelvin throughout.\n\nSelection of thresholds follows the operational criteria set out in the theoretical background. For each water mass, the protocol computes thermal capacitance, sensible energy needed to reach ninety-five degrees, and time to reach seventy and ninety-five degrees. The governing procedure is the exponential solution of the lumped balance, not a numerical simulation with hidden time steps. Because the solution is closed form, each reported time can be checked with a hand calculator from the stated inputs. Solid thermal storage studies use far richer models, including computational fluid dynamics, for questions about internal gradients [10]. Here the simpler model is chosen precisely because the comparison, not the gradient, is the object.\n\nLid opening is modelled as a declared temperature drop of three kelvin applied to the whole load near ninety degrees Celsius. This is a scenario assumption, not a measurement, and it is labelled as such wherever it is used. The reheating time is the lost sensible energy divided by net power at ninety degrees, where net power is absorbed power minus loss at that temperature. Four openings are also accumulated, assuming each inspection repeats the same drop after recovery. A separate steam scenario converts five, ten and twenty grams of escaped steam into energy through the latent heat, then into minutes at the same net power. Keeping the two scenarios separate avoids double counting.\n\nSensitivity analysis varies one input at a time from the base load. Irradiance takes six hundred and fifty, seven hundred and fifty, eight hundred and fifty and nine hundred and fifty watts per square metre. Loss conductance takes one point two, one point six, two point zero and two point four watts per kelvin. Optical efficiency takes zero point four five, zero point five five and zero point six five. In each case the review of results records stagnation temperature and time to ninety-five degrees, or records that the threshold is unreachable. This one-at-a-time protocol cannot capture correlations, such as wind raising loss while haze cuts irradiance. It can show which single deterioration breaks the cooking plan first.\n\nComparison rules are fixed before results are read. A penalty is expressed in minutes added to the base time to ninety-five degrees, so water, lid and weather effects share one scale. The reference increment for water is one hundred grams, a quantity a cook can judge by eye. The reference event for inspection is one three-kelvin opening. Efficiency is reported as sensible energy stored in the load divided by solar energy incident on the aperture during heating. Rounding is to one decimal place for minutes and temperatures, and to three significant figures for energies. Small differences below half a minute are treated as ties, not as discoveries.\n\nSource selection for the literature followed the same discipline. References were required to concern solar cookers, box cookers, hot box cooking performance or thermal storage for solar cooking, and each was verified in a bibliographic database before inclusion. Classic load-testing work anchors the method, while recent reflector, cover and storage experiments bound the plausible performance range [1][3][4]. No reference is used as evidence that the invented composite cooker exists. The literature supplies mechanisms, ranges and warnings; the arithmetic supplies the audit. That division of labour is the protocol's main safeguard against borrowing authority that the scenario has not earned.\n\nTwo alternative models were considered and set aside for stated reasons. A full numerical model with temperature-dependent properties would add precision without changing the comparison, while making hand checking harder. A purely empirical model would need measured heating curves that this invented composite scenario does not possess. The closed-form lumped model was therefore selected because every output traces to a visible input. Where the literature offered ranges, the base case was placed inside the range rather than at its flattering edge [5][8]. Sensitivity cases then cover the edges. This procedure privileges auditability over realism in detail, and the limitation is declared rather than disguised.\n\nInternal consistency checks were applied before any result was accepted. Capacitance sums were recomputed from masses and specific heats. Stagnation temperatures were checked against absorbed power divided by loss conductance. Heating times were checked at both thresholds for monotonic behaviour as water mass increased. The lid penalty was checked dimensionally, as energy divided by power giving time. Steam conversions were checked against the latent heat of vaporisation. Any value that failed a check was recomputed from the equations, not adjusted by hand. The tables report the checked values, rounded only at the final step."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the scale of the base cooker. An aperture of zero point three zero square metres under eight hundred and fifty watts per square metre receives two hundred and fifty-five watts of sunlight. At an optical efficiency of zero point five five, about one hundred and forty watts are absorbed. Against a loss conductance of one point six watts per kelvin, the stagnation temperature is one hundred and fifteen point seven degrees Celsius. The base load, with four hundred grams of water, has a thermal capacitance of two thousand three hundred and ninety-four joules per kelvin. It reaches seventy degrees in sixteen point three minutes and ninety-five degrees in thirty-six point one minutes. Those two times frame everything that follows.\n\nThe water-ratio result is strikingly regular. With two hundred and fifty grams of water, the load reaches ninety-five degrees in twenty-six point six minutes. Three hundred grams need twenty-nine point seven minutes, four hundred grams thirty-six point one, five hundred grams forty-two point four, and six hundred grams forty-eight point seven minutes. Each additional hundred grams of water therefore costs about six point three minutes at the near-boiling threshold. The finding is almost linear because capacitance grows linearly with water mass while absorbed power and loss conductance stay fixed. Evidence of this regularity matters for advice: the penalty can be quoted per hundred grams without a table, at least inside this scenario.\n\nAt the seventy-degree threshold the same increments cost less, about two point nine minutes per hundred grams. The difference between thresholds demonstrates the expensive-end effect described earlier. Energy supplied early, while the box is still cool, leaks away slowly. Energy supplied late must fight a loss stream that already consumes most of the absorbed power. Extra water is heated through the whole range, so its true cost is an average over cheap early degrees and expensive late degrees. A cook who only watches the first warming, when the pot feels encouragingly hot, will underestimate the final delay. The last twenty-five degrees take longer than the first forty-two.\n\nSensible energy tells the same story in kilojoules. Heating the base load from twenty-eight to ninety-five degrees stores about one hundred and sixty kilojoules. The lightest load stores one hundred and eighteen kilojoules, and the heaviest two hundred and seventeen kilojoules. During the thirty-six minutes of base heating, about five hundred and fifty-two kilojoules fall on the aperture. The ratio of stored sensible energy to incident solar energy is therefore about twenty-nine percent. Absorbed energy over the same interval is about three hundred and three kilojoules, so roughly one hundred and forty-three kilojoules leak away during heating. The box is not wasteful in an absolute sense; it is simply slow, and slowness itself creates time for loss.\n\nThe lid-opening result is smaller per event but easier to repeat. At ninety degrees, heat loss is about ninety-nine watts, leaving net heating power near forty-one watts. A three-kelvin drop of the base load removes about seven point two kilojoules. Replacing that energy at forty-one watts takes about two point nine minutes. One inspection thus costs a little less than half the penalty of one hundred extra grams of water. Two inspections roughly equal it. Four inspections add about eleven point seven minutes, pushing the base time to ninety-five degrees from thirty-six to about forty-eight minutes. That is the same finishing time as the heaviest water load with the lid kept shut.\n\nSteam loss can overturn that ranking if the lid fits poorly. Five grams of escaped steam carry about eleven point three kilojoules, worth roughly four point six minutes at the same net power. Ten grams cost about nine point two minutes, and twenty grams about eighteen minutes. These figures are scenario conversions, not measurements, but they show why a warped lid or a habit of leaving the pot ajar is so damaging. The declared three-kelvin drop already assumes a fairly disciplined twenty-second inspection. A cook who stirs slowly, tastes, and discusses the rice over the open pot is in the steam scenario, not the disciplined one. The audit's separation of the two cases is what makes that judgement visible.\n\nSensitivity to irradiance is the sharpest result in the audit. At nine hundred and fifty watts per square metre, the base load reaches ninety-five degrees in twenty-eight point seven minutes, with stagnation near one hundred and twenty-six degrees. At seven hundred and fifty, the time stretches to fifty point two minutes. At six hundred and fifty, stagnation falls to ninety-five point zero degrees, and the threshold is approached only after about one hundred and ninety-one minutes in the idealised constant-sun model. In practice the sun would move and the attempt would fail. The finding demonstrates a cliff, not a slope: near the stagnation ceiling, small losses of irradiance produce enormous delays. Reflector and cover improvements matter most exactly because they move the cooker away from this cliff [3][4].\n\nLoss conductance produces a similar cliff from the other side. Improving the box from one point six to one point two watts per kelvin cuts the time to ninety-five degrees from thirty-six point one to twenty-eight point three minutes. Worsening it to two point zero stretches the time to sixty-two point one minutes. At two point four watts per kelvin, stagnation is eighty-six point four degrees and ninety-five is unreachable, although seventy degrees is still reached in about twenty-one minutes. Such a cooker could gelatinise rice slowly but could never give a near-boiling finish. Storage-integrated designs address this weakness by banking heat, at the cost of extra mass and complexity [7][11]. The present results show why that trade can be worth making in a leaky box and unnecessary in a tight one.\n\nOptical efficiency acts like irradiance, because both scale absorbed power. Dropping efficiency from zero point five five to zero point four five, as a dusty or degraded glazing might, stretches the base time to sixty-seven point nine minutes. Raising it to zero point six five shortens the time to twenty-six point zero minutes. The asymmetry is instructive. Losing a tenth of efficiency costs about thirty-two minutes, while gaining a tenth saves only about ten. Near a ceiling, deterioration is punished more than improvement is rewarded. Hybrid enhancements that add photovoltaic assistance or evacuated tubes attack the same margin from the supply side [12]. For a simple box, cleaning the glazing and renewing a dark absorber coating may be the cheapest minutes available.\n\nComparing penalties across all cases gives a practical hierarchy. Under base sun, one hundred grams of water cost six point three minutes, one disciplined opening costs two point nine, and ten grams of steam cost nine point two. Weather and box quality, however, can each cost tens of minutes or make the target unreachable. The evidence therefore supports a two-level rule. First, secure the ceiling: clean glazing, sound seals, adequate insulation and the strongest available sun. Second, manage the load: measure water instead of flooding the pot, and inspect rarely and briefly. Reversing the order, fussing over grams while cooking under haze in a leaky box, optimises the small term and ignores the cliff.\n\nThe results also clarify what extra water buys. In the model it buys only delay, because texture, scorching and absorption completeness are outside the thermal balance. In a real pot, extra water can prevent a dry bottom layer, compensate for evaporation, and forgive uneven heating. The audit does not recommend the lightest load; it prices the insurance. Six minutes per hundred grams is a price many cooks would gladly pay for reliability under strong sun. Under weak sun near the cliff, the same insurance may decide whether ninety-five degrees is reached at all. Context, supplied by the sensitivity table, is what turns a penalty into a decision.\n\nLimitations qualify every minute quoted. Constant irradiance flatters long heating times, because a real cooker must be re-aimed or accept falling incidence. The lumped temperature hides the cooler top layer of rice that determines doneness. The three-kelvin opening drop is declared, not measured, and a heavy lid or a sheltered pot would change it. Specific heat of the grain rises as it hydrates, which the fixed value ignores. None of these limits reverses the hierarchy found here, because each variant shares them. They do mean the numbers are audit comparisons inside an invented composite scenario, not promises about any particular lunch.\n\nThe pot itself deserves a brief comparison, because cooks often blame a heavy pot for slow solar cooking. In the base load the aluminium pot contributes three hundred and sixty joules per kelvin, about fifteen percent of total capacitance. Doubling the pot mass would add the same capacitance as roughly eighty-six grams of water. That is a real but secondary penalty, worth about five minutes at the ninety-five-degree threshold. A thinner pot saves less time than measuring the water carefully. It may also scorch rice more readily by spreading heat unevenly. The evidence again ranks habits above hardware tweaks, at least within the ranges a household can change cheaply.\n\nPreheating the water is the mirror image of the lid penalty. If the four hundred grams of water entered the pot at fifty degrees instead of twenty-eight, the load would start with about thirty-seven kilojoules already stored. At the net powers of the early heating stage, that head start is worth roughly six to eight minutes. It equals the cost of one hundred grams of extra water, which suggests a combined strategy. A cook who wants generous water for texture can pay for it in advance with warm water from a separate solar bottle. The audit does not model that bottle, but the minute scale shows why the exchange is fair.\n\nResting time after heating also interacts with the thresholds used here. Rice removed from the box at ninety-five degrees continues to absorb water while the pot cools slowly. A load that reaches ninety-five and rests for fifteen minutes may finish better than one held near boiling with repeated stirring. Each stir, however, is another lid opening with its reheating cost. The cheapest finishing strategy in this scenario is therefore a single late check, then a closed rest. That advice follows directly from the penalty arithmetic. It also matches the logic of storage-integrated cookers, which use retained heat rather than fresh input to complete cooking [7].\n\nThe observations that would falsify or revise these findings are easy to state. Measured lid-opening drops much smaller than three kelvin would shrink the inspection penalty proportionally. A measured loss conductance far below one point six watts per kelvin would move the cliff to weaker sun. Strong internal gradients would make the top layer of rice lag the lumped temperature, lengthening real finishing times. None of these revisions would change the method, because each enters through a declared input. That is the advantage of an audit built on stated numbers. Disagreement can be located, priced and tested, instead of dissolving into competing anecdotes about whose cooker felt faster."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit how water ratio and lid opening divide the waiting time of a box solar cooker cooking rice. The declared invented composite scenario gives a clear answer under base conditions. Each additional hundred grams of water adds about six point three minutes to the time needed to reach ninety-five degrees Celsius. One disciplined lid opening, modelled as a three-kelvin drop near ninety degrees, adds about two point nine minutes. Four openings therefore cost as much as moving from the base water load to the heaviest load tested. Steam escaping through a poor lid can cost more than either penalty.\n\nThe wider conclusion concerns thresholds rather than increments. When irradiance falls or loss conductance rises, the stagnation ceiling approaches the cooking target and delays grow nonlinearly. At six hundred and fifty watts per square metre the base cooker barely stagnates at ninety-five degrees. With a loss conductance of two point four watts per kelvin it cannot reach ninety-five at all. Load discipline cannot rescue a cooker on the wrong side of that cliff, which is why load-aware testing has mattered since the earliest figure-of-merit work [1]. Household evaluations that report cooking power across temperature differences capture the same warning in standardised form [8].\n\nFor practice, the audit supports measuring water, keeping the lid shut, and spending effort first on glazing, seals and insulation. Extra water remains cheap insurance under strong sun, at roughly six minutes per hundred grams. It becomes expensive insurance near the ceiling, where the same grams may decide success or failure. Future work could measure actual lid-opening drops and steam loss for named cooker designs, replacing the declared scenarios used here. Until then, the contribution of this article is a transparent minute scale on which water, curiosity and weather can be compared without pretending that an invented composite meal was ever cooked.\n\nThe minute scale also gives reflector and cover improvements a household interpretation. A reflector that raises absorbed power by ten percent saves roughly five minutes in the base case. That saving is real, and reflector experiments show such gains are attainable [3]. Yet the same five minutes can be surrendered by adding eighty grams of water or opening the lid twice. Hardware and habit are therefore substitutes at the margin, and the cheaper one should be bought first. For most households, a measuring cup and patience cost less than new foil, glazing or insulation. The audit's hierarchy simply makes that everyday intuition quantitative.\n\nFinally, the declared nature of the scenario should be remembered when quoting its numbers. Six point three minutes per hundred grams is a property of this composite cooker, this pot and this noon sun. Another box will have another coefficient, and the equations show how to compute it. What transfers generally is the structure: capacitance prices water, net power prices curiosity, and the stagnation ceiling decides whether either price can be paid at all. A cooker audit that keeps those three ideas separate will not be fooled by a fast first warming or a generous pot. It will ask, in order, how high the ceiling is, how heavy the load is, and how often the lid was lifted.\n\nA last implication concerns how solar cooking success should be reported at home and in field trials. A single finishing time, quoted without water mass, lid openings, irradiance or loss condition, carries almost no transferable information. Reporting those four quantities would let households compare boxes fairly and let researchers separate design quality from cooking habit. Standardised evaluation already moves in that direction for household cookers [8]. The present audit adds the two household variables that standards usually fix. Once they are reported, a slow lunch becomes diagnosable: heavy load, frequent inspection, weak sun, leaky box, or some priced combination of all four."
+    }
+  ],
+  "slug": "box-solar-cooker-rice-water-ratio-lid-opening-heat-loss-audit-physics",
+  "tables": [
+    {
+      "caption": "Declared invented composite inputs for the box solar cooker rice audit.",
+      "rows": [
+        [
+          "Quantity",
+          "Declared value"
+        ],
+        [
+          "Aperture area",
+          "0.30 square metres"
+        ],
+        [
+          "Base irradiance",
+          "850 W per square metre"
+        ],
+        [
+          "Optical efficiency",
+          "0.55"
+        ],
+        [
+          "Absorbed power, base case",
+          "140.3 W"
+        ],
+        [
+          "Loss conductance, base case",
+          "1.6 W per kelvin"
+        ],
+        [
+          "Ambient and initial temperature",
+          "28 degrees Celsius"
+        ],
+        [
+          "Dry rice mass",
+          "0.20 kg"
+        ],
+        [
+          "Aluminium pot mass",
+          "0.40 kg"
+        ],
+        [
+          "Water mass varied",
+          "0.25, 0.30, 0.40, 0.50 and 0.60 kg"
+        ],
+        [
+          "Lid opening scenario",
+          "Declared 3 kelvin drop near 90 degrees Celsius"
+        ]
+      ],
+      "source": "Author-declared invented composite inputs stated in the Approach section; no real cooker, meal or measurement was used."
+    },
+    {
+      "caption": "Heating time and lid-opening penalty by water mass for fixed dry rice mass.",
+      "rows": [
+        [
+          "Water mass (kg)",
+          "Capacitance (J/K)",
+          "Time to 70 C (min)",
+          "Time to 95 C (min)",
+          "Sensible energy to 95 C (kJ)",
+          "One lid opening (min)"
+        ],
+        [
+          "0.25",
+          "1766",
+          "12.0",
+          "26.6",
+          "118.4",
+          "2.2"
+        ],
+        [
+          "0.30",
+          "1976",
+          "13.4",
+          "29.7",
+          "132.4",
+          "2.4"
+        ],
+        [
+          "0.40",
+          "2394",
+          "16.3",
+          "36.1",
+          "160.4",
+          "2.9"
+        ],
+        [
+          "0.50",
+          "2813",
+          "19.1",
+          "42.4",
+          "188.5",
+          "3.4"
+        ],
+        [
+          "0.60",
+          "3232",
+          "22.0",
+          "48.7",
+          "216.5",
+          "3.9"
+        ]
+      ],
+      "source": "Author calculation from the declared invented composite inputs in the Approach section; lumped exponential model."
+    },
+    {
+      "caption": "Sensitivity of stagnation temperature and time to 95 degrees Celsius, one input varied at a time.",
+      "rows": [
+        [
+          "Variation",
+          "Stagnation temperature (C)",
+          "Time to 95 C (min)"
+        ],
+        [
+          "Base case",
+          "115.7",
+          "36.1"
+        ],
+        [
+          "Irradiance 650 W per square metre",
+          "95.0",
+          "191.3"
+        ],
+        [
+          "Irradiance 750 W per square metre",
+          "105.3",
+          "50.2"
+        ],
+        [
+          "Irradiance 950 W per square metre",
+          "126.0",
+          "28.7"
+        ],
+        [
+          "Loss conductance 1.2 W per kelvin",
+          "144.9",
+          "28.3"
+        ],
+        [
+          "Loss conductance 2.0 W per kelvin",
+          "98.1",
+          "62.1"
+        ],
+        [
+          "Loss conductance 2.4 W per kelvin",
+          "86.4",
+          "Unreachable"
+        ],
+        [
+          "Optical efficiency 0.45",
+          "99.7",
+          "67.9"
+        ],
+        [
+          "Optical efficiency 0.65",
+          "131.6",
+          "26.0"
+        ],
+        [
+          "Four lid openings, base case",
+          "115.7",
+          "47.8"
+        ]
+      ],
+      "source": "Author calculation from the declared invented composite inputs in the Approach section; base water mass 0.40 kg."
+    }
+  ],
+  "title": "More Water, Later Rice: A Water-Ratio and Lid-Opening Heat-Loss Audit of a Box Solar Cooker"
+}
