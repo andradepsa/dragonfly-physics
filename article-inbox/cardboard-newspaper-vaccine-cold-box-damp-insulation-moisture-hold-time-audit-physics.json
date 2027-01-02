@@ -1,0 +1,322 @@
+{
+  "abstract": "The objective of this article is to quantify how damp insulation shortens the hold time of a cardboard and newspaper vaccine cold box on a long road journey. The method is a declared invented composite audit that divides usable latent energy from four kilograms of ice by wall heat leak, comparing dry, light, moderate and soaked paper states under fixed ambient conditions. The result is a fall in hold time from about 11.3 hours when dry to 8.6, 6.3 and 4.1 hours as dampness increases, with conductivity rise causing most of the loss and thickness matting adding a further penalty. The conclusion is that keeping paper dry, sealing it in plastic and adding a dry outer layer protect the journey margin far more effectively than adding extra ice to a wet wall, because dryness preserves the resistance of the whole wall while extra ice only adds a consumable reserve that melts faster through damp paper during the same journey.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT102",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the pre-test and quality verification before delivery.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every heat leak and hold time value is fully derived in the text, tables and equations from the declared invented composite inputs, so the audit can be recomputed without additional data.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the box, vaccine load, damp states and road journey are a declared invented composite model stated in the Approach section, and no real measurement was made.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a Creative Commons Attribution 4.0 International (CC BY 4.0) license."
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Heat leak: Q = k x A x deltaT / d, with A = 0.83 m2 and deltaT = 27 K",
+    "Usable latent energy: E = 4 kg x 334 kJ/kg x 0.85 = 1135.6 kJ",
+    "Hold time: t = E / Q",
+    "Dry state: Q = 0.050 x 0.83 x 27 / 0.040 = 28.0 W; t = 11.3 h",
+    "Light damp combined: Q = 0.0625 x 0.83 x 27 / 0.038 = 36.9 W; t = 8.6 h",
+    "Moderate damp combined: Q = 0.080 x 0.83 x 27 / 0.036 = 49.8 W; t = 6.3 h",
+    "Soaked combined: Q = 0.110 x 0.83 x 27 / 0.032 = 77.0 W; t = 4.1 h",
+    "Maximum leak for nine hour margin: Qmax = 1135.6 kJ / 32400 s = 35.0 W",
+    "Allowable leak increase over dry state: 35.0 / 28.0 = 1.25, about 25 percent",
+    "Added dry outer layer on moderate wall: R = 0.036/0.080 + 0.020/0.050 = 0.85 m2K/W; Q = 26.4 W; t = 12.0 h"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "vaccine cold box",
+    "cardboard insulation",
+    "newspaper insulation",
+    "moisture penalty",
+    "thermal conductivity",
+    "hold time"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:07:19Z",
+  "references": [
+    {
+      "authors": "World Health Organization",
+      "database": "who",
+      "source": "World Health Organization",
+      "source_site": "https://extranet.who.int/",
+      "title": "PQS Independent Type-Testing Protocol E004/CB01-VP.3: Vaccine Cold Box",
+      "url": "https://extranet.who.int/prequal/key-resources/documents/pqs-independent-type-testing-protocol-e004cb01-vp3-vaccine-cold-box",
+      "year": 2018
+    },
+    {
+      "authors": "Matthias, D. M.; Robertson, J.; Garrison, M. M.; Newland, S.; Nelson, C.",
+      "database": "elsevier",
+      "source": "Vaccine",
+      "source_site": "https://doi.org/",
+      "title": "Freezing Temperatures in the Vaccine Cold Chain: A Systematic Literature Review",
+      "url": "https://doi.org/10.1016/j.vaccine.2007.02.052",
+      "year": 2007
+    },
+    {
+      "authors": "Kartoglu, U.; Milstien, J.",
+      "database": "taylor francis",
+      "source": "Expert Review of Vaccines",
+      "source_site": "https://doi.org/",
+      "title": "Tools and Approaches to Ensure Quality of Vaccines Throughout the Cold Chain",
+      "url": "https://doi.org/10.1586/14760584.2014.923761",
+      "year": 2014
+    },
+    {
+      "authors": "Hanson, C. M.; George, A. M.; Sawadogo, A.; Schreiber, B.",
+      "database": "elsevier",
+      "source": "Vaccine",
+      "source_site": "https://doi.org/",
+      "title": "Is Freezing in the Vaccine Cold Chain an Ongoing Issue? A Literature Review",
+      "url": "https://doi.org/10.1016/j.vaccine.2016.09.070",
+      "year": 2017
+    },
+    {
+      "authors": "Kumar, S.; Lennon, P.; Uranw, S.; Fielding, T.; Mvundura, M.; Drolet, A.; Diesburg, S.; Ray, A.; Dahal, S.; Lal, B.; Little, J.; Routray, S.",
+      "database": "elsevier",
+      "source": "Vaccine: X",
+      "source_site": "https://doi.org/",
+      "title": "Using Freeze-Preventive Cold Boxes in Rural Nepal: A Study of Equipment Performance, Acceptability, System Fit, and Cost",
+      "url": "https://doi.org/10.1016/j.jvacx.2024.100467",
+      "year": 2024
+    },
+    {
+      "authors": "Gray-Stuart, E. M.; Bronlund, J. E.; Navaranjan, N.; Redding, G. P.",
+      "database": "springer",
+      "source": "Cellulose",
+      "source_site": "https://doi.org/",
+      "title": "Measurement of Thermal Conductivity of Paper and Corrugated Fibreboard with Prediction of Thermal Performance for Design Applications",
+      "url": "https://doi.org/10.1007/s10570-019-02462-5",
+      "year": 2019
+    },
+    {
+      "authors": "Cekon, M.; Struhala, K.; Slavik, R.",
+      "database": "scrivener",
+      "source": "Journal of Renewable Materials",
+      "source_site": "https://doi.org/",
+      "title": "Cardboard-Based Packaging Materials as Renewable Thermal Insulation of Buildings: Thermal and Life-Cycle Performance",
+      "url": "https://doi.org/10.7569/JRM.2017.634135",
+      "year": 2017
+    },
+    {
+      "authors": "Asdrubali, F.; Pisello, A. L.; D'Alessandro, F.; Bianchi, F.; Cornicchia, M.; Fabiani, C.",
+      "database": "elsevier",
+      "source": "Energy Procedia",
+      "source_site": "https://doi.org/",
+      "title": "Innovative Cardboard Based Panels with Recycled Materials from the Packaging Industry: Thermal and Acoustic Performance Analysis",
+      "url": "https://doi.org/10.1016/j.egypro.2015.11.652",
+      "year": 2015
+    },
+    {
+      "authors": "Kendzierawska, W.; Trochonowicz, M.",
+      "database": "ceer",
+      "source": "Civil and Environmental Engineering Reports",
+      "source_site": "https://doi.org/",
+      "title": "Effect of Temperature and Humidity on the Thermal Conductivity of Insulation Materials",
+      "url": "https://doi.org/10.59440/ceer/178976",
+      "year": 2023
+    },
+    {
+      "authors": "Nosrati, R. H.; Berardi, U.",
+      "database": "elsevier",
+      "source": "Energy and Buildings",
+      "source_site": "https://doi.org/",
+      "title": "Hygrothermal Characteristics of Aerogel-Enhanced Insulating Materials under Different Humidity and Temperature Conditions",
+      "url": "https://doi.org/10.1016/j.enbuild.2017.09.079",
+      "year": 2018
+    },
+    {
+      "authors": "Gusyachkin, A. M.; Sabitov, L. S.; Khakimova, A. M.; Hayrullin, A. R.",
+      "database": "iop publishing",
+      "source": "IOP Conference Series: Materials Science and Engineering",
+      "source_site": "https://doi.org/",
+      "title": "Effects of Moisture Content on Thermal Conductivity of Thermal Insulation Materials",
+      "url": "https://doi.org/10.1088/1757-899X/570/1/012029",
+      "year": 2019
+    },
+    {
+      "authors": "Mathews, J. M.; Vivek, B.; Charde, M.",
+      "database": "elsevier",
+      "source": "Energy and Buildings",
+      "source_site": "https://doi.org/",
+      "title": "Thermal Insulation Panels for Buildings Using Recycled Cardboard: Experimental Characterization and Optimum Selection",
+      "url": "https://doi.org/10.1016/j.enbuild.2022.112747",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A cardboard box lined with newspaper looks like a humble object. It is light, cheap and easy to replace after a journey. Those virtues explain its appeal where a manufactured cold box is unavailable. They also hide a physical weakness that is easy to overlook. Paper insulates mainly because it traps still air in small spaces. When that paper becomes damp, the trapped air is partly displaced by water. The box may keep its shape and still lose much of its cold life. This article examines that loss as a measurable heat leak problem. The setting is a long road journey carrying vaccines in an improvised box. The question is not whether damp paper is undesirable in general. The question is how much hold time a stated degree of dampness removes. A second question is which simple remedy restores a defensible margin. The contribution of this article is a moisture penalty audit for that improvised box. It separates higher conductivity from the thinning that wet paper also suffers. That separation is the novel element of the framework developed here.\n\nFormal cold boxes are tested against defined cold life criteria. The World Health Organization protocol stabilises a container at high ambient temperature. It then measures the time until the warmest storage point reaches a limit [1]. Short range and long range boxes face different minimum cold life values [1]. An improvised cardboard box cannot claim that tested status. It can still be audited with the same physical logic. Heat enters through the walls at some average rate. Ice inside absorbs that heat while it melts. Hold time is therefore stored latent energy divided by heat leak. This simple ratio is honest about what it omits. It omits lid openings, solar loading and uneven temperatures. Those omissions are declared rather than disguised in the present audit. The ratio nevertheless exposes the cost of damp insulation clearly. A wall that leaks twice as fast halves the useful journey time. No careful packing inside can repeal that arithmetic.\n\nThe stakes are not abstract, because vaccines are temperature sensitive products. Reviews of the cold chain document freezing as a recurring failure mode [2]. Heat exposure is the opposite failure, and it also destroys potency silently. Tools for protecting vaccine quality must therefore control both extremes [3]. A later literature review found that freezing remained an ongoing issue [4]. That finding warns against treating more ice as a universal answer. Ice packs placed against vials can freeze freeze-sensitive vaccines. Barriers and conditioning exist precisely to manage that contact risk. Field evaluation of freeze-preventive cold boxes showed fewer freezing incidents [5]. The same evaluation also showed that better protection can mean larger equipment [5]. An improvised box sits at the other end of that design spectrum. It has little engineered protection in either direction. Its performance depends on wall condition, ice mass and journey discipline. Dampness attacks the first of those three supports directly.\n\nPaper based insulation has a respectable dry performance in the literature. Corrugated fibreboard is used in packaging for chilled and frozen goods. Its thermal resistance can be predicted from the properties of its papers [6]. Cardboard packaging materials have also been measured as building insulation. Their measured conductivity varied with structure across a wide range [7]. Those results make a dry cardboard and newspaper wall plausible. They do not guarantee performance after rain, condensation or a leaking pack. Dry laboratory values describe dry specimens under controlled conditions. A road journey is not a controlled laboratory condition. The box may sit on a wet vehicle floor for hours. Humid air may condense on cold inner surfaces throughout the trip. A torn ice pack may wet one wall from the inside. Each route delivers water into the same porous fibre network. The audit therefore treats dryness as a variable, not an assumption.\n\nMoisture is known to raise the conductivity of insulation materials. The physical reason is simple and unforgiving. Still air conducts heat very poorly compared with liquid water. Water conducts roughly twenty times more heat than still air. Replacing pore air with water therefore creates better heat paths. Wet fibres also touch each other more effectively under compression. Newspaper layers that were fluffy when dry can mat down when wet. Matting reduces wall thickness at the same time. Heat leak depends on conductivity divided by thickness. Dampness can thus raise the numerator and lower the denominator together. That double action is the centre of the present analysis. Many informal discussions mention only the first effect. The second effect is smaller in the scenarios examined here. It is still large enough to consume a safety margin. A margin consumed silently is the practical danger on a long road.\n\nThe article proceeds as a declared invented composite audit. No real box, vaccine load or journey was measured. Every input is stated openly so the arithmetic can be checked. The dry box is first given a fair chance to succeed. Its ice mass and wall thickness are chosen to pass the journey. Damp scenarios then degrade only the insulation state. Ambient temperature, ice mass and payload stay fixed in the main comparison. That discipline isolates the moisture penalty from other failures. Remedies are compared only after the penalty is quantified. A plastic moisture barrier, extra ice and an added dry layer are tested. Shade and a cooler departure are also considered as operational remedies. The conclusion is practical rather than merely numerical. Keeping paper dry can matter more than adding another ice pack. That claim is tested against the numbers, not asserted in advance."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Heat conduction through a flat wall follows a simple proportional law. Heat flow rises with wall area and temperature difference. It falls as wall thickness increases. The material property in the relation is thermal conductivity. A low conductivity means that the material resists heat flow well. The whole box is treated here as one equivalent wall. Its area is the mean area of the six faces. Corners, seams and the lid are folded into that equivalent area. This is a simplification, and its limits are discussed later. The simplification is useful because dampness acts on the wall material. Comparing scenarios with one geometry keeps the comparison clean. Absolute hold times should be read as audit estimates. Relative losses between dry and damp states are more robust. Those relative losses drive the practical recommendations.\n\nPaper insulates through structure as much as through substance. Solid cellulose is not an exceptional insulator by itself. The useful resistance comes from air held in pores and flutes. Corrugated board contains regular air channels between liner sheets. Newspaper layers contain irregular air gaps between fibres and sheets. Gray-Stuart and co-authors measured paper conductivity directly for design models [6]. They found strong anisotropy between directions in the sheet [6]. Heat crossing the thickness faces a different path from heat along it. That distinction matters for a box wall. The relevant direction is through the wall, from warm outside to cold inside. Fibre orientation and layer stacking therefore influence the result. A single effective conductivity summarises those details in this audit. The value chosen must sit inside the range reported for such materials. It must also be declared as an assumption, not a measurement.\n\nCardboard based panels have measured conductivities in a useful range. Cekon and co-authors reported values from about 0.05 to 0.12 watts per metre kelvin [7]. The exact value depended on the internal structure of each sample [7]. Multilayer corrugated panels performed better than loose honeycomb forms. Asdrubali and co-authors studied recycled cardboard panels for buildings [8]. Their panels showed promising thermal performance for a packaging material [8]. Overlapping corrugated sheets reached conductivities near 0.05 watts per metre kelvin. That figure anchors the dry scenario in the present audit. Newspaper is less regular than manufactured corrugated panel. A value of 0.050 is therefore a fair, slightly generous dry choice. It gives the improvised box a credible best case. If the box fails when damp from that starting point, the failure is meaningful. A pessimistic dry value would make the conclusion too easy.\n\nHumidity changes insulation performance through sorption and pore filling. Kendzierawska and Trochonowicz tested insulation materials across humidity ranges [9]. Conductivity rose with humidity in every material group they examined [9]. Wood based materials showed increases of roughly one third at high humidity. Climate boards and cellular concrete showed still larger increases. Mineral wool and perlite plaster changed much less. The difference reflects how readily each material takes up moisture. Paper and cardboard are hygroscopic by nature. Their fibres absorb water vapour from humid air. Liquid water from rain or melt leakage enters still faster. A conductivity increase of one quarter is thus a mild damp scenario. An increase of three fifths is a moderate scenario, not an extreme one. A doubling represents paper that is thoroughly wet. These scenario multipliers are declared audit choices informed by that evidence.\n\nOther studies confirm that moisture can dominate temperature effects. Nosrati and Berardi examined aerogel enhanced materials under varied humidity [10]. Their maximum conductivity increase reached about one hundred percent at high humidity [10]. Temperature driven increases in the same study were far smaller. Aerogel products are not newspaper, and no direct transfer is claimed. The mechanism, however, is shared across porous insulation. Water in pores conducts better than the air it displaces. Gusyachkin and co-authors measured rock wool at different moisture contents [11]. Higher moisture content always came with higher conductivity in their samples [11]. Some fibrous materials in the wider literature changed severalfold when wet. Against that background, the multipliers used here are restrained. They describe damp paper, not a sponge saturated with water. Restraint matters because the audit aims at decisions, not alarm.\n\nRecycled cardboard panels also show how structure controls performance. Mathews and co-authors fabricated panels from cardboard aggregate and binders [12]. Their panels reached conductivities close to or below 0.1 watts per metre kelvin [12]. Binder content and compaction changed the measured properties. Loose newspaper has no binder holding its structure open. When wet, its layers can collapse under their own added weight. The weight of ice packs pressing outward can assist that collapse. Thickness loss is therefore included as a separate scenario variable. Light dampness is assigned a loss of two millimetres. Moderate dampness is assigned a loss of four millimetres. Thorough wetting is assigned a loss of eight millimetres. These losses are modest beside the conductivity changes. Their effect is still visible because thickness sits in the denominator. A thinner wall leaks more even at unchanged conductivity.\n\nThe cold side of the balance is latent heat of melting ice. Melting one kilogram of ice absorbs about 334 kilojoules. That energy is absorbed at nearly constant temperature. It is the reason ice packs hold a box near freezing for hours. Not all of that energy is usable for vaccine protection. The warmest vial can exceed eight degrees before the last ice melts. Pack placement and air circulation create internal temperature differences. Conditioning also melts some ice before the journey begins. The audit therefore counts only eighty five percent as usable. That fraction is a declared allowance, not a measured constant. It prevents the model from promising the full theoretical hold time. The same fraction applies to every scenario. It cannot create the difference between dry and damp results. It only sets the absolute level against which the journey is judged.\n\nTemperature difference is the driving force for heat leak. The audit uses an ambient temperature of thirty two degrees Celsius. The mean interior temperature is taken as five degrees. The difference across the wall is therefore twenty seven kelvin. A hotter vehicle or direct sun would raise that difference. Shade and ventilation would lower the effective ambient temperature. Solar heating of one wall is a separate failure mode. It is excluded here so that moisture remains the isolated variable. That exclusion is conservative in one specific sense. A damp box in sun would perform worse than the audit states. The recommendations should therefore not be read as worst case guarantees. They are comparisons under one stated, warm but shaded condition. A route planner should add margin for sun exposure separately. Margin is exactly what dampness is shown to consume.\n\nTwo temperature risks must be held in mind at once. Too little protection lets the load warm above eight degrees. Too much direct ice contact can freeze sensitive vaccines [2][4]. Damp insulation shifts the balance toward the warming risk. It does not make the box safer against freezing in any useful sense. Faster melting shortens the period of strong cooling. Vials near packs can still freeze early in the journey. The audit therefore does not present dampness as freeze protection. Freeze prevention belongs to barriers, conditioning and pack placement [3][5]. Moisture control belongs to liners, dry storage and inspection. Confusing those two controls would be a practical error. The framework keeps them separate throughout the analysis. Each remedy is judged on the risk it actually addresses."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite audit with explicit inputs. The step sequence was fixed before any result was computed. First, the box geometry and dry wall properties were defined. Second, the ice charge and usable latent energy were defined. Third, three damp states were defined by conductivity and thickness. Fourth, heat leak and hold time were computed for each state. Fifth, the states were compared with an eight hour road requirement. Sixth, a one hour safety margin was added to that requirement. Seventh, remedies were tested against the moderate damp state. Eighth, sensitivity checks varied the main uncertain inputs. This protocol keeps the comparison disciplined and reproducible. Every number in the results can be traced to a stated input. No hidden calibration was used to force a preferred conclusion.\n\nThe sample in this audit is one invented composite box. Its inner dimensions are forty by thirty by thirty centimetres. The insulation is cardboard outside with layered newspaper inside. Nominal dry wall thickness is forty millimetres on every face. Mean wall area is taken as 0.83 square metres. That area corresponds to the mid thickness dimensions of the box. The payload is a vaccine load with six kilograms water equivalent mass. Four kilograms of water ice packs provide the cooling. Ambient temperature is thirty two degrees in shade. Mean interior temperature is five degrees while ice remains. The road journey lasts eight hours without opening the lid. A one hour margin makes nine hours the defensible target. These criteria define success before any scenario is judged.\n\nData sources for the audit are of two kinds. Published studies supply the plausible range for material behaviour [6][7][8]. Humidity studies supply the direction and scale of moisture effects [9][10][11]. Cold chain references supply the performance context and freeze risk [1][2][3][4][5]. The specific box, journey and damp states are invented. That invention is declared here and in the tables. No field measurement is claimed anywhere in the article. The selection of a dry conductivity of 0.050 follows the literature range. It sits at the favourable end reported for corrugated panels [7][8]. Scenario multipliers of 1.25, 1.60 and 2.20 are audit choices. They are labelled light, moderate and soaked dampness. Thickness falls to thirty eight, thirty six and thirty two millimetres. Those paired changes define the three damp states completely.\n\nThe analysis uses three governing relations. Heat leak equals conductivity times area times temperature difference, divided by thickness. Usable energy equals ice mass times latent heat times the usable fraction. Hold time equals usable energy divided by heat leak. Latent heat is taken as 334 kilojoules per kilogram. The usable fraction is 0.85 for every scenario. A threshold heat leak is also computed for the nine hour target. Any wall leaking faster than that threshold fails the margin test. The threshold makes the verdict independent of scenario labels. It converts dampness into a single allowable leak increase. Remedies are then assessed by how they change leak or energy. A barrier restores dry properties in the ideal case. Extra ice raises stored energy without changing the wall. An added dry layer raises thermal resistance in series. Shade lowers the temperature difference across the wall.\n\nComparison rules were set to avoid misleading conclusions. The dry state is the reference for every percentage loss. Conductivity alone is computed before the combined damp effect. That order separates the two moisture mechanisms cleanly. A remedy is counted as successful only above nine hours. Passing eight hours without margin is reported as bare survival. Bare survival is not treated as a recommendation. Sensitivity checks vary area, ambient temperature and usable fraction. A local wet patch case is also computed. In that case only part of the wall is soaked. The rest of the wall remains dry and intact. This review of partial wetting matters for real journeys. Rain usually strikes one face, not all six equally. Melt leakage usually wets the floor and lower walls. The audit therefore tests both uniform and patchy dampness.\n\nSeveral exclusions define the boundary of the method. Lid openings are excluded from the main comparison. Each opening exchanges cold air for warm humid air. That exchange would shorten every hold time further. Solar radiation on the box is also excluded. Direct sun can dominate conduction through a shaded wall. Vibration, crushing and torn corners are excluded as damage modes. Microbial growth on damp paper is noted but not modelled. Vaccine specific stability budgets are outside the scope. The audit uses the conventional two to eight degree band as context [3]. It does not certify any product for any route. Its purpose is comparative and educational. It shows how a stated physical change alters a stated journey. That modesty is deliberate and is repeated in the conclusion.\n\nUncertainty is handled by ranges rather than false precision. Dry conductivity could plausibly be higher than 0.050. A value of 0.060 would cut dry hold time by one sixth. Mean area could differ by about ten percent with packing. Ambient temperature could be several degrees higher in a vehicle. The usable fraction could be lower with poor pack placement. Each uncertainty moves absolute hold time in a known direction. None of them reverses the ordering of the scenarios. Damp states always leak faster than the dry state. Combined dampness always leaks faster than conductivity change alone. Those orderings are the robust findings of the audit. Exact hours should be treated as estimates with wide bands. The margin test is designed with that uncertainty in mind. A box that only just passes on paper should not depart.\n\nThe procedure can be repeated by any reader with a calculator. Inputs are listed in the first table of the article. Equations are listed separately with their numerical results. Scenario outputs are listed in the second table. Remedies are compared in the third table. A reader who prefers other inputs can substitute them directly. A heavier ice charge scales hold time in proportion. A thicker dry wall reduces leak in inverse proportion. A hotter day raises leak in proportion to temperature difference. These proportionalities are the practical value of the framework. They let a route planner test a local box quickly. They also expose which variable deserves attention first. The results section now applies the protocol exactly as stated. Citation order and scenario order follow the plan above."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The dry box passes the journey with a clear margin. Its heat leak is 28.0 watts under the stated conditions. Usable latent energy is about 1,136 kilojoules. Hold time is therefore about 11.3 hours. That result exceeds the nine hour defensible target. It exceeds the eight hour road time by more than three hours. This finding shows that the improvised concept is not hopeless. Dry cardboard and newspaper can insulate a modest load for a long trip. The result depends on the favourable dry conductivity chosen [7][8]. It also depends on four kilograms of ice being present. A smaller ice charge would erase the margin quickly. The dry pass should be read as a best case benchmark. It is the standard that dampness is then allowed to erode.\n\nLight dampness already consumes most of the safety margin. Conductivity rises by one quarter in that scenario. Heat leak rises to 35.0 watts from conductivity alone. Hold time falls to about 9.0 hours on that basis. Adding two millimetres of thickness loss raises leak further. Combined leak is 36.9 watts and hold time is 8.6 hours. The box still survives the eight hour journey in the model. It no longer meets the nine hour defensible target. That distinction is the first practical result of the audit. A box that feels only slightly damp has lost its margin. Delays, a hotter vehicle or one lid opening can then cause failure. The evidence demonstrates that margin, not survival, is the right criterion. Planning to bare survival leaves nothing for the road to take.\n\nModerate dampness fails the journey outright. Conductivity rises to 0.080 watts per metre kelvin. Conductivity alone gives a leak of 44.8 watts. Hold time on that basis is about 7.0 hours. Thickness loss to thirty six millimetres raises leak to 49.8 watts. Combined hold time falls to about 6.3 hours. The load would warm beyond the target band before arrival. Roughly one hundred minutes of journey remain unprotected. That gap is too large for minor operational adjustments. Driving slightly faster does not close a gap of that size. The result is robust to small changes in the inputs. Even the full theoretical latent energy would give only 7.5 hours. Moderate dampness is therefore a departure stopping condition. The wall must be dried or replaced before vaccines are loaded.\n\nSoaked insulation collapses the hold time to about four hours. Conductivity reaches 0.110 watts per metre kelvin in that state. Thickness falls to thirty two millimetres through matting. Heat leak rises to 77.0 watts, nearly triple the dry value. Hold time falls to about 4.1 hours. Less than half of the road journey is protected. This state corresponds to paper wet through after rain or leakage. It may still look like a box from the outside. Cardboard can retain a surprising amount of apparent shape when wet. Appearance is therefore a poor inspection criterion. Weight is a better one, because absorbed water adds mass. Touch is also informative, since damp paper feels cool and limp. The audit supports a simple rule for soaked walls. Do not load vaccines into them for a long journey.\n\nThe threshold calculation shows how little dampness is affordable. Nine hours of protection allows a maximum leak of 35.0 watts. The dry box leaks 28.0 watts under the same conditions. The allowable increase is therefore only about twenty five percent. Light dampness with thickness loss exceeds that allowance. Its combined leak increase is about thirty two percent. This framing is useful because it needs no scenario labels. Any combination of wetting and thinning beyond one quarter fails. A smaller conductivity rise with severe matting could also fail. A larger conductivity rise with thickness preserved could fail equally. The product that matters is conductivity divided by thickness. Inspectors cannot measure that product directly on a roadside. They can, however, treat any detectable dampness as suspect. The threshold explains why that strictness is justified.\n\nSeparating the two moisture mechanisms clarifies where loss comes from. In the moderate state, conductivity alone costs about 4.2 hours. Thickness loss then costs a further 0.7 hours. Conductivity is clearly the dominant mechanism. Thickness loss is secondary but not negligible. It accounts for roughly one seventh of the total loss. In the soaked state, thickness loss costs about one hour. That hour could decide a shorter journey. Remedies should therefore prioritise keeping fibres dry. Restoring thickness without drying the paper is insufficient. Adding more damp newspaper to a damp wall helps little. The added material brings its own elevated conductivity. Dry material added outside a damp wall is different. It adds genuine series resistance, as shown below. The distinction between wet bulk and dry bulk is essential.\n\nPatchy wetting is less damaging than uniform wetting. Suppose fifteen percent of the wall area is soaked. The remaining eighty five percent stays dry and intact. Total leak is then about 35.4 watts. Hold time is about 8.9 hours, just below the margin target. The journey itself is still covered in the model. Suppose thirty percent of the wall is soaked instead. Leak rises to about 42.7 watts and hold time to 7.4 hours. That box fails before arrival despite most walls being dry. A wet floor plus one wet side can approach that fraction. The finding shows why floor contact deserves special attention. Standing water attacks the largest single face of many boxes. A raised dry platform or plastic sheet under the box is cheap. It protects a large area from the most likely wetting route.\n\nA plastic moisture barrier is the strongest remedy tested. Sealed plastic inside and outside the paper layers blocks liquid entry. It also slows vapour reaching the fibres from humid air. In the ideal case it restores the dry hold time of 11.3 hours. Real barriers have seams, punctures and imperfect closures. Even a barrier that halves the moderate penalty would help greatly. The barrier must be placed with vapour flow in mind. Warm humid air drives moisture toward the cold interior. A barrier on the warm outer face intercepts that drive early. An inner liner alone can trap condensation inside the paper. Both layers together, sealed at the lid, are preferable. Plastic adds little insulation by itself. Its value is preserving the insulation that paper already provides. That is a high return for a negligible mass and cost.\n\nExtra ice helps, but it does not repair a damp wall. Adding one kilogram of ice raises stored energy by one quarter. In the light damp state, hold time rises to about 10.7 hours. That remedy restores the margin for light dampness. In the moderate state, hold time rises only to about 7.9 hours. The journey is still not covered, even without margin. Extra ice also adds weight and freeze contact risk [2][4]. More packs pressed against vials require better barriers [3][5]. Space taken by ice is space unavailable for vaccines. The comparison demonstrates a general ordering of remedies. Preventing dampness beats compensating for dampness with ice. Ice is a consumable that melts faster through a wet wall. Dryness is a property that protects every kilogram of ice present. Route planning should fund dryness first.\n\nAn added dry outer layer is surprisingly effective. Twenty millimetres of dry newspaper outside the moderate wall were modelled. Series resistance rises from 0.45 to 0.85 square metre kelvin per watt. Heat leak falls to about 26.4 watts. Hold time rises to about 12.0 hours. That exceeds even the original dry box performance. The reason is simple added thickness of good material. The remedy works only if the new layer stays dry. It should therefore sit outside a plastic barrier. It also makes the box bulkier and harder to handle. Loose outer wrapping can tear or shift in transit. A second larger dry box achieves a similar effect. Double boxing is a familiar practice in improvised transport. The numbers give that practice a clear physical justification. Air gaps between boxes may add further resistance.\n\nShade and timing are useful but weaker remedies. Reducing ambient temperature from thirty two to twenty eight degrees helps. Temperature difference falls from twenty seven to twenty three kelvin. Moderate damp hold time rises from 6.3 to about 7.4 hours. The journey remains uncovered despite the improvement. Departing in cooler hours is still worthwhile. It stacks with other remedies rather than replacing them. Shade also prevents the excluded solar loading problem. A box in direct sun can gain far more heat than conduction alone. Keeping the box shaded is therefore doubly important. Ventilation of the vehicle space lowers ambient temperature further. None of these measures dries a wet wall. They only slow the rate at which the wet wall leaks. Operational kindness cannot substitute for material condition.\n\nAfter the ice is gone, little grace time remains. The payload thermal mass was set at six kilograms water equivalent. Warming it from five to eight degrees absorbs about 75 kilojoules. At a moderate damp leak near fifty watts, that takes 0.42 hours. Roughly twenty five minutes of grace are available. Vials near the wall warm faster than the average load. The warmest point criterion in formal testing reflects that fact [1]. Grace time should never be counted in route planning. It is a buffer against modelling error, not a resource. Temperature monitoring remains important for the same reason. A logger or indicator reveals excursions that calculations miss [3]. Monitoring does not prevent warming, but it prevents silent use. Knowing that a load warmed is better than assuming it did not. That knowledge protects patients and guides corrective action.\n\nSensitivity checks support the ordering of conclusions. Raising dry conductivity to 0.060 cuts dry hold time to 9.4 hours. The dry box would then barely meet the margin target. Light dampness from that start would fail the journey itself. Reducing usable fraction to 0.75 cuts every hold time by about twelve percent. Moderate dampness would fall to roughly 5.6 hours. Increasing area by ten percent cuts hold times by about nine percent. None of these changes rescues a moderately damp box. None makes a dry box worse than a damp one. The qualitative result is therefore stable. Quantitative hours carry uncertainty of at least one hour. Decisions should use the margin target, not the bare journey time. That practice absorbs the uncertainty identified here. It also aligns with formal cold life thinking [1].\n\nSeveral limitations bound the claims of this audit. The wall is treated as one equivalent flat surface. Corners and lid seams may leak more than flat faces. Internal temperature distribution is not modelled in detail. Freeze risk near packs is discussed but not computed [2][4]. Moisture multipliers are informed choices, not measurements of newspaper [9][10][11]. Real newspaper varies in density, ink, sizing and layer order. Cardboard quality varies at least as much. Field validation with loggers would be needed for operational use. Such validation should test dry, damp and barrier protected boxes. It should record wall moisture by weighing layers before and after. That protocol would convert this audit into measured evidence. Until then, the article offers a transparent planning model. Its value lies in comparison and in the remedies it ranks.\n\nThe mass of absorbed water gives inspectors a simple field check. The dry insulation volume is about 0.033 cubic metres. At an assumed dry density near sixty kilograms per cubic metre, it weighs about two kilograms. Ten percent moisture uptake therefore adds roughly two hundred grams. That gain is detectable with a small hanging scale. Recording the dry weight on the box makes later checks meaningful. A box that has gained weight without added contents has absorbed water. The check is not perfect, because packing changes can confuse it. It is still better than judging by appearance alone. Weighing also creates a record across repeated journeys. A wall that gains mass every trip is being wetted somewhere. Finding that route is part of maintenance, not blame. Drying the wall in sun and moving air can restore it. Replacement newspaper is cheap where drying is uncertain. Either action is preferable to departing with a suspect wall. The audit numbers explain the cost of ignoring that signal.\n\nThe practical message can be stated as an inspection rule. Weigh or feel the insulation before loading vaccines. Reject walls that are damp, limp or heavier than expected. Protect the box from floor water and rain at every stop. Seal paper layers inside plastic where possible. Add a dry outer box or layer for long journeys. Use enough ice, but do not rely on ice to forgive wet walls. Keep the load shaded and the lid closed. Monitor temperature so failures are detected, not assumed away [3][5]. These steps cost little compared with a lost vaccine load. They follow directly from the heat leak arithmetic. Dry paper is the insulation; damp paper is a heat path. That sentence summarises the evidence of this audit. The conclusion now restates the result with its proper limits."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This audit shows that dampness can quietly halve cold life. A dry cardboard and newspaper box held about 11.3 hours in the model. Light dampness reduced that figure to about 8.6 hours. Moderate dampness reduced it to about 6.3 hours. Soaked insulation reduced it to about 4.1 hours. The eight hour journey therefore needs dry walls and a margin. Conductivity increase caused most of the loss. Thickness loss from matting added a smaller further penalty. A plastic barrier and a dry outer layer were the strongest remedies. Extra ice rescued only the light damp state. Shade helped but could not repair a wet wall [1][3].\n\nThe conclusion is comparative, not a certification of any real box. Inputs were declared invented values informed by published ranges [6][7][8][9]. Field measurement with temperature loggers remains necessary before operational reliance. Freeze risk must still be managed with barriers and conditioning [2][4][5]. Within those limits, the guidance is clear and inexpensive. Keep paper insulation dry, inspect it before departure, and protect it in transit. Dryness preserves every hour that ice can provide."
+    }
+  ],
+  "slug": "cardboard-newspaper-vaccine-cold-box-damp-insulation-moisture-hold-time-audit-physics",
+  "tables": [
+    {
+      "caption": "Declared invented composite inputs for the cardboard and newspaper vaccine cold box audit.",
+      "rows": [
+        [
+          "Quantity",
+          "Value"
+        ],
+        [
+          "Inner dimensions (cm)",
+          "40 x 30 x 30"
+        ],
+        [
+          "Mean wall area (m2)",
+          "0.83"
+        ],
+        [
+          "Dry wall thickness (mm)",
+          "40"
+        ],
+        [
+          "Dry effective conductivity (W/mK)",
+          "0.050"
+        ],
+        [
+          "Ice mass (kg)",
+          "4"
+        ],
+        [
+          "Usable latent fraction",
+          "0.85"
+        ],
+        [
+          "Ambient temperature in shade (degrees C)",
+          "32"
+        ],
+        [
+          "Mean interior temperature (degrees C)",
+          "5"
+        ],
+        [
+          "Road journey and margin target (h)",
+          "8 and 9"
+        ]
+      ],
+      "source": "Author-declared invented composite inputs stated in the Approach section; no real box, vaccine load or journey was measured."
+    },
+    {
+      "caption": "Heat leak and hold time by insulation moisture state.",
+      "rows": [
+        [
+          "State",
+          "Conductivity (W/mK)",
+          "Thickness (mm)",
+          "Heat leak (W)",
+          "Hold time (h)"
+        ],
+        [
+          "Dry",
+          "0.050",
+          "40",
+          "28.0",
+          "11.3"
+        ],
+        [
+          "Light damp",
+          "0.0625",
+          "38",
+          "36.9",
+          "8.6"
+        ],
+        [
+          "Moderate damp",
+          "0.080",
+          "36",
+          "49.8",
+          "6.3"
+        ],
+        [
+          "Soaked",
+          "0.110",
+          "32",
+          "77.0",
+          "4.1"
+        ],
+        [
+          "Patchy, 15 percent soaked",
+          "mixed",
+          "mixed",
+          "35.4",
+          "8.9"
+        ],
+        [
+          "Patchy, 30 percent soaked",
+          "mixed",
+          "mixed",
+          "42.7",
+          "7.4"
+        ]
+      ],
+      "source": "Author calculation from the declared invented composite inputs in the Approach section; no field measurement."
+    },
+    {
+      "caption": "Remedies compared against the nine hour margin target.",
+      "rows": [
+        [
+          "Remedy",
+          "State treated",
+          "Hold time (h)",
+          "Meets margin"
+        ],
+        [
+          "Plastic moisture barrier, ideal",
+          "Moderate damp prevented",
+          "11.3",
+          "Yes"
+        ],
+        [
+          "Extra 1 kg ice for light damp",
+          "Light damp",
+          "10.7",
+          "Yes"
+        ],
+        [
+          "Extra 1 kg ice for moderate damp",
+          "Moderate damp",
+          "7.9",
+          "No"
+        ],
+        [
+          "Added 20 mm dry outer layer",
+          "Moderate damp",
+          "12.0",
+          "Yes"
+        ],
+        [
+          "Shade, ambient 28 degrees C",
+          "Moderate damp",
+          "7.4",
+          "No"
+        ]
+      ],
+      "source": "Author calculation from the declared invented composite inputs in the Approach section; no field measurement."
+    }
+  ],
+  "title": "Damp Paper, Shorter Cold Life: The Moisture Penalty in a Cardboard and Newspaper Vaccine Cold Box"
+}
