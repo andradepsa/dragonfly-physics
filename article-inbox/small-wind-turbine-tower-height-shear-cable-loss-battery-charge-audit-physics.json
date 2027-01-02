@@ -1,0 +1,286 @@
+{
+  "abstract": "Raising a small farm wind turbine is usually presented as an unqualified gain, because wind speed grows with height and available power grows with the cube of speed. The objective of this article is to audit how much of that gain survives the longer cable down a taller tower and the charging voltage of a house battery bank. The method is a declared invented composite model, not a field test: a 2.4 metre rotor, a power-law wind profile, a discrete daily wind distribution, a 600 watt generation cap, and exact quadratic cable-loss accounting at a 28 volt charging voltage. Results show delivered energy rising from 2.92 kilowatt-hours per day on a 9 metre tower to 3.71 at 15 metres and 4.25 at 21 metres, while cable loss grows from 6.4 to 10.2 percent of generated energy. Each successive three metres buys less than the previous three, and in already capped high-wind hours the taller tower delivers slightly less than the shorter one. The conclusion is that tower height, cable cross-section and battery voltage must be audited as one chain, because a thicker cable or a higher charging voltage can recover energy comparable to several extra metres of tower.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT106",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the farm, turbine, cable and battery bank are a declared invented composite teaching scenario, and no real product or site was tested.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Wind shear: v(h) = v(9) * (h / 9)^alpha, with alpha = 0.20 in the base case",
+    "Rotor area: A = pi * 1.2^2 = 4.52 m2",
+    "Generated power: P_gen = min(600, 0.5 * 1.225 * 4.52 * 0.28 * v^3) = min(600, 0.776 * v^3) W, zero below 3 m/s",
+    "Cable loop resistance: R = 1.68e-8 * 2 * (h + 25 + 3) / (6e-6) ohm, giving 0.207 ohm at 9 m and 0.274 ohm at 21 m",
+    "Current balance: P_gen = V * I + I^2 * R, so I = (-V + sqrt(V^2 + 4 * R * P_gen)) / (2 * R)",
+    "Delivered power: P_del = V * I, with V = 28 V in the base case",
+    "Daily energy: E = sum over nine wind bins of P * hours / 1000 kWh",
+    "Capped-hour check at v(9) = 10 m/s: P_del = 527 W at 9 m, 518 W at 15 m and 509 W at 21 m"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "small wind turbine",
+    "tower height",
+    "wind shear",
+    "cable loss",
+    "battery charging",
+    "farm energy"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:00:00Z",
+  "references": [
+    {
+      "authors": "Araújo, F. R. P. de; Pereira, M. G.; Freitas, M. A. V.; Silva, N. F. da; Dantas, E. J. de A.",
+      "database": "mdpi",
+      "source": "Energies",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Bigger Is Not Always Better: Review of Small Wind in Brazil",
+      "url": "https://doi.org/10.3390/en14040976",
+      "year": 2021
+    },
+    {
+      "authors": "U.S. Department of Energy",
+      "database": "energy.gov",
+      "source": "WINDExchange",
+      "source_site": "https://windexchange.energy.gov/",
+      "title": "Small Wind Guidebook",
+      "url": "https://windexchange.energy.gov/small-wind-guidebook/",
+      "year": 2025
+    },
+    {
+      "authors": "Manwell, J. F.; McGowan, J. G.; Rogers, A. L.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Wind Energy Explained: Theory, Design and Application",
+      "url": "https://www.wiley.com/",
+      "year": 2009
+    },
+    {
+      "authors": "International Electrotechnical Commission",
+      "database": "iec",
+      "source": "IEC 61400-2:2013",
+      "source_site": "https://webstore.iec.ch/",
+      "title": "Wind turbines - Part 2: Small wind turbines",
+      "url": "https://webstore.iec.ch/publication/5433",
+      "year": 2013
+    },
+    {
+      "authors": "Mathew, S.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Wind Energy: Fundamentals, Resource Analysis and Economics",
+      "url": "https://doi.org/10.1007/3-540-30906-3",
+      "year": 2006
+    },
+    {
+      "authors": "Cheng, Y.; Grachev, A.; van Heerwaarden, C.",
+      "database": "aps",
+      "source": "Physical Review Fluids",
+      "source_site": "https://journals.aps.org/",
+      "title": "Logarithmic profiles of velocity in stably stratified atmospheric boundary layers",
+      "url": "https://doi.org/10.1103/PhysRevFluids.8.114602",
+      "year": 2023
+    },
+    {
+      "authors": "Gualtieri, G.",
+      "database": "elsevier",
+      "source": "Renewable Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Atmospheric stability varying wind shear coefficients to improve wind resource extrapolation: A temporal analysis",
+      "url": "https://doi.org/10.1016/j.renene.2015.10.034",
+      "year": 2016
+    },
+    {
+      "authors": "Ayodele, T. R.; Soile, A.; Munda, J. L.",
+      "database": "sgce",
+      "source": "International Journal of Smart Grid and Clean Energy",
+      "source_site": "https://www.ijsgce.com/",
+      "title": "Impact of wind shear and tower shadow on the small signal stability of power systems incorporating wind turbines",
+      "url": "https://doi.org/10.12720/sgce.9.1.52-60",
+      "year": 2020
+    },
+    {
+      "authors": "Ling, S. J.; Sanny, J.; Moebs, W.",
+      "database": "openstax",
+      "source": "OpenStax, Rice University",
+      "source_site": "https://openstax.org/",
+      "title": "University Physics Volume 2",
+      "url": "https://openstax.org/",
+      "year": 2016
+    },
+    {
+      "authors": "Beard, K. W.",
+      "database": "mcgraw hill",
+      "source": "McGraw Hill",
+      "source_site": "https://www.mheducation.com/",
+      "title": "Linden's Handbook of Batteries",
+      "url": "https://www.mheducation.com/",
+      "year": 2019
+    },
+    {
+      "authors": "Piggott, H.",
+      "database": "cat",
+      "source": "Centre for Alternative Technology Publications",
+      "source_site": "https://cat.org.uk/",
+      "title": "Windpower Workshop: Building Your Own Wind Turbine",
+      "url": "https://cat.org.uk/",
+      "year": 2011
+    },
+    {
+      "authors": "Gipe, P.",
+      "database": "chelsea green",
+      "source": "Chelsea Green Publishing",
+      "source_site": "https://www.chelseagreen.com/",
+      "title": "Wind Power: Renewable Energy for Home, Farm, and Business",
+      "url": "https://www.chelseagreen.com/",
+      "year": 2004
+    },
+    {
+      "authors": "Plett, G. L.",
+      "database": "artech house",
+      "source": "Artech House",
+      "source_site": "https://www.artechhouse.com/",
+      "title": "Battery Management Systems, Volume I: Battery Modeling",
+      "url": "https://www.artechhouse.com/",
+      "year": 2015
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A small wind turbine on a windy farm, charging the batteries of a house, invites a simple piece of advice. Put it higher. The advice has real physics behind it, because friction with the ground, fences, crops and buildings slows the lowest layer of air. A rotor lifted out of that slowed layer meets faster wind, and the power carried by moving air rises steeply with speed. Yet the same decision that lifts the rotor also lengthens the cable that must carry its electricity down to the battery room. This article asks how much of the height gain survives that longer cable. It also asks when the gain stops being a gain at all.\n\nThe question is practical in Brazil, where small wind remains far less developed than large wind farms. A review of the Brazilian small-wind market describes a sector still embryonic beside the impressive growth of utility-scale turbines [1]. That context matters because small systems are often sold, sized and sited with rules of thumb rather than with a full energy audit. A household deciding between a taller tower, a thicker cable and a different battery voltage is really deciding where the next unit of money removes the largest loss. Treating those choices separately can rank them in the wrong order.\n\nOfficial guidance already warns that height is about obstacles as much as about average speed. The United States Department of Energy small wind guidebook advises placing the bottom of the rotor blades at least 9 metres above any obstacle within 90 metres of the tower [2]. That is a clearance rule, not an energy optimum. A tower can satisfy it and still be a poor buy, or fail it on a cluttered site while looking acceptable in a catalogue photograph. Clearance, turbulence, structure, lightning protection, maintenance access and local rules all constrain height before energy arithmetic begins. The present audit therefore isolates one chain of effects and declares the rest as limits, rather than pretending that a single number chooses a tower.\n\nWind-energy textbooks treat the resource, the rotor and the electrical system as connected parts of one conversion chain [3]. The international standard for small wind turbines likewise covers the turbine together with its support structure, controller, wiring, disconnects and interconnection with the load [4]. That systems view is the starting point here. The rotor may harvest more energy at 21 metres than at 9 metres, but the house does not use harvested energy in the abstract. It uses energy delivered at the battery terminals, after conversion, cable heating and any curtailment imposed by a full battery or a charge controller. The audit boundary is therefore the battery terminals, not the rotor disc.\n\nThree effects make the height gain smaller than the cube law alone suggests. First, the power law of wind shear gives diminishing speed increments for equal added metres, because each step is a smaller fractional increase in height. Second, cable loss grows with the square of current, and a taller tower produces its extra energy precisely by pushing more current through a longer cable. Third, every real turbine has a rated cap, a furling system, a brake or a controller limit. In hours when the shorter tower already reaches that cap, extra height adds no generation at all, while the longer cable still subtracts its loss. Those three effects are quantified together in the model below.\n\nThe contribution of this article is a transparent, recomputable audit of that chain for one declared farm scenario. It is not a product test, a site assessment or an installation recommendation. The scenario is invented and composite, with every input stated so that a reader can change one input at a time and watch the conclusion move. The central finding can be stated early. Height still wins in the base case, by a large margin, but it wins by less than the cube law promises, its marginal return falls quickly, and cable and voltage choices recover energy on the same scale as several metres of tower. A buyer who audits only the rotor will overvalue height and undervalue copper and voltage.\n\nThe educational value of the problem is part of its appeal. A student can verify every step with school physics: a power law for shear, a cubic law for wind power, resistance proportional to length over area, and loss proportional to current squared. No step requires trusting a brochure. Yet the combined answer is not obvious from any single formula, because the formulas push in opposite directions and a cap interrupts the smoothest of them. That tension between simple laws and a non-obvious system answer is exactly what an energy audit is for. It also mirrors the household decision, where each supplier can quote a true number about one component while the delivered total quietly disappoints.\n\nThe article proceeds in four steps. The theoretical background sets out shear, rotor power, cable resistance and battery charging in one notation. The approach declares the invented scenario, the wind bins and the exact equations used for every table. The development and discussion section reports the base case, the marginal return to height, and sensitivities to shear exponent, cable size, distance and charging voltage. It also examines the capped-hour reversal, in which a taller tower delivers less than a shorter one. The conclusion states the decision rule that follows, together with the limits that a real site study would still have to remove."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Wind resource analysis begins with the vertical profile of mean wind speed. In the power-law approximation, speed at height h is the speed at a reference height multiplied by the height ratio raised to a shear exponent, usually written alpha [5]. Open, smooth terrain has a small alpha, while rough ground with hedgerows, trees and buildings has a larger one. The exponent is therefore a property of the site and the weather, not a tuning knob chosen to make a project look good. Using a large alpha for an open field invents energy that the air will not deliver. Using a small alpha beside a woodlot throws away a real reason to build higher.\n\nThe power law is an approximation, and its limits are well documented. Atmospheric boundary-layer theory more fundamentally describes a logarithmic profile, with corrections for stability and surface roughness [6]. Measured shear coefficients vary by season, hour, direction and atmospheric stability, so a single annual exponent is already a compression of a moving quantity [7]. For a school-level and household-level audit, the power law remains useful because it is transparent and because its error can be bracketed. This article brackets alpha between 0.14 and 0.30 and treats 0.20 as the base case for farmland with scattered obstacles. Any conclusion that flipped inside that bracket would be reported as fragile. The main conclusion does not flip, although its size changes substantially.\n\nThe kinetic power carried through a rotor disc is one half of air density times swept area times the cube of wind speed [3]. Only a fraction can be extracted, bounded by the Betz limit and reduced further by blade, generator, rectifier and controller losses. Here those reductions are folded into one declared electrical power coefficient before the cable. That simplification is honest only if its role is clear. It does not claim that a real rotor keeps the same coefficient at every speed. It claims that, for comparing tower heights with the same machine, a fixed coefficient below the Betz limit exposes the shear and cable arithmetic without hiding it inside a proprietary power curve. A measured power curve would be better for buying a named machine. It would not change the structure of the audit.\n\nShear also acts across the rotor disc itself, not only between tower heights. The top of the disc meets faster air than the bottom, and the tower disturbs the flow once per blade passage. Work on wind shear and tower shadow shows that these effects produce periodic torque and power oscillations in wind turbines [8]. A taller tower generally moves the whole disc into faster and less obstructed air, which can reduce that uneven loading. The present model uses hub-height speed only, so it captures the mean-energy effect of height and ignores fatigue, noise and control consequences. Those ignored effects mostly favour adequate height, which is one reason the energy audit must not be read as permission to build low beside obstacles.\n\nThe cable is the second physical system in the chain. Resistance of a uniform conductor is resistivity times length divided by cross-sectional area, and copper resistivity at 20 degrees Celsius is about 1.68 times ten to the minus eight ohm-metres [9]. Two features matter for a battery system. The cable is a loop, so the relevant length is twice the one-way run. And the loss is current squared times resistance, so it grows faster than the delivered power. Doubling current quadruples cable heating. A cable that looks harmless at a gentle charging current can become a serious tax in the windiest, most valuable hours. Temperature adds a further correction, because copper resistivity rises as the conductor warms [9]. The base case holds resistivity at its 20 degree value and treats warming as a declared limit.\n\nBattery voltage decides how punishing that cable tax is. Delivered power is voltage times current, so the same power at 14 volts needs twice the current of the same power at 28 volts, and four times the cable loss for the same resistance. Battery handbooks treat charging voltage, acceptance, state of charge and temperature as coupled quantities rather than a fixed label on the case [10]. A nominal 24 volt bank being charged may sit near 28 volts, while a nearly full bank accepts less current and forces the controller to divert or curtail energy. This audit fixes charging voltage within each sensitivity case and counts energy delivered to the terminals. Energy actually stored can be lower when the bank is full. That distinction is kept explicit throughout, because counting curtailed energy as household supply is a common sizing error.\n\nThe cap deserves theoretical attention of its own, because it converts a smooth resource into a piecewise one. Below the cap, delivered power responds strongly to height through the cubic term, minus a quadratic cable tax. Above the cap, generation is flat and only the tax responds, so delivered power falls as height and cable length grow. Between those regimes lies the most valuable wind band for a taller tower: fast enough to matter, slow enough to remain uncapped. A site whose wind sits mostly in that band rewards height generously. A very windy site with a modest generator spends many hours above the cap, where height is nearly worthless for energy, however useful it may be for clearance or turbulence. Matching rotor size, generator rating and tower height to the local wind distribution is therefore one decision, not three.\n\nCable temperature and contact resistance push the same way, if more quietly. Copper resistivity rises by roughly 0.39 percent per degree Celsius, so a conductor running 30 degrees above the reference temperature carries about 12 percent more resistance than the base case assumes [9]. Corroded terminals, loose lugs and undersized connectors add fixed resistances that this model omits entirely. At charging currents near 18 amperes, even a hundredth of an ohm of unwanted contact resistance dissipates over 3 watts and, worse, concentrates that heat at a terminal. None of this changes the ranking in the base case. It does mean the base case is mildly optimistic about every tower, and most optimistic about the tallest, highest-current one.\n\nPractical small-wind literature has long insisted that towers, cables, controllers, dump loads and batteries be designed together, with safety treated as part of design rather than as an afterthought [11]. The theoretical point for this audit is narrower. Height multiplies wind speed by a factor below one plus a modest increment, and generation by roughly the cube of that factor, until a cap intervenes. Cable length, by contrast, grows additively with height, while cable loss grows with the square of a current that height itself has raised. The race between a cubic gain and a quadratic tax, refereed by a cap, is the whole problem. The approach section turns that race into numbers."
+    },
+    {
+      "title": "Approach",
+      "text": "The scenario is a declared invented composite farm, built for audit arithmetic and not copied from a real installation. The turbine has a rotor diameter of 2.4 metres, giving a swept area of 4.52 square metres. Air density is 1.225 kilograms per cubic metre. The electrical power coefficient before the cable is 0.28, a plausible value below the Betz limit that folds rotor, generator and rectifier behaviour into one number. Generation is zero below a hub-height cut-in speed of 3 metres per second. It is capped at 600 watts, representing rating, furling or controller limitation in a deliberately simple form. No named product is being described, and no product claim should be read into these inputs.\n\nWind is represented by nine daily bins defined at the 9 metre reference height. The bins run from 2 to 10 metres per second, with hours per day of 3, 4, 4.5, 4, 3.5, 2.5, 1.5, 0.7 and 0.3 respectively. They sum to 24 hours and give a mean reference speed of 4.83 metres per second. A binned distribution is used instead of cubing the mean speed, because the cube law makes windy hours contribute disproportionately to energy. Cubing a mean would understate generation and distort the comparison between heights. The bins are invented, but their role is methodological. They force the audit to count capped hours, cut-in hours and ordinary hours separately, which is exactly where the height story changes.\n\nTower heights of 9, 12, 15, 18 and 21 metres are compared with the same rotor, the same wind bins and the same battery. Hub speed in each bin follows the power law from the 9 metre reference, with base shear exponent 0.20. Sensitivities repeat the calculation at alpha 0.14 for open terrain and 0.30 for rough, obstructed terrain. Siting guidance in practical wind literature stresses that obstacles, fetch and turbulence can matter as much as the nominal resource [12]. The alpha bracket is the model's way of respecting that warning without pretending to survey a real farm. A real decision would need measured wind at or near hub height, or a defensible correction from a nearby mast.\n\nThe house and battery room stand 25 metres horizontally from the tower base in the base case. One-way cable length is tower height plus that distance plus a 3 metre service allowance for bends, entries and terminations. The loop length is twice the one-way length. Base cable is copper of 6 square millimetres cross-section, with sensitivities at 2.5, 4, 10 and 16 square millimetres. Distance sensitivities use 10, 60 and 100 metres. Charging voltage is 28 volts in the base case, with 14 and 56 volt sensitivities representing nominal 12, 24 and 48 volt banks under charge. These are electrical comparisons, not wiring instructions. Cable protection, earthing, lightning, disconnects and code compliance belong to qualified design under the applicable standard [4].\n\nFor each bin, generated power is the smaller of the 600 watt cap and the cubic expression, or zero below cut-in. Current is not approximated as generated power divided by voltage, because that would ignore the voltage dropped in the cable itself. Instead the audit solves the exact balance in which generated power equals delivered power plus cable heating. Delivered power is charging voltage times current, and cable heating is current squared times loop resistance. The resulting quadratic gives current directly, with no iteration and no hidden spreadsheet step. Daily energies are the bin powers multiplied by bin hours and summed. Battery modelling literature likewise distinguishes terminal quantities from internal state, and this audit stays at the terminals [13]. Stored energy, round-trip efficiency and load matching are discussed as limits, not silently included.\n\nThree checks guard the arithmetic. First, generated energy must equal delivered energy plus cable loss in every row, and it does by construction of the quadratic. Second, the uncapped cubic factor between heights is compared with the delivered factor, so the size of the cable and cap tax is visible rather than asserted. Third, each sensitivity changes one input at a time from the base case. That discipline matters because tower height, cable size and voltage interact. Changing two at once can make a poor tower look good by quietly buying a better cable. One-at-a-time sensitivities keep the price of each improvement attached to the improvement itself, even though money prices are deliberately not invented.\n\nA single worked bin shows the machinery without the table. Take the bin with 6 metres per second at 9 metres, which lasts 3.5 hours per day. At 9 metres the rotor generates 168 watts and delivers 161 watts, losing 7 watts in the cable. At 15 metres shear lifts hub speed to 6.65 metres per second, generation rises to 228 watts, and delivery reaches 214 watts after a 14 watt cable loss. At 21 metres hub speed is 7.11 metres per second, generation is 279 watts, delivery is 256 watts, and the cable takes 23 watts. Delivered power in this ordinary, uncapped bin rises by 33 percent from 9 to 15 metres and by 59 percent from 9 to 21 metres. Those are healthy gains. The daily totals gain less, because calm bins gain little, capped bins gain nothing or lose, and every bin pays the longer cable. Reporting one bin and reporting the day answer different questions, and the audit keeps both in view.\n\nRounding is declared so that recomputation matches. Energies are reported to two decimal places in kilowatt-hours per day, percentages to one decimal place, and powers to the nearest watt. Underlying values are carried unrounded through the bin sum. Small disagreements in the last reported digit, from a reader using rounded intermediates, are therefore expected and immaterial. Disagreements larger than that indicate a changed input, which is the intended use of the model. The equations list gives the exact forms, including the quadratic current solution, so that a classroom or a household can rebuild the table in a spreadsheet and then replace the invented wind bins with measured ones.\n\nWhat the approach deliberately excludes should be stated before results, not after them. There is no turbulence derating, no yaw error, no blade soiling or icing, no availability loss, no battery round-trip loss, no inverter loss and no curtailment when the bank is full. There is no structural, foundation, guy-wire, lightning or maintenance calculation. There are no prices, because tower and cable prices vary by place and date and invented prices would manufacture a payback period. The audit answers an energy question with declared inputs. It gives a household or a class the structure into which measured wind, a real power curve, local prices and professional siting advice can later be inserted."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "In the base case, height wins clearly and the cable tax is visible but not decisive. Delivered energy rises from 2.92 kilowatt-hours per day at 9 metres to 3.35 at 12 metres, 3.71 at 15 metres, 4.03 at 18 metres and 4.25 at 21 metres. Annualised without any availability or storage loss, those figures are about 1066, 1355 and 1552 kilowatt-hours at 9, 15 and 21 metres. Generated energy before the cable rises faster, from 3.12 to 4.05 to 4.74 kilowatt-hours per day across the same three heights. The difference is cable loss, growing from 0.20 to 0.34 to 0.48 kilowatt-hours per day. As a share of generation, the tax rises from 6.4 percent at 9 metres to 8.5 percent at 15 metres and 10.2 percent at 21 metres. Height buys energy and simultaneously raises the percentage skimmed on the way down.\n\nThe marginal return falls steadily, which is the first correction to the simple advice. Moving from 9 to 12 metres adds 14.8 percent more delivered energy. The next three metres, to 15, add 10.7 percent. Then come 8.5 percent to 18 metres and only 5.6 percent to 21 metres. Nothing has gone wrong in those later steps. The height ratio is simply smaller, the cap binds in more hours, and the cable is longer while carrying more current. A sales claim that quotes the gain from the first step as if it repeated at every step would overstate the top of the tower. The honest unit is not metres of tower. It is delivered kilowatt-hours per added metre, at the height where the decision is actually being made.\n\nComparing the cube law with the delivered result shows the size of the combined tax. At alpha 0.20, hub speed at 15 metres is 1.108 times the 9 metre speed, so uncapped generation would rise by a factor of 1.359. Delivered energy rises by a factor of only 1.271. At 21 metres the speed factor is 1.185 and the uncapped cubic factor is 1.663, while delivered energy rises by a factor of 1.456. The missing growth is not a mystery and not a modelling error. Part is the 600 watt cap, which refuses extra generation in the windiest bins. Part is cable heating, which takes a rising share. An audit that reported only rotor energy would claim the cubic factor and leave the household to discover the rest in a battery that charges more slowly than promised.\n\nThe capped hours produce the sharpest result in the article. Consider the bin with 10 metres per second at the 9 metre reference. Every tower height generates the capped 600 watts, because even the 9 metre hub is already at the cap. Delivered power is then 527 watts from the 9 metre tower, 518 watts from the 15 metre tower and 509 watts from the 21 metre tower. In that hour, higher is strictly worse. The taller tower has bought wind it is not allowed to use, and paid for it with a longer cable. The same reversal begins in the 8 metre bin at 21 metres, where generation reaches the cap while the 15 metre tower is still below it. Daily totals still favour height because uncapped hours dominate this distribution. A windier site, a smaller generator cap or a fuller battery would give capped hours more weight and erode the height advantage further.\n\nShear uncertainty changes the size of the prize more than any other single input. At 15 metres, delivered energy is 3.45 kilowatt-hours per day if alpha is 0.14, 3.71 at the base 0.20, and 4.17 at 0.30. The rough-site value is about 21 percent above the open-site value for the identical tower and machine. This is why a borrowed shear exponent is dangerous. It is also why obstacle clearance guidance exists alongside energy arithmetic [2]. On a rough site, height is partly buying escape from turbulence and obstruction, not merely a smoother profile. On an open site, the same money may do more work in cable, voltage or rotor size. Measuring wind, or at least classifying fetch and obstacles honestly, precedes choosing height. The model cannot supply that local knowledge.\n\nCable cross-section is the quiet competitor to tower height. At 15 metres, delivered energy is 3.39 kilowatt-hours per day with 2.5 square millimetre copper, 3.58 with 4, 3.71 with the base 6, 3.83 with 10 and 3.91 with 16. Upgrading from 6 to 10 square millimetres gains 0.12 kilowatt-hours per day. Upgrading from a poor 2.5 to 10 gains 0.44, which is comparable to the 0.54 gained by raising the tower from 15 to 21 metres on the base cable. Copper is not free, and its mass is easy to state. The 15 metre base loop contains about 4.6 kilograms of copper at 6 square millimetres and about 7.7 kilograms at 10. Whether that extra metal is cheaper than six metres of tower, foundation and guying is a local price question. Energetically, the comparison belongs on the same page, and catalogue sizing that ignores it is incomplete.\n\nCharging voltage is stronger still, because loss scales with current squared. At 15 metres on the base cable, delivered energy is 3.14 kilowatt-hours per day at 14 volts, 3.71 at 28 volts and 3.95 at 56 volts. Moving from a nominal 12 volt bank to a nominal 24 volt bank recovers 0.57 kilowatt-hours per day in this scenario, slightly more than the 15 to 21 metre tower step. That does not make voltage a free choice. Loads, inverter, controller, battery configuration and safety all change with bank voltage, and battery behaviour under charge is more subtle than a fixed terminal voltage [10]. It does mean that a low-voltage bank at the end of a long cable is an energy decision with a measurable daily price. Long low-voltage runs should trigger the same scrutiny as a short tower.\n\nDistance punishes in the same direction. At 15 metres, moving the battery room from 25 to 60 metres from the tower cuts delivered energy from 3.71 to 3.51 kilowatt-hours per day. At 100 metres it falls to 3.33, below the 12 metre tower at the base distance. Siting a turbine far from the house for wind or noise reasons may still be right, but the cable run is part of the site, not an accessory added afterwards. Practical guidance on siting and system layout makes the same point in qualitative form [12]. The quantitative version is that 75 extra metres of separation cost about as much delivered energy as three metres of tower height gained. A site plan drawn only around wind direction misses that trade.\n\nBattery acceptance is the limit most likely to overturn a naive reading of daily totals. A nominal 24 volt, 200 ampere-hour bank stores 4.8 kilowatt-hours nominally, and only about half of that is routinely usable for a lead-acid bank if depth of discharge is limited for life. Base delivered energy at 15 metres, 3.71 kilowatt-hours per day, already exceeds that usable window. Without daytime loads, a dump load or a larger bank, some delivered energy cannot be stored and will be curtailed by the controller. Battery state, acceptance and ageing therefore decide how much terminal energy becomes household supply [13]. A taller tower that mostly adds energy in already windy, already full hours may add little useful supply. Load timing matters as much as daily totals, and this audit's terminal boundary must be remembered when its numbers are used.\n\nA larger rotor is the comparison this audit does not run, and the omission should be understood rather than hidden. Swept area grows with diameter squared, so a modestly larger rotor can add generation at every height without lengthening the cable. It also reaches the cap sooner, loads the tower more heavily, and may need a stronger structure and a larger controller. Height and rotor size are substitutes in energy and complements in structure. A household quoted a taller tower for the same machine should ask what the same money buys in rotor diameter, just as it should ask what it buys in copper. The present audit isolates height because the claim under test is about height. Its method, however, extends directly: replace the area, keep the bins, and compare delivered energy rather than catalogue watts.\n\nMaintenance and access pull against the tallest option in ways energy tables omit. A tilt-up guyed tower can be lowered for blade, bearing and slip-ring service, which practical literature treats as a major virtue of small systems [11]. Taller towers need larger guy radii, more land kept clear of anchors, heavier lifting gear and more consequential mistakes during erection. A tower that is theoretically better but practically unserviceable will lose its advantage to downtime. Availability is an energy term too, even when it is not in the equation. One calm week awaiting a crane can erase a year of marginal height gain. The base case assumes perfect availability at every height, which again flatters the tallest tower.\n\nThere is also a fairness point in how such systems are sold and discussed. Quoting rated watts, mean wind speed and tower height separately invites the buyer to multiply optimistic numbers that never occur together. Rated power occurs in strong wind, when the cap and cable tax are largest. Mean wind speed, cubed, understates the resource, while peak claims overstate what a battery can absorb. An honest quotation would state expected delivered energy per day at the battery terminals, for a stated wind distribution, cable run and bank voltage, with curtailment assumptions named. That is the standard this audit applies to itself. Its scenario is invented, but its accounting boundary is the one a buyer should demand from any real proposal.\n\nThe results support a decision order rather than a universal height. First, satisfy clearance, safety, structure and local rules, because no energy gain excuses an unsafe or badly sited tower [4]. Second, establish the wind and shear honestly, because alpha uncertainty swamps small hardware differences. Third, audit tower, cable and voltage as one chain, comparing delivered energy per added metre, per added kilogram of copper and per voltage step. Fourth, check that the battery and loads can absorb the energy in the hours it arrives. Only then do prices convert the energy ranking into a buying ranking. In the base scenario that order still builds reasonably high. It simply refuses to let height claim credit for energy that the cable, the cap or a full battery will take away."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The audit set out to test a familiar claim: that putting a small farm wind turbine higher is an unqualified gain for a house charging batteries. In the declared base scenario the claim survives in direction and fails in magnitude. The battery receives 4.25 kilowatt-hours on an average day from the 21 metre tower, against 3.71 from the 15 metre tower and 2.92 from the 9 metre tower. Height is worth having. But cable loss rises from 6.4 to 10.2 percent of generation, each successive three metres buys less than the last, and the delivered gain falls well short of the uncapped cubic factor. The rotor's promise and the battery's receipt are different numbers, and only the second one lights the house.\n\nTwo findings deserve to travel beyond this scenario. In capped high-wind hours, a taller tower can deliver less than a shorter one, because generation is fixed by the cap while cable loss still grows with length. And improvements usually treated as accessories rival height itself: a thicker cable, a shorter run or a higher charging voltage each recover energy comparable to several metres of tower. Shear uncertainty is larger than any of these, which returns the decision to the site. Clearance guidance, measured wind and honest obstacle assessment come before hardware arithmetic [2], and the standard's systems view of turbine, tower, wiring and load is the right frame for the whole choice [4].\n\nThe limits are plain. The scenario is invented, the power coefficient is fixed, turbulence and yaw are absent, battery acceptance and round-trip loss are discussed but not modelled, and no prices are claimed. A real project needs measured wind, a real power curve, professional structural and electrical design, and local costs. For teaching, the scenario offers a compact lesson in systems thinking. Each law is simple, each input is visible, and yet the conclusion requires holding shear, cubic power, quadratic loss, a cap and a battery boundary in mind at once. Students can be asked to predict the capped-hour reversal before computing it, to find which sensitivity rivals three metres of tower, and to state what measurement would most reduce uncertainty. Those questions have definite answers inside the model and instructive uncertainty outside it. That combination, rather than any single kilowatt-hour figure, is what transfers to other energy decisions, from solar cable runs to micro-hydro penstocks.\n\nWithin those limits, the contribution is a recomputable chain from shear to battery terminals, with every input declared and every sensitivity changing one variable at a time. Used that way, the audit changes the question a household asks. Not how high can the tower go, but where the next metre, the next kilogram of copper and the next volt each buy the most delivered energy."
+    }
+  ],
+  "slug": "small-wind-turbine-tower-height-shear-cable-loss-battery-charge-audit-physics",
+  "tables": [
+    {
+      "caption": "Base-case daily energy by tower height, with shear exponent 0.20, 6 square millimetre copper cable, 25 metre separation and 28 volt charging.",
+      "rows": [
+        [
+          "Tower height (m)",
+          "Generated (kWh/day)",
+          "Delivered (kWh/day)",
+          "Cable loss (kWh/day)",
+          "Loss share (%)",
+          "Marginal gain (%)"
+        ],
+        [
+          "9",
+          "3.12",
+          "2.92",
+          "0.20",
+          "6.4",
+          "base"
+        ],
+        [
+          "12",
+          "3.62",
+          "3.35",
+          "0.27",
+          "7.4",
+          "14.8"
+        ],
+        [
+          "15",
+          "4.05",
+          "3.71",
+          "0.34",
+          "8.5",
+          "10.7"
+        ],
+        [
+          "18",
+          "4.45",
+          "4.03",
+          "0.42",
+          "9.5",
+          "8.5"
+        ],
+        [
+          "21",
+          "4.74",
+          "4.25",
+          "0.48",
+          "10.2",
+          "5.6"
+        ]
+      ],
+      "source": "Computed from the declared invented composite scenario: 2.4 metre rotor, electrical coefficient 0.28, 600 watt cap, nine wind bins at 9 metres, exact quadratic cable-loss balance."
+    },
+    {
+      "caption": "One-at-a-time sensitivities at a 15 metre tower, each row changing a single input from the base case.",
+      "rows": [
+        [
+          "Change from base case",
+          "Delivered (kWh/day)",
+          "Difference (kWh/day)"
+        ],
+        [
+          "Shear exponent 0.14 instead of 0.20",
+          "3.45",
+          "-0.26"
+        ],
+        [
+          "Shear exponent 0.30 instead of 0.20",
+          "4.17",
+          "+0.46"
+        ],
+        [
+          "Cable 2.5 instead of 6 square millimetres",
+          "3.39",
+          "-0.32"
+        ],
+        [
+          "Cable 10 instead of 6 square millimetres",
+          "3.83",
+          "+0.12"
+        ],
+        [
+          "Separation 100 instead of 25 metres",
+          "3.33",
+          "-0.38"
+        ],
+        [
+          "Charging at 14 instead of 28 volts",
+          "3.14",
+          "-0.57"
+        ],
+        [
+          "Charging at 56 instead of 28 volts",
+          "3.95",
+          "+0.24"
+        ]
+      ],
+      "source": "Computed from the same declared scenario, changing only the named input in each row; base delivered energy is 3.71 kWh/day."
+    }
+  ],
+  "title": "Higher Is Not Free: Tower Height, Wind Shear and Cable Loss in a Small Farm Wind Turbine Charging Batteries"
+}
