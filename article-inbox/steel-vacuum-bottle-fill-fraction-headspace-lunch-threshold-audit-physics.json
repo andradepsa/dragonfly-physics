@@ -1,0 +1,344 @@
+{
+  "abstract": "The objective of this article is to determine how the fill fraction of a steel vacuum bottle changes the temperature of a hot drink carried to a school lunch five hours later. The method is a declared invented composite audit that separates a fixed neck and lid heat leak from a wetted wall leak proportional to fill fraction, then applies lumped Newton cooling to four fill levels. The result is that a full seven hundred and fifty millilitre bottle reaches about seventy-two point five degrees Celsius, a half-filled bottle reaches sixty-eight point three degrees, and a quarter-filled bottle falls to sixty-one point eight degrees. The sixty-five degree working threshold requires roughly thirty-four percent fill under the declared inputs. The conclusion is that fill fraction should be reported beside bottle type, because the fixed leak is shared by less water when the bottle is partly empty, and a naive proportional model wrongly predicts almost no penalty for carrying less drink.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT102",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the pre-test and quality verification before delivery.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every temperature, conductance and time value is fully derived in the text, tables and equations from the declared invented composite inputs, so the audit can be recomputed without additional data.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the bottle, drink, backpack and school lunch are a declared invented composite model stated in the Approach section, and no real measurement was made.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a Creative Commons Attribution 4.0 International (CC BY 4.0) license."
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Capacitance: C(f) = 3139.5 x f + 120 J/K, with f the fill fraction",
+    "Conductance: UA(f) = 0.020 + 0.025 x f W/K, fixed neck term plus wetted wall term",
+    "Fixed-loss share: s(f) = 0.020 / UA(f), giving 0.76 at f = 0.25 and 0.44 at f = 1",
+    "Time constant: tau(f) = C(f) / UA(f), giving 9.58 h at f = 0.25 and 20.12 h at f = 1",
+    "Newton cooling: T(t) = 28 + 57 x exp(-t / tau), with t in hours",
+    "Lunch at five hours: T = 61.8 C at f = 0.25, 68.3 C at f = 0.50, 72.5 C at f = 1",
+    "Threshold: T(5 h) = 65 C gives f = 0.34, about 255 mL in the declared 750 mL bottle",
+    "Time to 65 C: t = tau x ln(57 / 37), giving 4.14 h at f = 0.25 and 8.69 h at f = 1",
+    "Headspace vapour cost at half fill: about 301 J, under 0.2 K of bulk temperature",
+    "Naive proportional model: UA = 0.045 x f W/K predicts 73.6 C at f = 0.25 after five hours"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "steel vacuum bottle",
+    "fill fraction",
+    "headspace",
+    "Newton cooling",
+    "thermal insulation",
+    "school lunch"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:49:16Z",
+  "references": [
+    {
+      "authors": "Anyanwu, C. S.; Gad, A.; Bilal, H.; Ewim, D. R. E.",
+      "database": "crossref",
+      "source": "The Journal of Engineering and Exact Sciences",
+      "source_site": "https://doi.org/",
+      "title": "Heat analysis of a vacuum flask",
+      "url": "https://doi.org/10.18540/jcecvl8iss11pp15174-01e",
+      "year": 2022
+    },
+    {
+      "authors": "Vollmer, M.",
+      "database": "iop",
+      "source": "European Journal of Physics",
+      "source_site": "https://doi.org/",
+      "title": "Newton's law of cooling revisited",
+      "url": "https://doi.org/10.1088/0143-0807/30/5/014",
+      "year": 2009
+    },
+    {
+      "authors": "Davidzon, M. I.",
+      "database": "elsevier",
+      "source": "International Journal of Heat and Mass Transfer",
+      "source_site": "https://doi.org/",
+      "title": "Newton's law of cooling and its interpretation",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2012.03.035",
+      "year": 2012
+    },
+    {
+      "authors": "Ferreira, J. P. M.",
+      "database": "iop",
+      "source": "Physics Education",
+      "source_site": "https://doi.org/",
+      "title": "How a soup bowl and a coffee cup cool down",
+      "url": "https://doi.org/10.1088/1361-6552/ad6ac9",
+      "year": 2024
+    },
+    {
+      "authors": "Kalnæs, S. E.; Jelle, B. P.",
+      "database": "elsevier",
+      "source": "Applied Energy",
+      "source_site": "https://doi.org/",
+      "title": "Vacuum insulation panel products: A state-of-the-art review and future research pathways",
+      "url": "https://doi.org/10.1016/j.apenergy.2013.11.032",
+      "year": 2014
+    },
+    {
+      "authors": "Baetens, R.; Jelle, B. P.; Thue, J. V.; Tenpierik, M. J.; Grynning, S.; Uvsløkk, S.; Gustavsen, A.",
+      "database": "elsevier",
+      "source": "Energy and Buildings",
+      "source_site": "https://doi.org/",
+      "title": "Vacuum insulation panels for building applications: A review and beyond",
+      "url": "https://doi.org/10.1016/j.enbuild.2009.09.005",
+      "year": 2010
+    },
+    {
+      "authors": "Wakili, K. G.; Bundi, R.; Binder, B.",
+      "database": "taylor-francis",
+      "source": "Building Research and Information",
+      "source_site": "https://doi.org/",
+      "title": "Effective thermal conductivity of vacuum insulation panels",
+      "url": "https://doi.org/10.1080/0961321042000189644",
+      "year": 2004
+    },
+    {
+      "authors": "Capozzoli, A.; Fantucci, S.; Favoino, F.; Perino, M.",
+      "database": "mdpi",
+      "source": "Energies",
+      "source_site": "https://doi.org/",
+      "title": "Vacuum Insulation Panels: Analysis of the Thermal Performance of Both Single Panel and Multilayer Boards",
+      "url": "https://doi.org/10.3390/en8042528",
+      "year": 2015
+    },
+    {
+      "authors": "Boafo, F. E.; Kim, J.-H.; Ahn, J.-G.; Kim, S.-M.; Kim, J.-T.",
+      "database": "mdpi",
+      "source": "Energies",
+      "source_site": "https://doi.org/",
+      "title": "Vacuum Insulation Panel: Evaluation of Declared Thermal Conductivity Value and Implications for Building Energy",
+      "url": "https://doi.org/10.3390/en16155841",
+      "year": 2023
+    },
+    {
+      "authors": "Bastos, R. O.; Cordeiro Filho, L. A.; Ikeoka, R. A.",
+      "database": "iop",
+      "source": "Physics Education",
+      "source_site": "https://doi.org/",
+      "title": "Newton's law of cooling with a low-cost thermoscope: physics in the time of covid-19",
+      "url": "https://doi.org/10.1088/1361-6552/ac5c6c",
+      "year": 2022
+    },
+    {
+      "authors": "Casaburo, F.",
+      "database": "iop",
+      "source": "Physics Education",
+      "source_site": "https://doi.org/",
+      "title": "Teaching physics by Arduino during COVID-19 pandemic: Measurement of the Newton's cooling law time-constant",
+      "url": "https://doi.org/10.1088/1361-6552/ac8408",
+      "year": 2022
+    },
+    {
+      "authors": "Wibowo, E.; Ulya, N.; Farizi, M. R.; Fitriyanti, N.",
+      "database": "crossref",
+      "source": "Momentum: Physics Education Journal",
+      "source_site": "https://doi.org/",
+      "title": "Derivation of Newton's law of cooling and heating: Heating the water then cooling it down naturally to the room temperature",
+      "url": "https://doi.org/10.21067/mpej.v7i1.6889",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A steel vacuum bottle carried to school looks like a solved problem. The double wall is evacuated, the inner surface is bright, and the lid closes the mouth. A hot drink poured in the morning is expected to remain hot at lunch. Yet two students can carry the same model of bottle and report different lunches. One bottle is filled to the neck. The other is only half full because the drink was shared at breakfast. At midday the first drink is still clearly hot, while the second is merely warm. The difference is often blamed on the brand, the weather or the quality of the vacuum. This article argues that a quieter variable deserves attention first. That variable is the fill fraction, meaning the share of the internal volume occupied by liquid rather than by headspace air and vapour.\n\nThe question matters because vacuum flask performance is usually discussed through wall materials, insulation layers and bottleneck geometry. Direct modelling of a vacuum flask has varied geometrical and material properties while following coffee temperature over many hours [1]. Such work establishes that a good flask can retain heat for a long school morning. It does not, by itself, tell a family how much penalty follows from carrying only part of a bottle. Product claims also tend to assume a full container. A claim measured at full fill may therefore be honest and still misleading for the common half-filled case. The audit developed here isolates that everyday case. It asks how much of the cooling penalty is simple loss of thermal mass, and how much comes from a fixed leak that does not shrink when the liquid level falls.\n\nThe physical intuition is easy to state and easy to get wrong. Less water means less stored heat, so the same heat leak produces a larger temperature fall. That part is familiar. The subtle part is that not every leak path scales with the wetted wall area. The neck, stopper, seal and lid form a thermal bridge near the mouth. Their conductance is present whether the bottle is full or quarter full. The wetted vacuum wall, by contrast, presents less hot area when the level is low. A model that scales the whole conductance with fill fraction therefore misses the fixed share. It can even predict that a partly filled bottle cools slightly more slowly, because the steel inner wall adds a constant heat capacity. Separating fixed and proportional leaks reverses that prediction. This separation is the central move of the article.\n\nCooling of a well mixed liquid is commonly summarised by an exponential approach toward ambient temperature. The exponential form is useful, but its constant hides geometry, surface condition and heat transfer mechanism [2]. In a bottle audit, that hidden constant must be opened up rather than treated as a property of the drink alone. The time constant depends on thermal capacitance divided by total conductance. Fill fraction changes the numerator strongly. It changes the denominator only partly, because the neck leak remains. The ratio therefore falls faster than a simple volume argument might suggest. Headspace adds a second, smaller effect. Warm vapour must fill the empty space, and some vapour condenses on cooler parts near the lid. The calculation below shows that this vapour term is real but secondary. The fixed leak, not the vapour, is the main reason a low fill crosses a lunch threshold early.\n\nThis article makes a novel contribution by turning that distinction into a threshold audit for a school lunch. The contribution is a new framework with three reported quantities. The first quantity is the fixed-loss share, defined as the neck and lid conductance divided by total conductance at each fill level. The second quantity is the five-hour lunch temperature at four fill fractions. The third quantity is the minimum fill fraction that keeps the drink at or above a stated working threshold. Together, these quantities convert a vague warning to fill the bottle into a checkable number. They also show when the warning matters most. A short trip to a nearby classroom is forgiving. A five-hour wait in a warm backpack is not. The framework is deliberately simple enough to recompute by hand.\n\nThe scenario is a declared invented composite, not a measurement. No real bottle, drink, student or school was observed. The bottle holds seven hundred and fifty millilitres when full. The drink starts at eighty-five degrees Celsius. Ambient temperature is twenty-eight degrees Celsius, representing a warm room or shaded backpack rather than direct sun. Lunch occurs after five hours. The working threshold is sixty-five degrees Celsius, chosen as a clearly hot drink rather than as a food safety rule. An ordinary uninsulated bottle is included only as a contrast. Its role is to show that vacuum insulation still dominates the comparison. The main comparison, however, is inside the vacuum bottle family. It is full against half, and half against quarter, with every other declared input held steady.\n\nThe results can be previewed without the full derivation. Under the declared inputs, the full bottle reaches about seventy-two point five degrees Celsius after five hours. The three-quarter bottle reaches about seventy-one degrees. The half-filled bottle reaches about sixty-eight point three degrees. The quarter-filled bottle reaches only about sixty-one point eight degrees, below the working threshold. The threshold fill fraction is about zero point three four, or roughly two hundred and fifty-five millilitres in the declared bottle. A naive model that scales all conductance with fill predicts temperatures near seventy-two to seventy-four degrees at every level. That naive result is not a small rounding difference. It hides the very penalty a user needs to know. The sections that follow explain the theory, state the method, develop the numbers and test their sensitivity."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Heat leaves a hot bottle through several paths acting in parallel. Conduction carries heat through the neck, stopper and any solid bridge between inner and outer walls. Radiation crosses the evacuated gap from the warm inner wall to the cooler outer wall. Residual gas conduction is small when the vacuum is good, but it is not identically zero. Convection and radiation then remove heat from the outer surface to the room. Evaporation matters mainly when the lid is opened or when vapour condenses on a cooler internal surface. A lumped audit does not resolve each microscopic path. It groups them into conductances that can be added. That grouping is legitimate when the liquid is well mixed and one temperature describes the drink. The grouping becomes misleading only when a constant path is mistaken for a proportional path.\n\nNewton cooling supplies the time dependence for the lumped model. The rate of temperature change is proportional to the difference between drink temperature and ambient temperature [2]. The proportionality is set by total conductance divided by thermal capacitance. Integration gives an exponential decay of the temperature excess. The excess is the drink temperature minus ambient temperature, not the drink temperature itself. This distinction matters in warm climates. A drink at sixty-five degrees in a twenty-eight degree room has an excess of thirty-seven kelvin. The same drink in a twenty degree room has an excess of forty-five kelvin. It therefore loses heat faster in the cooler room, even though the thermometer reading at the start is identical. Reporting ambient temperature is thus part of reporting any bottle result.\n\nThe exponential law is an approximation with known limits. Its interpretation depends on how the heat transfer coefficient varies with temperature difference and surface condition [3]. Radiation is intrinsically nonlinear, because radiant exchange follows fourth powers of absolute temperature. Natural convection also changes strength as the temperature difference falls. In a vacuum bottle, however, the dominant resistances are inside the wall system and neck. The outer surface usually stays close to ambient temperature. That fact makes a constant total conductance a reasonable first audit model. The model should not be read as a claim that conductance is exactly constant for five hours. It should be read as a transparent baseline. Sensitivity cases later vary conductance by thirty percent in each direction. Those cases show whether the fill threshold survives plausible model error.\n\nEveryday cooling experiments show why mechanism separation matters. A soup bowl and a coffee cup cool through different mixtures of evaporation, convection and radiation, and the mixture changes the fitted coefficient [4]. A closed vacuum bottle suppresses the open surface evaporation that dominates a cup. It replaces that loss with wall, neck and lid paths. The lesson still applies. A single cooling constant borrowed from another container has little meaning. The constant must be tied to the actual paths available. Fill fraction changes those paths in a structured way. Wetted wall area falls with level. Headspace wall area rises. Neck and lid area stays fixed. A careful audit keeps those three behaviours distinct, even when it later adds them into one conductance.\n\nVacuum insulation works by removing most gas conduction and convection from the gap. Reviews of vacuum insulation panel products describe very low effective thermal conductivity, together with edge effects and ageing concerns [5]. A bottle wall is not a flat building panel, and the numbers should not be transferred directly. The shared principle is still instructive. The centre of an evacuated region can perform extremely well while edges and bridges dominate the whole object. In a bottle, the neck is the edge. It is where inner and outer shells must meet, where the stopper sits, and where pouring requires an opening. An excellent vacuum in the cylindrical wall cannot remove that bridge. As fill falls, the excellent wall serves less liquid, while the bridge remains full size. The fixed-loss share therefore rises automatically.\n\nBuilding vacuum panel literature also warns against quoting centre performance as whole-object performance. Reviews of panels for building applications stress thermal bridges, joints and long-term pressure rise [6]. The bottle analogue is direct. A wall conductance measured or assumed for the cylindrical part is not the bottle conductance. The stopper and neck must be added before any lunch temperature is predicted. This point explains a common disappointment with insulated bottles. The wall can be genuinely good, yet the drink still cools through the mouth region. It also explains why two bottles with similar walls can differ at lunch. Their lids and necks may not be similar at all. Fill fraction amplifies that lid difference, because the same lid leak is divided by a smaller thermal capacitance.\n\nThermal capacitance is the other half of the time constant. Water has a high specific heat capacity, about four thousand one hundred and eighty-six joules per kilogram per kelvin. A full seven hundred and fifty millilitre drink therefore stores roughly three thousand one hundred and forty joules per kelvin. The inner steel wall and the part of the stopper warmed by the drink add a smaller constant term. In this audit that constant term is one hundred and twenty joules per kelvin. At full fill it is under four percent of the total capacitance. At quarter fill it is about thirteen percent. The steel term therefore cushions low fill slightly. It does not rescue it. The water term falls by a factor of four from full to quarter, while total conductance falls by much less. The time constant must fall, and the lunch temperature must follow.\n\nHeadspace vapour deserves a separate estimate because it is often invoked as the whole explanation. At eighty-five degrees Celsius, saturated vapour density is roughly zero point three five kilograms per cubic metre. A half-filled declared bottle has about zero point three seven five litres of headspace. Filling that space with saturated vapour requires only about zero point one three grams of water. The latent heat involved is near three hundred joules. Spread over the half-filled capacitance, the direct temperature cost is under zero point two kelvin. Even at quarter fill, the estimate is about half a kelvin. Condensation on the lid can return part of that heat to the bottle system rather than to the drink. The effect is worth declaring, but it cannot explain a ten-degree gap between full and quarter fill. The fixed conductance can.\n\nStratification is another possible complication. Hot liquid near the top may stay warmer than liquid near the bottom when the bottle rests undisturbed. Walking, cycling and handling mix the drink to some degree. A school backpack journey therefore supports the well mixed assumption better than a bottle left perfectly still on a bench. Stratification would also complicate the meaning of lunch temperature. The first sip could be warmer than the bulk average. The audit deliberately predicts bulk temperature after mixing at opening. That is the quantity a student experiences after the first pour or shake. It is also the quantity that energy balance can predict without inventing a vertical profile. Any real test should state whether the drink was mixed before measurement. Otherwise, fill effects and stratification effects will be confused.\n\nThe theory therefore yields a clear expectation before any table is computed. Lunch temperature should fall as fill fraction falls. The fall should be modest between full and three-quarter fill. It should become larger between half and quarter fill. The reason is the rising fixed-loss share. At full fill, the declared fixed conductance is about forty-four percent of the total. At half fill, it is about sixty-two percent. At quarter fill, it is about seventy-six percent. The bottle gradually stops behaving like an insulated wall problem. It becomes a neck leak problem attached to a shrinking reservoir. That transition is the theoretical heart of the audit. Flask modelling that varies geometry supports treating the neck as a distinct path [1]. Edge-effect analysis of vacuum insulation supports the same separation [7]. The approach section now turns the expectation into explicit steps, criteria and calculations."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite audit, and every input is stated before any result is used. This declaration is part of the protocol, not a footnote added later. The sample is one imaginary steel vacuum bottle with a full volume of seven hundred and fifty millilitres. The data are not measurements from a laboratory, a classroom or a manufacturer. The source of each number is either a standard physical property, a declared modelling choice, or arithmetic derived from those choices. That separation allows a reader to replace any input and recompute the audit. It also prevents invented values from masquerading as observations. The analysis compares fill fractions under identical starting conditions. The selection of fill levels is one quarter, one half, three quarters and full. Those levels span the range a student might plausibly carry.\n\nThe first step is to define thermal capacitance as a function of fill fraction. Water mass is taken as zero point seven five kilograms at full fill, scaled linearly by fill fraction. Specific heat capacity is four thousand one hundred and eighty-six joules per kilogram per kelvin. The water capacitance is therefore about three thousand one hundred and forty times the fill fraction, in joules per kelvin. A constant one hundred and twenty joules per kelvin is added for the warmed inner steel and stopper parts. Total capacitance is thus three thousand one hundred and forty times fill fraction plus one hundred and twenty. At full fill the total is about three thousand two hundred and sixty joules per kelvin. At half fill it is about one thousand six hundred and ninety. At quarter fill it is about nine hundred and five. These three numbers already show the shrinking reservoir.\n\nThe second step is to define total conductance as a fixed term plus a proportional term. The fixed neck, stopper, seal and lid conductance is declared as zero point zero two zero watts per kelvin. The wetted vacuum wall conductance at full fill is declared as zero point zero two five watts per kelvin. At a general fill fraction, the wall term is zero point zero two five multiplied by that fraction. Total conductance is therefore zero point zero two zero plus zero point zero two five times fill fraction. At full fill the total is zero point zero four five watts per kelvin. At half fill it is zero point zero three two five. At quarter fill it is zero point zero two six two five. The conductance falls by only about forty-two percent from full to quarter, while capacitance falls by about seventy-two percent.\n\nThese conductance choices require justification rather than silent acceptance. Effective thermal conductivity in vacuum insulation depends strongly on edge effects, because the barrier and joints conduct far more than the evacuated centre [7]. A bottle audit should therefore never set total conductance from wall area alone. The fixed term represents that edge logic in bottle form. Thermal performance analysis of vacuum insulation likewise separates centre behaviour from multilayer and bridge behaviour [8]. The declared split follows the same discipline. It does not claim that every commercial bottle has exactly these values. It claims that a plausible good bottle has a fixed share large enough to matter. Sensitivity analysis then tests a thirty percent change in total conductance. If the conclusion collapsed under that change, the audit would say so plainly.\n\nThe third step is to compute the cooling time constant for each fill level. The time constant is thermal capacitance divided by total conductance. Its unit is seconds, converted here to hours for school use. At full fill, three thousand two hundred and sixty divided by zero point zero four five gives about twenty point one hours. At three-quarter fill, the value is about seventeen point seven hours. At half fill, it is about fourteen point four hours. At quarter fill, it is about nine point six hours. The time constant is not the time to reach ambient temperature. It is the time for the temperature excess to fall to about thirty-seven percent of its starting value. A five-hour school morning is about one quarter of the full time constant. It is more than half of the quarter-fill time constant. That contrast drives the lunch result.\n\nThe fourth step applies Newton cooling over the declared five-hour interval. Starting temperature is eighty-five degrees Celsius and ambient temperature is twenty-eight degrees. The starting excess is therefore fifty-seven kelvin. Lunch temperature equals ambient temperature plus fifty-seven multiplied by the exponential of minus five divided by the time constant in hours. This procedure is applied identically at each fill level. No opening, sipping, reheating or direct sunlight is included in the baseline case. Those exclusions are criteria for interpretation, not claims about real school days. A bottle opened repeatedly would lose additional heat and vapour. A bottle left in sun could gain heat through the outer shell. The baseline isolates fill fraction by holding those behaviours at zero. Later sensitivity cases vary duration, ambient temperature and starting temperature one at a time.\n\nThe fifth step constructs two comparison models. The first comparison is a naive proportional model. In that model, total conductance is zero point zero four five multiplied by fill fraction, with no fixed term. Capacitance keeps the same constant steel term as the main model. This comparison tests whether the fixed term is doing real explanatory work. The second comparison is an ordinary uninsulated bottle. Its conductance is declared as zero point three five plus zero point five five times fill fraction, in watts per kelvin. Its steel constant is replaced by a smaller eighty joules per kelvin. The ordinary bottle is not a product test. It is a scale check showing that vacuum insulation remains decisive. A review of declared vacuum insulation conductivity shows how strongly reported performance depends on which thermal bridges are included [9]. The comparison models apply that warning in miniature.\n\nThe sixth step solves for threshold fill fractions. The working threshold is sixty-five degrees Celsius after five hours. Additional thresholds of sixty and seventy degrees are also solved, because families may define a hot drink differently. The threshold equation sets lunch temperature equal to the chosen value and solves for fill fraction. Because capacitance and conductance both depend on fill, the solution is found numerically rather than by a simple proportion. The result is reported both as a fraction and as millilitres in the declared bottle. Time to reach sixty-five degrees is also computed at each fill level. That time uses the logarithm of starting excess divided by threshold excess. It answers a practical question that a single lunch temperature cannot. A bottle that crosses the threshold at four hours fails a five-hour morning but passes a shorter one.\n\nThe final step is a sensitivity and review procedure. Each input is varied one at a time around the half-filled baseline. Conductance is raised and lowered by thirty percent. Ambient temperature is set to twenty-three and thirty-three degrees. Starting temperature is set to eighty and ninety degrees. Duration is set to four and six hours. The method records the lunch temperature in each case and compares it with the baseline sixty-eight point three degrees. This review checks whether fill fraction remains important beside ordinary uncertainty. It also identifies which input a real measurement programme should measure first. A low-cost thermoscope study of Newton cooling shows that school-level temperature logging can recover a cooling constant [10]. A future real test could therefore measure total conductance at two fill levels. Two such measurements would separate fixed and proportional terms directly.\n\nSeveral exclusions must remain visible in the interpretation. The audit does not model food safety, bacterial growth or nutritional quality. Sixty-five degrees is a palatability threshold chosen for arithmetic clarity. The audit does not model a dented bottle, a damaged vacuum or a leaking seal. Those faults would raise conductance and could overwhelm fill effects. The audit does not model milk, soup or a thick drink with different specific heat and viscosity. Water-like drinks are the declared sample. The audit also assumes the lid stays closed until lunch. Opening behaviour is a separate variable with its own penalty. Keeping these boundaries explicit protects the result from overclaiming. Within those boundaries, the comparison is exact arithmetic from declared inputs. Outside them, the framework still applies, but the inputs must be replaced."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The main result is a clear fill penalty that grows as the bottle empties. After five hours, the full bottle reaches about seventy-two point five degrees Celsius. The three-quarter bottle reaches about seventy-one point zero degrees. Half fill gives roughly sixty-eight point three degrees at lunch. Quarter fill gives only about sixty-one point eight degrees. The finding shows a total gap of about ten point seven degrees between full and quarter fill. The gap between full and three-quarter fill is only about one point five degrees. The gap between half and quarter fill is about six point five degrees. This pattern demonstrates the nonlinear character of the penalty. Losing the first quarter of the drink is tolerable. Losing the next half is not. Evidence from the time constants explains the shape without any additional assumption [1].\n\nThe fixed-loss share makes the mechanism visible in one column of numbers. At full fill, the fixed neck and lid term is about forty-four percent of total conductance. At three-quarter fill, it is about fifty-two percent. Half fill raises that share to roughly sixty-two percent. Quarter fill raises it further, to roughly seventy-six percent. The result is that the bottle changes character as it empties. A full bottle is still substantially a wall-insulation problem. A quarter-filled bottle is mainly a neck-leak problem. This finding matters for design as well as for use. Improving the vacuum wall helps the full bottle most [5]. Improving the stopper and neck helps the partly filled bottle most. A manufacturer that tests only at full fill may therefore optimise the wrong component for real school use.\n\nThe naive proportional model shows what goes wrong when the fixed term is omitted. That model predicts about seventy-two point five degrees at full fill, by construction. It predicts about seventy-two point six degrees at three-quarter fill. It predicts about seventy-two point nine degrees at half fill. It predicts about seventy-three point six degrees at quarter fill. In other words, the naive model says a quarter-filled bottle stays slightly hotter than a full one. The reason is the constant steel capacitance, which becomes proportionally larger at low fill. The main model reverses the ordering completely. The difference at quarter fill is almost twelve degrees. This demonstrates that model structure, not parameter tuning, is the decisive choice. Any audit that scales every leak with liquid level will miss the lunch penalty.\n\nThreshold results convert the temperature table into practical guidance. To stay at or above sixty-five degrees after five hours, the declared bottle needs a fill fraction of about zero point three four. That is roughly two hundred and fifty-five millilitres of drink. A half-filled bottle passes with about three degrees to spare. A quarter-filled bottle fails by about three degrees. For a stricter seventy-degree threshold, the required fill fraction rises to about zero point six four. That is roughly four hundred and seventy-six millilitres, so even a half-filled bottle fails. For a looser sixty-degree threshold, the required fraction falls to about zero point two one. The evidence shows that threshold choice changes advice sharply. Families should therefore state what temperature they actually want at lunch. A vague promise of staying hot hides that decision.\n\nTime to threshold adds a second practical dimension. The full bottle takes about eight point seven hours to fall to sixty-five degrees. The three-quarter bottle takes about seven point seven hours. The half-filled bottle takes about six point two hours. The quarter-filled bottle takes only about four point one hours. A student with lunch after four hours could therefore carry a quarter-filled bottle successfully. The same bottle fails when lunch is delayed to five hours. This result shows why timetable belongs in bottle advice. The relevant question is not only how good the bottle is. It is how long the drink must wait, and at what fill level. School schedules, bus journeys and after-school activities all extend that wait. A bottle bought for a short morning may disappoint on a long day.\n\nDuration sensitivity reinforces the same point. After three hours, even the quarter-filled bottle is near sixty-nine point seven degrees. After four hours, it is about sixty-five point five degrees, just above the threshold. After six hours, it falls to about fifty-eight point five degrees. The half-filled bottle remains above sixty-five degrees at six hours, reaching about sixty-five point six degrees. The full bottle is still near seventy point three degrees at six hours. At eight hours, only the full and three-quarter bottles remain above sixty-four degrees. These numbers demonstrate that fill fraction and waiting time interact. Neither variable should be reported alone. A claim of eight-hour heat retention means little without the fill level and threshold that define retention.\n\nThe ordinary bottle comparison prevents a misreading of the vacuum results. Under the declared ordinary-bottle conductance, every fill level is essentially at ambient temperature after five hours. The full ordinary bottle reaches only about twenty-eight point four degrees. The half-filled ordinary bottle reaches about twenty-eight point one degrees. Fill fraction makes almost no difference there, because the wall leak is so large that the drink equilibrates quickly. This finding shows that vacuum insulation is still the dominant technology choice. The fill penalty is a second-order effect inside a good bottle. It becomes visible precisely because the vacuum wall has removed the huge proportional leak. Good insulation exposes the neck bridge. That is a familiar pattern in thermal design. Each improvement reveals the next weakest path.\n\nSensitivity analysis shows which uncertainties could overturn the guidance. At half fill, lowering conductance by thirty percent raises lunch temperature to about seventy-two point seven degrees. Raising conductance by thirty percent lowers it to about sixty-four point three degrees, below the threshold. Conductance uncertainty is therefore the largest single risk in the audit. A damaged vacuum or poor stopper could move a half-filled bottle across the line. Ambient temperature matters less. At twenty-three degrees ambient, the half-filled bottle reaches about sixty-six point nine degrees. At thirty-three degrees ambient, it reaches about sixty-nine point eight degrees. Starting temperature matters more directly. Starting at eighty degrees gives about sixty-four point eight degrees at lunch. Starting at ninety degrees gives about seventy-one point nine degrees. Hotter filling helps, but it cannot fully compensate for a quarter fill over five hours.\n\nThese sensitivities also show how a real measurement should be designed. The cooling time constant can be recovered from temperature logging, as school physics work with Newton cooling demonstrates [11]. Measuring one full bottle would give only total conductance at full fill. Measuring the same bottle at half fill would give a second equation. Those two equations separate fixed and proportional conductance. That separation is exactly what the framework needs. A derivation-focused treatment of Newton cooling and heating likewise stresses the role of the proportionality constant [12]. In bottle terms, that constant must not be treated as a drink property. It is a system property that changes with fill. Two fill levels are the minimum honest test. Three levels would check whether the proportional wall term is truly linear.\n\nHeadspace vapour, by contrast, remains a minor correction in every case. The direct latent-heat cost is about half a kelvin at quarter fill. It is under zero point two kelvin at half fill. It is about zero point zero six kelvin at three-quarter fill. Even if condensation behaviour doubled the effective cost, the correction would stay near one kelvin. It cannot explain the ten point seven degree full-to-quarter gap. This evidence protects users from a plausible but wrong remedy. Trying to eliminate headspace vapour alone would not rescue a quarter-filled bottle. Adding hot liquid, shortening the wait or improving the neck seal would. The audit therefore ranks remedies by mechanism. Fill level first, lid quality second, vapour management third. That ranking is a practical contribution beyond the temperature table.\n\nSeveral remedies follow directly from the numbers. The simplest remedy is to fill the bottle closer to the neck when lunch is distant. Moving from quarter to half fill gains about six point five degrees. Moving from half to three-quarter gains about two point seven degrees. A smaller bottle filled completely may therefore outperform a larger bottle carried half empty. That advice reverses a common purchasing instinct. Capacity is useful only when it is filled. A second remedy is to start hotter, within safe handling limits for the drink and the student. A third remedy is to protect the neck and lid region, because that fixed path dominates at low fill. A sleeve over the body alone addresses the already good wall. Insulation around the mouth addresses the leak that matters when the bottle is partly empty.\n\nThe framework also suggests a fairer product label. A label could report lunch temperature after five hours at full and half fill [9]. It could state starting temperature, ambient temperature and threshold. It could report the fixed-loss share inferred from two fill levels. Such a label would be more informative than a single hour claim. It would also reward better stopper design, which full-fill testing undervalues. Schools could use the same framework in physics lessons. Students can predict the threshold fill, then test it with water and a thermometer. The invented composite numbers would then be replaced by measured conductances. The educational value lies in the separation of fixed and proportional terms. That separation is a transferable modelling skill, far beyond one bottle.\n\nLimitations remain important and should not be softened. The declared conductances are plausible modelling choices, not measurements of a named product. A bottle with an exceptional stopper would have a smaller fixed term and a smaller fill penalty. A bottle with a poor seal would have a larger fixed term and a harsher penalty. The linear wall term is also an approximation. Headspace wall radiation and vapour condensation may make the effective wall term fall more slowly than fill fraction. That would strengthen, not weaken, the penalty. Stratification, opening and sunlight were excluded by design. Each could shift a real lunch temperature by degrees. The audit claim is therefore conditional. Given a fixed neck leak of the declared size, fill fraction creates the stated threshold. The framework, rather than the exact threshold, is the durable result.\n\nTaken together, the development demonstrates a simple but consequential point. A vacuum bottle does not carry its full-fill performance down to low fill levels. The fixed neck and lid leak is shared by less and less water. Time constant falls, lunch temperature falls, and a threshold that looked safe at half fill fails at quarter fill. The naive proportional model hides this behaviour and even reverses it. Reporting fill fraction, waiting time, starting temperature and threshold together removes the ambiguity. That reporting discipline is the main recommendation. It costs nothing, requires no new material, and makes bottle claims testable by any school laboratory."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to determine how fill fraction changes the lunch temperature of a hot drink in a steel vacuum bottle. The declared invented composite audit separated a fixed neck and lid leak from a wetted wall leak proportional to fill. That separation produced the central result. A full bottle reached about seventy-two point five degrees Celsius after five hours, a half-filled bottle reached about sixty-eight point three degrees, and a quarter-filled bottle fell to about sixty-one point eight degrees [1]. The sixty-five degree threshold required roughly thirty-four percent fill. Headspace vapour explained only a small correction. The fixed leak explained the main penalty.\n\nThe conclusion for practice is direct. Fill level should be reported beside bottle type, starting temperature, ambient temperature and waiting time. A smaller bottle filled completely can serve lunch better than a larger bottle carried partly empty. Lid and neck quality deserve more attention when partly filled use is expected. Exponential cooling remains a sound audit tool, provided its constant is built from the actual leak paths [2]. Future work should measure the same bottle at two or three fill levels. Those measurements would replace declared conductances with observed values and test the linear wall assumption. Until then, the threshold numbers remain conditional on the stated inputs, while the fixed-loss framework stands as the transferable contribution.\n\nThree reporting rules summarise the practical message for families, schools and manufacturers. First, state the fill fraction whenever a retention time is claimed. A five-hour claim at full fill and a five-hour claim at half fill describe different products in use. Second, state the threshold temperature that defines success. Sixty degrees, sixty-five degrees and seventy degrees lead to different minimum fills in the same bottle. Third, state the waiting time and starting temperature together. A drink that passes after four hours may fail after five, through no change in the bottle itself. These rules require no new equipment. They only require honest labelling of conditions that already determine the result [9].\n\nThe design message is equally specific. Wall insulation and neck insulation should not be traded against each other without stating the intended fill level. For a bottle always carried full, wall quality retains much of its value. For a bottle often carried half empty, stopper and neck design become the limiting factor. Testing at two fill levels would reveal that limit before purchase rather than at lunch. It would also give students a clean modelling exercise with a visible threshold. The same exercise teaches a general lesson about fixed and proportional terms. Many everyday systems hide a constant loss inside an apparently proportional process. Finding that constant is often the moment when the behaviour finally makes sense."
+    }
+  ],
+  "slug": "steel-vacuum-bottle-fill-fraction-headspace-lunch-threshold-audit-physics",
+  "tables": [
+    {
+      "caption": "Fill fraction sweep for the declared invented steel vacuum bottle after five hours, starting at 85 degrees Celsius in a 28 degree ambient.",
+      "rows": [
+        [
+          "Fill fraction",
+          "Volume (mL)",
+          "Capacitance (J/K)",
+          "Total conductance (W/K)",
+          "Fixed-loss share (%)",
+          "Time constant (h)",
+          "Lunch temperature (C)"
+        ],
+        [
+          "0.25",
+          "188",
+          "905",
+          "0.02625",
+          "76.2",
+          "9.58",
+          "61.8"
+        ],
+        [
+          "0.5",
+          "375",
+          "1690",
+          "0.03250",
+          "61.5",
+          "14.44",
+          "68.3"
+        ],
+        [
+          "0.75",
+          "562",
+          "2475",
+          "0.03875",
+          "51.6",
+          "17.74",
+          "71.0"
+        ],
+        [
+          "1.0",
+          "750",
+          "3260",
+          "0.04500",
+          "44.4",
+          "20.12",
+          "72.5"
+        ]
+      ],
+      "source": "Author calculation from the declared invented composite inputs stated in the Approach section; no real bottle, drink or school lunch was measured."
+    },
+    {
+      "caption": "Threshold fill fractions and times to reach 65 degrees Celsius under the declared invented composite inputs.",
+      "rows": [
+        [
+          "Quantity",
+          "60 C threshold",
+          "65 C threshold",
+          "70 C threshold"
+        ],
+        [
+          "Minimum fill fraction",
+          "0.21",
+          "0.34",
+          "0.64"
+        ],
+        [
+          "Minimum volume (mL)",
+          "160",
+          "255",
+          "476"
+        ],
+        [
+          "Time to 65 C at quarter fill (h)",
+          "-",
+          "4.14",
+          "-"
+        ],
+        [
+          "Time to 65 C at half fill (h)",
+          "-",
+          "6.24",
+          "-"
+        ],
+        [
+          "Time to 65 C at three-quarter fill (h)",
+          "-",
+          "7.67",
+          "-"
+        ],
+        [
+          "Time to 65 C at full fill (h)",
+          "-",
+          "8.69",
+          "-"
+        ]
+      ],
+      "source": "Author calculation from the declared invented composite inputs stated in the Approach section; no real bottle, drink or school lunch was measured."
+    },
+    {
+      "caption": "Sensitivity of the half-filled lunch temperature to single input changes around the declared invented baseline.",
+      "rows": [
+        [
+          "Case",
+          "Changed input",
+          "Lunch temperature (C)",
+          "Change from baseline (C)"
+        ],
+        [
+          "Baseline",
+          "Half fill, five hours",
+          "68.3",
+          "0.0"
+        ],
+        [
+          "Lower conductance",
+          "Conductance minus 30 percent",
+          "72.7",
+          "+4.4"
+        ],
+        [
+          "Higher conductance",
+          "Conductance plus 30 percent",
+          "64.3",
+          "-4.0"
+        ],
+        [
+          "Cooler ambient",
+          "Ambient 23 C",
+          "66.9",
+          "-1.4"
+        ],
+        [
+          "Warmer ambient",
+          "Ambient 33 C",
+          "69.8",
+          "+1.5"
+        ],
+        [
+          "Cooler start",
+          "Start 80 C",
+          "64.8",
+          "-3.5"
+        ],
+        [
+          "Hotter start",
+          "Start 90 C",
+          "71.9",
+          "+3.6"
+        ],
+        [
+          "Shorter wait",
+          "Four hours",
+          "71.2",
+          "+2.9"
+        ],
+        [
+          "Longer wait",
+          "Six hours",
+          "65.6",
+          "-2.7"
+        ]
+      ],
+      "source": "Author calculation from the declared invented composite inputs stated in the Approach section; no real bottle, drink or school lunch was measured."
+    }
+  ],
+  "title": "Half Full, Faster Cold: Fill Fraction, Headspace and the Fixed Neck Loss in a Steel Vacuum Bottle at School Lunch"
+}
