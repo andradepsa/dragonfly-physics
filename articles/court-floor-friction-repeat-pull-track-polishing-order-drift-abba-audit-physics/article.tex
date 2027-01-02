@@ -1,0 +1,266 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Physics (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-EQcx9totLsEg
+% Published: 29 December 2026, 21:27 UTC (GMT) (2026-12-29T21:27:41Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF PHYSICS}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={The Lane Remembers: Repeat Pulls, Track Polishing Drift and ABBA Order in a Court-Floor Friction Audit},pdfauthor={Dragonfly Journal of Physics},
+  pdfsubject={Dragonfly Journal of Physics},pdfkeywords={court floor friction, repeated pull, track polishing, order drift, ABBA counterbalancing, kinetic friction coefficient}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF PHYSICS\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}The Lane Remembers: Repeat Pulls, Track Polishing Drift and ABBA Order in a Court-Floor Friction Audit\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 21:27 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT205 · Physics\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+Repeated pulls on a school court look like a fair way to compare two floors. The objective of this article is to audit whether measurement order can distort that comparison. The method is a declared invented composite model with checkable friction and drift calculations. A block with 20 newtons of normal force slides on painted concrete and varnished wood. Their declared kinetic coefficients are 0.45 and 0.38, a true gap of 0.07. Each pull is assumed to polish the shared track enough to lower later readings by 0.004. Results show four pulls on concrete followed by four on wood inflating the gap to 0.086. That order bias of 0.016 is a 23 percent exaggeration of the declared difference. An ABBA order places both floors at the same mean position and removes the linear bias. Alternating ABAB still leaves a smaller bias of 0.004 under the same drift. More sequential repeats shrink random scatter while enlarging the order distortion. The conclusion is therefore that repeat count cannot rescue a badly ordered friction comparison. This contribution offers a new framework for separating floor friction from track polishing history.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} court floor friction, repeated pull, track polishing, order drift, ABBA counterbalancing, kinetic friction coefficient}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-EQcx9totLsEg} (\url{https://andradepsa.github.io/dragonfly-physics/articles/court-floor-friction-repeat-pull-track-polishing-order-drift-abba-audit-physics/})\\[3pt]
+\textbf{Published:} 29 December 2026, 21:27 UTC (GMT)\\[3pt]
+\textbf{How to cite:} The Lane Remembers: Repeat Pulls, Track Polishing Drift and ABBA Order in a Court-Floor Friction Audit. Dragonfly Journal of Physics. Published 29 December 2026, 21:27 UTC (GMT). \texttt{Dragonfly-EQcx9totLsEg}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A school court offers two surfaces that invite a simple friction contest. Painted concrete grips a shoe in one way, while varnished wood grips it in another. Students drag the same block across both floors and compare the spring scale readings. The larger steady pull is then read as evidence of the rougher surface. That reading feels direct because the block, load and instrument stay unchanged. Yet one feature changes quietly from the first pull to the last. The track itself has a history after every pass of the block.
+
+Dust can be swept aside by the leading edge of a sliding block. Loose grit can roll, fracture or settle into surface pores during contact. Rubber or wood on the block sole can warm and smear slightly. A polished lane may therefore greet later pulls with different resistance. The opposite direction is also possible when debris roughens a clean lane. Either direction creates the same design problem for a floor comparison. Time order becomes entangled with the identity of the floor being measured.
+
+Court-surface research already treats friction as a property of an interface. Chapman and colleagues dragged loaded court shoes across six floor types \cite{ref1}. Their limiting friction varied more between floors than between shoes in that setting. Dusty conditions and damp sealed floors produced poor traction in their tests. Those findings warn against naming a coefficient after the floor alone. The shoe sole, contamination and contact state belong inside the reported result. A school block experiment inherits the same warning at smaller scale.
+
+Sliding history can also change the moving partner in the interface. Hale, Lewis and Carré studied simulated tennis steps and slides on hard courts \cite{ref2}. They found that tread friction depended on sliding history and wear pattern. Longer tread elements showed lower dynamic friction during slide movements there. Their rubber elements were not school blocks, and their speeds were sport specific. Still, their work gives a physical reason to distrust innocent repetition. Repeating a slide can modify the very contact that repetition was meant to sample.
+
+The problem addressed here is narrower than the general physics of friction. It asks what happens when all pulls on one floor precede all pulls on another. That blocked order is natural in a lesson because moving equipment takes effort. A class finishes the concrete lane, records four values and walks to the wood. The notebook then contains eight tidy numbers with no visible warning. Averaging each group of four looks like careful experimental practice. The average, however, also averages different positions in a drifting sequence.
+
+A research question follows from that ordinary classroom routine. How large can order drift become beside a plausible difference between two court floors? A second question asks which pull sequence cancels a steady drift exactly. A third question concerns the common remedy of simply adding more repeats. More data usually reduce random uncertainty around a stable mean. They need not reduce a systematic displacement created by the schedule itself. Indeed, a longer blocked sequence can push the two group means farther apart.
+
+The objective is to audit those three questions with transparent arithmetic. No real court was visited and no block was dragged for this article. The numerical case is a declared invented composite built for checking. Its coefficients, drift rate and scatter are stated before any conclusion is drawn. Readers can replace each input and recompute every table entry by hand. That openness matters more than pretending that invented values were measured. The audit tests a design weakness, not the quality of any named school floor.
+
+This contribution is a new framework for reading repeated friction pulls as a schedule. It separates three quantities that classroom reports often merge into one average. The first quantity is the declared floor difference under identical contact history. The second is a per-pull drift caused by polishing, clearing or roughening. The third is random scatter from pull speed, scale reading and hand steadiness. Keeping those quantities apart changes the meaning of a larger sample. It also changes the cheapest improvement available to a teacher.
+
+The central claim can be stated before the detailed calculations begin. A blocked order converts linear drift into a fake floor difference. An ABBA order gives both floors the same mean position in time. That symmetry cancels linear drift without new equipment or extra pulls. Alternation helps, although ABAB still leaves one step of separation. Fresh lanes attack the polishing mechanism itself, but introduce lane-to-lane variation. Each remedy therefore trades one source of error against another.
+
+Several boundaries keep the claim honest and useful. The model treats kinetic friction during steady sliding, not the starting peak. It assumes one shared drift rate for the whole eight-pull session. It also assumes the same normal force and pull direction throughout. Real courts may show drift that saturates, reverses or jumps after cleaning. Those richer behaviours are examined as sensitivity cases rather than ignored. The simple linear case remains valuable because its bias has an exact formula.
+
+The article proceeds from contact physics to schedule arithmetic and classroom protocol. Theoretical background explains why coefficients belong to interfaces and histories. The approach defines the composite floors, drift, scatter and four pull orders. Development compares blocked, alternating and counterbalanced schedules numerically. Sensitivity cases vary drift size, repeat count and the shape of drift. The conclusion returns to the objective and states a practical ordering rule. Throughout, citations support mechanisms and design principles, while numbers remain declared assumptions.
+
+A useful analogy comes from weighing produce on a market scale. If the scale zero drifts during the morning, later customers receive biased weights. Nobody would repair that drift by weighing the second crate more often. The same logic applies when a court lane changes under repeated sliding. Each pull is both a measurement and a small intervention on the track. Recognising that dual role changes how repetition should be scheduled. Measurement order becomes part of the instrument, not clerical detail. A fair schedule therefore deserves the same care as a calibrated scale.
+
+The stakes are modest in newtons but large in reasoning habits. A difference of 0.32 newtons will not change how a court is built. It can change whether students trust averaging as a universal cure. Seeing a schedule create that difference teaches scepticism with a concrete handle. The numbers stay small enough to check on one notebook page. That accessibility is precisely why the example belongs in school physics.
+
+\section{Theoretical Background}
+Kinetic friction is usually introduced through a compact proportionality. The friction force equals a coefficient multiplied by the normal force \cite{ref3}. For a horizontal pull at steady speed, the scale force balances kinetic friction. Dividing the steady pull by the normal force estimates the kinetic coefficient. That estimate is dimensionless and easy to compare between surfaces. Its simplicity can hide how many conditions were frozen during the division. Load, speed, sole material, temperature and contamination all sit behind the number.
+
+Classical contact theory explains why apparent area is a poor guide. Real surfaces touch at scattered asperities rather than across their full outline. Bowden and Tabor developed the adhesion picture of solid friction \cite{ref4}. Junctions form at real contact spots and shear during sliding. The real contact area grows with load for many rough materials. That growth helps explain approximate proportionality between friction and load. It also implies that changing asperities can change friction without changing load.
+
+Persson treats sliding friction as a multiscale contact problem \cite{ref5}. Roughness exists across wavelengths, from visible texture down to microscopic bumps. Rubber deformation at those scales dissipates energy during sliding. Hysteresis in the rubber therefore contributes beside interfacial adhesion. A court floor and a block sole form such a multiscale pair. Dust particles add a third body between the two named surfaces. Removing that third body during early pulls can alter later resistance.
+
+Wear gives sliding history a material record on the track. Archard related wear volume to load, sliding distance and material hardness \cite{ref6}. His equation was not written for school courts or spring scales. It nevertheless captures why repeated passes need not leave a surface unchanged. Material can be removed, transferred or compacted along a repeatedly used lane. Even tiny changes matter when the target floor difference is small. The audit therefore treats drift as plausible, while declaring its size openly.
+
+Statistical contact models add another reason for history dependence. Greenwood and Williamson modelled rough surfaces as populations of asperity heights \cite{ref7}. Contact load and area emerge from the highest summits touching first. Polishing preferentially truncates those highest summits on a repeated track. The height distribution confronting the block then changes between pulls. A coefficient estimated early and late samples different summit populations. That mechanism fits a gradual drift better than a sudden step.
+
+Popov presents friction and contact mechanics as coupled interface phenomena \cite{ref8}. Tangential motion changes stress distributions inside the contact patch. Stick and slip zones can coexist while the block moves overall. Hand pulling adds speed fluctuations that move those zones around. A spring scale needle may oscillate even when the mean pull is steady. Students often read a middle value through that oscillation by eye. Such reading scatter is random only if it has no trend with practice.
+
+Practice itself can create a human drift beside the material drift. The puller may learn a smoother speed after several attempts. Early jerks can inflate readings, while later pulls become steadier. Fatigue can produce the opposite pattern near the end of a session. Observer expectation can also shift where a wavering needle is recorded. These effects share the same mathematical signature as track polishing. Any steady trend with pull number confounds a blocked floor comparison.
+
+Sports-surface studies show why small coefficient differences deserve care. Starbuck and colleagues varied friction on a synthetic clay tennis surface \cite{ref9}. Lower friction lengthened sliding distances during turning movements by players. Loading rates at the lower limb also changed with surface friction. A school block cannot predict injury risk or athletic performance directly. The study still demonstrates that modest friction changes have measurable consequences. Exaggerating a floor gap by a quarter is therefore not a harmless rounding issue.
+
+Rabinowicz surveyed friction and wear as properties of interacting material systems \cite{ref10}. His treatment stresses films, debris and environmental conditions at interfaces. A painted court carries varnish, dust, shoe marks and cleaning residue. A wooden court carries finish layers that can burnish under repeated contact. The block sole may pick up material from the first floor. Carrying that film to the second floor creates another order pathway. Cleaning the sole between floors can reduce transfer, yet cleaning itself must be scheduled symmetrically.
+
+Measurement guidance separates random scatter from systematic effects. The Guide to the Expression of Uncertainty in Measurement formalises that distinction \cite{ref11}. Repeating observations estimates the dispersion of indications under stated conditions. A trend with sequence position violates the idea of identical conditions. Averaging then estimates a schedule-dependent quantity rather than a floor constant. Reporting only a standard deviation can make biased means look precise. The uncertainty statement should name order as a possible systematic component.
+
+Experimental design offers a direct defence against serial trends. Brooks analysed counterbalancing for serial order carryover effects in condition orders \cite{ref12}. Counterbalancing distributes conditions across positions in a planned sequence. ABBA is the smallest symmetric pattern for two conditions and four trials. Each condition occupies one early and one late position. Their mean positions coincide, so a linear trend contributes equally to both. Equality of contribution means the trend cancels in the difference.
+
+The algebra is simple enough for a school notebook. Let the true coefficients be mu\_A and mu\_B for the two floors. Let drift subtract delta from each successive pull position. An observation at position t carries the term minus delta times t. A group mean carries minus delta times its mean position. The estimated gap gains delta multiplied by the separation of mean positions. Blocked groups of four have mean positions separated by four steps. ABBA groups have zero separation, while ABAB groups have one step.
+
+Sign conventions deserve explicit attention before numbers appear. Polishing that lowers friction makes later floors look artificially slippery. Roughening that raises friction makes later floors look artificially grippy. The bias magnitude follows the same separation formula in both cases. Only its direction relative to the true gap changes. A lucky cancellation in one lesson is not a design safeguard. Reversing which floor comes first would reverse the distortion.
+
+Saturating drift complicates the exact cancellation promised by ABBA. Early pulls may clear most dust, leaving later pulls nearly stable. The drift curve then bends rather than descending in equal steps. ABBA still reduces the bias sharply in the cases computed later. It does not erase every nonlinear history effect by symmetry alone. Fresh lanes, cleaning breaks and reversed replication remain useful complements. The theoretical point is comparative, not a claim of perfect control.
+
+Velocity dependence adds a further channel for sequence effects. Rubber friction can rise or fall with sliding speed over relevant ranges. A puller who gradually pulls faster may trace a trend through that dependence. A puller who tires and slows down may trace the opposite trend. Neither pattern requires any change in the floor material itself. Standardising pull duration over a marked distance constrains this channel. A metronome or counted cadence can help younger students keep speed steady. Recording pull time beside force turns a hidden trend into inspectable data.
+
+Humidity films provide one more plausible route to gradual change. A thin moisture layer can lubricate some interfaces and bind others. Repeated sliding may redistribute that film along the lane. Opening doors or afternoon heating can change film thickness during a session. Those environmental trends again correlate with position in a blocked schedule. Counterbalancing cannot identify the mechanism, but it neutralises linear consequences. Mechanism hunting can then proceed without contaminating the floor comparison.
+
+\section{Approach}
+The approach is a theoretical audit method using a declared invented composite dataset. No court floor was tested and no student pulled a block. No spring scale, shoe or cleaning product was measured for this article. That declaration follows the article type and prevents false empirical authority. Inputs were selected to be plausible, round and easy to recompute. The audit compares schedules under identical declared inputs. Only the order of pulls changes between the main cases.
+
+The first step defines the two composite court floors. Floor A is painted concrete with a declared kinetic coefficient of 0.45. Floor B is varnished wood with a declared kinetic coefficient of 0.38. Their true difference is therefore 0.07 before drift or scatter. A block and added mass produce a normal force of 20 newtons. Steady pulls would be 9.0 newtons \cite{ref1} on A and 7.6 newtons on B. Those forces suit a school spring scale with a ten-newton range.
+
+The second step defines track polishing drift in coefficient units. Each successive pull position subtracts 0.004 from the observed coefficient. Position one is the reference, so its drift term is zero. Position eight carries a subtraction of 0.028 from its floor value. In force terms, each step lowers the steady pull by 0.08 newtons. Eight pulls span a drift of 0.56 newtons from first to last. A scale graduated in 0.1 newtons could barely reveal single steps.
+
+The third step adds random scatter for uncertainty comparisons. Each pull is assigned a standard deviation of 0.015 in coefficient units. That equals 0.30 newtons \cite{ref11} at the declared normal force. Scatter represents hand speed, needle reading and small lane irregularities. It is treated as independent between pulls in the base case. Independence is a modelling choice, not a claim about real classrooms. Correlated scatter would widen uncertainty without removing order bias.
+
+The fourth step specifies four pull schedules for comparison. Blocked order runs A-A-A-A-B-B-B-B across eight positions. Reverse blocked order runs B-B-B-B-A-A-A-A. Alternating order runs A-B-A-B-A-B-A-B. Counterbalanced order runs A-B-B-A-A-B-B-A as two ABBA blocks. Each schedule gives four pulls to each floor. Total effort, equipment and session length stay equal across schedules.
+
+The selection criteria for these schedules were deliberately practical. A teacher must be able to write the order on a whiteboard. Students must be able to follow it without software or randomisation tables. The pattern must fit one lesson and one shared block. ABBA satisfies those criteria \cite{ref12} while balancing mean position exactly. Alternation also satisfies them and may feel fairer to students. Blocked order is included because convenience often chooses it silently.
+
+The analysis computes mean position for each floor under every schedule. It then multiplies position separation by the drift per pull. That product is the bias added to or subtracted from the true gap. Estimated group means are computed from true coefficients and drift terms. Random uncertainty of the difference uses the declared pull scatter. With four pulls per floor, its standard error is about 0.011. Bias and standard error are compared on the same coefficient scale.
+
+A protocol for a real classroom replication can be stated from the model. Mark one lane on each floor and keep the block sole unchanged. Pull horizontally at a practised steady speed over the same distance. Record the middle steady reading rather than the starting peak. Follow A B B A and then repeat that block once. Clean the sole only at symmetric points, such as after each ABBA block. Report pull order beside the numbers in the laboratory notebook.
+
+Exclusion rules also need symmetry before data collection begins. A pull may be repeated after a visible snag or scale slip. The replacement should occupy the same schedule position when possible. Discarding early pulls as practice changes the drift reference point. Practice pulls on a spare lane protect the measured track from conditioning. Practice on the measured lane becomes part of its sliding history. Either choice is defensible when declared and applied to both floors.
+
+Sensitivity analysis varies one assumption at a time from the base case. Drift rates of 0, 0.002, 0.004 and 0.008 per pull are compared. Repeat counts rise from four to eight pulls per floor. A saturating drift curve replaces the straight-line decline. Fresh lanes remove track drift but add lane variation of 0.010. Reverse blocked order checks the sign of the distortion. These cases test whether the ordering rule survives changed assumptions.
+
+Source selection followed the mechanism rather than a single discipline. Contact theory explains why \cite{ref4} repeated sliding can change an interface. Court and tennis studies ground \cite{ref2} friction in sport surfaces and wear. Uncertainty guidance separates scatter from systematic schedule effects. Counterbalancing research supplies the design remedy and its rationale. Citations appear in every section so claims remain traceable. Numerical inputs remain invented even where mechanisms are literature based.
+
+The method has clear limits that bound every conclusion. It does not estimate drift for any real painted or wooden court. It does not model humidity, temperature, sole rubber ageing or cleaning chemistry. It treats kinetic friction only and excludes the static starting peak. It assumes one drift rate shared by both floors in the base case. Different drift rates per floor would require a richer design. Those limits argue for measuring drift, not for ignoring order.
+
+A worked notebook layout makes the schedule visible before pulling begins. Columns record position, floor, lane, steady force and any cleaning action. Rows are prefilled with A-B-B-A-A-B-B-A in order. Students fill only the force column during the session itself. That layout prevents accidental drift into convenient blocked batches. It also preserves the evidence needed to audit order afterwards. A photograph of the completed table protects against transcription swaps. Such clerical discipline is part of the measurement method, not decoration.
+
+A second analyst can reproduce every result from four declared numbers. Those numbers are the two coefficients, the drift rate and the scatter. Schedule mean positions supply the only remaining arithmetic ingredient. No hidden simulation seed or proprietary software stands behind the tables. That reproducibility is deliberate for classroom and reviewer scrutiny alike. Changing any input shows immediately which conclusions are robust.
+
+\section{Development and Discussion}
+The base case shows how a tidy blocked schedule manufactures confidence. Concrete pulls occupy positions one through four in blocked order. Their mean position is 2.5, giving a mean drift subtraction of 0.006. The estimated concrete coefficient becomes 0.444 instead of 0.450. Wood pulls occupy positions five through eight, with mean position 6.5. Their mean drift subtraction reaches 0.022 in coefficient units. The estimated wood coefficient becomes 0.358 instead of 0.380.
+
+Subtracting those means gives an observed gap of 0.086. The declared true gap was 0.070 before any drift. Order therefore adds 0.016, or about 23 percent of the truth. In force terms, the apparent steady-pull gap grows by 0.32 newtons. That increment exceeds three graduations on a 0.1-newton scale. Students would likely report concrete \cite{ref1} as much grippier than wood. Part of that verdict belongs to the calendar of pulls, not the floors.
+
+Reverse blocked order exposes the same mechanism with opposite sign. Wood measured first receives the smaller mean drift subtraction. Its estimated coefficient becomes 0.374 under the declared inputs. Concrete measured second falls to an estimated 0.428. The observed gap shrinks to 0.054, again displaced by 0.016. Two classes using opposite convenience orders would disagree by 0.032. Neither class made an arithmetic mistake in averaging its readings.
+
+Alternating ABAB order reduces the distortion without removing it. Concrete occupies positions one, three, five and seven. Its mean position is four, while wood averages position five. One step of separation leaves a bias of 0.004. The estimated gap becomes 0.074 rather than 0.070. That error is about six percent of the declared difference. Alternation feels balanced because floors take turns throughout the session. Mean position reveals the remaining imbalance hidden by that feeling.
+
+ABBA counterbalancing removes the linear bias exactly in the base case. In A B B A, concrete holds positions one and four. Wood holds positions two and three in the same block. Both mean positions equal 2.5 within that block. Repeating ABBA gives overall mean positions of 4.5 for both floors. Equal drift contributions cancel when the group means are subtracted. The estimated gap returns to the declared 0.070 exactly. No extra pull, instrument or statistical software was required.
+
+Random scatter makes the blocked bias harder to excuse as noise. Four pulls per floor give a difference standard error near 0.011. The blocked bias of 0.016 is roughly one and a half standard errors. A confidence interval centred on 0.086 can easily exclude the true 0.070. Students may then claim a statistically clear floor difference. The interval is clear about the schedule-contaminated quantity it estimated. Precision around the wrong target is not accuracy about floors.
+
+Adding repeats under blocked order worsens the systematic part. Eight pulls per floor place concrete at mean position 4.5. Wood then averages position 12.5 in the same session. Eight steps of separation produce a bias of 0.032. The observed gap rises to 0.102, nearly half again the truth. Meanwhile random standard error falls to about 0.0075. The result looks more certain precisely as it becomes more wrong. This finding overturns the naive remedy of repeating until numbers settle.
+
+Counterbalanced repeats behave in the opposite, desirable way. Repeated ABBA blocks keep both mean positions equal at any block count. Extra pulls then reduce random scatter without feeding order bias. Eight pulls per floor retain the true gap of 0.070 in expectation. Their standard error falls from 0.011 to about 0.0075. Effort finally buys precision about the intended quantity. Schedule design decides whether repetition is medicine or poison.
+
+Drift size controls how urgent the ordering rule becomes. With no drift, every schedule estimates the same gap of 0.070. A drift of 0.002 per pull biases blocked order by 0.008. That is about eleven percent of the declared floor difference. Doubling drift to 0.004 produces the base bias of 0.016. A drift of 0.008 per pull biases the gap by 0.032. Blocked order then reports 0.102 from a true gap of 0.070. ABBA remains unbiased across that whole linear range.
+
+Small true differences are the most vulnerable to schedule distortion. Suppose two varnished lanes differ by only 0.020 in truth. The base blocked bias of 0.016 nearly equals that entire difference. Reverse order could shrink the observed gap to 0.004. A class might declare the lanes identical after careful averaging. Another class might report a gap of 0.036 with equal care. Their disagreement would be a design artefact wearing experimental clothing. Counterbalancing protects exactly these close comparisons that need protection most.
+
+Saturating drift softens, but does not rescue, blocked order. The sensitivity case lets drift approach a ceiling of 0.030. Its time constant is three pulls, so early changes dominate. Blocked concrete receives a mean drift subtraction near 0.0105. Blocked wood receives a mean subtraction near 0.0249. The resulting bias is about 0.0143, close to the linear case. ABBA leaves a residual bias of only about 0.0021. Curvature therefore weakens exact cancellation while preserving the ranking of schedules.
+
+Fresh lanes attack polishing \cite{ref6} at its physical source. Moving to an unused lane for every pull removes shared-track conditioning. Lane-to-lane variation then enters each reading as extra scatter. Adding lane variation of 0.010 to pull scatter of 0.015 gives about 0.018. Four pulls per floor then yield a standard error near 0.013. That is worse than the ABBA standard error of 0.011. Fresh lanes also demand more court space and careful lane marking. Combining fresh lanes with ABBA guards both mechanisms at once.
+
+Cleaning breaks introduce another schedule decision with similar logic. Wiping the track after concrete but before wood resets only one history. The cleaned floor may regain dust-free grip or lose a lubricating film. Either way, cleaning becomes confounded with floor identity. Symmetric cleaning after each ABBA block avoids that confound. Cleaning before every pull could stabilise the interface further. It also changes the question from natural court friction to cleaned friction. The reported condition must match the cleaning actually performed.
+
+Block sole transfer deserves the same symmetric treatment. Dust picked up on concrete can ride into the wood lane. Varnish residue from wood can ride back into concrete. ABBA limits how long one floor monopolises the sole history. Wiping the sole at block boundaries resets transfer symmetrically. Replacing the sole midway would create a new interface entirely. Such changes belong in the notebook beside pull order. Hidden maintenance is still an experimental variable.
+
+The evidence pattern across cases is consistent and practical. Blocked order is the only schedule whose bias grows with repeats. Alternation is a partial remedy with a one-step residue. ABBA cancels linear drift and greatly reduces saturating drift. Fresh lanes help physically but add spatial variation. Symmetric cleaning prevents maintenance from masquerading as a floor effect. None of these remedies requires equipment beyond tape, cloth and planning. The cheapest variable to control is the order written before starting.
+
+A teacher can turn the audit into a lesson on systematic error. Students first predict whether more repeats always improve a comparison. They then compute blocked means for eight and sixteen pulls. Watching bias grow while scatter shrinks \cite{ref11} creates a memorable contradiction. Reordering the same declared values into ABBA \cite{ref12} resolves the contradiction. The class learns that design precedes statistics in experimental quality. That lesson transfers to reaction timing, cooling curves and sensor drift. Order is data, even when the notebook omits it.
+
+Reporting practice should change alongside the pull schedule itself. A result sentence should name both floors, the block sole and the order used. It should state whether lanes were fresh, reused or cleaned between blocks. It should give the gap with its random standard error and drift caveat. Readers can then judge whether the comparison was schedule fair. A bare pair of coefficients hides every one of those decisions. Transparency also lets another class replicate the comparison meaningfully. Replication with reversed ABBA starting floor provides an even stronger check.
+
+One objection says real drift might be far smaller than declared. The sensitivity table answers that objection without dismissing it. Even half the base drift biases blocked order by 0.008. That bias rivals the random standard error from four pulls. ABBA costs nothing, so the insurance premium is effectively zero. A free safeguard need not wait for proof that drift is large.
+
+\section{Conclusion}
+The objective was to audit whether pull order can distort a court-floor friction comparison. The method used a declared invented composite model with transparent drift arithmetic. Painted concrete and varnished wood differed by 0.070 in kinetic coefficient. Track polishing lowered each successive reading \cite{ref2} by 0.004 in the base case. Results show blocked order inflating the observed gap to 0.086. Reverse blocked order shrank the same gap to 0.054. Alternating ABAB left a smaller bias of 0.004.
+
+ABBA counterbalancing restored the declared gap exactly under linear drift. Both floors shared the same mean position \cite{ref12} in the pull sequence. Equal drift contributions therefore cancelled in the difference of means. Extra blocked repeats enlarged bias while shrinking random standard error. Extra ABBA repeats reduced scatter without feeding systematic distortion. Saturating drift left ABBA with only a small residual bias. Fresh lanes and symmetric cleaning addressed the physical mechanism further.
+
+The conclusion is therefore a simple ordering rule for repeated friction pulls. Never measure all of one floor before all of another. Write A-B-B-A on the board and repeat that block as needed. Record pull order, lane, cleaning points and sole treatment in the notebook. Report the coefficient as an interface result \cite{ref11} under those stated conditions. That discipline costs nothing and protects close floor comparisons. It also teaches that repetition cannot repair a confounded schedule.
+
+This contribution offers a new framework linking track polishing to counterbalanced design. It extends school friction practice beyond averaging repeated readings uncritically. The framework separates true floor difference, order drift and random scatter. Its equations let any class test other drift rates before touching a court. Real measurements should next estimate drift on actual school surfaces. Until then, the safe claim is about design, not about named floors. Order the pulls fairly, and the floors can speak for themselves.
+
+The wider lesson reaches beyond courts, blocks and spring scales. Any repeated measurement that alters its object needs a fair sequence. Cooling probes warm the liquid they monitor during successive readings. Reaction timers improve with practice while the task stays unchanged. Soil probes compact the ground that later probes must penetrate. In each case, blocked order confuses condition with position in time. Counterbalancing is a general defence that students can carry between topics. Naming that defence explicitly turns a friction lesson into experimental literacy.
+
+For the teacher, the practical checklist fits on an index card. Choose one lane per floor and mark the pull distance clearly. Write the ABBA sequence before the first measured pull begins. Keep load, sole, speed and cleaning points symmetric between floors. Record every reading in position order, including any repeated pull. Average by floor only after checking that mean positions match. Report the gap, its scatter and the schedule in one sentence. That routine preserves the simplicity that made the experiment attractive. It removes the hidden advantage that convenience order gave one floor. Students still drag a block and read a scale themselves. They also learn that fairness in science is designed, not assumed. The lane may remember earlier pulls, but the schedule need not favour either surface.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Estimated kinetic friction coefficients by pull schedule under declared track polishing drift. Source: Computed from true coefficients 0.45 and 0.38, drift minus 0.004 per pull position, four pulls per floor and normal force 20 N; invented composite inputs.}\begin{tabularx}{\linewidth}{>{\hsize=1.015\hsize\raggedright\arraybackslash}X>{\hsize=0.997\hsize\raggedright\arraybackslash}X>{\hsize=0.997\hsize\raggedright\arraybackslash}X>{\hsize=0.997\hsize\raggedright\arraybackslash}X>{\hsize=0.997\hsize\raggedright\arraybackslash}X>{\hsize=0.997\hsize\raggedright\arraybackslash}X}\toprule Schedule & Mean position A & Mean position B & Estimated A & Estimated B & Observed gap \\ Blocked A then B & 2.5 & 6.5 & 0.444 & 0.358 & 0.086 \\ Blocked B then A & 6.5 & 2.5 & 0.428 & 0.374 & 0.054 \\ Alternating ABAB & 4.0 & 5.0 & 0.438 & 0.364 & 0.074 \\ Counterbalanced ABBA & 4.5 & 4.5 & 0.436 & 0.366 & 0.070 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Sensitivity of blocked-order bias to drift rate, repeat count and drift shape. Source: Computed one change at a time from the declared base case; true gap 0.070 and pull scatter 0.015 throughout.}\begin{tabularx}{\linewidth}{>{\hsize=0.923\hsize\raggedright\arraybackslash}X>{\hsize=1.006\hsize\raggedright\arraybackslash}X>{\hsize=1.033\hsize\raggedright\arraybackslash}X>{\hsize=1.086\hsize\raggedright\arraybackslash}X>{\hsize=0.951\hsize\raggedright\arraybackslash}X}\toprule Sensitivity case & Values tested & Blocked bias & Observed gap & Reading \\ Drift per pull & 0 / 0.002 / 0.004 / 0.008 & 0 / 0.008 / 0.016 / 0.032 & 0.070 / 0.078 / 0.086 / 0.102 & Bias scales with drift \\ Blocked pulls per floor & 4 / 8 & 0.016 / 0.032 & 0.086 / 0.102 & More repeats worsen bias \\ ABBA pulls per floor & 4 / 8 & 0 / 0 & 0.070 / 0.070 & Repeats only cut scatter \\ Saturating drift & Ceiling 0.030, tau 3 pulls & 0.0143 blocked, 0.0021 ABBA & 0.084 / 0.072 & ABBA still far safer \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Kinetic friction: F_k = mu_k * N, so mu_k = F_k / N\end{equation}
+\begin{equation}Steady pulls: A = 0.45 * 20 = 9.0 N and B = 0.38 * 20 = 7.6 N\end{equation}
+\begin{equation}Observation model: mu_obs(t) = mu_floor - 0.004 * (t - 1)\end{equation}
+\begin{equation}Order bias: bias = delta * (mean position B - mean position A) = 0.004 * 4 = 0.016\end{equation}
+\begin{equation}Blocked gap: 0.070 + 0.016 = 0.086; reverse blocked gap: 0.070 - 0.016 = 0.054\end{equation}
+\begin{equation}ABBA bias: 0.004 * (4.5 - 4.5) = 0, so estimated gap = 0.070\end{equation}
+\begin{equation}Standard error of difference, n=4: 0.015 * sqrt(1/4 + 1/4) = 0.0106\end{equation}
+\begin{equation}Standard error of difference, n=8: 0.015 * sqrt(1/8 + 1/8) = 0.0075\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved; the court floors, block and pulls are a declared invented composite teaching scenario, and no real surface was tested.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.
+\paragraph{Author Contributions} The author conceived the audit, performed the calculations and wrote the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Chapman, A. E.; Leyland, A. J.; Ross, S. M.; Ryall, M. (1991). Effect of floor conditions upon frictional characteristics of squash court shoes. \textit{Journal of Sports Sciences}. \url{https://doi.org/10.1080/02640419108729853}
+\bibitem{ref2} Hale, J.; Lewis, R.; Carré, M. J. (2021). Effect of simulated tennis steps and slides on tread element friction and wear. \textit{Sports Engineering}. \url{https://doi.org/10.1007/s12283-021-00343-4}
+\bibitem{ref3} Halliday, D.; Resnick, R.; Walker, J. (2021). Fundamentals of Physics. \textit{Wiley}. \url{https://www.wiley.com/}
+\bibitem{ref4} Bowden, F. P.; Tabor, D. (1950). The Friction and Lubrication of Solids. \textit{Oxford University Press}. \url{https://academic.oup.com/}
+\bibitem{ref5} Persson, B. N. J. (2000). Sliding Friction: Physical Principles and Applications. \textit{Springer}. \url{https://doi.org/10.1007/978-3-662-06429-0}
+\bibitem{ref6} Archard, J. F. (1953). Contact and Rubbing of Flat Surfaces. \textit{Journal of Applied Physics}. \url{https://doi.org/10.1063/1.1699824}
+\bibitem{ref7} Greenwood, J. A.; Williamson, J. B. P. (1966). Contact of nominally flat surfaces. \textit{Proceedings of the Royal Society A}. \url{https://doi.org/10.1098/rspa.1966.0242}
+\bibitem{ref8} Popov, V. L. (2010). Contact Mechanics and Friction: Physical Principles and Applications. \textit{Springer}. \url{https://doi.org/10.1007/978-3-642-10803-7}
+\bibitem{ref9} Starbuck, C.; Stiles, V.; Urà, D.; Carré, M.; Dixon, S. (2017). Biomechanical responses to changes in friction on a clay court surface. \textit{Journal of Science and Medicine in Sport}. \url{https://doi.org/10.1016/j.jsams.2016.08.019}
+\bibitem{ref10} Rabinowicz, E. (1995). Friction and Wear of Materials. \textit{Wiley}. \url{https://www.wiley.com/}
+\bibitem{ref11} Joint Committee for Guides in Metrology (2008). Evaluation of measurement data: Guide to the expression of uncertainty in measurement. \textit{BIPM}. \url{https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf}
+\bibitem{ref12} Brooks, J. L. (2012). Counterbalancing for serial order carryover effects in experimental condition orders. \textit{Psychological Methods}. \url{https://doi.org/10.1037/a0029310}
+\end{thebibliography}
+\end{document}
