@@ -1,0 +1,360 @@
+{
+  "abstract": "The objective of this article is to audit how droplet size sorting shapes the landing footprint of a garden hose jet over a narrow bed. The method is a declared invented composite calculation with a coherent stream phase, breakup after 3.0 metres of arc, four droplet classes under quadratic drag, and hit fraction scoring for a one metre bed. The result is that class landings span 5.81 to 7.87 metres at thirty-five degrees, mixture mean range peaks there, yet twenty-five degrees places about 62 percent of water in the bed against 49 percent at thirty-five degrees. Wind and breakup length move fine droplets most, while hand jitter and small pressure changes move landings far less, and each droplet class has its own best launch angle, with finer classes favouring flatter trajectories than coarse classes. The conclusion is that hose settings should be scored by footprint hit fraction, not by farthest splash or mean range.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT301",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the pre-test and quality verification before delivery.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every landing, footprint and hit fraction value is fully derived in the text, tables and equations from the declared composite inputs, so the audit can be recomputed without additional data.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the hose, nozzle, garden bed, droplet mixture and wind cases are a declared invented composite model stated in the Approach section, and no real measurement was made.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a Creative Commons Attribution 4.0 International (CC BY 4.0) license."
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Vacuum range: R = v cos(theta)/g x (v sin(theta) + sqrt((v sin(theta))^2 + 2 g h)); v = 9.0 m/s, h = 1.0 m, R(40 deg) = 9.18 m",
+    "Droplet drag acceleration: a = k |u - w| (u - w), with k = 3 rho_air C_d / (4 rho_water d)",
+    "Drag coefficient factor: k = 0.423 /m for d = 1 mm; 0.212 /m for 2 mm; 0.141 /m for 3 mm; 0.085 /m for 5 mm",
+    "Mixture mean landing: mean = 0.20 x1 + 0.40 x2 + 0.25 x3 + 0.15 x5; at 35 deg mean = 6.90 m",
+    "Hit fraction: sum over classes of mass share x Phi((7.3 - x_i)/0.30) - Phi((6.3 - x_i)/0.30); 25 deg = 0.62, 35 deg = 0.49",
+    "Wind shift at 35 deg for +1 m/s tailwind: 1 mm +0.73 m, 2 mm +0.52 m, 3 mm +0.41 m",
+    "Breakup sensitivity for 2 mm at 35 deg: L_b = 1.5 m gives 5.69 m, 3.0 m gives 6.82 m, 4.5 m gives 7.77 m"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "garden hose jet",
+    "droplet dispersion",
+    "projectile range",
+    "landing footprint",
+    "spray drift",
+    "sprinkler uniformity"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:29:10Z",
+  "references": [
+    {
+      "authors": "Chudinov, P.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/",
+      "title": "Projectile motion in a medium with quadratic drag at constant horizontal wind",
+      "url": "https://arxiv.org/abs/2206.02397",
+      "year": 2022
+    },
+    {
+      "authors": "Hernández-Saldaña, H.",
+      "database": "iop publishing",
+      "source": "European Journal of Physics",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "On the locus formed by the maximum heights of projectile motion with air resistance",
+      "url": "https://doi.org/10.1088/0143-0807/31/6/002",
+      "year": 2010
+    },
+    {
+      "authors": "Chudinov, P.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/",
+      "title": "Study of the projectile motion in the air using simple analytical formulas",
+      "url": "https://arxiv.org/abs/2103.11111",
+      "year": 2021
+    },
+    {
+      "authors": "Wang, Y. J.; Im, K.-S.; Fezzaa, K.",
+      "database": "physical review",
+      "source": "Physical Review Letters",
+      "source_site": "https://journals.aps.org/",
+      "title": "Similarity between the primary and secondary air-assisted liquid jet breakup mechanisms",
+      "url": "https://doi.org/10.1103/PhysRevLett.100.154502",
+      "year": 2008
+    },
+    {
+      "authors": "Goesaert, W. M.; Logman, P. S. W. M.",
+      "database": "aip publishing",
+      "source": "American Journal of Physics",
+      "source_site": "https://pubs.aip.org/",
+      "title": "Easy method to establish the dispersion relation of capillary waves on water jets",
+      "url": "https://doi.org/10.1119/5.0144849",
+      "year": 2024
+    },
+    {
+      "authors": "Saito, S.; Abe, Y.; Koyama, K.",
+      "database": "physical review",
+      "source": "Physical Review E",
+      "source_site": "https://journals.aps.org/",
+      "title": "Lattice Boltzmann modeling and simulation of liquid jet breakup",
+      "url": "https://doi.org/10.1103/PhysRevE.96.013317",
+      "year": 2017
+    },
+    {
+      "authors": "Pourabdian, M.; Omidvar, P.; Morad, M. R.",
+      "database": "arxiv",
+      "source": "International Journal of Modern Physics C",
+      "source_site": "https://arxiv.org/",
+      "title": "Numerical simulation of liquid jet breakup using smoothed particle hydrodynamics (SPH)",
+      "url": "https://doi.org/10.1142/S0129183117500541",
+      "year": 2017
+    },
+    {
+      "authors": "Poblador-Ibanez, J.; Sirignano, W.; Hussain, F.",
+      "database": "cambridge university press",
+      "source": "Journal of Fluid Mechanics",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Vorticity dynamics in transcritical liquid jet breakup",
+      "url": "https://doi.org/10.1017/jfm.2023.961",
+      "year": 2023
+    },
+    {
+      "authors": "Xu, T.; Li, X.; Ding, L.; Qi, Y.; Lu, H.; Xiao, W.; Lv, X.; Li, J.",
+      "database": "scientific reports",
+      "source": "Scientific Reports",
+      "source_site": "https://www.nature.com/",
+      "title": "Effects of ambient wind on droplet deposition uniformity in orchard air-assisted sprayers",
+      "url": "https://doi.org/10.1038/s41598-025-24418-5",
+      "year": 2025
+    },
+    {
+      "authors": "Martin, D. E.; Perine, J.; Grant, S.; Abi-Akar, F.; Henry, J. L.",
+      "database": "mdpi",
+      "source": "Drones",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Spray Deposition and Drift as Influenced by Wind Speed and Spray Nozzles from a Remotely Piloted Aerial Application System",
+      "url": "https://doi.org/10.3390/drones9010066",
+      "year": 2025
+    },
+    {
+      "authors": "Zhu, X.; Fordjour, A.; Dwomoh, F. A.; Lewballah, J. K.; Ofosu, S. A.; Liu, J.; Dai, X.; Oteng, J.",
+      "database": "elsevier",
+      "source": "Heliyon",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Experimental study on the effects of pressure loss on uniformity, application rate and velocity on different working conditions using the dynamic fluidic sprinkler",
+      "url": "https://doi.org/10.1016/j.heliyon.2024.e27140",
+      "year": 2024
+    },
+    {
+      "authors": "Morcillo, M.; Ortega, J. F.; Ballesteros, R.; del Castillo, A.; Moreno, M. A.",
+      "database": "springer",
+      "source": "Precision Agriculture",
+      "source_site": "https://link.springer.com/",
+      "title": "A holistic simulation model of solid-set sprinkler irrigation systems for precision irrigation",
+      "url": "https://doi.org/10.1007/s11119-024-10171-8",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A garden hose jet looks like one smooth arc from nozzle to soil. That visual unity hides a sorting process along the flight. Near the nozzle the water travels as a connected stream. Farther away the stream breaks into ligaments and droplets of different sizes. Each size then answers differently to air drag and wind. The landing zone is therefore a footprint, not a point. This article audits that footprint for a declared invented composite hose, nozzle and garden bed. The question is not which angle gives the longest throw. The question is which angle puts the largest share of water inside a narrow bed.\n\nTextbook projectile motion usually starts with one particle and no air resistance. That model gives a clean range formula and a familiar optimum near forty-five degrees. Real projectiles with quadratic drag behave less symmetrically, especially when a horizontal wind acts during flight [1]. Even the locus of maximum heights changes shape once air resistance enters the equations [2]. Simple analytical formulas can still describe motion in air usefully, provided their limits are stated plainly [3]. A hose jet adds one more complication to that picture. The projectile itself changes identity in mid-flight, from stream to droplets.\n\nJet breakup is not a decorative detail at the end of the arc. Air-assisted liquid jets break through ligament and membrane mechanisms that also govern secondary droplet breakup [4]. Those mechanisms decide what droplet sizes exist after the coherent core ends. Droplet size then controls drag per unit mass during the remaining flight. Small droplets surrender horizontal speed quickly and fall short. Large droplets keep much of their speed and land farther away. One launch angle therefore produces several overlapping ranges at once. Any audit that reports only the farthest wet mark misses most of the water.\n\nGardeners and students usually judge a hose by where the main splash lands. That judgement quietly selects the largest, fastest droplets as the whole story. Fine droplets may drift onto a path, a wall or dry soil before the bed. Coarse droplets may overshoot the bed and strike plants behind it. The useful quantity is a hit fraction for a stated target width. It depends on the mean landing position and on the spread around it. A setting with a slightly shorter mean range can win on hit fraction. It only needs a narrower footprint centred better on the bed.\n\nThis distinction matters beyond one backyard bed. Sprinkler and spray practice already treats deposition uniformity as a design quantity. Wind, droplet size and nozzle behaviour all move water away from its intended strip. A hose held by hand is a crude, adjustable version of the same system. Its angle, pressure and nozzle opening can be changed in seconds. Understanding the footprint turns those adjustments from guesswork into a testable choice. It also gives physics students a richer investigation than measuring maximum range alone. The spread itself becomes the object of measurement and explanation.\n\nThe contribution of this article is a novel footprint audit for the hose jet investigation. It combines a coherent-stream phase, a droplet drag phase and a size mixture. It then scores each launch angle by water share inside a one metre bed. The declared composite case uses a nozzle one metre above ground. Exit speed is nine metres per second in the base case. Four droplet classes represent the broken part of the jet. Wind, breakup length, pressure variation and hand jitter enter as sensitivity cases. Every number follows from inputs stated in the Approach section.\n\nConsider the same jet aimed at two different targets. A wide lawn tolerates a stretched footprint and may even benefit from it. A narrow bed of seedlings does not tolerate that stretch. Water short of the bed wets the path and encourages weeds there. Water beyond the bed strikes foliage, splashes soil and runs off. The gardener then compensates by watering longer at the same setting. That compensation raises total use without fixing the allocation error. Footprint scoring attacks the error at its geometric source. It asks where each fraction of the water actually goes.\n\nThe hose investigation in school physics often stops at projectile range. Students vary angle, mark the farthest landing and fit a parabola. That exercise teaches kinematics, but it discards the richest data. The wet strip between first and last drops contains the drag story. Its width changes with angle in a way vacuum theory cannot explain. Measuring that width turns an apparent nuisance into evidence. Students must then invoke breakup, droplet size and wind explicitly. The present audit supplies the quantitative frame for that richer exercise [3][4]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Projectile motion without drag separates into independent horizontal and vertical parts. Horizontal speed stays constant while gravity accelerates the vertical component. Range then grows with exit speed squared and with the sine of twice the angle. A raised nozzle shifts the optimum slightly below forty-five degrees. That shift is small for a one metre nozzle at nine metres per second. The vacuum calculation in this audit peaks near forty degrees. It gives 9.18 metres at forty degrees and 9.16 metres at forty-five. Those values are a reference ceiling, not a prediction for water.\n\nQuadratic drag breaks the independence of the two components. Drag force opposes the velocity relative to the air, not each component separately. A horizontal wind therefore changes both range and flight time [1]. Analytical treatments show that drag also distorts the family of possible apex points [2]. Approximate formulas remain valuable when they expose scaling with speed and angle [3]. For a droplet, drag acceleration scales with air density and speed squared. It scales inversely with water density and droplet diameter. Halving droplet diameter roughly doubles drag deceleration at the same speed.\n\nThat inverse diameter scaling is the engine of size sorting. A one millimetre droplet has far more surface area per unit mass than a five millimetre droplet. Both may leave the breakup zone with nearly the same velocity. Their later paths still separate because the smaller droplet slows faster. It also spends longer exposed to any crosswind or headwind. The larger droplet follows a path closer to the vacuum arc. Landing position thus encodes droplet size in a readable spatial order. Fine spray near the gardener and coarse drops far away are one mechanism.\n\nBefore sorting can begin, the coherent stream must break apart. Surface tension, inertia and aerodynamic forces compete along the jet surface. Capillary waves on a cylindrical water jet have measurable dispersion relations [5]. Growing disturbances neck the stream into ligaments and then separate drops. Air-assisted breakup studies found ligament-mediated and membrane-mediated regimes [4]. The transition depends on how strongly the surrounding air shears the liquid surface. A garden hose jet is gentler than an industrial spray gun. Its breakup is still governed by the same families of instability.\n\nNumerical studies show how sensitive breakup morphology is to modelling choices. Lattice Boltzmann simulations resolve liquid jet breakup into evolving interfaces and droplets [6]. Smoothed particle hydrodynamics offers another route to the same fragmentation process [7]. Vorticity dynamics inside a breaking jet further shapes ligament stretching and detachment [8]. These studies warn against treating breakup length as a universal constant. Nozzle shape, turbulence inside the hose and exit speed all move it. The audit therefore treats breakup length as an explicit uncertain input. Sensitivity to that input is reported rather than hidden inside a fitted range.\n\nOnce droplets exist, deposition studies become directly relevant. Ambient wind measurably changes droplet deposition uniformity in orchard air-assisted spraying [9]. Spray deposition and drift respond jointly to wind speed and nozzle choice [10]. Those findings come from agricultural equipment, not a hand-held hose. The shared physics is droplet drag in moving air. A one metre per second breeze is gentle beside a person. For a one millimetre droplet it is a large fraction of late-flight speed. Wind can therefore move the fine part of the footprint by decimetres.\n\nPressure and nozzle condition set the starting point for all later sorting. Sprinkler experiments link pressure loss to uniformity, application rate and jet velocity [11]. Whole-system sprinkler simulation likewise treats distribution pattern as the output of interest [12]. A hose adds hand movement and a partly closed tap to that chain. Exit speed variation of a few percent is realistic during one watering pass. Angle jitter of one or two degrees is equally realistic. Both widen the footprint even if droplet sizes were identical. The audit separates that jitter spread from the size-sorting spread.\n\nThree length scales organise the whole problem. The first is nozzle height, which sets extra fall time after the apex. The second is breakup length along the arc, which sets where drag sorting starts. The third is target bed width, which converts spread into lost water. Flight time near 1.3 seconds links all three scales together. During that time gravity, drag and wind each leave a distinct signature. Gravity is common to every droplet and mainly sets the arc. Drag separates sizes, and wind displaces the separated classes unevenly. That separation of roles is the theoretical basis of the audit.\n\nA final concept is the difference between mean range and useful range. Mean range can rise while hit fraction falls. That happens when extra angle lifts fine droplets into longer, slower flight. Their drag losses and wind exposure grow faster than the coarse gain. The footprint stretches even as its centre moves only slightly. Conversely, a flatter jet may centre a compact footprint on the bed. Its farthest drops look unimpressive beside a high arc. Its water accounting can still be better by a wide margin. Scoring by hit fraction makes that trade-off visible and quantitative.\n\nDroplet deformation adds a further correction to spherical drag. A fast droplet flattens against the airflow and presents more area. Its drag coefficient can rise above the rigid sphere value. Oscillation between flattened and elongated shapes makes drag time dependent. These effects strengthen the penalty on droplets that stay fast longest. They do not reverse the size ordering used in this audit. If anything, they widen the gap between fine and coarse classes. The fixed coefficient therefore gives a conservative footprint width. Real footprints should be at least as stretched as modelled here.\n\nSurface tension sets a maximum stable droplet size at each relative speed. Aerodynamic pressure tries to flatten and tear the droplet apart. Capillary pressure resists that deformation, more strongly for small droplets. Secondary breakup therefore caps the coarse end of the mixture. Very large drops leaving the stream may split again in flight. That process feeds mass from coarse classes into finer ones. It also means mixture shares evolve during the trajectory. The audit freezes shares at breakup for transparency. Allowing secondary breakup would shift landings modestly toward the nozzle [4].\n\nEnergy accounting offers another view of the same sorting. Exit kinetic energy per unit mass is identical for every class. Drag dissipates that energy at a rate set by droplet size. Fine droplets convert much of their horizontal energy into air motion. Coarse droplets retain energy and deliver it as impact on soil. Impact energy matters for seed displacement and soil crusting. A footprint audit can therefore report two allocations at once. One allocation counts water volume inside the bed. The other counts impact energy inside the bed. Coarse overshoot is doubly costly under the second accounting.\n\nThe angle dependence of spread deserves a mechanical explanation. Raising launch angle trades horizontal speed for vertical speed. Flight time grows, so drag acts for longer on every class. Apex height grows, so droplets fall through more still air. Fine droplets approach their low terminal fall speed during descent. They then drift with any horizontal air movement present. Coarse droplets fall faster and drift less during descent. Descent, not ascent, is where classes separate most visibly. That is why high arcs look impressive yet deposit unevenly [1][9].\n\nLateral spread follows related but distinct physics. Turbulence at the nozzle gives droplets small sideways velocity components. Those components grow into lateral displacement during flight. Fine droplets lose sideways speed quickly to drag. Coarse droplets keep sideways motion and widen the wet strip. Hand tremor adds a common sideways sweep to all classes. The result is an elliptical footprint, longer than it is wide. A narrow bed suffers from both axes of that ellipse. Centring the ellipse matters as much as shrinking it.\n\nHumidity and temperature play minor roles over garden distances. Evaporation shrinks fine droplets during their longer flight. Shrinking raises drag per unit mass still further. Hot, dry afternoons therefore punish the fine tail most. Cool mornings preserve fine droplets and narrow the footprint slightly. These effects are small beside wind and breakup variation. They still explain why the same setting behaves differently by hour. Deposition science treats such weather coupling as routine [9][10]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite calculation, not a field measurement. No real hose, garden or gardener was observed for this article. The base case fixes nozzle height at 1.00 metre above flat ground. Exit speed is 9.0 metres per second along the launch direction. Launch angles run from twenty to forty-five degrees in five degree steps. Gravity is 9.81 metres per second squared throughout. Air density is 1.2 kilograms per cubic metre and water density is 1000. These criteria define the sample of cases compared in the audit.\n\nThe protocol has two flight phases with a stated selection rule. Phase one treats the jet as a coherent stream without droplet drag. It ends when arc length from the nozzle reaches the breakup length. The base breakup length is 3.0 metres along the trajectory. Phase two treats each droplet class as a sphere with quadratic drag. Drag coefficient is fixed at 0.47 for every class. Droplet diameters are 1, 2, 3 and 5 millimetres. Their water mass shares are 20, 40, 25 and 15 percent. That mixture is a modelling choice, declared here for recomputation.\n\nEach trajectory is integrated in time steps of 0.0005 seconds. The step updates velocity from gravity and, after breakup, from drag. Drag uses velocity relative to the wind, following the quadratic drag treatment [1]. Wind cases use minus two to plus two metres per second. Positive wind blows from nozzle toward the bed. Landing position is recorded when height crosses ground level. A vacuum reference trajectory runs beside every droplet case. It uses the same launch conditions with drag switched off entirely. Comparing the two isolates the cost of breakup and drag.\n\nThe target bed is a strip from 6.3 to 7.3 metres from the nozzle. Its one metre width represents a narrow planted row. Hit fraction combines the four droplet classes by mass share. Within each class, hand and pressure jitter add a Gaussian spread. The base within-class standard deviation is 0.30 metres. Sensitivity checks repeat the scoring at 0.20 and 0.45 metres. This procedure separates size sorting between classes from jitter within classes. Both effects widen the footprint, but they respond to different remedies.\n\nFurther sensitivity cases vary one input at a time from the base. Exit speed changes by plus and minus three percent. Launch angle changes by plus and minus 1.5 degrees. Nozzle height changes between 0.8 and 1.2 metres. Breakup length changes between 1.5 and 6.0 metres, with a zero limit. Wind changes across the stated range for three droplet classes. Each comparison keeps the remaining inputs at base values. The analysis reports landing shift in metres for every case. That format shows which uncertainties deserve measurement effort first.\n\nSource selection for the theoretical base followed the mechanism chain. Projectile drag and wind sources ground the trajectory equations [1][3]. Jet breakup sources ground the transition from stream to droplets [4][6]. Deposition and sprinkler sources ground wind and uniformity claims [9][11]. Each reference was checked in its publisher or index record before use. No reference supplies the composite inputs, which remain declared inventions. That separation keeps literature support distinct from scenario construction. It also prevents a borrowed number from masquerading as a measurement.\n\nTwo deliberate simplifications bound the interpretation of results. First, droplets neither collide nor coalesce after breakup. Second, evaporation during a 1.3 second flight is neglected. Both simplifications are reasonable for millimetre droplets over metres. A third simplification fixes drag coefficient across speed and size. Real coefficients vary with Reynolds number and droplet deformation. The audit accepts that error because size ordering dominates the result. A fourth simplification keeps wind steady and horizontal. Gusts would widen the footprint further, especially for fine droplets.\n\nNumerical accuracy was checked against the vacuum reference solution. With drag disabled, integration reproduces the analytic range formula closely. Halving the time step changes droplet landings by under a millimetre. That error is negligible beside input uncertainty in breakup length. The integration therefore contributes no meaningful spread of its own. All reported spread comes from declared physical inputs. This check separates numerical noise from modelled mechanism. It follows the same discipline as comparing analytical and simulated trajectories [3].\n\nMass shares deserve explicit defence as modelling criteria. A real hose mixture would need imaging or catch measurements. No such data exist for the declared composite nozzle. The chosen shares place most mass in intermediate classes. That choice avoids exaggerating either fine mist or coarse slugs. Sensitivity to shares can be read from the class table directly. Shifting mass toward fine classes pulls mean landing toward the nozzle. Shifting mass toward coarse classes pushes it away. Readers can recompute hit fraction for their own mixture from Table 1.\n\nAngle sampling used five degree steps for readability. Finer sampling would refine the optimum by perhaps one degree. It would not change the ranking between flat and high arcs. Hit fraction varies smoothly between sampled angles in this model. Interpolation between table rows is therefore safe for guidance. Exact optimum hunting would imply false precision anyway. Real hand control cannot hold angle within one degree. Reporting a robust flat region serves practice better than a sharp optimum.\n\nReproducibility rests on the small number of declared inputs. A reader needs only launch conditions, breakup length and class shares. The drag law and integration step complete the recipe. Tables expose intermediate landings before any scoring is applied. That ordering lets readers audit physics before accepting judgement. It also lets them rescore the same landings for wider beds. A two metre bed would reward higher angles more than this bed does. Target width is part of the question, never a hidden constant. Stating it plainly keeps the conclusion honest and portable."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the size of the drag penalty after breakup. At thirty-five degrees the vacuum range is 8.99 metres. The 5 millimetre class lands at 7.87 metres, losing 1.12 metres. The 3 millimetre class lands at 7.34 metres. The 2 millimetre class, carrying the largest mass share, lands at 6.82 metres. The 1 millimetre class lands at only 5.81 metres. Evidence from the four classes shows a 2.06 metre spread from size alone. That spread is twice the width of the target bed. No single landing point can represent this jet honestly.\n\nEach droplet class also has its own best launch angle. The 1 millimetre class peaks near thirty degrees at 5.85 metres. The 2 millimetre class peaks near thirty-five degrees at 6.82 metres. The 3 millimetre class is almost flat between thirty-five and forty degrees. The 5 millimetre class still gains up to forty degrees, reaching 7.91 metres. The vacuum reference peaks near forty degrees as well. Finer droplets therefore want a flatter launch than coarse droplets. A compromise angle must serve classes with different optima. That compromise is exactly what hit fraction scoring evaluates.\n\nMixture mean range peaks at thirty-five degrees, at 6.90 metres. Mean range at twenty-five degrees is 6.64 metres, only 0.26 metres less. The spread between classes, however, grows steadily with angle. Its standard deviation is 0.49 metres at twenty-five degrees. It reaches 0.65 metres at thirty-five and 0.73 metres at forty-five. The finding is a stretching footprint, not merely a moving one. Higher arcs give fine droplets more time to slow and separate. Coarse droplets gain little extra distance in exchange. The exchange rate worsens with every added degree beyond thirty.\n\nHit fraction reverses the ranking given by mean range. For the bed from 6.3 to 7.3 metres, twenty-five degrees scores best. It places about 62 percent of water inside the bed. Thirty degrees places about 54 percent inside. Thirty-five degrees, despite the longest mean, places only 49 percent. Forty-five degrees recovers slightly to about 50 percent. Its mean has fallen back toward the bed centre. The result demonstrates that centring and compactness beat maximum reach. A gardener aiming by the farthest splash would choose badly here.\n\nThat ranking survives changes in assumed hand jitter. With within-class spread of 0.20 metres, twenty-five degrees scores 68 percent. Thirty-five degrees scores 50 percent under the same assumption. With jitter spread widened to 0.45 metres, scores fall everywhere. Twenty-five degrees still leads at about 55 percent. Thirty-five degrees falls to about 45 percent. Jitter therefore dilutes the advantage without reversing it. The size-sorting spread remains the dominant structural effect. Steadier hands help, but angle choice helps first.\n\nWind moves the fine classes far more than the coarse classes. A tailwind of one metre per second carries 1 millimetre droplets 0.73 metres farther. The same wind moves 2 millimetre droplets 0.52 metres. It moves 3 millimetre droplets 0.41 metres. A headwind of one metre per second pulls the classes back similarly. The 1 millimetre class loses 0.75 metres against that headwind. At two metres per second headwind it lands at 4.28 metres. That is 1.53 metres short of its still-air position. Deposition studies report the same wind sensitivity at field scale [9][10].\n\nWind also changes which angle a gardener should choose. A steady tailwind stretches the footprint toward and beyond the bed. Flattening the jet then protects the coarse classes from overshoot. A steady headwind compresses fine droplets toward the nozzle. Raising angle cannot recover them, because drag grows with flight time. Stepping closer is the effective remedy against headwind loss. That advice follows directly from the class-by-class wind table. It also matches sprinkler practice, where wind limits operating windows [11][12]. The hose audit simply makes the mechanism visible at garden scale.\n\nBreakup length is the most sensitive single input in the model. For 2 millimetre droplets at thirty-five degrees, base landing is 6.82 metres. Shortening breakup length to 1.5 metres pulls landing back to 5.69 metres. Lengthening it to 4.5 metres pushes landing out to 7.77 metres. The zero limit, drag from the nozzle itself, gives 4.46 metres. The six metre limit gives 8.47 metres, near the vacuum value. Evidence here shows why nozzle condition matters so much. A nozzle producing a longer coherent core delivers water farther. It also delivers a narrower footprint, because sorting starts later.\n\nBy contrast, ordinary hand and pressure variation moves landing modestly. A three percent speed increase moves the 2 millimetre class 0.17 metres. A three percent decrease moves it 0.18 metres back. Angle error of 1.5 degrees near thirty-five degrees moves it under one centimetre. That near-zero sensitivity reflects operating near the class optimum. Nozzle height between 0.8 and 1.2 metres shifts landing by about 0.10 metres. These are second-order effects beside breakup and wind. Measurement effort should therefore target breakup and droplet size first. Pressure gauges and protractors can wait until those are known.\n\nExit speed itself shows diminishing returns once drag acts. Raising speed from 8 to 9 metres per second gains 0.69 metres. Raising it from 9 to 10 gains only 0.59 metres for 2 millimetre droplets. The vacuum model gains 1.67 and then 1.85 metres for the same steps. Drag taxes each extra unit of speed more heavily. Opening the tap harder also tends to shorten breakup length. That secondary effect can cancel part of the speed gain entirely. Sprinkler pressure studies show similar coupled behaviour in distribution patterns [11]. More pressure is not a simple substitute for better angle.\n\nThe audit also clarifies what a student investigation should measure. Catch cans or trays along the landing strip would record the footprint directly. Repeating at several angles would reveal the hit fraction curve. Photographing the jet against a ruler would estimate breakup length. A simple anemometer reading would separate wind cases from angle cases. Those measurements test the model where it is most sensitive. They also avoid the trap of recording only the farthest wet mark. The investigation then studies distribution, not just displacement. That shift aligns the school experiment with real irrigation science [12].\n\nSeveral limits keep these numbers from becoming universal advice. Droplet mixture shares were declared, not measured from a real nozzle. A fan nozzle, a thumb over the outlet and a worn washer differ greatly. Each produces its own mixture and breakup length. Drag coefficient variation and droplet deformation add further uncertainty. Ground slope, plant canopy interception and splash redistribution were excluded. The bed was a flat strip with sharp edges. Real beds have depth, mulch and leaves that catch fine droplets. The ranking logic transfers more safely than the exact percentages.\n\nEven with those limits, the central mechanism is robust. Size sorting after breakup must stretch any hose footprint. Finer classes must peak at flatter angles than coarse classes. Wind must displace fine classes most, in either direction. Those conclusions follow from drag scaling, not from tuned inputs [1][4]. Changing mixture shares moves percentages, not the ordering of effects. The new framework therefore offers a durable way to judge hose settings. Score the footprint against the target, class by class. Maximum range is the wrong trophy for watering a narrow bed.\n\nThe footprint shape implied by the classes is asymmetric. Fine droplets form a long, thin tail toward the nozzle. Coarse droplets form a shorter, heavier head beyond the centre. Jitter smooths those class spikes into a continuous deposition curve. The curve rises gradually, peaks near the 2 millimetre landing, then falls. Its peak sits short of the farthest visible splash. A gardener reading only the splash therefore overestimates delivery distance. Catch trays would reveal the peak position immediately. That single measurement would correct most aiming errors.\n\nAngle choice interacts with bed position in a predictable way. A bed nearer the nozzle favours even flatter launch angles. A bed farther away forces higher angle or higher exit speed. Each remedy stretches the footprint in a different manner. Higher speed shortens flight time but may shorten breakup length. Higher angle lengthens flight time and widens size separation. Stepping toward the bed avoids both penalties entirely. Distance is thus the cheapest control variable available. The audit quantifies why experienced gardeners walk closer for seedlings.\n\nNozzle adjustment changes the mixture, not only the speed. A partly closed nozzle often produces finer spray and earlier breakup. That combination pulls the footprint toward the gardener and stretches it. A fully open nozzle produces a coarser, more coherent stream. Its footprint is narrower and lands farther at the same angle. Thumb control over the outlet sits between those extremes. It also adds unsteady flapping of the stream direction. That flapping widens the footprint sideways as well as lengthwise. The present one-dimensional audit understates that lateral loss.\n\nWater saving follows directly from hit fraction differences. Delivering a fixed volume to the bed at 49 percent efficiency wastes half. Raising efficiency to 62 percent cuts required flow by about one fifth. The saving compounds across a dry season of daily watering. It also reduces runoff, path wetting and weed germination outside beds. Those benefits arrive without new equipment or higher pressure. Angle discipline and walking closer achieve most of the gain. Sprinkler uniformity research pursues the same saving at field scale [11][12]. The hose case shows the principle at hand scale.\n\nThe results also warn against judging nozzles by throw distance. Manufacturers advertise maximum reach because it is easy to measure. Reach rewards coarse droplets and long coherent cores. It says nothing about deposition inside a stated strip. A nozzle with shorter reach may deposit far more uniformly. Procurement for narrow beds should request distribution curves instead. Those curves are standard in sprinkler testing for good reason [10][12]. Hose nozzles deserve the same scrutiny as irrigation hardware. The footprint audit supplies the scoring rule for that scrutiny.\n\nA classroom version of this audit is feasible with simple materials. Trays or cut bottles placed every half metre catch the footprint. A protractor taped to the nozzle fixes launch angle. Timing a bucket fill estimates exit speed through flow rate. Photographs against a dark background estimate breakup length. Students can then compare measured deposition with class predictions. Discrepancies point to mixture shares or wind during trials. That comparison teaches model criticism with visible, wet evidence. Few projectile exercises offer so direct a confrontation with drag [2][3].\n\nComparing angles at equal delivered volume sharpens the contrast. At thirty-five degrees, delivering 100 litres to the bed requires about 204 litres sprayed. At twenty-five degrees, the same delivery requires about 161 litres. The difference, 43 litres, wets paths and neighbouring soil. It also carries dissolved fertiliser or soil particles with it. Repeated daily, that difference rivals a full watering can per week. Efficiency gains of this size justify deliberate angle choice. They require no purchase and no extra labour.\n\nSeedlings add a biological cost to coarse overshoot. Large droplets arrive with the highest impact energy per drop. They can flatten seedlings, displace mulch and crater bare soil. Fine droplets landing short merely waste water on the path. The two tails of the footprint are therefore not equally harmful. A setting that sacrifices coarse overshoot first protects plants. Flatter angles achieve exactly that sacrifice pattern. Their coarse head lands nearer the bed centre. Their fine tail remains the main, gentler loss.\n\nThe audit can be inverted to design a measurement campaign. Table 1 predicts class landings for each angle. Catch trays at those positions estimate class mass shares. Repeating under calm and breezy conditions separates wind response. Photographing breakup length tests the most sensitive input directly. Fitted shares then predict hit fraction for untested angles. Agreement would validate the two-phase structure of the model. Disagreement would localise the failing assumption by class. Either outcome advances understanding beyond range measurement [6][8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A hose jet lands as a size-sorted footprint, not as one projectile point. In the declared composite case, class landings span about two metres. Fine droplets peak at flatter angles and suffer most from wind. Coarse droplets travel farthest and dominate casual visual judgement. Scoring by hit fraction exposes that bias quantitatively [9][11]. For the one metre bed studied here, twenty-five degrees wins clearly. It beats the maximum-mean angle by about thirteen percentage points.\n\nBreakup length and wind are the inputs that matter most. Hand jitter, nozzle height and small pressure changes matter less. That ordering tells experimenters where to spend measurement effort. It also tells gardeners when stepping closer beats raising the arc. The contribution is a transferable audit, not a universal angle prescription. Any nozzle can be scored once its footprint is measured or modelled. Watering then becomes an allocation problem with a visible answer.\n\nThree practical rules summarise the audit for the composite case. Aim flatter than the maximum-range angle for narrow targets. Treat wind as a reason to step closer, not to arc higher. Judge settings by water inside the bed, never by farthest splash. Each rule follows from droplet size sorting after breakup. Each rule survives plausible changes in mixture and jitter. Together they convert hose watering from display into allocation.\n\nFor physics teaching, the footprint restores drag to its proper place. Drag is not a correction appended to an ideal parabola. In a breaking jet, drag is the mechanism that writes the pattern. Measuring that pattern connects kinematics, fluids and irrigation practice. The investigation named in the curriculum deserves that fuller treatment. Students who map a footprint understand projectile motion more deeply. They also understand why real water rarely lands where slogans promise.\n\nThe farthest splash is a charismatic but misleading statistic. It reports the luckiest coarse droplets, not the water budget. Footprint hit fraction reports the budget honestly, class by class. That honesty is the core contribution of this audit. It applies to hoses, sprinklers and sprayers alike [10][12]. Wherever droplets sort by size in moving air, allocation matters. Aim for the footprint, and the bed receives its share."
+    }
+  ],
+  "slug": "hose-jet-droplet-size-landing-footprint-narrow-bed-hit-audit-physics",
+  "tables": [
+    {
+      "caption": "Landing position by droplet class and launch angle for the declared composite hose jet, with vacuum reference and mixture mean. Fine classes peak at flatter angles than coarse classes.",
+      "rows": [
+        [
+          "Launch angle (deg)",
+          "Vacuum range (m)",
+          "1 mm (m)",
+          "2 mm (m)",
+          "3 mm (m)",
+          "5 mm (m)",
+          "Mixture mean (m)",
+          "Class spread SD (m)"
+        ],
+        [
+          "20",
+          "7.30",
+          "5.66",
+          "6.29",
+          "6.58",
+          "6.84",
+          "6.32",
+          "0.38"
+        ],
+        [
+          "25",
+          "8.01",
+          "5.81",
+          "6.59",
+          "6.96",
+          "7.33",
+          "6.64",
+          "0.49"
+        ],
+        [
+          "30",
+          "8.59",
+          "5.85",
+          "6.76",
+          "7.22",
+          "7.67",
+          "6.83",
+          "0.58"
+        ],
+        [
+          "35",
+          "8.99",
+          "5.81",
+          "6.82",
+          "7.34",
+          "7.87",
+          "6.90",
+          "0.65"
+        ],
+        [
+          "40",
+          "9.18",
+          "5.69",
+          "6.76",
+          "7.32",
+          "7.91",
+          "6.86",
+          "0.70"
+        ],
+        [
+          "45",
+          "9.16",
+          "5.50",
+          "6.59",
+          "7.17",
+          "7.79",
+          "6.69",
+          "0.73"
+        ]
+      ],
+      "source": "Author calculation from the declared composite inputs stated in the Approach section; no real hose was measured."
+    },
+    {
+      "caption": "Water share landing inside the one metre bed from 6.3 to 7.3 metres, by launch angle and within-class jitter. The flatter jet wins on hit fraction despite shorter mean range.",
+      "rows": [
+        [
+          "Launch angle (deg)",
+          "Hit share, jitter SD 0.20 m",
+          "Hit share, jitter SD 0.30 m",
+          "Hit share, jitter SD 0.45 m"
+        ],
+        [
+          "20",
+          "0.57",
+          "0.54",
+          "0.49"
+        ],
+        [
+          "25",
+          "0.68",
+          "0.62",
+          "0.55"
+        ],
+        [
+          "30",
+          "0.57",
+          "0.54",
+          "0.49"
+        ],
+        [
+          "35",
+          "0.50",
+          "0.49",
+          "0.45"
+        ],
+        [
+          "40",
+          "0.51",
+          "0.49",
+          "0.44"
+        ],
+        [
+          "45",
+          "0.56",
+          "0.50",
+          "0.45"
+        ]
+      ],
+      "source": "Author calculation combining class landings, declared mass shares and Gaussian jitter stated in the Approach section."
+    },
+    {
+      "caption": "Sensitivity of landing position at thirty-five degrees to wind, breakup length and ordinary operating variation. Breakup and wind dominate hand jitter and small pressure changes.",
+      "rows": [
+        [
+          "Case",
+          "1 mm landing (m)",
+          "2 mm landing (m)",
+          "3 mm landing (m)"
+        ],
+        [
+          "Base, still air",
+          "5.81",
+          "6.82",
+          "7.34"
+        ],
+        [
+          "Tailwind +1 m/s",
+          "6.54",
+          "7.34",
+          "7.75"
+        ],
+        [
+          "Headwind -1 m/s",
+          "5.06",
+          "6.26",
+          "6.89"
+        ],
+        [
+          "Headwind -2 m/s",
+          "4.28",
+          "5.67",
+          "6.41"
+        ],
+        [
+          "Breakup length 1.5 m",
+          "-",
+          "5.69",
+          "-"
+        ],
+        [
+          "Breakup length 4.5 m",
+          "-",
+          "7.77",
+          "-"
+        ],
+        [
+          "Exit speed +3 percent",
+          "-",
+          "6.99",
+          "-"
+        ],
+        [
+          "Exit speed -3 percent",
+          "-",
+          "6.64",
+          "-"
+        ]
+      ],
+      "source": "Author calculation varying one declared input at a time from the base case stated in the Approach section."
+    }
+  ],
+  "title": "The Footprint, Not the Farthest Splash: Droplet Size Sorting in a Garden Hose Jet over a Narrow Bed"
+}
