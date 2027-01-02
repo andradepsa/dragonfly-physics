@@ -1,0 +1,340 @@
+{
+  "abstract": "The objective of this article is to audit how an intermediate landing dilutes leg power estimated from a timed stair climb. The method is a declared invented composite calculation for a 70 kilogram climber rising 3.20 metres in 6.00 seconds, with 1.00 second spent crossing and turning on the landing, plus sensitivity cases for landing time, total time, mass, rise, and protocol choice. The result is a whole-interval power of 366 watts against a climbing-phase power of 439 watts, a dilution of one sixth set only by the landing fraction of the timed interval. Faster climbers and wider landings are diluted more strongly, and a guessed landing time becomes the dominant uncertainty. Kinetic-energy corrections of about 50 joules are roughly nine times smaller than the landing gap and cannot explain it. The conclusion is that the landing must be timed separately, the landing fraction reported alongside the rise and the whole time, and every reported value named after the interval it averages over, so that architecture is never mistaken for physiology.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT301",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the pre-test and quality verification before delivery.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every power, time and energy value is fully derived in the text, tables and equations from the declared invented composite inputs, so the audit can be recomputed without additional data.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the staircase, climber and timing values are a declared invented composite model stated in the Approach section, and no real measurement was made.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a Creative Commons Attribution 4.0 International (CC BY 4.0) license."
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Potential-energy gain: delta U = m x g x h = 70 x 9.81 x 3.20 = 2197 J",
+    "Whole-interval power: P_whole = delta U / T = 2197 / 6.00 = 366 W",
+    "Climbing-phase power: P_climb = delta U / (T - t_landing) = 2197 / 5.00 = 439 W",
+    "Landing fraction: f = t_landing / T = 1.00 / 6.00 = 0.167 in the base case",
+    "Dilution ratio: P_climb / P_whole = 1 / (1 - f) = 1 / 0.833 = 1.20 in the base case",
+    "Specific power: P_whole / m = 5.23 W/kg and P_climb / m = 6.28 W/kg in the base case",
+    "Landing kinetic energy: K = 0.5 x m x v^2 = 0.5 x 70 x 1.20^2 = 50 J at landing speed",
+    "Illustrative metabolic power: P_met = P_mech / efficiency = 366 / 0.25 = 1465 W whole-interval and 439 / 0.25 = 1758 W climbing-phase"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "stair climb",
+    "mechanical power",
+    "landing time",
+    "timing protocol",
+    "potential energy",
+    "measurement uncertainty"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:12:04Z",
+  "references": [
+    {
+      "authors": "Margaria, R.; Aghemo, P.; Rovelli, E.",
+      "database": "europe pmc",
+      "source": "Journal of Applied Physiology",
+      "source_site": "https://europepmc.org",
+      "title": "Measurement of muscular power (anaerobic) in man",
+      "url": "https://doi.org/10.1152/jappl.1966.21.5.1662",
+      "year": 1966
+    },
+    {
+      "authors": "Davies, C. T. M.; Rennie, R.",
+      "database": "europe pmc",
+      "source": "Nature",
+      "source_site": "https://europepmc.org",
+      "title": "Human power output",
+      "url": "https://doi.org/10.1038/217770a0",
+      "year": 1968
+    },
+    {
+      "authors": "McFadyen, B. J.; Winter, D. A.",
+      "database": "europe pmc",
+      "source": "Journal of Biomechanics",
+      "source_site": "https://europepmc.org",
+      "title": "An integrated biomechanical analysis of normal stair ascent and descent",
+      "url": "https://doi.org/10.1016/0021-9290(88)90282-5",
+      "year": 1988
+    },
+    {
+      "authors": "Teh, K. C.; Aziz, A. R.",
+      "database": "europe pmc",
+      "source": "Medicine and Science in Sports and Exercise",
+      "source_site": "https://europepmc.org",
+      "title": "Heart rate, oxygen uptake, and energy cost of ascending and descending the stairs",
+      "url": "https://doi.org/10.1097/00005768-200204000-00021",
+      "year": 2002
+    },
+    {
+      "authors": "Minetti, A. E.; Moia, C.; Roi, G. S.; Susta, D.; Ferretti, G.",
+      "database": "europe pmc",
+      "source": "Journal of Applied Physiology",
+      "source_site": "https://europepmc.org",
+      "title": "Energy cost of walking and running at extreme uphill and downhill slopes",
+      "url": "https://doi.org/10.1152/japplphysiol.01177.2001",
+      "year": 2002
+    },
+    {
+      "authors": "Saibene, F.; Minetti, A. E.",
+      "database": "europe pmc",
+      "source": "European Journal of Applied Physiology",
+      "source_site": "https://europepmc.org",
+      "title": "Biomechanical and physiological aspects of legged locomotion in humans",
+      "url": "https://doi.org/10.1007/s00421-002-0654-9",
+      "year": 2003
+    },
+    {
+      "authors": "Ardigo, L. P.; Saibene, F.; Minetti, A. E.",
+      "database": "europe pmc",
+      "source": "European Journal of Applied Physiology",
+      "source_site": "https://europepmc.org",
+      "title": "The optimal locomotion on gradients: walking, running or cycling?",
+      "url": "https://doi.org/10.1007/s00421-003-0882-7",
+      "year": 2003
+    },
+    {
+      "authors": "Protopapadaki, A.; Drechsler, W. I.; Cramp, M. C.; Coutts, F. J.; Scott, O. M.",
+      "database": "europe pmc",
+      "source": "Clinical Biomechanics",
+      "source_site": "https://europepmc.org",
+      "title": "Hip, knee, ankle kinematics and kinetics during stair ascent and descent in healthy young individuals",
+      "url": "https://doi.org/10.1016/j.clinbiomech.2006.09.010",
+      "year": 2007
+    },
+    {
+      "authors": "Spanjaard, M.; Reeves, N. D.; van Dieen, J. H.; Baltzopoulos, V.; Maganaris, C. N.",
+      "database": "europe pmc",
+      "source": "Journal of Biomechanics",
+      "source_site": "https://europepmc.org",
+      "title": "Influence of step-height and body mass on gastrocnemius muscle fascicle behavior during stair ascent",
+      "url": "https://doi.org/10.1016/j.jbiomech.2008.01.003",
+      "year": 2008
+    },
+    {
+      "authors": "Ni, M.; Brown, L. G.; Lawler, D.; Bean, J. F.",
+      "database": "europe pmc",
+      "source": "Physical Therapy",
+      "source_site": "https://europepmc.org",
+      "title": "Reliability, validity, and minimal detectable change of four-step stair climb power test in community-dwelling older adults",
+      "url": "https://doi.org/10.1093/ptj/pzx039",
+      "year": 2017
+    },
+    {
+      "authors": "Sayers, S. P.; Harackiewicz, D. V.; Harman, E. A.; Frykman, P. N.; Rosenstein, M. T.",
+      "database": "europe pmc",
+      "source": "Medicine and Science in Sports and Exercise",
+      "source_site": "https://europepmc.org",
+      "title": "Cross-validation of three jump power equations",
+      "url": "https://doi.org/10.1097/00005768-199904000-00013",
+      "year": 1999
+    },
+    {
+      "authors": "Davies, C. T. M.",
+      "database": "europe pmc",
+      "source": "Ergonomics",
+      "source_site": "https://europepmc.org",
+      "title": "Human power output in exercise of short duration in relation to body size and composition",
+      "url": "https://doi.org/10.1080/00140137108931241",
+      "year": 1971
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A timed stair climb looks like the cleanest power measurement in school physics. The climber has a known mass, the staircase has a known vertical rise, and a stopwatch gives one elapsed time. Dividing the gain in gravitational potential energy by that time appears to give the average mechanical power of the legs. The calculation needs no force plate, no camera, and no laboratory. That simplicity explains why stair running became a classic field test of short-duration muscular power [1]. It also explains why the same idea survives in classrooms, clinics, and fitness testing [2].\n\nThe simplicity hides a question about the denominator. Many real staircases are not one straight flight. They turn back on themselves at an intermediate landing, so the climber walks horizontally, turns through half a circle, and only then climbs again. During that landing interval the centre of mass gains no height. The stopwatch, however, keeps running. The numerator of the power formula therefore stops growing while the denominator continues to grow. This article audits the size and the consequences of that mismatch.\n\nThe distinction matters because two different quantities share one name. Whole-interval power averages the potential-energy gain over every second between the first step and the last step. Climbing-phase power averages the same gain over only the seconds spent actually rising. Neither quantity is wrong in itself. Each answers a different question. Trouble begins when a whole-interval number is reported as leg power and then compared with a climbing-phase number from another staircase, another building, or another protocol. The comparison then mixes physiology with architecture.\n\nThe contribution of this article is a novel audit framework for that mixing. The framework separates the timed interval into rising time and landing time. It then expresses the dilution of the reported power as a simple function of the landing fraction. Sensitivity cases show how the dilution grows for faster climbers. They also show how an uncertain landing estimate can dominate every other error in the measurement. The aim is practical rather than merely algebraic. A teacher or clinician should be able to decide, before timing anyone, whether the landing must be timed separately.\n\nA declared invented composite staircase carries the whole calculation. No real climber was timed and no real building was measured. The composite has two equal flights, one intermediate landing, and a total rise of 3.20 metres. The climber has a mass of 70 kilograms and completes the whole interval in 6.00 seconds. One second of that interval is spent crossing and turning on the landing. These round inputs are chosen so that every result can be checked by hand. Sensitivity cases then vary one input at a time around the base case.\n\nThe headline result is easy to state before the details. The potential-energy gain is 2197 joules. Spread over the whole six seconds, it gives 366 watts. Spread over the five rising seconds, it gives 439 watts. The landing therefore dilutes the reported value by one sixth, even though it occupies only one second. Equivalently, the climbing-phase value is twenty percent higher than the whole-interval value. A one-second architectural detail changes the headline number by 73 watts.\n\nThat change is larger than the errors usually discussed in a school timing exercise. A stopwatch error of a tenth of a second moves the whole-interval result by less than two percent. A half-kilogram error in body mass moves it by less than one percent. The landing effect in the base case is roughly ten times larger. It is also systematic rather than random. Repeating the climb many times and averaging will not remove it. Every repetition contains the same landing, so every repetition contains the same dilution.\n\nThe article proceeds in four steps. The theoretical background separates potential-energy gain, kinetic-energy changes, metabolic cost, and joint-level work. The approach defines the composite staircase, the timing protocol, and the sensitivity criteria. The development derives the dilution formula, tabulates the sensitivity cases, and compares protocol choices. The conclusion gives a reporting rule that keeps the two powers distinct. Throughout, the word power means average mechanical power unless metabolic power is named explicitly.\n\nThere is also a fairness dimension that a purely physical audit should not ignore. Staircases differ between schools, clinics, and homes for reasons that have nothing to do with the people timed on them. A student in a building with a switchback staircase is not weaker than a student in a building with a straight flight. Yet the uncorrected quotient will say otherwise, by a margin that can exceed real differences in fitness. Naming the interval protects the person from the architecture. It also protects the teacher from defending a number that the building, not the student, produced."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The starting point is the work done against gravity. Raising a mass m through a vertical height h increases its gravitational potential energy by m times g times h. The path taken does not enter this expression. A straight flight, a switchback staircase, and a ramp all give the same potential-energy gain for the same rise. This path independence is exactly what makes the stair test attractive. It is also what makes the landing invisible in the numerator. Horizontal walking on the landing adds no potential energy, however hard it may feel.\n\nAverage power is energy transferred divided by the time taken. The definition is neutral about which interval is chosen. Choosing the whole interval gives one average, and choosing the rising sub-interval gives another. Both are legitimate averages of different processes. The classic stair-running test avoided much of this ambiguity by timing only a middle portion of a single flight [1]. Timing gates or switch mats marked steps partway up, after the initial acceleration. The measured interval therefore contained rising and almost nothing else. A school stopwatch protocol that times from floor to floor reintroduces everything the classic protocol excluded.\n\nEarly work on human power output already treated the stair climb as a brief, intense effort [2]. In such efforts the limiting factor is the rate of energy release, not total endurance. A few seconds of climbing draw heavily on immediate energy stores in muscle. Adding a horizontal landing second changes the character of the effort. It inserts a brief lower-intensity segment into the middle of the test. The climber may even recover slightly during the turn. The whole-interval average then describes a mixed task rather than a maximal rising effort.\n\nBiomechanical studies of stair ascent show that the movement is not a smooth glide upward. The centre of mass rises in steps, with double-support and single-support phases alternating [3]. Joint moments at the ankle, knee, and hip change through each step cycle. The landing interrupts this cycle completely. Gait on the landing resembles level walking, and the turn adds a change of direction. Resuming the second flight requires a new step cycle to be established. The timed interval therefore contains at least three mechanically distinct phases.\n\nEnergy-cost studies confirm that ascending and descending stairs are metabolically expensive compared with level walking [4]. The metabolic cost per metre of rise is several times the cost per metre of horizontal travel. A landing metre and a rising metre are therefore not interchangeable in energy terms. Yet the stopwatch treats a landing second and a rising second as identical units. This is the core of the dilution problem. Time is homogeneous in the denominator, while the task is heterogeneous in the numerator.\n\nGradient locomotion research places stair climbing at the steep end of a continuum [5]. As slope increases, the energy cost of walking and running rises steeply. At stair steepness, most mechanical work goes into raising the centre of mass. Horizontal progression becomes a minor part of the energy budget. Reviews of legged locomotion make the same point in mechanical terms [6]. Positive work against gravity dominates once the gradient is large. A flat landing inside a steep task is thus an energetic valley inside the timed interval.\n\nThe choice between walking, running, and cycling on gradients also depends on speed and slope [7]. On a staircase the climber cannot choose a shallower path. The architecture fixes the gradient of each flight and inserts flat segments between flights. Two buildings with the same floor height can therefore impose different tasks. One may have a single straight flight, while another has two short flights and a wide landing. Timing both from floor to floor and comparing the quotients compares buildings as much as bodies.\n\nJoint-level measurements add a further caution about the phrase leg power. Hip, knee, and ankle kinematics and kinetics during stair ascent differ markedly from level gait [8]. The muscles do not deliver power uniformly through the step. Some joints generate power while others absorb it at the same instant. The simple quotient m g h over t captures only the net rate of potential-energy gain. It says nothing about absorbed power, co-contraction, or elastic storage. Calling it leg power is already a simplification, even before the landing is considered.\n\nStep height and body mass also influence how the ascent is performed [9]. Higher steps demand larger joint excursions and different muscle fascicle behaviour. A heavier climber performs more absolute work for the same rise. Reporting power per kilogram of body mass removes part of this dependence. In the base case of this audit, whole-interval specific power is 5.23 watts per kilogram. Climbing-phase specific power is 6.28 watts per kilogram. The landing dilution survives this normalisation unchanged, because mass cancels in the ratio.\n\nKinetic energy deserves a separate estimate, since the climber starts and ends at rest. At steady climbing speed the centre of mass moves along the slope of the flight. In the composite staircase each flight rises 1.60 metres over a horizontal run of 2.52 metres. The slope length is therefore about 2.99 metres, covered in 2.50 seconds. The speed along the slope is about 1.19 metres per second. The associated kinetic energy for a 70 kilogram climber is about 50 joules. That is only 2.3 percent of the 2197 joule potential-energy gain.\n\nThe landing has its own kinetic-energy story. Crossing 1.20 metres of landing in 1.00 second implies a speed of 1.20 metres per second. The kinetic energy at that speed is again about 50 joules. Slowing for the turn and speeding up again dissipates and restores part of this energy. Even if the whole 50 joules were lost and remade, the extra mechanical work would be small. Spread over six seconds it would add roughly eight watts. Kinetic-energy bookkeeping therefore cannot explain a 73 watt gap. The gap is a timing-interval effect, not an energy-source effect.\n\nMetabolic power must also be kept distinct from mechanical power. Muscle converts chemical energy to mechanical work with an efficiency well below one hundred percent. If an efficiency of twenty-five percent is assumed for illustration, 366 watts mechanical implies about 1465 watts metabolic. The climbing-phase figure of 439 watts would imply about 1758 watts metabolic. These metabolic numbers are illustrative only, because efficiency varies with speed, gradient, and technique. The landing second also consumes metabolic energy for level walking and turning. A full metabolic audit would need oxygen-uptake measurement, which the simple quotient cannot replace.\n\nThe theory therefore predicts a specific pattern before any numbers are tabulated. Dilution should depend only on the fraction of time spent not rising. It should not depend on mass, height, or the value of g. Faster climbers should suffer larger dilution from the same landing, because the landing is a larger fraction of a shorter interval. Slower climbers should suffer less. These predictions are testable within the composite model. They also give the audit its new framework: report the landing fraction alongside any stair-climb power.\n\nA further theoretical point concerns averaging itself. An average over a heterogeneous interval depends on how the sub-intervals are weighted. Time weighting is natural for a stopwatch, but it is not the only possible weighting. Weighting by vertical distance would give the landing zero weight, because no height is gained there. Weighting by metabolic cost would give the landing a small but nonzero weight. The school quotient silently chooses time weighting. Making that choice explicit is part of honest reporting, because different weightings answer different questions about the same climb [6].\n\nThe same reasoning explains why descent is usually excluded from power testing. Descending converts potential energy into heat and eccentric muscle work rather than positive mechanical output. Its metabolic cost is real but lower than ascent at the same speed [4]. A protocol that timed a round trip would mix positive and negative work in one denominator. Nobody would call that quotient leg power. The landing is a milder version of the same mixing, which is why it escapes notice. Mild mixing is still mixing, and its size is exactly what this audit quantifies."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite calculation, not a measurement campaign. Every input is stated here so that the arithmetic can be reproduced exactly. The composite staircase has two flights of ten risers each. Each riser is 0.16 metres high, so each flight rises 1.60 metres. The total rise from lower floor to upper floor is 3.20 metres. Each tread is 0.28 metres deep, giving a horizontal run of 2.52 metres per flight. The intermediate landing is 1.20 metres long in the direction of travel.\n\nThe composite climber has a mass of 70 kilograms. The value of g is taken as 9.81 metres per second squared. The whole timed interval, from first movement at the bottom to arrival at the top, is 6.00 seconds. Of this interval, 1.00 second is spent crossing the landing and turning. The remaining 5.00 seconds are spent rising on the two flights, split evenly at 2.50 seconds per flight. The climber starts and finishes at rest. No handrail assistance, carried load, or skipped step is included in the base case.\n\nThe protocol under audit is the common school protocol. One stopwatch times the complete floor-to-floor interval. Body mass is read from a scale, and total rise is measured or counted from risers. The reported power is the product m g h divided by the whole time. The audit compares this reported value with the climbing-phase value. The climbing-phase value uses the same numerator and the rising time only. The comparison is therefore a pure denominator comparison, with no hidden change of inputs.\n\nThe first step of the analysis defines the landing fraction. This fraction is the landing time divided by the whole interval. The second step derives the ratio of the two powers from that fraction. The third step tabulates sensitivity cases around the base case. Landing time, whole time, mass, and rise are varied one at a time. The fourth step compares alternative protocols, including timing one flight only. The fifth step builds an error budget for the corrected value. Each step uses only the stated inputs and elementary algebra.\n\nSelection criteria for the sensitivity cases were fixed before computing. Landing times run from zero to two seconds in half-second steps. Whole times run from four to ten seconds with the landing held at one second. Masses run from fifty to ninety kilograms. Rises run from 2.40 to 4.80 metres. These ranges cover a brisk school climb through to a cautious adult climb. They also keep every case within one or two flights of ordinary architecture. No case requires athletic performance beyond a fast stair ascent.\n\nData sources for the physical framing are the cited literature on stair power and locomotion. Clinical stair-climb power testing provides a useful contrast in protocol design [10]. In that setting a short flight and a defined start position standardise the task. Jump-power equations provide a second contrast, because they estimate power from flight time and mass [11]. Historical human power measurements provide the original context for brief maximal efforts [12]. The composite calculation itself, however, uses no data from these sources. Their role is to show what careful protocols exclude and why.\n\nThe analysis protocol includes three checks. First, every table entry is recomputed from the defining equations rather than copied between tables. Second, limiting cases are verified, including zero landing time and very long whole time. Third, units are tracked so that watts, joules, and seconds remain consistent. A result is accepted only if the ratio form and the direct quotient agree. This compare-and-review procedure guards against arithmetic slips in a long sensitivity table. It also makes the audit reproducible with a pocket calculator.\n\nTwo exclusions define the scope of the audit. The audit does not estimate metabolic power from the mechanical quotient, beyond an illustrative efficiency range. It also does not model joint-level power, muscle force, or fatigue. Those quantities require instrumentation that the school protocol does not have. The question here is narrower and prior to both. Before interpreting a stair-climb quotient physiologically, one must know which interval the quotient averages over. The landing fraction answers that question with a single dimensionless number.\n\nThe invented character of the scenario is declared explicitly. The staircase, the climber, and all times are composite values chosen for transparent arithmetic. They are not measurements of any person, school, or building. Conclusions are therefore about the structure of the calculation, not about any real climber. Where the text speaks of faster or slower climbers, it means the sensitivity cases. This declaration protects the reader from mistaking an audit of a formula for a report of an experiment.\n\nReproducibility was treated as a design criterion, not an afterthought. Every number in the tables can be obtained from the base inputs with four operations. No spreadsheet, simulation, or fitted parameter is required. A reader with a pocket calculator can verify the base case in under a minute. The sensitivity tables then follow by substituting one changed input at a time. This transparency is deliberate, because the audit criticises hidden interval structure. It would be inconsistent to hide its own arithmetic behind opaque computation.\n\nThe sample of cases is therefore a designed grid rather than a random sample. Grid points were chosen at round values so that ratios remain easy to inspect. Half-second landing steps and whole-second total times serve that purpose. Mass and rise grids use ten-kilogram and eighty-centimetre steps for the same reason. The protocol records each case with the same equations and the same rounding. Values are reported to the nearest watt, because finer precision would exceed the honesty of the inputs."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base case gives the central finding in its simplest form. The potential-energy gain is 70 times 9.81 times 3.20, which equals 2197 joules. Dividing by the whole interval of 6.00 seconds gives 366 watts. Dividing by the rising time of 5.00 seconds gives 439 watts. The evidence shows a gap of 73 watts from a single landing second. The whole-interval value sits 16.7 percent below the climbing-phase value. The climbing-phase value sits 20.0 percent above the whole-interval value. Both percentages describe the same gap from opposite reference points.\n\nThe algebra behind the gap is a one-line derivation. Let T be the whole interval and let the landing time be a fraction f of T. Rising time is then T multiplied by one minus f. Whole-interval power is m g h divided by T. Climbing-phase power is m g h divided by T times one minus f. The ratio of climbing-phase to whole-interval power is therefore one divided by one minus f. Mass, height, and g cancel completely. The result demonstrates that dilution is a property of the interval structure alone.\n\nIn the base case the landing fraction f is one sixth, or about 0.167. One divided by five sixths equals 1.20, matching the numerical ratio. This formula is the working tool of the audit. Anyone who knows the landing fraction can correct a whole-interval value immediately. Anyone who does not know it cannot recover the climbing-phase value at all. The missing information is not hidden in the quotient. It must be measured or estimated separately, ideally with a second timing point at the landing.\n\nTable 1 varies the landing time while holding the whole interval at six seconds. With no landing, the two powers coincide at 366 watts. A half-second landing raises climbing-phase power to 400 watts. The base case of one second gives 439 watts. A landing of one and a half seconds gives 488 watts. A two-second landing gives 549 watts, fully fifty percent above the whole-interval value. The finding is that dilution grows faster than the landing time itself. Each added half second removes a larger fraction of the remaining rising time.\n\nThis nonlinearity has a practical consequence for wide landings. Doubling the landing time from one second to two does not double the percentage gap. It raises the ratio from 1.20 to 1.50, tripling the excess over unity. A generous landing designed for accessibility or furniture turning can therefore dominate the measurement. The architecture is doing exactly what it should for safety and comfort. The measurement protocol is what fails to notice. Timing design must adapt to the building, not the other way round.\n\nTable 2 varies the whole interval while holding the landing at one second. A fast four-second climb has a whole-interval power of 549 watts. Its climbing-phase power is 732 watts, a ratio of 1.33. A slow ten-second climb has values of 220 and 244 watts, a ratio of 1.11. The evidence shows a paradox of the uncorrected protocol. The faster climber is penalised more heavily by the same landing. Speed shrinks the denominator, so the fixed landing second becomes a larger fraction of it.\n\nThe paradox distorts comparisons between individuals. Suppose two climbers use the same staircase and differ only in rising speed. The faster climber spends proportionally more of the interval on the landing. The uncorrected quotient therefore compresses the true difference between them. Rankings usually survive, because the faster climber still records the higher quotient. But the size of the gap is understated, and any threshold based on absolute watts is biased. Selection decisions or grades based on such thresholds inherit the bias silently.\n\nMass and rise, by contrast, scale both powers together. A fifty-kilogram climber in the base timing records 262 watts whole-interval and 314 watts climbing-phase. A ninety-kilogram climber records 471 and 565 watts respectively. The ratio stays at 1.20 in every case. Raising the total height to 4.80 metres at the same timing gives 549 and 659 watts. Again the ratio is unchanged. This confirms the algebraic prediction from the theory section. Only the time structure matters for dilution.\n\nSpecific power tells the same story per kilogram of body mass. The base case gives 5.23 watts per kilogram over the whole interval. The climbing-phase value is 6.28 watts per kilogram. A clinician comparing these numbers with published stair-climb values must know which interval produced them. Clinical protocols typically use a short flight without a landing [10]. Their values are therefore closer in spirit to climbing-phase power. Comparing a school whole-interval value with a clinical value would understate the school climber by the full dilution factor.\n\nTable 3 compares protocol choices on the same composite staircase. The whole-interval protocol reports 366 watts. Subtracting the measured landing second reports 439 watts. Subtracting only half the landing, as a guessed correction, reports 400 watts. Timing a single flight of 1.60 metres in 2.50 seconds also reports 439 watts. A four-step window rising 0.64 metres in a steady 1.00 second reports 439 watts as well. The finding is that several protocols agree once the landing is excluded. They disagree only when the landing is partly or wholly included.\n\nThe four-step window deserves a caution of its own. If the window starts from rest, acceleration lengthens its time. A window time of 1.15 seconds instead of 1.00 would report 382 watts. That is thirteen percent below the steady climbing-phase value. The classic protocol avoided this by timing middle steps at full speed [1]. A short window is therefore not automatically a clean window. Its position on the flight matters as much as its length. Landing exclusion and acceleration exclusion are separate design requirements.\n\nError analysis shows why the landing correction must be measured, not guessed. Suppose the landing time is estimated as one second but is uncertain by two tenths. The corrected power then ranges from 423 to 458 watts. That spread is about plus or minus four percent around 439 watts. A stopwatch error of a tenth of a second on the whole interval moves the uncorrected value only between 360 and 372 watts. Mass and height errors of typical school size each contribute under one percent. The landing estimate, when guessed, becomes the dominant uncertainty in the corrected result.\n\nThis dominance reverses the usual advice about careful timing. Students are often told to react quickly on the stopwatch and to measure height precisely. Both habits are good, but neither addresses the largest term. A second observer at the landing, or a phone video with visible timestamps, removes far more error. Even a crude landing split timed to two tenths of a second transforms the result. The audit therefore recommends spending measurement effort where the sensitivity actually lies. That is on the interval structure, not on the third decimal place.\n\nKinetic-energy corrections were estimated in the theory section at about 50 joules. The development can now place them against the landing gap. Adding the full kinetic energy to the numerator would raise whole-interval power by about eight watts. The landing gap is 73 watts, roughly nine times larger. Refining the numerator while ignoring the denominator is therefore misplaced precision. The same argument applies to small corrections for air resistance or step-to-step centre-of-mass oscillation. They are real effects, but they are not the effect that dominates this protocol.\n\nMetabolic interpretation amplifies rather than removes the problem. At an illustrative efficiency of twenty-five percent, the two mechanical values imply metabolic powers of 1465 and 1758 watts. The gap becomes 293 watts metabolic. At twenty percent efficiency the implied values are 1831 and 2197 watts. At thirty percent they are 1221 and 1465 watts. The efficiency assumption moves the metabolic estimate far more than the landing does. Anyone converting the quotient to metabolic terms must therefore state both the interval and the efficiency. Omitting either makes the number uninterpretable.\n\nTaller buildings multiply the number of landings. Consider two repetitions of the composite staircase, giving a rise of 6.40 metres. With a whole time of twelve seconds and two landing seconds, whole-interval power remains 366 watts. Climbing-phase power remains 439 watts, because the landing fraction is unchanged. But if an analyst subtracts only one landing second, the corrected value is 400 watts. The error persists at half strength. Counting landings is therefore as important as timing them. A floor-to-floor protocol in a tall building accumulates dilution at every turn.\n\nThe turn itself also deserves scrutiny as a movement. Crossing 1.20 metres at 0.60 metres per second would take two seconds, not one. At 0.90 metres per second it takes 1.33 seconds, and at 1.50 metres per second it takes 0.80 seconds. A cautious climber who slows for the turn thus adds landing time twice over. The rising time lengthens because of caution, and the landing time lengthens as well. Whole-interval power falls for both reasons, while climbing-phase power falls only for the first. The uncorrected quotient punishes careful turning as if it were weak legs.\n\nHandrail use, carried bags, and conversation on the landing would widen the gap further. Each adds time or reduces rising speed without changing the potential-energy numerator. The composite model excludes them deliberately, to isolate the pure landing effect. Real school measurements will usually show larger and more variable dilution. The base case should therefore be read as a clean lower bound on the problem. It shows the dilution that remains even when everything else is done perfectly.\n\nComparison with jump-power estimation sharpens the protocol lesson. Jump equations infer power from mass and jump height or flight time [11]. Their interval is defined by the physics of the jump itself. There is no architectural segment hiding inside the flight time. Stair timing has no such automatic protection. The interval is whatever the observer chooses to bracket with the stopwatch. Protocol design, not physics, must supply the discipline that the jump gets for free.\n\nHistorical context reinforces the same point. Early human power measurements used brief maximal efforts under controlled conditions [12]. The control was not pedantry; it was what made the numbers comparable. A modern classroom can achieve comparable control with modest means. One extra timing point at the landing, a counted rise, and a stated interval definition suffice. The cost is a second observer or a video recording. The benefit is a power value that means the same thing in every building.\n\nThe audit also clarifies what whole-interval power is good for. It is a fair measure of how quickly a person gains a floor in a particular building. For evacuation planning, accessibility assessment, or building comparison, that is the relevant quantity. The landing belongs in that measurement, because the building imposes it. The error lies only in relabelling the result as leg power. Naming the quantity after the interval it averages over removes the confusion. Whole-interval power and climbing-phase power can then coexist without contradiction.\n\nA simple reporting standard follows from all of these results. Every stair-climb power value should be accompanied by the rise, the whole time, and the landing time. The landing fraction should be stated as a percentage. If the landing was not timed, the value should be labelled whole-interval power. If it was timed and subtracted, the value may be labelled climbing-phase power. These four numbers let any reader recompute, correct, or compare the result. They also make the architecture visible in the report, where it belongs.\n\nA worked correction example shows how the framework is used in practice. Suppose a teacher records a whole time of 6.00 seconds on the composite staircase. A second observer records a landing split of 1.00 second. The uncorrected quotient is 366 watts, and the landing fraction is 16.7 percent. Multiplying by one divided by 0.833 gives the corrected 439 watts. The teacher can report both values with their interval names. Nothing in this procedure requires new equipment beyond the second observer. The result shows that correction is cheap once the landing is observed at all.\n\nThe opposite case is equally instructive. Suppose only the whole time was recorded, with no landing split. The climbing-phase power is then unrecoverable from the record, however carefully it was taken. Assuming a typical landing fraction imports an architecture guess into a physiological claim. Table 1 shows the cost of that guess across the plausible range. A guessed half second when the truth is one second understates power by nine percent. Archiving the landing split alongside the whole time prevents this dead end. Future analysts can then apply corrections that the original observer did not anticipate.\n\nVideo recording changes the practical balance further. A phone placed to see the landing provides frame-level timing of entry and exit. The same recording also shows handrail use, skipped steps, and turning behaviour. Those observations explain outliers that a single quotient would merely display. Evidence from the recording can separate a slow turn from slow rising. That separation is precisely the distinction the uncorrected quotient cannot make. Schools that already record practical work for assessment therefore hold the needed data. They need only extract the landing split from footage they already possess.\n\nThere is a final implication for how textbooks present the stair-climb example. The example is usually introduced to make power tangible, and it succeeds at that aim. But presenting it without interval discussion teaches a quiet lesson that denominators do not matter. Students then carry that lesson into every later average they compute. Adding one landing question to the textbook exercise reverses the lesson. Asking which seconds belong in the denominator turns a routine substitution into measurement reasoning. That pedagogical gain may outlast the wattage itself, because interval thinking transfers to all of experimental physics."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The landing inside a timed stair climb dilutes reported leg power by a factor set purely by time structure. In the declared composite case, one landing second inside a six-second interval reduced the reported value from 439 to 366 watts. That is a dilution of one sixth, far larger than stopwatch, mass, or height errors. The correction factor is one divided by one minus the landing fraction. It requires no new physics, only an honest description of the timed interval.\n\nFaster climbers suffer more from the same landing, and wider or more numerous landings dilute more strongly. Guessing the landing time replaces a known bias with a dominant uncertainty. Timing the landing separately, as classic stair-power protocols effectively did [1], removes both problems. Clinical stair-climb testing shows the same discipline in a different setting [10]. The interval definition is part of the measurement, not a footnote to it.\n\nThe practical rule is short enough for a laboratory wall. Time the landing, state the landing fraction, and name the power after its interval. Whole-interval power describes gaining a floor in a building. Climbing-phase power describes the legs while they are actually rising. Keeping those names distinct turns a hidden architectural bias into reported information. That distinction is the contribution this audit offers to school, clinical, and field measurement.\n\nNone of this requires abandoning the stair climb as a teaching or field test. Its virtues remain real: it is cheap, safe, brief, and physically transparent. The audit asks only that its denominator be treated with the same care as its numerator. Mass is weighed, rise is measured, and time should be structured rather than merely totalled. With the landing timed and named, the test measures what its users believe it measures. Without that step, it measures the building as well, and says nothing about having done so."
+    }
+  ],
+  "slug": "stair-climb-landing-turn-time-dilution-leg-power-audit-physics",
+  "tables": [
+    {
+      "caption": "Landing-time sensitivity at a fixed whole interval of 6.00 seconds. Longer landings raise climbing-phase power nonlinearly while whole-interval power stays fixed.",
+      "rows": [
+        [
+          "Landing time (s)",
+          "Rising time (s)",
+          "Whole-interval power (W)",
+          "Climbing-phase power (W)",
+          "Ratio",
+          "Dilution (%)"
+        ],
+        [
+          "0.00",
+          "6.00",
+          "366",
+          "366",
+          "1.00",
+          "0.0"
+        ],
+        [
+          "0.50",
+          "5.50",
+          "366",
+          "400",
+          "1.09",
+          "8.3"
+        ],
+        [
+          "1.00",
+          "5.00",
+          "366",
+          "439",
+          "1.20",
+          "16.7"
+        ],
+        [
+          "1.50",
+          "4.50",
+          "366",
+          "488",
+          "1.33",
+          "25.0"
+        ],
+        [
+          "2.00",
+          "4.00",
+          "366",
+          "549",
+          "1.50",
+          "33.3"
+        ]
+      ],
+      "source": "Author calculation from the declared invented composite inputs stated in the Approach section; no real climber was timed."
+    },
+    {
+      "caption": "Whole-interval sensitivity with the landing held at 1.00 second. Faster climbs are diluted more strongly by the same landing.",
+      "rows": [
+        [
+          "Whole time (s)",
+          "Rising time (s)",
+          "Whole-interval power (W)",
+          "Climbing-phase power (W)",
+          "Ratio",
+          "Dilution (%)"
+        ],
+        [
+          "4.00",
+          "3.00",
+          "549",
+          "732",
+          "1.33",
+          "25.0"
+        ],
+        [
+          "5.00",
+          "4.00",
+          "439",
+          "549",
+          "1.25",
+          "20.0"
+        ],
+        [
+          "6.00",
+          "5.00",
+          "366",
+          "439",
+          "1.20",
+          "16.7"
+        ],
+        [
+          "8.00",
+          "7.00",
+          "275",
+          "314",
+          "1.14",
+          "12.5"
+        ],
+        [
+          "10.00",
+          "9.00",
+          "220",
+          "244",
+          "1.11",
+          "10.0"
+        ]
+      ],
+      "source": "Author calculation from the declared invented composite inputs stated in the Approach section; no real climber was timed."
+    },
+    {
+      "caption": "Protocol choices on the same composite staircase. Protocols agree once the landing is excluded and disagree when it is partly or wholly included.",
+      "rows": [
+        [
+          "Protocol",
+          "Rise used (m)",
+          "Time used (s)",
+          "Reported power (W)",
+          "Difference from climbing-phase (%)"
+        ],
+        [
+          "Whole interval, landing included",
+          "3.20",
+          "6.00",
+          "366",
+          "-16.7"
+        ],
+        [
+          "Landing timed and subtracted",
+          "3.20",
+          "5.00",
+          "439",
+          "0.0"
+        ],
+        [
+          "Half the landing subtracted by guess",
+          "3.20",
+          "5.50",
+          "400",
+          "-9.1"
+        ],
+        [
+          "Single flight only",
+          "1.60",
+          "2.50",
+          "439",
+          "0.0"
+        ],
+        [
+          "Four-step window at steady speed",
+          "0.64",
+          "1.00",
+          "439",
+          "0.0"
+        ],
+        [
+          "Four-step window from rest",
+          "0.64",
+          "1.15",
+          "382",
+          "-13.0"
+        ]
+      ],
+      "source": "Author calculation from the declared invented composite inputs stated in the Approach section; no real climber was timed."
+    }
+  ],
+  "title": "The Landing in the Denominator: Turn Time and the Dilution of Timed Stair-Climb Leg Power"
+}
