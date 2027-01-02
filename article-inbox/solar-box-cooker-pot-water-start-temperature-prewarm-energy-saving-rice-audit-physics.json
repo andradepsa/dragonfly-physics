@@ -1,0 +1,262 @@
+{
+  "abstract": "A foil-lined solar box cooker cooking rice in a backyard raises a practical question about the water poured into the pot. Does warm start water genuinely help, or does it merely move the same heating earlier? The objective is to audit pot water start temperature as an energy-saving lever for rice. The method is exact lumped-capacitance counting under a declared composite model, using the two figures of merit for box cookers. Water starting at 22, 35, 45 and 55 degrees Celsius is compared at four irradiance levels. Results show that water at 45 degrees, mixed with cooler rice and pot, reaches 90 degrees about 10.7 minutes sooner at 800 watts per square metre. The same head start buys almost identical minutes at weaker sun, yet it never raises the thermal ceiling. Therefore prewarming is a clock purchase, not a power upgrade, and its value depends on how the warmth was obtained. This novel contribution separates minutes saved, kilojoules imported and ceiling unchanged, three quantities that backyard advice often merges into one claim.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT102",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the TOP 17 pre-test and quality verification before delivery.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every time, energy and temperature figure is fully derived in the text, tables and equations from the declared model inputs.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the cooker, rice load and temperatures are a declared composite teaching model stated as such in the text, and no real meal or observation was used or claimed.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a Creative Commons Attribution 4.0 International (CC BY 4.0) license."
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Ceiling temperature: T_ceiling = T_ambient + F1 x G = 30 + 0.12 x 800 = 126 degrees Celsius",
+    "Load heat capacity: C = 0.75 x 4186 + 0.30 x 1800 + 0.40 x 900 = 4040 J/K",
+    "Time constant: tau = F1 x C / (A x F2) = 0.12 x 4040 / (0.36 x 0.40) = 3366 s = 56.1 min",
+    "Heating time: t = tau x ln[(T_ceiling - T_start) / (T_ceiling - T_target)]",
+    "Mixed start: T_mix = (3140 x 45 + 540 x 25 + 360 x 25) / 4040 = 40.5 degrees Celsius",
+    "Imported heat: Q = 0.75 x 4186 x (45 - 22) = 72200 J = 72.2 kJ"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "solar box cooker",
+    "rice cooking",
+    "start temperature",
+    "prewarming",
+    "figures of merit",
+    "gelatinisation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:10:00Z",
+  "references": [
+    {
+      "authors": "Mullick, S. C.; Kandpal, T. C.; Saxena, A. K.",
+      "database": "sciencedirect",
+      "doi": "10.1016/S0038-092X(87)80021-X",
+      "source": "Solar Energy 39(4), 353-360",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Thermal test procedure for box-type solar cookers",
+      "year": 1987
+    },
+    {
+      "authors": "Funk, P. A.",
+      "database": "crossref",
+      "doi": "10.1016/S0038-092X(99)00059-6",
+      "source": "Solar Energy 68(1), 1-7",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Evaluating the international standard procedure for testing solar cookers and reporting performance",
+      "year": 2000
+    },
+    {
+      "authors": "Ebersviller, S. M.; Jetter, J. J.",
+      "database": "pubmed central",
+      "doi": "10.1016/j.solener.2020.07.056",
+      "source": "Solar Energy 208, 166-172",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Evaluation of performance of household solar cookers",
+      "year": 2020
+    },
+    {
+      "authors": "American Society of Agricultural and Biological Engineers",
+      "database": "crossref",
+      "source": "ASABE Standards",
+      "source_site": "https://cleancooking.org/",
+      "title": "ASAE S580.1: Testing and reporting solar cooker performance",
+      "url": "https://cleancooking.org/binary-data/DOCUMENT/file/000/000/79-1.pdf",
+      "year": 2013
+    },
+    {
+      "authors": "Guidara, Z.; Souissi, M.; Morgenstern, A.; Maalej, A.",
+      "database": "sciencedirect",
+      "doi": "10.1016/j.solener.2017.09.054",
+      "source": "Solar Energy 158, 347-359",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Thermal performance of a solar box cooker with outer reflectors: numerical study and experimental investigation",
+      "year": 2017
+    },
+    {
+      "authors": "Wassie, H. M.; Getie, M. Z.; Alem, M. S.; Kotu, T. B.; Salehdress, Z. M.",
+      "database": "pubmed",
+      "doi": "10.1016/j.heliyon.2022.e12324",
+      "source": "Heliyon 8(12), e12324",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Experimental investigation of the effect of reflectors on thermal performance of box type solar cooker",
+      "year": 2022
+    },
+    {
+      "authors": "Briffaz, A.; Mestres, C.; Matencio, F.; Pons, B.; Dornier, M.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jcs.2013.08.001",
+      "source": "Journal of Cereal Science 58(3), 387-392",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Modelling starch phase transitions and water uptake of rice kernels during cooking",
+      "year": 2013
+    },
+    {
+      "authors": "Wang, S.; Copeland, L.",
+      "database": "royal society of chemistry",
+      "doi": "10.1039/c3fo60258c",
+      "source": "Food and Function 4(11), 1564-1580",
+      "source_site": "https://pubs.rsc.org/",
+      "title": "Molecular disassembly of starch granules during gelatinization and its effect on starch digestibility: a review",
+      "year": 2013
+    },
+    {
+      "authors": "Sagade, A. A.; Samdarshi, S. K.; Lahkar, P. J.; Sagade, N. A.",
+      "database": "elsevier",
+      "doi": "10.1016/j.renene.2019.11.114",
+      "source": "Renewable Energy 150, 1001-1009",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Experimental determination of the thermal performance of a solar box cooker with a modified cooking pot",
+      "year": 2020
+    },
+    {
+      "authors": "Anilkumar, B. C.; Maniyeri, R.; Anish, S.",
+      "database": "springer",
+      "doi": "10.1007/s11356-020-11024-3",
+      "source": "Environmental Science and Pollution Research 28, 63629-63637",
+      "source_site": "https://link.springer.com/",
+      "title": "Design, fabrication and performance assessment of a solar cooker with optimum composition of heat storage materials",
+      "year": 2021
+    },
+    {
+      "authors": "Kumar, A.; Saxena, A.; Pandey, S. D.; Gupta, A.",
+      "database": "springer",
+      "doi": "10.1007/s11356-023-25340-x",
+      "source": "Environmental Science and Pollution Research 31, 62392-62407",
+      "source_site": "https://link.springer.com/",
+      "title": "Cooking performance assessment of a phase change material integrated hot box cooker",
+      "year": 2024
+    },
+    {
+      "authors": "Nébié, J.; Zongo, S.; Zongo, A. S.; Tubreoumya, G. C.; Kam, Z. S.; Igo, S. W.; Daho, T.; Konkobo, I.; Béré, A.; Zeghmati, B.",
+      "database": "crossref",
+      "doi": "10.9734/PSIJ/2021/v25i1030286",
+      "source": "Physical Science International Journal 25(10), 29-38",
+      "source_site": "https://journalpsij.com/",
+      "title": "Thermal performance assessment of a box-type solar cooker with an inclined collecting surface and kapok wool insulation",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The catalogue variant behind this article is a solar box cooker with aluminium foil cooking rice in a backyard. A dark pot sits inside an insulated box. A transparent cover admits sunlight and slows the escape of warm air. A foil reflector can throw extra light through that cover. The rice, the water and the pot then warm together as one load.\n\nAdvice about such cookers often begins before the box is even opened. One cook fills the pot from a cold tap. Another leaves a jug in the sun all morning. A third boils a kettle indoors and carries the water outside. Each person can honestly report a different finishing time. The disagreement starts with the first litre, not with the reflector.\n\nThe problem is that start temperature is usually treated as a free gift. Warm water plainly contains more thermal energy than cold water. Yet that energy came from somewhere, and the source matters. Sun-warmed water may cost only patience and a dark jug. Kettle water costs electricity and partly defeats the purpose of the box. Water heated inside the cooker itself costs the very sunshine being audited.\n\nThis article asks a narrower question than whether warm water helps. How many minutes does a stated head start buy? How many kilojoules must be imported to buy them? Does the head start change the hottest temperature the cooker can reach? Those three answers can point in different directions, so they must not be collapsed into a single verdict.\n\nBox cookers have a long testing tradition behind them. Mullick, Kandpal and Saxena proposed a thermal test procedure built on two figures of merit [1]. The first figure separates optical gain from heat loss at stagnation. The second describes how effectively a water load is heated. Their framework still anchors much later work on this cooker family.\n\nA second tradition reports cooking power instead of merit figures. Funk evaluated an international standard procedure for testing solar cookers and reporting performance [2]. That approach expresses performance in watts at a stated temperature difference. It speaks directly to cooks, because watts predict how fast a load can climb. It also forces the weather conditions into the report.\n\nModern comparative testing keeps both habits alive. Ebersviller and Jetter evaluated household solar cookers under the ASAE standard method [3]. Their box-type cooker delivered a standardised cooking power near 65 watts. That number is modest beside a kitchen hob. It explains why small thermal choices, such as start temperature, can shift a meal by visible minutes.\n\nRice makes the question sharper than plain water heating would. A pot of water only needs to reach a chosen temperature. Rice must also absorb water and gelatinise its starch. Time spent merely warm is not equivalent to time spent hot enough. A head start could therefore matter twice, once for the clock and once for the grain.\n\nThe contribution of this article is an audit that keeps those effects apart. It counts minutes saved at four irradiance levels. It counts the kilojoules imported with the warm water. It checks whether the ceiling temperature moves at all. It also follows the degree-minutes accumulated above a gelatinisation threshold.\n\nThis is an original use of a familiar model rather than a new cooker design. No box was built and no backyard meal was observed. Every number comes from a declared composite model stated in full. That honesty matters, because invented measurements would make the audit worthless. The arithmetic can be checked line by line from the inputs given.\n\nThree cautions frame the whole argument. First, a composite model describes a typical cooker, not every cooker. Second, constant irradiance is a simplification of a moving sky. Third, rice varieties differ in how they hydrate and soften. The conclusions are therefore stated as conditional claims, tied to the declared inputs.\n\nThe sections that follow build the case in order. Theoretical background explains figures of merit, cooking power and starch change. The approach fixes the load, the temperatures and the counting rules. Development and discussion reports the minutes, the energy and the ceiling. The conclusion returns to the backyard jug and judges when it earns its place.\n\nStart temperature also hides inside published cooking times. Two studies can report different rice times for similar boxes. One may have filled pots with morning tap water. The other may have used water already warmed by the day. Without that detail, the comparison quietly credits the box for the jug.\n\nThe same hidden variable affects home replication. A reader copies a successful design exactly, foil and all. The meal then finishes twenty minutes later than promised. The missing ingredient may be nothing more exotic than warm fill water. Auditing the variable protects both the design and the reader from false blame.\n\nThere is also a fairness question in energy claims. Solar cooking is praised for replacing fuel with sunlight. Importing kettle heat without declaring it weakens that claim. The imported share here is small, yet honesty costs nothing. Declaring it keeps the sustainability argument clean and defensible.\n\nChildren and new cooks feel the deadline problem most sharply. A school lunch, a work break or a hungry family sets a hard hour. Solar cooking must then promise a finishing time, not just eventual doneness. Start temperature is one of the few levers available on the morning itself. That practical pressure is why the audit prices it so carefully.\n\nThe foil lining deserves mention before theory begins. Foil does not create energy; it redirects light that would miss the pot. Its benefit appears as higher optical efficiency in the merit figures. A torn or dulled lining quietly lowers the ceiling. No jug of warm water can restore photons that never arrived."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A solar box cooker is a heat trap with a controlled leak. Sunlight crosses the glazing and is absorbed by dark surfaces. The warmed interior loses heat through the cover, walls and seams. Cooking happens while absorbed power exceeds those losses. The load temperature rises until gain and loss balance.\n\nThat balance defines the stagnation temperature of an empty cooker. At stagnation, absorbed sunlight exactly matches heat escaping to the air. No further warming occurs, however long the box sits outside. The stagnation point is therefore a ceiling set by optics and insulation. It is not set by the food placed inside later.\n\nMullick, Kandpal and Saxena turned that balance into the first figure of merit [1]. The figure, written F1, is optical efficiency divided by the overall heat-loss coefficient. It also equals stagnation temperature rise divided by irradiance. A larger F1 means a hotter ceiling under the same sun. Typical reported values cluster near one tenth of a kelvin square metre per watt.\n\nThe second figure of merit, F2, comes from a loaded heating test [1]. Water in the pots absorbs part of the incoming sunlight. F2 captures how effectively that transfer happens in a real box. A larger F2 means faster sensible heating of the load. Together, F1 fixes the ceiling and F2 fixes the pace toward it.\n\nThe ASAE standard approaches the same physics from the cook's side [4]. It specifies a water loading per square metre of intercept area. It records water temperature, air temperature, irradiance and wind. Cooking power is then reported against temperature difference. A single standardised value is quoted at a fifty-degree difference.\n\nFunk showed why that reporting discipline matters [2]. Two cookers tested under different skies cannot be compared by raw minutes. Normalising to standard irradiance removes part of the weather advantage. The remaining curve still depends on temperature difference. Hotter loads lose heat faster, so cooking power falls as the pot climbs.\n\nComparative tests confirm how modest box-cooker power can be. The box cooker measured by Ebersviller and Jetter reached about 65 watts standardised [3]. A parabolic cooker in the same study reached roughly three times that power. A panel cooker reached far less. The box trades speed for simplicity, safety and unattended cooking.\n\nReflectors change the optical side of the balance. Guidara and colleagues modelled and tested a box cooker with four outer reflectors [5]. Their first figure of merit rose from about 0.07 to 0.14. Absorber temperature rose from near 81 to near 134 degrees Celsius. Rice in their tests cooked in about seventy-two minutes.\n\nWassie and colleagues compared reflector materials on one Ethiopian box cooker [6]. Mirror-glass reflectors boiled one and a half kilograms of water in fifty-one minutes. Rice took about fifty-three minutes with those reflectors. Aluminium foil reflectors needed well over an hour and a half for rice. Optical gain, in other words, can dominate finishing time.\n\nStart temperature enters this theory through the initial condition only. It does not appear in F1, because stagnation is measured empty. It does not change F2, which describes the box and its heat exchange. It simply places the load higher on the same heating curve. The curve itself, and its ceiling, stay exactly where they were.\n\nThe heating curve has a known mathematical shape. With constant irradiance, the load approaches its ceiling exponentially. Equal temperature steps take longer near the top than near the bottom. A head start therefore skips the fastest part of the climb. The minutes saved are real, but they are the cheapest minutes on the curve.\n\nRice adds a second clock inside the thermal one. Briffaz and colleagues modelled starch phase transitions and water uptake in rice kernels [7]. Gelatinisation in wet rice proceeds mainly between about sixty and seventy-five degrees. Water uptake is linked to that transition, not to temperature alone. A grain held warm but below the transition hydrates only slowly.\n\nWang and Copeland reviewed the molecular side of the same process [8]. Heating starch granules in water swells them and disrupts their crystalline order. That disassembly is what makes cooked rice soft and digestible. It needs both water and sufficient temperature sustained over time. Brief warmth at the start cannot substitute for the hot stage.\n\nThese two clocks explain the audit design used here. The thermal clock is read at sixty-five, seventy-five, ninety and ninety-five degrees. The starch clock is read as degree-minutes above sixty-five degrees. A head start shifts both clocks earlier by the same minutes. Whether that shift matters depends on the deadline the cook faces.\n\nEnergy accounting completes the theory. Warm water carries sensible heat proportional to mass and temperature rise. That heat can be priced in kilojoules without any cooker model. Comparing kilojoules imported with minutes saved gives an exchange rate. The exchange rate, not the minutes alone, decides whether prewarming is wise.\n\nHeat loss deserves one more theoretical remark. Losses grow as the load pulls away from ambient temperature. That growth is why cooking power curves slope downward. It is also why the last degrees before boiling are so expensive. A head start avoids none of that expensive region; it only reaches it sooner.\n\nWind acts on the loss side of the balance. Moving air strips heat from the glazing and outer walls. Test standards therefore limit or record wind speed during trials. A sheltered backyard corner is part of the cooker's real performance. Start temperature cannot compensate for a windy placement either.\n\nGlazing quality acts on both sides at once. Clean glass admits more sunlight and traps more warm air. Dust, condensation and scratches tax every minute of the climb. Those taxes apply equally to cold and warm starts. Maintenance, like insulation, belongs to the ceiling-and-pace family of fixes.\n\nThermal mass inside the box cuts both ways. Heavy absorber plates smooth passing clouds by storing heat. They also absorb energy that could have heated the rice. Storage materials deliberately exploit that trade for evening cooking. Warm fill water is the simplest storage medium of all, carried in a jug.\n\nReflectance and absorptance sit inside the optical efficiency term. Blackened pots absorb a larger share of the redirected light. Shiny pot walls reflect part of it back toward the glazing. Those surface choices move F1 and therefore the ceiling. They are design variables, whereas start temperature is an operating variable.\n\nThe distinction between design and operating variables matters for advice. Design variables are chosen once, when the box is built or bought. Operating variables are chosen every single morning. Warm fill water, sheltered placement and prompt loading are operating choices. Good operation can rescue a mediocre design only within its ceiling."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite model, stated before any result. It represents a foil-lined backyard box cooker of ordinary quality. No measurement from a real backyard is claimed anywhere. Every input is chosen from ranges reported in the cited literature. Changing an input changes the outputs in ways the equations make transparent.\n\nThe first step fixes the cooker parameters. Aperture area is 0.36 square metres, a common domestic size. The first figure of merit F1 is 0.12 kelvin square metres per watt. The second figure of merit F2 is 0.40, a mid-range reported value. Ambient air temperature is held at thirty degrees Celsius throughout.\n\nThe second step fixes the load inside the pot. The pot holds 0.75 kilograms of cooking water. It also holds 0.30 kilograms of dry rice. The aluminium pot itself has a mass of 0.40 kilograms. Rice starts at twenty-five degrees, and so does the pot.\n\nHeat capacities turn those masses into one thermal load. Water contributes about 3140 joules per kelvin. Rice, at an assumed 1800 joules per kilogram kelvin, contributes 540. The pot, at 900 joules per kilogram kelvin, contributes 360. The combined load is therefore about 4040 joules per kelvin.\n\nThe third step defines the start-temperature cases. Cooking water begins at 22, 35, 45 or 55 degrees Celsius. Those values span cold tap, sun-warmed jug and kettle-assisted filling. Only the water temperature changes between cases. Rice mass, pot mass, aperture and merit figures stay fixed.\n\nMixing is handled explicitly rather than ignored. Warm water poured over cooler rice and metal shares its heat. The mixed starting temperature is the heat-capacity weighted average. Water at forty-five degrees thus produces a load near 40.5 degrees. Reporting the water temperature alone would overstate the head start.\n\nThe analysis uses the standard exponential heating relation. Load temperature approaches the ceiling with a fixed time constant. That constant combines F1, F2, aperture and load heat capacity. For the declared inputs it equals about fifty-six minutes. The ceiling equals ambient temperature plus F1 times irradiance.\n\nSelection of irradiance levels follows the test literature. Four steady values are compared: 600, 700, 800 and 900 watts per square metre. The middle pair represents good late-morning sun. The lowest value represents weaker or hazier conditions. The highest represents strong midday sun with a reflector helping.\n\nComparison targets are chosen for cooking meaning. Sixty-five degrees marks entry into the gelatinisation range. Seventy-five degrees marks its approximate upper edge. Ninety degrees represents a clearly cooking load. Ninety-five degrees approaches boiling without claiming a rolling boil.\n\nThe protocol also counts degree-minutes above sixty-five degrees. That integral runs over a fixed one-hundred-and-fifty-minute window. It rewards both earlier arrival and higher sustained temperature. It is a proxy for starch progress, not a texture measurement. Its limits are discussed alongside the results.\n\nInclusion and exclusion rules keep the audit honest. Evaporation losses are excluded, because the pot is treated as lidded. Wind variation is excluded, because irradiance is held steady. Opening the box to stir is excluded from the base cases. Each exclusion is a simplification that a field test could later relax.\n\nSensitivity checks vary one input at a time. The second figure of merit is moved to 0.32 and 0.48. Those values bracket poorer and better heat exchange. The start-temperature saving is then recomputed at each setting. This shows whether the verdict survives a better or worse box.\n\nSource selection for parameters favoured measured cooker studies. Sagade and colleagues determined thermal performance with a modified cooking pot [9]. Their work shows how pot design alone shifts measured performance. Anilkumar and colleagues sized a cooker for boiling water at 800 watts per square metre [10]. Their aperture choice supports the value adopted here.\n\nThe review step compares model outputs against reported cooking times. Published rice times in box cookers range from under an hour to two hours. A model predicting ten minutes would be rejected as unrealistic. A model predicting four hours would also be rejected. The declared inputs were required to land inside the reported range.\n\nFinally, the energy price of prewarming is counted separately. Kilojoules imported equal water mass times specific heat times temperature rise. An electric kettle conversion is also shown for the kettle case. That conversion assumes eighty-five percent kettle efficiency. Solar prewarming in a jug is priced at patience rather than electricity.\n\nWorked example one checks the mixing arithmetic by hand. Water at forty-five degrees carries 3140 joules per kelvin of capacity. Rice and pot together carry 900 joules per kelvin at twenty-five degrees. The weighted average lands at 40.5 degrees, not forty-five. Nearly a fifth of the apparent head start vanishes into cold grain and metal.\n\nWorked example two checks the time constant. The numerator multiplies F1 by the load capacity, giving about 485. The denominator multiplies aperture by F2, giving 0.144. Their ratio is about 3366 seconds, or 56.1 minutes. That single number governs how slowly the load nears its ceiling.\n\nExclusion criteria were applied to parameter values as well. Merit figures from concentrator cookers were excluded as unrepresentative. Stagnation temperatures without irradiance were excluded as uninterpretable. Rice times without load mass were excluded from calibration. What remained was a narrow, defensible band for each input.\n\nUncertainty in F1 mainly moves the ceiling, not the saving. A poorer F1 of 0.10 lowers the ceiling at 800 watts to 110 degrees. The warm start still saves roughly twelve minutes to ninety degrees. A better F1 of 0.14 raises the ceiling to 142 degrees. The saving then shrinks toward ten minutes, because the climb is easier.\n\nData recording in a future field version is easy to specify. Two identical pots would sit side by side in matched boxes. One receives tap water, the other jug-warmed water at a logged temperature. Thermocouples would record both loads every minute until ninety degrees. Irradiance and wind logging would accompany the temperature traces.\n\nAnalysis of that field data would mirror this model. The observed time shift would be compared with the logarithmic prediction. Deviations would be traced to clouds, openings or unequal boxes. Repeating across days would separate the start effect from weather luck. The composite model would then graduate from estimate to tested claim."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The headline result is a saving of about eleven minutes. At 800 watts per square metre, cold-start rice reaches ninety degrees in 59.2 minutes. Water starting at forty-five degrees reaches ninety in 48.5 minutes. The difference is 10.7 minutes on the thermal clock. Results show the same gap at every target temperature checked.\n\nThat constancy is not a coincidence of the chosen targets. In the exponential model, a head start shifts the whole curve in time. The shift equals the time constant times a logarithm of ceiling distances. It does not depend on which target temperature is read. Sixty-five, seventy-five and ninety-five degrees all inherit the same saving.\n\nSmaller head starts buy proportionally smaller shifts. Water at thirty-five degrees saves about 5.8 minutes to ninety degrees. Water at fifty-five degrees saves about 16.0 minutes. Each extra ten degrees of water temperature buys roughly five minutes. The exchange is steady because the mixing loss is steady too.\n\nThe ceiling, by contrast, does not move at all. At 800 watts per square metre the ceiling is 126 degrees for every case. Cold water and warm water approach exactly the same limit. Prewarming cannot rescue a cooker whose ceiling sits below cooking temperature. It can only arrive sooner at whatever the box already allows.\n\nWeaker sun makes the same minutes worth more. At 600 watts per square metre, cold-start rice needs 106.0 minutes to ninety degrees. The forty-five-degree start needs about 91.6 minutes. The saving grows to about 14.4 minutes. Relative to the longer wait, however, it is a larger share of the morning.\n\nWeak sun also exposes the ceiling problem starkly. At 600 watts per square metre the ceiling is only 102 degrees. Reaching ninety-five degrees takes well over two hours from cold. A head start trims minutes but leaves the load crawling near its limit. Reflectors or better insulation, not warm water, fix that regime.\n\nStrong sun compresses the value of prewarming. At 900 watts per square metre, cold-start rice reaches ninety in 49.2 minutes. The warm start reaches ninety in about 39.7 minutes. About nine and a half minutes still separate them, but lunch was never in danger. The jug matters most when the sky is merely adequate.\n\nThe starch clock tells a consistent story. Over one hundred and fifty minutes, the cold start accumulates about 4351 degree-minutes above sixty-five. The forty-five-degree start accumulates about 4932 degree-minutes. That is roughly thirteen percent more hot exposure in the same window. Evidence from the model thus favours warm starts for texture as well as time.\n\nYet the degree-minute gain is entirely a timing gain. Given unlimited time, both loads sit at the same ceiling. Their accumulated exposure would converge in relative terms. The warm start wins only because meals have deadlines. A cook with all afternoon gains little beyond earlier eating.\n\nThe energy price is surprisingly small in absolute terms. Raising 0.75 kilograms of water from 22 to 45 degrees imports about 72 kilojoules. That is roughly 0.020 kilowatt-hours of thermal energy. Through an eighty-five percent efficient kettle it costs about 0.024 kilowatt-hours. The electricity bill impact is a fraction of a cent in most tariffs.\n\nSmall is not the same as free, however. The imported heat equals about eleven minutes of the cooker's own delivery. The box delivers roughly sixty to one hundred watts to the load while climbing. Seventy-two kilojoules at that rate is exactly the time purchased. Nothing is created; the heating is simply done elsewhere first.\n\nWhere the warmth comes from therefore decides the verdict. A dark jug standing in morning sun collects that heat for nothing. The jug uses sunlight the box was not yet using. Kettle water spends grid electricity to save solar minutes. That trade is rational only when the deadline is strict.\n\nPrewarming inside the cooker itself is the weakest option. Heating the water alone in the box, then adding rice, wastes the opening. It also spends the same sunshine the combined load would have used. The model gives it no advantage over starting everything together. Worse, the lid opening dumps warm air the audit does not even charge for.\n\nSensitivity checks show the saving grows in a poorer box. With F2 at 0.32, the time constant stretches to about seventy minutes. The forty-five-degree start then saves about 13.3 minutes to ninety degrees. With F2 at 0.48, the saving shrinks to about 8.9 minutes. Slow cookers benefit most from a head start, minute for minute.\n\nStorage-enhanced cookers change the comparison again. Kumar and colleagues integrated phase-change material into a hot box cooker [11]. Their cooker reached a cooking power near fifty-five watts with extended retention. Stored heat there does the job that warm water does here. Both strategies import energy collected earlier into the cooking window.\n\nInsulation quality interacts with the same trade. Nébié and colleagues insulated a box cooker with kapok wool [12]. Their absorber reached about 155 degrees and rice cooked successfully. A well-insulated box raises the ceiling and shortens every climb. In such a box, prewarming remains helpful but less decisive.\n\nSeveral limits bound these findings. Constant irradiance ignores clouds, which reset the climb repeatedly. Real rice absorbs water and changes the load's heat capacity as it cooks. Evaporation from a poorly sealed pot steals heat near boiling. Each effect would stretch real times beyond the model values.\n\nThe model also treats the load as one uniform temperature. Real pots have hotter walls and a cooler centre early on. Rice at the bottom gelatinises before rice at the surface. Stirring evens that out but costs an opening. The audit's single temperature is a deliberate, declared simplification.\n\nNone of those limits overturns the central distinction. Minutes saved, kilojoules imported and ceiling unchanged are three separate facts. Backyard advice usually reports only the first. A cook who knows all three can choose the jug, the kettle or patience deliberately. That choice, not the warm water itself, is the real intervention.\n\nA seasonal reading sharpens the advice further. In summer, tap water and jug water may differ by twenty degrees. The saving then approaches the full eleven minutes at good irradiance. In winter, the jug warms less and the sun is weaker. The minutes saved grow in the model, but the ceiling falls toward danger.\n\nCloudy days break the steady-irradiance assumption in an instructive way. Each cloud drops the ceiling, sometimes below the load temperature. The load then cools until the sun returns. A warm start banked before the cloud is partly spent during it. Timing the fill to a clear spell protects the investment.\n\nPot size changes the exchange rate in a predictable direction. Doubling the rice and water roughly doubles the heat capacity. The time constant stretches, and every climb slows. Warm fill water then saves more minutes, because the curve is lazier. It also imports proportionally more kilojoules, so the rate itself barely moves.\n\nWater ratio matters for the same reason. Excess cooking water adds thermal mass without adding rice. That mass must be heated, held hot and eventually absorbed or drained. A measured ratio near absorption needs is itself an energy saving. Prewarming cannot excuse a pot flooded far beyond the grain's needs.\n\nAltitude quietly edits the target temperatures. Boiling falls by roughly one degree per three hundred metres of elevation. A highland cook needs ninety degrees less urgently than a coastal one. Gelatinisation thresholds, however, barely move with altitude. The starch clock therefore keeps its meaning where the boiling clock shifts.\n\nFood safety adds a boundary the thermal model does not draw. Rice held warm for hours before cooking invites bacterial growth. Sun-warmed jug water should be used promptly, not stored all day. Cooked rice should likewise be eaten or cooled without long warm delays. Eleven saved minutes are not worth a spoiled meal.\n\nComparing the saving with reflector gains keeps it in proportion. Wassie and colleagues cut rice time from over one hundred minutes to about fifty-three by changing reflectors [6]. That is a design gain several times larger than the jug's eleven minutes. Ebersviller and Jetter likewise found large gaps between cooker families [3]. Operating tricks should never be mistaken for design upgrades.\n\nA final comparison concerns simply starting earlier. Loading the box fifteen minutes sooner buys fifteen minutes, weather permitting. That costs nothing but foresight the previous evening. Warm water is the fallback when foresight failed or clouds delayed loading. Ranked honestly, earliness first, jug second and kettle last is the right order.\n\nNone of this diminishes the small pleasure of the trick. Solar cooking rewards attention to humble details like a dark jug. The physics is elementary, yet the bookkeeping is where claims go wrong. Counting minutes, kilojoules and ceiling separately keeps the pleasure honest. That is all this audit ever intended to do."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The audit began with a jug of warm water and a disagreement about finishing times. The objective was to price that jug honestly. The method counted minutes, kilojoules and ceiling under one declared model. Results show a saving near eleven minutes for water at forty-five degrees. Therefore the jug earns its place only when its warmth was collected for free.\n\nThree numbers summarise the contribution. Eleven minutes is the clock purchase at good irradiance. Seventy-two kilojoules is the heat imported to make that purchase. Zero degrees is the change in the thermal ceiling. This novel separation is the article's main advance over rule-of-thumb advice.\n\nThe practical guidance follows directly. Leave a dark jug in the morning sun and fill the pot warm. Do not boil a kettle merely to flatter a solar cooker. Do not preheat water inside the box and then open it for rice. Spend effort on reflectors and insulation when the ceiling itself is the problem.\n\nRice texture reinforces the same guidance. Earlier arrival above sixty-five degrees means more degree-minutes of gelatinisation. In a fixed lunch window that gain is worth having. It still cannot compensate for a box that never gets properly hot. Warm starts help adequate cookers; they do not redeem inadequate ones.\n\nFuture work could test these predictions in a real backyard. Paired pots, one cold-filled and one warm-filled, would settle the minutes directly. Logging irradiance would show how clouds erode the predicted shift. Tasting the rice would connect degree-minutes to texture. Until then, the model stands as a checkable estimate, not a measurement.\n\nThe solar box cooker remains a patient technology. Its gift is cooking without fuel, attention or smoke. A jug warmed by the same sun extends that gift by eleven honest minutes. That is a modest, worthwhile and now properly priced improvement.\n\nOne sentence carries the whole audit for a busy cook. Warm the water with the sun, never with the kettle, and expect minutes rather than miracles. The box still decides how hot lunch can get. The jug only decides how soon the rice gets there. Knowing which lever does what is the difference between advice and understanding.\n\nThat distinction generalises beyond one backyard. Every solar thermal device has a ceiling, a pace and a starting point. Confusing those three produces most disappointed expectations. Naming them separately produces cooks who can troubleshoot their own equipment. The humble jug of warm water turns out to be an excellent teacher.\n\nLimits should be repeated plainly at the end. This audit modelled one load, one box and steady sunshine. Real backyards add clouds, wind, stirring and imperfect seals. Real rice varieties hydrate at different rates and prefer different ratios. The eleven-minute figure will move with those realities, even though the three-way distinction will not.\n\nThat robustness is the reason for confidence in the guidance. Ceilings belong to optics and insulation in every version of the physics. Minutes belong to starting points and time constants. Kilojoules belong to whoever heated the water first. Any future measurement can refine the numbers without dissolving the categories.\n\nFor the cook standing in the yard tomorrow morning, the sequence is simple. Set the dark jug out early, beside the box. Load rice and warm water together when the sun strengthens. Close the cover and leave it closed. Expect lunch about eleven minutes sooner, and credit the jug honestly.\n\nThe figures-of-merit tradition that framed this audit still points the way forward [1]. Better boxes raise the ceiling, and better operation reaches it sooner. Students and cooks alike can measure which of those they actually changed. That measurement habit is worth more than any single eleven-minute saving.\n\nTeachers can reuse the audit as a classroom exercise. Students measure jug temperature, pot masses and local irradiance estimates. They predict the saving before any cooker is opened. Disagreement between prediction and observation then starts a real investigation. The catalogue skill behind this article is exactly that habit of mind."
+    }
+  ],
+  "slug": "solar-box-cooker-pot-water-start-temperature-prewarm-energy-saving-rice-audit-physics",
+  "tables": [
+    {
+      "caption": "Minutes for the rice load to reach ninety degrees under the declared composite model, by water start temperature and irradiance. Times are exact model outputs, not backyard measurements.",
+      "rows": [
+        [
+          "Water start (C)",
+          "Mixed load (C)",
+          "600 W/m2",
+          "700 W/m2",
+          "800 W/m2",
+          "900 W/m2"
+        ],
+        [
+          "22",
+          "22.7",
+          "106.0",
+          "75.0",
+          "59.2",
+          "49.2"
+        ],
+        [
+          "35",
+          "32.8",
+          "98.3",
+          "68.4",
+          "53.4",
+          "44.0"
+        ],
+        [
+          "45",
+          "40.5",
+          "91.6",
+          "62.8",
+          "48.5",
+          "39.7"
+        ],
+        [
+          "55",
+          "48.3",
+          "84.0",
+          "56.5",
+          "43.1",
+          "35.1"
+        ]
+      ],
+      "source": "Author's exact counting from the declared composite model inputs; no real cooker or meal was observed."
+    },
+    {
+      "caption": "Exchange rate of prewarming at 800 watts per square metre: heat imported with the water against minutes saved to ninety degrees.",
+      "rows": [
+        [
+          "Water start (C)",
+          "Heat imported (kJ)",
+          "Kettle electricity (kWh)",
+          "Minutes saved",
+          "Degree-minutes above 65 C in 150 min"
+        ],
+        [
+          "22",
+          "0",
+          "0",
+          "0",
+          "4351"
+        ],
+        [
+          "35",
+          "40.8",
+          "0.0133",
+          "5.8",
+          "4664"
+        ],
+        [
+          "45",
+          "72.2",
+          "0.0236",
+          "10.7",
+          "4932"
+        ],
+        [
+          "55",
+          "103.6",
+          "0.0339",
+          "16.0",
+          "5229"
+        ]
+      ],
+      "source": "Author's exact counting from the declared composite model inputs; kettle conversion assumes eighty-five percent efficiency."
+    }
+  ],
+  "title": "Warm Water First: A Start-Temperature Audit of Rice in a Foil-Lined Solar Box Cooker"
+}
