@@ -1,0 +1,334 @@
+{
+  "abstract": "Evening Venus looks brightest as a crescent, not when its disk is full and not at greatest elongation. The objective of this audit is to separate phase, distance and elongation, three quantities that popular explanations often merge into one vague idea of closeness. The method uses a declared composite circular-orbit model, with Venus at 0.723 astronomical units, and compares four brightness proxies across phase angle. Those proxies are illuminated fraction alone, a Lambert sphere, illuminated angular area, and an empirical visual-magnitude polynomial fitted to photometry. Results show a clear ordering of failures and successes. Full phase gives magnitude -3.91 in the model, greatest elongation gives -4.46, and the empirical peak reaches -4.81 at 22.4 percent illumination. The Lambert proxy peaks too early, at 38.2 percent illumination, whereas illuminated angular area peaks within 0.01 magnitude of the empirical maximum. Elongation at the empirical peak is 37.1 degrees, about 9.2 degrees inside greatest elongation. The conclusion is that greatest brilliancy is a compromise between a shrinking lit crescent, a rapidly growing apparent disk, and cloud scattering that keeps the crescent brighter than a matte sphere. Therefore elongation predicts visibility in twilight better than it predicts maximum brightness.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT204",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations and tables; the scenario is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the circular orbit, distances and twilight inclinations form a declared invented composite teaching scenario, and no real apparition was observed or claimed.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Earth-Venus distance: Delta = a cos(i) + sqrt(1 - a^2 sin^2(i)), with a = 0.723 AU",
+    "Illuminated fraction: k = (1 + cos(i)) / 2; at i = 123.5 degrees, k = 0.224",
+    "Elongation: sin(E) = a sin(i); at i = 123.5 degrees, E = 37.1 degrees",
+    "Lambert phase function: Phi(i) = (sin(i) + (pi - i) cos(i)) / pi, with i in radians",
+    "Illuminated angular area proxy: k / Delta^2, maximum 1.433 at i = 117.9 degrees",
+    "Empirical magnitude: V = 5 log10(a Delta) - 4.384 - 0.001044 i + 0.0003687 i^2 - 0.000002814 i^3 + 0.000000008938 i^4",
+    "Angular diameter: theta = 206265 x 12104 / (Delta x 149597871) arcseconds; at Delta = 0.399 AU, theta = 41.9 arcseconds",
+    "Flux ratio from magnitude gap: F1/F2 = 10^(0.4 x 0.90) = 2.30 for peak versus full phase"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "Venus",
+    "greatest brilliancy",
+    "phase angle",
+    "solar elongation",
+    "apparent magnitude",
+    "illuminated fraction"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T18:51:00Z",
+  "references": [
+    {
+      "authors": "Hilton, J. L.",
+      "database": "nasa ads",
+      "doi": "10.1086/430212",
+      "source": "The Astronomical Journal",
+      "source_site": "https://ui.adsabs.harvard.edu/",
+      "title": "Improving the Visual Magnitudes of the Planets in The Astronomical Almanac. I. Mercury and Venus",
+      "url": "https://doi.org/10.1086/430212",
+      "year": 2005
+    },
+    {
+      "authors": "Mallama, A.; Hilton, J. L.",
+      "database": "elsevier",
+      "doi": "10.1016/j.ascom.2018.08.002",
+      "source": "Astronomy and Computing",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Computing Apparent Planetary Magnitudes for The Astronomical Almanac",
+      "url": "https://doi.org/10.1016/j.ascom.2018.08.002",
+      "year": 2018
+    },
+    {
+      "authors": "Arking, A.; Potter, J.",
+      "database": "american meteorological society",
+      "source": "Journal of the Atmospheric Sciences",
+      "source_site": "https://journals.ametsoc.org/",
+      "title": "The Phase Curve of Venus and the Nature of Its Clouds",
+      "url": "https://doi.org/10.1175/1520-0469(1968)025%3C0617%3ATPCOVA%3E2.0.CO;2",
+      "year": 1968
+    },
+    {
+      "authors": "Irvine, W. M.",
+      "database": "american meteorological society",
+      "source": "Journal of the Atmospheric Sciences",
+      "source_site": "https://journals.ametsoc.org/",
+      "title": "Monochromatic Phase Curves and Albedos for Venus",
+      "url": "https://doi.org/10.1175/1520-0469(1968)025%3C0610%3AMPCAAF%3E2.0.CO;2",
+      "year": 1968
+    },
+    {
+      "authors": "Mallama, A.; Wang, D.; Howard, R. A.",
+      "database": "elsevier",
+      "doi": "10.1016/j.icarus.2005.12.014",
+      "source": "Icarus",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Venus Phase Function and Forward Scattering from H2SO4",
+      "url": "https://doi.org/10.1016/j.icarus.2005.12.014",
+      "year": 2006
+    },
+    {
+      "authors": "García Muñoz, A.; Pérez-Hoyos, S.; Sánchez-Lavega, A.",
+      "database": "arxiv",
+      "doi": "10.1051/0004-6361/201423531",
+      "source": "Astronomy and Astrophysics",
+      "source_site": "https://arxiv.org/",
+      "title": "Glory Revealed in Disk-Integrated Photometry of Venus",
+      "url": "https://doi.org/10.1051/0004-6361/201423531",
+      "year": 2014
+    },
+    {
+      "authors": "Crisp, D.",
+      "database": "elsevier",
+      "doi": "10.1016/0019-1035(86)90126-0",
+      "source": "Icarus",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Radiative Forcing of the Venus Mesosphere. I. Solar Fluxes and Heating Rates",
+      "url": "https://doi.org/10.1016/0019-1035(86)90126-0",
+      "year": 1986
+    },
+    {
+      "authors": "Titov, D. V.; Ignatiev, N. I.; McGouldrick, K.; Wilquet, V.; Wilson, C. F.",
+      "database": "springer",
+      "doi": "10.1007/s11214-018-0552-z",
+      "source": "Space Science Reviews",
+      "source_site": "https://link.springer.com/",
+      "title": "Clouds and Hazes of Venus",
+      "url": "https://doi.org/10.1007/s11214-018-0552-z",
+      "year": 2018
+    },
+    {
+      "authors": "Bertuola, A. C.; Frajuca, C.; Magalhães, N. S.; Santos Filho, V. dos",
+      "database": "scielo",
+      "doi": "10.1590/S1806-11173731941",
+      "source": "Revista Brasileira de Ensino de Física",
+      "source_site": "https://www.scielo.br/",
+      "title": "Geometrical Aspects of Venus Transit",
+      "url": "https://doi.org/10.1590/S1806-11173731941",
+      "year": 2015
+    },
+    {
+      "authors": "Mallama, A.; Krobusek, B.; Pavlov, H.",
+      "database": "elsevier",
+      "doi": "10.1016/j.icarus.2016.09.023",
+      "source": "Icarus",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Comprehensive Wide-Band Magnitudes and Albedos for the Planets, with Applications to Exo-Planets and Planet Nine",
+      "url": "https://doi.org/10.1016/j.icarus.2016.09.023",
+      "year": 2017
+    },
+    {
+      "authors": "Lee, Y. J.; García Muñoz, A.; Imamura, T.; Yamada, M.; Satoh, T.; Yamazaki, A.; Watanabe, S.",
+      "database": "nature communications",
+      "doi": "10.1038/s41467-020-19385-6",
+      "source": "Nature Communications",
+      "source_site": "https://www.nature.com/",
+      "title": "Brightness Modulations of Our Nearest Terrestrial Planet Venus Reveal Atmospheric Super-Rotation Rather Than Surface Features",
+      "url": "https://doi.org/10.1038/s41467-020-19385-6",
+      "year": 2020
+    },
+    {
+      "authors": "Lee, Y. J.; García Muñoz, A.; Yamazaki, A.; Yamada, M.; Watanabe, S.; Encrenaz, T.",
+      "database": "agu publications",
+      "doi": "10.1029/2020GL090577",
+      "source": "Geophysical Research Letters",
+      "source_site": "https://agupubs.onlinelibrary.wiley.com/",
+      "title": "Investigation of UV Absorbers on Venus Using the 283 and 365 nm Phase Curves Obtained from Akatsuki",
+      "url": "https://doi.org/10.1029/2020GL090577",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "On a clear evening after sunset, Venus can dominate the western sky. It shines through bright twilight when ordinary stars are still invisible. A small telescope then reveals a surprise for many first-time observers. The brilliant object is not a round disk. It is a crescent, sometimes a rather thin one, with the lit limb facing the Sun. That single view contains the problem examined here. Why should a partly dark planet outshine its own full phase? Why does maximum brightness also fail to coincide with greatest elongation, the configuration usually advertised for evening visibility?\n\nThe catalogue variant behind this article is Venus shining in the sky just after sunset. The question is narrower than a general account of the phases of Venus. It asks which simple rule, if any, correctly predicts the brightest evening apparition. Three candidate rules circulate in classrooms, almanacs and casual observing advice. The first rule says that more illuminated surface means more light, so full Venus should win. The second rule says that greatest elongation should win, because Venus then stands farthest from solar glare. The third rule says that the largest illuminated area on the sky should win, balancing phase against apparent size. A fourth possibility, a matte Lambert sphere, is the standard first model in planetary photometry.\n\nThese rules sound similar, yet they point to different dates. In the composite model developed below, their predicted maxima span more than 120 degrees of phase angle. Their predicted magnitudes differ by up to 0.90 magnitude. That spread is not a rounding issue. A difference of 0.90 magnitude corresponds to a flux ratio of about 2.30. An explanation that cannot distinguish a factor of two in received light is not yet an explanation of greatest brilliancy. It is only a gesture toward geometry.\n\nThe observational background is unusually strong for such a familiar sight. Hilton re-examined visual magnitudes of Mercury and Venus for The Astronomical Almanac, using several photometric data sets [1]. Mallama and Hilton later published improved equations for apparent planetary magnitudes, including a piecewise Venus formula based on ground and spacecraft observations [2]. Those studies establish that brightness is a phase function, not a synonym for illuminated fraction. They also show why Venus behaves differently from an airless rocky body. Its cloud deck scatters sunlight efficiently, and forward scattering brightens the very thin crescent near inferior conjunction [1][2].\n\nThis article contributes an audit rather than a new ephemeris. Its original element is the side-by-side scoring of four intuitive proxies inside one declared geometry. Each proxy is forced to state a brightest phase angle, an elongation, an illuminated fraction and a magnitude shortfall. The empirical magnitude polynomial then serves as the reference standard within the model. That design makes disagreement measurable instead of rhetorical. It also exposes a subtle point about the phrase greatest brilliancy. The maximum is broad and flat, so nearby dates can look equally impressive even when a formula places the exact peak on one particular evening.\n\nThe scope must be stated plainly at the start. No new observation is reported here. No real apparition, date, observer or observing site is claimed. The orbit is circular, the Earth-Sun distance is fixed at one astronomical unit, and Venus is fixed at 0.723 astronomical units. Those choices form an invented composite teaching scenario, declared as such, although the constants are realistic rounded values. Real eccentricity, orbital inclination, atmospheric extinction and local horizon geometry would move a real date. They would not erase the ordering that this audit tests, because that ordering follows from the competition between phase and distance.\n\nEvening and morning apparitions are mirror images in this simplified geometry. The article speaks of the evening case because the catalogue variant places Venus after sunset. Every numerical result would apply, with east and west exchanged, to the morning case before sunrise. That symmetry is a property of the composite model, not a promise about any particular year. In a real ephemeris, the two apparitions differ because distances and ecliptic geometry differ. The audit therefore answers a structural question. It asks what kind of rule can explain a crescent maximum at all, before asking on which calendar date a given maximum falls.\n\nA historical remark helps to frame the puzzle without deciding it. Telescopic observers in the seventeenth century used the full sequence of Venus phases as evidence about orbital arrangement. A planet circling inside Earth orbit must show gibbous and crescent forms at very different apparent sizes. That qualitative prediction is now elementary, yet its quantitative brightness consequence is still mishandled. Many diagrams draw the phases as equal circles in a row. Equal circles invite the false inference that lit fraction alone ranks brightness. A scale drawing would show the crescent disk several times wider than the full disk. The visual grammar of the diagram therefore smuggles in a physical assumption. This audit replaces that assumption with numbers.\n\nThe evening setting also matters for how the phenomenon is experienced. Venus after sunset competes with a bright sky background, not with darkness alone. A magnitude advantage of a few tenths can decide whether the planet is obvious or merely findable. Elongation governs separation from the Sun and hence the darkness of the surrounding twilight. Phase and distance govern the flux arriving from the planet itself. Perceived prominence mixes those distinct contributions. Separating them is the only way to explain why the most conspicuous evening and the brightest evening need not be the same evening."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Three angles must be kept apart. Solar elongation is the angle between the Sun and Venus as seen from Earth. Phase angle is the angle between the Sun and Earth as seen from Venus. Illuminated fraction is not an angle at all, but the lit share of the apparent disk. Confusing elongation with phase angle is the most common route to a wrong prediction. Greatest elongation occurs near a phase angle of 90 degrees, when the disk is half lit. Greatest brilliancy occurs later in an evening apparition, when Venus has moved closer to Earth and the phase angle has grown beyond 90 degrees. The elongation is then already shrinking, even while the planet is still brightening.\n\nThe geometry follows from one triangle with vertices at the Sun, Earth and Venus. Let the Venus-Sun distance be a, measured in astronomical units, and let the Earth-Venus distance be Delta. For a circular Venus orbit and an Earth-Sun distance of one unit, the law of cosines gives Delta from the phase angle alone. At phase angle zero, Venus lies beyond the Sun, Delta equals 1.723 units, and the disk is full. At a phase angle of 180 degrees, Venus lies between Earth and Sun, Delta equals 0.277 units, and the dark side faces Earth. Between those extremes, distance falls monotonically as phase angle rises. Illuminated fraction falls at the same time, from one to zero. Brightness depends on how fast each effect proceeds.\n\nIlluminated fraction has the simple form k equals one half of one plus the cosine of the phase angle. That formula describes the shape of the terminator, not the total light received. A full disk at 1.723 units subtends a much smaller angle than a crescent at 0.40 units. Angular diameter grows in inverse proportion to distance. Apparent area therefore grows with the inverse square of distance. Any brightness rule that omits distance silently assumes that the disk keeps the same apparent size. For Venus that assumption fails by a factor greater than six in diameter between superior and inferior conjunction. It fails by a factor near forty in apparent area across the full cycle.\n\nThe Lambert sphere adds one physical refinement. A Lambert surface reflects light with a cosine law, so parts of the disk near the terminator contribute less than a simple area count suggests. Its phase function combines a sine term and a cosine term weighted by the remaining angle. For a matte rocky sphere, that function is a respectable first approximation. Venus, however, is not a matte rocky sphere. Arking and Potter compared theoretical cloud models with the observed phase curve of Venus and inferred micron-sized transparent particles [3]. Irvine measured monochromatic phase curves and albedos for Venus across wavelength [4]. Both lines of work show that the scattering layer, not a solid surface, controls the reflected light.\n\nCloud scattering changes the crescent most of all. Mallama, Wang and Howard analysed the Venus phase function and found forward scattering by sulfuric acid droplets at large phase angles [5]. Forward scattering means that sunlight is deflected preferentially onward, toward an observer near the Sun-Venus line. The thin crescent therefore receives an extra contribution that a Lambert sphere cannot supply. At the opposite end of the cycle, Garcia Munoz and colleagues reported a glory in disk-integrated photometry of Venus near full phase [6]. A glory is a backscattering feature produced by spherical droplets. Venus thus departs from a matte sphere at both ends, for related microphysical reasons.\n\nThe energy budget explains why the cloud deck is so effective. Crisp modelled solar fluxes and heating rates in the Venus mesosphere, including scattering and absorption by sulfuric acid aerosols [7]. Most incident sunlight is reflected before it can reach deep layers. Titov and colleagues reviewed the clouds and hazes of Venus, describing a global deck with complex vertical structure [8]. A bright, optically thick deck means that phase behaviour is governed by multiple scattering in a cloudy atmosphere. Multiple scattering softens the terminator darkening that a Lambert law imposes. The crescent stays comparatively luminous because photons can scatter several times before escaping toward Earth.\n\nMagnitude language also needs care. Apparent magnitude runs backwards, so a smaller number means a brighter object. Five magnitudes correspond exactly to a factor of one hundred in flux. One magnitude corresponds to a factor of about 2.512. A shortfall of 0.35 magnitude therefore means roughly 38 percent less flux than the peak, not 35 percent of some linear scale. Small numerical differences in magnitude can hide substantial physical differences. Conversely, the flat top of the Venus brightness curve means that a few hundredths of a magnitude should not be over-interpreted. Photometric scatter and cloud variability can easily reorder evenings that differ by only 0.01 magnitude.\n\nThe theoretical expectation is now clear enough to test. Illuminated fraction alone must fail, because it ignores the sixfold change in apparent diameter. Greatest elongation must also fail as a brightness rule, because half phase is still far from Earth. A Lambert sphere should do better, since it includes distance and terminator weighting, but it should peak too early. Illuminated angular area should peak later, because it gives the crescent full credit for its lit area. The empirical polynomial should peak latest of all, because real cloud scattering favours the crescent. The audit below checks that ordering quantitatively rather than assuming it.\n\nSurface brightness must not be confused with integrated brightness. Surface brightness describes light per unit apparent area, often in magnitudes per square arcsecond. Integrated magnitude sums light over the whole disk, however large that disk appears. A thin crescent can have high surface brightness along its lit limb while still delivering modest total flux. Conversely, a large crescent can deliver great total flux even when no single patch looks extraordinary. Naked-eye detection of an unresolved planet responds mainly to integrated flux against sky background. Telescopic impressions, by contrast, spread that flux over a resolved disk. The same configuration can therefore impress the eye and the telescope in different ways. Greatest brilliancy in almanac language refers to integrated apparent magnitude.\n\nAlbedo language carries a similar risk of confusion. Geometric albedo compares brightness at zero phase angle with an idealised reflecting disk. Bond albedo measures the fraction of total incident power reflected in all directions. Neither quantity, quoted alone, predicts brightness at a phase angle of 123.5 degrees. The phase function supplies the missing angular dependence. For Venus that function is unusually flat through intermediate angles, then complicated by glory and forward scattering near the extremes [2][6]. A high albedo explains why Venus is bright in general. Only the phase function explains when it is brightest."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite calculation, not an observational campaign. Step one fixes the geometry. Earth sits one astronomical unit from the Sun. Venus moves on a circular orbit of radius 0.723 astronomical units. The Venus diameter used for angular size is 12104 kilometres. The synodic period used only for converting orbital angle to days is 583.92 days. These rounded constants define the invented scenario. They are stated here so that every number in the tables can be recomputed by a reader with a pocket calculator or a short script.\n\nStep two scans phase angle from zero to 163.7 degrees in steps of 0.1 degree. The upper limit is the boundary of the main empirical magnitude formula used here. Beyond that boundary, a separate forward-scattering branch applies, and the planet is also lost in solar glare for ordinary evening observing. For each phase angle, the procedure computes Earth-Venus distance, elongation, illuminated fraction, angular diameter and empirical visual magnitude. Selection criteria are fixed before looking at the maxima. A proxy is scored by the phase angle at which it peaks, and by the empirical magnitude at that same phase angle. The shortfall is the difference between that magnitude and the empirical minimum magnitude.\n\nFour proxies enter the comparison. The first proxy is illuminated fraction alone. The second proxy is the greatest-elongation rule, represented by a phase angle of 90 degrees. The third proxy is Lambert flux, proportional to the Lambert phase function divided by distance squared. The fourth proxy is illuminated angular area, proportional to illuminated fraction divided by distance squared. The reference standard is the empirical Venus magnitude polynomial reported by Mallama and Hilton, valid to a phase angle of 163.7 degrees [2]. Hilton had earlier derived a related relation and estimated a root-mean-square scatter of 0.07 magnitude for Venus [1]. That scatter sets a sensible tolerance for judging whether a proxy is close or merely lucky.\n\nGeometric precedent for reducing the Sun-Earth-Venus triangle to a few ratios comes from transit studies. Bertuola and colleagues obtained Earth-Venus distance and Venus diameter from geometrical treatment of transit photographs [9]. Their context differs from this audit, since a transit places Venus against the solar disk. The shared element is methodological. A small set of declared distances and angles can support exact, checkable deductions about a much larger configuration. Inclusion of that precedent also marks the boundary of the present model. Transit geometry is nearly collinear, whereas greatest brilliancy depends on a wide triangle with a large phase angle.\n\nReference magnitudes and albedos provide a second check on scale. Mallama, Krobusek and Pavlov published comprehensive wide-band magnitudes and albedos for the planets, with applications beyond the Solar System [10]. Their work confirms that a single visual magnitude is a band-limited quantity, not total reflected power. This audit therefore speaks only about visual brightness, roughly the response of the human eye. Ultraviolet behaviour can differ sharply, because absorbers in the upper clouds modulate short wavelengths. A proxy that succeeds in the visual band should not be exported to ultraviolet phase curves without new evidence.\n\nSensitivity analysis forms step three of the protocol. The Venus orbital radius is varied from 0.718 to 0.728 astronomical units, a span comparable to its real radial variation. That test asks whether the ordering of proxies survives a plausible change in distance scale. A second test measures the width of the empirical peak. It records the phase-angle interval over which magnitude stays within 0.01, 0.02, 0.05 and 0.07 magnitude of the minimum. A third test translates elongation into approximate altitude at sunset for three invented ecliptic inclinations. That translation is explicitly composite. It illustrates why a slightly fainter Venus at greater elongation can still be easier to see in twilight.\n\nExclusion rules are equally explicit. No real calendar date is predicted. No claim is made about weather, horizon obstruction, atmospheric extinction or observer acuity. The forward-scattering branch beyond 163.7 degrees is discussed only to explain why the scan stops. Data sources are the cited photometric literature and the declared constants, nothing else. Analysis consists of exact trigonometry, the stated polynomial and elementary magnitude conversion. Compare, in this design, means compare like with like inside one geometry. It does not mean fitting a new phase curve to observations, which would require data that this theoretical article does not possess.\n\nReproducibility checks were built into the calculation rather than added afterwards. At a phase angle of 90 degrees, the distance formula returns the square root of one minus a squared, namely 0.691 units. Elongation there equals the arcsine of a, namely 46.3 degrees. At zero phase angle, distance returns one plus a exactly. At 180 degrees, outside the scored scan, distance would return one minus a. Those endpoint identities verify that the triangle has been assembled correctly. Rounding follows a fixed convention throughout the article. Angles and magnitudes are quoted to one or two decimal places, distances to three, and percentages to one. Extra digits in intermediate steps were retained so that rounding could not move a maximum between proxies.\n\nThe scan resolution also deserves explicit statement. A step of 0.1 degree is far finer than the width of the brightness plateau. Refining the step would move the formal minimum by much less than the photometric scatter. Coarsening the step to one degree would still preserve the ordering of all four proxies. That robustness is expected, because the proxies peak tens of degrees apart. Numerical resolution is therefore not the limiting factor in this audit. Model simplification and cloud variability are the real limits, and both are declared rather than hidden."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The scan produces a coherent story, and its first result is the failure of full phase. At a phase angle of zero degrees, Venus is fully lit but 1.723 astronomical units away. Its angular diameter is only 9.7 arcseconds. The empirical magnitude is -3.91. That value is already brilliant by stellar standards, yet it falls 0.90 magnitude short of the model peak. In flux terms, peak Venus sends about 2.30 times more visual light to Earth than full Venus does. The popular intuition that a complete disk must be brightest is therefore not slightly wrong. It misses more than half of the peak flux.\n\nGreatest elongation performs better, but still misses the maximum by a wide margin. At a phase angle of 90 degrees, elongation reaches 46.3 degrees and the disk is half lit. Distance has fallen to 0.691 astronomical units. Angular diameter has grown to 24.2 arcseconds. Empirical magnitude is -4.46, which is 0.35 magnitude short of the peak. The peak is consequently about 38 percent brighter in flux. An observer who waits for greatest elongation sees Venus high and convenient in twilight. That observer does not see the brightest Venus. Convenience and maximum brightness are different optimisation problems, and the audit keeps them separate.\n\nThe Lambert sphere moves the predicted maximum in the right direction. Its flux proxy peaks at a phase angle of 103.7 degrees. Elongation there is 44.6 degrees, illuminated fraction is 38.2 percent, and distance is 0.541 astronomical units. Empirical magnitude at that configuration is -4.67. The shortfall is 0.14 magnitude, or about 14 percent in flux. A matte sphere thus captures the broad compromise between phase and distance. It fails in detail because it dims the crescent too strongly. Real Venus clouds keep scattering light toward Earth after a Lambert terminator would have faded. The direction of the error is physically informative, not accidental.\n\nIlluminated angular area performs strikingly well. Its proxy peaks at a phase angle of 117.9 degrees, where 26.6 percent of the disk is lit. Elongation is 39.7 degrees and distance is 0.431 astronomical units. Angular diameter reaches 38.7 arcseconds. Empirical magnitude is -4.80, only 0.01 magnitude from the model minimum. That agreement should not be mistaken for a physical theory of cloud scattering. The proxy contains no droplets, no multiple scattering and no wavelength dependence. Its success shows that two errors nearly cancel. Giving the crescent full area credit compensates for ignoring the extra forward scattering that real clouds provide.\n\nThe empirical polynomial places its minimum at a phase angle of 123.5 degrees. Illuminated fraction there is 22.4 percent, elongation is 37.1 degrees, and distance is 0.399 astronomical units. Angular diameter is 41.9 arcseconds, more than four times the full-phase value. Magnitude reaches -4.81 in the composite geometry. That number is brighter than the familiar rounded value near -4.5 often quoted for greatest brilliancy. The difference reflects the fixed circular distances of the model and the specific polynomial branch. It should be read as an internal reference value, not as a forecast for a named evening. The ordering and the shortfalls are the durable results.\n\nTiming sharpens the contrast between proxies. In the circular model, greatest elongation occurs about 70.9 days before inferior conjunction. The Lambert peak occurs about 51.4 days before inferior conjunction. The illuminated-area peak occurs about 36.3 days before inferior conjunction. The empirical peak occurs about 31.5 days before inferior conjunction. A teacher who schedules a single observing evening from the wrong rule can therefore miss the peak by weeks. The illuminated-area rule lands closest to the empirical date, within about five days in this geometry. The Lambert rule is early by roughly twenty days, and the elongation rule is early by roughly thirty-nine days.\n\nThe peak itself is broad, which softens every timing claim. Magnitude stays within 0.01 of the minimum from phase angle 118.5 to 128.4 degrees. It stays within 0.02 magnitude from 116.4 to 130.4 degrees. Even a tolerance of 0.07 magnitude, comparable to the photometric scatter reported by Hilton, spans 109.9 to 136.2 degrees [1]. Greatest brilliancy is therefore better described as a season of near-maximum brightness than as an instant. Popular accounts that name one exact evening imply a precision that the phase curve does not support. The audit finding is a plateau, with a formal minimum inside it.\n\nSensitivity to orbital radius does not disturb the ordering. At a Venus radius of 0.718 astronomical units, the empirical minimum is -4.79 at a phase angle of 123.1 degrees. At 0.728 units, the minimum is -4.83 at 123.9 degrees. The peak moves by less than one degree while its magnitude shifts by about 0.03. Distance scale changes brightness level more than it changes the location of the compromise. That stability matters because real apparitions sample different heliocentric distances. A rule that only worked at one exact radius would be fragile. The crescent maximum survives the tested radial span.\n\nTwilight visibility adds a final complication that pure magnitude ignores. Elongation is measured along the sky from the Sun, not vertically above the horizon. If the ecliptic meets the horizon at 30 degrees, a 46.3-degree elongation gives a rough altitude near 23.1 degrees at sunset. The 37.1-degree elongation at empirical peak gives only about 18.5 degrees under the same invented inclination. With a steep 70-degree ecliptic, the corresponding altitudes are about 43.5 and 34.9 degrees. These composite numbers use a simple sine projection and ignore declination detail. They show why the easiest evening can precede the brightest evening, especially when the ecliptic lies shallow.\n\nReal cloud variability sets another limit on exact prediction. Lee and colleagues found that Venus brightness at ultraviolet and near-infrared wavelengths is modulated with periods of a few days, with typical amplitudes below ten percent [11]. Those measurements are not visual magnitudes, so they cannot be inserted directly into the polynomial. They nevertheless warn against treating the cloud deck as a perfectly steady reflector. Lee and colleagues also used Akatsuki phase curves at 283 and 365 nanometres to constrain ultraviolet absorbers in the clouds [12]. Phase behaviour is wavelength dependent because different absorbers and scattering layers dominate different bands. A visual-band audit must not claim ultraviolet authority.\n\nThe forward-scattering tail deserves a separate caution. Beyond a phase angle near 163.7 degrees, the empirical relation changes branch. Brightness can rise again as the crescent becomes extremely thin, because droplets scatter sunlight forward [5]. That upturn does not rescue the illuminated-fraction rule. Elongation there is below 12 degrees, so Venus is buried in solar glare for ordinary observers. A mathematical brightening near the Sun is not an evening apparition. The audit excludes that region by design, and the exclusion is observational rather than algebraic. Greatest brilliancy belongs to the visible crescent plateau, not to the inaccessible glare zone.\n\nTaken together, the evidence supports a layered explanation. Geometry supplies the main compromise between a shrinking lit fraction and a growing apparent disk. Cloud scattering shifts the optimum toward a thinner crescent than a matte sphere allows. Elongation controls placement in twilight, but it peaks too early to mark maximum light. Illuminated angular area is the best simple classroom proxy among those tested. Its near success is nevertheless a cancellation, not a mechanism. The honest one-sentence account is therefore longer than the slogan it replaces. Venus is brightest as a crescent because approach enlarges the disk faster than phase darkens it, while its clouds keep the crescent luminous.\n\nComparison with Mercury shows that the result is not a generic property of inner planets. Mercury has a dark, airless surface and a much steeper phase function [2]. Its brightness falls rapidly as the crescent thins, despite a similar change in distance. Venus keeps a shallow phase decline because its clouds scatter efficiently. The same orbital geometry therefore produces different brightness calendars on the two planets. Geometry sets the stage, but surface and atmosphere write the phase curve. That contrast protects the present conclusion from overgeneralisation. A crescent maximum is a Venus result, earned by its cloud deck, not a rule for every inferior planet.\n\nA practical observing protocol follows from the numbers, provided it stays inside the declared model. Begin watching well before greatest elongation, while Venus is still gibbous and climbing away from the Sun. Continue through greatest elongation, noting that convenience improves faster than brightness. Expect the integrated light to keep rising for roughly five more weeks in the composite timing. Judge the crescent with binoculars or a small telescope only after sunset, never by sweeping near the Sun. Record elongation, phase estimate and sky transparency separately, because each affects prominence differently. Such a log would test the ordering qualitatively without pretending to be photometry. It would also teach the central lesson directly, evening by evening.\n\nWhat evidence would overturn the audit verdict? A revised visual phase curve peaking near half phase would do so, but decades of photometry point the other way [1][2]. A much darker crescent, closer to Lambert behaviour, would move the maximum earlier and reduce its advantage. Strong, persistent cloud changes could shift individual apparitions by a few hundredths of a magnitude. None of those possibilities rescues illuminated fraction as a standalone rule. Distance variation is geometric and unavoidable. The factor-of-two gap between full phase and peak flux is far larger than plausible photometric revision. The conclusion is therefore stable where it matters and modest where precision is unwarranted."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Evening Venus is brightest as a crescent because phase, distance and elongation reach their optima at different configurations. The objective of this audit was to separate those three quantities instead of merging them into one vague idea of closeness. The method compared illuminated fraction, greatest elongation, a Lambert sphere and illuminated angular area inside a declared composite circular-orbit model. An empirical visual-magnitude polynomial supplied the reference standard for scoring each proxy. Results show full phase at magnitude -3.91, greatest elongation at -4.46, and the empirical peak at -4.81 with 22.4 percent illumination. Elongation at that peak is 37.1 degrees, well inside the 46.3 degrees of greatest elongation.\n\nA matte-sphere calculation reaches its maximum at a fatter crescent than real Venus does. The lit-area proxy lands almost on the empirical maximum, though by cancellation rather than by cloud physics. The conclusion is that greatest brilliancy is a compromise between a shrinking lit crescent, a rapidly growing apparent disk, and cloud scattering. Therefore elongation predicts twilight visibility better than maximum brightness. A crescent near one quarter illumination, roughly five weeks from inferior conjunction in this model, is the configuration to seek. The plateau is broad, so several evenings can share nearly the same brilliance. That breadth is part of the answer, not a defect in it.\n\nFor teaching, the safest short statement keeps all three variables visible. Say that Venus brightens after greatest elongation because approach enlarges its apparent disk. Say that the lit crescent keeps shrinking during the same weeks. Say that cloud scattering prevents that shrinking crescent from fading as fast as a matte sphere would. Those three clauses together explain the crescent maximum without invoking a mysterious surge. Omitting any one clause recreates one of the failed proxies. Phase alone predicts full phase, elongation alone predicts half phase, and a matte sphere predicts too fat a crescent. The audit numbers give each omission a measurable cost, from 0.14 to 0.90 magnitude.\n\nThe result also clarifies what an almanac date for greatest brilliancy can honestly mean. It marks the formal minimum of a magnitude curve inside a broad, flat plateau. Neighbouring evenings differ by hundredths of a magnitude, below ordinary visual discrimination. Weather, twilight depth and horizon clarity will usually matter more than the exact date. Observers should therefore treat the weeks around the predicted peak as the opportunity, not a single appointment. That advice follows directly from the measured width of the plateau. It is also the most useful translation of the calculation into practice. Venus rewards patience across an apparition, and its brightest face is a crescent.\n\nOne final distinction protects the conclusion from misuse in either direction. The composite model proves an ordering of configurations, not a calendar for a particular year. Real eccentricity will move distances, real inclination will move the planet north or south of the ecliptic, and real twilight will reward some elongations more than others. Those effects can shift the best observing evening by days and can change the exact magnitude reached. They cannot restore full phase to first place, because the distance penalty at superior conjunction is structural [1][2]. They cannot move the maximum back to greatest elongation either, because the disk is still growing rapidly there. The durable claim is therefore qualitative in form and quantitative in support. Brightest Venus is a crescent Venus, separated from the Sun by roughly thirty-seven degrees in this geometry, with about one quarter of its disk lit and its apparent diameter near forty-two arcseconds."
+    }
+  ],
+  "slug": "venus-evening-greatest-brilliancy-phase-distance-elongation-audit-physics",
+  "tables": [
+    {
+      "caption": "Evening Venus configurations in the declared composite circular-orbit model, with Venus at 0.723 astronomical units.",
+      "rows": [
+        [
+          "Configuration",
+          "Phase angle (deg)",
+          "Elongation (deg)",
+          "Illuminated (%)",
+          "Distance (AU)",
+          "Angular diameter (arcsec)",
+          "Magnitude V"
+        ],
+        [
+          "Full phase, superior conjunction",
+          "0.0",
+          "0.0",
+          "100.0",
+          "1.723",
+          "9.7",
+          "-3.91"
+        ],
+        [
+          "Gibbous phase",
+          "60.0",
+          "38.8",
+          "75.0",
+          "1.141",
+          "14.6",
+          "-4.03"
+        ],
+        [
+          "Greatest elongation, half phase",
+          "90.0",
+          "46.3",
+          "50.0",
+          "0.691",
+          "24.2",
+          "-4.46"
+        ],
+        [
+          "Lambert-sphere peak",
+          "103.7",
+          "44.6",
+          "38.2",
+          "0.541",
+          "30.9",
+          "-4.67"
+        ],
+        [
+          "Illuminated-area peak",
+          "117.9",
+          "39.7",
+          "26.6",
+          "0.431",
+          "38.7",
+          "-4.80"
+        ],
+        [
+          "Empirical greatest brilliancy",
+          "123.5",
+          "37.1",
+          "22.4",
+          "0.399",
+          "41.9",
+          "-4.81"
+        ],
+        [
+          "Thin crescent",
+          "140.0",
+          "27.7",
+          "11.7",
+          "0.332",
+          "50.3",
+          "-4.69"
+        ],
+        [
+          "Forward-scattering boundary",
+          "163.7",
+          "11.7",
+          "2.0",
+          "0.285",
+          "58.5",
+          "-4.03"
+        ]
+      ],
+      "source": "Computed from the stated geometry and the empirical visual-magnitude polynomial; composite teaching model, no real apparition observed."
+    },
+    {
+      "caption": "Proxy audit: where each simple rule places the brightest evening Venus, scored against the empirical magnitude minimum.",
+      "rows": [
+        [
+          "Brightness proxy",
+          "Peak phase angle (deg)",
+          "Elongation (deg)",
+          "Illuminated (%)",
+          "Magnitude there",
+          "Shortfall (mag)",
+          "Verdict"
+        ],
+        [
+          "Illuminated fraction alone",
+          "0.0",
+          "0.0",
+          "100.0",
+          "-3.91",
+          "0.90",
+          "Fails: ignores distance"
+        ],
+        [
+          "Greatest-elongation rule",
+          "90.0",
+          "46.3",
+          "50.0",
+          "-4.46",
+          "0.35",
+          "Best separation, not brightest"
+        ],
+        [
+          "Lambert sphere flux",
+          "103.7",
+          "44.6",
+          "38.2",
+          "-4.67",
+          "0.14",
+          "Peaks too early"
+        ],
+        [
+          "Illuminated angular area",
+          "117.9",
+          "39.7",
+          "26.6",
+          "-4.80",
+          "0.01",
+          "Closest simple proxy"
+        ],
+        [
+          "Empirical magnitude polynomial",
+          "123.5",
+          "37.1",
+          "22.4",
+          "-4.81",
+          "0.00",
+          "Reference standard"
+        ]
+      ],
+      "source": "Computed in the same composite model; shortfall is empirical magnitude at the proxy peak minus the empirical minimum of -4.81."
+    }
+  ],
+  "title": "Brightest as a Crescent: A Phase, Distance and Elongation Audit of Evening Venus at Greatest Brilliancy"
+}
