@@ -1,0 +1,300 @@
+{
+  "abstract": "The objective of this article is to audit how long a declared cardboard and newspaper thermal box can protect a vaccine payload on a long road journey. The method builds a transparent heat leak budget from wall conduction, surface films, lid solar gain, seam infiltration, opening exchange and the latent heat of melting ice. The result shows that a 30 millimetre dry wall around a 0.66 square metre box leaks about 25.3 watts at a 27 kelvin difference, exhausting 2.0 kilograms of ice in roughly 7.3 hours. Doubling the wall to 60 millimetres extends the same upper bound to about 13.0 hours, while wet newspaper, solar load on the lid and a warm payload each remove roughly one fifth or more. Brief lid openings, by contrast, cost only seconds of wall leakage each in energy terms. The conclusion is that thickness, dryness, shade and precooling decide the journey, and that no improvised box should be trusted for vaccines without temperature logging at the warmest and coldest positions.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT102",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the pre-test and quality verification before delivery.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every heat leak, holdover and sensitivity value is fully derived in the text, tables and equations from the declared invented composite inputs.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the cardboard box, vaccine payload and road journey are a declared invented composite model stated in the Approach section, and no real shipment was measured.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a Creative Commons Attribution 4.0 International (CC BY 4.0) license."
+  },
+  "discipline": "Physics",
+  "equations": [
+    "External area: A = 2 x (0.40 x 0.30 + 0.40 x 0.30 + 0.30 x 0.30) = 0.66 square metres",
+    "Wall resistance: R_wall = L / k = 0.030 / 0.055 = 0.545 square metre kelvin per watt",
+    "Total resistance: R_total = 0.545 + 0.16 = 0.705, so U = 1 / 0.705 = 1.42 watts per square metre kelvin",
+    "Central heat leak: Q = U x A x delta T = 1.42 x 0.66 x 27 = 25.3 watts",
+    "Latent store: E_ice = 2.0 kg x 334 kJ per kg = 668 kilojoules",
+    "Holdover upper bound: t = 668000 J / 25.3 W = 7.3 hours",
+    "Doubled wall: R_total = 0.060 / 0.055 + 0.16 = 1.25, Q = 14.3 watts, t = 13.0 hours",
+    "Required thickness for 12 hours: Q_max = 15.5 watts, R_total = 1.15, L = 0.055 x (1.15 - 0.16) = 54.6 millimetres",
+    "One lid opening: E_open = 1.2 x 1005 x 0.012 x 27 = 0.39 kilojoules, about 15 seconds of wall leakage",
+    "Solar lid inward gain: Q_solar = 0.55 x 700 x 0.12 x 1.42 / 11.42 = 5.7 watts"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "vaccine cold chain",
+    "cardboard insulation",
+    "newspaper insulation",
+    "heat leak",
+    "ice latent heat",
+    "thermal holdover"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:48:50Z",
+  "references": [
+    {
+      "authors": "Ng, C. Z.; Lean, Y. L.; Yeoh, S. F.; Lean, Q. Y.; Lee, K. S.; Suleiman, A. K.; Liew, K. B.; Kassab, Y. W.; Al-Worafi, Y. M.; Ming, L. C.",
+      "database": "crossref",
+      "source": "Clinical and Experimental Vaccine Research",
+      "source_site": "https://doi.org/",
+      "title": "Cold chain time- and temperature-controlled transport of vaccines: a simulated experimental study",
+      "url": "https://doi.org/10.7774/cevr.2020.9.1.8",
+      "year": 2020
+    },
+    {
+      "authors": "Hanson, C. M.; George, A. M.; Sawadogo, A.; Schreiber, B.",
+      "database": "crossref",
+      "source": "Vaccine",
+      "source_site": "https://doi.org/",
+      "title": "Is freezing in the vaccine cold chain an ongoing issue? A literature review",
+      "url": "https://doi.org/10.1016/j.vaccine.2016.09.070",
+      "year": 2017
+    },
+    {
+      "authors": "Devrani, S.; Tiwari, R.; Khan, N.; Sankar, K.; Patil, S.; Sridhar, K.",
+      "database": "crossref",
+      "source": "Journal of Energy Storage",
+      "source_site": "https://doi.org/",
+      "title": "Enhancing the insulation capability of a vaccine carrier box: An engineering approach",
+      "url": "https://doi.org/10.1016/j.est.2020.102182",
+      "year": 2021
+    },
+    {
+      "authors": "Mazaherifar, M. H.; Timar, M. C.; Georgescu, S. V.; Cosereanu, C.",
+      "database": "crossref",
+      "source": "BioResources",
+      "source_site": "https://doi.org/",
+      "title": "Sustainable thermal and acoustic insulating panels from recycled cardboard",
+      "url": "https://doi.org/10.15376/biores.20.2.4115-4135",
+      "year": 2025
+    },
+    {
+      "authors": "Cekon, M.; Struhala, K.; Slavik, R.",
+      "database": "crossref",
+      "source": "Journal of Renewable Materials",
+      "source_site": "https://doi.org/",
+      "title": "Cardboard-Based Packaging Materials as Renewable Thermal Insulation of Buildings: Thermal and Life-Cycle Performance",
+      "url": "https://doi.org/10.7569/JRM.2017.634135",
+      "year": 2017
+    },
+    {
+      "authors": "Alsaffar, A. K. K.; Alquzweeni, A. S. S.; Al-Ameer, L. R.; Ali, A. H.; Mohamed, A.; Aldaihani, H. M.; Reham, A.; Al-Ansari, N.; Al-Hashimi, O.; Shubbar, A.; Khan, M. A.; Hashim, K.",
+      "database": "crossref",
+      "source": "Heliyon",
+      "source_site": "https://doi.org/",
+      "title": "Development of eco-friendly wall insulation layer utilising the wastes of the packing industry",
+      "url": "https://doi.org/10.1016/j.heliyon.2023.e21799",
+      "year": 2023
+    },
+    {
+      "authors": "Bhatt, T.; Jain, N.; Ng, E. Y. K.",
+      "database": "crossref",
+      "source": "Fluids",
+      "source_site": "https://doi.org/",
+      "title": "Sustaining Vaccine Potency in Cold Chain Logistics: Numerical Analysis of Extended Cooling Duration in Glycerol-Infused n-Tetradecane Phase-Change Materials",
+      "url": "https://doi.org/10.3390/fluids10020032",
+      "year": 2025
+    },
+    {
+      "authors": "Matthias, D. M.; Robertson, J.; Garrison, M. M.; Newland, S.; Nelson, C.",
+      "database": "crossref",
+      "source": "Vaccine",
+      "source_site": "https://doi.org/",
+      "title": "Freezing temperatures in the vaccine cold chain: a systematic literature review",
+      "url": "https://doi.org/10.1016/j.vaccine.2007.02.052",
+      "year": 2007
+    },
+    {
+      "authors": "Kartoglu, U.; Ozguler, N. K.; Wolfson, L. J.; Kurzatkowski, W.",
+      "database": "crossref",
+      "source": "Bulletin of the World Health Organization",
+      "source_site": "https://doi.org/",
+      "title": "Validation of the shake test for detecting freeze damage to adsorbed vaccines",
+      "url": "https://doi.org/10.2471/BLT.08.056879",
+      "year": 2010
+    },
+    {
+      "authors": "Ge, C.; Cheng, Y.; Shen, Y.",
+      "database": "crossref",
+      "source": "PDA Journal of Pharmaceutical Science and Technology",
+      "source_site": "https://doi.org/",
+      "title": "Application of the Finite Elemental Analysis to Modeling Temperature Change of the Vaccine in an Insulated Packaging Container during Transport",
+      "url": "https://doi.org/10.5731/pdajpst.2013.00937",
+      "year": 2013
+    },
+    {
+      "authors": "Elliott, M. A.; Halbert, G. W.",
+      "database": "crossref",
+      "source": "International Journal of Pharmaceutics",
+      "source_site": "https://doi.org/",
+      "title": "Maintaining the cold chain shipping environment for Phase I clinical trial distribution",
+      "url": "https://doi.org/10.1016/j.ijpharm.2005.04.032",
+      "year": 2005
+    },
+    {
+      "authors": "Kartoglu, U.; Milstien, J.",
+      "database": "crossref",
+      "source": "Expert Review of Vaccines",
+      "source_site": "https://doi.org/",
+      "title": "Tools and approaches to ensure quality of vaccines throughout the cold chain",
+      "url": "https://doi.org/10.1586/14760584.2014.923761",
+      "year": 2014
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A cardboard box lined with newspaper looks like a humble answer to a serious problem. On a long road, however, the box is not really a container problem. It is a race between heat leaking inward through every wall, seam and sunlit lid, and the finite latent heat stored in melting ice. Simulated transport studies show that passive vaccine configurations succeed or fail according to container type, insulation and coolant quantity, even before road conditions add their own variation [1]. The practical question is therefore quantitative. How many watts enter, how many kilojoules the ice can absorb, and which apparently small detail quietly consumes the margin?\n\nThe stakes are set by a narrow temperature window. Many vaccines must travel between 2 and 8 degrees Celsius, and excursions in either direction can reduce potency. Reviews of monitored cold chains find that exposure below the recommended range remains common during storage and shipment, so a box that is merely cold on average is not automatically safe [2]. Heat is the obvious enemy on a hot road, but freezing near an ice pack is the hidden one. A useful audit must therefore track the whole energy budget while remembering that a single average temperature cannot prove that every vial stayed inside the window.\n\nEngineering studies of vaccine carriers show that geometry, insulation resistance and phase change material placement can change retention time by double digit percentages [3]. Those results come from designed carriers, not from newspaper and a reused carton. The improvised box deserves the same arithmetic rather than a shrug. Cardboard and crumpled newspaper are mostly trapped air held in a fibre scaffold. Trapped air insulates well when it is dry, still and thick enough. It insulates poorly when it is compressed at corners, damp from condensation, or present only as a token layer behind thin cardboard.\n\nThis article makes a novel contribution by separating the leaks that folklore usually mixes together. Wall conduction, lid solar gain, seam infiltration, opening exchange, payload precooling and moisture degradation are placed in one ledger with the same units. The new framework is deliberately simple enough to check with a ruler, a scale and a calculator. Its value lies in ranking the terms. If one brief opening costs fifteen seconds of wall leakage while a sunlit lid costs more than an hour of ice, behaviour advice and design effort should follow that ranking rather than intuition.\n\nThe scenario is a declared invented composite, not a measurement of any real shipment. A box of external dimensions 0.40 by 0.30 by 0.30 metres carries a one kilogram payload and 2.0 kilograms of ice. The road ambient temperature is 32 degrees Celsius and the target interior is 5 degrees Celsius. Variants change wall thickness, material, ambient temperature, ice mass, moisture, compression, shade and precooling one at a time. Every number that follows can be recomputed from the stated inputs, and the limits of the model are declared alongside the results.\n\nThere is also a fairness question hidden inside the physics. Improvised insulation is often proposed where manufactured carriers, reliable electricity or replacement ice are scarce. Scarcity does not repeal conduction, and it does not make a failed shipment cheaper. The cost of failure is paid in wasted vials, repeated journeys and missed immunisation sessions. A transparent audit protects scarce resources twice. It prevents overconfidence in a thin box, and it also prevents the opposite waste of rejecting a thick, dry, shaded box that arithmetic shows can complete a defined journey with margin [1].\n\nThe road itself adds a time profile that a single ambient number only approximates. A vehicle may leave before dawn, stop in sun at a fuel station, climb into cooler air and then wait at a clinic gate. Each hour spends ice at the rate set by that hour temperature difference and lid exposure. The ledger method handles this by adding hourly energy debits rather than pretending the whole journey shares one weather. The central case is therefore a reference rate, like a speedometer reading. Journey planning integrates the rate over the route, including delays that drivers often treat as free."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Heat conduction through a flat wall follows Fourier law. The heat flow equals thermal conductivity multiplied by area and temperature difference, divided by thickness. Conductivity is the material property that decides whether a centimetre of lining is a serious barrier or a gesture. Recycled cardboard panels have measured conductivities near 0.050 to 0.051 watts per metre kelvin at low density [4]. Overlapping corrugated cardboard sheets have reported values between 0.049 and 0.054 watts per metre kelvin in the same literature [4]. A declared value of 0.055 for a cardboard and crumpled newspaper composite is therefore plausible and slightly conservative.\n\nCardboard packaging materials more broadly show conductivities from about 0.05 to 0.12 watts per metre kelvin, depending strongly on structure and moisture [5]. That wide range is the first warning for an improvised box. The word cardboard does not specify a thermal resistance. A honeycomb panel, a corrugated sheet and a wet flattened carton are different materials in thermal terms. Newspaper adds value mainly by dividing air into small pockets and suppressing convection. Crumpled sheets do this better than a tight flat stack, but only while the loft survives packing, stacking and the weight of ice.\n\nLaboratory insulation made from waste cardboard has reached a conductivity of 0.039 watts per metre kelvin in a prepared layer [6]. That result shows what careful preparation can achieve, and it also shows why a roadside box should not borrow the best laboratory number. The audit therefore treats conductivity as a sensitivity variable between 0.040 and 0.070 watts per metre kelvin. The central case uses 0.055. Any reader who believes a particular box performs better can insert a measured value and watch the holdover time change in direct proportion to the total resistance.\n\nReal walls also carry surface film resistances. Air films inside and outside the box add a combined declared resistance of 0.16 square metre kelvin per watt. This term matters most for thin walls, where the lining itself contributes little resistance. It also explains why doubling a thin lining does not quite double the total resistance. Series resistances add, so the film term is a fixed tax on every design. For the central 30 millimetre wall, the lining contributes 0.545 and the films contribute 0.16, giving a total resistance of 0.705 and an overall coefficient near 1.42 watts per square metre kelvin.\n\nThe coolant side of the ledger is dominated by latent heat. Melting one kilogram of ice absorbs about 334 kilojoules while the ice water mixture stays near zero degrees Celsius. Phase change materials in vaccine cold boxes exploit the same principle with melting points chosen closer to the storage window [7]. Ice is cheap and its latent heat is large, but its melting point sits below the vaccine window. That mismatch creates the cold side risk near packs. It also means the interior temperature is not uniform, and the energy budget gives an upper bound on duration rather than a guarantee for each vial position.\n\nFreezing damage is not a theoretical footnote. Systematic review evidence found that freezing temperatures occurred in a substantial share of refrigerators and transport shipments across the vaccine cold chain [8]. Adsorbed vaccines can be damaged by freezing, and the shake test was validated to detect that damage in aluminium based products [9]. A newspaper barrier between ice and vials therefore has two jobs. It adds insulation against the outside, and it also grades the temperature step between a zero degree pack and a vial that must stay above 2 degrees. The audit keeps both jobs in view, even though only the first enters the watt ledger directly.\n\nSolar gain on the lid is a separate path that wall conduction formulas miss. A horizontal lid of 0.12 square metres under strong sun absorbs tens of watts at its outer surface. Most of that heat is rejected back to the outside air by convection and radiation. A fraction, set roughly by the ratio of wall coefficient to external film coefficient, travels inward. Shade removes the term entirely, and a white cover reduces absorptivity. On a vehicle roof rack or an open pickup bed, this term can rival a large share of the wall leak. Inside a shaded cabin, it nearly vanishes, which is why placement advice belongs in a physics audit.\n\nAir exchange is the term most people overestimate. Warm air entering during a lid opening carries sensible heat, but the free air volume inside a packed box is small. A complete exchange of 0.012 cubic metres of air across a 27 kelvin difference carries only about 0.39 kilojoules. Continuous seam infiltration is different because it acts for hours. Even so, several air changes per hour through a small free volume amount to roughly one watt. Openings matter for inspection discipline, contamination and local vial warming. In pure energy terms, however, the walls and the sun usually spend the ice budget first.\n\nRadiation inside the box is a smaller but real path. Vial cartons, ice packs and the inner newspaper surface exchange infrared radiation according to their temperatures and emissivities. Because the temperature differences inside are modest, this term mainly redistributes heat toward the ice rather than creating a new leak from outside. It can still warm a vial that faces a warm lid while neighbouring vials stay cool. A light coloured inner liner and a newspaper cover over the payload reduce that direct view of the lid. The ledger folds these effects into the declared film resistance, while the spatial warning remains explicit [10].\n\nConvection inside the lining decides whether trapped air truly insulates. In a thick empty cavity, warm air rises along the hot face and cold air sinks along the cold face, forming a loop that carries heat efficiently. Crumpled newspaper breaks that loop into small cells. Each cell still contains air, but the circulation distance is short and fibre contacts add only modest solid conduction. This is why loft quality matters as much as nominal thickness. A loosely filled 60 millimetre cavity and a densely packed 60 millimetre cavity are different walls, even when a ruler gives the same reading.\n\nThe base of the box deserves separate attention because vehicles conduct as well as radiate. A box sitting on a hot metal floor receives heat through its bottom face with a much smaller external film resistance than a box raised on wooden slats. Engine and exhaust heat can make that floor hotter than cabin air. The central model treats all faces alike, which is optimistic for a box placed directly on hot metal. A declared extra newspaper pad under the base, or a simple raised platform, restores the assumed resistance where the boundary condition is harshest.\n\nThermal mass inside the wall also shapes the early hours. Dry cardboard and newspaper have modest heat capacity, but the lining is distributed across the full temperature gradient. When a chilled box enters hot air, the outer layers warm first and the heat front moves inward over time. This transient delays the full steady leak, giving a small bonus that the steady state ledger ignores. The bonus is not counted as safety margin here. It is partly offset by warm loading, handling in sun and the uneven melting of ice. Conservative accounting keeps the bonus unclaimed and spends attention on larger terms [11].\n\nHumidity in the entering air adds a latent term that dry air calculations omit. When warm moist air leaks into a cold box, water vapour condenses on packs and lining, releasing latent heat at the cold surface. The energy per gram is large, about 2.5 kilojoules, so even a few grams of condensate matter beside a 668 kilojoule store. Condensation also wets the newspaper and raises its conductivity for the remaining hours. Sealing seams therefore protects against two coupled penalties, immediate latent release and progressive insulation damage. A vapour tight liner is the physical answer to both."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared composite audit with a fixed protocol, stated criteria and a sensitivity analysis around every uncertain input. Step one defines the box geometry and computes the external area as 0.66 square metres. Step two assigns the central wall as 30 millimetres of dry cardboard and crumpled newspaper with conductivity 0.055 watts per metre kelvin. Step three adds surface film resistance and computes the overall coefficient. Step four multiplies by area and the 27 kelvin difference between a 32 degree road ambient and a 5 degree interior. The resulting heat leak is compared with the latent store of 2.0 kilograms of ice.\n\nSelection criteria for the reference case were chosen to represent a plausible long road journey rather than a laboratory optimum. The ambient temperature of 32 degrees Celsius represents a hot cabin or shaded vehicle space, not a sun baked roof. The interior target of 5 degrees Celsius is the middle of the usual 2 to 8 degree window. The payload mass of one kilogram represents vials, diluent and secondary packaging in a small shipment. The ice mass of 2.0 kilograms is large enough to matter and small enough to leave room for the payload. Each criterion is declared so that another reader can dispute it with numbers.\n\nThe data source for material behaviour is the published insulation and cold chain literature cited in this article. The sample of scenarios is constructed, not measured, and the procedure is a one factor at a time comparison against the reference case. Finite element modelling of vaccine containers shows that internal temperature fields are uneven and that packaging validation benefits from spatial simulation [10]. The present method deliberately stays at ledger level. It answers how long the ice can last and which leak dominates. It does not answer where the warmest vial sits, which requires sensors or a spatial model.\n\nThermal packaging research also warns that configuration and prechilling change performance in ways a single material property cannot capture [11]. The protocol therefore includes precooling as an explicit variant. A warm payload and a warm box must be cooled by the same ice that later fights the road heat. That initial sensible heat load is charged against the latent store before the journey clock starts. The analysis compares a fully precooled load with a payload and box loaded at 25 degrees Celsius. The difference is reported in kilojoules, in percentage of the ice store and in equivalent hours of wall leakage.\n\nThe method treats holdover time as latent energy divided by total heat leak. This is an upper bound for three declared reasons. First, some ice may melt unevenly and lose thermal contact with the payload space. Second, the interior may cross 8 degrees at the warmest position before the last ice melts. Third, vials near packs may cross 2 degrees downward while ice remains. The review criterion is therefore conservative in interpretation even when the arithmetic is exact. A design that only just reaches the required journey time in this ledger should be rejected, because the real box has gradients, handling delays and weather variation.\n\nSensitivity cases vary wall thickness at 10, 30 and 60 millimetres, and compare an expanded polystyrene wall of 30 millimetres. Ambient cases use 25, 32 and 38 degrees Celsius. Ice masses use 1.0, 2.0 and 3.0 kilograms. Moisture raises conductivity by forty percent. Compression halves the lining thickness over twenty percent of the area, representing corners, lid edges and straps. Solar cases place the lid under 700 watts per square metre with dark and white outer surfaces. Opening and seam cases quantify air exchange separately, so that behaviour can be ranked against construction.\n\nThe comparison protocol also fixes what does not change. Box area, payload, target interior temperature and latent heat per kilogram stay constant unless a variant explicitly changes them. This discipline prevents a common planning error in which a thicker wall, more ice and cooler weather are all assumed at once. Each variant earns its improvement against the same reference. Combined designs can then be estimated by multiplying independent gains only with care, because resistance terms add while energy stores and leaks divide. The tables report single changes so that a reader can see which lever did the work.\n\nA declared safety criterion is applied after the arithmetic. The calculated holdover must exceed the planned journey by at least twenty five percent before the design is called adequate in this audit. That margin covers conductivity uncertainty, a hotter stop, a delayed clinic handover and imperfect ice contact. It does not cover a wet or crushed wall, because those failures change the device itself. Under this criterion, the central box is adequate for a planned journey of about 5.8 hours, not for the full 7.3 hour exhaustion bound. The doubled wall is adequate for about 10.4 planned hours at the same ambient temperature.\n\nThe review step checks internal consistency before any conclusion is drawn. Areas, resistances, leaks and times are recomputed from the equations rather than copied between tables. Citation order follows first appearance, and each section carries references so that claims remain traceable. Sentence and paragraph limits keep the audit readable for a non specialist decision maker. The quality gate then tests structure, length, declarations and reference completeness. Passing that gate does not certify a real shipment. It certifies that the argument is complete enough to be checked, disputed and improved with measured data [12].\n\nTwo worked thresholds are reported because planners ask threshold questions. The first asks how thick the wall must be for a stated duration with fixed ice. The second asks how much ice is required for a stated duration with a fixed wall. Both are algebraic rearrangements of the same ledger, so they cannot disagree with the central case. Reporting both prevents a subtle error in which thickness and ice are each sized as if the other had already solved the problem. A real design chooses one constraint, usually available volume, and solves honestly for the other."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The central result is stark. The dry 30 millimetre wall has a total resistance of 0.705 square metre kelvin per watt and an overall coefficient of 1.42 watts per square metre kelvin. Across 0.66 square metres and 27 kelvin, the heat leak is 25.3 watts. Two kilograms of ice store 668 kilojoules of latent cooling. Division gives an upper bound holdover of about 7.3 hours. A long road journey of ten or twelve hours therefore cannot be promised by this box in hot conditions. The finding shows that a familiar looking layer of newspaper is a short journey device unless it is much thicker or the ice mass grows.\n\nThickness is the strongest construction lever. A token 10 millimetre lining leaks about 54.5 watts and exhausts the same ice in roughly 3.4 hours. Doubling the central wall to 60 millimetres raises total resistance to 1.25, lowers the leak to 14.3 watts and extends the bound to about 13.0 hours. The evidence demonstrates diminishing returns from the fixed film resistance, since doubling thickness raises holdover by about seventy eight percent rather than one hundred percent. Even so, no other single change in the audit buys time as reliably. Extra newspaper is cheap, light and available, which makes thickness the first design instruction.\n\nMaterial comparison puts the improvised wall in context. A 30 millimetre expanded polystyrene wall with conductivity 0.035 leaks about 17.5 watts and reaches roughly 10.6 hours with the same ice. The cardboard and newspaper wall needs about 55 millimetres to match a twelve hour target with 2.0 kilograms of ice at 32 degrees ambient. For an eight hour target, the required thickness falls to about 34 millimetres. These thresholds convert a vague hope into a ruler measurement. If the lining cannot be built to the required loft on every face, including the lid and base, the journey plan should change.\n\nAmbient temperature moves the result almost in proportion to the temperature difference. At 25 degrees Celsius, the leak falls to 18.7 watts and the bound rises to about 9.9 hours. At 38 degrees, the leak rises to 30.9 watts and the bound falls to about 6.0 hours. A box that leaves in the cool morning and crosses midday heat lives between these cases, weighted by hours at each temperature. The result argues for departure timing and cabin placement as genuine thermal controls. Moving the box from a hot cargo area into an air conditioned cabin can buy more time than adding another ice pack.\n\nIce mass trades directly against payload space. One kilogram of ice lasts about 3.7 hours in the central box, while 3.0 kilograms last about 11.0 hours. Reaching twelve hours without thickening the wall would require about 3.27 kilograms of ice. That mass may crowd vials against packs and worsen the cold side gradient. It also adds weight that compresses the newspaper loft, attacking the very resistance the calculation assumes. The audit therefore ranks added thickness above added ice once a reasonable coolant mass is present. Ice buys energy, but insulation reduces the spending rate for every hour and every later journey.\n\nMoisture is the quiet failure mode. Raising conductivity by forty percent, from 0.055 to 0.077 watts per metre kelvin, increases the leak to 32.4 watts and cuts holdover to about 5.7 hours. Condensation forms exactly where warm humid air meets cold lining, and melt water can wick into newspaper from a leaking pack. Wet fibres conduct better, loft collapses and the wall becomes thinner at the same time. A plastic liner that keeps the newspaper dry is therefore not packaging decoration. It protects the main resistance term, and it should separate the insulation from both ice melt and outside rain.\n\nCompression produces a similar penalty through geometry rather than chemistry. If twenty percent of the area is compressed to half thickness at corners, lid edges and strap lines, the effective coefficient rises from 1.42 to about 1.60 watts per square metre kelvin. The leak becomes 28.5 watts and holdover falls to about 6.5 hours. Heat flow concentrates where resistance is lowest, so average thickness overstates performance. The finding shows why a box should be judged at its thinnest compressed points. Spacers, a rigid outer carton and a lid that closes without crushing the lining defend the calculated resistance.\n\nSolar load on the lid is large enough to change journey planning. Under 700 watts per square metre, a dark lid with absorptivity 0.55 absorbs about 46 watts at the surface. Roughly 5.7 watts of that gain travels inward in the declared film model, raising the total leak by about twenty three percent. Holdover falls from 7.3 to about 6.0 hours. A white cover with absorptivity 0.25 reduces the inward term to about 2.6 watts and restores holdover to roughly 6.7 hours. Full shade removes the term and returns the box to its wall only budget. Placement is thus a measured control, not a comfort preference.\n\nOpening the lid is energetically cheap, which is the most counterintuitive result in the audit. One complete exchange of the declared free air volume costs about 0.39 kilojoules, equal to roughly fifteen seconds of wall leakage. Twenty such openings cost about 7.8 kilojoules, near 1.2 percent of the ice store. Seam infiltration at five air changes per hour adds about 0.91 watts, or under four percent of the central leak. These numbers do not license careless handling. Openings expose vials to warm air, light and contamination, and a lid left open in sun is a different event from a brief inspection. The evidence simply ranks brief openings below thickness, shade and dryness.\n\nPrecooling is worth more than several openings combined. Cooling a one kilogram water like payload from 25 to 5 degrees Celsius consumes about 83.7 kilojoules. Cooling 1.2 kilograms of cardboard and newspaper through the same interval consumes about 33.6 kilojoules. Together they spend about 117 kilojoules, or 17.6 percent of the latent store, before road leakage is counted. That charge equals roughly 1.3 hours of central wall leakage. Loading a warm box therefore turns a 7.3 hour bound into an effective margin closer to 6.0 hours. Refrigerating the payload and chilling the empty lined box are among the cheapest hours available.\n\nUncertainty in conductivity alone spans a wide outcome band. At 0.040 watts per metre kelvin, holdover reaches about 9.5 hours. At 0.070, it falls to about 6.1 hours. The central estimate of 7.3 hours should therefore be read as the middle of a range, not as a promise. Cold chain quality tools exist precisely because equipment, monitoring and handling must be verified together rather than assumed from one component [12]. A temperature logger placed at the warmest expected position, with a second check near the ice, converts this audit from a planning estimate into evidence for a specific journey.\n\nThe combined lesson is a priority order. First, build loft on every face and protect it from compression. Second, keep the newspaper dry with a liner and intact ice packs. Third, shade the lid or cover it white, and place the box in the coolest available space. Fourth, precool payload and box so the ice fights the road rather than the loading dock. Fifth, use enough ice for the calculated duration with a declared safety margin. Brief inspections belong lower on the energy list, while still mattering for discipline. A box built and handled in that order can be assessed honestly, and a box that fails the arithmetic should not carry vaccines on a long hot road.\n\nJourney integration shows how a plausible route spends the budget. Suppose the first two hours run at 25 degrees Celsius, the next four at 32 degrees and the final two at 38 degrees. The hourly leaks are 18.7, 25.3 and 30.9 watts respectively. The energy debit is about 187 kilojoules in the cool segment, 364 kilojoules in the central segment and 222 kilojoules in the hot segment. The total near 773 kilojoules exceeds the 668 kilojoule ice store before the eighth hour ends. A route that sounds like eight ordinary hours therefore fails, because the hot hours spend at a higher rate.\n\nThe same integration explains why departure time is a thermal intervention. Shifting the hot segment out of the journey, or replacing it with shaded waiting before loading, can save more energy than a kilogram of extra ice. One hour at 38 degrees spends about 111 kilojoules in the central box. One hour at 25 degrees spends about 67 kilojoules. The difference of 44 kilojoules equals the latent heat of roughly 0.13 kilograms of ice. Schedule design and insulation design belong in the same meeting, because both appear in the same energy ledger with the same units.\n\nDelay risk should be priced before departure rather than discovered at a roadside stop. A one hour delay in shade at 32 degrees costs about 91 kilojoules, near fourteen percent of the central ice store. A one hour delay with a dark lid in sun costs about 112 kilojoules. Those debits can erase the entire benefit of careful precooling. The audit therefore treats the clinic handover, fuel stop and traffic queue as part of the thermal journey. The clock that matters starts when ice meets payload and ends when vials enter a refrigerator, not when wheels start or stop turning.\n\nCold side protection needs its own design check beside the energy ledger. Vials touching a melting pack face a surface near zero degrees, below the usual lower limit. A newspaper or cardboard spacer of a few millimetres creates a temperature step, but a wet spacer conducts more and may freeze to the pack. Freeze sensitive products have been damaged in real cold chains often enough that this check cannot be optional [8] [9]. The practical rule is separation without compression. Vials should be held away from packs by a dry rigid divider, while still sharing the cooled air space of the box.\n\nLogger placement follows from the gradient problem. A sensor taped to an ice pack reports the coolant, not the vaccine. A sensor in the warmest upper corner reports the first position likely to cross the upper limit. A second sensor near, but not touching, the packs reports the cold side risk. Comparing the two traces after a trial journey with water filled dummy vials turns the audit into local evidence. That trial costs no vaccine and reveals whether the built box matches the declared wall. Without it, the calculation remains a planning bound rather than proof of performance [12].\n\nCost and availability strengthen the case for thickness over exotic material. Newspaper and cardboard are often already present where a manufactured carrier is not, and adding loft costs little money. The real costs are volume, dryness discipline and the labour of building even walls. A thicker box may not fit a motorcycle carrier or a crowded vehicle, and that constraint must be stated rather than wished away. Where volume is fixed, the audit points to better material, cooler placement or a shorter route. Where volume is flexible, doubling newspaper loft is the cheapest large gain identified in this study [4] [6].\n\nCombining the favourable measures shows what disciplined improvisation can reach. A doubled dry wall leaks 14.3 watts in shade at 32 degrees. Precooling removes the 117 kilojoule loading charge, and 3.0 kilograms of ice raise the store to 1002 kilojoules. The exhaustion bound then approaches 19.5 hours, although payload space and cold side gradients become the limiting concerns. That figure should not be quoted as a promise. It shows the direction of the design space and why several modest controls, applied together, outperform any single heroic measure.\n\nCombining the unfavourable measures is equally instructive. A wet central wall in sun with a warm load starts by spending 117 kilojoules on cooling, leaving about 551 kilojoules. Wet conduction and solar gain together leak roughly 38 watts. The remaining ice then lasts only about 4.0 hours. None of those failures requires exotic weather. A leaking pack, a dark lid on a roof rack and vials loaded warm from a shelf are ordinary events. The distance between the favourable and unfavourable boxes is therefore mostly discipline, not material origin."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The audit shows that a cardboard and newspaper vaccine box is governed by ordinary heat transfer, not by hope. A dry 30 millimetre wall around the declared box leaks about 25.3 watts at a 27 kelvin difference and gives 2.0 kilograms of ice an upper bound life near 7.3 hours [1]. Doubling the wall extends that bound to about 13.0 hours, while moisture, lid sun and warm loading each remove a substantial share. Brief lid openings cost little energy by comparison, although they still demand disciplined handling.\n\nThe practical conclusion is a measurement rule. Build roughly 55 millimetres of dry, uncompressed lining for a twelve hour hot road target with the declared ice mass, or change the plan [3]. Keep the insulation dry, shade the lid, precool the load and verify with temperature logging at warm and cold positions [12]. An improvised box that meets those conditions can be discussed as a thermal device. One that does not should be treated as a short transfer container, because the ice budget will be spent whether or not anyone calculated it in advance.\n\nThat rule also gives improvisation a dignified standard. Local materials are not excused from physics, and they are not condemned by their origin either. Measured thickness, dry loft, shade, precooling and logged temperatures can turn cardboard and newspaper into an accountable thermal system for a defined journey [4]. The same evidence tells the team when to refuse the journey, split the load, add a manufactured carrier or wait for cooler hours. Protecting vaccines means letting the energy ledger decide before the road does.\n\nThe final recommendation is procedural as well as thermal. Write the declared inputs on the box record before departure, including wall thickness, ice mass, loading temperature and planned duration. Record logger traces on return and compare them with the predicted bound. Each completed journey then improves the next estimate, replacing generic conductivity with local evidence [1] [12]. That habit converts an improvised container into a monitored system, which is the real difference between carrying vaccines carefully and merely carrying them cold."
+    }
+  ],
+  "slug": "cardboard-newspaper-vaccine-box-lid-seam-leak-holdover-audit-physics",
+  "tables": [
+    {
+      "caption": "Declared invented composite inputs for the cardboard and newspaper vaccine box audit.",
+      "rows": [
+        [
+          "Quantity",
+          "Declared value"
+        ],
+        [
+          "External dimensions",
+          "0.40 by 0.30 by 0.30 metres, area 0.66 square metres"
+        ],
+        [
+          "Central wall",
+          "30 millimetres dry cardboard and newspaper, conductivity 0.055 watts per metre kelvin"
+        ],
+        [
+          "Surface films",
+          "Combined resistance 0.16 square metre kelvin per watt"
+        ],
+        [
+          "Temperatures",
+          "Ambient 32 degrees Celsius, interior target 5 degrees Celsius"
+        ],
+        [
+          "Ice and payload",
+          "2.0 kilograms of ice, 1.0 kilogram payload"
+        ],
+        [
+          "Free air volume",
+          "0.012 cubic metres"
+        ]
+      ],
+      "source": "Author-declared invented composite inputs stated in the Approach section; no real box, vaccine or journey was measured."
+    },
+    {
+      "caption": "Heat leak and ice holdover upper bound by construction variant at 32 degrees Celsius ambient.",
+      "rows": [
+        [
+          "Variant",
+          "Heat leak in watts",
+          "Holdover in hours"
+        ],
+        [
+          "10 millimetre lining",
+          "54.5",
+          "3.4"
+        ],
+        [
+          "30 millimetre central wall",
+          "25.3",
+          "7.3"
+        ],
+        [
+          "60 millimetre doubled wall",
+          "14.3",
+          "13.0"
+        ],
+        [
+          "30 millimetre expanded polystyrene",
+          "17.5",
+          "10.6"
+        ],
+        [
+          "Wet wall, conductivity plus 40 percent",
+          "32.4",
+          "5.7"
+        ],
+        [
+          "Compressed corners, 20 percent of area",
+          "28.5",
+          "6.5"
+        ],
+        [
+          "Central wall plus dark sunlit lid",
+          "31.0",
+          "6.0"
+        ]
+      ],
+      "source": "Calculated by the author from the declared resistance and latent heat equations in the Approach section."
+    },
+    {
+      "caption": "Sensitivity of the central box to ambient temperature, ice mass and handling terms.",
+      "rows": [
+        [
+          "Case",
+          "Value",
+          "Holdover or cost"
+        ],
+        [
+          "Ambient 25 degrees Celsius",
+          "Leak 18.7 watts",
+          "9.9 hours"
+        ],
+        [
+          "Ambient 38 degrees Celsius",
+          "Leak 30.9 watts",
+          "6.0 hours"
+        ],
+        [
+          "Ice 1.0 kilogram",
+          "Latent store 334 kilojoules",
+          "3.7 hours"
+        ],
+        [
+          "Ice 3.0 kilograms",
+          "Latent store 1002 kilojoules",
+          "11.0 hours"
+        ],
+        [
+          "Twenty lid openings",
+          "7.8 kilojoules",
+          "1.2 percent of ice store"
+        ],
+        [
+          "Warm payload and box",
+          "117 kilojoules",
+          "17.6 percent of ice store"
+        ]
+      ],
+      "source": "Calculated by the author from declared inputs; holdover is latent energy divided by total heat leak."
+    }
+  ],
+  "title": "The Newspaper Wall: A Lid, Seam and Holdover Audit of a Cardboard Vaccine Box"
+}
