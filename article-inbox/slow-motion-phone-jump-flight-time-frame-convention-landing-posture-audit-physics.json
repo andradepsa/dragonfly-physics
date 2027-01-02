@@ -1,0 +1,328 @@
+{
+  "abstract": "The objective of this article is to audit how frame-selection convention and landing posture bias jump height estimated from slow-motion phone video. The method is a declared invented composite calculation for a true centre-of-mass rise of 32 centimetres, comparing frame rates from 30 to 480 frames per second and landing centre-of-mass drops from 0 to 15 centimetres. The result is that choosing the last contact frame and the first landing contact frame overstates flight time by one frame interval on average, adding 0.52 centimetres at 240 frames per second and 4.31 centimetres at 30 frames per second. A landing posture 5 centimetres lower than the takeoff posture adds a further 2.45 centimetres, so the combined bias reaches 3.00 centimetres even at 240 frames per second. The conclusion is that slow-motion jump height is defensible only when the frame convention is corrected, the landing posture is controlled, and an uncertainty budget is reported with every value.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT301",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the pre-test and quality verification before delivery.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every height, bias and uncertainty value is fully derived in the text, tables and equations from the declared invented composite inputs, so the audit can be reproduced from the article alone.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the jumper, phone and video are a declared invented composite model stated in the Approach section, and no real jump was filmed or measured.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a Creative Commons Attribution 4.0 International (CC BY 4.0) license."
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Jump height from flight time: h = g t^2 / 8, with g = 9.81 m/s^2",
+    "Takeoff velocity: v = sqrt(2 g h) = sqrt(2 x 9.81 x 0.32) = 2.51 m/s in the base case",
+    "Symmetric flight time: t = 2 v / g = 2 x 2.51 / 9.81 = 0.511 s in the base case",
+    "Height sensitivity: dh/dt = g t / 4 = 9.81 x 0.511 / 4 = 1.25 m of height per second of flight time",
+    "Frame interval: dt = 1 / fps; at 240 fps, dt = 4.17 ms and one interval adds 0.52 cm",
+    "Contact-to-contact excess: mean excess = dt, ranging from 0 to 2 dt with triangular distribution",
+    "Flight time with landing drop delta: t = (v + sqrt(v^2 + 2 g delta)) / g",
+    "Posture bias approximation: bias is approximately delta / 2; delta = 5 cm gives 2.45 cm exactly",
+    "Combined base case at 240 fps: t = 0.530 + 0.004 = 0.534 s, h = 35.00 cm, bias = 3.00 cm",
+    "Ankle geometry scale: 0.20 x sin(15 degrees) = 0.052 m of ankle height difference"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "vertical jump height",
+    "flight time",
+    "slow-motion video",
+    "frame rate",
+    "landing posture",
+    "measurement bias"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:04:40Z",
+  "references": [
+    {
+      "authors": "Linthorne, N. P.",
+      "database": "crossref",
+      "source": "American Journal of Physics",
+      "source_site": "https://doi.org/",
+      "title": "Analysis of standing vertical jumps using a force platform",
+      "url": "https://doi.org/10.1119/1.1397460",
+      "year": 2001
+    },
+    {
+      "authors": "Balsalobre-Fernández, C.; Glaister, M.; Lockey, R. A.",
+      "database": "crossref",
+      "source": "Journal of Sports Sciences",
+      "source_site": "https://doi.org/",
+      "title": "The validity and reliability of an iPhone app for measuring vertical jump performance",
+      "url": "https://doi.org/10.1080/02640414.2014.996184",
+      "year": 2015
+    },
+    {
+      "authors": "Yamashita, D.; Murata, M.; Inaba, Y.",
+      "database": "crossref",
+      "source": "Applied Sciences",
+      "source_site": "https://doi.org/",
+      "title": "Effect of landing posture on jump height calculated from flight time",
+      "url": "https://doi.org/10.3390/app10030776",
+      "year": 2020
+    },
+    {
+      "authors": "Moir, G. L.",
+      "database": "crossref",
+      "source": "Measurement in Physical Education and Exercise Science",
+      "source_site": "https://doi.org/",
+      "title": "Three different methods of calculating vertical jump height from force platform data in men and women",
+      "url": "https://doi.org/10.1080/10913670802349766",
+      "year": 2008
+    },
+    {
+      "authors": "McMahon, J. J.; Suchomel, T. J.; Lake, J. P.; Comfort, P.",
+      "database": "crossref",
+      "source": "Strength and Conditioning Journal",
+      "source_site": "https://doi.org/",
+      "title": "Understanding the key phases of the countermovement jump force-time curve",
+      "url": "https://doi.org/10.1519/SSC.0000000000000375",
+      "year": 2018
+    },
+    {
+      "authors": "Xu, J.; Turner, A.; Comfort, P.; Harry, J. R.; McMahon, J. J.; Chavda, S.; Bishop, C.",
+      "database": "crossref",
+      "source": "Sports Medicine",
+      "source_site": "https://doi.org/",
+      "title": "A systematic review of the different calculation methods for measuring jump height during the countermovement and drop jump tests",
+      "url": "https://doi.org/10.1007/s40279-023-01828-x",
+      "year": 2023
+    },
+    {
+      "authors": "Stanton, R.; Wintour, S.-A.; Kean, C. O.",
+      "database": "crossref",
+      "source": "Journal of Science and Medicine in Sport",
+      "source_site": "https://doi.org/",
+      "title": "Validity and intra-rater reliability of MyJump app on iPhone 6s in jump performance",
+      "url": "https://doi.org/10.1016/j.jsams.2016.09.016",
+      "year": 2017
+    },
+    {
+      "authors": "Cruvinel-Cabral, R. M.; Oliveira-Silva, I.; Medeiros, A. R.; Claudino, J. G.; Jiménez-Reyes, P.; Boullosa, D. A.",
+      "database": "crossref",
+      "source": "PeerJ",
+      "source_site": "https://doi.org/",
+      "title": "The validity and reliability of the My Jump app for measuring jump height of the elderly",
+      "url": "https://doi.org/10.7717/peerj.5804",
+      "year": 2018
+    },
+    {
+      "authors": "Bogataj, Š.; Pajek, M.; Andrašić, S.; Trajković, N.",
+      "database": "crossref",
+      "source": "Applied Sciences",
+      "source_site": "https://doi.org/",
+      "title": "Concurrent validity and reliability of My Jump 2 app for measuring vertical jump height in recreationally active adults",
+      "url": "https://doi.org/10.3390/app10113805",
+      "year": 2020
+    },
+    {
+      "authors": "Vieira, A.; Ribeiro, G. L.; Macedo, V.; Rocha Junior, V. A.; Baptista, R. S.; Gonçalves, C.; Cunha, R.; Tufano, J.",
+      "database": "crossref",
+      "source": "PeerJ",
+      "source_site": "https://doi.org/",
+      "title": "Evidence of validity and reliability of Jumpo 2 and MyJump 2 for estimating vertical jump variables",
+      "url": "https://doi.org/10.7717/peerj.14558",
+      "year": 2023
+    },
+    {
+      "authors": "Pueo, B.; Hopkins, W.; Penichet-Tomas, A.; Jiménez-Olmedo, J. M.",
+      "database": "crossref",
+      "source": "Biology of Sport",
+      "source_site": "https://doi.org/",
+      "title": "Accuracy of flight time and countermovement-jump height estimated from videos at different frame rates with MyJump",
+      "url": "https://doi.org/10.5114/biolsport.2023.118023",
+      "year": 2023
+    },
+    {
+      "authors": "Gonçalves, C.; Baptista, R.; Tufano, J.; Blazevich, A. J.; Vieira, A.",
+      "database": "crossref",
+      "source": "PeerJ",
+      "source_site": "https://doi.org/",
+      "title": "Error in jump height estimation using the flight time method: simulation of the effect of ankle position between takeoff and landing",
+      "url": "https://doi.org/10.7717/peerj.17704",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A phone propped against a water bottle can now film a vertical jump in slow motion. The student jumps, a classmate scrolls frame by frame, and the flight time becomes a jump height. The calculation looks like pure kinematics, so the result feels exact. Yet the number printed by an application hides two choices made before any equation is applied. Someone chose which frames count as takeoff and landing. The jumper also chose, usually without noticing, how bent the ankles, knees and hips were when the feet returned to the floor. This article audits both choices together, because either one can manufacture centimetres that never left the ground.\n\nThe physics behind the method is old and sound. A force platform analysis can obtain jump height from flight time, from the impulse and momentum relation, or from work and energy [1]. Flight time is the only one of those routes that needs no force sensor. It needs only a clock, and a slow-motion camera is a clock that also shows the feet. That is why phone applications built on high-speed video were validated against force platforms and spread quickly into schools, clinics and training halls [2]. The contribution of the present article is not another validation study. It is a bias audit of the two assumptions that validation studies usually control but casual users usually ignore.\n\nThe first assumption concerns the clock itself. A camera does not record the instant of takeoff. It records discrete frames, and the true instant falls somewhere between two of them. If the observer selects the last frame with a foot on the ground and the first frame with a foot back on the ground, the counted interval is systematically longer than the true flight. The excess is not random noise centred on zero. On average it equals exactly one frame interval, whatever the frame rate. At 240 frames per second that excess is small. At the 30 frames per second of an ordinary video it is large enough to invent a training effect.\n\nThe second assumption concerns the body. The familiar equation height equals gravity times flight time squared, divided by eight, assumes that the centre of mass is at the same height at takeoff and at landing. Real jumpers rarely satisfy that condition. They leave the floor extended onto their toes and land flatter, with flexed ankles and slightly bent knees. The centre of mass is then lower at landing, the fall lasts longer, and the equation credits the extra time to extra height. Measured landing posture changes have been shown to inflate flight-time jump height by about 2.5 centimetres in young adults [3]. A camera cannot remove that bias by filming faster, because the extra flight time is real.\n\nThese two biases matter most exactly where phone measurement is most attractive. A teacher testing whether a training block raised jump height by 3 centimetres needs an instrument whose artefact is well below 3 centimetres. A clinician comparing a patient before and after rehabilitation faces the same requirement. So does a student testing a hypothesis about jump height with a phone camera, which is the classroom situation behind this audit. If the artefact can reach 3 centimetres under ordinary slow-motion conditions, then the hypothesis test is decided by the measurement protocol, not by the legs. The audit therefore asks a practical question with a quantitative answer. How large is each bias, how do they combine, and what protocol keeps their sum honestly below the effect being claimed?\n\nIt is worth separating the two biases by their character before measuring them. The frame convention bias is a property of the recording and the counting rule. It is the same for every jumper filmed at the same rate, and it can be removed exactly in expectation by a one-interval correction. The landing posture bias is a property of the body on that particular trial. It varies between jumpers, between sessions and even between repetitions. It cannot be corrected by arithmetic alone, because the camera does not directly report the centre-of-mass drop. It must be prevented by instruction, detected by inspection, or bounded by an uncertainty allowance. Treating the two as one generic error hides the different remedies each one needs.\n\nThe article proceeds as a theoretical calculation with declared invented inputs, not as a new experiment. No real jumper was filmed and no real phone was tested. The value of the exercise is that every number can be checked with a pocket calculator. Readers who film jumps can insert their own frame rate, their own frame convention and their own landing posture into the same equations. The new framework offered here is a two-term bias budget, one term for the frame convention and one term for the landing posture, plus a correction and a reporting rule. Together they turn a single suspicious height into a height with stated limits."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Jump height needs a definition before it needs a device. In this article, jump height means the vertical rise of the whole-body centre of mass above its height at the instant of takeoff. That definition is the one used by the takeoff-velocity method, in which height equals takeoff velocity squared divided by twice the gravitational acceleration [4]. It is not the height reached by the fingertips, and it is not the rise above standing centre-of-mass height. Those quantities differ by the extension of the body during push-off, which can exceed 10 centimetres. Many disagreements between devices are really disagreements between definitions. A flight-time application estimates the takeoff-referenced rise, so that is the quantity audited here.\n\nUnder constant gravitational acceleration, the centre of mass follows a parabola after takeoff. If it returns to the takeoff height, the ascent and descent take equal time. The total flight time is then twice the takeoff velocity divided by gravity. Eliminating the velocity gives height equals gravity times flight time squared, divided by eight [1]. The equation contains no mass, no strength and no technique. That simplicity is its attraction and its danger. Everything about the jumper enters through a single measured time, so every error in that time is converted directly into height. Differentiating the equation shows the conversion rate. Near a flight time of 0.51 seconds, each extra millisecond of counted flight adds about 0.125 centimetres of reported height.\n\nForce platform studies show why the takeoff-velocity route is preferred when a platform is available. It uses only the motion up to takeoff, so nothing that happens during landing can contaminate it [5]. Comparisons of calculation methods confirm that flight time and takeoff velocity give systematically different heights from the same jump [4][6]. The difference is not a defect of either equation. It is the signature of the landing posture, because the centre of mass is normally lower when the feet first touch down than when they left. Reviews of calculation methods therefore recommend naming the method alongside every reported height [6]. A phone application cannot use takeoff velocity, since it measures no force. It inherits the flight-time definition and the landing problem together.\n\nThe frame convention problem is separate and purely chronological. Suppose takeoff occurs between frame A, the last frame showing contact, and frame B, the first frame showing the feet clear of the floor. The true instant lies somewhere in that interval, on average halfway through it. The same holds at landing, between the last airborne frame and the first contact frame. Counting from the last contact frame to the first contact frame therefore starts the clock early by half an interval on average. It also stops the clock late by half an interval on average. The two halves add, so the counted flight exceeds the true flight by one full frame interval on average. The excess ranges from almost nothing to almost two intervals, with a triangular distribution when the two event phases are independent.\n\nThe opposite convention has the opposite bias. Counting from the first airborne frame to the last airborne frame starts late and stops early. It understates flight time by one interval on average. Neither convention is wrong as a description of frames. Each becomes wrong when the frame count is multiplied by the frame interval and treated as the true flight time. The unbiased estimate assigns each event to the midpoint of its interval. Equivalently, one interval is subtracted from the contact-to-contact count, or one interval is added to the airborne-to-airborne count. Applications and observers differ in which convention they use, and the difference is invisible in the final height. Two honest observers can therefore disagree by two frame intervals while looking at the same video.\n\nLanding posture bias has a similarly simple structure. If the centre of mass lands a distance delta below its takeoff height, it must fall that extra distance before the feet touch. The flight time becomes the time to rise and fall back to takeoff height, plus the extra falling time. Solving the parabola for a landing level delta below takeoff gives a closed form used in the Approach section. For small delta, the extra time is approximately delta divided by the takeoff velocity. Multiplying by the height sensitivity gives a bias of approximately half of delta. That rule of thumb is memorable. Every 2 centimetres of extra landing crouch buys about 1 centimetre of false height, almost regardless of how high the jump was.\n\nThe relative damage, however, depends strongly on jump size. A 5 centimetre landing drop adds about 2.4 centimetres of false height to a 15 centimetre jump and to a 45 centimetre jump alike. For the small jump that is an error near 16 percent. For the large jump it is near 5 percent. Children, older adults and patients in rehabilitation jump lower, so the same posture flaw costs them more in relative terms. Posture measurements in young adults show the same mechanism at work in real landings [3]. This is one reason validation results from athletic young adults do not transfer automatically to a school class. The bias budget must be computed for the jump height actually being measured.\n\nA worked miniature makes the frame argument concrete. Imagine a flight that truly lasts 0.511 seconds, filmed at 120 frames per second. The frame interval is 8.33 milliseconds, so the flight spans about 61.3 intervals. The last contact frame and the first landing contact frame are separated by either 61 or 62 intervals, depending on where the events fall inside their frames. Counting 62 intervals and multiplying by the interval gives 0.517 seconds. The equation converts that into about 32.7 centimetres instead of 32.0. Nothing about the jump changed. Only the phase of the frame clock relative to the feet changed, yet the reported height moved by most of a centimetre. At 30 frames per second the same phase luck moves the result by several centimetres.\n\nThe posture argument also has a miniature version. A jumper leaves the floor with the centre of mass, say, 1.20 metres above the ground. The centre of mass rises 32 centimetres, peaks at 1.52 metres, and falls back. If the feet touch when the centre of mass is at 1.15 metres, the fall from the peak is 37 centimetres, not 32. The extra 5 centimetres of fall takes about 19 extra milliseconds at the landing speed involved. The flight-time equation, which assumes symmetric rise and fall, reads those 19 milliseconds as extra height. It reports about 34.5 centimetres. The jumper's muscles produced 32 centimetres of rise. The remaining 2.5 centimetres were produced by gravity acting over a longer fall, which is free and therefore not performance.\n\nTwo smaller effects complete the background. The first is the value of gravity inserted into the equation. Using 9.81 instead of a local 9.78 metres per second squared changes a 32 centimetre height by about 0.1 centimetres. That is negligible beside the two main biases, but it is free to state which value was used. The second is air resistance during flight. A rough drag estimate for a jumper moving at 2.5 metres per second gives a force near 1 newton against a weight near 700 newtons. The resulting height effect is of order a few hundredths of a centimetre. Both effects are therefore declared and set aside. The audit concentrates on the biases that reach whole centimetres."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite calculation, designed so that every step can be repeated from the numbers printed here. The scenario is a single countermovement jump filmed from the side by a phone. The true centre-of-mass rise above takeoff height is set to 32 centimetres in the base case. Sensitivity cases use true rises of 15 and 45 centimetres, representing a low jump and a strong jump. Gravity is 9.81 metres per second squared throughout. No real student, athlete or patient was measured, and no real video was analysed. The invented scenario is a calculation bench, not a disguised experiment.\n\nThe first step converts each true height into a takeoff velocity and a symmetric flight time. Takeoff velocity is the square root of twice gravity times height. Symmetric flight time is twice that velocity divided by gravity. For the base case, the velocity is 2.51 metres per second and the flight time is 0.511 seconds. These two values anchor every later comparison. They also set the height sensitivity, the rate at which counted milliseconds become reported centimetres. The sensitivity is gravity times flight time divided by four. In the base case it equals 1.25 metres of height per second of flight time, or 0.125 centimetres per millisecond.\n\nThe second step applies the frame convention analysis. Frame rates of 30, 60, 120, 240 and 480 frames per second are compared, spanning ordinary video and common slow-motion modes. For each rate, the frame interval is the reciprocal of the rate. The contact-to-contact convention is assigned its mean excess of one interval, following the midpoint argument in the Theoretical Background. The biased height is then computed from the lengthened flight time with the standard equation. The same step records how many frames the whole flight occupies at each rate. That count shows why ordinary video is fragile, since a half-second flight fills only about 15 frames at 30 frames per second.\n\nThe third step applies the landing posture analysis. The landing centre-of-mass drop, delta, takes values of 0, 2, 5, 8, 12 and 15 centimetres. For each value, the exact flight time is computed from the parabola that ends delta below the takeoff level. The reported height follows from the standard equation, and the bias is the reported height minus the true height. A delta of 5 centimetres is treated as the realistic base case, because measured whole-body centre-of-mass differences of about that size have been reported between takeoff and landing [3]. Larger values represent a visibly crouched landing. Smaller values represent a disciplined extended landing.\n\nThe fourth step combines the two biases, because a real phone measurement contains both at once. The posture-lengthened flight time receives one extra frame interval, and the combined height is computed for each frame rate. This step answers the practical question directly. It shows what a user actually reads from the screen when a 32 centimetre jump is filmed at a given rate and landed with a 5 centimetre drop. It also shows how much of the total error survives when the frame rate improves. That residual is the part no camera upgrade can remove.\n\nThe fifth step builds the corrected protocol and its uncertainty budget. The protocol has four elements, each tied to a source or to the derivations above. First, film at 240 frames per second or faster when the phone allows it, since the frame interval then contributes only about half a centimetre of convention bias. Second, state the frame convention and apply the one-interval correction that the convention requires. Third, instruct the jumper to land extended, on the forefoot, in the same posture as takeoff, and reject visibly crouched landings. Fourth, report the median of several jumps with the frame rate, the convention and the uncertainty budget attached.\n\nThe selection criteria for the comparison values were fixed before the calculations. Frame rates had to be rates that real phones offer in ordinary or slow-motion modes. Landing drops had to bracket the values reported in posture studies, from disciplined to clearly crouched. Jump heights had to bracket a school or clinic population, not only trained athletes. These criteria keep the audit honest in both directions. It does not attack phone measurement with absurd inputs, and it does not defend it with ideal ones. Observer reliability work shows that trained frame selection can be consistent, which is necessary but not sufficient for accuracy [7]. Studies in older adults show the same method applied well beyond elite sport [8]. Work in recreationally active adults extends that evidence to ordinary training populations [9]. Validation at 240 frames per second, with defined takeoff and landing frames and instructed landing posture, shows what careful practice looks like [10]. Frame-rate accuracy research then separates the rates that support centimetre claims from those that do not [11]. Simulation of ankle position finally maps how posture error grows when landing control fails [12].\n\nA worked example shows the procedure end to end for one cell of the tables. Take the base jump of 32 centimetres, a landing drop of 5 centimetres, and a frame rate of 240 frames per second. The takeoff velocity is 2.51 metres per second. The exact flight time ending 5 centimetres below takeoff level is 0.530 seconds. The contact-to-contact convention adds one interval of 4.17 milliseconds, giving a counted flight of 0.534 seconds. The standard equation converts the counted flight into 35.00 centimetres. The bias is therefore 3.00 centimetres, split into 2.45 from posture and about 0.55 from the frame convention acting on the lengthened flight. Every other cell in the tables is produced by the same three operations with different inputs.\n\nThe uncertainty budget in the Development section follows a standard root-sum-square combination for the random terms. The frame phase spread, observer disagreement and similar terms are treated as independent. The residual posture bias is kept separate, because it is systematic rather than random. Adding a systematic allowance into a random combination would disguise its character. A systematic bias shifts every result in the same direction, so it does not average away over repetitions. The median of many crouched landings is still crouched. This distinction between what repetition fixes and what it cannot fix is central to the reporting rule proposed here.\n\nThe analysis procedure is deliberately elementary. Every result comes from the parabola equation, the frame interval reciprocal, or the sensitivity derivative. No simulation software, no fitted parameters and no hidden constants are involved. A reader with the tables and a calculator can reproduce each value to the printed precision. Rounding is to two decimal places in centimetres and four in seconds. Where a rule of thumb is quoted, such as bias near half of delta, the exact value is printed beside it. The comparison standard throughout is the declared true height, which is known exactly because the scenario is invented. That is the advantage of an audit over a validation study. The truth is set by declaration, so bias can be measured rather than estimated."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result concerns the clock. In the base case, one frame interval of excess flight time adds 4.31 centimetres at 30 frames per second. At 60 frames per second it adds 2.12 centimetres, and at 120 it adds 1.05 centimetres. At 240 frames per second the addition falls to 0.52 centimetres, and at 480 it falls to 0.26 centimetres. The evidence shows a clean pattern. The frame convention bias halves whenever the frame rate doubles, because the bias is one interval and the interval halves. Ordinary video is therefore not a slower version of slow motion. It is a different instrument, one whose convention bias alone exceeds most training effects that a class might hope to detect.\n\nThe result also reframes what slow motion buys. Moving from 120 to 240 frames per second reduces the convention bias from 1.05 to 0.52 centimetres. That half centimetre is worth having, and it agrees with frame-rate research finding technical error substantial at 120 and small at 240 [11]. Moving from 240 to 480 buys only a further quarter centimetre. The finding demonstrates diminishing returns, not uselessness. A user choosing between phones should treat 240 frames per second as the threshold for centimetre-level claims. Beyond that threshold, money and attention are better spent on landing posture and protocol discipline.\n\nThe second result concerns the body. A landing drop of 2 centimetres inflates the base jump by 0.99 centimetres. A drop of 5 centimetres inflates it by 2.45 centimetres, and the measured literature value of 5.3 centimetres would inflate it by 2.60 centimetres. That last number is a useful external check. Independent measurement of landing posture found a centre-of-mass difference of 5.3 centimetres and a height overestimate of about 2.5 centimetres [3]. The present calculation, from the parabola alone, gives 2.60 centimetres for the same drop. The agreement shows that the simple model captures the real mechanism. No exotic biomechanics is needed to explain the inflation.\n\nLarger crouches inflate further, though with gentle saturation. A drop of 8 centimetres adds 3.89 centimetres of false height. A drop of 12 centimetres adds 5.76 centimetres, and 15 centimetres adds 7.14 centimetres. The rule of thumb that bias is near half of delta holds across the table. It holds because the extra falling time and the height sensitivity share the takeoff velocity, which cancels. The practical meaning is easy to teach. A student who lands in a visible crouch has not jumped higher. The student has fallen further, and the equation has mistaken the extra fall for extra rise. Simulation studies of ankle angle reach compatible conclusions, with errors growing as landing dorsiflexion increases [12].\n\nThe ankle alone can supply much of the drop. Consider a declared simplified geometry in which the horizontal distance from toes to ankle is 20 centimetres. If the foot is plantar-flexed 15 degrees more at takeoff than at landing, the ankle sits about 5.2 centimetres higher at takeoff. The centre of mass does not follow the ankle one for one, since knees and hips also move. Still, the scale is right. A modest change in foot angle, hard to see at full speed, creates a centre-of-mass drop of the size measured in posture studies [3]. This is why instructing jumpers to land on the forefoot with extended ankles is not cosmetic advice. It is the main bias control in the whole protocol.\n\nThe combined result is the centre of the audit. With a 5 centimetre landing drop, the reported height exceeds the true 32 centimetres by 6.92 centimetres at 30 frames per second. At 120 frames per second the excess is 3.55 centimetres. At 240 frames per second it is still 3.00 centimetres, and at 480 it is 2.73 centimetres. The finding is stark. A careful user with a good slow-motion phone, following the common contact-to-contact convention and accepting a normal landing, reads about 35 centimetres for a 32 centimetre jump. The camera has done its job perfectly. The bias lives in the convention and the landing, where faster filming cannot reach it.\n\nThat combined bias decides hypothesis tests. Suppose a class hypothesises that a training block adds 3 centimetres to jump height. Suppose also that the first test is filmed at 120 frames per second and the second at 240, because a different phone was used. The convention bias alone then falls by about half a centimetre between tests, masking part of any real gain. Suppose instead that jumpers land more crouched in the second test because they are tired or trying harder. The posture bias rises, and a false gain appears. Either way, an uncontrolled protocol can create or erase the entire effect under test. The evidence demonstrates that protocol identity between sessions matters as much as the training itself.\n\nChange scores within one person are partly protected, and the audit should say so plainly. If the same phone, frame rate, convention and landing style are used in both sessions, both biases repeat and largely cancel in the difference. That is consistent with validation studies finding good reliability for phone jump height under fixed protocols [2][9][10]. Reliability, however, is not accuracy. A biased instrument can rank jumpers consistently while overstating every height. Comparisons between people are not protected at all, because landing posture differs between people. Comparisons between studies are protected least of all, since frame rates and conventions differ and are often unreported. The bias budget separates these cases instead of issuing a blanket verdict on phone measurement.\n\nSmall jumps suffer most, which matters for the populations phones serve best. For a true rise of 15 centimetres, one frame interval at 120 frames per second adds 0.72 centimetres, near 5 percent. A 5 centimetre landing drop adds 2.41 centimetres, near 16 percent. For a true rise of 45 centimetres, the same drop adds 2.47 centimetres, near 5 percent. The absolute bias is almost constant, so the relative bias punishes low jumpers. Older adults in a validity study and children in a school test are exactly the low jumpers [8][9]. Reporting only percentage change in such groups, without a bias budget, can turn posture drift into apparent progress. Absolute centimetres with stated uncertainty are the safer currency.\n\nThe corrected protocol reduces the budget to honest size. Subtracting one frame interval removes the mean convention bias at any frame rate. What remains is the triangular spread around that mean, with a standard deviation near 0.41 intervals. At 240 frames per second that spread contributes about 0.21 centimetres of standard uncertainty in height. Controlling the landing drop to within 2 centimetres caps the posture bias near 1 centimetre, and rejecting crouched landings keeps most trials well inside that cap. Observer disagreement of one frame at one end of the flight adds about 0.52 centimetres at 240 frames per second. Combining the random terms in quadrature gives a standard uncertainty near 0.6 centimetres, with a residual posture bias below 1 centimetre. A claimed change of 3 centimetres then stands clear of the instrument.\n\nSeveral practical details protect that budget in real filming. The phone should be side-on to the jumper, at about ankle height, far enough away that the feet stay near the centre of the frame. Bright light shortens exposure and reduces motion blur of the feet, which otherwise smears the contact instant across frames. The actual frame rate should be read from the video file, not trusted from the mode name, because some phones vary the rate or drop frames. A contrasting floor line under the feet makes first contact easier to judge. None of these details appears in the height equation. All of them decide whether the equation receives a flight time worth trusting.\n\nThere is also a fairness dimension that pure metrology language can miss. In a school ranking or a team tryout, the jumper who lands in a deep crouch is rewarded by the instrument. The jumper who lands extended and controlled, exactly as coaches teach for joint safety, is penalised by comparison. Posture research has already warned that flight-time height cannot be recommended for comparing people at tryouts for this reason [3]. The present budget puts a price on that unfairness. Five centimetres of extra crouch is worth about 2.45 centimetres of ranking. A selection margin smaller than that is not a selection margin at all. It is a posture contest wearing the clothes of a jump test.\n\nA classroom version of the audit needs no laboratory at all. Students film the same jump at two frame rates, or count the same video under both frame conventions. The two heights differ, although the jump was one jump. That difference is the convention bias made visible, and it teaches more about measurement than any definition could. Students can then film landings deliberately extended and deliberately crouched, keeping effort as constant as they can. The crouched trials report higher jumps. Discussing why the apparently better result is actually the worse measurement is a complete lesson in validity. It connects kinematics, experimental design and intellectual honesty in a single afternoon.\n\nThe same exercise protects real decisions outside the classroom. A coach selecting between two athletes separated by 1 centimetre needs to know whether that centimetre is legs or landing style. A physiotherapist tracking recovery needs the protocol fixed before the first measurement, not improvised at each visit. A researcher comparing published jump heights needs frame rate and convention reported, or the comparison is partly fictional. In each case the bias budget costs a few lines of reporting. What it buys is the right to believe the remaining number. That trade is favourable wherever the number will be acted upon.\n\nThe limits of this audit must be stated as clearly as its results. The scenario is invented, so the true height is exact by declaration and no sampling variability exists. Real jumpers vary from trial to trial, and that biological variability adds to the instrument budget computed here. The uniform phase assumption behind the mean one-interval excess is an idealisation. A jumper who always takes off at a similar phase of the frame clock could show a smaller or larger excess. Rolling shutter readout, variable frame rate and automatic frame interpolation in some phones are not modelled numerically. Each can shift the effective event times by a fraction of an interval. The audit therefore gives the size and structure of the two main biases, not a guarantee for any particular phone.\n\nThose limits do not weaken the central recommendation. They strengthen it, because the unmodelled effects argue for reporting uncertainty rather than hiding it. A defensible phone jump height is a small package of information. It states the height, the frame rate read from the file, the frame convention and its correction, the landing instruction and rejection rule, and the number of trials behind the median. With that package, another class can repeat the measurement and compare like with like. Without it, the height is a number whose last centimetres belong to the protocol, not to the jumper. The contribution of this audit is to price those centimetres exactly."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Slow-motion phone video can measure jump height well, but only when two hidden choices are brought into the open. The frame convention adds one frame interval to the counted flight on average. The landing posture adds about half the centre-of-mass drop to the reported height. In the declared base case, the two together inflate a 32 centimetre jump by 3.00 centimetres at 240 frames per second. That inflation is large enough to decide a classroom hypothesis test by itself. It is also removable, which is the encouraging half of the conclusion.\n\nThe correction is simple enough for school use. Film at 240 frames per second or faster, state the frame convention, and subtract the interval that the convention adds. Instruct an extended forefoot landing and reject crouched trials. Report the median of several jumps with an uncertainty budget near 0.6 centimetres plus a residual posture allowance. Under that protocol, phone measurement earns its place beside the force platform tradition that defined the quantity [1][5]. Without that protocol, the same phone manufactures centimetres, as posture research has warned [3][12].\n\nThe reporting rule deserves one final emphasis, because it is the cheapest part of the whole protocol. Writing down the frame rate, the convention, the correction and the landing rule takes less than a minute. Omitting them makes the height impossible to audit later, however carefully it was measured at the time. Numbers without their protocol cannot be compared, pooled or trusted across sessions. Numbers with their protocol can be corrected by anyone, including a sceptical reader with only a calculator. That reproducibility is what separates a measurement from an anecdote. The phone in a student's pocket is fully capable of producing the former. It only needs the user to treat the frame count as the beginning of the analysis, not the end of it.\n\nFuture work could turn this audit into a direct experiment without changing its structure. The same jumpers would be filmed at several frame rates while standing on a force platform. Takeoff velocity from the platform would supply the reference height for each trial. Landing posture would be scored from the video, and the bias budget predicted here would be tested cell by cell. Such a study would also measure the unmodelled terms, including rolling shutter and variable frame rate, for specific phone models. Until then, the theoretical budget already separates what is known from what is assumed. It shows that the largest errors are not mysterious. They are arithmetic consequences of choices that users control.\n\nThe broader lesson extends beyond jumping. Any phone-based measurement that converts a counted time into a physical quantity inherits a frame convention. Sprint splits, reaction times, pendulum periods and falling-object timings all share the same one-interval question. In each case the remedy is identical in structure. State which frames start and stop the clock, correct the mean excess, and bound what remains. Slow motion does not abolish measurement theory. It makes measurement theory affordable enough for every classroom to practise. That may be its most valuable contribution to physics education, larger than any single jump height it will ever report.\n\nFor the student testing a jump hypothesis with a phone camera, the lesson is the real result. The equation is the easiest part of the measurement. The hard part is earning the flight time that the equation consumes. A hypothesis about legs can only be tested after the clock and the landing have been audited. Three centimetres that never left the ground are a cheap price for learning that, provided the audit happens before the conclusion is announced."
+    }
+  ],
+  "slug": "slow-motion-phone-jump-flight-time-frame-convention-landing-posture-audit-physics",
+  "tables": [
+    {
+      "caption": "Declared invented composite inputs for the slow-motion phone jump height audit.",
+      "rows": [
+        [
+          "Quantity",
+          "Declared value"
+        ],
+        [
+          "True centre-of-mass rise, base case",
+          "32 centimetres"
+        ],
+        [
+          "True rise, sensitivity cases",
+          "15 and 45 centimetres"
+        ],
+        [
+          "Gravitational acceleration",
+          "9.81 metres per second squared"
+        ],
+        [
+          "Takeoff velocity, base case",
+          "2.51 metres per second"
+        ],
+        [
+          "Symmetric flight time, base case",
+          "0.511 seconds"
+        ],
+        [
+          "Frame rates compared",
+          "30, 60, 120, 240 and 480 frames per second"
+        ],
+        [
+          "Landing centre-of-mass drops",
+          "0, 2, 5, 8, 12 and 15 centimetres"
+        ],
+        [
+          "Realistic landing drop, base case",
+          "5 centimetres"
+        ],
+        [
+          "Toe-to-ankle horizontal distance",
+          "20 centimetres"
+        ]
+      ],
+      "source": "Author-declared invented composite inputs stated in the Approach section; no real jumper, phone or video was measured."
+    },
+    {
+      "caption": "Frame-convention bias for a true 32 centimetre jump, contact-to-contact counting.",
+      "rows": [
+        [
+          "Frame rate (fps)",
+          "Interval (ms)",
+          "Frames in flight",
+          "Height bias (cm)",
+          "Bias (%)"
+        ],
+        [
+          "30",
+          "33.33",
+          "15.3",
+          "4.31",
+          "13.5"
+        ],
+        [
+          "60",
+          "16.67",
+          "30.7",
+          "2.12",
+          "6.6"
+        ],
+        [
+          "120",
+          "8.33",
+          "61.3",
+          "1.05",
+          "3.3"
+        ],
+        [
+          "240",
+          "4.17",
+          "122.6",
+          "0.52",
+          "1.6"
+        ],
+        [
+          "480",
+          "2.08",
+          "245.2",
+          "0.26",
+          "0.8"
+        ]
+      ],
+      "source": "Author calculation from the declared invented composite inputs in the Approach section; mean excess of one frame interval."
+    },
+    {
+      "caption": "Landing-posture bias and combined bias for a true 32 centimetre jump.",
+      "rows": [
+        [
+          "Landing drop (cm)",
+          "Flight time (s)",
+          "Reported height (cm)",
+          "Posture bias (cm)",
+          "Combined bias at 240 fps (cm)"
+        ],
+        [
+          "0",
+          "0.511",
+          "32.00",
+          "0.00",
+          "0.52"
+        ],
+        [
+          "2",
+          "0.519",
+          "32.99",
+          "0.99",
+          "1.52"
+        ],
+        [
+          "5",
+          "0.530",
+          "34.45",
+          "2.45",
+          "3.00"
+        ],
+        [
+          "8",
+          "0.541",
+          "35.89",
+          "3.89",
+          "4.44"
+        ],
+        [
+          "12",
+          "0.555",
+          "37.76",
+          "5.76",
+          "6.33"
+        ],
+        [
+          "15",
+          "0.565",
+          "39.14",
+          "7.14",
+          "7.72"
+        ]
+      ],
+      "source": "Author calculation from the declared invented composite inputs in the Approach section; combined column adds one frame interval at 240 frames per second."
+    }
+  ],
+  "title": "Three Centimetres That Never Left the Ground: A Frame-Convention and Landing-Posture Audit of Slow-Motion Phone Jump Height"
+}
