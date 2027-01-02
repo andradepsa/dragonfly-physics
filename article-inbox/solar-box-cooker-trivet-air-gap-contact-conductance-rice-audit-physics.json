@@ -1,0 +1,263 @@
+{
+  "abstract": "Raising a rice pot on a trivet inside a foil solar box cooker is often defended as letting hot air circulate under the pot. The objective of this audit is to test that advice against placing the pot flat on the black absorber plate. The method is a declared invented composite two-node model with checkable heat balances for plate and pot. Absorbed solar power is 140 watts, split 78 watts to the plate and 62 watts to the pot surfaces. Contact and air paths give a plate-to-pot conductance of 7.2 watts per kelvin when flat. A 20 millimetre trivet air gap leaves only convection and radiation, about 0.9 watts per kelvin. Results show the flat pot reaching 95 degrees Celsius in 44.0 minutes in the base case. The raised pot needs 52.9 minutes, although its plate runs far hotter than the rice. That hotter plate also loses more heat, so the trivet case absorbs 444 kilojoules before the endpoint. The flat case absorbs 370 kilojoules and delivers higher average cooking power to the load. Sensitivity results show the penalty shrinking when the black lid absorbs most sunlight directly. The conclusion is that contact conductance, not air circulation alone, governs this backyard choice. This contribution offers a new framework for separating plate temperature from useful pot heating in solar cooking claims.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT102",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the cooker, pot and rice are a declared invented composite teaching scenario, and no real product was tested.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Incident power: P_in = 800 * 0.36 = 288 W; transmitted = 288 * 0.82 = 236 W; absorbed declared = 140 W",
+    "Load capacity: C_pot = 0.60 * 4186 + 0.30 * 1800 + 0.50 * 500 = 3302 J/K",
+    "Plate balance: C_plate dT_plate/dt = 78 - G (T_plate - T_pot) - 0.55 (T_plate - 30)",
+    "Pot balance: C_pot dT_pot/dt = 62 + G (T_plate - T_pot) - 0.55 (T_pot - 30)",
+    "Flat conductance: G_flat = G_contact + G_gap = 6.3 + 0.9 = 7.2 W/K",
+    "Trivet conductance: G_trivet = G_radiation + G_convection = 0.35 + 0.55 = 0.9 W/K",
+    "Radiative coefficient: h_rad = 4 * 0.8 * 5.67e-8 * 350^3 = 7.8 W/m2K; G_radiation = 7.8 * 0.045 = 0.35 W/K",
+    "Average cooking power: P_load = 3302 * 70 / t; flat 87.5 W at 44.0 min, trivet 72.8 W at 52.9 min"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "solar box cooker",
+    "trivet air gap",
+    "contact conductance",
+    "rice cooking",
+    "thermal resistance",
+    "natural convection"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:19:00Z",
+  "references": [
+    {
+      "authors": "Cuce, E.; Cuce, P. M.",
+      "database": "elsevier",
+      "source": "Applied Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "A comprehensive review on solar cookers",
+      "url": "https://doi.org/10.1016/j.apenergy.2012.09.002",
+      "year": 2013
+    },
+    {
+      "authors": "Purohit, I.",
+      "database": "taylor francis",
+      "source": "International Journal of Ambient Energy",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Design and thermal performance evaluation of a box-type solar cooker with non-tracking planar reflectors",
+      "url": "https://doi.org/10.1080/01430750.2007.9675026",
+      "year": 2007
+    },
+    {
+      "authors": "Funk, P. A.; Larson, D. L.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Parametric model of solar cooker performance",
+      "url": "https://doi.org/10.1016/s0038-092x(97)00074-1",
+      "year": 1998
+    },
+    {
+      "authors": "Mullick, S. C.; Kandpal, T. C.; Saxena, A. K.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Thermal test procedure for box-type solar cookers",
+      "url": "https://doi.org/10.1016/s0038-092x(87)80021-x",
+      "year": 1987
+    },
+    {
+      "authors": "Duffie, J. A.; Beckman, W. A.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Solar Engineering of Thermal Processes",
+      "url": "https://doi.org/10.1002/9781118671603",
+      "year": 2013
+    },
+    {
+      "authors": "Harmim, A.; Belhamel, M.; Boukar, M.; Amar, M.",
+      "database": "elsevier",
+      "source": "Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Experimental investigation of a box-type solar cooker with a finned absorber plate",
+      "url": "https://doi.org/10.1016/j.energy.2010.05.032",
+      "year": 2010
+    },
+    {
+      "authors": "Cooper, M. G.; Mikic, B. B.; Yovanovich, M. M.",
+      "database": "elsevier",
+      "source": "International Journal of Heat and Mass Transfer",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Thermal contact conductance",
+      "url": "https://doi.org/10.1016/0017-9310(69)90011-8",
+      "year": 1969
+    },
+    {
+      "authors": "Hollands, K. G. T.; Unny, T. E.; Raithby, G. D.; Konicek, L.",
+      "database": "asme",
+      "source": "Journal of Heat Transfer",
+      "source_site": "https://asmedigitalcollection.asme.org/",
+      "title": "Free Convective Heat Transfer Across Inclined Air Layers",
+      "url": "https://doi.org/10.1115/1.3450517",
+      "year": 1976
+    },
+    {
+      "authors": "Globe, S.; Dropkin, D.",
+      "database": "asme",
+      "source": "Journal of Heat Transfer",
+      "source_site": "https://asmedigitalcollection.asme.org/",
+      "title": "Natural-Convection Heat Transfer in Liquids Confined by Two Horizontal Plates and Heated From Below",
+      "url": "https://doi.org/10.1115/1.4008124",
+      "year": 1959
+    },
+    {
+      "authors": "El-Sebaii, A. A.; Ibrahim, A.",
+      "database": "elsevier",
+      "source": "Renewable Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Experimental testing of a box-type solar cooker using the standard procedure of cooking power",
+      "url": "https://doi.org/10.1016/j.renene.2005.01.007",
+      "year": 2005
+    },
+    {
+      "authors": "Vengadesan, E.; Senthil, R.",
+      "database": "elsevier",
+      "source": "Renewable Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Experimental investigation of the thermal performance of a box type solar cooker using a finned cooking vessel",
+      "url": "https://doi.org/10.1016/j.renene.2021.02.130",
+      "year": 2021
+    },
+    {
+      "authors": "Kumar Goyal, R.; Eswaramoorthy, M.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Theoretical and experimental analysis of box-type solar cooker with sensible heat storage",
+      "url": "https://doi.org/10.1016/j.solener.2023.112273",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A cardboard box lined with aluminium foil can cook rice in a sunny backyard. A glass or plastic cover traps warm air above a black absorber plate. A flap covered with foil throws extra sunlight through the opening. The arrangement is cheap, quiet and surprisingly capable at midday. Reviews of solar cookers describe box designs as slow but forgiving devices [1]. Their appeal lies in unattended cooking rather than speed. Rice suits that temperament because it tolerates a long, gentle climb. Yet small choices inside the box still decide whether lunch is ready on time. One such choice is where the pot should sit. Should its base rest flat on the absorber plate? Or should a wire trivet lift it into the hot air?\n\nThe trivet advice sounds plausible to many cooks. Hot air, they say, should circulate under the pot as well as around it. A raised pot also avoids scorching where the plate is hottest. Some builders add a rack simply to level a warped pot. Others copy the raised grate of a charcoal stove without thinking further. The problem is that a solar box is not a charcoal stove. In a stove, flame and embers sit below the grate. Heat arrives mainly through moving hot gas. In a box cooker, the black plate is itself a solar absorber. It collects a large share of the sunlight entering the cavity. Touching that plate may therefore be a feature, not a fault. Lifting the pot could cut the strongest heat path into the rice.\n\nThis article turns that kitchen disagreement into a measurable question. How much time does a trivet add or save for a declared pot of rice? How hot must the absorber plate become in each arrangement? Where does the extra absorbed energy go when cooking takes longer? The objective is an audit, not a universal rule for every cooker. A single composite scenario is declared in full and then stressed. Its numbers can be recomputed by any reader with a spreadsheet. That transparency matters more than pretending to test a real product. No brand is measured here and no meal is certified safe. The endpoint is a thermal marker, 95 degrees Celsius in the pot. Food safety, texture and taste would need separate evidence.\n\nPlanar reflectors make the question sharper rather than simpler. A foil flap raises the flux entering the aperture without tracking the sun [2]. Extra flux can land on the lid, the pot wall or the exposed plate. The destination of that flux decides who heats first. If the black lid drinks most of the light, the plate matters less. If the plate drinks most of it, contact with the plate matters greatly. A parametric view of cooker performance has long stressed such interactions [3]. Single-number claims about racks or trivets hide the split of absorption. They also hide the penalty of a hotter plate losing heat through the cover. This audit keeps those two effects in the same ledger.\n\nThe contribution is a new framework for a familiar claim. Plate temperature and pot temperature are tracked as separate nodes. A conductance links them, large for flat contact and small across an air gap. Solar input is split explicitly between plate and pot. Losses grow with the temperature of each node. The framework then asks a disciplined question. Does the hotter plate under a trivet compensate for the weaker link? In the base case, the answer is no. The flat pot reaches the endpoint in 44.0 minutes. The raised pot needs 52.9 minutes under identical sunlight. The difference is 8.9 minutes, about one fifth of the flat time. That gap is large enough to matter for a school or family lunch. It is also conditional, and the conditions are the real result.\n\nThree cautions frame everything that follows. First, the scenario is invented and composite, by declaration. Its geometry and coefficients are plausible teaching values, not measurements. Second, a lumped model cannot see hot spots on a pot base. Local scorching could still justify a rack in a particular kitchen. Third, contact quality varies with flatness, paint, dust and load. A badly warped pot may gain little from sitting flat. The sensitivity cases therefore vary conductance over a wide range. They also vary sunlight, losses, load size and the absorption split. Readers can locate their own cooker inside that map. The verdict travels only as far as those conditions allow.\n\nThe paper proceeds in a deliberate order. The next section builds the thermal background from established cooker research. It explains contact conductance, air-layer convection and radiation in plain terms. The Approach section then declares every input before any result appears. Development and Discussion reports the base case and the stress tests. Practical guidance follows from the numbers rather than preceding them. The Conclusion restates the audit verdict with its limits attached. Throughout, degrees are Celsius and powers are watts. Conductance is expressed in watts per kelvin, written W/K. A kelvin step equals a Celsius step for temperature differences. That convention keeps the arithmetic readable for students and builders alike.\n\nThe setting matters because box cookers serve people with little margin. A family may cook outdoors to save gas or firewood. A school may demonstrate sustainable thermal systems with one shared box. In both settings, the cooker is judged by a meal, not a graph. Rice that finishes after the lunch break has failed socially. Rice that finishes early can rest, covered, with little harm. Time therefore carries value beyond its thermal meaning. Reviews of the field repeatedly connect performance with adoption [1]. A device that disappoints twice is abandoned in a corner. Small placement errors can create exactly that disappointment. They cost nothing to fix once the mechanism is understood. That combination, high consequence and zero cost, justifies an audit. Parametric thinking is the right tool for such choices [3]. It asks which lever moves the outcome and by how much. Here the lever is a few centimetres of air under a pot."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A box cooker is an energy balance with a lid. Sunlight crosses the aperture, passes the glazing and strikes dark surfaces. Some energy reflects back out through the cover. Some warms the cavity air and the box walls. The useful part raises the temperature of food and water. Classic thermal test procedures formalised this accounting for box cookers [4]. They separated optical gain from heat loss with stagnation and load tests. Solar engineering texts treat the same balance for collectors in general [5]. A cooker differs from a water collector mainly in its load. The load sits inside the cavity and shades part of the absorber. That shading is the seed of the trivet question.\n\nThe absorber plate is not a passive floor. Its black surface converts sunlight into heat across the whole box bottom. Designers have even added fins to enlarge that conversion surface [6]. Fins help when heat must leave the plate into air or a vessel. They underline a simple point about this audit. Plate heat is valuable only when a path carries it to the food. A plate can glow with stored energy while the rice lags behind. Temperature alone is therefore a poor scoreboard. The scoreboard is energy delivered into the pot per minute. Any arrangement that strands heat in the plate must justify itself. It might still win by reducing losses elsewhere. The model must let that possibility compete fairly.\n\nContact conductance describes heat crossing a pressed interface. Two apparently flat solids touch only at scattered microscopic spots. Air pockets fill the remaining valleys between the surfaces. Heat squeezes through the spots and leaks across the pockets. The classic theory of thermal contact conductance models exactly this constriction [7]. Pressure, roughness, hardness and surface films all change the result. A heavy pot presses harder than an empty one. Paint and soot add thin resistive layers at the interface. A warped base touches on a ring instead of a disc. For those reasons, no single contact value fits every backyard cooker. The audit therefore treats flat conductance as a declared scenario value. Sensitivity cases then ask how poor contact must be before the trivet wins.\n\nRaising the pot replaces contact spots with an air layer. Heat then crosses by natural convection and by thermal radiation. Inclined and horizontal air layers have been studied for decades [8]. Their transfer depends on layer thickness and temperature difference. A thin gap can behave almost like still, conducting air. A thicker gap lets buoyant currents organise and carry more heat. The layer under a trivet is heated from below by the plate. That orientation is famously favourable to convection cells [9]. Even so, air remains a weak heat carrier beside metal contact. Radiation helps because both facing surfaces are dark and warm. At about 350 kelvin, radiative exchange is far from negligible. The audit combines both paths into one gap conductance. Its base value is 0.9 W/K for the declared pot footprint.\n\nRadiation deserves a separate estimate because cooks often forget it. A black surface near cooking temperature radiates strongly in the infrared. The linearised coefficient grows with the cube of absolute temperature. For emissivity 0.8 near 350 kelvin, it is about 7.8 W/m2K. Across a pot base of 0.045 square metres, that gives 0.35 W/K. Convection around the base and lower wall must supply the rest. The declared gap total of 0.9 W/K is therefore generous to the trivet. It credits the raised pot with lively air movement on all sides. A sheltered gap under a wide pot might transfer less. Conversely, a tall trivet in a deep box might transfer more. The sweep from 0.6 to 1.2 W/K covers that uncertainty. Even the generous end does not erase the base-case penalty.\n\nCooking power offers a fair yardstick for comparing arrangements. Standard procedures estimate power delivered to a water load over temperature intervals [10]. The spirit of that method is adopted here without claiming certification. Average power into the load is heat capacity times temperature rise, divided by time. It rewards arrangements that finish sooner with the same load. It also exposes a subtle trap in trivet advocacy. A hotter plate feels like stronger cooking when the box is opened. Yet the rice may be receiving less power through the weaker link. Meanwhile the hotter plate and cavity lose more energy through the glazing. Losses are the silent tax on every minute of delay. A fair audit must count both the weaker link and the larger tax.\n\nThe absorption split is the second decisive idea. Sunlight does not arrive labelled for plate or pot. Geometry decides the shares through shading, reflection and view factors. A wide black lid intercepts flux before it reaches the plate. Foil walls bounce additional rays onto the pot side. A small pot leaves most of the plate exposed to direct sun. The base case assigns 78 watts to the plate and 62 watts to the pot. That split reflects a medium pot on a larger black floor. Two extreme splits are tested later in the paper. When the pot absorbs 100 of 140 watts, the trivet penalty nearly vanishes. When the plate absorbs 110 watts, the penalty grows dramatically. The physics is intuitive once stated plainly. Contact matters most when the plate is the main collector.\n\nThermal resistance language ties these ideas together. Each path between nodes carries heat in proportion to temperature difference. A large conductance needs only a small difference to move useful power. A small conductance demands a large difference for the same power. That is why the trivet plate runs so much hotter than the rice. The temperature gap is not proof of better cooking. It is the toll charged by a resistive link. Flat contact charges a much smaller toll in the base case. The plate then stays closer to the pot temperature. Cooler cavity surfaces also lose less heat to the yard. Both effects favour the flat pot when the plate collects strongly. The rest of the paper quantifies how large those effects are.\n\nGeometry quietly sets the stage for those resistances. The pot footprint covers 0.045 of the 0.36 square metre aperture. Only about one eighth of the opening is directly shaded. The exposed plate ring around the pot is therefore large. Sunlight striking that ring must travel sideways or upward. Sideways conduction through a thin plate is slow and lossy. Upward transfer into cavity air is the trivet pathway. Flat contact short-circuits the journey at the pot base. Thermal test traditions recognised such internal paths only indirectly [4]. Collector theory likewise separates absorbed flux from useful gain [5]. The gap between absorption and usefulness is where this audit lives. Time constants sharpen the picture further. The plate capacity of 420 joules per kelvin is small. Coupled through 0.9 W/K, it responds in minutes. The load capacity of 3302 joules per kelvin responds far more slowly. A fast plate and a slow pot guarantee a visible temperature gap. That gap is a symptom of mismatched capacities and weak coupling."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite model, built for audit rather than measurement. Its purpose is to compare two pot placements under identical conditions. Every input is stated before results are reported. A reader who dislikes an input can change it and rerun the logic. That reproducibility is the point of the exercise. The box aperture measures 0.60 by 0.60 metres. Its area is therefore 0.36 square metres. Midday irradiance on the aperture is set at 800 W/m2. Incident solar power is thus 288 watts before any loss. Glazing transmittance is declared as 0.82. About 236 watts enter the cavity in optical terms. Absorbed power retained as heat is set at 140 watts. The remainder leaves by reflection, re-radiation and wall losses. Those pathways are lumped rather than traced ray by ray.\n\nThe pot is a blackened cylinder of 0.24 metres diameter. Its base area is 0.045 square metres. It holds 0.60 kilograms of water and 0.30 kilograms of dry rice. The steel pot itself has a mass of 0.50 kilograms. Water contributes 2512 joules per kelvin of heat capacity. Rice contributes about 540 joules per kelvin at the declared specific heat. The pot metal adds roughly 250 joules per kelvin. Total load capacity is 3302 joules per kelvin. Heating that load from 25 to 95 degrees stores 231 kilojoules. The absorber plate and its backing store 420 joules per kelvin. That plate capacity is small beside the load, as in real thin plates. Finned vessels show the opposite design lever, namely more harvesting surface [11]. Sensible storage studies show how added mass would change the story [12]. Here the plate is deliberately not a storage block. It is a collector that must hand its heat onward.\n\nTwo nodes carry the whole thermal story. The plate node receives 78 watts of absorbed sunlight. The pot node receives 62 watts on lid and wall. Each node loses heat to 30 degree ambient air. The loss coefficient is 0.55 W/K for each node. Total loss conductance is therefore 1.1 W/K. That value represents glazing, walls and edge leakage together. It is neither a laboratory optimum nor a leaky worst case. Wind and poor sealing are tested by scaling it upward. Better insulation is tested by scaling it downward. Ambient temperature is held constant during each run. Passing clouds are excluded from the base case. Irradiance steps instead represent steadier bright or dull periods. This simplification keeps cause and effect legible.\n\nThe link between nodes is the experimental variable. Flat placement gives a total conductance of 7.2 W/K. That total combines 6.3 W/K of effective contact with 0.9 W/K of air and radiation. Spread over the pot footprint, contact equals about 139 W/m2K. That is modest for metal interfaces and allows for paint and warping. Trivet placement removes the contact path entirely. Only the 0.9 W/K air-and-radiation path remains. The trivet height is declared as 20 millimetres. Wire conduction through its legs is neglected as tiny. Both arrangements start with plate and pot at 25 degrees. The endpoint is the pot reaching 95 degrees. Time, plate temperature and cumulative energy are recorded. Average cooking power follows the spirit of standard load tests [10].\n\nIntegration proceeds in small explicit time steps. At each step, node temperatures update from their heat balances. The step is half a second, far below any thermal time constant. Halving the step changes reported times by less than a tenth of a minute. Energy closure is checked for every reported run. Absorbed energy must equal stored energy plus cumulative losses. The base cases close within rounding, as the tables show. Selection criteria for sensitivity cases were fixed in advance. Conductance, absorption split, irradiance, losses and load size each vary alone. One factor changes at a time from the base case. That discipline prevents cherry-picked combinations. Comparison is always against the same endpoint and start. The analysis therefore isolates mechanisms rather than stacking advantages.\n\nRecent vessel research informs what this model leaves out. Finned cooking vessels enlarge the surface that harvests cavity heat [11]. A finned pot on a trivet could recover part of the contact penalty. Its fins would raise the air-side conductance beyond 0.9 W/K. The present audit studies a plain pot, so fins are a design response. Likewise, a black lid that absorbs most flux changes the verdict. The absorption-split cases mark where that response succeeds. Evaporation is excluded because the lid stays closed until the endpoint. Boiling is excluded because the endpoint sits below 100 degrees. Rice swelling and water uptake do not change total heat capacity much. Their internal redistribution is slower than the lumped model admits. Those omissions are declared limits, not hidden assumptions. They affect absolute times more than the placement comparison.\n\nA physical test could challenge this audit directly. Two identical cookers would run side by side under logged irradiance. One pot would sit flat and the other on a 20 millimetre trivet. Thermocouples would record plate, pot base and rice temperatures. Positions would swap on the next clear day to cancel box differences. Water-only loads would come before rice to simplify capacity. The decisive traces would be pot temperature and plate-minus-pot gap. This paper predicts a wide gap for the trivet and a narrow one when flat. It also predicts the flat pot finishing first when the plate is exposed. A contrary result would point to weaker contact or stronger gap transfer. Either finding would refine the conductance values used here. Until such data exist, the model stands as a transparent estimate. Its assumptions are visible enough to argue with productively.\n\nParameter provenance deserves one explicit paragraph. Geometry, masses and temperatures are declared scenario choices. Specific heats are standard teaching values for water, rice and steel. Optical values are rounded midday figures for foil and glazing. Conductances are the most uncertain inputs in the model. Contact conductance especially resists universal tables [7]. That is why the sweep spans 0.6 to 12 W/K. A critic who trusts different values can read off a different row. The conclusion changes only where the sweep says it changes. Reproducibility follows from the stated balances and step size. Any spreadsheet can integrate two nodes over a few thousand steps. Cooking-power arithmetic then checks the result independently [10]. Finned-vessel results remind readers that surfaces can be redesigned [11]. The audit holds the vessel plain so placement stands alone. Uncertainty is thus mapped rather than wished away."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base case gives a clear and somewhat unfashionable result. The flat pot reaches 95 degrees in 44.0 minutes. The trivet pot needs 52.9 minutes for the same climb. Identical sunlight, load and losses separate the two runs. Only the plate-to-pot conductance changes between them. Average power into the load is 87.5 watts when flat. On the trivet it falls to 72.8 watts. Per square metre of aperture, those figures are 243 and 202 W/m2. The trivet therefore wastes about one sixth of the useful delivery rate. A cook watching only the plate would draw the opposite conclusion. At the endpoint, the trivet plate stands at 121.2 degrees. The flat plate stands at 99.5 degrees, barely above the rice. Heat stranded in metal looks impressive and cooks nothing.\n\nThe temperature gap tells the mechanism in one number. Fifteen minutes in, the trivet plate leads the pot by 39.6 degrees. The flat plate leads by only 6.8 degrees at that moment. After thirty minutes, the gaps are 34.3 and 5.5 degrees. The raised pot is not surrounded by uniformly hotter air in a helpful way. It is separated from the collector by a resistive air layer. That layer demands a large temperature difference to pass heat. Radiation and convection do carry energy across it [8][9]. They simply carry less than contact would at the same difference. Meanwhile the pot lid keeps absorbing its direct 62 watts. That direct share is why the trivet pot still cooks respectably. Remove it, and the penalty would be far worse. The plate-absorption case below proves that point numerically.\n\nEnergy accounting shows where the extra minutes go. The flat run absorbs 370 kilojoules before the endpoint. Of that total, 262 kilojoules remain stored in plate and load. Cumulative losses take the other 108 kilojoules. The trivet run absorbs 444 kilojoules over its longer climb. Stored energy is 272 kilojoules, slightly higher because the plate is hotter. Losses swell to 173 kilojoules, a rise of 65 kilojoules. The trivet thus burns an extra 74 kilojoules of sunlight. Almost all of that extra energy leaks through glazing and walls. None of it makes the rice hotter at the endpoint. This is the silent tax described in the background section. Delay and loss feed each other in a solar box. A slower arrangement must collect more energy to finish. Collecting more takes more time, which loses still more. Contact breaks that loop by finishing sooner at cooler surfaces.\n\nConductance sweeps reveal diminishing returns to better contact. At 0.6 W/K, the endpoint takes 56.6 minutes. At the trivet base of 0.9 W/K, it takes 52.9 minutes. Improving the gap path to 1.2 W/K saves only 2.1 minutes. A mediocre contact of 2.0 W/K finishes in 47.8 minutes. At 3.5 W/K, the time falls to 45.7 minutes. The declared flat value of 7.2 W/K gives 44.0 minutes. Even 12 W/K would save only 0.6 minutes more. The lesson is practical rather than perfectionist. A pot need not achieve laboratory contact to beat a trivet. It needs a conductance a few times the air-gap value. Ordinary flatness and the weight of water probably supply that. Contact theory explains why pressure and surface films still matter [7]. Dust, thick paint or a rocking base can erode the advantage. Cleaning the plate and pot base is therefore thermal maintenance.\n\nThe absorption split can overturn the verdict, and honestly so. Suppose the black lid and wall absorb 100 of the 140 watts. The plate then receives only 40 watts. Flat placement finishes in 42.6 minutes in that world. The trivet finishes in 43.6 minutes, just one minute behind. Contact adds little when the pot is its own collector. A wide, dark, well-exposed lid moves a cooker toward that world. Foil walls that throw rays onto the pot help as well [2]. Now reverse the split, with 110 watts on the plate. Flat placement still finishes in 45.3 minutes. The trivet stretches to 64.0 minutes, a penalty of nearly nineteen. A small pot on a large black floor lives in that world. So does a shiny lid that reflects flux onto the plate. Advice about trivets is meaningless without this context. The first diagnostic question is always where sunlight lands.\n\nSunlight strength scales the penalty without removing it. At 105 absorbed watts, flat and trivet times are 69.7 and 83.6 minutes. The absolute penalty grows to 13.9 minutes on a duller day. At 175 absorbed watts, the times are 32.6 and 39.4 minutes. The penalty shrinks to 6.8 minutes under stronger sun. Relative penalties stay near one fifth in both cases. Families cooking near a deadline feel the absolute minutes. A school lunch period does not stretch for weak conductance. Reflector flaps that raise absorbed power help every arrangement [1][2]. They do not make placement irrelevant. Better optics and better contact are complements, not substitutes. Each watt collected still needs a path into the rice. The cheapest watt is the one not lost through delay.\n\nLosses decide whether the endpoint is reachable at all. Halving total loss conductance shortens times to 36.3 and 41.6 minutes. The trivet penalty narrows to 5.3 minutes in a tight box. Raising losses by half stretches times to 59.7 and 76.2 minutes. The penalty widens to 16.5 minutes in a leaky or windy box. Doubling losses makes 95 degrees unreachable in either arrangement. Equilibrium pot temperatures settle near 93 degrees when flat. On the trivet they settle near 91 degrees. Wind protection and glazing quality therefore outrank placement. A trivet cannot rescue a box that leaks heat too fast. Nor can contact rescue it, though contact gets closer. Builders should seal gaps and shelter the box first. Placement tuning comes after the loss budget is sane. That ordering is a useful guard against gadget thinking.\n\nLoad size changes the clock more than the conclusion. Halving the load capacity gives times of 24.4 and 28.7 minutes. Doubling it gives 83.4 and 101.2 minutes. The trivet penalty grows from 4.3 to 17.8 minutes across that range. Large family pots therefore have the most to lose from a rack. Their weight also presses the base into better contact when flat. That pressure effect is real but excluded from the model [7]. Including it would widen the flat advantage for heavy loads. Small single portions forgive almost any placement. Their cooking finishes before losses accumulate much tax. Cold starts and hot afternoons shift both times together. Starting at 15 degrees gives 48.3 minutes flat and 57.7 raised. Ambient air at 38 degrees gives 40.4 and 48.5 minutes. Weather moves the schedule; placement moves the ranking.\n\nWhen, then, is a trivet the right choice? Three situations survive this audit. First, a pot whose lid absorbs most sunlight loses little on a rack. Second, local scorching may justify lifting a pot despite slower heating. A lumped model cannot see a fierce hot spot under one side. Third, a warped pot that rocks on the plate may contact almost nowhere. Its flat conductance could fall toward gap values anyway. A rack at least stabilises it and evens the air path. Outside those cases, flat placement is the better default. The plate was blackened to collect heat for the pot. Letting the pot touch it completes the design. Finned plates and finned vessels attack the same bottleneck differently [6][11]. They enlarge the surface that hands heat to air or metal. A plain pot on a plain plate should simply make contact.\n\nDesign responses follow directly from the mechanism. Keep the absorber plate flat, dark and clean. Choose a pot with a flat, dark, unwarped base. Make the lid dark and wide enough to intercept reflected flux. Seal the glazing and shelter the box from wind. If a rack is needed for stability, keep it low and sparse. Thin wires shadow less plate and block less air movement. A contact ring could combine stability with a conduction path. Such a ring would need testing before any claim is made. Storage mass is a separate strategy with its own literature [12]. It trades slower warm-up for cooking after clouds or sunset. Nothing in this audit argues against storage on those terms. The argument is narrower and stronger for being narrow. Do not insert an air gap between collector and load without a reason.\n\nLimits bound every number reported above. The model is lumped, so internal rice gradients are invisible. Evaporation, boiling and lid lifting are excluded by design. Loss coefficients are linear, while real radiation losses curve upward. Contact conductance is declared, not measured for any real pot. Absorption split is declared, not traced from foil geometry. Absolute times could shift by many minutes in a real backyard. The ranking is more robust than the clock times. It survives wide sweeps of conductance, sunlight and load. It weakens exactly where physics says it should weaken. That pattern is the signature of a mechanism, not a coincidence. A side-by-side field test remains the proper next evidence. Until then, builders have a reasoned default and its exceptions. Flat first, trivet for a stated cause, and measure the gap."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This audit asked whether a trivet helps a rice pot in a foil solar box cooker. The objective was to separate plate temperature from useful pot heating. The method was a declared two-node model with identical sunlight for both placements. Flat contact gave a plate-to-pot conductance of 7.2 W/K. A 20 millimetre air gap on a trivet gave only 0.9 W/K. Results show the flat pot reaching 95 degrees in 44.0 minutes. The raised pot needed 52.9 minutes and absorbed far more energy. Its plate ran hotter, at 121.2 degrees, while the rice lagged behind. Extra losses through glazing and walls consumed the difference. Average cooking power favoured flat placement, 87.5 watts against 72.8 watts. A hotter plate, by itself, proved to be a misleading scoreboard [1][10].\n\nThe conclusion is conditional, and the conditions are explicit. Contact conductance governs the choice when the plate collects most sunlight. Finned absorber research points at the same handover bottleneck [6]. Contact theory explains why flatness, pressure and clean surfaces matter [7]. When the black lid absorbs most flux, the trivet penalty nearly vanishes. When the plate absorbs most flux, the penalty approaches nineteen minutes. Leaky boxes and wind widen the penalty and can block the endpoint entirely. Heavy loads lose the most minutes on a rack. Small portions forgive either placement. Scorching, rocking pots and lid-dominated absorption remain valid trivet reasons. Outside those exceptions, the pot belongs flat on the plate. That default completes the collector design instead of interrupting it.\n\nThis contribution offers a new framework for everyday solar cooking claims. It replaces slogans about circulating air with a conductance and a ledger. Plate temperature, pot temperature, absorbed energy and losses stay separate. Each can be measured, disputed and improved in a real cooker. The framework also tells experimenters what to record first. Log irradiance, plate temperature, pot temperature and finishing time. Swap placements between twin boxes on successive clear days. Report the plate-minus-pot gap alongside any cooking claim. A wide gap with slow rice indicts the link, not the sun. A narrow gap with slow rice indicts optics or losses instead. That diagnostic separation is the lasting value of the audit. Builders who use it will argue about mechanisms rather than folklore. Their rice, flat on a clean black plate, should be ready sooner.\n\nPractical guidance can now be stated without exaggeration. Put the pot flat on a clean, dark, level absorber plate. Keep its base flat, dark and free of thick soot. Shelter the box, seal the glazing and aim the foil flap well. Those steps protect both collected power and contact conductance. Reach for a trivet only with a named reason. Scorching, rocking and lid-dominated absorption are the surviving reasons. A low, sparse rack limits the penalty when one is unavoidable. Reflectors raise input for every arrangement and remain worthwhile [2]. Storage mass answers a different problem, cooking through cloud [12]. Neither accessory excuses an unexplained air gap under the pot. The audit verdict is therefore simple to carry into a backyard. Collector and load should touch unless physics argues otherwise. When they touch, rice heats sooner, losses fall and lunch arrives on time."
+    }
+  ],
+  "slug": "solar-box-cooker-trivet-air-gap-contact-conductance-rice-audit-physics",
+  "tables": [
+    {
+      "caption": "Base case account for the declared foil solar box cooker, flat pot against trivet pot.",
+      "rows": [
+        [
+          "Case",
+          "Conductance (W/K)",
+          "Time to 95 C (min)",
+          "Plate at endpoint (C)",
+          "Absorbed (kJ)",
+          "Losses (kJ)"
+        ],
+        [
+          "Pot flat on plate",
+          "7.2",
+          "44.0",
+          "99.5",
+          "370",
+          "108"
+        ],
+        [
+          "Pot on 20 mm trivet",
+          "0.9",
+          "52.9",
+          "121.2",
+          "444",
+          "173"
+        ],
+        [
+          "Difference, trivet minus flat",
+          "-6.3",
+          "+8.9",
+          "+21.7",
+          "+74",
+          "+65"
+        ]
+      ],
+      "source": "Computed from absorbed power 140 W split 78 W plate and 62 W pot, load capacity 3302 J/K, plate capacity 420 J/K, loss coefficients 0.55 W/K per node, ambient 30 C, start 25 C, endpoint 95 C."
+    },
+    {
+      "caption": "Sensitivity of time to 95 C, one change at a time from the declared base case.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Values tested",
+          "Flat time (min)",
+          "Trivet time (min)",
+          "Reading"
+        ],
+        [
+          "Gap or contact conductance (W/K)",
+          "0.6 / 0.9 / 1.2 / 2.0 / 3.5 / 7.2",
+          "44.0 at 7.2",
+          "56.6 / 52.9 / 50.8 at gap values",
+          "Contact returns diminish above 3.5"
+        ],
+        [
+          "Absorption split plate/pot (W)",
+          "110/30, 78/62, 40/100",
+          "45.3 / 44.0 / 42.6",
+          "64.0 / 52.9 / 43.6",
+          "Lid absorption erases the penalty"
+        ],
+        [
+          "Absorbed power (W)",
+          "105 / 140 / 175",
+          "69.7 / 44.0 / 32.6",
+          "83.6 / 52.9 / 39.4",
+          "Duller sun widens absolute penalty"
+        ],
+        [
+          "Loss conductance scale",
+          "0.5 / 1.0 / 1.5 / 2.0",
+          "36.3 / 44.0 / 59.7 / unreachable",
+          "41.6 / 52.9 / 76.2 / unreachable",
+          "Sealing and shelter outrank placement"
+        ],
+        [
+          "Load capacity (J/K)",
+          "1651 / 3302 / 6604",
+          "24.4 / 44.0 / 83.4",
+          "28.7 / 52.9 / 101.2",
+          "Heavy pots lose most on a rack"
+        ]
+      ],
+      "source": "Computed with the two-node model of the Approach section; each row changes one input group and keeps the 25 C start, 30 C ambient and 95 C endpoint."
+    }
+  ],
+  "title": "Raised on a Trivet or Flat on the Plate: Contact Conductance and Air-Gap Losses in a Foil Solar Box Cooker Cooking Rice"
+}
