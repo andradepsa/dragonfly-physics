@@ -1,0 +1,367 @@
+{
+  "abstract": "The objective of this article is to audit how turbidity, lamp ageing, sleeve fouling and flow erode the ultraviolet dose margin of a small well-water disinfection unit. The method is a declared invented composite calculation with a two-litre chamber, five-centimetre optical path, Beer-Lambert attenuation, a hydraulic effectiveness factor and a forty millijoule per square centimetre benchmark. The result is that the base case at six litres per minute delivers an effective dose of forty-one units, a margin ratio of only one point zero two, while turbidity, ageing or fouling alone each push performance below benchmark and combined degradation leaves twenty-one point eight units. Restricting flow to five litres per minute, or prefiltration with sleeve cleaning, restores a margin near one point two zero. No real well or lamp was measured, and no organism-specific log reduction is claimed. The conclusion is that small ultraviolet systems should be commissioned and maintained against a declared dose margin under realistic degradation, never against best-day nominal dose alone.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT103",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the pre-test and quality verification before delivery.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every dose, margin and energy value is fully derived in the text, tables and equations from the declared invented composite inputs, so the audit can be recomputed without additional data.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the well, lamp and water states are a declared invented composite model stated in the Approach section, and no real water was treated or tested.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a Creative Commons Attribution 4.0 International (CC BY 4.0) license."
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Photon energy at 254 nm: E = h c / lambda = 7.82 x 10^-19 J = 4.88 eV",
+    "Absorption coefficient: a = -ln(UVT), with UVT per centimetre; base a = -ln(0.92) = 0.0834 per cm",
+    "Path-averaged intensity factor: f = (1 - exp(-a L)) / (a L), with L = 5 cm; base f = 0.818",
+    "Average intensity: I = I0 x f x ageing x sleeve = 4.2 x 0.818 x 0.85 x 0.90 = 2.63 mW per square cm",
+    "Mean residence time: t = V / Q = 2.0 L / 6 L per min = 20 s in the base case",
+    "Nominal dose: D_nominal = I x t = 2.63 x 20 = 52.5 mJ per square cm",
+    "Effective dose: D_effective = 0.78 x D_nominal = 41.0 mJ per square cm in the base case",
+    "Margin ratio: M = D_effective / 40 = 41.0 / 40 = 1.02 in the base case",
+    "Maximum defensible flow: Q_max = Q x M = 6 x 1.02 = 6.2 L per min in the base case",
+    "Electrical energy per litre: e = P / (60 Q) = 16 / 360 = 0.044 Wh per litre at 6 L per min"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "ultraviolet disinfection",
+    "well water",
+    "UV transmittance",
+    "turbidity",
+    "lamp ageing",
+    "dose margin"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:52:05Z",
+  "references": [
+    {
+      "authors": "Lawryshyn, Y.; Cairns, B.",
+      "database": "crossref",
+      "source": "Water Supply",
+      "source_site": "https://doi.org/",
+      "title": "UV disinfection of water: the need for UV reactor validation",
+      "url": "https://doi.org/10.2166/ws.2003.0075",
+      "year": 2003
+    },
+    {
+      "authors": "Masjoudi, M.; Mohseni, M.; Bolton, J. R.",
+      "database": "europe pmc",
+      "source": "Journal of Research of the National Institute of Standards and Technology",
+      "source_site": "https://doi.org/",
+      "title": "Sensitivity of Bacteria, Protozoa, Viruses, and Other Microorganisms to Ultraviolet Radiation",
+      "url": "https://doi.org/10.6028/jres.126.021",
+      "year": 2021
+    },
+    {
+      "authors": "Elijah, B. C.; Ahmad, A.; Li, Y.; Plazas-Tuttle, J.; Rowles, L. S.",
+      "database": "europe pmc",
+      "source": "ACS Environmental Au",
+      "source_site": "https://doi.org/",
+      "title": "Assessing the Relative Sustainability of Point-of-Use Water Disinfection Technologies for Off-Grid Communities",
+      "url": "https://doi.org/10.1021/acsenvironau.4c00017",
+      "year": 2024
+    },
+    {
+      "authors": "Sun, W.; Ao, X.; Lu, D.; Zhang, Y.; Xue, Y.; He, S.; Zhang, X.; Mao, T.",
+      "database": "europe pmc",
+      "source": "Water Research X",
+      "source_site": "https://doi.org/",
+      "title": "Ultraviolet technology application in urban water supply and wastewater treatment in China: Issues, challenges and future directions",
+      "url": "https://doi.org/10.1016/j.wroa.2024.100225",
+      "year": 2024
+    },
+    {
+      "authors": "Sommer, R.; Cabaj, A.; Pribil, W.; Haider, T.",
+      "database": "crossref",
+      "source": "Water Science and Technology",
+      "source_site": "https://doi.org/",
+      "title": "Influence of lamp intensity and water transmittance on the UV disinfection of water",
+      "url": "https://doi.org/10.2166/wst.1997.0719",
+      "year": 1997
+    },
+    {
+      "authors": "Farrell, C.; Hassard, F.; Jefferson, B.; Leziart, T.; Nocker, A.; Jarvis, P.",
+      "database": "europe pmc",
+      "source": "Science of the Total Environment",
+      "source_site": "https://doi.org/",
+      "title": "Turbidity composition and the relationship with microbial attachment and UV inactivation efficacy",
+      "url": "https://doi.org/10.1016/j.scitotenv.2017.12.173",
+      "year": 2018
+    },
+    {
+      "authors": "Chahal, C.; van den Akker, B.; Young, F.; Franco, C.; Blackbeard, J.; Monis, P.",
+      "database": "europe pmc",
+      "source": "Advances in Applied Microbiology",
+      "source_site": "https://doi.org/",
+      "title": "Pathogen and Particle Associations in Wastewater: Significance and Implications for Treatment and Disinfection Processes",
+      "url": "https://doi.org/10.1016/bs.aambs.2016.08.001",
+      "year": 2016
+    },
+    {
+      "authors": "Wait, I.; Johnston, C.; Blatchley, E.",
+      "database": "crossref",
+      "source": "Water Research",
+      "source_site": "https://doi.org/",
+      "title": "The influence of oxidation reduction potential and water treatment processes on quartz lamp sleeve fouling in ultraviolet disinfection reactors",
+      "url": "https://doi.org/10.1016/j.watres.2007.02.057",
+      "year": 2007
+    },
+    {
+      "authors": "Mamane-Gravetz, H.; Linden, K.",
+      "database": "crossref",
+      "source": "Water Research",
+      "source_site": "https://doi.org/",
+      "title": "UV disinfection of indigenous aerobic spores: implications for UV reactor validation in unfiltered waters",
+      "url": "https://doi.org/10.1016/j.watres.2004.03.035",
+      "year": 2004
+    },
+    {
+      "authors": "Adhikari, A.; Parraga Estrada, K. J.; Chhetri, V. S.; Janes, M.; Fontenot, K.; Beaulieu, J. C.",
+      "database": "europe pmc",
+      "source": "Food Science & Nutrition",
+      "source_site": "https://doi.org/",
+      "title": "Evaluation of ultraviolet (UV-C) light treatment for microbial inactivation in agricultural waters with different levels of turbidity",
+      "url": "https://doi.org/10.1002/fsn3.1412",
+      "year": 2020
+    },
+    {
+      "authors": "Sheriff, M.; Gehr, M.",
+      "database": "crossref",
+      "source": "Water Quality Research Journal",
+      "source_site": "https://doi.org/",
+      "title": "Laboratory Investigation of Inorganic Fouling of Low Pressure UV Disinfection Lamps",
+      "url": "https://doi.org/10.2166/wqrj.2001.005",
+      "year": 2001
+    },
+    {
+      "authors": "Jarvis, P.; Autin, O.; Goslan, E.; Hassard, F.",
+      "database": "crossref",
+      "source": "Water",
+      "source_site": "https://doi.org/",
+      "title": "Application of Ultraviolet Light-Emitting Diodes (UV-LED) to Full-Scale Drinking-Water Disinfection",
+      "url": "https://doi.org/10.3390/w11091894",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A small ultraviolet unit beside a rural well promises a simple bargain. Water passes a glowing lamp, invisible radiation damages microbial DNA, and the tap delivers safer water. No chlorine taste remains, no chemical dosing pump needs refilling, and the device looks almost maintenance free. That appearance is precisely where the physics becomes less forgiving. The delivered dose depends on flow, water clarity, lamp output and sleeve condition at the same moment. A unit that passes on a clear day with a new lamp may quietly fail later. Reactor validation research has long warned that nameplate claims need testing under stated conditions [1].\n\nThe problem is sharpest where well water changes with rain, pumping and season. A storm can carry fine sediment into a shallow well or disturb deposits in a storage tank. The water may still look acceptable in a glass while absorbing much more ultraviolet light. Turbidity also shelters particle-associated microorganisms from direct exposure. Meanwhile the lamp ages, mineral scale clouds its quartz sleeve, and users open the tap wider. Each change looks modest when considered alone. Multiplied together, they can remove half the effective dose without any visible alarm. Sensitivity to ultraviolet radiation also varies strongly among bacteria, protozoa and viruses [2].\n\nPoint-of-use treatment matters most where centralised supply and routine laboratory control are absent. Reviews of off-grid disinfection therefore weigh reliability and maintenance beside nominal efficacy [3]. Ultraviolet systems are attractive because they act quickly and add no disinfectant chemical to water. They also leave no residual protection inside a household tank or a long pipe. Safe storage, clean containers and periodic cleaning remain part of the treatment chain. Broader reviews of ultraviolet technology likewise stress operation and monitoring, not lamps alone [4]. A dose-margin audit is thus a practical safety tool, not an academic ornament.\n\nThis article asks a narrow question with direct operational consequences. How much margin remains above a declared dose benchmark when turbidity, lamp ageing, sleeve fouling and flow vary together? The setting is a declared invented composite rural well system, not a measured installation. Its numbers are chosen to be transparent, recomputable and close to a plausible small unit. The contribution is a novel margin framework that separates nominal dose from effective dose. It treats hydraulic short-circuiting as an explicit loss instead of hiding it inside optimism. It then converts each degradation scenario into a maximum defensible flow.\n\nThe central result can be stated before the detailed calculation. At six litres per minute, the base case reaches only about forty-one millijoules per square centimetre. That is barely above the declared forty-unit benchmark used throughout this audit. The nominal calculation, before hydraulic correction, gives a reassuring fifty-two point five units. Any single serious degradation examined here pushes the effective dose below the benchmark. Turbid water, an aged lamp or a fouled sleeve each suffices on its own. Combined degradation leaves little more than half the benchmark at the same flow.\n\nTwo remedies recover margin without replacing the whole system. Restricting flow to five litres per minute raises the base effective dose to forty-nine units. Prefiltration plus sleeve cleaning raises it to about forty-eight units at six litres. Neither remedy is magic, and neither excuses microbiological testing of a real supply. Their value is that they act on different factors in the dose product. One buys exposure time, while the other restores photons reaching the water. The audit makes that trade-off visible in numbers a caretaker can discuss [1][3].\n\nA rural well adds variability that a municipal treatment plant is designed to suppress. Pumping can draw down the water level and stir fine material near the intake. Heavy rain can change recharge pathways within hours rather than weeks. Iron bacteria and mineral deposits can develop slowly inside pipes and tanks. A household may also share the tap with neighbours during a dry spell. Demand then rises exactly when water quality is least predictable. Designing for the average day therefore misstates the duty placed on the lamp [3][4].\n\nThe dose-margin viewpoint also changes what counts as useful monitoring. A simple indicator light proves only that electrical power reaches the lamp. It says nothing about transmittance, sleeve deposits or excessive flow. A flow restrictor, an hours counter and a cleaning log each guard one multiplier. Periodic transmittance measurement, where available, guards another. None of these measures requires a full laboratory beside the well. Together they convert invisible degradation into scheduled, affordable actions. That practicality is why margin accounting suits small systems especially well [1][3].\n\nThe article proceeds from physical principles to a declared calculation and then to operating rules. Theoretical Background explains fluence, attenuation, residence time and multiplicative losses. Approach states every invented input, the selection criteria and the comparison protocol. Development and Discussion reports flow and degradation scenarios, checks limiting cases and examines failure modes. Conclusion reduces the findings to maintenance triggers and a defensible flow rule. Throughout, the benchmark is an audit reference, never a guarantee of safe drinking water. Real systems require validated equipment, water-quality testing and compliance with local health guidance [2][4]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Ultraviolet disinfection is governed first by fluence, often called dose in water-treatment practice. Fluence is radiant energy delivered per unit area, commonly expressed in millijoules per square centimetre. One millijoule per square centimetre equals ten joules per square metre. For a steady average intensity, fluence equals intensity multiplied by exposure time. Intensity in milliwatts per square centimetre multiplied by seconds gives millijoules per square centimetre directly. This simple product hides the hard part, which is knowing the intensity actually experienced. Validation studies exist because geometry and flow make that average nontrivial [1].\n\nThe germicidal action of short-wave ultraviolet radiation is primarily photochemical. A photon at two hundred and fifty-four nanometres carries about four point eight eight electronvolts. That energy can drive formation of pyrimidine dimers and other lesions in nucleic acids. Damaged organisms may remain physically present yet lose the ability to replicate. Different organisms repair damage with different success, and shielding changes the received fluence. Compiled sensitivity data therefore span wide dose ranges across microbial groups [2]. A single benchmark cannot summarise every pathogen, life stage or water matrix.\n\nWater itself attenuates the radiation before it reaches organisms away from the lamp. The Beer-Lambert relation describes intensity falling exponentially with absorption coefficient and path length. Ultraviolet transmittance, usually reported for a one-centimetre path, summarises that attenuation. Clear groundwater may transmit most incident radiation across each centimetre. Dissolved organic matter, iron, colour and suspended particles all reduce transmittance. Classic experiments showed that lamp intensity and water transmittance jointly control disinfection outcome [5]. Reporting turbidity alone is insufficient, because equal turbidity can absorb ultraviolet light differently.\n\nA path-averaged intensity is more honest than the intensity at the quartz sleeve. Organisms near the lamp receive a strong field, while those near the chamber wall receive less. Mixing moves organisms between bright and dim regions during their passage. Perfect mixing would let each organism sample the spatial average over time. Poor mixing leaves some streamlines in dim regions for most of the journey. The audit therefore averages intensity across a declared five-centimetre optical path. It then applies a separate hydraulic effectiveness factor for imperfect residence behaviour [1][5].\n\nTurbidity harms disinfection through two distinct mechanisms that should not be merged. First, suspended matter absorbs and scatters photons, lowering the average intensity in water. Second, microorganisms attached to or embedded within particles receive local shielding. The second mechanism can protect a small fraction even when bulk calculations look adequate. Research on turbidity composition links particle character and microbial attachment to inactivation efficacy [6]. Particle association is likewise recognised as a significant complication for disinfection processes [7]. Prefiltration thus improves both photon delivery and the exposure of previously sheltered organisms.\n\nResidence time supplies the other half of the fluence product. Mean residence time equals chamber volume divided by volumetric flow rate. Doubling flow halves mean exposure time if intensity remains unchanged. Real chambers also have a residence-time distribution rather than one common travel time. Some water short-circuits from inlet to outlet, while some recirculates in quiet corners. The fastest fraction matters disproportionately, because it receives the smallest dose. Reactor validation and biodosimetry were developed to capture exactly this distribution effect [1]. A declared hydraulic factor is a simplified stand-in for that measured distribution.\n\nLamp output is not a permanent property printed on the carton. Low-pressure mercury lamps lose ultraviolet output as electrodes and phosphor-free envelopes age. Output also depends on temperature, ballast behaviour, switching frequency and operating hours. A lamp can still glow visibly while its germicidal output has fallen materially. Visible brightness is therefore a poor maintenance indicator for disinfection duty. The audit represents ageing as a dimensionless multiplier on new-lamp intensity. A value of zero point eight five describes the base case, and zero point seven zero describes neglect.\n\nThe quartz sleeve introduces another multiplier between lamp and water. Iron, manganese, hardness scale and organic films can deposit on its outer surface. Those deposits absorb or scatter radiation before it enters the water at all. Studies of sleeve fouling show that water chemistry and treatment processes shape deposit formation [8]. Cleaning restores transmission only if the deposit is actually removed without damaging the sleeve. A calendar reminder is weaker than a measured intensity or transmittance trigger. The audit uses zero point nine zero for a maintained sleeve and zero point seven five for fouling.\n\nThese factors multiply rather than add, which is the mathematical heart of the problem. A fifteen percent lamp loss, a ten percent sleeve loss and poorer transmittance compound. Users often reason additively and conclude that several small losses remain small. Multiplication says otherwise, especially when flow also rises at the same time. Taking logarithms converts the product into a sum of separate margin penalties. That view helps rank interventions by the margin each one recovers. It also exposes the danger of a design whose clean-water margin is only a few percent [5][8].\n\nScattering deserves separate mention because turbid water is not merely darker water. Particles redirect photons into longer, more random paths through the chamber. Some scattered photons still reach organisms, while others strike walls or escape. The effective attenuation therefore depends on particle size, shape and refractive index. Two waters with equal measured turbidity can behave differently under ultraviolet light. Composition research captures this warning in its link between particles and attachment [6]. A transmittance measurement integrates absorption and scattering more directly than turbidity alone. The audit accordingly varies transmittance rather than inventing a turbidity conversion.\n\nTemperature and water chemistry enter through the lamp and sleeve, not only through microbes. Cold water can cool a low-pressure lamp and reduce its ultraviolet output. Hard or iron-bearing groundwater encourages scale and oxide films on quartz. Organic matter absorbs strongly at germicidal wavelengths and consumes photons unproductively. These effects explain why identical units diverge after installation in different wells. Fouling research ties deposit formation to oxidation state and upstream treatment [8]. A margin chosen at commissioning must anticipate the local chemistry, not ignore it.\n\nReciprocity is another assumption that deserves explicit caution. Equal products of intensity and time need not give equal biological outcomes. Repair during exposure, shielding and dose distribution can break simple reciprocity. Organisms receiving a low dose in a dim streamline are not rescued by neighbours receiving excess. Averaging across the whole flow can therefore hide the fraction that matters most. Sensitivity compilations and validation practice both resist a single universal dose number [1][2]. The hydraulic factor in this audit is a blunt correction for that distribution problem.\n\nThe distinction between intensity at a surface and fluence received by moving organisms is central. A radiometer fixed at one point samples one location under one flow condition. Microorganisms travel, rotate and pass through bright and dim regions in sequence. Their received fluence is the integral of intensity along each individual trajectory. Two reactors with equal lamp power can deliver different trajectory integrals. Chamber shape, inlet position and baffles shape those trajectories. Validation with a challenge organism integrates the same effects biologically [1][9]. Simplified models must state their averaging assumptions as plainly as this audit does.\n\nFinally, ultraviolet treatment has boundaries that dose arithmetic cannot cross. It provides no residual disinfectant to suppress regrowth or later contamination. It does not remove sediment, dissolved chemicals, nitrate or excess iron from well water. It cannot compensate indefinitely for a contaminated storage tank or dirty collection vessel. Reviews of ultraviolet applications place the lamp inside a wider treatment and monitoring system [4]. The present audit therefore evaluates one barrier honestly, without pretending it is the whole system. Its margin framework complements, and never replaces, sanitary inspection and microbiological testing [3]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite calculation, stated fully so that any reader can recompute it. No real well, lamp, household or water sample was measured for this article. The scenario represents a small point-of-use ultraviolet unit serving a rural home. A two-litre chamber receives well water after a simple sediment prefilter. The declared benchmark is forty millijoules per square centimetre of effective fluence. That benchmark is an audit reference for comparing scenarios, not a regulatory claim. Organism-specific requirements vary and must come from validated guidance for real systems [2].\n\nThe first step was to fix the optical model before choosing scenario outcomes. New-lamp intensity at the sleeve is declared as four point two milliwatts per square centimetre. The optical path across the water annulus is declared as five centimetres. Ultraviolet transmittance per centimetre is varied from zero point seven five to zero point nine seven. The absorption coefficient follows from the negative logarithm of transmittance. Path-averaged intensity then follows from the standard exponential averaging formula. This procedure follows the physical logic of intensity and transmittance experiments [5].\n\nThe second step was to define degradation multipliers with explicit selection criteria. Lamp ageing takes values of one, zero point eight five and zero point seven zero. Sleeve transmission takes values of zero point nine eight, zero point nine zero and zero point seven five. These are declared audit states, labelled new or cleaned, maintained, and neglected. They are not presented as universal ageing curves for any manufacturer. Their purpose is to test how sensitive the margin is to plausible neglect. Fouling research supports treating sleeve condition as a variable, not a constant [8].\n\nThe third step was to model hydraulics with a declared effectiveness factor. Mean residence time is chamber volume divided by flow, with volume fixed at two litres. Flows of three, four, five, six, eight and ten litres per minute are compared. Nominal dose multiplies path-averaged intensity by mean residence time. Effective dose then multiplies nominal dose by a hydraulic factor of zero point seven eight. That factor represents short-circuiting and the underdosed fastest fraction of flow. Validation literature motivates the correction, while its exact value remains a declared assumption [1].\n\nThe sample of scenarios was chosen to separate causes before combining them. One-factor variations isolate turbidity, lamp ageing and sleeve fouling at six litres per minute. Combined scenarios then show how ordinary neglect compounds across factors. Remedy scenarios test flow restriction, prefiltration with cleaning, and lamp replacement. Each scenario reports average intensity, effective dose, margin ratio and maximum defensible flow. Maximum flow is the rate at which effective dose would exactly meet the benchmark. This protocol turns an abstract percentage loss into an operating instruction.\n\nData sources for the physical framing are the cited peer-reviewed studies, not the invented inputs. Validation in unfiltered waters informs the treatment of particles and imperfect exposure [9]. Experiments across turbidity levels inform the decision to vary transmittance widely [10]. Turbidity-composition research warns that bulk clarity does not capture particle shielding [6]. The calculation deliberately does not claim a log reduction for any named organism. Such a claim would require organism, matrix and validated reactor data beyond this model. The audit compares dose margin only, and says so at every stage.\n\nSeveral checks were applied before interpreting any scenario. Dimensional analysis confirms that milliwatts, seconds and millijoules combine consistently. Limiting cases confirm that dose falls toward zero as flow grows without bound. Dose also falls as transmittance drops, ageing worsens or sleeve transmission declines. The base case was recomputed by hand from the equations listed after the sections. Table values were rounded only after calculation, to one decimal place for dose. Margin ratios use the unrounded effective dose divided by forty.\n\nThe comparison criteria were fixed in advance to avoid cherry-picking a favourable flow. A scenario is called comfortable only when its margin ratio reaches at least one point two zero. A ratio between one and one point two zero is called marginal. A ratio below one fails the declared benchmark, however reassuring the nominal dose appears. This three-band rule is part of the novel framework proposed here. It prevents a two percent surplus from being described as a safety margin. It also gives caretakers a trigger for action before outright failure occurs.\n\nThe analysis also compared each remedy against the factor it actually changes. Flow restriction changes residence time and nothing else in the model. Prefiltration changes transmittance and may reduce particle shielding beyond the model. Sleeve cleaning changes transmission at the quartz boundary. Lamp replacement resets the ageing multiplier toward one. Keeping those mechanisms separate prevents double counting a single improvement. It also reveals when a proposed remedy cannot address the dominant loss. A new lamp, for example, does not clarify turbid water [5][10].\n\nUncertainty was handled by scenario bands rather than false statistical precision. The invented inputs have no sampling distribution, so confidence intervals would be theatre. Instead, each multiplier was moved to a clearly labelled degraded state. The resulting spread shows which variables deserve monitoring in a real installation. If a small change in one multiplier crosses the benchmark, that variable is critical. If several changes are required, the design has genuine robustness. This sensitivity logic is more useful here than a spurious decimal of certainty.\n\nA final procedural safeguard was to keep benchmark language consistent throughout. Values above forty are described as meeting the declared benchmark, never as proving safety. Values below forty are described as failing the benchmark, not as proving illness. That distinction protects readers from overreading a theoretical audit. It also respects the organism dependence documented in sensitivity research [2]. A real supply decision would add microbiological results, sanitary inspection and local rules. The present method supplies the physical margin component of that larger decision.\n\nScenario labels were also checked against the arithmetic they claim to represent. The turbid case changes transmittance only, leaving ageing and sleeve values at base. The aged case changes the lamp multiplier only, leaving water clarity untouched. The fouled case changes sleeve transmission only, with the same lamp and water. Combined degradation changes all three, so its loss should exceed each single loss. Remedy cases state exactly which multiplier or flow they restore. This labelling discipline prevents a favourable scenario from quietly improving several inputs at once. It mirrors the one-factor sensitivity logic used throughout the Development section.\n\nElectrical energy is reported as a secondary quantity, not as a disinfection criterion. Lamp electrical power is declared as sixteen watts for the composite unit. Energy per litre follows from power divided by volumetric flow. Slower flow therefore uses more electricity for each litre treated. That cost must be weighed against the dose gained by longer exposure. Off-grid reviews rightly include energy and maintenance in technology assessment [3]. The audit keeps the energy calculation visible so that flow restriction is not presented as free."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base case shows why nominal dose can mislead a careful-looking operator. With transmittance of zero point nine two, the path-averaging factor is zero point eight one eight. Ageing and sleeve multipliers reduce average intensity to two point six three milliwatts per square centimetre. At six litres per minute, mean residence time is twenty seconds. Nominal dose is therefore fifty-two point five millijoules per square centimetre. Applying the hydraulic factor gives an effective dose of forty-one point zero units. The result shows a margin ratio of only one point zero two [1].\n\nFlow is the fastest way to spend that thin margin. At five litres per minute, effective dose rises to forty-nine point two units. The margin ratio becomes one point two three, entering the comfortable band. At four litres per minute, effective dose reaches sixty-one point five units. At eight litres per minute, it falls to thirty point seven units. At ten litres per minute, only twenty-four point six units remain. The evidence demonstrates an inverse relation that no lamp label can repeal. A tap opened wider is, in dose terms, a shorter reactor.\n\nThe maximum defensible flow in the base case is about six point two litres per minute. That number should not be read as a recommended operating point. It is the cliff edge where effective dose exactly meets the benchmark. Any measurement error, extra turbidity or further ageing crosses that edge. A prudent flow restrictor would sit below the cliff, not on it. Five litres per minute buys a twenty-three percent margin in this model. The cost is slower filling and slightly higher electrical energy per litre [3].\n\nTurbidity alone can erase the base margin without any equipment fault. Reducing transmittance from zero point nine two to zero point eight two lowers average intensity sharply. Effective dose at six litres per minute falls to thirty-one point eight units. The margin ratio drops to zero point seven nine, a clear benchmark failure. At transmittance of zero point seven five, effective dose falls to twenty-six point six units. Maximum defensible flow then shrinks to about four litres per minute. These findings align with experiments showing turbidity-dependent ultraviolet performance [10].\n\nThe turbidity result is, if anything, optimistic for particle-laden water. The model captures photon absorption through reduced transmittance. It does not add a separate shielding penalty for particle-associated organisms. Research on turbidity composition shows that attachment can further reduce inactivation [6]. Particle association in treatment systems reinforces that caution [7]. A real turbid episode could therefore perform worse than the table suggests. This asymmetry matters for safety decisions, because model error should not flatter the barrier. Prefiltration and settling deserve priority after storms or pump disturbances.\n\nLamp ageing produces a quieter version of the same failure. With ageing multiplier reduced from zero point eight five to zero point seven zero, intensity falls proportionally. Effective dose at six litres per minute becomes thirty-three point eight units. The margin ratio is zero point eight four, below the benchmark. Nothing about the water or the plumbing needs to change for this loss. The lamp may still light, and the unit may still hum reassuringly. Only an hours counter, intensity sensor or scheduled replacement reveals the drift [4].\n\nSleeve fouling is equally capable of defeating an otherwise sound installation. Reducing sleeve transmission from zero point nine zero to zero point seven five gives thirty-four point two units. The margin ratio becomes zero point eight five at the same flow. Groundwater rich in iron or hardness makes this scenario more than hypothetical. Fouling studies show deposits forming through water-chemistry-dependent mechanisms [8]. Laboratory work on inorganic fouling of low-pressure lamps supports the same concern [11]. Cleaning is therefore a dose intervention, not cosmetic housekeeping.\n\nCombined degradation is where the multiplicative structure becomes unmistakable. Turbid water, an aged lamp and a fouled sleeve together leave twenty-one point eight units. That is a margin ratio of zero point five five at six litres per minute. Each individual loss looked survivable when described as a modest percentage. Together they remove almost half the effective dose. Maximum defensible flow falls to about three point three litres per minute. Even restricting flow to four litres would leave this combined case below benchmark. Flow control alone cannot rescue a neglected optical path.\n\nThe remedy scenarios show two distinct routes back to a comfortable margin. Prefiltration raising transmittance to zero point nine five, plus cleaning the sleeve, gives forty-eight point one units. Replacing the aged lamp while keeping base water gives forty-eight point two units. Restricting base-case flow to five litres gives forty-nine point two units. All three routes reach a margin ratio near one point two zero. Their costs differ: filter cartridges, lamp purchase, or slower water delivery. The framework lets a household choose the cheapest reliable combination rather than guessing [3].\n\nA new, clean unit on very clear water performs far better, as expected. With transmittance of zero point nine seven and no degradation, effective dose reaches sixty point eight units. Its margin ratio is one point five two at six litres per minute. Maximum defensible flow rises to about nine point one litres per minute. This contrast exposes the danger of commissioning tests on the best possible day. Acceptance on clear water with a new lamp says little about month twelve. Validation should state the water quality and lamp state at which performance was demonstrated [1][9].\n\nEnergy use moves in the opposite direction to dose when flow is restricted. At six litres per minute, sixteen watts corresponds to zero point zero four four watt-hours per litre. At three litres per minute, the figure doubles to zero point zero eight nine. For a household treating fifty litres daily, even the higher figure is small. The larger cost may be user patience during cooking, washing or filling containers. If restriction makes people bypass the unit, the theoretical gain is lost. Human behaviour is therefore part of reactor design, not an afterthought [3].\n\nAlternative ultraviolet sources do not abolish the margin problem. Ultraviolet light-emitting diodes offer instant start, compact geometry and no mercury. Full-scale drinking-water studies show that such systems can be engineered seriously [12]. Yet their output still faces transmittance, fouling, ageing and hydraulic distribution. A different photon source changes the multipliers, not the multiplication. The audit framework transfers directly if intensity and degradation states are redeclared. That transferability is a strength of separating dose accounting from lamp technology.\n\nSeveral limitations bound the interpretation of every number reported here. The chamber is represented by one path length and one hydraulic factor. Real intensity fields vary axially as well as radially around the lamp. Transmittance states are declared, not derived from a turbidity measurement. No organism-specific inactivation curve is applied, so no log reduction is claimed. Particle shielding, photoreactivation and storage contamination sit outside the calculation. These limits argue for using the audit as a screening and maintenance tool. They do not weaken its central warning about thin, multiplicative margins [2][6].\n\nThe ordering of losses carries a maintenance lesson that percentages alone obscure. Turbidity produced the largest single-factor drop in the scenarios examined. Lamp ageing and sleeve fouling produced similar, slightly smaller drops. Yet the cheapest correction differs sharply among the three causes. Waiting for sediment to settle or replacing a filter cartridge may cost little. Cleaning a sleeve costs labour and care, while a lamp costs money and disposal effort. Margin accounting lets a caretaker sequence those actions by recovered dose per unit cost [3][8].\n\nSeasonality can turn a marginal installation into a periodically failing one. Wet-season turbidity may coincide with higher household demand and longer pumping. Dry-season demand may raise flow while mineral concentration increases fouling risk. A single annual inspection can miss both patterns. Maintenance triggers tied to storms, hours of use and visible deposits fit the physics better. The scenario table gives those triggers quantitative meaning. Crossing into the marginal band is the moment to act, not after failure is assumed [4][10].\n\nStorage after treatment deserves equal attention in a complete household system. Ultraviolet light leaves no residual barrier inside a tank, bucket or bottle. A clean dose at the lamp can be undone by a contaminated storage vessel. Covered tanks, narrow-mouth containers and tap hygiene protect the treated water. Reviews of point-of-use treatment repeatedly place devices inside household practice [3]. The dose audit should therefore be paired with a storage inspection. Otherwise the strongest multiplier in the chain guards only the shortest segment.\n\nThe framework also clarifies when ultraviolet treatment is the wrong primary barrier. Persistently turbid or highly coloured water may need coagulation, filtration or another source first. Very high flow demand may require a larger validated reactor rather than optimism. Unreliable electricity undermines a lamp that must be on whenever water flows. In such settings, insisting on a small ultraviolet unit wastes scarce household money. Honest margin arithmetic can reveal that mismatch before purchase. A negative audit result is useful precisely because it redirects effort toward a workable barrier [3][4].\n\nA worked trigger example shows how the bands guide action during a wet week. Suppose storm runoff drops transmittance to the turbid state while flow stays at six litres. Effective dose falls to thirty-one point eight units, below the benchmark. Restricting flow to four point eight litres would only reach the benchmark exactly. A safer temporary restriction near four litres would restore a modest surplus. Cleaning the prefilter and letting sediment settle would attack the cause directly. The caretaker can combine both responses until clarity returns. Numbers turn an anxious guess into a temporary operating rule [6][10].\n\nComparison with the new clean case also warns against misleading demonstrations. A vendor demonstration on clear water can show sixty point eight units of effective dose. The same unit in maintained base conditions delivers forty-one units. Nothing dishonest need occur for that gap to open over time. Water, lamp and sleeve simply move from best states to ordinary states. Purchasers should therefore ask at what transmittance and lamp age ratings were measured. They should also ask what flow restrictor and cleaning schedule the rating assumes. Those questions follow directly from reactor validation principles [1].\n\nThe practical rule emerging from the analysis is simple to state. Never commission or judge a small ultraviolet unit at its best-day margin. Specify the flow, transmittance, lamp age and sleeve state together. Require a margin ratio of at least one point two zero under maintained, realistic conditions. Treat any single-factor degradation as a trigger for cleaning, prefiltration or lamp replacement. If those actions are impossible, restrict flow until the margin recovers. The result is a maintenance discipline grounded in photon accounting rather than hope [1][8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This audit set out to test how much ultraviolet dose margin survives ordinary degradation. The declared invented composite system begins with a reassuring nominal dose at six litres per minute. After hydraulic correction, its effective dose is only forty-one millijoules per square centimetre. That leaves a margin ratio of one point zero two above the benchmark. Such a surplus is not a safety margin in any operational sense. It is an invitation for the first turbid week or fouled sleeve to cause failure [1].\n\nTurbidity, lamp ageing and sleeve fouling each push the base case below benchmark. Combined, they leave an effective dose of twenty-one point eight units. The multiplicative structure of dose explains why modest losses compound so quickly. Flow acts with equal force, because exposure time falls as the tap opens. These conclusions follow from fluence arithmetic and attenuation physics, not from exotic assumptions. They are consistent with validation, transmittance and fouling research across the cited literature [5][8].\n\nRecovery is nevertheless practical and comparatively cheap. Restricting flow to five litres per minute restores a comfortable base-case margin. Prefiltration with sleeve cleaning, or lamp replacement, achieves a similar recovery. The best choice depends on local costs, water chemistry and user patience. What matters is acting on a measured or scheduled trigger before failure. Waiting for visible cloudiness or a dark lamp waits far too long [3][4].\n\nThe proposed margin framework is deliberately modest in its claims. It separates nominal from effective dose and labels marginal performance honestly. It converts degradation into a maximum defensible flow that caretakers can enforce. It does not certify water as safe, replace microbiological testing or override local guidance. Real installations need validated equipment, sanitary inspection and safe storage after treatment. Within those bounds, dose-margin accounting gives rural ultraviolet systems a clearer operating discipline.\n\nFor designers and caretakers, the operational checklist follows directly from the equations. State the benchmark, restrict the flow, and record lamp hours from installation. Clean the sleeve on a schedule informed by local iron and hardness. Protect the unit with prefiltration, especially after storms or pump work. Recheck the margin whenever source, demand or equipment changes. Each item guards one multiplier in the dose product. Neglecting any one of them spends margin that the base case barely possesses [1][8].\n\nFuture work on a real installation should replace declared states with measured ones. Transmittance, flow, lamp hours and sleeve condition can be logged across seasons. A validated biodosimetry test could replace the hydraulic factor with evidence. Microbiological sampling before and after treatment would test the barrier directly. Those measurements would also reveal whether storage recontamination dominates the remaining risk. Until such data exist, the present audit offers a transparent planning model. Its value lies in showing which measurements matter most and why [1][9].\n\nThe broader lesson extends beyond one invented well and one lamp size. Any treatment barrier whose performance is a product of degradable factors needs margin accounting. Filtration, chlorination and ultraviolet systems all lose performance between maintenance events. Naming the factors, assigning states and setting action bands makes that loss governable. Small rural systems deserve that engineering discipline no less than city plants [3][4].\n\nA lamp glowing beside a well is not, by itself, evidence of disinfection. Evidence lives in the product of intensity, clarity, cleanliness and time. When that product keeps a declared margin under realistic degradation, the barrier deserves trust. When it does not, the honest responses are to clean, filter, replace or slow the flow. Physics offers no fifth option, and this audit shows exactly why."
+    }
+  ],
+  "slug": "uv-well-water-turbidity-lamp-ageing-flow-dose-margin-audit-physics",
+  "tables": [
+    {
+      "caption": "Declared invented composite inputs for the ultraviolet well-water dose-margin audit.",
+      "rows": [
+        [
+          "Quantity",
+          "Declared value"
+        ],
+        [
+          "Chamber volume",
+          "2.0 litres"
+        ],
+        [
+          "Optical path length",
+          "5 centimetres"
+        ],
+        [
+          "New-lamp sleeve intensity",
+          "4.2 mW per square centimetre"
+        ],
+        [
+          "Base ultraviolet transmittance",
+          "0.92 per centimetre"
+        ],
+        [
+          "Base lamp ageing multiplier",
+          "0.85"
+        ],
+        [
+          "Base sleeve transmission multiplier",
+          "0.90"
+        ],
+        [
+          "Hydraulic effectiveness factor",
+          "0.78"
+        ],
+        [
+          "Declared dose benchmark",
+          "40 mJ per square centimetre"
+        ],
+        [
+          "Lamp electrical power",
+          "16 W"
+        ],
+        [
+          "Flows compared",
+          "3, 4, 5, 6, 8 and 10 litres per minute"
+        ]
+      ],
+      "source": "Author-declared invented composite inputs stated in the Approach section; no real well, lamp or water sample was measured."
+    },
+    {
+      "caption": "Effective dose and margin ratio by flow in the base case.",
+      "rows": [
+        [
+          "Flow (L/min)",
+          "Residence (s)",
+          "Nominal dose (mJ/cm2)",
+          "Effective dose (mJ/cm2)",
+          "Margin ratio",
+          "Energy (Wh/L)"
+        ],
+        [
+          "3",
+          "40.0",
+          "105.1",
+          "82.0",
+          "2.05",
+          "0.089"
+        ],
+        [
+          "4",
+          "30.0",
+          "78.8",
+          "61.5",
+          "1.54",
+          "0.067"
+        ],
+        [
+          "5",
+          "24.0",
+          "63.1",
+          "49.2",
+          "1.23",
+          "0.053"
+        ],
+        [
+          "6",
+          "20.0",
+          "52.5",
+          "41.0",
+          "1.02",
+          "0.044"
+        ],
+        [
+          "8",
+          "15.0",
+          "39.4",
+          "30.7",
+          "0.77",
+          "0.033"
+        ],
+        [
+          "10",
+          "12.0",
+          "31.5",
+          "24.6",
+          "0.61",
+          "0.027"
+        ]
+      ],
+      "source": "Author calculation from the declared invented composite inputs in the Approach section; base transmittance 0.92, ageing 0.85, sleeve 0.90."
+    },
+    {
+      "caption": "Degradation and remedy scenarios at six litres per minute, one state changed at a time unless stated.",
+      "rows": [
+        [
+          "Scenario",
+          "Average intensity (mW/cm2)",
+          "Effective dose (mJ/cm2)",
+          "Margin ratio",
+          "Maximum flow (L/min)"
+        ],
+        [
+          "New clean unit, clear water",
+          "3.90",
+          "60.8",
+          "1.52",
+          "9.1"
+        ],
+        [
+          "Base case",
+          "2.63",
+          "41.0",
+          "1.02",
+          "6.2"
+        ],
+        [
+          "Turbid water, transmittance 0.82",
+          "2.04",
+          "31.8",
+          "0.79",
+          "4.8"
+        ],
+        [
+          "Very turbid water, transmittance 0.75",
+          "1.70",
+          "26.6",
+          "0.66",
+          "4.0"
+        ],
+        [
+          "Aged lamp, multiplier 0.70",
+          "2.16",
+          "33.8",
+          "0.84",
+          "5.1"
+        ],
+        [
+          "Fouled sleeve, multiplier 0.75",
+          "2.19",
+          "34.2",
+          "0.85",
+          "5.1"
+        ],
+        [
+          "Combined degradation",
+          "1.40",
+          "21.8",
+          "0.55",
+          "3.3"
+        ],
+        [
+          "Prefiltered and sleeve cleaned",
+          "3.09",
+          "48.1",
+          "1.20",
+          "7.2"
+        ],
+        [
+          "Lamp replaced, base water",
+          "3.09",
+          "48.2",
+          "1.21",
+          "7.2"
+        ]
+      ],
+      "source": "Author calculation from the declared invented composite inputs in the Approach section; benchmark 40 mJ per square centimetre."
+    }
+  ],
+  "title": "Clear on the Label, Marginal at the Tap: A Turbidity, Lamp-Ageing and Flow Dose-Margin Audit of Ultraviolet Well-Water Disinfection"
+}
