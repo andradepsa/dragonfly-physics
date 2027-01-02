@@ -1,0 +1,227 @@
+{
+  "abstract": "A rocky planet at a habitable-zone distance from a cool star is often described as temperate. The objective of this article is to audit that shortcut. The method is a declared invented composite calculation, not an observation. One invented planet orbits at 0.14 astronomical units from a star with 0.02 solar luminosities. It therefore receives 1.02 times the stellar flux received by Earth. Only its Bond albedo and an illustrative greenhouse offset are then varied. Results show equilibrium temperatures from 272.4 kelvin at albedo 0.10 to 222.4 kelvin at albedo 0.60. That fifty-kelvin spread occurs without moving the planet at all. Adding greenhouse offsets from zero to sixty kelvin widens the surface range still further. Three very different combinations then land between 282 and 289 kelvin. The novel contribution is a checkable degeneracy account for one fixed distance. It separates what distance fixes from what albedo and air must still decide. The conclusion is therefore narrow and practical. Distance can place a planet in the zone, but distance alone cannot certify a temperate surface.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT209",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the scenario is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the star and planet are a declared invented composite teaching scenario, and no real exoplanet was observed or reclassified.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Relative incident flux: S = 0.02 / 0.14^2 = 1.0204",
+    "Orbital period: P = sqrt(0.14^3 / 0.35) years = 32.3 days",
+    "Equilibrium temperature: T_eq = 278.3 * S^(1/4) * (1 - A)^(1/4) kelvin",
+    "Albedo 0.10: T_eq = 278.3 * 1.0204^(1/4) * 0.90^(1/4) = 272.4 K",
+    "Albedo 0.60: T_eq = 278.3 * 1.0204^(1/4) * 0.40^(1/4) = 222.4 K",
+    "Illustrative surface temperature: T_surface = T_eq + greenhouse offset",
+    "Sensitivity near A = 0.30: dT_eq/dA = -T_eq / (4 * (1 - A)) = -91 K per unit albedo"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "habitable zone",
+    "cool star",
+    "Bond albedo",
+    "greenhouse offset",
+    "equilibrium temperature",
+    "rocky planet"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T21:20:00Z",
+  "references": [
+    {
+      "authors": "Anglada-Escudé, G.; Amado, P. J.; Barnes, J.; et al.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "https://www.nature.com/",
+      "title": "A terrestrial planet candidate in a temperate orbit around Proxima Centauri",
+      "url": "https://doi.org/10.1038/nature19106",
+      "year": 2016
+    },
+    {
+      "authors": "Gillon, M.; Triaud, A. H. M. J.; Demory, B.-O.; et al.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "https://www.nature.com/",
+      "title": "Seven temperate terrestrial planets around the nearby ultracool dwarf star TRAPPIST-1",
+      "url": "https://doi.org/10.1038/nature21360",
+      "year": 2017
+    },
+    {
+      "authors": "Kasting, J. F.; Whitmire, D. P.; Reynolds, R. T.",
+      "database": "elsevier",
+      "source": "Icarus",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Habitable zones around main sequence stars",
+      "url": "https://doi.org/10.1006/icar.1993.1010",
+      "year": 1993
+    },
+    {
+      "authors": "Kopparapu, R. K.; Ramirez, R.; Kasting, J. F.; et al.",
+      "database": "iop publishing",
+      "source": "The Astrophysical Journal",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Habitable Zones Around Main-Sequence Stars: New Estimates",
+      "url": "https://doi.org/10.1088/0004-637X/765/2/131",
+      "year": 2013
+    },
+    {
+      "authors": "Pierrehumbert, R. T.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Principles of Planetary Climate",
+      "url": "https://doi.org/10.1017/CBO9780511780783",
+      "year": 2010
+    },
+    {
+      "authors": "Catling, D. C.; Kasting, J. F.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Atmospheric Evolution on Inhabited and Lifeless Worlds",
+      "url": "https://doi.org/10.1017/9781139020558",
+      "year": 2017
+    },
+    {
+      "authors": "Shields, A. L.; Ballard, S.; Johnson, J. A.",
+      "database": "elsevier",
+      "source": "Physics Reports",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The habitability of planets orbiting M-dwarf stars",
+      "url": "https://doi.org/10.1016/j.physrep.2016.10.003",
+      "year": 2016
+    },
+    {
+      "authors": "Selsis, F.; Kasting, J. F.; Levrard, B.; Paillet, J.; Ribas, I.; Delfosse, X.",
+      "database": "edp sciences",
+      "source": "Astronomy and Astrophysics",
+      "source_site": "https://www.aanda.org/",
+      "title": "Habitable planets around the star Gliese 581?",
+      "url": "https://doi.org/10.1051/0004-6361:20078091",
+      "year": 2007
+    },
+    {
+      "authors": "Kopparapu, R. K.; Ramirez, R. M.; SchottelKotte, J.; Kasting, J. F.; Domagal-Goldman, S.; Eymet, V.",
+      "database": "iop publishing",
+      "source": "The Astrophysical Journal Letters",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Habitable Zones Around Main-Sequence Stars: Dependence on Planetary Mass",
+      "url": "https://doi.org/10.1088/2041-8205/787/2/L29",
+      "year": 2014
+    },
+    {
+      "authors": "Joshi, M. M.",
+      "database": "mary ann liebert",
+      "source": "Astrobiology",
+      "source_site": "https://www.liebertpub.com/",
+      "title": "Climate model studies of synchronously rotating planets",
+      "url": "https://doi.org/10.1089/153110703769016488",
+      "year": 2003
+    },
+    {
+      "authors": "Greene, T. P.; Bell, T. J.; Ducrot, E.; et al.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "https://www.nature.com/",
+      "title": "Thermal emission from the Earth-sized exoplanet TRAPPIST-1 b using JWST",
+      "url": "https://doi.org/10.1038/s41586-023-05951-7",
+      "year": 2023
+    },
+    {
+      "authors": "Zieba, S.; Kreidberg, L.; Ducrot, E.; et al.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "https://www.nature.com/",
+      "title": "No thick carbon dioxide atmosphere on the rocky exoplanet TRAPPIST-1 c",
+      "url": "https://doi.org/10.1038/s41586-023-06232-z",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A small planet around a cool star makes an attractive headline. The orbit is close, the year is short, and the starlight can still resemble Earthly sunlight. Proxima Centauri b was reported as a terrestrial candidate in a temperate orbit [1]. Its minimum mass was about 1.3 Earth masses. Its orbital period was about 11.2 days. Those two facts already show why cool stars matter. A dim star pulls the temperate region inward. A planet there can be found, timed, and studied more readily.\n\nThe TRAPPIST-1 system made the same point with several planets at once [2]. Seven Earth-sized planets were reported around an ultracool dwarf star. Their equilibrium temperatures were low enough to allow liquid water in principle. That careful phrase, in principle, carries most of the physics. Equilibrium temperature is not surface temperature. It is a radiation balance number built from assumed reflectivity. Change the reflectivity and the number changes. Add an atmosphere and the surface changes again.\n\nThe habitable zone idea was never meant to erase those distinctions [3]. In its classical form, it asks where liquid water could persist on a suitable rocky planet. Suitable already smuggles in an atmosphere, a surface, and a history. The zone is a screening device, not a certificate. Yet public summaries often compress the screen into a verdict. Inside the zone becomes temperate. Temperate becomes Earth-like. Earth-like quietly becomes habitable. Each step discards a physical variable that the original calculation retained.\n\nThis article audits that compression with one fixed orbit. The problem is precise: what exactly does distance determine? The question matters because distance is often the best measured quantity. Stellar luminosity can also be estimated from observations. Albedo and greenhouse warming are usually far less constrained. A claim built only on the well measured quantities can sound stronger than it is. The gap between a flux statement and a surface statement is the subject here.\n\nThe invented planet used below receives almost exactly Earth-like stellar flux. That choice removes an easy objection. Nobody can say the example fails because the orbit is extreme. The planet sits where a simple announcement would celebrate it. Even there, plausible albedo values move equilibrium temperature by fifty kelvin. Illustrative greenhouse offsets then move the surface by tens of kelvin more. Some combinations freeze, some look temperate, and some become hot. All of them share the same star, distance, period, and incident flux.\n\nThat spread is the central result, and it is deliberately elementary. No climate model is hidden inside the arithmetic. No invented observation is presented as data. The star and planet form a declared composite teaching scenario. Its numbers are chosen so any reader can recompute them. The contribution is a novel audit framing rather than a new exoplanet claim. It extends the usual zone discussion by pricing the missing variables in kelvin. A fifty-kelvin albedo term is harder to ignore than a verbal warning.\n\nThree distinctions organise the argument. First, incident flux is fixed by luminosity and distance. Second, absorbed flux also depends on Bond albedo. Third, surface temperature also depends on atmospheric infrared opacity. Confusing those three levels produces most overstatements. A planet can receive Earth-like flux and absorb much less. It can absorb Earth-like flux and still have a cold surface. It can also absorb less flux yet stay warm under a thick greenhouse atmosphere.\n\nCool stars sharpen every one of these issues. Their habitable zones lie close to the star. Close orbits favour tidal locking and strong day-night contrasts. Their redder spectra also interact differently with ice, clouds, and gases. None of that makes cool-star planets unpromising. It makes single-number summaries especially fragile. The audit therefore treats distance as the beginning of an argument. It refuses to let distance finish the argument by itself.\n\nA useful way to see the stakes is to imagine two press releases. Both announce a rocky planet receiving Earth-like flux from a cool star. The first release stops there and calls the planet temperate. The second release adds assumed albedo and required greenhouse warming. Readers of the first release learn a conclusion. Readers of the second release learn an argument. Only the second version lets a reader disagree productively. Disagreement needs visible assumptions, not polished adjectives.\n\nStudents meet the same issue in a simpler form. A lamp, a dark ball, and a white ball share one distance. Nobody expects both balls to reach the same temperature. The white ball reflects more of the incoming light. The dark ball absorbs more and warms further. Adding a transparent cover changes both cases again. The cover admits light while slowing infrared escape. That classroom arrangement contains the whole degeneracy in miniature.\n\nThe exoplanet version is harder only because the balls are distant. Their colours, clouds, and covers cannot be inspected directly. Distance and period arrive first because timing is measurable. Reflectivity and atmospheric opacity arrive later, if at all. The order of measurement should not dictate the order of certainty. Yet announcements naturally emphasise what has just been measured. A new orbit feels like a new world already understood.\n\nThis audit therefore separates three sentences that are often merged. The planet receives a stated flux at a stated distance. The planet would have a stated equilibrium temperature at a stated albedo. The planet could have a stated surface temperature under stated warming. Each sentence is legitimate when its condition is attached. Trouble starts when the condition falls off in retelling. Keeping conditions attached is a scientific habit, not a stylistic preference.\n\nThe cool-star setting also matters for education. Stellar evolution links luminosity, temperature, and lifetime. A cool star burns slowly and offers a long-lived zone. That longevity is a genuine advantage for planetary climates. But a long-lived zone does not guarantee a stable surface. Atmospheric loss, geology, and volatile delivery still intervene. The catalogue theme joins stellar evolution with planetary conditions for that reason. Both halves must remain visible in any honest account.\n\nThe audit also protects the genuine excitement of discovery. A candidate planet does not need exaggeration to deserve attention. Earth-like flux around a cool star is already remarkable. It marks a place where liquid water is not excluded by starlight. Saying exactly that is both accurate and compelling. Precision does not drain wonder from the finding. It tells the reader where wonder should attach."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Classical habitable-zone theory began with climate limits, not with a ruler [3]. Kasting, Whitmire, and Reynolds modelled where liquid water could survive. Their inner boundary involved water loss and runaway warming. Their outer boundary involved the maximum greenhouse effect of carbon dioxide. A conservative solar-system zone followed from those physical limits. The zone was therefore conditional from the start. It assumed a rocky planet with a suitable atmosphere. It did not promise that every planet inside it was temperate.\n\nLater calculations updated the absorption data behind those limits [4]. Kopparapu and colleagues recomputed zones for stars from 2600 to 7200 kelvin. They also advised reporting incident stellar flux rather than equilibrium temperature. That advice is directly relevant to this audit. Equilibrium temperature depends on an assumed Bond albedo. Albedo itself depends on the stellar spectrum and the planet. Flux avoids hiding that assumption inside a temperature. The present calculation follows the same discipline and states albedo explicitly.\n\nRadiation balance supplies the elementary equation used here [5]. A planet intercepts starlight over its circular cross-section. It reflects a fraction given by the Bond albedo. It absorbs the remaining fraction of the incident power. In steady state, it must emit the absorbed power as infrared radiation. Spread over the whole sphere, that emission defines equilibrium temperature. The factor of four comes from geometry, not from climate. It compares the intercepting disk with the emitting spherical surface.\n\nThe fourth-root dependence cuts both ways. It softens errors in flux, which is reassuring. A ten percent flux error changes equilibrium temperature by only about 2.4 percent. Near 256 kelvin, that is roughly six kelvin. But the same fourth root still allows large albedo effects. Moving albedo from 0.10 to 0.60 cuts absorbed flux by more than half. The temperature ratio is the fourth root of 0.40 divided by 0.90. That ratio is about 0.817, a drop of fifty kelvin here.\n\nGreenhouse warming is a separate physical layer [6]. An atmosphere can be partly transparent to incoming starlight. The same atmosphere can absorb outgoing infrared radiation. The surface must then warm until the planet again balances its budget. Earth illustrates the size of the effect. Its equilibrium temperature is near 255 kelvin. Its mean surface temperature is near 288 kelvin. The difference, about thirty-three kelvin, is not a correction term. It is the difference between a frozen average and a liquid-water world.\n\nReviews of M-dwarf habitability stress how many processes sit behind that difference [7]. Clouds can reflect starlight and also trap infrared radiation. Ice raises albedo, while red starlight can weaken that feedback. Atmospheric escape can remove the gases that provide warming. Tidal locking can concentrate heating on one hemisphere. Ocean and land distribution can change heat transport. Each process can move a surface across the freezing point. None is measured by orbital distance alone.\n\nEarlier work on Gliese 581 showed the same caution in a concrete system [8]. Selsis and colleagues found planets near, but outside, a conservative zone. They still discussed reflective clouds and greenhouse gases as possible rescues. That discussion was not indecision; it was correct physics. Boundary placement depends on uncertain atmospheric properties. A planet just outside a line is not automatically frozen. A planet just inside a line is not automatically temperate. The line summarises a model, and the model has inputs.\n\nAlbedo deserves particular care around cool stars. Bond albedo is weighted by the incoming stellar spectrum. A surface that looks bright under sunlight may differ under red light. Snow and ice reflect visible light strongly. They absorb more strongly at some infrared wavelengths. Clouds add another spectrum-dependent reflection term. So an albedo borrowed from Earth is not a neutral default. It is a physical assumption about clouds, ice, oceans, and starlight. Stating it openly is the minimum honest practice.\n\nThe greenhouse offset used below is intentionally crude. It is not a radiative-transfer calculation. It is an audit dial that prices atmospheric ignorance in kelvin. Zero represents no net greenhouse warming. Fifteen kelvin represents a thin or weak atmosphere. Thirty-three kelvin echoes the terrestrial scale. Sixty kelvin represents a much stronger greenhouse state. Real atmospheres couple this dial to albedo and temperature. The audit separates them only to expose the degeneracy clearly.\n\nThe Stefan-Boltzmann law explains why temperature responds so gently to flux. Emitted power grows with the fourth power of temperature. Doubling absorbed power therefore raises temperature by only nineteen percent. That gentleness can breed false confidence in flux estimates. A modest temperature error still matters near freezing. Six kelvin can separate open water from a global ice cover. Climate thresholds are sharp even when radiation laws are smooth. The fourth root softens numbers without removing consequences.\n\nIce-albedo feedback shows how the audit dials couple in reality. Cooling expands ice and raises planetary albedo. Higher albedo reduces absorption and cools the surface further. Warming reverses the loop by melting bright ice. Around a red star, the loop may behave differently. Ice absorbs more of the longer-wavelength starlight. The feedback can therefore weaken compared with a Sun-like case. A fixed albedo table cannot capture that transition.\n\nClouds couple the dials in the opposite direction as well. Low bright clouds reflect incoming starlight strongly. High thin clouds can trap outgoing infrared radiation. The same cloud deck can cool by day and warm by night. On a tidally locked planet, clouds may gather near the substellar point. That placement shields the hottest region preferentially. Global albedo then depends on circulation, not only composition. A single albedo value summarises a moving, structured atmosphere.\n\nCarbon dioxide adds a further coupling at the outer zone edge. More carbon dioxide strengthens greenhouse warming as flux falls. Beyond a point, the gas can condense or scatter incoming light. Warming then stops increasing and the outer boundary appears. That maximum-greenhouse logic shaped the classical zone [3]. It also shows why offset cannot grow without limit. The sixty-kelvin case here is an audit bound, not a promise. Real atmospheres have ceilings as well as floors.\n\nWater vapour is the most familiar amplifying gas. Warmer air holds more vapour before condensing. More vapour traps more infrared radiation. The surface warms further and evaporation increases again. Near the inner edge, that loop can run away. Oceans evaporate, hydrogen escapes, and the planet dries. The inner boundary is therefore a water-loss story. Albedo and greenhouse warming cannot be chosen independently there either.\n\nStellar spectrum adds one more theoretical caution. Two stars can deliver equal total flux with different colours. Ice, ocean, vegetation, and clouds respond to colour differently. Photochemistry also depends on ultraviolet output, not only total flux. A cool star may be quiet in visible light yet flare in ultraviolet. The habitable zone compresses that spectrum into boundary fluxes. Compression is useful, provided the discarded detail is remembered."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a transparent composite calculation with declared inputs. The invented star has luminosity 0.02 times the solar luminosity. Its mass is 0.35 solar masses and its effective temperature is 3600 kelvin. The invented rocky planet orbits at 0.14 astronomical units. Those values describe a plausible cool-star setting, not a named system. No telescope measured this planet. No catalogue entry is being reinterpreted. The scenario exists so the arithmetic can be checked exactly.\n\nThe first step computes incident flux relative to Earth. Relative flux equals relative luminosity divided by squared relative distance. Here that is 0.02 divided by 0.0196, giving 1.0204. The planet therefore receives about two percent more flux than Earth. Kepler scaling gives an orbital period near 32.3 days. The period uses stellar mass 0.35 and distance 0.14. It is reported only to ground the cool-star setting. Period does not enter the temperature calculation itself.\n\nThe second step varies Bond albedo over four values. The selection is 0.10, 0.30, 0.50, and 0.60. The low value represents a dark ocean or rock dominated planet. The second value is close to the terrestrial scale. The third represents extensive cloud or ice cover. The fourth represents a very reflective planet. These are audit cases, not probability estimates. No claim is made that each case is equally likely. The criteria are clarity, spread, and physical plausibility.\n\nEquilibrium temperature follows the standard fourth-root formula. It equals 278.3 kelvin times relative flux to the one-quarter power. That product is then multiplied by one minus albedo to the one-quarter power. The constant 278.3 kelvin corresponds to zero albedo at Earth-like flux. Every table entry can be recomputed from those inputs. Rounding is kept to one decimal place in kelvin. Small rounding differences do not affect any conclusion. The fifty-kelvin spread is far larger than rounding error.\n\nThe third step adds four greenhouse offsets to each equilibrium temperature. The offsets are zero, fifteen, thirty-three, and sixty kelvin. This creates sixteen surface-temperature combinations at one distance. The procedure is an analysis of degeneracy, not a climate simulation. It asks how many surface stories fit the same orbit. Inclusion of an offset does not assert that the atmosphere exists. Exclusion of feedbacks is stated as a limitation, not hidden. Compare the combinations, and the ambiguity becomes numerical.\n\nPlanetary mass is held fixed and left unspecified. That choice is deliberate but incomplete. Mass can affect atmospheric retention and zone boundaries [9]. Kopparapu and colleagues found wider zones for larger planets. Their inner edge moved with atmospheric column depth. A full habitability claim would need mass and radius. This audit asks a narrower question about distance, albedo, and warming. Holding mass aside isolates the degeneracy being priced.\n\nRotation is also held outside the main table. A 32.3-day orbit around a cool star may approach tidal locking. Synchronously rotating planets can still transport heat to the night side [10]. Joshi modelled such climates with a three-dimensional circulation model. Clouds and evaporation cooled the substellar region in that work. Ice formed near poles and on the dark side. Those results warn against reading a global mean as local habitability. They also show why the audit mean is only a screening number.\n\nThree checks guard the interpretation. First, absorbed flux is reported beside temperature. That prevents albedo from disappearing into a single number. Second, an inverse calculation asks what distance gives 255 kelvin. Different albedos require different distances for the same equilibrium temperature. Third, sensitivity is estimated near albedo 0.30. Each additional 0.10 of albedo lowers equilibrium temperature by about nine kelvin. Together, the checks test the result from three directions.\n\nThe exclusion rules are equally explicit. Stellar flares, atmospheric escape, and magnetic fields are not modelled. Surface pressure, composition, clouds, and ocean coverage are not predicted. Eccentricity, obliquity, and seasonal forcing are set aside. Those omissions would matter greatly for a real planet. They do not rescue a distance-only claim, however. Adding more unconstrained physics widens, rather than narrows, the surface range. The audit therefore gives a lower bound on ambiguity, not an upper bound.\n\nA worked example shows how little machinery the audit needs. Take albedo 0.50 and subtract it from one. The absorbed fraction is 0.50 before flux scaling. Multiply by relative flux 1.0204 to get 0.5102. Take the fourth root of that absorbed scale. Multiply by 278.3 kelvin to obtain 235.2 kelvin. Add the chosen greenhouse offset for the surface case. Every other entry follows the identical sequence of operations.\n\nThe table layout was chosen to prevent a common misreading. Rows vary albedo while columns vary greenhouse warming. Moving across a row changes only the atmosphere dial. Moving down a column changes only reflectivity. Diagonal movement changes both and can preserve temperature. That diagonal is the visual signature of degeneracy. A reader can trace temperate outcomes along it. The table thus argues even before the discussion begins.\n\nUncertainty language is kept deliberately separate from scenario language. An uncertainty describes ignorance about one real planet. A scenario describes one coherent possibility among several. The sixteen combinations are scenarios, not error bars. They carry no probabilities and no confidence intervals. Assigning probabilities would require priors on clouds and atmospheres. Those priors would dominate any resulting percentage. Refusing to invent them is part of the method.\n\nComparison cases were also checked against terrestrial intuition. Earth combines albedo near 0.30 with warming near thirty-three kelvin. Venus combines high albedo with an enormous greenhouse effect. Mars combines moderate albedo with very weak warming. Those three planets warn against one-variable reasoning. Brightness alone does not imply cold surfaces. Darkness alone does not imply warm surfaces. The audit table generalises that solar-system lesson to a cool star.\n\nReproducibility is treated as a quality criterion, not a courtesy. Inputs are few enough to fit in one paragraph. Equations are stated beside the table they generate. Rounding rules are declared before results are discussed. A reader with a pocket calculator can challenge every entry. That challengeability matters more than model sophistication here. The claim is elementary, so its proof should be elementary too.\n\nA final methodological note concerns the word temperate itself. Here it means a global mean surface near liquid-water temperatures. It does not mean comfortable, inhabited, or Earth-like in detail. Local climates could differ sharply from the global mean. Pressure also controls whether liquid water is stable at all. Keeping the definition narrow prevents the audit from overclaiming. The same discipline is demanded of the headlines being audited."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base case looks reassuring until albedo is allowed to move. At albedo 0.30, equilibrium temperature is 255.8 kelvin. That is almost exactly the terrestrial equilibrium scale. Add a thirty-three-kelvin greenhouse offset and the surface reaches 288.8 kelvin. A summary could call that Earth-like and stop. But the resemblance was inserted through two assumptions. Albedo 0.30 was assumed, not measured. The terrestrial greenhouse offset was also assumed, not measured. Distance supplied only the incident flux of 1.02.\n\nAt albedo 0.10, the same planet has equilibrium temperature 272.4 kelvin. Absorbed flux rises to 0.918 times the terrestrial incident scale. Even a modest fifteen-kelvin greenhouse offset gives 287.4 kelvin. That surface is temperate with a much weaker atmosphere. With no greenhouse offset, it remains just below freezing on average. With sixty kelvin of warming, it reaches 332.4 kelvin. One dark planet can therefore be frozen, temperate, or hot. The orbit never changes during those three stories.\n\nAt albedo 0.50, equilibrium temperature falls to 235.2 kelvin. Absorbed flux is only 0.510 on the same relative scale. A terrestrial-scale offset lifts the surface to 268.2 kelvin. That average remains below freezing. A sixty-kelvin offset lifts it to 295.2 kelvin instead. Strong warming can thus compensate for strong reflection. The compensation is the degeneracy in its clearest form. Temperature alone cannot tell whether reflection or warming dominated.\n\nAt albedo 0.60, equilibrium temperature is only 222.4 kelvin. Absorbed flux drops to 0.408 relative units. Even thirty-three kelvin of warming gives just 255.4 kelvin. That planet stays frozen in global average. Yet sixty kelvin of warming gives 282.4 kelvin. A bright planet with a thick greenhouse atmosphere can be temperate. Its incident flux is still 1.02 times Earthly flux. Calling it temperate from distance alone would be luck, not inference.\n\nThree combinations cluster near a temperate surface. Dark albedo with weak warming gives 287.4 kelvin. Terrestrial albedo with terrestrial warming gives 288.8 kelvin. Bright albedo with strong warming gives 282.4 kelvin. Those planets would differ in clouds, ice, pressure, and spectra. They would present different targets for atmospheric characterisation. Yet a distance-only announcement would describe them identically. The identical description hides the very properties observers need next. That is why degeneracy is an observational problem, not only a wording problem.\n\nThe inverse calculation makes the same point geometrically. To obtain equilibrium temperature 255 kelvin at albedo 0.10, distance must be 0.160 units. At albedo 0.30, the required distance is 0.141 units. At albedo 0.60, it is only 0.107 units. The bright planet must sit about one third closer. Equivalently, the dark planet can sit about fifty percent farther. A zone drawn for one albedo misplaces the others. The misplacement is large compared with typical orbital precision.\n\nSensitivity analysis shows where measurement effort pays. Near albedo 0.30, the derivative is about minus ninety-one kelvin per unit albedo. An albedo uncertainty of 0.10 therefore means about nine kelvin. That rivals a substantial greenhouse uncertainty. By contrast, a five percent distance error changes flux by about ten percent. Equilibrium temperature then changes by roughly six kelvin. Precise distance cannot compensate for unknown reflectivity. The error budget is dominated by the planet, not the orbit.\n\nRecent thermal-emission observations show this is not a classroom worry [11]. Greene and colleagues measured dayside emission from TRAPPIST-1 b. The brightness temperature was consistent with a dark, airless rock. Heat redistribution appeared very poor. That planet is not in the habitable zone, so it is not a direct analogue. Its lesson is methodological: albedo and atmosphere must be measured. Assuming an Earth-like blanket would have misdescribed the dayside. Observation replaced assumption and changed the physical story.\n\nTRAPPIST-1 c supplied the complementary lesson [12]. Zieba and colleagues detected its dayside thermal emission with JWST. A thick carbon-dioxide atmosphere was disfavoured. Bare rock and some thinner atmospheres remained possible. Again, distance and flux did not settle the surface state. Eclipse depth carried information that orbital position could not. For a habitable-zone planet, phase curves and spectra must do similar work. Until then, temperate remains a hypothesis with stated assumptions.\n\nNone of this makes the habitable zone useless. It remains an excellent first filter for scarce telescope time. It tells observers where liquid water is not ruled out by flux. It also connects stellar evolution, climate limits, and planet occurrence. The error begins when a filter is reported as a finding. A careful statement names incident flux and assumed albedo. It separates equilibrium temperature from surface temperature. It states what greenhouse warming would be required. Those three habits cost little and prevent most overclaiming.\n\nA practical reporting rule follows from the table. Never report a cool-star planet as temperate from distance alone. Report relative flux first, because distance and luminosity determine it. Report equilibrium temperature only with its albedo attached. Report surface temperature only with its greenhouse assumption attached. Then state which observation could break the degeneracy. Reflected light can constrain albedo and clouds. Thermal phase curves can constrain redistribution and atmosphere. Spectroscopy can test gases that provide warming.\n\nThe limits of this audit should be read plainly. The greenhouse offset is additive and therefore simplified. Real warming depends on pressure, composition, clouds, and temperature itself. Albedo and greenhouse effect are coupled through ice and water vapour. Global mean temperature hides day-night and latitudinal contrasts. A frozen mean can still allow local liquid water. A temperate mean can still hide an uninhabitable dayside. Those caveats strengthen the main conclusion rather than weaken it. More realism adds more ways for one distance to host different surfaces.\n\nConsider what follow-up observations would prioritise under each scenario. A dark, weakly warmed planet needs atmospheric detection most urgently. Its temperate surface depends on retaining some greenhouse gas. A bright, strongly warmed planet needs pressure and composition constraints. Its surface depends on an atmosphere thick enough to compensate reflection. A terrestrial analogue needs confirmation that both dials truly match Earth. The same orbit therefore generates three different observing programmes. Degeneracy is not an abstract nuisance; it allocates telescope time.\n\nPhase curves offer one route through the ambiguity [11]. Watching thermal emission change around the orbit maps day and night. A large contrast suggests poor heat redistribution or little atmosphere. A small contrast suggests efficient transport by air or ocean. Reflected-light phase curves add cloud and surface information. Neither measurement reads surface temperature directly. Together, they narrow the combinations that remain physically coherent. Narrowing combinations is exactly what the audit asks for.\n\nSpectroscopy offers a second route, with its own traps [12]. Carbon dioxide, water vapour, and methane absorb at characteristic wavelengths. Detecting a gas does not by itself measure surface pressure. Clouds can hide the lower atmosphere where warming is decided. A featureless spectrum can mean clouds, thin air, or no air. Each interpretation carries a different greenhouse offset. The audit table shows why that difference matters in kelvin. Ambiguous spectra leave several rows and columns alive.\n\nThe result also reframes what a null result would mean. Failing to find an atmosphere on one zone planet is informative. It would show that correct distance did not protect volatiles. Stellar activity, impacts, or formation history may have stripped the air. That outcome would not invalidate the habitable-zone concept. It would confirm that the zone is a filter, not a guarantee. Negative results discipline the shortcut better than celebrations do.\n\nThere is a temptation to average the sixteen combinations instead. Averaging would produce a single reassuring temperature near the middle. That average would correspond to no physical planet in the table. It would also smuggle in equal probabilities for every scenario. The audit refuses that comfort. A spread with named causes is more useful than a mean without meaning. Decision makers can act on a spread by requesting discriminating observations.\n\nTeaching use may be the most immediate application. Students can compute the table before hearing any exoplanet names. They can then rewrite an overconfident headline in three conditional sentences. The exercise joins radiation balance, stellar luminosity, and scientific language. It also shows why equilibrium temperature carries its albedo with it. Few calculations deliver so much conceptual correction so cheaply. The invented planet earns its keep as a teaching instrument.\n\nPolicy for abstracts and summaries can borrow the same structure. Lead with measured distance, period, and incident flux. Follow with equilibrium temperature and its assumed albedo. End with the greenhouse warming required for liquid water. That order mirrors the chain of inference honestly. It also gives journalists a quotable sentence that stays true. Good reporting formats are part of good planetary science."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit a familiar shortcut in cool-star planet claims. The method fixed one invented planet at 0.14 astronomical units. Its star supplied 1.02 times the flux received by Earth. Only Bond albedo and an illustrative greenhouse offset were varied. That controlled comparison isolates what distance cannot decide. The contribution is a numerical degeneracy account, not a new planet. It gives teachers and readers a checkable alternative to verbal caution. Fifty kelvin of albedo spread is difficult to wave away.\n\nResults show equilibrium temperature falling from 272.4 to 222.4 kelvin. That fall follows albedo rising from 0.10 to 0.60. Surface combinations then range from frozen to hot at one orbit. Three unlike combinations still land between 282 and 289 kelvin. Kopparapu and colleagues were right to prefer flux over assumed temperature [4]. Shields and colleagues were right to treat M-dwarf habitability as many coupled processes [7]. Distance fixes the incoming energy, and little else. Albedo decides absorption, while air decides much of the surface response.\n\nTherefore, a habitable-zone distance should start the investigation, not end it. The honest claim is that flux permits liquid water under stated assumptions. The stronger claim of a temperate surface needs albedo and atmosphere evidence. Reflected light, thermal emission, phase curves, and spectra can supply that evidence. Until they do, the planet remains a candidate with a priced ambiguity. Right distance is necessary for the story. It is not sufficient for the ending.\n\nThe broader lesson extends beyond one invented orbit. Any single-number habitability claim should be asked three questions. What flux does the planet receive, and from what luminosity? What albedo was assumed to convert flux into temperature? What greenhouse warming was assumed to reach the surface? If any answer is missing, the claim is incomplete. If all three are present, disagreement can finally be scientific. Readers can vary one dial and watch the conclusion move.\n\nCool stars will keep supplying the nearest rocky-planet targets. Their zones are close, their periods are short, and their planets are numerous. That abundance makes disciplined language more important, not less. Each new candidate will tempt the same compressed headline. The table in this article offers a ready reply. Show the albedo, show the warming, and show the spread. Then let observation, rather than distance, earn the word temperate.\n\nIt is worth stating what this article has not shown. It has not shown that cool-star planets are usually frozen. It has not shown that greenhouse warming is usually weak or strong. It has not ranked the sixteen scenarios by likelihood. Real planets will occupy particular rows and columns for physical reasons. Formation, volatile delivery, geology, and stellar activity will decide. The audit only proves that distance cannot decide alone.\n\nThat negative result has positive value for the next discovery. Observers can state in advance which measurement breaks which degeneracy. Reflected light addresses albedo and cloud cover. Thermal phase curves address redistribution and atmospheric thickness. Spectra address the gases responsible for greenhouse warming. Each observation then answers a named question in kelvin. The path from candidate to climate becomes a checklist, not a leap.\n\nFor students, the closing exercise is simple and memorable. Take any headline calling a distant planet temperate. Underline the distance, the albedo, and the warming assumption. If two underlines are missing, rewrite the headline conditionally. The rewrite will be longer, but it will be physics. That habit, repeated across discoveries, is the real contribution. Right distance begins the story; measured air and reflectivity finish it."
+    }
+  ],
+  "slug": "cool-star-habitable-zone-albedo-greenhouse-degeneracy-distance-audit-physics",
+  "tables": [
+    {
+      "caption": "Surface-temperature combinations for the declared invented planet at one fixed distance, varying only Bond albedo and greenhouse offset.",
+      "rows": [
+        [
+          "Bond albedo",
+          "Absorbed flux (relative)",
+          "Equilibrium temperature (K)",
+          "Surface, +0 K",
+          "Surface, +15 K",
+          "Surface, +33 K",
+          "Surface, +60 K"
+        ],
+        [
+          "0.10",
+          "0.918",
+          "272.4",
+          "272.4",
+          "287.4",
+          "305.4",
+          "332.4"
+        ],
+        [
+          "0.30",
+          "0.714",
+          "255.8",
+          "255.8",
+          "270.8",
+          "288.8",
+          "315.8"
+        ],
+        [
+          "0.50",
+          "0.510",
+          "235.2",
+          "235.2",
+          "250.2",
+          "268.2",
+          "295.2"
+        ],
+        [
+          "0.60",
+          "0.408",
+          "222.4",
+          "222.4",
+          "237.4",
+          "255.4",
+          "282.4"
+        ]
+      ],
+      "source": "Computed from luminosity 0.02 solar, distance 0.14 astronomical units, relative flux 1.0204, and equilibrium temperature 278.3 times flux and one-minus-albedo fourth roots."
+    }
+  ],
+  "title": "Right Distance, Wrong Planet: Albedo and Greenhouse Degeneracy in a Cool-Star Habitable Zone Audit"
+}
