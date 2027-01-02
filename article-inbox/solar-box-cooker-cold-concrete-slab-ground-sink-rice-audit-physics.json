@@ -1,0 +1,251 @@
+{
+  "abstract": "The objective of this theoretical article is to audit a backyard warning about solar box cookers. The warning says a cold concrete slab steals enough heat to ruin rice. The method builds an invented composite thermal model with declared inputs. Three bottom insulation thicknesses cross four support arrangements. Three absorbed solar power levels complete thirty six scenarios. A lumped energy balance predicts time to ninety degrees Celsius. Series thermal resistance governs the bottom loss path. The results show a strong interaction between insulation and support. With thirty millimetres of insulation, every support succeeded under weak sun. Times ranged from about seventy four to eighty six minutes. With fifteen millimetres, concrete needed about one hundred ninety two minutes. Board plus foam and raised feet succeeded within about eighty six minutes. With ten millimetres, concrete and board never reached the target. Their equilibrium temperatures stayed below ninety degrees. The conclusion is conditional rather than absolute. Concrete matters decisively only when bottom insulation is thin. Sound insulation makes support choice a minor detail. Inspecting and repairing insulation should precede blaming the slab.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT102",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite inputs, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the cooker, slab, board, rice load, scenarios, counts and values are invented composite teaching constructions declared as such in the text, and no real cook, household or lunch was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Insulation resistance R_ins = thickness / (conductivity x area); 15 mm case: 0.015 / (0.04 x 0.36) = 1.04 K/W",
+    "Board resistance R_board = 0.020 / (0.15 x 0.36) = 0.37 K/W; foam adds 0.010 / (0.035 x 0.36) = 0.79 K/W",
+    "Total bottom resistance R_total = R_ins + R_support; thin concrete case: 1.04 + 0.15 = 1.19 K/W",
+    "Bottom heat flow at 90 C: Q = (90 - 25) / R_total; thin concrete case: 65 / 1.19 = 54.5 W",
+    "Load heat capacity C = 0.75 x 4186 + 0.5 x 1800 + 0.5 x 900 = 4490 J/K",
+    "Equilibrium temperature T_eq = (P_abs + 0.55 x 30 + 25 / R_total) / (0.55 + 1 / R_total); thin concrete weak sun: 91.8 C",
+    "Time to 90 C: t = tau x ln((T_eq - 30) / (T_eq - 90)), tau = C / (0.55 + 1 / R_total); thin concrete weak sun: 191.5 min"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "solar box cooker",
+    "concrete slab heat sink",
+    "thermal resistance",
+    "bottom insulation",
+    "rice cooking",
+    "cooking power audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:36:33Z",
+  "references": [
+    {
+      "authors": "Ebersviller, S. M.; Jetter, J. J.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://doi.org/10.1016/j.solener.2020.07.056",
+      "title": "Evaluation of performance of household solar cookers",
+      "url": "https://doi.org/10.1016/j.solener.2020.07.056",
+      "year": 2020
+    },
+    {
+      "authors": "American Society of Agricultural and Biological Engineers",
+      "database": "crossref",
+      "source": "ASABE Standards",
+      "source_site": "https://cleancooking.org/binary-data/DOCUMENT/file/000/000/79-1.pdf",
+      "title": "ASAE S580.1: Testing and Reporting Solar Cooker Performance",
+      "url": "https://cleancooking.org/binary-data/DOCUMENT/file/000/000/79-1.pdf",
+      "year": 2013
+    },
+    {
+      "authors": "Misra, N.; Anand, A.; Pandey, S.; Kant, K.; Shukla, A.; Sharma, A.",
+      "database": "doaj",
+      "source": "Energies",
+      "source_site": "https://doi.org/10.3390/en16041697",
+      "title": "Box-Type Solar Cookers: An Overview of Technological Advancement, Energy, Environmental, and Economic Benefits",
+      "url": "https://doi.org/10.3390/en16041697",
+      "year": 2023
+    },
+    {
+      "authors": "Wassie, H. M.; Getie, M. Z.; Alem, M. S.; Kotu, T. B.; Salehdress, Z. M.",
+      "database": "pubmed",
+      "source": "Heliyon",
+      "source_site": "https://doi.org/10.1016/j.heliyon.2022.e12324",
+      "title": "Experimental investigation of the effect of reflectors on thermal performance of box type solar cooker",
+      "url": "https://doi.org/10.1016/j.heliyon.2022.e12324",
+      "year": 2022
+    },
+    {
+      "authors": "El-Sebaii, A. A.; Ibrahim, A.",
+      "database": "elsevier",
+      "source": "Renewable Energy",
+      "source_site": "https://doi.org/10.1016/j.renene.2005.01.007",
+      "title": "Experimental testing of a box-type solar cooker using the standard procedure of cooking power",
+      "url": "https://doi.org/10.1016/j.renene.2005.01.007",
+      "year": 2005
+    },
+    {
+      "authors": "Collares-Pereira, M.; Cavaco, A.; Tavares, A.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://doi.org/10.1016/j.solener.2018.03.040",
+      "title": "Figures of merit and their relevance in the context of a standard testing and performance comparison methods for solar box-cookers",
+      "url": "https://doi.org/10.1016/j.solener.2018.03.040",
+      "year": 2018
+    },
+    {
+      "authors": "Geddam, S.; Dinesh, G. K.; Sivasankar, T.",
+      "database": "elsevier",
+      "source": "Solar Energy",
+      "source_site": "https://doi.org/10.1016/j.solener.2015.01.014",
+      "title": "Determination of thermal performance of a box type solar cooker",
+      "url": "https://doi.org/10.1016/j.solener.2015.01.014",
+      "year": 2015
+    },
+    {
+      "authors": "Duffie, J. A.; Beckman, W. A.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://doi.org/10.1002/9781118671603",
+      "title": "Solar Engineering of Thermal Processes",
+      "url": "https://doi.org/10.1002/9781118671603",
+      "year": 2013
+    },
+    {
+      "authors": "Shafigh, P.; Asadi, I.; Mahyuddin, N. B.",
+      "database": "elsevier",
+      "source": "Journal of Building Engineering",
+      "source_site": "https://doi.org/10.1016/j.jobe.2018.04.021",
+      "title": "Concrete as a thermal mass material for building applications: A review",
+      "url": "https://doi.org/10.1016/j.jobe.2018.04.021",
+      "year": 2018
+    },
+    {
+      "authors": "TenWolde, A.; McNatt, J. D.; Krahn, L.",
+      "database": "crossref",
+      "source": "Forest Products Laboratory",
+      "source_site": "https://doi.org/10.2172/6059532",
+      "title": "Thermal properties of wood and wood panel products for use in buildings",
+      "url": "https://doi.org/10.2172/6059532",
+      "year": 1988
+    },
+    {
+      "authors": "Snow, J.; Herzog, B.; O'Brien, L.; Li, L.",
+      "database": "crossref",
+      "source": "BioResources",
+      "source_site": "https://doi.org/10.15376/biores.19.3.6142-6159",
+      "title": "Characterization of wood fiber insulation for the development of wood fiber-insulated panels (WIPs) for use in building envelope",
+      "url": "https://doi.org/10.15376/biores.19.3.6142-6159",
+      "year": 2024
+    },
+    {
+      "authors": "Briffaz, A.; Mestres, C.; Matencio, F.; Pons, B.; Dornier, M.",
+      "database": "elsevier",
+      "source": "Journal of Cereal Science",
+      "source_site": "https://doi.org/10.1016/j.jcs.2013.08.001",
+      "title": "Modelling starch phase transitions and water uptake of rice kernels during cooking",
+      "url": "https://doi.org/10.1016/j.jcs.2013.08.001",
+      "year": 2013
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A backyard cook sets a foil lined solar box cooker on a concrete slab. The slab feels cool in the morning shade. A neighbour warns that the cold ground will steal the lunch. The cook moves the box onto a wooden board instead. The rice cooks, and the board receives the credit. That small story contains a claim worth auditing. The claim says that support choice decides whether rice cooks at all. It treats concrete as a bottomless heat sink. It treats wood as a simple rescue. Neither half is generally true. The bottom of the box already contains insulation.\n\nThat insulation sits between the hot interior and any support. Heat must cross the insulation before it reaches concrete or wood. A support can therefore matter a lot or very little. The deciding variable is the resistance already inside the box. This article audits the warning with a transparent thermal model. It asks when a cold slab changes the cooking outcome. It also asks when the warning exaggerates a minor loss. The answer is conditional rather than theatrical. Thick bottom insulation makes the support a second order detail. Thin or damaged bottom insulation makes the support decisive. That distinction is the contribution of this audit.\n\nIt replaces a household rule of thumb with a checkable condition. Household solar cookers have been measured under a standard protocol [1]. In that evaluation, a box cooker reached about sixty five watts. The value was standardized cooking power at a fifty degree difference [1]. Sixty five watts is a modest power for a family pot. Small extra losses can therefore change heating times noticeably. Yet modest power does not make every loss path dominant. Each path must be compared with the others in watts. The standard behind that measurement is ASAE S580.1 [2]. It normalizes cooking power for insolation and temperature difference [2]. It also specifies loading, wind limits, and recording intervals [2].\n\nThose controls exist because outdoor cooking tests are easily confounded. A support comparison needs the same discipline. Changing the board while clouds change proves very little. Changing the board while the pot load changes proves even less. Reviews of box cookers list many interacting design variables [3]. Reflectors, glazing, absorber colour, and insulation all shift performance [3]. A single backyard success cannot separate those influences. The audit therefore holds every other variable fixed. Only the support resistance and bottom insulation thickness vary. Sun power is treated as an explicit scenario variable. The pot, rice mass, and water mass never change.\n\nThat design isolates the ground sink question cleanly. Reflector experiments show how large optical gains can be [4]. Mirror reflectors raised efficiency sharply in one box cooker study [4]. Those gains can dwarf a few watts lost downward. A cook who adds reflectors and a board together cannot credit the board. The same caution applies to reaiming the box at noon. It applies to a darker pot or a tighter lid. Everyday cooking bundles many small improvements at once. Physics auditing unbundles them one at a time. The scene here is deliberately ordinary. A square box has a base sixty centimetres on each side.\n\nIts base area is therefore zero point three six square metres. Inside sits a black pot with rice and water. Aluminium foil reflectors feed extra sunlight through the glazing. The catalogued school theme is exactly this backyard rice cooker. The physics belongs to sustainable thermal systems and heat transfer. Students can predict the effect before touching the apparatus. They can also build the prototype and test the prediction. That makes the question useful beyond one lunch. It connects conduction, thermal resistance, and energy balance. It also connects measurement uncertainty with everyday advice. The invented composite scenario is declared openly here.\n\nNo real cook, slab, board, or lunch was measured. Every number below comes from stated inputs and equations. A reader can repeat each calculation with a hand calculator. That repeatability is the point of the exercise. Three support arrangements receive detailed treatment. The first places the box directly on cold concrete. The second places it on a twenty millimetre wooden board. The third adds a thin foam mat under the board. A fourth arrangement raises the box on four small feet. Each arrangement receives an explicit thermal resistance. Bottom insulation thickness takes three values.\n\nThirty millimetres represents a sound homemade box. Fifteen millimetres represents a thin or compressed layer. Ten millimetres represents a poor or damaged layer. Absorbed solar power takes three scenario values. Ninety watts represents weak or partly cloudy sun. One hundred ten watts represents a fair late morning. One hundred thirty watts represents strong clear sun. These are absorbed watts inside the box, not incident watts. The distinction matters for honest bookkeeping. Incident sunlight on the aperture is much larger. Glazing losses and imperfect absorption remove much of it.\n\nThe model starts after those optical losses. It then follows heat into the load and out through losses. Top and side losses receive one combined conductance. Bottom loss receives the series resistance treatment. The load temperature rises according to a lumped energy balance. The target is ninety degrees Celsius in the pot. Ninety degrees is hot enough for rice gelatinization to proceed. It is also below boiling, so evaporation stays modest. Time to reach ninety degrees is the headline outcome. Equilibrium temperature is the second outcome. Bottom heat flow at ninety degrees is the third outcome.\n\nTogether they show speed, ceiling, and mechanism. A support that only changes speed is an inconvenience. A support that lowers the ceiling below ninety is a failure. That difference separates annoyance from a ruined lunch. The audit will show both regimes in one table. It will also show the boundary between them. Readers should watch the insulation thickness rows closely. The support columns tell only half the story. The interaction between row and column is the finding. Simple advice usually hides interactions of this kind. Good thermal design exposes them before materials are bought.\n\nA board is cheap, so using one is rarely harmful. The audit does not argue against boards or mats. It argues against crediting them with magical powers. It also argues against blaming concrete for every failure. Sometimes the real culprit is thin insulation. Sometimes it is weak sun or an overloaded pot. Correct diagnosis saves money and frustration. It also directs effort toward the largest loss path. That is the practical promise of this article. The theoretical background now builds the required tools. It covers cooking power, figures of merit, and conduction.\n\nIt then treats concrete, wood, and rice in turn. The approach section states the model completely. The discussion section reads the numbers without exaggeration. The conclusion returns a usable rule for the backyard. That rule will mention insulation before it mentions concrete. It will also state the conditions where concrete truly matters."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Solar cooker testing begins with cooking power in watts. Early box cooker tests used the standard cooking power procedure [5]. That work related power to the temperature difference above ambient [5]. Power falls as the pot gets hotter than the air. Losses grow with that same temperature difference. The crossing of gain and loss sets the ceiling temperature. Figures of merit summarize this balance in compact form [6]. The first figure compares optical gain with heat loss [6]. The second figure describes heat exchange with the load [6]. Critics have proposed revisions to make these figures clearer [6]. The present audit uses watts and resistances instead.\n\nWatts are easier to audit than dimensionless figures. A reader can ask where each watt went. Resistance language answers that question path by path. Determination of thermal performance needs both gain and loss terms [7]. Stagnation tests reveal the loss side without a load [7]. Loaded tests reveal how fast useful heat reaches water [7]. The model below combines both ideas in one balance. Absorbed power enters the lumped interior node. Top and side losses leave toward ambient air. Bottom loss leaves toward the support sink. The remainder raises the temperature of rice, water, and pot.\n\nSolar engineering texts treat collectors with this same balance [8]. Useful gain equals absorbed radiation minus thermal losses [8]. Loss coefficients lump conduction, convection, and radiation together [8]. The lumping is honest when its limits are stated. Here the bottom path is unlumped on purpose. It is the path under audit, so it stays visible. Every other path hides inside one combined conductance. That choice focuses attention without hiding the total. Conduction through a flat layer follows a simple law. Heat flow equals conductivity times area times temperature difference. The result is divided by the layer thickness.\n\nThermal resistance is thickness divided by conductivity and area. Resistances in series simply add together. That addition is the mathematical heart of this audit. The bottom insulation and the support sit in series. A large insulation resistance makes support differences small. A small insulation resistance exposes support differences fully. This is why the same slab can be harmless or fatal. Concrete is a genuine thermal mass material [9]. It absorbs and stores heat before releasing it later [9]. Its conductivity is far higher than insulation materials [9]. A thick slab also offers a large spreading volume.\n\nHeat entering the slab top surface diffuses downward and sideways. The slab surface therefore stays comparatively cool. In resistance terms, concrete presents a small resistance. The audit assigns it zero point one five kelvin per watt. That value bundles contact and spreading effects together. It is an invented composite input, stated for checking. Wood behaves very differently from concrete. Thermal properties of wood depend on density and moisture [10]. Solid wood conducts far less heat than concrete does [10]. A board also has limited thickness and mass. Its underside warms up during a long cooking session.\n\nThe audit models the board as a conduction layer. Twenty millimetres of wood give a calculable resistance. With conductivity zero point one five, the value is clear. Resistance equals zero point zero two divided by the product. The product is zero point one five times zero point three six. That gives about zero point three seven kelvin per watt. Wood fibre insulation conducts even less than solid wood [11]. Measured boards showed conductivity below zero point zero six [11]. A foam mat behaves similarly as a thin insulating layer. Ten millimetres of foam add a large series resistance. The audit uses conductivity zero point zero three five for foam.\n\nThat yields about zero point seven nine kelvin per watt. Board plus mat therefore reach about one point one six. Four small feet create yet another path. Most of the base then faces still air instead. Air gaps resist conduction but allow some convection and radiation. The audit assigns the feet arrangement one point five. That is an effective resistance, not a material property. It is declared as an invented composite estimate. Sensitivity checks later test whether it drives conclusions. Rice cooking adds a food physics layer. Starch gelatinization in rice occurs across a temperature range [12].\n\nWater uptake by kernels depends on temperature and time [12]. Gelatinization begins well below boiling in excess water [12]. A pot held near ninety degrees cooks rice given time. A pot stuck near seventy degrees cooks slowly and unevenly. The ninety degree target is therefore physically sensible. It is not a claim that rice needs exactly ninety. It is an audit threshold with a stated rationale. Time above eighty degrees also matters for texture. The discussion will mention holding behaviour briefly. Evaporation is neglected below the target temperature. A lidded pot loses little water before ninety degrees.\n\nThat simplification is stated rather than hidden. The lumped load heat capacity needs three terms. Water dominates with its large specific heat. Rice contributes a smaller sensible heat term. The aluminium pot contributes the smallest term. Together they give about forty four ninety joules per kelvin. That number sets the thermal inertia of the lunch. Dividing by total conductance gives the time constant. A large time constant means slow approach to equilibrium. Equilibrium itself depends on power and conductance. Both quantities appear in the approach equations.\n\nThe theory now supports a clean prediction. With thick insulation, support changes should be modest. With thin insulation, support changes should be large. Weak sun should amplify every difference. Strong sun should mask support differences in time. It should not erase them in bottom heat flow. Those predictions are testable within the model. They are also testable in a schoolyard prototype. Students could swap supports on matched sunny days. They would need matched loads and recorded insolation. The standard protocol supplies that recording discipline [2].\n\nWithout it, weather noise swamps the support effect. With it, the interaction should become visible. That educational payoff motivates the audit format. Physics advice improves when conditions travel with it. A rule without conditions is only a slogan. The next section states every input before any result. No hidden parameter will appear later. Readers who dislike an input can substitute their own. The equations are short enough for that substitution. That openness separates an audit from an advertisement."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit with invented composite data. No experiment was performed for this article. Every input is declared in this section. Every output follows from the stated equations. The selection of scenarios follows a factorial design. Three insulation thicknesses cross four support arrangements. Three absorbed power levels cross both factors. That gives thirty six scenario combinations in total. The sample is therefore a complete grid, not a selection. Inclusion criteria were fixed before computing outcomes. A scenario counts as cooking success under one rule.\n\nThe pot must reach ninety degrees within one hundred twenty minutes. That window matches a late morning cooking session. Exclusion applies to no scenario in the grid. Even failures remain in the tables and discussion. Removing failures would flatter every support arrangement. The protocol has five explicit steps. Step one fixes the box and load geometry. Step two assigns material conductivities and thicknesses. Step three computes series resistances for the bottom path. Step four solves the lumped energy balance analytically. Step five applies the success criteria to each scenario.\n\nThe analysis compares times, ceilings, and bottom flows. It also checks sensitivity to the feet resistance estimate. Sources for material behaviour were cited in the background. Numerical inputs remain invented composite teaching values. That separation keeps literature and invention distinct. The box base measures zero point six metres square. Base area is zero point three six square metres. Bottom insulation conductivity is zero point zero four. That value suits cardboard, cork, or similar homemade layers. Thickness values are thirty, fifteen, and ten millimetres. Insulation resistance equals thickness over conductivity times area.\n\nThirty millimetres give about two point zero eight kelvin per watt. Fifteen millimetres give about one point zero four. Ten millimetres give about zero point six nine. Support resistances were derived in the background section. Concrete receives zero point one five kelvin per watt. The wooden board receives zero point three seven. Board plus foam mat receives one point one six. Four feet receive an effective one point five. Total bottom resistance is the series sum. Bottom conductance is the reciprocal of that sum. Top and side losses use one combined conductance.\n\nThat conductance is zero point five five watts per kelvin. It covers glazing, walls, lid edges, and small leaks. Ambient air temperature is thirty degrees Celsius. The support sink temperature is twenty five degrees. The slab starts cooler than air because of morning shade. The pot and contents also start at thirty degrees. Absorbed solar power is ninety, one hundred ten, or one thirty. Those values are watts absorbed inside the box. They already include reflector and glazing effects. The load contains zero point seven five kilograms of water. It contains zero point five kilograms of dry rice.\n\nThe aluminium pot mass is zero point five kilograms. Specific heats are forty one eighty six for water. Rice uses eighteen hundred joules per kilogram kelvin. Aluminium uses nine hundred in the same units. Total heat capacity is about forty four ninety joules per kelvin. The governing balance is a first order equation. Heat capacity times temperature rate equals net power. Net power is absorbed power minus both loss terms. Top loss is conductance times temperature above ambient. Bottom loss is temperature above sink over total resistance. The solution is an exponential approach to equilibrium.\n\nEquilibrium temperature follows from setting net power to zero. The time constant is heat capacity over total conductance. Time to ninety degrees uses the logarithmic formula. If equilibrium stays below ninety, time is infinite. Such scenarios are reported as never reaching target. Bottom heat flow at ninety degrees is also computed. That flow shows the mechanism behind time differences. Rounding follows a stated convention throughout. Temperatures are reported to one decimal place. Times are reported to one decimal place in minutes. Heat flows are reported to one decimal place in watts.\n\nResistances are reported to two or three decimals. Small rounding differences do not change any conclusion. The compare step uses three contrasts. First, supports are compared within each insulation row. Second, insulation rows are compared within each support. Third, power levels are compared across the whole grid. The review step checks physical plausibility of outputs. Equilibrium temperatures above one hundred fifty need caution. Real pots would boil and lose water before that point. The model still reports the mathematical ceiling. Discussion treats those ceilings as extrapolations, not predictions.\n\nTimes to ninety degrees remain meaningful before boiling. Bottom flows at ninety degrees also remain meaningful. Limitations are declared here rather than discovered later. The interior is one lumped node, not a temperature field. The absorber plate is hotter than the pot in reality. Contact between pot and absorber is assumed perfect. Wind effects hide inside the combined conductance. Cloud transients are absent from the constant power scenarios. Slab temperature is fixed, although real slabs warm slowly. Board underside warming is also neglected. Those simplifications favour clean comparison over realism.\n\nSensitivity discussion will ask whether they threaten conclusions. The main interaction is algebraic, so it should survive. Series resistance addition does not depend on lumped details. Any model with series layers shows the same pattern. That robustness is the methodological strength here. A school prototype could test the pattern directly. Students would build two boxes with different bottom insulation. They would cook matched loads on slab and board. They would record insolation, wind, and pot temperature. The standard protocol guides those recordings [2]. Repeating across days would average weather noise.\n\nThe prediction is an interaction, not a main effect. Thin bottom boxes should show large support differences. Thick bottom boxes should show small support differences. That prediction can fail, which makes it scientific. The results section now presents the grid outcomes."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results confirm the predicted interaction clearly. Start with the sound box and thirty millimetres of insulation. Under weak sun, concrete reaches ninety degrees in eighty six minutes. The wooden board reaches target in eighty two point eight minutes. Board plus foam needs seventy six point one minutes. Four feet need seventy four point four minutes. The whole support spread is under twelve minutes. Every arrangement succeeds inside the two hour window. Concrete is slowest, but it is not fatal. The neighbour warning fails for this well insulated box. Bottom heat flow explains the modest spread.\n\nAt ninety degrees, concrete draws twenty nine point one watts. The board draws twenty six point five watts. Board plus foam draws twenty point zero watts. Feet draw eighteen point one watts. The concrete penalty over feet is eleven watts. Eleven watts matter, yet the lunch still cooks. Equilibrium temperatures tell the same story. Weak sun ceilings range from one eighteen to one thirty seven. All ceilings sit comfortably above the target. The support changes speed more than feasibility here. Now thin the insulation to fifteen millimetres.\n\nWeak sun changes the picture completely. Concrete needs one hundred ninety one point five minutes. That exceeds the two hour cooking window. The board needs one hundred twenty two point nine minutes. That also misses the window, though narrowly. Board plus foam needs eighty six point four minutes. Feet need eighty one point seven minutes. The support spread grows to about one hundred ten minutes. Two arrangements fail and two succeed comfortably. The same slab now decides the lunch outcome. Bottom flows show why the regime changed.\n\nConcrete draws fifty four point five watts at ninety degrees. The board draws forty six point zero watts. Board plus foam draws twenty nine point five watts. Feet draw twenty five point six watts. The concrete penalty over feet is now twenty nine watts. That penalty rivals half the standardized cooking power [1]. No modest box can ignore a loss of that size. Equilibrium ceilings confirm the danger. Concrete equilibrates at ninety one point eight degrees. It barely creeps above the target at all. The board ceiling is ninety eight point seven degrees.\n\nFoam and feet ceilings exceed one hundred seventeen degrees. A ceiling near the target means endless slow approach. The logarithmic time formula punishes small margins. That mathematics matches kitchen experience with weak stoves. Thin the insulation further to ten millimetres. Weak sun then defeats concrete and board entirely. Concrete equilibrates at seventy eight point five degrees. It never reaches the ninety degree target. The board equilibrates at eighty seven point three degrees. It also never reaches target under weak sun. Board plus foam reaches target in ninety four point seven minutes.\n\nFeet reach target in eighty six point six minutes. Support choice now separates success from total failure. The warning about concrete becomes literally true here. Yet the deeper cause is the ruined bottom insulation. A sound box on concrete beat a ruined box on wood. Compare eighty six minutes against never reaching target. That contrast should guide repair priorities. Fixing insulation beats shopping for exotic supports. A foam mat is a cheap emergency repair, though. It adds series resistance where the box lacks it. Feet achieve a similar rescue by breaking contact.\n\nBoth rescues work through the same algebra. They raise total bottom resistance substantially. Stronger sun masks the problem without removing it. At one hundred thirty absorbed watts, times compress. The fifteen millimetre concrete case needs fifty eight point five minutes. Feet need forty six point three minutes in that row. The spread shrinks to about twelve minutes. A cook testing only at noon would dismiss the warning. The same cook at ten in the morning would curse the slab. Time of day therefore confounds casual support comparisons. Standardized testing exists to prevent that confusion [2].\n\nRecording insolation separates sun strength from support effect. The middle power level shows the transition zone. At one hundred ten watts with fifteen millimetres, all succeed. Concrete needs eighty three point five minutes there. Feet need fifty eight point nine minutes. The spread is about twenty five minutes. That is noticeable but not lunch threatening. With ten millimetres at middle power, concrete still struggles. Its ceiling sits almost exactly at ninety degrees. The logarithmic approach stretches toward infinity there. Board plus foam and feet succeed in about an hour.\n\nThe boundary between regimes is thus power dependent. Weak sun plus thin insulation is the danger corner. Strong sun or thick insulation each provide safety. Both together make support choice nearly irrelevant. That two dimensional safety map is the audit result. It replaces a one dimensional slogan about concrete. Practical advice can now be stated with conditions. First inspect the bottom insulation of the box. If it is thick, dry, and intact, cook anywhere level. A board still helps stability and protects the box base. It may save ten minutes under weak sun.\n\nThat saving is welcome but not decisive. If insulation is thin, compressed, or damp, act differently. Raise the box on feet or add a foam mat. Avoid direct contact with cold massive surfaces. Then repair the insulation when materials allow. Damp insulation deserves special mention here. Water raises conductivity of porous insulating layers. A box stored on wet ground may lose bottom resistance. The slab then gets blamed for a moisture problem. Drying the box may restore performance without any board. That possibility follows directly from resistance algebra.\n\nConductivity sits in the denominator of insulation resistance. Doubling conductivity halves that resistance. The grid rows effectively simulate that degradation. Fifteen millimetres of dry insulation resemble thirty damp ones. The equivalence is approximate but instructive. Storage advice therefore joins cooking advice. Keep the box dry, and the slab matters less. Sensitivity to the feet estimate deserves a check. Suppose feet resistance were only zero point eight instead. Total resistance with fifteen millimetres becomes one point eight four. Bottom flow at ninety degrees becomes thirty five point three watts.\n\nThat still beats concrete at fifty four point five watts. The rescue conclusion survives a pessimistic feet estimate. Suppose concrete resistance were zero point three instead. Bottom flow becomes forty eight point four watts. Concrete still loses far more than foam or feet. The ranking is robust across plausible inputs. Exact minutes move, but the interaction remains. That robustness matters more than decimal places. The lumped model also deserves scrutiny. Real absorber plates run hotter than the pot contents. Bottom loss is driven by plate temperature, not pot temperature.\n\nUsing pot temperature may underestimate bottom flow. The underestimate applies to every support arrangement. It may widen absolute differences between supports. It should not reverse their ranking. Series resistance logic still governs the pattern. Wind is another omitted variable. Wind raises top and side losses through the glazing. That lowers ceilings and lengthens all cooking times. It does not change bottom resistance ordering. A windy day pushes every scenario toward the danger corner. Shelter from wind may matter more than the board.\n\nCooks should therefore rank interventions by watts. Reflector alignment can add tens of watts optically [4]. Wind shelter can save many watts from the top. Bottom support saves watts only when insulation is thin. Load reduction saves energy directly and always helps. Halving the water mass nearly halves heating time. That option beats every support trick in the grid. The audit thus returns a hierarchy of interventions. Sun, shelter, load, and insulation come first. Support choice comes after those larger terms. Except in the danger corner, where it jumps the queue.\n\nConditional hierarchies are more useful than absolute ones. They tell the cook what to fix first today. They also tell students what to measure first. A classroom version of this audit is easy to imagine. Students predict times before building anything. They then test two insulation thicknesses on two supports. Matched loads and recorded insolation keep the test honest. The interaction pattern becomes the assessed discovery. That aligns with sustainable thermal system design skills. It also teaches that advice needs boundary conditions. The rice itself adds one final nuance.\n\nGelatinization proceeds during the approach to ninety degrees [12]. Rice in the slow concrete case is not raw at failure. It may be partly gelatinized yet unevenly cooked. Texture suffers even when starch chemistry partly completes. Holding near eighty degrees for long periods helps somewhat. Food safety also prefers prompt thorough heating. The ninety degree threshold remains a reasonable audit line. It should not be read as a culinary law. Different rice varieties shift gelatinization ranges [12]. Brown rice needs more time and water than milled rice. Those variations move times without changing support physics.\n\nThe audit conclusion is about heat paths, not recipes. It survives reasonable changes in the target temperature. A target of eighty five degrees would shorten all times. Failures at ten millimetres would partly become successes. The interaction pattern would remain clearly visible. A target of ninety five degrees would lengthen all times. More scenarios would fail under weak sun. Again the pattern, not the threshold, is the finding. That stability across thresholds strengthens the audit. The discussion now closes with the backyard scene. The neighbour was neither simply right nor simply wrong.\n\nThe neighbour was right for a thin bottomed box. The neighbour was wrong for a sound insulated box. Physics replaces the argument with an inspection. Look under the box before blaming the slab. Measure or estimate the insulation thickness there. Then decide whether feet or foam are needed. That is a better household rule than fear of concrete."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The audit asked whether a cold concrete slab ruins solar rice. The answer depends on bottom insulation thickness and sun strength. With thirty millimetres of insulation, every support succeeded. Weak sun times ranged from seventy four to eighty six minutes. Concrete was slowest by under twelve minutes. With fifteen millimetres, weak sun split the arrangements. Concrete and board missed the two hour window. Foam mat and feet succeeded with time to spare. With ten millimetres, concrete and board never reached target. Their equilibrium ceilings stayed below ninety degrees. Foam and feet still rescued the lunch.\n\nBottom heat flow explained every transition. Concrete drew fifty four point five watts in the thin case. Feet drew only twenty five point six watts there. Series resistance addition produced the whole pattern. Large insulation resistance hides support differences. Small insulation resistance exposes them fully. Strong sun masked differences that weak sun revealed. Casual noon tests can therefore mislead cooks badly. Standardized recording prevents that confusion [2]. The practical rule is conditional and short. Inspect bottom insulation before blaming the slab.\n\nCook on any level surface when insulation is sound. Raise the box or add foam when insulation is thin. Repair or dry the insulation for a lasting fix. Rank sun, shelter, load, and insulation before support. Support jumps the queue only in the danger corner. That corner combines weak sun with thin insulation. Students can test the predicted interaction directly. Matched loads and recorded insolation keep tests honest [1]. The discovery is an interaction, not a slogan. Advice with boundary conditions beats advice without them. The slab is a heat sink, but a conditional one.\n\nThe board is a rescue, but only when resistance is missing. That is the audited answer for the backyard cook. One more implication deserves emphasis before closing. Manufacturers and homemade builders should label bottom insulation clearly. A stated thickness helps buyers judge support sensitivity in advance. It also helps teachers design fair classroom comparisons. Repair kits could include a spare foam base mat. That mat is cheap insurance against thin or damp insulation. It travels easily and stores flat under the box. Feet are equally cheap when stability allows them. Neither accessory should be sold as a miracle.\n\nBoth should be sold as added series resistance. Honest labelling would improve the whole product category. It would also reduce unfair blame after cloudy failures. Cooks would check sun, load, and insulation first. Sellers would compete on measured cooking power instead [1]. Standards already provide the measurement language needed [2]. The missing piece is condition aware advice at purchase. This audit supplies a small piece of that advice. Its numbers are invented, but its algebra is general. Any reader can substitute local materials and climate values. The interaction should reappear whenever resistances add in series.\n\nThat generality is why a backyard question deserved a paper. Small thermal decisions repeat across millions of kitchens. Getting their conditions right saves fuel, time, and food. It also teaches physics where physics actually happens. The slab, the board, and the rice are enough. Future work could measure real boxes across support arrangements. Thermocouples under the base would trace bottom heat flow directly. Moisture content of insulation should be recorded alongside thickness. Slab temperature should be logged through the whole session. Those measurements would test the lumped model assumptions. They would also refine the effective feet resistance estimate.\n\nUntil then, the conditional rule stands on clear algebra. It asks for inspection before blame and measurement before advice. That habit serves cooks, students, and designers alike. It turns a neighbourly warning into usable physics knowledge."
+    }
+  ],
+  "slug": "solar-box-cooker-cold-concrete-slab-ground-sink-rice-audit-physics",
+  "tables": [
+    {
+      "caption": "Invented composite bottom-path resistances and heat flow at ninety degrees, fifteen millimetre bottom insulation, twenty five degree sink.",
+      "rows": [
+        [
+          "Support",
+          "Support resistance",
+          "Total bottom resistance",
+          "Bottom flow at 90 C",
+          "Weak-sun ceiling"
+        ],
+        [
+          "Cold concrete slab",
+          "0.15 K/W",
+          "1.19 K/W",
+          "54.5 W",
+          "91.8 C"
+        ],
+        [
+          "Wooden board 20 mm",
+          "0.37 K/W",
+          "1.41 K/W",
+          "46.0 W",
+          "98.7 C"
+        ],
+        [
+          "Board plus foam mat",
+          "1.16 K/W",
+          "2.21 K/W",
+          "29.5 W",
+          "117.4 C"
+        ],
+        [
+          "Four small feet",
+          "1.50 K/W",
+          "2.54 K/W",
+          "25.6 W",
+          "123.3 C"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Minutes for the rice load to reach ninety degrees under weak absorbed sun of ninety watts, by bottom insulation thickness and support; success means within one hundred twenty minutes.",
+      "rows": [
+        [
+          "Bottom insulation",
+          "Concrete slab",
+          "Wooden board",
+          "Board plus foam",
+          "Four feet"
+        ],
+        [
+          "30 mm",
+          "86.0 min, success",
+          "82.8 min, success",
+          "76.1 min, success",
+          "74.4 min, success"
+        ],
+        [
+          "15 mm",
+          "191.5 min, fail",
+          "122.9 min, fail",
+          "86.4 min, success",
+          "81.7 min, success"
+        ],
+        [
+          "10 mm",
+          "Never, ceiling 78.5 C",
+          "Never, ceiling 87.3 C",
+          "94.7 min, success",
+          "86.6 min, success"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    }
+  ],
+  "title": "The Slab Is Only Guilty Sometimes: Cold Concrete, Thin Bottom Insulation, and Rice in a Foil-Lined Solar Box Cooker"
+}
