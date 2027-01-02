@@ -1,0 +1,414 @@
+{
+  "abstract": "The objective of this article is to audit a timetable error in claims about a white painted classroom roof: reporting the largest indoor temperature reduction of the day as if every school shift received it. The method is a declared invented composite model, not a measurement, in which one naturally ventilated classroom is followed hour by hour through a hot day, the roof solar absorptance falls from 0.85 to 0.25 after painting, and the benefit is counted only during occupied hours as degree-hours above stated thresholds, with thermal lag tested at zero, one and two hours. The result is that the peak indoor reduction of 2.07 degrees Celsius belongs to the early afternoon, while the mean reduction is 1.08 degrees in a morning shift from 7 to 12 and 1.69 degrees in an afternoon shift from 13 to 18; above 30 degrees, painting saves 4.45 degree-hours for the morning shift and 8.48 degree-hours for the afternoon shift, and a two hour roof lag widens that ratio to 2.07 against 9.71 degree-hours. The conclusion is that a white roof should be judged by occupied-hour degree-hours for the actual timetable, not by a daily peak or a roof surface temperature, because the same paint is worth roughly twice as much to the afternoon class as to the morning class in this model.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT102",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the TOP 17 pre-test and quality verification before delivery.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every hourly temperature, reduction and degree-hour total is fully derived in the text, tables and equations from the declared model inputs.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the classroom, shifts, weather profile and roof states are a declared invented composite model stated as such in the text, and no school or product was measured or identified.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a Creative Commons Attribution 4.0 International (CC BY 4.0) license."
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Absorbed solar power at the roof: P_abs = alpha G A, with absorptance alpha = 0.85 dark or 0.25 white, irradiance G in W/m2 and roof area A = 60 m2",
+    "Sol-air excess at the roof surface: delta_T_solair = alpha G / h_o, with external surface coefficient h_o = 20 W/m2K; at G = 920 W/m2 the excess is 39.1 K dark and 11.5 K white",
+    "Solar roof heat gain into the room: Q_roof = U A alpha G / h_o, with U = 1.0 W/m2K, so Q_roof = 3 alpha G watts; at G = 920 W/m2 this is 2346 W dark and 690 W white",
+    "Indoor temperature: T_in = T_out + (Q_roof + Q_int) / H, with internal gains Q_int = 1800 W during occupation and total loss coefficient H = 800 W/K",
+    "Hourly paint benefit: delta_T_in = A (alpha_dark - alpha_white) G / (h_o H) = 0.00225 G kelvin, giving 0.27 K at G = 120 W/m2 and 2.07 K at G = 920 W/m2",
+    "Occupied degree-hours above threshold T*: DH = sum over occupied hours of max(0, T_in - T*) x 1 h; the benefit of painting is DH_dark - DH_white for the same shift and threshold"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "white roof",
+    "cool roof",
+    "classroom temperature",
+    "occupied hours",
+    "degree-hours",
+    "thermal lag"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:33:09Z",
+  "references": [
+    {
+      "authors": "Bretz, S. E.; Akbari, H.; Rosenfeld, A. H.",
+      "database": "crossref",
+      "source": "Atmospheric Environment",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Practical issues for using solar-reflective materials to mitigate urban heat islands",
+      "url": "https://doi.org/10.1016/S1352-2310(97)00182-9",
+      "year": 1998
+    },
+    {
+      "authors": "Santamouris, M.",
+      "database": "crossref",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Cooling the cities - A review of reflective and green roof mitigation technologies to fight heat island and improve comfort in urban environments",
+      "url": "https://doi.org/10.1016/j.solener.2012.07.003",
+      "year": 2014
+    },
+    {
+      "authors": "Wargocki, P.; Wyon, D. P.",
+      "database": "crossref",
+      "source": "Building and Environment",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Ten questions concerning thermal and indoor air quality effects on the performance of office work and schoolwork",
+      "url": "https://doi.org/10.1016/j.buildenv.2016.11.020",
+      "year": 2017
+    },
+    {
+      "authors": "Park, R. J.; Goodman, J.; Hurwitz, M.; Smith, J.",
+      "database": "crossref",
+      "source": "American Economic Journal: Economic Policy",
+      "source_site": "https://www.aeaweb.org/",
+      "title": "Heat and Learning",
+      "url": "https://doi.org/10.1257/pol.20180612",
+      "year": 2020
+    },
+    {
+      "authors": "Synnefa, A.; Santamouris, M.; Livada, I.",
+      "database": "crossref",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "A study of the thermal performance of reflective coatings for the urban environment",
+      "url": "https://doi.org/10.1016/j.solener.2005.08.005",
+      "year": 2006
+    },
+    {
+      "authors": "Romeo, C.; Zinzi, M.",
+      "database": "crossref",
+      "source": "Energy and Buildings",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Impact of a cool roof application on the energy and comfort performance in an existing non-residential building. A Sicilian case study",
+      "url": "https://doi.org/10.1016/j.enbuild.2011.07.023",
+      "year": 2013
+    },
+    {
+      "authors": "Synnefa, A.; Santamouris, M.; Akbari, H.",
+      "database": "crossref",
+      "source": "Energy and Buildings",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Estimating the effect of using cool coatings on energy loads and thermal comfort in residential buildings in various climatic conditions",
+      "url": "https://doi.org/10.1016/j.enbuild.2007.01.004",
+      "year": 2007
+    },
+    {
+      "authors": "Santamouris, M.; Synnefa, A.; Karlessi, T.",
+      "database": "crossref",
+      "source": "Solar Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Using advanced cool materials in the urban built environment to mitigate heat islands and improve thermal comfort conditions",
+      "url": "https://doi.org/10.1016/j.solener.2010.12.023",
+      "year": 2011
+    },
+    {
+      "authors": "Zinzi, M.; Agnoli, S.",
+      "database": "crossref",
+      "source": "Energy and Buildings",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Cool and green roofs. An energy and comfort comparison between passive cooling and mitigation urban heat island techniques for residential buildings in the Mediterranean region",
+      "url": "https://doi.org/10.1016/j.enbuild.2011.09.024",
+      "year": 2012
+    },
+    {
+      "authors": "de Dear, R. J.; Brager, G. S.",
+      "database": "crossref",
+      "source": "Energy and Buildings",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Thermal comfort in naturally ventilated buildings: revisions to ASHRAE Standard 55",
+      "url": "https://doi.org/10.1016/S0378-7788(02)00005-1",
+      "year": 2002
+    },
+    {
+      "authors": "Nicol, J. F.; Humphreys, M. A.",
+      "database": "crossref",
+      "source": "Energy and Buildings",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Adaptive thermal comfort and sustainable thermal standards for buildings",
+      "url": "https://doi.org/10.1016/S0378-7788(02)00006-3",
+      "year": 2002
+    },
+    {
+      "authors": "Akbari, H.; Matthews, H. D.",
+      "database": "crossref",
+      "source": "Energy and Buildings",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Global cooling updates: Reflective roofs and pavements",
+      "url": "https://doi.org/10.1016/j.enbuild.2012.02.055",
+      "year": 2012
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The catalogue variant behind this article is a light coloured roof painted white and the indoor temperature of a classroom. The scene is easy to picture and easy to misreport. A school paints the roof over a weekend, somebody points an infrared thermometer at the tiles or the slab at one in the afternoon, the surface is far cooler than the dark roof of the neighbouring block, and the announcement writes itself: the classrooms are now several degrees cooler. The physics in that sentence is not false, but its clock is missing. A roof surface at midday, a classroom air temperature at midday, and the thermal experience of a class that went home at noon are three different quantities, and only the third one is what a morning student actually received. Reflective surfaces have a long and serious literature behind them, from early work on solar reflective materials for heat island mitigation [1] to reviews of reflective and green roof mitigation technologies [2], so the question here is not whether white paint can help. The question is who is present when it helps most, and how a claim should be counted so that the timetable is inside the number rather than added as an afterthought.\n\nThat question matters because schools are not occupied uniformly through the solar day. Many schools run a morning shift and an afternoon shift in the same rooms, some run a single morning shift, and others keep students through the hottest hours in full day programmes. The sun, inconveniently, does not respect any of these arrangements. Solar irradiance on a horizontal roof rises through the morning, peaks near midday, and remains strong into the early afternoon, while outdoor air temperature typically peaks later still. A morning class therefore experiences the rising limb of the roof heat gain and leaves before or near its maximum, whereas an afternoon class arrives close to the maximum and sits through the slow decline. Two groups of students in the same painted room can thus receive quite different benefits from the same coat of paint, and an average taken over the whole day, or a peak value quoted without an hour, silently assigns the afternoon benefit to everybody.\n\nThe stakes are not merely rhetorical. Classroom temperature is associated with how students feel and, in a growing body of evidence, with how they perform. Reviews of thermal and indoor air quality effects on schoolwork link cooler, better ventilated rooms to better performance [3], and large scale evidence from the United States indicates that heat inhibits learning and that school air conditioning may mitigate that effect [4]. Those studies do not say that a white roof raises grades, and this article will not claim that either. What they establish is that indoor temperature during occupied hours is an educational variable, not only a comfort variable, which makes it worth counting carefully. A degree of cooling delivered at two in the afternoon to a full classroom and a degree delivered at two in the afternoon to an empty classroom have the same value in a building energy simulation and entirely different values to a school.\n\nThere is also a measurement trap built into the most photogenic evidence. Reflective coatings reliably produce large reductions in surface temperature, and comparative studies of reflective coatings have documented exactly that effect on building surfaces [5]. Monitored cool roof applications have likewise reported roof surface temperature decreases of up to about twenty degrees, with smaller but real improvements indoors [6]. The surface number is the largest number in the system, it is the easiest to measure with a handheld instrument, and it is the number most likely to travel into a press release. Yet students do not sit on the roof. Between the painted surface and the student there is a roof deck, possibly a ceiling, an air layer, ventilation, walls, windows, and the metabolic heat of thirty bodies, each of which dilutes, delays or redistributes the surface effect. Earlier audits in this series have examined that dilution; the present audit examines the delay and the timetable, which turn out to be just as capable of inflating a claim.\n\nThe specific claim under audit can be stated plainly. Suppose a school reports that painting the roof white made its classrooms about two degrees cooler. Is that statement true for the morning shift, for the afternoon shift, for both, or for neither, and what counting rule would make the statement honest? To answer, this article builds one declared invented classroom, follows it hour by hour through one declared hot day, and computes the indoor temperature with a dark roof and with a white roof under otherwise identical conditions. The benefit is then expressed in three ways that are often confused: the peak hourly reduction, the mean reduction during each shift, and the degree-hours above a stated threshold that are avoided during occupied hours. Degree-hours are the central quantity because they combine how hot the room is, how long it stays hot, and whether anybody is there, in a single auditable unit.\n\nThree findings emerge, and they can be previewed without spoiling the arithmetic. First, the peak benefit and the morning benefit are different numbers: in the base model the largest hourly indoor reduction is 2.07 degrees Celsius in the early afternoon, while the morning shift mean is only 1.08 degrees. Second, the afternoon shift receives roughly twice the avoided degree-hours of the morning shift, because it occupies the hours when both solar gain and outdoor temperature are near their maxima. Third, thermal lag in the roof, which a simple steady calculation ignores, does not rescue the morning shift; it makes the timetable asymmetry worse, because heat absorbed in the late morning is delivered to the room after the morning class has left. None of this argues against white paint, which remains one of the cheapest passive measures available [7][8]. It argues for reporting its benefit with a clock attached.\n\nThe article is theoretical and the scenario is invented, and both facts are declared rather than disguised. No school was visited, no roof was painted, and no student was measured. The value of the exercise is the counting discipline: a transparent model in which every input is stated, every output can be recomputed by hand, and the difference between a peak, a mean and an occupied-hour integral is made numerically explicit. Readers who prefer different inputs, a different climate, a different shift pattern or a different threshold can substitute them into the same equations and obtain their own auditable answer. The contribution of this article is a new approach to reporting passive cooling in schools, in which the benefit is indexed by shift, and it is intended to extend standard cool roof assessment from the building to the timetable. That reproducibility is the point. A claim about a cooler classroom should survive the question: cooler for whom, at what hour, and counted how?"
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A white roof works by changing one term in the surface energy balance. Of the solar irradiance arriving at the roof, a fraction equal to the solar reflectance, or albedo, is reflected and the remainder, governed by the solar absorptance, is absorbed and must be disposed of by thermal radiation, convection to the outdoor air, and conduction into the building. Raising the reflectance from a dark surface to a white coating therefore cuts the absorbed solar power at the source, before any insulation or ventilation has a chance to act. This is the basic mechanism described in the early solar reflective materials literature [1] and quantified for coatings in comparative surface temperature studies [5]. High thermal emittance helps further, because a surface that radiates efficiently in the infrared can shed part of what it does absorb, which is why cool materials are conventionally defined by high solar reflectance together with high infrared emittance [8]. In the model used here the two properties are compressed into a single absorptance change, from 0.85 for the dark roof to 0.25 for the freshly painted white roof, a contrast consistent with the range discussed in the cool roof literature [7][2].\n\nThe step from a cooler surface to a cooler room is governed by the roof and ceiling assembly. Heat conducted inward is proportional to the temperature difference across the assembly and to its overall heat transfer coefficient, so the same surface cooling produces a large indoor effect under a thin uninsulated roof and a small effect under a well insulated one. Simulation studies of cool coatings across climates found that increasing roof solar reflectance reduced cooling loads and discomfort hours, with the size of the effect depending strongly on roof construction and climate [7]. Comparisons of cool and green roofs in Mediterranean housing likewise found that the benefit depended on whether the roof was insulated [9], and a monitored application on a school campus building in Sicily found large surface reductions together with mitigated indoor conditions and reduced cooling demand [6]. The lesson for an audit is that there is no universal indoor degree figure attached to white paint. There is a surface effect, an assembly that transmits a fraction of it, and a room that dilutes it further.\n\nInside the room, the transmitted roof gain competes with every other term in the balance. Students and a teacher add metabolic heat, lights and equipment add electrical heat, sun through windows adds a gain that the roof paint does not touch, and ventilation with outdoor air both removes heat when the room is warmer than outdoors and imports heat when it is not. In a naturally ventilated classroom on a hot day the indoor temperature commonly sits above the outdoor temperature because internal gains must be flushed out by air that is already warm. This is why the model in this article writes the indoor temperature as the outdoor temperature plus a term for internal gains and a term for the solar driven roof gain, divided by a total heat loss coefficient that bundles ventilation and envelope losses. The formulation is deliberately simple, but it preserves the essential competition: the paint reduces one gain among several, so the indoor reduction is always smaller than the surface reduction, and it grows and shrinks through the day with the solar irradiance that drives it.\n\nThermal comfort adds a second layer of caution. Occupants of naturally ventilated buildings adapt, through clothing, posture, window opening, fan use and expectation, and the adaptive comfort literature shows that acceptable indoor temperatures in free running buildings rise with outdoor temperature rather than sitting at a single fixed set point [10][11]. A fixed threshold such as 28 or 30 degrees Celsius is therefore not a law of physiology; it is an accounting device. Degree-hours above a stated threshold remain useful precisely because the threshold is stated, so a reader who believes the relevant limit for an acclimatised class is higher can recount the same hourly temperatures against a higher line and see whether the conclusion survives. What adaptive comfort does not do is abolish the timetable problem. Adaptation may move the threshold, but it does not move the sun, and the afternoon class still occupies the hours of maximum gain.\n\nThe educational evidence raises the value of getting the occupied hours right. A review of thermal and indoor air quality effects on schoolwork summarises evidence that cooler, better ventilated classrooms support performance [3], and a large study of heat and learning found that hotter school years reduced learning, with air conditioning mitigating the effect [4]. Neither result licenses a claim that roof paint improves achievement by some percentage, and this article makes no such claim. The results do, however, defeat the idea that temperature in an empty room counts the same as temperature in a full one. If heat exposure during lessons is the variable of concern, then the integral that matters is taken over lesson hours, weighted by the presence of students, and a benefit that peaks after the morning shift has gone home cannot be credited to that shift.\n\nFinally, the literature warns that reflectance is not permanent. Coatings soil, age and lose reflectance, and practical guidance on solar reflective materials has always included material selection and durability among the issues [1]. Reviews of cool materials treat aged reflectance, not only initial reflectance, as the performance figure that matters over a roof life [8][2]. In timetable terms, ageing shrinks the benefit in every hour proportionally, so it does not change the ratio between shifts very much, but it does change the absolute degree-hours a school should expect in year three compared with the week after painting. The sensitivity analysis below therefore includes an aged white roof with absorptance 0.45 alongside the fresh value of 0.25, so that the timetable conclusion can be checked under a duller roof as well as a bright one."
+    },
+    {
+      "title": "Approach",
+      "text": "The model is a declared invented composite, built to be recomputed rather than believed. The classroom is a single storey room of 60 square metres of roof, occupied by thirty students and one teacher during a shift, naturally ventilated, with no air conditioning, on one hot day. Outdoor air temperature and solar irradiance on the horizontal roof are prescribed hour by hour from 7 to 18, rising from 25 degrees Celsius and 120 watts per square metre in the early morning to maxima of 32.5 degrees and 920 watts per square metre in the early afternoon, then declining. These profiles are invented but ordinary for a hot season day in a warm climate, and they are stated in full in the first table so that any reader can replace them. Two roof states are compared and nothing else changes: a dark roof with solar absorptance 0.85 and the same roof painted white with absorptance 0.25. The comparison is therefore a pure paint effect, uncontaminated by simultaneous changes in insulation, shading or ventilation, which real retrofit programmes often bundle together and then attribute to whichever measure is most visible [9][6].\n\nThe hourly indoor temperature is computed with a steady state balance for each hour. The solar driven heat entering through the roof is represented through the sol-air idea: absorbed solar power raises the effective outdoor temperature at the roof surface by the absorptance times the irradiance divided by an external surface coefficient, taken here as 20 watts per square metre per kelvin. That excess, multiplied by the roof area and an overall roof and ceiling coefficient of 1.0 watts per square metre per kelvin, gives the additional heat flow into the room attributable to absorbed sun. Internal gains during occupation are set at 1800 watts, roughly sixty watts of sensible heat per occupant for thirty-one occupants, with lighting and equipment treated as included in that round figure. The sum of internal gains and solar roof gain is divided by a total heat loss coefficient of 800 watts per kelvin, representing ventilation and envelope losses together, and added to the outdoor temperature. The dark and white cases differ only in the absorptance inside the solar term, so the hourly indoor reduction has the clean form of the roof area times the absorptance difference times the irradiance, divided by the external coefficient and by the total loss coefficient. Every number in the results follows from that expression and the prescribed profiles.\n\nThree counting rules are then applied to the same hourly temperatures. The first is the peak rule: the largest hourly indoor reduction of the day, which is the figure most likely to be quoted and the least representative of any particular class. The second is the shift mean rule: the average reduction over the occupied hours of a morning shift from 7 to 12 and an afternoon shift from 13 to 18, each treated as five hourly values, with the midday hour from 12 to 13 left unoccupied in the base timetable, as it often is between shifts. The third and central rule is the occupied degree-hour rule: for each occupied hour, the excess of indoor temperature above a stated threshold is accumulated, separately for the dark and white roofs, and the benefit of painting is the difference. Thresholds of 28 and 30 degrees Celsius are used, not as comfort standards, since adaptive comfort research warns against treating any single temperature as universally acceptable or unacceptable [10][11], but as two transparent accounting lines that show how the answer depends on where the line is drawn.\n\nThermal lag is tested by shifting the solar term in time. A real roof deck and ceiling store heat, so the indoor effect of absorbed sun is delayed and smoothed relative to the irradiance that caused it. The base case assumes no lag, which is the assumption hidden inside most back of envelope claims. The sensitivity cases delay the solar roof gain by one hour and by two hours, keeping the same daily profile, which approximates a heavier roof assembly without pretending to be a dynamic simulation. This is a deliberately crude device, and its crudeness is declared: it preserves the total solar input while moving its indoor arrival later, exactly the feature that interacts with the timetable. Dynamic simulation studies of cool roofs model this storage properly [7][9], and a school with a specific building should commission such a simulation; the purpose here is to show the direction and rough size of the lag effect on who benefits.\n\nFurther sensitivities vary the total heat loss coefficient and the white roof absorptance. A loss coefficient of 500 watts per kelvin represents a still, poorly ventilated room in which gains accumulate, while 1200 watts per kelvin represents a breezy, well ventilated room in which indoor temperature tracks outdoor temperature more closely. An aged white absorptance of 0.45 represents a soiled coating some seasons after application, and a very fresh, high quality coating is represented by 0.15. These cases follow the literature in treating aged reflectance and building context as first order variables rather than footnotes [1][8]. Throughout, the scenario remains invented: no claim is made that a particular school will see these temperatures, only that any school reporting a benefit should be able to say which hours and which students the number describes.\n\nThe procedure can be summarised as a protocol with explicit criteria at each step: selection of one declared room and day as the sample, specification of the data profiles hour by hour, analysis of the dark and white cases under identical inputs, and comparison of the three counting rules. Inclusion of lag and ageing sensitivities, and exclusion of radiant and humidity effects, are declared below. Two exclusions should be noted before the results. First, the model counts air temperature only, not mean radiant temperature from a hot ceiling, humidity, or air movement from fans, all of which affect comfort and all of which a fuller study would include [10]. A cooler ceiling also radiates less to the occupants below it, so an air temperature audit may understate the comfort benefit in the hours when the ceiling is hottest, which are again the afternoon hours. Second, the model says nothing about learning outcomes. The evidence that classroom temperature and heat exposure matter for performance [3][4] motivates careful counting; it does not convert degree-hours into test points, and no such conversion is attempted. The audit is confined to the thermal claim itself: how many degrees, for whom, and when."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The hourly results show the timetable problem immediately. In the base case with no thermal lag, the indoor temperature under the dark roof rises from 27.63 degrees Celsius at 7 in the morning to a maximum of 37.62 degrees at 14, while under the white roof it rises from 27.36 to 35.59 degrees over the same hours. The reduction therefore grows through the morning, from only 0.27 degrees in the first hour, through 1.12 degrees at 9 and 1.80 degrees at 11, to its peak of 2.07 degrees at 13, before declining to 1.01 degrees at 17 and 0.45 degrees at 18. A visitor who measured the room at midday and reported a two degree improvement would be describing the building accurately and the morning class inaccurately, because that class experienced reductions of 0.27, 0.68, 1.12, 1.53 and 1.80 degrees across its five hours, a mean of 1.08 degrees, barely half the peak. The afternoon class, by contrast, experienced reductions of 2.07, 2.02, 1.84, 1.53 and 1.01 degrees, a mean of 1.69 degrees. The same paint, the same room and the same day thus deliver a benefit more than fifty percent larger, on average, to the afternoon shift. This is consistent with the general finding that cool roof benefits concentrate in the hours of strong sun and high temperature [7][6], but the shift comparison makes the distributional consequence explicit in a way that a daily average conceals.\n\nDegree-hours sharpen the contrast because they also count how far above a threshold the room sits. Above 28 degrees Celsius, the morning shift accumulates 18.77 degree-hours under the dark roof and 13.64 under the white roof, a saving of 5.13 degree-hours, or 27.3 percent. The afternoon shift accumulates 43.26 degree-hours under the dark roof and 34.78 under the white roof, a saving of 8.48 degree-hours, or 19.6 percent. Two lessons hide in those four numbers. The afternoon saving is about 1.65 times the morning saving in absolute terms, which is what matters if degree-hours are a proxy for heat exposure during lessons [3][4]. Yet the percentage saving is larger for the morning shift, because its total exposure is smaller and the threshold cuts its temperature profile in a more sensitive place. A report that quoted only the percentage could therefore make the morning shift look like the main beneficiary while the afternoon students received most of the avoided heat. Percentages without the underlying degree-hours are as capable of misleading as peaks without the hour.\n\nRaising the accounting threshold to 30 degrees makes the same point from the other side. The morning shift then accumulates 11.06 degree-hours under the dark roof and 6.61 under the white roof, saving 4.45 degree-hours, a striking 40.2 percent. The afternoon shift accumulates 33.26 and 24.78 degree-hours respectively, saving 8.48 degree-hours, or 25.5 percent. Nothing physical changed between the two calculations; only the line moved. The absolute afternoon saving is unchanged at 8.48 degree-hours because every afternoon hour sits above both thresholds, so each hour contributes its full temperature reduction to the saving regardless of where the line is drawn. The morning saving falls as the threshold rises, because the earliest morning hours drop out of the count. This is exactly why adaptive comfort research, which treats acceptable temperature as moving with outdoor conditions and occupant adaptation [10][11], should make auditors suspicious of any single threshold percentage. The robust quantities are the hourly temperatures themselves and the absolute degree-hours at a stated threshold; the percentage is a derived figure that must travel with its denominator or not travel at all.\n\nThermal lag, far from being a refinement that washes out, systematically transfers benefit from the morning shift to the afternoon shift. With a one hour lag in the solar roof gain, the mean reduction falls to 0.75 degrees for the morning shift and rises to 1.89 degrees for the afternoon shift, and the degree-hours saved above 30 degrees become 3.33 for the morning against 9.44 for the afternoon, a ratio of about 2.8 to 1. With a two hour lag, representing a heavier roof and ceiling assembly, the morning mean reduction is only 0.47 degrees and the saving above 30 degrees is 2.07 degree-hours, while the afternoon mean is 1.94 degrees and the saving is 9.71 degree-hours, a ratio of about 4.7 to 1. The peak reduction is unchanged at 2.07 degrees; it simply arrives later, at 15 instead of 13, deeper inside the afternoon shift and further from the morning students who have gone home. A school with a massive slab roof and a morning only timetable could therefore paint its roof white, measure a genuine two degree peak improvement in the empty afternoon room, and deliver very little to the only students it has. Dynamic studies that model roof storage properly would capture this transfer [7][9]; a steady state claim that ignores lag cannot even see it.\n\nThe sensitivity cases show which conclusions are structural and which are numerical. If the room is poorly ventilated, with a total loss coefficient of 500 watts per kelvin, the peak reduction grows to 3.31 degrees, the morning mean to 1.73 degrees and the afternoon mean to 2.71 degrees. If the room is well ventilated at 1200 watts per kelvin, the peak falls to 1.38 degrees, the morning mean to 0.72 degrees and the afternoon mean to 1.13 degrees. Ventilation thus scales the benefit up or down, as the cool coating literature would lead one to expect when envelope gains compete with air exchange [7][8], but in both cases the afternoon mean remains about 1.57 times the morning mean, because that ratio is set by the shape of the solar profile over the two shifts rather than by the size of the loss coefficient. The same holds for the paint itself. An aged white roof with absorptance 0.45 gives a peak reduction of 1.38 degrees, a morning mean of 0.72 and an afternoon mean of 1.13, while a very fresh coating at absorptance 0.15 gives 2.41, 1.26 and 1.98 degrees respectively. Soiling and ageing shrink the prize, as practical guidance on reflective materials has always warned [1], but they do not redistribute it between shifts. The timetable ratio is a property of the clock and the sun; the absolute size is a property of the building and the coating.\n\nThese results suggest a reporting standard that a school, a municipality or a vendor could adopt without any new instrumentation. First, never report a roof surface temperature reduction as a classroom reduction; the monitored literature shows surface effects up to about twenty degrees coexisting with far smaller indoor effects [5][6], and the two numbers answer different questions. Second, report the indoor reduction as a shift mean and as occupied degree-hours saved at a stated threshold, separately for each shift that uses the room, so that morning and afternoon students are not averaged into a fictional all day occupant. Third, state the assumed or measured lag, or equivalently the roof construction, because a heavy roof moves the benefit later in the day. Fourth, state whether the reflectance is initial or aged, following the convention that aged performance is the honest planning figure [8][2]. A claim in that form, for example that painting saved the afternoon shift 8.48 degree-hours above 30 degrees and the morning shift 4.45 on a declared hot day, can be checked, disputed and improved. A claim that the roof made classrooms two degrees cooler cannot, because it does not say when.\n\nThere are also design implications that follow once the timetable is taken seriously. If a school runs only a morning shift, white paint alone may be a weak intervention for its students, and measures that act in the morning, such as shading east facing glass, night ventilation to pre-cool thermal mass, or earlier start times in the hottest weeks, deserve comparison on the same occupied degree-hour basis. If a school runs an afternoon shift, the white roof is well matched to its problem, and pairing it with ceiling insulation or a radiant barrier, which reduce the transmitted fraction further, compounds a benefit that already lands in occupied hours [9][6]. If a school can choose which classes occupy the top floor rooms under the roof, the timetable audit argues for placing afternoon groups, examination classes, or younger children, who may be less able to adapt their clothing and behaviour [10][11], in the rooms where the paint does most work, rather than allocating rooms by habit. None of these decisions requires believing the exact temperatures in this invented model. They require only the structural insight that benefit has a time profile and occupancy has a time profile, and value is the overlap of the two.\n\nThe limitations of the audit should be stated as plainly as its findings. The model is a single room, a single day, a prescribed weather profile and a steady hourly balance with an artificial lag device; it omits humidity, radiant exchange with the ceiling, window solar gains that vary by orientation, fan use, and the behavioural adaptation that comfort research shows to be real [10][11]. Its temperatures are hotter than many classrooms will experience, because the declared day is a hot one and the room is unconditioned; on a mild day both shifts might sit below any threshold and the degree-hour saving would be zero even though the paint still reduced temperature, which is another reason to report hourly reductions alongside threshold counts. The educational literature is used only to establish that occupied hour temperature matters [3][4], not to quantify an achievement effect. Within those limits, however, the central result is robust to every sensitivity tested: the afternoon shift receives substantially more benefit than the morning shift, the peak figure overstates the morning benefit by roughly a factor of two or more once lag is included, and any honest claim must therefore be indexed by shift.\n\nA final comparison puts the white roof in its proper place among passive measures. Reviews of reflective and green roofs agree that high albedo is one of the most effective and cheapest ways to cut roof heat gain, particularly in warm climates and on poorly insulated roofs [9][2], and global analyses have treated reflective roofs as a significant cooling resource [12]. This audit does not dissent from that consensus. It adds a bookkeeping rule to it. The resource is delivered on a schedule set by the sun and delayed by the roof, and it is received on a schedule set by the school bell. Counting only the overlap, in occupied degree-hours per shift, converts an impressive surface measurement into a defensible statement about students. That conversion is the difference between a cooler roof, which paint reliably produces, and a cooler classroom for the class that is actually sitting in it."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Painting a classroom roof white reduced indoor temperature in every occupied hour of the declared model, but it did not reduce it equally for every student. The peak reduction of 2.07 degrees Celsius occurred in the early afternoon; the morning shift from 7 to 12 received a mean reduction of 1.08 degrees and saved 4.45 degree-hours above 30 degrees, while the afternoon shift from 13 to 18 received a mean of 1.69 degrees and saved 8.48 degree-hours. Thermal lag in the roof widened the gap, transferring benefit from the morning class to the afternoon class, while ventilation level and coating ageing scaled the benefit without changing its distribution between shifts. These patterns are consistent with the established physics of reflective roofs [1][7][2] and with monitored indoor improvements that are real but smaller than surface effects [5][6].\n\nThe practical conclusion is a counting rule. Claims for a white classroom roof should be reported as occupied-hour degree-hours saved at a stated threshold, separately for each shift, with the roof construction or lag and the initial or aged reflectance declared, rather than as a peak temperature drop or a roof surface measurement. Because classroom heat exposure during lessons is the variable that comfort and learning research identifies as consequential [10][3][4], the overlap between the benefit profile and the timetable is not a presentational detail but the substance of the claim. The same coat of paint can be a strong intervention for an afternoon school and a modest one for a morning school, and only a timetable aware audit can tell the difference before the money is spent."
+    }
+  ],
+  "slug": "white-roof-classroom-occupied-hours-degree-hour-timetable-audit-physics",
+  "tables": [
+    {
+      "caption": "Hourly declared hot day profiles and modelled indoor temperatures for the invented classroom, dark roof absorptance 0.85 and white roof absorptance 0.25, no thermal lag. Morning shift occupies 7 to 12, afternoon shift 13 to 18. All values are model cases, not measurements.",
+      "rows": [
+        [
+          "Hour",
+          "Outdoor temp (C)",
+          "Solar irradiance (W/m2)",
+          "Indoor dark roof (C)",
+          "Indoor white roof (C)",
+          "Reduction (C)"
+        ],
+        [
+          "7",
+          "25.0",
+          "120",
+          "27.63",
+          "27.36",
+          "0.27"
+        ],
+        [
+          "8",
+          "26.5",
+          "300",
+          "29.71",
+          "29.03",
+          "0.68"
+        ],
+        [
+          "9",
+          "28.0",
+          "500",
+          "31.84",
+          "30.72",
+          "1.12"
+        ],
+        [
+          "10",
+          "29.5",
+          "680",
+          "33.92",
+          "32.39",
+          "1.53"
+        ],
+        [
+          "11",
+          "30.5",
+          "800",
+          "35.30",
+          "33.50",
+          "1.80"
+        ],
+        [
+          "12",
+          "31.5",
+          "880",
+          "36.55",
+          "34.58",
+          "1.98"
+        ],
+        [
+          "13",
+          "32.0",
+          "920",
+          "37.18",
+          "35.11",
+          "2.07"
+        ],
+        [
+          "14",
+          "32.5",
+          "900",
+          "37.62",
+          "35.59",
+          "2.02"
+        ],
+        [
+          "15",
+          "32.5",
+          "820",
+          "37.36",
+          "35.52",
+          "1.84"
+        ],
+        [
+          "16",
+          "32.0",
+          "680",
+          "36.42",
+          "34.89",
+          "1.53"
+        ],
+        [
+          "17",
+          "31.0",
+          "450",
+          "34.68",
+          "33.67",
+          "1.01"
+        ],
+        [
+          "18",
+          "29.5",
+          "200",
+          "32.39",
+          "31.94",
+          "0.45"
+        ]
+      ],
+      "source": "Author calculation from the declared composite inputs stated in the Approach section; no school, roof or classroom was measured."
+    },
+    {
+      "caption": "Occupied degree-hours above stated thresholds by shift, dark and white roof, for zero, one and two hours of thermal lag in the solar roof gain. Degree-hours count only hours when students are present.",
+      "rows": [
+        [
+          "Case",
+          "Lag (h)",
+          "Threshold (C)",
+          "Dark degree-hours",
+          "White degree-hours",
+          "Saved",
+          "Saved (%)"
+        ],
+        [
+          "Lag 0 h, threshold 28 C, Morning 7-12",
+          "0",
+          "28",
+          "18.77",
+          "13.64",
+          "5.13",
+          "27.3"
+        ],
+        [
+          "Lag 0 h, threshold 28 C, Afternoon 13-18",
+          "0",
+          "28",
+          "43.26",
+          "34.78",
+          "8.48",
+          "19.6"
+        ],
+        [
+          "Lag 0 h, threshold 30 C, Morning 7-12",
+          "0",
+          "30",
+          "11.06",
+          "6.61",
+          "4.45",
+          "40.2"
+        ],
+        [
+          "Lag 0 h, threshold 30 C, Afternoon 13-18",
+          "0",
+          "30",
+          "33.26",
+          "24.78",
+          "8.48",
+          "25.5"
+        ],
+        [
+          "Lag 1 h, threshold 30 C, Morning 7-12",
+          "1",
+          "30",
+          "9.47",
+          "6.14",
+          "3.33",
+          "35.2"
+        ],
+        [
+          "Lag 1 h, threshold 30 C, Afternoon 13-18",
+          "1",
+          "30",
+          "34.63",
+          "25.19",
+          "9.44",
+          "27.3"
+        ],
+        [
+          "Lag 2 h, threshold 30 C, Morning 7-12",
+          "2",
+          "30",
+          "7.68",
+          "5.61",
+          "2.07",
+          "27.0"
+        ],
+        [
+          "Lag 2 h, threshold 30 C, Afternoon 13-18",
+          "2",
+          "30",
+          "35.01",
+          "25.30",
+          "9.71",
+          "27.7"
+        ]
+      ],
+      "source": "Author calculation from the hourly model in the Approach section, with the solar term delayed by the stated lag; invented scenario, not a field trial."
+    },
+    {
+      "caption": "Sensitivity of the indoor temperature reduction to ventilation and envelope loss coefficient H and to white roof absorptance, including an aged soiled coating. The afternoon to morning mean ratio stays near 1.57 in all cases.",
+      "rows": [
+        [
+          "Case",
+          "Peak reduction (C)",
+          "Morning mean reduction (C)",
+          "Afternoon mean reduction (C)"
+        ],
+        [
+          "Base H = 800 W/K, white absorptance 0.25",
+          "2.07",
+          "1.08",
+          "1.69"
+        ],
+        [
+          "Poorly ventilated H = 500 W/K",
+          "3.31",
+          "1.73",
+          "2.71"
+        ],
+        [
+          "Well ventilated H = 1200 W/K",
+          "1.38",
+          "0.72",
+          "1.13"
+        ],
+        [
+          "Aged white roof absorptance 0.45",
+          "1.38",
+          "0.72",
+          "1.13"
+        ],
+        [
+          "Very fresh coating absorptance 0.15",
+          "2.41",
+          "1.26",
+          "1.98"
+        ]
+      ],
+      "source": "Author calculation from the declared model equations; sensitivity cases are invented variants of the same composite classroom."
+    }
+  ],
+  "title": "The Bell Rings Before the Benefit: Occupied-Hour Degree-Hours and the Timetable Value of a White Classroom Roof"
+}
