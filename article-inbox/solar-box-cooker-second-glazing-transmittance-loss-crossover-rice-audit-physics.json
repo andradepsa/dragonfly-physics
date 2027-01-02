@@ -1,0 +1,318 @@
+{
+  "abstract": "The objective of this article is to audit when a second glazing sheet helps or hurts a solar box cooker cooking rice in a backyard. The method is a declared invented composite calculation with aperture 0.36 square metres, ambient temperature thirty degrees Celsius and a ninety-five degree target. Single glazing uses optical efficiency 0.60 and loss coefficient 3.2 watts per square metre per kelvin. Double glazing uses 0.52 and 2.0 in the same units. Net power, crossover irradiance, stagnation margin and analytic heating time are compared across sunlight levels. The result is a sign change during cooking: one cover leads during bright heat-up, while two covers lead near holding temperature and under weak sun. At seven hundred watts per square metre, heating takes about fifty-three minutes with one cover and fifty-five with two. At five hundred, two covers save about six minutes and add fourteen watts of holding power. The conclusion is conditional: choose one clean cover for sheltered strong sun, two sealed covers for moderate sun, wind or cloud, and a removable sheet where safe handling allows.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT102",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the pre-test and quality verification before delivery.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every power, crossover and heating-time value is fully derived in the text, tables and equations from the declared composite inputs, so the audit can be recomputed without additional data.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the cooker, pot, rice load and weather values are a declared invented composite model stated in the Approach section, and no real measurement was made.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a Creative Commons Attribution 4.0 International (CC BY 4.0) license."
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Net power: P = A x (eta x G - U x deltaT), with A = 0.36 m2",
+    "Single glazing: eta = 0.60, U = 3.2 W/m2K; double glazing: eta = 0.52, U = 2.0 W/m2K",
+    "Crossover: (0.60 - 0.52) x G = (3.2 - 2.0) x deltaT, so G_cross = 15 x deltaT",
+    "Crossover values: deltaT = 30 K gives G_cross = 450 W/m2; deltaT = 65 K gives G_cross = 975 W/m2",
+    "Load heat capacity: C = 5356 J/K; energy to target = 5356 x 65 = 348140 J",
+    "Stagnation difference: deltaT_stag = eta x G / U; at G = 700 W/m2, single = 131.2 K, double = 182.0 K",
+    "Heating time: t = -(C / (A x U)) x ln(1 - 65 / deltaT_stag); at G = 700 W/m2, single = 53.0 min, double = 54.8 min"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "solar box cooker",
+    "double glazing",
+    "transmittance loss",
+    "crossover irradiance",
+    "cooking power",
+    "rice cooking"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:48:51Z",
+  "references": [
+    {
+      "authors": "Mullick, S. C.; Kandpal, T. C.; Kumar, S.",
+      "database": "europe pmc",
+      "source": "Solar Energy",
+      "source_site": "https://europepmc.org/",
+      "title": "Testing of box-type solar cooker: second figure of merit F2 and its variation with load and number of pots",
+      "url": "https://doi.org/10.1016/s0038-092x(96)00116-8",
+      "year": 1996
+    },
+    {
+      "authors": "Grupp, M.; Montagne, P.; Wackernagel, M.",
+      "database": "europe pmc",
+      "source": "Solar Energy",
+      "source_site": "https://europepmc.org/",
+      "title": "A novel advanced box-type solar cooker",
+      "url": "https://doi.org/10.1016/0038-092x(91)90041-t",
+      "year": 1991
+    },
+    {
+      "authors": "Wassie, H. M.; Getie, M. Z.; Alem, M. S.; Kotu, T. B.; Salehdress, Z. M.",
+      "database": "europe pmc",
+      "source": "Heliyon",
+      "source_site": "https://europepmc.org/",
+      "title": "Experimental investigation of the effect of reflectors on thermal performance of box type solar cooker",
+      "url": "https://doi.org/10.1016/j.heliyon.2022.e12324",
+      "year": 2022
+    },
+    {
+      "authors": "Koshti, B.; Dev, R.; Bharti, A.; Narayan, A.",
+      "database": "europe pmc",
+      "source": "Environmental Science and Pollution Research",
+      "source_site": "https://europepmc.org/",
+      "title": "Experimental investigation and performance analysis of box-type standard solar cooker with an inclined cover (BTSCIC)",
+      "url": "https://doi.org/10.1007/s11356-023-30120-8",
+      "year": 2023
+    },
+    {
+      "authors": "Bhavani, S.; Nandini, K.; Muthucumaraswamy, R.; Chithambaram, V.; Shanmugan, S.",
+      "database": "europe pmc",
+      "source": "Environmental Science and Pollution Research",
+      "source_site": "https://europepmc.org/",
+      "title": "Precise Fourier series and fuzzification method analysis of standardized thermal energy of solar box cooker performance: economic and environmental studies",
+      "url": "https://doi.org/10.1007/s11356-023-27531-y",
+      "year": 2023
+    },
+    {
+      "authors": "Bhavani, S.; Shanmugan, S.; Chithambaram, V.; Essa, F. A. E.; Kabeel, A. E.; Selvaraju, P.",
+      "database": "europe pmc",
+      "source": "Environmental Science and Pollution Research",
+      "source_site": "https://europepmc.org/",
+      "title": "Simulation study on thermal performance of a Solar box Cooker using nanocomposite for natural Food invention",
+      "url": "https://doi.org/10.1007/s11356-021-14194-w",
+      "year": 2021
+    },
+    {
+      "authors": "Kumar, A.; Saxena, A.; Pandey, S. D.; Gupta, A.",
+      "database": "europe pmc",
+      "source": "Environmental Science and Pollution Research",
+      "source_site": "https://europepmc.org/",
+      "title": "Cooking performance assessment of a phase change material integrated hot box cooker",
+      "url": "https://doi.org/10.1007/s11356-023-25340-x",
+      "year": 2024
+    },
+    {
+      "authors": "Khatri, R.; Goyal, R.; Sharma, R. K.",
+      "database": "europe pmc",
+      "source": "F1000Research",
+      "source_site": "https://europepmc.org/",
+      "title": "Analysis of energy storage materials for developments in solar cookers",
+      "url": "https://doi.org/10.12688/f1000research.126864.2",
+      "year": 2022
+    },
+    {
+      "authors": "Dev, A.; Amatya, S.; Dumre, Y.; Shah, M.; Baral, B.",
+      "database": "europe pmc",
+      "source": "Heliyon",
+      "source_site": "https://europepmc.org/",
+      "title": "Exploring aluminum as a solid thermal storage medium for solar cooking application: An experimental investigation coupled with numerical modeling using OpenFOAM",
+      "url": "https://doi.org/10.1016/j.heliyon.2024.e39855",
+      "year": 2024
+    },
+    {
+      "authors": "Prabu, A. S.; Chithambaram, V.; Shanmugan, S.; Cavaliere, P.; Gorjian, S.; Aissa, A.; Mourad, A.; Pardhasaradhi, P.; Muthucumaraswamy, R.; Essa, F. A. E.; Elsheikh, A. H.",
+      "database": "europe pmc",
+      "source": "Environmental Science and Pollution Research",
+      "source_site": "https://europepmc.org/",
+      "title": "The performance enhancement of solar cooker integrated with photovoltaic module and evacuated tubes using ZnO/Acalypha Indica leaf extract: response surface study analysis",
+      "url": "https://doi.org/10.1007/s11356-022-23126-1",
+      "year": 2023
+    },
+    {
+      "authors": "Kumar, S.; Doda, D. K.; Pandey, V. K.",
+      "database": "europe pmc",
+      "source": "Environmental Science and Pollution Research",
+      "source_site": "https://europepmc.org/",
+      "title": "Design of solar cooking models to enhance energy utilization and environment protection with their cost-benefit analysis: a case study of an institutional area in the state of Rajasthan, India",
+      "url": "https://doi.org/10.1007/s11356-024-35010-1",
+      "year": 2025
+    },
+    {
+      "authors": "Tiwari, A.; Jain, R.; Swarnkar, H.; Bansal, P.; Mathur, M.; Vasnani, H.",
+      "database": "europe pmc",
+      "source": "Environmental Science and Pollution Research",
+      "source_site": "https://europepmc.org/",
+      "title": "Effect of graphene-based paraffin composite on performance enhancement of IoT-integrated box-type solar cooker",
+      "url": "https://doi.org/10.1007/s11356-025-36456-7",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A box cooker looks deceptively simple from the outside. A dark pot sits inside an insulated box, sunlight enters through a transparent cover, and a foil reflector adds extra radiation when the sky is clear. The cooking task, however, is decided by a balance that changes every minute. Absorbed solar power falls as the pot warms, because heat losses grow with the temperature difference between the pot and the surrounding air. Early testing of box cookers therefore separated optical gain from heat loss, rather than reporting only a final temperature [1]. That separation remains the right starting point for any design change. A second transparent sheet is a good example. It can reduce convective and radiative loss through the cover, but it also reflects and absorbs part of the incoming sunlight before that sunlight reaches the pot. Whether the extra sheet helps depends on irradiance, pot temperature, wind exposure and the quality of the seals. This article audits that trade-off for one declared backyard rice scenario.\n\nThe question matters because advice about glazing is often stated as a universal rule. One builder is told that two covers are always better because insulation improves. Another is told that one cover is always better because transmission falls. Both statements hide the crossover that the energy balance predicts. At low pot temperature, heat loss is still small, so losing sunlight through a second sheet can cost more than the insulation saves. At high pot temperature, heat loss is large, so the same sheet can repay its optical penalty. Advanced box cooker designs have long combined covers, reflectors and insulation as interacting parts, not as independent upgrades [2]. Reflector studies likewise show that a component which raises input under one geometry can disappoint under another if alignment, shading or losses are ignored [3]. Cover geometry studies make the same point from the opposite side, because inclination changes both admitted radiation and internal air movement [4]. A useful audit must therefore name the conditions under which each cover wins.\n\nRice is a demanding but fair test load for this question. The pot must first heat water and grain from ambient temperature to near boiling. It must then stay hot long enough for starch gelatinisation and water absorption to proceed. A cover that wins only during the first ten minutes may still lose the meal if it cannot hold temperature under a passing cloud. A cover that wins only near stagnation may also lose, because the family needs lunch at a predictable time, not a record temperature after the useful cooking window has passed. The relevant outputs are therefore heating time, net power at cooking temperature, stagnation margin and sensitivity to weaker sunlight. Those outputs can be compared without pretending that one invented box represents every cooker. The scenario is declared in full, so a reader with a different aperture, pot or climate can rescale the calculation.\n\nThe contribution of this article is a crossover audit rather than another claim that double glazing is simply good or bad. The novel element is the explicit boundary in irradiance and temperature difference where the second sheet changes sign. That boundary is then translated into minutes of heating time and watts of holding power for rice. The analysis also prices two common errors: using a dusty second sheet with lower transmission, and crediting the second sheet with a heat-loss reduction that poor edge sealing never delivers. Those error cases matter in a backyard build, where foil, cardboard, timber offcuts and reused glass rarely match laboratory tolerances. A design rule that survives only with perfect materials is not a robust rule for home construction.\n\nThree cautions frame the whole audit. First, the cooker, pot, weather values and material coefficients are an invented composite scenario, declared as such, and no real meal was measured. Second, the lumped model treats the pot contents as one temperature, so it cannot resolve stratification inside the rice or local scorching at the pot base. Third, food safety and taste are outside the thermal calculation, even though holding time near boiling has practical consequences. Within those limits, the model is deliberately transparent. Every headline number follows from stated inputs by arithmetic that a reader can repeat with a pocket calculator. The aim is not to certify a product. The aim is to replace a slogan about glazing with a testable boundary and a decision rule tied to sunlight and cooking stage [1][4].\n\nThe structure of the article mirrors the decision a builder actually faces. The theoretical background separates optical gain, heat loss, stagnation and thermal mass. The approach declares every input and every exclusion before results appear. The development then follows the pot through heat-up, holding, weak sun, wind and imperfect workmanship. That order prevents a common reporting trick in which a favourable stage is shown first and unfavourable stages are omitted. It also makes disagreement productive. A reader who believes the optical penalty should be smaller can change one coefficient and recompute the boundary. A reader in a windier yard can raise the single-cover loss coefficient and see the recommendation move. The argument is therefore not a verdict on all double glazing. It is a small, inspectable machine for turning local conditions into a local decision [2][3]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The thermal behaviour of a box cooker can be summarised by two competing terms. The first term is absorbed solar power, proportional to aperture area, irradiance on the aperture plane and an optical efficiency that bundles cover transmission, reflector contribution, pot absorptance and intercept losses. The second term is heat loss, often represented in lumped form as an overall loss coefficient multiplied by area and by the temperature difference between the load and ambient air. Standardised performance work on solar box cookers uses this separation because a single temperature reading cannot distinguish a bright day from a well-insulated box [5]. Simulation studies apply the same balance with more spatial detail when materials or internal geometry change [6]. For a glazing decision, the lumped form is sufficient if its coefficients are treated as scenario inputs rather than universal constants.\n\nOptical efficiency is where the second sheet pays its entry fee. Each transparent layer transmits only part of the incident radiation. Reflection at the two surfaces, absorption in the material, dust, scratches and condensation all reduce the fraction that reaches the absorber. Two sheets in series multiply those penalties, even when each sheet looks clear to the eye. The penalty is not fixed across the day. At oblique incidence, reflection rises, so a cover that performs acceptably near noon can transmit much less in the late afternoon. Inclined cover research is relevant here because angle changes both the projected aperture and the path of radiation through the glazing [4]. A second sheet therefore tends to be most expensive optically when the sun is already weak or badly aligned. That timing is unfortunate, because weak sun is exactly when insulation is supposed to rescue the meal.\n\nHeat loss is where the second sheet earns its keep. A single cover separates hot internal air from outside air by one thin layer. Wind strips heat from the outer surface, and the hot pot and box walls radiate toward the cover. Adding a second sheet creates a still air gap that resists conduction and suppresses some convection. It also interrupts direct radiative exchange, although ordinary glass is not a perfect infrared mirror. The benefit grows with temperature difference, because the loss term is proportional to that difference in the lumped model. It also grows when wind raises the external film coefficient of a single cover. Phase change and storage studies show a related principle from the load side: reducing the rate at which stored heat escapes can matter as much as raising peak input [7]. Reviews of storage materials in solar cookers reach a similar conclusion, namely that retention and input must be judged together over the full cooking interval [8].\n\nThe crossover follows directly from those two scalings. Suppose the second sheet lowers optical efficiency by a fixed amount and lowers the loss coefficient by a fixed amount. The optical penalty is proportional to irradiance. The insulation saving is proportional to temperature difference. Equality defines a boundary: below a critical irradiance for a given temperature difference, insulation wins; above it, transmission wins. Equivalently, for a given irradiance there is a critical temperature difference beyond which the second sheet becomes worthwhile. This is why a cooker can appear worse with two covers during early heat-up and better with two covers while holding rice near boiling. Neither observation contradicts the other. They sample different sides of the same boundary. Reporting only one stage converts a conditional result into a false universal.\n\nStagnation temperature is a useful diagnostic but a poor sole criterion. It is the temperature difference at which absorbed power and loss exactly balance with no useful load removed. A second sheet usually raises stagnation temperature because the loss coefficient falls proportionally more than optical efficiency. That rise proves that the box can get hotter when left empty or nearly empty. It does not prove that a full pot of rice reaches boiling sooner. Heating time depends on net power integrated over the whole temperature path, including the early stage where the optical penalty may dominate. Testing traditions that report figures of merit with load and number of pots recognise this distinction [1]. A family cooking rice cares about the integral, not only about the endpoint. The audit therefore reports stagnation margin alongside time and holding power, and it refuses to let the largest stagnation number decide the recommendation by itself.\n\nThermal mass converts power into time. Water dominates the heat capacity of a rice pot, with grain and metal adding smaller shares. The same net power that looks generous in watts can still imply a long wait if the load is large. Conversely, a modest watt advantage sustained for an hour can decide whether rice finishes before cloud cover arrives. Storage research is instructive because added mass can smooth interruptions while also slowing initial heat-up [7][8]. Glazing interacts with that trade-off. Better insulation protects stored heat during a cloudy interval, but lower transmission slows the charging of that store while the sun shines. A fair comparison must therefore follow the pot from ambient temperature to cooking temperature and then examine holding power at the target. Snapshot comparisons at one temperature are not enough.\n\nWind, sealing and condensation can move the boundary as much as the glass itself. A leaky second frame may add optical loss while delivering little still-air benefit, because warm air escapes around the edges. A well-sealed single cover with a sheltered position can outperform a careless double cover in a gusty yard. Condensation on the inner sheet scatters and absorbs radiation, and wiping it requires opening the box and dumping hot air. Dust has a slower version of the same effect. These practical losses explain why component studies in real cookers sometimes disagree with clean optical calculations [3][6]. The model handles them through sensitivity cases rather than by pretending to predict a particular backyard. If the recommendation flips under a plausible dusty or leaky case, that fragility is itself a result.\n\nFinally, irradiance must be treated as a variable, not as a badge of a sunny day. Clear noon sun, hazy morning sun and sun through thin cloud impose different decisions. The crossover irradiance rises with temperature difference, so the second sheet becomes harder to justify optically as the pot gets hotter only if irradiance is held fixed in the comparison. At fixed irradiance, a hotter pot loses more heat, so the insulation saving grows. Both readings are correct because they hold different variables fixed. Keeping that distinction explicit prevents a common verbal error in design advice. The tables therefore vary irradiance and temperature together in a way that shows the boundary from both sides [5].\n\nAperture area scales both gain and loss in the lumped model, so it cancels from the crossover boundary. That cancellation is instructive. Making the box bigger does not by itself decide the glazing question, because sunlight admitted and heat lost both grow with area. Size still matters for absolute power and for matching pot diameter to the illuminated floor. A pot that shades much of the absorber or leaves bright floor exposed changes effective optical efficiency. Reflector area likewise enters through optical efficiency rather than through aperture alone. Builders sometimes compare cookers by box dimensions while ignoring those optical details. The boundary form exposes the error: what matters for glazing is the ratio between optical penalty and loss reduction, weighted by irradiance and temperature difference. Geometry matters through those coefficients, not as a slogan about bigger boxes [3].\n\nTemperature measurement deserves the same care as the coefficients. A sensor touching the pot wall, floating in steam or buried in rice can report different values during heat-up. Standardised testing exists partly to discipline those choices [5]. In the present model the load temperature is a single lumped state, closer to well-mixed water than to dry grain at the surface. Rice near the end of cooking is not well mixed, and its surface can lag the liquid below. That limitation cuts both ways for glazing. Stronger holding power may help the surface finish, while faster early heating may not guarantee even gelatinisation. The thermal audit can rank cover options for energy delivery. It cannot certify texture. Keeping that boundary explicit protects the result from overclaiming."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite calculation, not a measurement campaign. The step sequence was fixed before any numbers were compared. First, a single-cover baseline and a double-cover variant were defined for the same box, pot, reflector and rice load. Second, optical efficiency and overall loss coefficient were assigned to each variant as scenario inputs. Third, net power was computed across irradiance and temperature difference. Fourth, heating time was integrated analytically for the lumped load. Fifth, sensitivity cases varied transmission quality, sealing quality and wind-driven loss. The selection criteria for the scenario were simplicity, reproducibility and relevance to a home-built cooker. No sample of real cookers was measured, and no household data were collected. The data source for the arithmetic is the declared input set itself. Literature sources supply context and plausibility, not fitted coefficients for this invented box [9][10].\n\nThe box aperture is 0.36 square metres, corresponding to a square opening sixty centimetres on each side. Ambient temperature is thirty degrees Celsius. The rice target is ninety-five degrees Celsius, giving a temperature difference of sixty-five kelvin at the holding stage. That target sits below a vigorous boil, which suits a covered pot that must gelatinise starch without wasting energy on violent evaporation. The load heat capacity is 5,356 joules per kelvin. It represents one kilogram of water, four hundred grams of rice and a half-kilogram aluminium pot, using ordinary specific heat values rounded for audit transparency. The energy needed to raise the load through sixty-five kelvin is therefore about three hundred forty-eight kilojoules before evaporation and lid losses. Those extra losses are discussed as limits rather than hidden inside the coefficients.\n\nThe single-cover variant has optical efficiency 0.60 and overall loss coefficient 3.2 watts per square metre per kelvin, referred to aperture area. The double-cover variant has optical efficiency 0.52 and loss coefficient 2.0 in the same units. The optical drop of 0.08 represents the second sheet, its extra reflections and a modest allowance for dust. The loss reduction of 1.2 represents a sealed still-air gap and reduced wind stripping. These values are plausible scenario inputs for comparing mechanisms, not certified properties of a named product. Enhancement studies that add tubes, photovoltaic parts or novel absorbers show how strongly coefficients depend on the whole assembly [10]. Storage modelling likewise warns that a coefficient fitted to one load and geometry should not be exported silently to another [9]. The audit therefore stresses the boundary form, which survives coefficient changes, over any claim that these exact coefficients describe all cookers.\n\nNet power is aperture area multiplied by the difference between absorbed irradiance and loss flux. In symbols, power equals area times optical efficiency times irradiance, minus area times loss coefficient times temperature difference. The crossover condition sets the optical penalty of the second sheet equal to its insulation saving. With the stated coefficients, the critical irradiance is fifteen times the temperature difference, in watts per square metre when the difference is in kelvin. At a thirty-kelvin difference, the boundary is four hundred fifty watts per square metre. At sixty-five kelvin, it is nine hundred seventy-five. The heating-time calculation uses the standard exponential approach toward stagnation temperature difference. Time depends on load heat capacity, area, loss coefficient and the ratio of target difference to stagnation difference. This protocol avoids numerical simulation opacity; every table entry can be checked from the equations.\n\nThe comparison grid uses irradiance values from four hundred to one thousand watts per square metre. That range spans weak but usable sun through strong clear sun on the aperture plane. It is not a weather forecast and it does not include reflector tracking errors beyond what the optical efficiency already bundles. Each irradiance is held constant during a heating run, which is a deliberate simplification. Real sun rises, falls and flickers through cloud, so constant-irradiance times are comparison devices rather than promises. The analysis also computes net power at a thirty-kelvin difference, representing mid heat-up, and at sixty-five kelvin, representing holding near cooking temperature. Stagnation difference is reported to show margin, not to crown a winner. The review criterion for a recommendation is threefold: faster heating, stronger holding power and robustness under sensitivity cases.\n\nSensitivity cases were chosen to attack the recommendation, not to flatter it. A dusty second sheet lowers double-cover optical efficiency to 0.50. A cleaner sheet raises it to 0.54. A leaky frame raises the double-cover loss coefficient to 2.3, while an excellent seal lowers it to 1.7. Wind exposure raises the single-cover loss coefficient from 3.2 to 4.0 and then to 4.8. Each case is varied one at a time at seven hundred watts per square metre, so the reader can see which assumption carries the conclusion. The compare step then asks whether the sign of the glazing effect survives. If a plausible case flips the sign, the article says so plainly. This procedure follows the spirit of performance assessment in the literature, where standardised conditions are reported precisely so that departures from them can be judged [5][9].\n\nSeveral exclusions are explicit. Evaporation from the rice pot, opening the lid to stir, reflector re-aiming, shading by walls and trees, and altitude effects on boiling point are not inside the lumped equations. They are discussed qualitatively where they change the decision. Food texture, nutrient retention and fuel saving are also outside the model. The invented scenario must not be read as a safety certification for unattended cooking. Hot glass, steam and a heavy pot still require ordinary care. The method contribution is narrower and stronger: a reproducible boundary that tells a builder when a second sheet should help, when it should hurt, and which measurements would settle the matter for a real box.\n\nRounding was treated as part of the method rather than as decoration. Powers are reported to the nearest watt in tables and to sensible approximations in prose. Times are reported to the nearest minute or half minute where the comparison turns on small gaps. Temperature differences are reported in kelvin when they enter formulas and in degrees Celsius when they describe the pot. That distinction avoids the common error of treating a difference as an absolute temperature. Irradiance is stated on the aperture plane, not as a horizontal weather-station value. A reader comparing with a phone application or a nearby station must therefore allow for tilt and reflector contribution. The analysis criteria were fixed in advance: a variant wins a stage only if its net power or time advantage survives the stated rounding. Tiny differences inside rounding are described as ties, as at six hundred watts per square metre for heating time."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that the second sheet changes sign during a single cooking run. At seven hundred watts per square metre and a thirty-kelvin temperature difference, net power is about one hundred seventeen watts with one cover and about one hundred nine watts with two covers. The single cover leads during mid heat-up because heat loss is not yet large enough to repay the optical penalty. At the sixty-five-kelvin holding stage under the same sun, net power is about seventy-six watts with one cover and about eighty-four watts with two covers. The finding shows a genuine crossover, not a measurement artefact. Evidence from the boundary formula explains it directly: at seven hundred watts per square metre, the critical temperature difference is about forty-seven kelvin. Below that difference the second sheet costs power; above it the second sheet returns power. A builder who tests only warm water will condemn double glazing. A builder who tests only near boiling will praise it. Both tests are incomplete.\n\nHeating time integrates that sign change, and the integral is less flattering to the second sheet than holding power alone. At seven hundred watts per square metre, the single cover reaches the ninety-five degree target in about fifty-three minutes. The double cover needs about fifty-five minutes, despite its stronger holding power at the end. The reason is the long early stage spent below the crossover difference. At eight hundred watts per square metre the gap widens in favour of one cover, roughly forty-four minutes against forty-six and a half. At one thousand watts per square metre, one cover needs about thirty-three minutes and two covers about thirty-six. Strong sun rewards transmission because the pot passes quickly through the high-loss stage. This result demonstrates why stagnation temperature cannot decide the design. The double cover has the higher stagnation margin at every irradiance in the grid, yet it reaches the rice target later whenever irradiance is at least six hundred watts per square metre.\n\nWeak sun reverses the time ranking. At five hundred watts per square metre, one cover needs about ninety-two minutes and two covers about eighty-six minutes. At four hundred watts per square metre, the times are about one hundred fifty-six and one hundred twenty-two minutes. The second sheet then earns its keep twice over: it raises holding power and it shortens the total wait. The crossover for heating time sits near six hundred watts per square metre in this scenario, where both variants need about sixty-seven minutes. That time crossover is lower than the holding-power crossover of nine hundred seventy-five watts per square metre, because time remembers the early stage. The distinction is the central practical lesson. Ask which cover holds rice hotter and the answer favours two sheets across almost all usable sun. Ask which cover gets lunch ready sooner on a bright day and the answer can favour one sheet.\n\nHolding power matters after the target is reached, especially when cloud interrupts. At five hundred watts per square metre and sixty-five kelvin difference, net power is about thirty-three watts with one cover and about forty-seven watts with two. That fourteen-watt margin is the difference between a pot that merely coasts and a pot that can recover after a lid opening or a cloudy spell. At four hundred watts per square metre, holding power falls to about twelve watts with one cover and about twenty-eight watts with two. Neither value supports vigorous boiling, but the double cover retains a meaningful margin above zero. Design studies of solar cooking systems repeatedly stress reliability under variable conditions rather than peak output alone [11]. Recent box cooker work with advanced materials pursues the same goal from the storage and absorber side [12]. Glazing is a cheaper reliability lever than exotic materials, provided its optical cost is respected.\n\nStagnation margin tells a related but different story. At seven hundred watts per square metre, stagnation temperature difference is about one hundred thirty-one kelvin with one cover and one hundred eighty-two kelvin with two. Those numbers should not be read as achievable rice temperatures, because water, evaporation and material limits intervene long before such differences. Their value is comparative: the double cover is far from its thermal ceiling at the cooking target, while the single cover is closer. That distance explains the holding-power advantage. It also warns about empty-box overheating, warped plastic, degraded seals and burns during handling. A second sheet that protects lunch under cloud can punish a forgotten empty cooker at noon. The audit therefore treats high stagnation margin as both insurance and hazard. Builders using heat-sensitive materials should not chase the largest margin without checking temperature ratings.\n\nSensitivity analysis shows which assumptions can flip the recommendation. If the second sheet is dusty and double-cover optical efficiency falls to 0.50, heating time at seven hundred watts per square metre rises to about fifty-eight minutes. Holding power still beats the single cover, at about seventy-nine watts against seventy-six, but the time penalty grows. If the sheet is clean and efficiency reaches 0.54, heating time falls to about fifty-two minutes, slightly beating one cover. Cleanliness is therefore not cosmetic; it can decide the bright-day ranking. Sealing quality has a similar effect. A leaky double cover with loss coefficient 2.3 needs about fifty-seven minutes and holds at about seventy-seven watts, barely ahead at the target. An excellent seal at 1.7 needs about fifty-three minutes and holds at about ninety-one watts. The evidence shows that workmanship can matter as much as the decision to add glass.\n\nWind strengthens the case for the second sheet. When the single-cover loss coefficient rises to 4.0, heating time at seven hundred watts per square metre stretches to about sixty minutes and holding power falls to about fifty-eight watts. At a loss coefficient of 4.8, time reaches about seventy minutes and holding power about thirty-nine watts. A sheltered double cover at the base coefficients still needs about fifty-five minutes and holds at about eighty-four watts. The comparison is not perfectly symmetric, because wind also attacks a double cover, but the outer sheet shields the still-air gap from direct stripping. Reflector and cover studies in exposed settings support treating wind as a first-order variable rather than a footnote [3][4]. A yard with afternoon gusts is therefore a different design problem from a sheltered patio, even under identical sunshine. The decision rule must ask about exposure before it asks about glass.\n\nCloud transients add a further argument for insulation that constant-irradiance tables understate. When irradiance drops for ten minutes, the pot coasts on stored heat while losses continue. Lower loss coefficient slows cooling during that interval, so the double cover preserves more of the temperature already earned. When sun returns, however, lower transmission slows recovery. The net effect depends on cloud duration, frequency and the stage of cooking. Short interruptions late in cooking favour insulation. Long bright recovery periods early in cooking favour transmission. Storage materials change this balance again by enlarging the thermal buffer [7][8][12]. A builder in a climate of brief cumulus shadows may rationally choose two covers even if bright-day heating time suffers by two minutes. A builder under reliably clear noon sun may rationally choose one. The audit supports both choices under stated conditions, which is precisely why a universal slogan fails.\n\nEvaporation and lid opening, excluded from the equations, generally strengthen the holding-power criterion. Each opening dumps hot moist air and admits cool air, after which the pot must recover. A cover system with stronger net power at cooking temperature recovers faster, provided the opening itself is brief. Vigorous boiling wastes energy as steam, so the ninety-five degree target already assumes sensible lid discipline. If a cook insists on a rolling boil, required holding power rises and the double cover advantage grows. If the pot is opened repeatedly to stir and inspect, both variants suffer and the glazing decision becomes secondary to behaviour. The model cannot price habits, but it can warn that habits move the operating point. Good instructions for use are part of thermal design, not an afterthought.\n\nThe practical decision rule follows from the boundary and the time integral together. Choose one cover when cooking is planned near strong midday sun, the yard is sheltered, the sheet would be dusty or poorly sealed, and speed to target is the priority. Choose two covers when sun is moderate or unreliable, wind exposure is real, holding through cloud matters, and the frame can be sealed and kept clean. A removable second sheet is the most robust compromise for a home builder. It can be left off for bright heat-up and fitted for holding, weak sun or wind, if handling hot glass can be done safely. That staged use converts the crossover from a problem into a control. It also creates a simple field test: time the same water load to the same temperature with and without the sheet, on comparable days, and record irradiance or at least time, cloud and wind. Local evidence then replaces scenario coefficients [1][5][11].\n\nThe removable-sheet compromise deserves a closer look because it changes the operating strategy, not only the hardware. Leaving the second sheet off during bright heat-up captures the transmission advantage while losses are still modest. Fitting it near the crossover difference, around seventy-seven degrees Celsius under seven hundred watts per square metre in this scenario, then captures the insulation advantage for holding. The gain relative to either fixed choice is small in minutes but meaningful in flexibility. The risks are handling, storage of a hot or dusty sheet, and breaking the seal while the box is hot. A hinged frame with insulated handles would be safer than a loose pane lifted by bare fingers. If safe handling cannot be assured, the fixed choice should follow the dominant local condition instead. A clever strategy that invites burns is not a good design, however elegant its energy balance looks [2][11].\n\nCost and material availability also belong in the discussion, even though they are not thermal variables. A second sheet of glass, a frame and sealant may be cheap where offcuts are available and expensive where they must be bought new. Plastic films can be lighter and safer but may scratch, warp or transmit differently after ultraviolet exposure. Those ageing effects feed back into optical efficiency, which the sensitivity case shows can flip the bright-day ranking. A builder should therefore price the whole maintained system, including cleaning and replacement, not only the first pane. In a school or community setting, durability and safe handling may outweigh a two-minute heating advantage. In a household cooking daily under marginal sun, reliability may repay the extra sheet quickly. The thermal boundary informs that judgement; it does not replace it [8][11].\n\nOne more comparison clarifies the role of load size. Doubling the rice and water roughly doubles heat capacity, so both variants take much longer and spend more time at high temperature difference. The insulation advantage then has longer to act, while the optical penalty also acts for longer. Which effect dominates still depends on irradiance relative to the boundary along the path. A large family pot under moderate sun therefore strengthens the case for two covers more than a small pot under strong sun. Conversely, a small pot that reaches target quickly may never repay the second sheet on a bright day. Load size is thus another local condition, alongside wind and cleanliness, that a universal glazing rule ignores. Matching cover strategy to the meal actually cooked is part of competent thermal design [1][7]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The second glazing sheet in a solar box cooker is neither a universal improvement nor a universal mistake. In the declared rice scenario, it costs net power during early heat-up under bright sun and returns net power near cooking temperature. It lengthens heating time at irradiance of six hundred watts per square metre and above, while shortening heating time and strengthening holding power under weaker sun. The crossover boundary, critical irradiance equal to fifteen times temperature difference for the stated coefficients, explains both outcomes without contradiction [1][5]. Cleanliness, sealing and wind exposure can move or even flip the bright-day ranking, so workmanship belongs inside the design decision.\n\nFor a builder, the recommendation is conditional and testable. Use one clean cover for sheltered, strong-sun cooking where minutes matter. Use two well-sealed covers where sun is moderate, cloud interrupts, wind strips heat or holding rice safely matters more than the fastest heat-up. Where safe handling allows, a removable second sheet offers the best of both regimes. Future field work should measure irradiance, wind, pot temperature and cover condition together, because any one variable alone can mislead [4][11]. The contribution of this audit is that boundary and decision rule, derived transparently from a declared invented scenario rather than presented as a measurement of a real cooker.\n\nThe limits remain clear. One invented box, one rice load, constant-irradiance comparisons and lumped coefficients cannot settle every backyard. Evaporation, lid habits, reflector aim, dust and ageing all move the operating point. Those limits argue for local timing tests, not for abandoning the boundary. Measure the same load with and without the second sheet, note sun and wind, and compare both heat-up and holding. That simple protocol turns advice into evidence for the cooker actually in use [1][5]."
+    }
+  ],
+  "slug": "solar-box-cooker-second-glazing-transmittance-loss-crossover-rice-audit-physics",
+  "tables": [
+    {
+      "caption": "Net power and heating time by irradiance for the declared composite cooker. Double glazing wins time only under weaker sun.",
+      "rows": [
+        [
+          "Irradiance (W/m2)",
+          "Single time (min)",
+          "Double time (min)",
+          "Single holding power (W)",
+          "Double holding power (W)"
+        ],
+        [
+          "400",
+          "156.1",
+          "121.6",
+          "11.5",
+          "28.1"
+        ],
+        [
+          "500",
+          "91.6",
+          "85.9",
+          "33.1",
+          "46.8"
+        ],
+        [
+          "600",
+          "66.8",
+          "66.8",
+          "54.7",
+          "65.5"
+        ],
+        [
+          "700",
+          "53.0",
+          "54.8",
+          "76.3",
+          "84.2"
+        ],
+        [
+          "800",
+          "44.0",
+          "46.5",
+          "97.9",
+          "103.0"
+        ],
+        [
+          "1000",
+          "33.0",
+          "35.7",
+          "141.1",
+          "140.4"
+        ]
+      ],
+      "source": "Author calculation from the declared composite inputs stated in the Approach section; no real cooker was measured."
+    },
+    {
+      "caption": "Crossover boundary between optical penalty and insulation saving for the stated coefficients.",
+      "rows": [
+        [
+          "Temperature difference (K)",
+          "Crossover irradiance (W/m2)",
+          "Meaning"
+        ],
+        [
+          "20",
+          "300",
+          "Double glazing wins below this irradiance"
+        ],
+        [
+          "30",
+          "450",
+          "Mid heat-up boundary"
+        ],
+        [
+          "40",
+          "600",
+          "Late heat-up boundary"
+        ],
+        [
+          "50",
+          "750",
+          "Near-cooking boundary"
+        ],
+        [
+          "65",
+          "975",
+          "Holding-stage boundary"
+        ]
+      ],
+      "source": "Author calculation from the crossover equation stated in the Approach section."
+    },
+    {
+      "caption": "Sensitivity cases at 700 W/m2. Cleanliness, sealing and wind can move the bright-day ranking.",
+      "rows": [
+        [
+          "Case",
+          "Heating time (min)",
+          "Holding power (W)"
+        ],
+        [
+          "Single glazing base",
+          "53.0",
+          "76.3"
+        ],
+        [
+          "Double glazing base",
+          "54.8",
+          "84.2"
+        ],
+        [
+          "Double glazing dusty, eta 0.50",
+          "57.6",
+          "79.2"
+        ],
+        [
+          "Double glazing clean, eta 0.54",
+          "52.3",
+          "89.3"
+        ],
+        [
+          "Double glazing leaky, U 2.3",
+          "57.0",
+          "77.2"
+        ],
+        [
+          "Double glazing well sealed, U 1.7",
+          "52.8",
+          "91.3"
+        ],
+        [
+          "Single glazing windy, U 4.0",
+          "59.8",
+          "57.6"
+        ],
+        [
+          "Single glazing very windy, U 4.8",
+          "70.2",
+          "38.9"
+        ]
+      ],
+      "source": "Author calculation varying one declared input at a time from the base case."
+    }
+  ],
+  "title": "The Second Sheet Changes Sign: Glazing Transmittance Loss and Crossover in a Solar Box Cooker for Rice"
+}
