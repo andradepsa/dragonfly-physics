@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Physics \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -72,7 +72,7 @@
 \begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
   arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
 {\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
-The objective of this review is to explain how a smart meter recording overnight consumption at a reduced tariff changes household timing, load and bills. The method combines published pricing studies, load-profile reasoning and worked household arithmetic with explicit assumptions. The result is a distinction between shifting energy, saving energy and saving money. Overnight discounts reward flexible loads such as water heating, laundry, dishwashing and vehicle charging. They do little for fixed evening cooking, lighting and entertainment. Worked examples show how kilowatt-hours, kilowatts and tariff windows interact on a monthly bill. Evidence from pricing reviews, Danish smart-meter data and household clustering studies is compared. The conclusion is practical. Families should identify shiftable loads, automate timers, and watch total consumption rather than celebrating cheap hours alone. Therefore, a reduced overnight tariff helps most when flexible demand, clear price signals and feedback coincide. This contribution gives students and households a reproducible calculation chain for judging tariff offers without confusing a lower unit price with a lower total bill.
+The objective of this review is to explain how a smart meter recording overnight consumption at a reduced tariff changes household timing, load and bills. The method combines published pricing studies, load-profile reasoning and worked household arithmetic with explicit assumptions. The result is a distinction between shifting energy, saving energy and saving money. Overnight discounts reward flexible loads such as water heating, laundry, dishwashing and vehicle charging. They do little for fixed evening cooking, lighting and entertainment. Worked examples show how kilowatt-hours, kilowatts and tariff windows interact on a monthly bill. Evidence from pricing reviews, Danish smart-meter data and household clustering studies are compared. The conclusion is practical. Families should identify shiftable loads, automate timers, and watch total consumption rather than celebrating cheap hours alone. Therefore, a reduced overnight tariff helps most when flexible demand, clear price signals and feedback coincide. This contribution gives students and households a reproducible calculation chain for judging tariff offers without confusing a lower unit price with a lower total bill.
 \par\vspace{7pt}
 {\small\textbf{Keywords:} smart meter, time-of-use tariff, overnight consumption, household load, electricity bill}
 \end{tcolorbox}
@@ -81,7 +81,7 @@ The objective of this review is to explain how a smart meter recording overnight
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-6LDJilcyWMEC} (\url{https://d-fly.pages.dev/r/Dragonfly-6LDJilcyWMEC})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-6LDJilcyWMEC} (\url{https://andradepsa.github.io/dragonfly-physics/articles/smart-meter-overnight-consumption-reduced-tariff-review/})\\[3pt]
 \textbf{Published:} 21 December 2026, 14:00 UTC (GMT)\\[3pt]
 \textbf{How to cite:} A smart meter recording overnight consumption at a reduced tariff: timing, load and bills in review. Dragonfly Journal of Physics. Published 21 December 2026, 14:00 UTC (GMT). \texttt{Dragonfly-6LDJilcyWMEC}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -212,7 +212,7 @@ Cheap hours reward patience, storage and automation. They cannot repeal comfort,
 
 The final test is simple to state. Simulate the bill, automate the movable loads, protect essential use, and verify the result in meter data. A tariff passing that test deserves the household's trust. A tariff failing it deserves refusal, however cheap its midnight hour appears in advertising.
 
-\begin{table}[htbp]\centering\caption{Worked monthly savings from shifting household loads to a reduced overnight tariff. Source: Calculation developed in this review from stated appliance energy, price spread and shiftable load assumptions.}\begin{tabular}{lllll}\toprule Shifted load & Monthly energy & Price spread & Monthly saving & Main constraint \\ Laundry and dishwasher & 40 kWh & 0.15 units/kWh & 6 units & Noise and damp clothes \\ Electric water heating & 120 kWh & 0.15 units/kWh & 18 units & Tank size and storage loss \\ Vehicle charging & 300 kWh & 0.15 units/kWh & 45 units & Charger power and departure time \\ Small inflexible flat & 15 kWh & 0.15 units/kWh & 2.25 units & Fixed charges may erase gain \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Worked monthly savings from shifting household loads to a reduced overnight tariff. Source: Calculation developed in this review from stated appliance energy, price spread and shiftable load assumptions.}\begin{tabularx}{\linewidth}{>{\hsize=0.989\hsize\raggedright\arraybackslash}X>{\hsize=0.909\hsize\raggedright\arraybackslash}X>{\hsize=0.909\hsize\raggedright\arraybackslash}X>{\hsize=0.909\hsize\raggedright\arraybackslash}X>{\hsize=1.285\hsize\raggedright\arraybackslash}X}\toprule Shifted load & Monthly energy & Price spread & Monthly saving & Main constraint \\ Laundry and dishwasher & 40 kWh & 0.15 units/kWh & 6 units & Noise and damp clothes \\ Electric water heating & 120 kWh & 0.15 units/kWh & 18 units & Tank size and storage loss \\ Vehicle charging & 300 kWh & 0.15 units/kWh & 45 units & Charger power and departure time \\ Small inflexible flat & 15 kWh & 0.15 units/kWh & 2.25 units & Fixed charges may erase gain \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}Energy (kWh) = Power (kW) x Time (h)\end{equation}
 \begin{equation}Monthly saving = Shifted energy x Price spread - Extra charges\end{equation}
 \begin{equation}Elasticity = Percentage demand change / Percentage price change\end{equation}
