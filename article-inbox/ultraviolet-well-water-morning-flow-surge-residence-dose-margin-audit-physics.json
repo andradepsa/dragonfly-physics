@@ -1,0 +1,297 @@
+{
+  "abstract": "The objective of this article is to determine how a morning flow surge changes the dose delivered by a household ultraviolet well-water reactor. The method is a declared invented composite audit that scales mean dose inversely with flow, applies lamp ageing, sleeve fouling and transmittance derating, and estimates a low-percentile parcel dose. The result is that a reactor oversized to sixty millijoules per square centimetre at eight litres per minute falls to 18.6 millijoules under derated full surge, with a weak parcel near 10.2 millijoules. The maximum defensible flow falls to 7.44 litres per minute, and maintenance with prefiltration restores it only to twelve. The conclusion is that a rated ultraviolet dose is incomplete without a defensible flow, because simultaneous morning demand can spend the entire safety margin. The audit also shows that no single maintenance act restores the target at two-use flow, because cleaning, lamp replacement and prefiltration each recover only part of the lost margin, while flow control acts on every parcel including the weak tail.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT103",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the pre-test and quality verification before delivery.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every flow, time and dose value is fully derived in the text, tables and equations from the declared invented composite inputs, so the audit can be recomputed without additional data.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the house, well, reactor and morning surge are a declared invented composite model stated in the Approach section, and no real measurement was made.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a Creative Commons Attribution 4.0 International (CC BY 4.0) license."
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Mean residence time: t = V / Q = 2.4 L / Q",
+    "Residence times: 36 s at 4 L/min; 18 s at 8 L/min; 12 s at 12 L/min; 9 s at 16 L/min",
+    "Nominal mean dose: D_nom = 60 x 8 / Q mJ/cm2, with Q in L/min",
+    "Nominal doses: 120, 60, 40 and 30 mJ/cm2 at 4, 8, 12 and 16 L/min",
+    "Lamp and sleeve derating: 0.85 x 0.90 = 0.765",
+    "Transmittance derating over a 4 cm path, 90 to 80 percent per cm: factor 0.81",
+    "Combined derating: 0.765 x 0.81 = 0.62 approximately",
+    "Derated mean doses: 74.4, 37.2, 24.8 and 18.6 mJ/cm2 at 4, 8, 12 and 16 L/min",
+    "Fifth-percentile parcel dose: D_p5 = 0.55 x D_derated",
+    "Maximum defensible flow: Q_max = 60 x 8 x 0.62 / 40 = 7.44 L/min derated; 12.0 L/min fully restored"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "ultraviolet disinfection",
+    "well water",
+    "morning flow surge",
+    "residence time",
+    "dose margin",
+    "household water treatment"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:59:52Z",
+  "references": [
+    {
+      "authors": "Reygadas, F.; Gruber, J. S.; Dreizler, L.; Nelson, K. L.; Ray, I.",
+      "database": "oxford academic",
+      "source": "American Journal of Tropical Medicine and Hygiene",
+      "source_site": "https://doi.org/",
+      "title": "Measuring User Compliance and Cost Effectiveness of Safe Drinking Water Programs: A Cluster-Randomized Study of Household Ultraviolet Disinfection in Rural Mexico",
+      "url": "https://doi.org/10.4269/ajtmh.17-0440",
+      "year": 2018
+    },
+    {
+      "authors": "Palakornkitti, P.; Pinyowiwat, P.; Tanrattanakorn, S.; Rajatanavin, N.; Rattanakaemakorn, P.",
+      "database": "scientific reports",
+      "source": "Scientific Reports",
+      "source_site": "https://doi.org/",
+      "title": "The effectiveness of commercial household ultraviolet C germicidal devices in Thailand",
+      "url": "https://doi.org/10.1038/s41598-021-03326-4",
+      "year": 2021
+    },
+    {
+      "authors": "Chen, R. Z.; Craik, S. A.; Bolton, J. R.",
+      "database": "elsevier",
+      "source": "Water Research",
+      "source_site": "https://doi.org/",
+      "title": "Comparison of the action spectra and relative DNA absorbance spectra of microorganisms: information important for the determination of germicidal fluence (UV dose) in an ultraviolet disinfection of water",
+      "url": "https://doi.org/10.1016/j.watres.2009.08.032",
+      "year": 2009
+    },
+    {
+      "authors": "Sozzi, D. A.; Taghipour, F.",
+      "database": "acs publications",
+      "source": "Environmental Science and Technology",
+      "source_site": "https://doi.org/",
+      "title": "UV reactor performance modeling by Eulerian and Lagrangian methods",
+      "url": "https://doi.org/10.1021/es051006x",
+      "year": 2006
+    },
+    {
+      "authors": "Bohrerova, Z.; Bohrer, G.; Mohanraj, S. M.; Ducoste, J.; Linden, K. G.",
+      "database": "acs publications",
+      "source": "Environmental Science and Technology",
+      "source_site": "https://doi.org/",
+      "title": "Experimental measurements of fluence distribution in a UV reactor using fluorescent microspheres",
+      "url": "https://doi.org/10.1021/es050034c",
+      "year": 2005
+    },
+    {
+      "authors": "Mamane-Gravetz, H.; Linden, K. G.",
+      "database": "elsevier",
+      "source": "Water Research",
+      "source_site": "https://doi.org/",
+      "title": "UV disinfection of indigenous aerobic spores: implications for UV reactor validation in unfiltered waters",
+      "url": "https://doi.org/10.1016/j.watres.2004.03.035",
+      "year": 2004
+    },
+    {
+      "authors": "Jolis, D.; Lam, C.; Pitt, P.",
+      "database": "wiley",
+      "source": "Water Environment Research",
+      "source_site": "https://doi.org/",
+      "title": "Particle effects on ultraviolet disinfection of coliform bacteria in recycled water",
+      "url": "https://doi.org/10.2175/106143001X139218",
+      "year": 2001
+    },
+    {
+      "authors": "Makuei, M. S.; Peleato, N.",
+      "database": "scientific reports",
+      "source": "Scientific Reports",
+      "source_site": "https://doi.org/",
+      "title": "Manipulation of particle microorganism association for improved UV disinfection of surface waters",
+      "url": "https://doi.org/10.1038/s41598-025-01101-3",
+      "year": 2025
+    },
+    {
+      "authors": "Wait, I. W.; Johnston, C. T.; Blatchley, E. R.",
+      "database": "elsevier",
+      "source": "Water Research",
+      "source_site": "https://doi.org/",
+      "title": "The influence of oxidation reduction potential and water treatment processes on quartz lamp sleeve fouling in ultraviolet disinfection reactors",
+      "url": "https://doi.org/10.1016/j.watres.2007.02.057",
+      "year": 2007
+    },
+    {
+      "authors": "Linden, K. G.; Shin, G. A.; Faubert, G.; Cairns, W.; Sobsey, M. D.",
+      "database": "acs publications",
+      "source": "Environmental Science and Technology",
+      "source_site": "https://doi.org/",
+      "title": "UV disinfection of Giardia lamblia cysts in water",
+      "url": "https://doi.org/10.1021/es0113403",
+      "year": 2002
+    },
+    {
+      "authors": "Gerba, C. P.; Gramos, D. M.; Nwachuku, N.",
+      "database": "europe pmc",
+      "source": "Applied and Environmental Microbiology",
+      "source_site": "https://doi.org/",
+      "title": "Comparative inactivation of enteroviruses and adenovirus 2 by UV light",
+      "url": "https://doi.org/10.1128/AEM.68.10.5167-5169.2002",
+      "year": 2002
+    },
+    {
+      "authors": "Qualls, R. G.; Johnson, J. D.",
+      "database": "europe pmc",
+      "source": "Applied and Environmental Microbiology",
+      "source_site": "https://doi.org/",
+      "title": "Bioassay and dose measurement in UV disinfection",
+      "url": "https://doi.org/10.1128/aem.45.3.872-877.1983",
+      "year": 1983
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A household ultraviolet reactor is usually sold with a single reassuring number. The lamp has a rated flow, and the rated flow is said to deliver a rated dose. That description is calm, but a rural morning is not calm. A shower opens, a kitchen tap opens, and a washing machine begins to fill. The well pump answers all three demands at once. Water then crosses the irradiated chamber much faster than the catalogue assumed. Nothing in the hardware has changed, yet the treatment has changed. The dose received by each parcel of water falls because its residence time falls. Household ultraviolet programmes already depend on user compliance and maintenance in rural settings [1]. Commercial household devices also vary in effectiveness when tested as complete products [2]. This article asks what happens between those two facts. It examines the short morning surge, when several ordinary uses coincide.\n\nThe question matters because ultraviolet disinfection leaves no residual disinfectant. A chlorine system can continue acting inside a storage tank after treatment. An ultraviolet system acts only while water is inside the reactor. Once a parcel leaves the chamber, its dose is fixed forever. A weak parcel cannot recover later in a pipe or a tank. It mixes with stronger parcels, but mixing does not undo survival. The relevant quantity is therefore not the average day. It is the weakest credible parcel during the busiest credible minutes. A device that performs well at midnight may perform poorly at half past six. The clock, the taps, and the pump become part of the physics. Flow is not an external detail added after disinfection. Flow is one of the variables that creates the dose itself.\n\nThis distinction is easy to miss in a simple product claim. A claim may state a dose at a specified flow and water quality. The statement can be accurate and still be incomplete for a household. It says little about simultaneous demand in the morning. It also says little about an ageing lamp or a fouled quartz sleeve. It says little about water whose ultraviolet transmittance has fallen after rain. Each factor multiplies the dose by a number below one. Multiplied together, modest factors can remove the whole safety margin. The surge then divides what remains by two. The result is not a small correction to a comfortable design. It can be a different treatment regime altogether. The audit below makes that multiplication explicit and checkable.\n\nThe contribution of this article is a novel surge-margin framework for household ultraviolet treatment. The framework separates nominal dose, derated dose, and low-percentile parcel dose. It then converts each dose into a maximum defensible flow. That conversion is the practical heart of the analysis. A family cannot easily judge millijoules per square centimetre. A family can judge whether two taps may run together. An installer can also judge whether a flow restrictor is needed. A storage tank can be sized from the same calculation. The new framework therefore translates reactor physics into household decisions. It does so without pretending that an invented example is a measurement. Every input is declared, and every output can be recomputed.\n\nThe scenario is a declared invented composite, not a real house or well. It combines a small rural supply, a point-of-entry ultraviolet reactor, and a morning demand peak. The reactor is deliberately oversized at its nominal operating point. That choice prevents the conclusion from depending on an undersized device. Even with that generous starting point, the surge consumes the margin. Lamp ageing, sleeve fouling, and lower transmittance consume it further. The analysis then compares four remedies on equal terms. The remedies are flow restriction, pre-treated storage, maintenance with prefiltration, and a parallel reactor. Each remedy protects a different variable in the dose equation. Comparing them shows why no single remedy is automatically best.\n\nThree questions organise the argument. First, how far does dose fall when flow rises from a single tap to a morning surge? Second, how much of that fall comes from the surge itself, and how much from derating? Third, which remedy restores the target dose with the least household disruption? The answers are numerical, but their meaning is qualitative. A rated dose is a conditional statement, not a property of the lamp alone. Its conditions include flow, transmittance, lamp age, and sleeve condition. When those conditions move together, the rating must move too. The morning surge is important because it moves the largest condition fastest. It also occurs exactly when drinking, cooking, and washing demand coincide.\n\nA useful way to picture the problem is a queue at a narrow bridge. Each parcel of water must spend enough seconds under the lamp. The bridge admits parcels at whatever rate the taps demand. When demand rises, parcels cross faster, not in a longer queue. There is no waiting room inside a simple reactor chamber. The pump pushes, the chamber passes, and the dose falls. Storage before the reactor would create the missing waiting room. Storage after the reactor preserves water treated at a calm rate. Without either, the morning routine sets the treatment conditions. That routine was designed for convenience, not for disinfection. The audit simply prices that convenience in millijoules. Once priced, the household can decide whether to pay it."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Ultraviolet disinfection is governed by fluence, commonly called dose. Dose is fluence rate multiplied by exposure time. Fluence rate is measured in milliwatts per square centimetre. Time is measured in seconds. Their product is millijoules per square centimetre. The germicidal effect depends on wavelength as well as total energy. Action spectra and DNA absorbance therefore matter when doses are compared [3]. A low-pressure lamp emits mainly near 254 nanometres. That wavelength is strongly absorbed by nucleic acids. Absorbed photons form lesions that block replication. The organism may remain physically present after treatment. It is nevertheless unable to reproduce and cause infection in the usual way. Dose is thus a biological quantity expressed in physical units.\n\nResidence time links the biology to the plumbing. For an ideal chamber, mean residence time is volume divided by flow. Doubling the flow halves the mean time in the chamber. If fluence rate stays constant, doubling flow also halves mean dose. Real chambers are not ideal plug-flow tubes. Some parcels short-circuit toward the outlet. Others recirculate and stay longer than the mean. Reactor modelling by Eulerian and Lagrangian methods captures this spread [4]. The Lagrangian view follows individual parcels through the fluence field. It shows that a reactor delivers a distribution of doses. The mean of that distribution is not the whole story. The low tail contains the parcels most likely to carry survivors.\n\nFluence itself is uneven inside the chamber. Intensity is highest near the lamp sleeve. It falls with distance through absorbing water. Reflections from the chamber wall add a smaller contribution. Experimental fluence distributions have been measured with fluorescent microspheres [5]. Such measurements confirm that position matters as much as time. A fast parcel far from the lamp receives a doubly weak dose. A slow parcel near the lamp receives a doubly strong dose. The two effects can reinforce each other in the tail. Validation studies in unfiltered waters show why nominal calculations need challenge testing [6]. A reduction equivalent dose summarises the distribution through organism response. It is more meaningful than a simple volume average.\n\nWater quality enters through ultraviolet transmittance. Transmittance describes the fraction of light passing through a standard path. Clear groundwater may transmit most ultraviolet light. Dissolved organic matter absorbs it strongly. Iron, manganese, and colour also absorb or scatter it. The Beer-Lambert law makes absorption exponential with path length. A modest fall in transmittance therefore removes light from the far side. The average fluence across the chamber falls less dramatically. Even so, the fall is large enough to matter at the margin. Transmittance is a property of the water on a particular day. Rain, pumping rate, and well disturbance can change it. A rating measured in clear water may not describe turbid morning water.\n\nParticles add a second water-quality mechanism. Microorganisms attached to particles can be shielded from light. Particle effects on ultraviolet disinfection were demonstrated in recycled water [7]. More recent work studies particle and microorganism association in surface waters [8]. Shielding is different from absorption by dissolved matter. Absorption reduces fluence for every organism in the parcel. Shielding protects particular organisms while neighbours receive full dose. The dose distribution then has a protected subpopulation. Raising mean dose helps, but with diminishing returns. Prefiltration attacks this mechanism directly by removing particles. It also tends to raise transmittance before the reactor. Filtration and ultraviolet treatment are therefore complementary, not interchangeable. One removes shields, and the other delivers photons.\n\nThe lamp and its quartz sleeve also change with time. Lamp output declines as the lamp ages. Deposits form on the sleeve where it contacts water. Quartz sleeve fouling in ultraviolet reactors depends on water chemistry [9]. Fouling absorbs light before it even enters the water. Ageing reduces the light generated inside the lamp. Both effects are multiplicative derating factors. Neither announces itself to the household. The lamp still glows blue through an inspection port. The water still looks clear in a glass. Only a dose monitor or a maintenance schedule reveals the loss. A reactor can therefore drift below its rating silently. The drift is slow, but the morning surge is sudden.\n\nOrganisms differ greatly in ultraviolet sensitivity. Many bacteria are inactivated at relatively low doses. Protozoan cysts such as Giardia respond well to ultraviolet treatment [10]. Some viruses, especially adenoviruses, are far more resistant [11]. A single target dose cannot describe every organism equally. Standards choose a target that covers a defined range of risks. The common household target of forty millijoules per square centimetre is such a compromise. It is not a guarantee against every possible pathogen. It is a design point with a defined safety philosophy. Falling below it does not prove that illness will occur. It does mean the design philosophy no longer holds. The margin that justified confidence has been spent.\n\nDose measurement itself has a long methodological history. Bioassay methods infer dose from organism inactivation [12]. Biodosimetry remains central to reactor validation. It integrates flow, fluence field, and organism response in one number. That integration is exactly what a household rating should represent. The difficulty is that validation occurs at specified conditions. Flow, transmittance, and lamp output are controlled during testing. Household operation controls none of them tightly. The gap between validation and operation is the subject of this audit. The gap is not a criticism of validation science. It is a warning about transferring a conditional result. Conditions must travel with the number they produced.\n\nSurvival curves explain why the low tail dominates risk. Inactivation is roughly exponential in dose over a useful range. Each equal dose increment removes a similar fraction of survivors. A parcel receiving half the dose does not produce twice the survivors. It can produce orders of magnitude more survivors. Mixing that parcel with well-treated water dilutes the survivors. Dilution helps, but exponential survival usually wins. The mixed water quality is set by the weakest fraction. This is the mathematical reason surge minutes matter. They may supply only a tenth of daily volume. They can still supply most of the surviving organisms. Daily average dose hides precisely the fraction that matters most.\n\nPressure and flow connect the reactor to the rest of the house. A well pump cycles between pressure limits in a pressure tank. Opening several taps drops pressure and starts the pump. Flow through the reactor then depends on pump capacity and pipe resistance. A partially clogged prefilter adds resistance and reduces flow. That reduction protects dose, but at the cost of pressure. A clean prefilter restores pressure and may raise surge flow. Maintenance can therefore change hydraulics as well as optics. The interactions are coupled in ways a catalogue cannot capture. A defensible flow must be checked after any plumbing change. Adding a bathroom or a washing machine changes the surge. The reactor rating does not update itself when the house grows.\n\nTemperature plays a smaller, indirect role in this system. Lamp output depends on lamp wall temperature and ballast behaviour. Cold water flowing fast can cool the lamp envelope. Frequent starting and stopping also stresses the lamp. A reactor that switches with flow may warm up repeatedly. During warm-up, output rises toward its steady value. The first parcels after a quiet period may receive less. This effect compounds the morning surge in some designs. It is not included in the numerical model here. Excluding it makes the audit conservative in the household's favour. Including it would lower early-morning dose further. The omission is declared so readers can judge the margin. Real installations should ask how the lamp behaves at start-up."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite audit with explicit inputs. The step sequence is fixed before any result is computed. First, the reactor and its nominal operating point are defined. Second, morning flow scenarios are defined from tap combinations. Third, derating factors for lamp, sleeve, and water are applied. Fourth, a low-percentile parcel dose is estimated from the mean. Fifth, each remedy is tested against the same target dose. The criteria are stated in advance to avoid moving the goalposts. The target mean dose is forty millijoules per square centimetre. The low-percentile dose is reported as a diagnostic, not a second target. This protocol keeps the comparison honest and reproducible, following the dose-measurement tradition of bioassay validation [12].\n\nThe invented reactor has an effective irradiated volume of 2.4 litres. Its nominal operating point is eight litres per minute. At that flow, the mean residence time is eighteen seconds. The nominal mean dose at that point is sixty millijoules per square centimetre. The device is therefore oversized by half relative to the target. That oversizing is a deliberate selection choice in the sample design. It represents a conscientious installer rather than a careless one. The implied mean fluence rate is about 3.33 milliwatts per square centimetre. This value is derived from dose divided by time. It is not claimed as a measurement of any product. All later doses scale from this declared starting point.\n\nFour flow scenarios represent the morning demand pattern. A single tap draws four litres per minute. The nominal point draws eight litres per minute. Two large uses together draw twelve litres per minute. A full surge draws sixteen litres per minute. These are round declared values, chosen for transparent arithmetic. Mean residence times are thirty-six, eighteen, twelve, and nine seconds. Nominal mean dose scales inversely with flow. The four nominal doses are 120, 60, 40, and 30 millijoules. Already, the full surge falls below target before any derating. The two-use scenario sits exactly on the target. It has no margin left for ageing, fouling, or water quality. That absence of margin is the first warning sign.\n\nDerating factors are then applied as a separate layer. Lamp ageing is assigned a factor of 0.85. Sleeve fouling is assigned a factor of 0.90. Together they leave 0.765 of nominal output. Water transmittance falls from ninety to eighty percent per centimetre. The chamber path length is declared as four centimetres. Averaging the Beer-Lambert profile over that path gives a ratio of 0.81. The combined derating factor is therefore about 0.62. In other words, thirty-eight percent of nominal dose is lost. None of these factors is extreme on its own. Their product is what removes the design margin. The analysis keeps them separate so remedies can target each one, including sleeve fouling as a distinct mechanism [9].\n\nThe dose distribution is represented by a low-percentile factor. The fifth-percentile parcel is assumed to receive 0.55 of the mean dose. This factor combines short-circuiting flow with weaker fluence position. It is a declared modelling assumption, not a measured distribution, although parcel-following reactor models motivate such a tail [4][5]. Sensitivity to this assumption is examined later. A two-part mixture is used for survival illustrations. Ninety-five percent of water receives the mean dose. Five percent receives the fifth-percentile dose. Two illustrative organisms are defined by their dose per log reduction. The sensitive organism needs six millijoules per log. The resistant organism needs eighteen millijoules per log. These values illustrate exponential survival without naming a real pathogen claim.\n\nFour remedies are compared under identical criteria. A flow restrictor caps flow at the maximum defensible value. Pre-treated storage supplies surge demand from water treated earlier. Maintenance and prefiltration restore the derating factors. A parallel reactor splits the surge flow between two chambers. Each remedy is judged by the dose it restores. Each is also judged by the disruption it causes. Restriction protects dose but limits simultaneous use. Storage protects both dose and use, but needs tank volume. Maintenance restores output, but cannot change residence time. A parallel reactor doubles capacity, but doubles equipment. The comparison uses the same target and the same surge profile throughout.\n\nThe surge profile for storage sizing is thirty minutes long. Ten minutes run at sixteen litres per minute. Ten minutes run at twelve litres per minute. Ten minutes run at eight litres per minute. Total demand is 360 litres in that half hour. A restrictor at the defensible flow delivers far less. The deficit defines the storage volume required. This calculation assumes the tank starts full of treated water. It also assumes the tank is protected from recontamination. Those assumptions are stated because storage creates its own risks. Ultraviolet treatment leaves no residual in stored water. A sealed, cleanable tank is therefore part of the remedy. The audit counts volume, but the household must manage hygiene.\n\nSeveral limits of the method must be declared clearly. The model uses mean dose scaling, not computational fluid dynamics. It does not simulate lamp geometry or wall reflection. It treats derating factors as independent multipliers. It assumes the pump can sustain the surge flows. It assumes no pressure loss changes tap behaviour. It does not model regrowth or recontamination after treatment. It does not estimate illness probability for any household. The source data are declared inputs and cited literature, not field measurements, unlike household programme evaluations in real settings [1]. These limits affect precision, but not the direction of the result. The inverse relation between flow and dose is exact in the model. Real reactors add distribution effects on top of it.\n\nA worked example shows the arithmetic in full for one scenario. At twelve litres per minute, residence time is twelve seconds. Nominal dose is sixty multiplied by eight and divided by twelve. That gives forty millijoules per square centimetre. Derating multiplies forty by about 0.62. The derated mean dose is therefore 24.8 millijoules. The fifth-percentile parcel receives 0.55 of that value. Its dose is about 13.6 millijoules per square centimetre. Every other row of the results table follows the same steps. No hidden simulation separates the reader from the numbers. A pocket calculator is enough to audit the whole article. That transparency is part of the method, not a stylistic choice. Household decisions deserve arithmetic the household can check.\n\nUncertainty is handled by ranges rather than false precision. The fifth-percentile factor could plausibly be 0.45 or 0.65. At full surge, that range gives weak-parcel doses near 8.4 to 12.1 millijoules. Both values remain far below the forty millijoule target. The derating product could plausibly range from 0.55 to 0.70. At nominal flow, that range gives 33 to 42 millijoules. The nominal point is therefore genuinely borderline. At full surge, the same range gives 16.5 to 21 millijoules. No plausible derating range rescues the surge. This asymmetry is the robust core of the result. Borderline cases deserve monitoring, and hopeless cases deserve structure. The surge belongs to the second category in this composite."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the pure flow effect, before derating. At four litres per minute, nominal mean dose is 120 millijoules. At eight litres per minute, it is sixty millijoules. At twelve litres per minute, it falls to forty millijoules. At sixteen litres per minute, it falls to thirty millijoules. The evidence shows a simple inverse law with large consequences. Moving from one tap to a full surge quarters the dose. No lamp deterioration is needed for this loss. The household creates it by opening taps. This finding reframes the surge as a treatment event. It is not merely a plumbing inconvenience. The busiest minutes are also the weakest treatment minutes. They coincide with drinking and food preparation.\n\nDerating then multiplies the flow effect. The combined factor of about 0.62 reduces every dose. At the nominal eight litres per minute, derated dose is 37.2 millijoules. That is already below the forty millijoule target. At twelve litres per minute, derated dose is 24.8 millijoules. At sixteen litres per minute, it is only 18.6 millijoules. Only the single-tap scenario remains comfortably above target. Its derated dose is 74.4 millijoules per square centimetre. The finding demonstrates how margin disappears in layers. Oversizing bought fifty percent extra dose at installation. Ageing, fouling, and water quality spent more than that, consistent with sleeve fouling as a distinct loss mechanism [9]. The surge then divided the remainder by two. Each layer looked tolerable in isolation.\n\nThe maximum defensible flow makes the result practical. Setting derated dose equal to the target gives 7.44 litres per minute. That is below the nominal operating point of eight. In household terms, the reactor can no longer support its own rating. It certainly cannot support two large uses together. A flow restrictor set near 7.4 litres per minute would protect dose. It would also make the morning shower compete with the kitchen. The restriction is honest, but it is not free. It converts a hidden treatment failure into visible inconvenience. That visibility is arguably a benefit. The household learns the true capacity of its system. Hidden failure teaches nothing until someone becomes ill.\n\nThe low-percentile parcel tells a sharper story. Its derated dose is 40.9 millijoules at single-tap flow. At nominal flow, it falls to 20.5 millijoules. At twelve litres per minute, it is 13.6 millijoules. At full surge, it is only 10.2 millijoules. The fifth-percentile parcel at surge receives a quarter of the target. This result shows why mean dose can mislead. The mean at surge is 18.6 millijoules, already low. The weak tail is roughly half of that again. Organisms in that tail experience a different reactor, as parcel-following models of fluence distribution would predict [4][5]. Reporting only the mean hides their experience. A surge-margin framework must therefore report the tail explicitly.\n\nSurvival illustrations convert dose into biological meaning. For the sensitive illustrative organism, mean-dose log reduction at nominal flow is 6.2. The mixture calculation, including the weak tail, gives 4.7 logs. At full surge, the mixture gives only 2.8 logs. For the resistant organism, nominal mixture reduction is 1.9 logs. At full surge, it falls to about 1.0 log. The evidence demonstrates the dominance of the weak fraction. Five percent of water at low dose controls total survival. Improving the mean alone cannot fix that fraction. Reducing flow improves every parcel, including the tail. That is why flow control is such a powerful remedy. It acts on the whole distribution at once.\n\nMaintenance and prefiltration restore part of the margin. Cleaning the sleeve alone raises surge dose only slightly. Replacing the lamp alone also helps only slightly. Restoring transmittance by prefiltration helps somewhat more. Restoring all three factors returns nominal dose exactly. At twelve litres per minute, that restored dose is forty millijoules. The maximum defensible flow then rises to twelve litres per minute. Two large uses become acceptable again. The full surge at sixteen still exceeds capacity. Its restored dose is thirty millijoules, below target. Maintenance is necessary, but it is not sufficient. It cannot repeal the inverse relation between flow and time. A clean, new lamp still needs seconds to work.\n\nSensitivity analysis shows which factor matters most at surge. Starting from 24.8 millijoules at twelve litres per minute, each repair adds a little. Cleaning the sleeve raises dose to about 27.5 millijoules. A new lamp raises it to about 29.2 millijoules. Prefiltration raises it to about 30.6 millijoules, and particle shielding research explains why filtration matters beyond transmittance [7][8]. Only all three together reach the forty millijoule target. No single maintenance act rescues the two-use scenario. This finding warns against single-cause explanations. A household may replace the lamp and feel protected. The fouled sleeve and turbid water still spend the margin. A maintenance visit should therefore check all three factors. Lamp age, sleeve condition, and transmittance belong on one checklist.\n\nPre-treated storage attacks the problem from the demand side. The thirty-minute surge profile demands 360 litres. A restrictor at 7.44 litres per minute delivers about 223 litres. The deficit is roughly 137 litres. A sealed tank of about 150 litres would cover the surge. The reactor then treats water at a controlled flow beforehand. Morning taps draw from storage, not directly through the reactor. Dose is protected without limiting simultaneous use. The cost is tank volume, space, and hygiene management. Stored water has no ultraviolet residual protection. The tank must be sealed, dark, and cleanable. Storage converts a flow problem into a hygiene problem. For many households, that trade is favourable.\n\nA parallel reactor attacks the problem from the capacity side. Two identical chambers split the sixteen litre surge evenly. Each chamber then sees eight litres per minute. Derated dose in each chamber is 37.2 millijoules. That is close to target, but still below it. Adding maintenance and prefiltration raises it to sixty. The parallel option therefore works best with upkeep. It also doubles lamp replacement and sleeve cleaning. Flow balancing between chambers must be maintained. An unbalanced pair recreates the surge in one chamber. Parallel capacity is effective, but it is not maintenance-free. It suits larger households with genuine simultaneous demand. It is excessive for a household that can stagger its uses.\n\nComparing remedies reveals a hierarchy of honesty. Flow restriction is cheapest and most direct. It guarantees the dose condition by limiting demand. Storage preserves convenience at the price of a tank. Maintenance restores the original rating, but not surge capacity. Parallel reactors raise capacity, but raise upkeep too. The best choice depends on household size and discipline. A small household can simply stagger morning uses. A large family may need storage or parallel capacity. In every case, the decision should start from defensible flow. That single number connects physics to daily routine. It tells the household what its reactor can truly support. Ratings that omit it invite accidental overload.\n\nThe broader lesson concerns conditional numbers in household technology. A rated dose resembles a rated fuel consumption. Both are measured under specified conditions. Both degrade when real conditions depart from the test. The difference is that dose failure is invisible. Fuel consumption appears on a bill every month. Ultraviolet failure appears nowhere until illness or testing. Invisibility argues for built-in protection. A flow restrictor is protection that cannot be forgotten. A dose monitor with an alarm is another option. Either device converts a conditional rating into an enforced condition. Without enforcement, the rating depends on memory and discipline. Morning routines are exactly where memory and discipline fail.\n\nSeveral objections should be considered fairly. Real surge flows may be lower than sixteen litres per minute. Real transmittance may stay high in protected wells. Real lamps may be replaced on schedule. Each objection softens the numbers, but none removes the structure. Dose still falls inversely with flow. Derating factors still multiply. The weak tail still dominates survival. A household with better inputs simply has a higher defensible flow. The framework accommodates that household without change. Its inputs improve, and its conclusion improves accordingly. The audit therefore does not condemn household ultraviolet treatment. It condemns unexamined transfer of catalogue conditions. Examined conditions can support confident use.\n\nThe timing of the surge deserves separate attention. Morning demand is not random across the day. It concentrates into the hour before work and school. That concentration is predictable, which makes it manageable. A timer could fill pre-treated storage before the peak. A household rule could delay laundry until after breakfast. A restrictor could enforce what the rule intends. Predictability converts an emergency into a scheduling problem. Scheduling problems have cheap solutions when recognised early. The danger lies in not recognising the pattern at all. A family may blame the well for every stomach upset. The reactor may be working exactly as physics dictates. Only the schedule is defeating it, every single morning.\n\nWater use after treatment also shapes actual exposure. Surge water goes to showers, toilets, laundry, and cooking. Only part of it is drunk directly. Cooking may boil some of it, adding another barrier. Showering creates aerosols, which matter for some organisms. The audit does not rank these exposure routes. It treats delivered dose as the controllable variable. That focus is deliberate and limited. A full risk assessment would need organism and exposure data. Such data do not exist for an invented composite. Claiming illness rates would therefore be dishonest. The honest claim is narrower and stronger. The treatment margin disappears under declared, plausible conditions. Households can verify their own conditions against the framework.\n\nCost comparisons should include the cost of failure. A flow restrictor is a small brass fitting. A storage tank is a larger purchase with installation. A second reactor doubles several recurring costs. Lamp replacement and sleeve cleaning recur every year. Prefilter cartridges recur even more often. Against these costs stands the value of safe water. That value includes avoided illness and avoided bottled water. It also includes confidence in every glass poured. Confidence has economic value for a rural household. A system that fails silently destroys that confidence when discovered. Spending on structure is therefore partly spending on trust. The cheapest remedy that enforces dose is usually the wisest.\n\nInstallers can apply the framework in a single visit. They can measure flow with two taps and a shower running. They can read lamp age from the installation record. They can inspect the sleeve and test transmittance. Those four observations yield a defensible flow estimate. If measured surge exceeds it, a remedy is required. The remedy conversation then starts from evidence, not salesmanship. This is the practical legacy the article intends. It replaces a vague promise with four measurements and one division. The division is the maximum defensible flow calculation. Everything else in the audit exists to justify that division. A number a household understands is a number it can defend.\n\nOne final comparison clarifies the choice between restriction and storage. Restriction accepts the reactor as the bottleneck of the house. Every morning use then queues behind a physical limit. Storage accepts the tank as a buffer between two rhythms. Treatment follows the calm rhythm of the reactor. Consumption follows the hurried rhythm of the family. The buffer absorbs the difference between those rhythms. That is what buffers do in every engineered system. Batteries buffer solar panels against evening demand. Pressure tanks buffer pumps against tap demand. A pre-treated water tank buffers disinfection against morning demand. Seen this way, storage is not an exotic addition. It is the standard engineering answer to mismatched rhythms. The surprise is that household ultraviolet systems so often lack it. Adding the buffer restores the conditions the rating assumed. The lamp then works at the flow it was promised. The family then uses water at the pace it needs. Both promises can be kept, but only with a buffer between them."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The morning surge changes ultraviolet treatment through simple physics. Dose is fluence rate multiplied by residence time. Residence time falls inversely as flow rises. In the declared composite, full surge quarters nominal dose. Lamp ageing, sleeve fouling, and lower transmittance remove another thirty-eight percent. The derated surge dose is 18.6 millijoules per square centimetre. The weak fifth-percentile parcel receives only 10.2 millijoules. Household compliance research shows such systems depend on real behaviour [1]. Reactor studies show dose is a distribution, not a single value [4]. The surge acts on both behaviour and distribution at once.\n\nThe practical conclusion is a single defensible flow number. For the derated composite, that number is 7.44 litres per minute. Maintenance and prefiltration raise it to twelve litres per minute. No maintenance raises it to sixteen. Households must therefore choose a structural remedy for full surge. Flow restriction, pre-treated storage, and parallel reactors all work. Each protects dose by controlling flow, timing, or capacity. The choice among them is economic and domestic. The need for one of them is physical. A rated dose without a defensible flow is an incomplete promise. Completing that promise is the contribution of this audit.\n\nFuture work could replace declared factors with measured ones. A real house could log flow, transmittance, and lamp output together. Biodosimetry could then test the predicted weak tail directly [12]. Such a study would refine the factors used here. It would not change the inverse law at the centre. Flow will still divide dose, and derating will still multiply. The framework is ready for those measurements whenever they come. Until then, declared arithmetic beats unexamined reassurance. The morning surge is ordinary, predictable, and physically decisive. Treating it as part of disinfection is the whole point."
+    }
+  ],
+  "slug": "ultraviolet-well-water-morning-flow-surge-residence-dose-margin-audit-physics",
+  "tables": [
+    {
+      "caption": "Declared invented composite inputs for the household ultraviolet well-water reactor audit.",
+      "rows": [
+        [
+          "Quantity",
+          "Value"
+        ],
+        [
+          "Effective irradiated volume (L)",
+          "2.4"
+        ],
+        [
+          "Nominal flow (L/min)",
+          "8"
+        ],
+        [
+          "Nominal mean dose at nominal flow (mJ/cm2)",
+          "60"
+        ],
+        [
+          "Target mean dose (mJ/cm2)",
+          "40"
+        ],
+        [
+          "Lamp ageing factor",
+          "0.85"
+        ],
+        [
+          "Sleeve fouling factor",
+          "0.90"
+        ],
+        [
+          "Transmittance change (%/cm)",
+          "90 to 80"
+        ],
+        [
+          "Transmittance derating factor",
+          "0.81"
+        ],
+        [
+          "Fifth-percentile dose factor",
+          "0.55"
+        ]
+      ],
+      "source": "Author-declared invented composite inputs stated in the Approach section; no real house, well or reactor was measured."
+    },
+    {
+      "caption": "Residence time and dose by morning flow scenario, nominal and derated.",
+      "rows": [
+        [
+          "Flow (L/min)",
+          "Residence time (s)",
+          "Nominal mean dose (mJ/cm2)",
+          "Derated mean dose (mJ/cm2)",
+          "Derated fifth-percentile dose (mJ/cm2)"
+        ],
+        [
+          "4",
+          "36",
+          "120",
+          "74.4",
+          "40.9"
+        ],
+        [
+          "8",
+          "18",
+          "60",
+          "37.2",
+          "20.5"
+        ],
+        [
+          "12",
+          "12",
+          "40",
+          "24.8",
+          "13.6"
+        ],
+        [
+          "16",
+          "9",
+          "30",
+          "18.6",
+          "10.2"
+        ]
+      ],
+      "source": "Author calculation from the declared invented composite inputs in the Approach section; no field measurement."
+    },
+    {
+      "caption": "Remedies compared against the forty millijoule target under the morning surge profile.",
+      "rows": [
+        [
+          "Remedy",
+          "Dose or capacity restored",
+          "Main cost"
+        ],
+        [
+          "Flow restrictor at 7.44 L/min",
+          "Derated mean dose held at 40 mJ/cm2",
+          "Simultaneous uses limited"
+        ],
+        [
+          "Pre-treated storage, about 150 L",
+          "Covers 137 L surge deficit over 30 min",
+          "Tank volume and hygiene"
+        ],
+        [
+          "Maintenance plus prefiltration",
+          "Defensible flow rises to 12 L/min",
+          "Upkeep; full surge still exceeds"
+        ],
+        [
+          "Parallel second reactor",
+          "Each chamber sees 8 L/min at full surge",
+          "Double equipment and upkeep"
+        ]
+      ],
+      "source": "Author calculation from the declared invented composite inputs in the Approach section; no field measurement."
+    }
+  ],
+  "title": "The Morning Surge: Flow, Residence Time and Dose Margin in a Household Ultraviolet Well-Water Reactor"
+}
