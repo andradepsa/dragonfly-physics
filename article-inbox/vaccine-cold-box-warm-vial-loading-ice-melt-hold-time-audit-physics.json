@@ -1,0 +1,258 @@
+{
+  "abstract": "Loading warm vials into a passive cold box spends ice before the journey begins. The objective of this article is to audit that hidden pull-down debt. The method is a declared invented composite model with checkable energy balances. A 1.8 kilogram payload enters at 28 degrees Celsius in the base case. The box holds 2.4 kilograms of ice against a 32 degree ambient. Results show pull-down consuming about 149 kilojoules of latent reserve. That debt melts roughly 0.45 kilograms of ice. Hold time falls from 15.0 hours pre-chilled to 12.2 hours warm-loaded. The payload also stays above 8 degrees for about 88 minutes. Extra ice can repay the energy but cannot shorten that excursion. Better insulation raises total hold yet raises the hour-cost of the debt. The conclusion is that loading temperature belongs in every hold-time claim. This contribution offers a new framework separating reserve, leakage, pull-down debt and excursion time. Pre-chilling the cargo is therefore the cheapest hour a handler can buy.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT102",
+  "classification": [
+    "Physics"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used in drafting and checking this article; the author remains responsible for its content.",
+    "author_contributions": "The author conceived the audit, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs are declared in the Approach section and all results can be recomputed from the stated equations; the dataset is invented and composite, and no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved; the box, payload and journey are a declared invented composite teaching scenario, and no real vaccine or product was tested.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Physics",
+  "equations": [
+    "Leak power: P = UA * (32 - 5) = 0.55 * 27 = 14.85 W",
+    "Latent reserve: E = 2.4 * 334000 = 801600 J = 802 kJ",
+    "Pre-chilled hold time: t = 801600 / 14.85 = 53980 s = 15.0 h",
+    "Payload heat capacity: C = 1.8 * 3600 = 6480 J/K",
+    "Pull-down debt: Q = 6480 * (28 - 5) = 149040 J = 149 kJ",
+    "Ice equivalent: m = 149040 / 334000 = 0.45 kg; time penalty = 149040 / 14.85 = 2.79 h",
+    "Pull-down transient: T(t) = 5 + 23 * exp(-t / 2592 s); T reaches 8 C at t = 88 min"
+  ],
+  "journal": "Dragonfly Journal of Physics",
+  "keywords": [
+    "vaccine cold box",
+    "warm loading",
+    "pull-down debt",
+    "latent heat",
+    "hold time",
+    "thermal insulation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:24:07Z",
+  "references": [
+    {
+      "authors": "World Health Organization",
+      "database": "world health organization",
+      "source": "World Health Organization",
+      "source_site": "https://www.who.int/",
+      "title": "Temperature Sensitivity of Vaccines",
+      "url": "https://cdn.who.int/media/docs/default-source/immunization/supply-chain/temperature-sensitivity-of-vaccines.pdf",
+      "year": 2006
+    },
+    {
+      "authors": "Bhatt, T.; Jain, N.; Yin Kwee Ng, E.",
+      "database": "mdpi",
+      "source": "Fluids",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Sustaining Vaccine Potency in Cold Chain Logistics: Numerical Analysis of Extended Cooling Duration in Glycerol-Infused n-Tetradecane Phase-Change Materials",
+      "url": "https://doi.org/10.3390/fluids10020032",
+      "year": 2025
+    },
+    {
+      "authors": "Bergman, T. L.; Lavine, A. S.; Incropera, F. P.; DeWitt, D. P.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Fundamentals of Heat and Mass Transfer",
+      "url": "https://www.wiley.com/",
+      "year": 2011
+    },
+    {
+      "authors": "Çengel, Y. A.; Ghajar, A. J.",
+      "database": "mcgraw hill",
+      "source": "McGraw Hill",
+      "source_site": "https://www.mheducation.com/",
+      "title": "Heat and Mass Transfer: Fundamentals and Applications",
+      "url": "https://www.mheducation.com/",
+      "year": 2020
+    },
+    {
+      "authors": "Linstrom, P. J.; Mallard, W. G.",
+      "database": "nist",
+      "source": "National Institute of Standards and Technology",
+      "source_site": "https://webbook.nist.gov/",
+      "title": "NIST Chemistry WebBook, NIST Standard Reference Database Number 69",
+      "url": "https://webbook.nist.gov/chemistry/",
+      "year": 2023
+    },
+    {
+      "authors": "Schroeder, D. V.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "An Introduction to Thermal Physics",
+      "url": "https://doi.org/10.1093/oso/9780192895547.001.0001",
+      "year": 2021
+    },
+    {
+      "authors": "Shahzad, M.; Ali, R.; Li, M.",
+      "database": "elsevier",
+      "source": "Renewable and Sustainable Energy Reviews",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Phase change materials for low-temperature cold chain logistics: Advances, challenges, and eco-friendly solutions",
+      "url": "https://doi.org/10.1016/j.rser.2025.116700",
+      "year": 2026
+    },
+    {
+      "authors": "Li, Y.; Yang, D.; Xie, J.; Wang, J.",
+      "database": "iop publishing",
+      "source": "IOP Conference Series: Earth and Environmental Science",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Review on research and application of phase change materials in cold storage refrigerator",
+      "url": "https://doi.org/10.1088/1755-1315/766/1/012094",
+      "year": 2021
+    },
+    {
+      "authors": "Kalnæs, S. E.; Jelle, B. P.",
+      "database": "elsevier",
+      "source": "Applied Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Vacuum insulation panel products: A state-of-the-art review and future research pathways",
+      "url": "https://doi.org/10.1016/j.apenergy.2013.11.032",
+      "year": 2014
+    },
+    {
+      "authors": "Alam, M.; Singh, H.; Limbachiya, M. C.",
+      "database": "elsevier",
+      "source": "Applied Energy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Vacuum Insulation Panels (VIPs) for building construction industry: A review of the contemporary developments and future directions",
+      "url": "https://doi.org/10.1016/j.apenergy.2011.04.040",
+      "year": 2011
+    },
+    {
+      "authors": "Halliday, D.; Resnick, R.; Walker, J.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Fundamentals of Physics",
+      "url": "https://www.wiley.com/",
+      "year": 2021
+    },
+    {
+      "authors": "Lienhard, J. H. IV; Lienhard, J. H. V",
+      "database": "dover",
+      "source": "Dover Publications",
+      "source_site": "https://store.doverpublications.com/",
+      "title": "A Heat Transfer Textbook",
+      "url": "https://store.doverpublications.com/",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A cardboard box lined with newspaper can look ready long before it is cold. Ice packs may already be sweating against the walls. The lid may close with a satisfying cardboard sigh. Yet the decisive load may still be standing on the bench. That load is the payload itself, warm from the room. This article audits the quiet energy carried in by warm vials. The setting follows a familiar school and community-health problem. A thermal box must move temperature-sensitive material along a long road. Guidance for vaccines stresses a narrow storage band. Many products must remain between 2 and 8 degrees Celsius [1]. That band is not a decorative target printed on a carton. It protects potency during storage and transport [1]. A box that starts inside the band can still fail early. It can fail because its ice was spent cooling the cargo. It can also fail because the cargo itself stayed warm too long. Those are two different failures with one common cause. The problem is that loading temperature is rarely entered into simple hold-time claims. A claim may quote ice mass and insulation thickness with confidence. It may say nothing about whether the vials entered cold or warm. The research question is therefore direct. How much ice, time and temperature margin does warm loading consume? A second question follows from the first. Can extra ice repair the loss, or must the payload be pre-chilled?\n\nPassive cold boxes are attractive because they need no electricity on the road. Phase-change material absorbs heat while its temperature stays nearly fixed. Recent numerical work on vaccine cold boxes uses that principle explicitly [2]. Ice is the oldest phase-change material in this role. Its melting plateau sits near zero degrees Celsius. That plateau is colder than the vaccine band, so barriers and conditioning matter. Still, the energy accounting is beautifully simple. Every joule entering the box must melt some ice or warm something. Heat leaking through cardboard and newspaper is one entry route. Heat stored in warm glass, liquid and cartons is another. The second route is easy to overlook because it arrives all at once. It does not look like a leak. It looks like ordinary loading. Yet thermodynamics does not care about the story told at the lid. Energy delivered by the payload is energy the ice must absorb. If the payload begins at room temperature, the box becomes a refrigerator. It must first pull the cargo down toward the storage band. Only after that pull-down does it merely defend the band. A pre-chilled payload asks for defence only. A warm payload asks for refrigeration plus defence. The difference can be several hours of hold time. This distinction is the contribution of the present audit. It separates pull-down debt from steady leakage in one checkable account.\n\nThe declared scenario is invented and composite, not a field trial. No real vaccine, patient, clinic or product is represented. The numbers are chosen to resemble a modest improvised transport box. Cardboard and newspaper provide weak but real insulation. Ice packs provide a finite latent-heat reserve. The road is long enough that hours, not minutes, decide success. Ambient temperature is set at 32 degrees Celsius. The box interior is represented at 5 degrees Celsius. That value sits inside the usual 2 to 8 degree band [1]. The payload mass is 1.8 kilograms including liquid, glass and cartons. Its effective specific heat is 3600 joules per kilogram kelvin. Warm loading means the payload enters at 28 degrees Celsius. Pre-chilled loading means it enters at 5 degrees. Ice mass in the base case is 2.4 kilograms. The overall heat-leak coefficient is 0.55 watts per kelvin. These inputs are deliberately plain enough for a student to recompute. The audit asks whether plain arithmetic changes practical advice. It also asks where simple advice becomes misleading. Adding ice, thickening newspaper and pre-chilling are not interchangeable remedies. Each remedy acts on a different term in the energy balance. Confusing those terms is the gap this article fills. The result is a new framework for reading cold-box claims. It treats loading temperature as a first-class variable, not a footnote.\n\nThree outcomes matter for the journey. The first is total hold time until the ice reserve is exhausted. The second is how long the payload itself remains above 8 degrees. The third is how much extra ice would compensate for warm loading. These outcomes can point in different directions. Extra ice can restore total hold time on paper. It cannot instantly pull warm vials into the band. Faster pull-down needs better thermal contact, not only more ice. Conversely, pre-chilling removes the debt before the lid closes. It also removes the early excursion above the band. That makes pre-chilling doubly valuable in this model. The analysis also tests sensitivity to ambient temperature. It varies insulation quality, ice mass, payload mass and loading temperature. Each variation changes one input at a time. That discipline keeps cause and effect visible. Readers can see which lever is strong and which is weak. The article is theoretical, so its authority comes from transparent balances. Heat-transfer textbooks supply the conduction and lumped-capacitance language [3]. Cold-chain guidance supplies the temperature band and the stakes [1]. Phase-change studies supply the modern context for passive cooling [2]. Together they support a modest but useful claim. Warm loading is not a small correction to a cold box. In the base case it consumes nearly one fifth of the ice. It also steals almost three hours from a fifteen-hour journey.\n\nThere is a temptation to blame the newspaper when a box warms early. Newspaper may indeed be thin, damp or badly packed. Cardboard seams may leak air around the lid. Sun on the vehicle roof may raise the effective ambient temperature. Those faults are real and worth correcting. But a perfectly packed box can still be ambushed by its cargo. The ambush happens in the first minutes, before the road begins. It leaves no torn seam or missing ice pack to blame. Later, the temperature logger simply rises sooner than expected. Without a loading record, the team may misread the cause. They may add newspaper when they needed a refrigerator hour. They may add ice when they needed colder vials. They may distrust a box that performed exactly as physics required. An audit prevents that misdiagnosis by naming each energy term. It also gives teachers a concrete thermodynamics story. Sensible heat, latent heat and heat leakage meet in one box. Students can weigh the payload and estimate its heat capacity. They can time the melting of a known ice mass. They can compare a warm bottle with a pre-chilled bottle safely. Water bottles can stand in for vials in a classroom version. No medicine needs to be risked for the lesson. The physics remains honest while the stakes become visible."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Heat transfer in a passive box has three familiar mechanisms. Conduction carries heat through cardboard, newspaper and trapped air. Convection moves heat in air gaps and around the payload. Radiation exchanges energy between surfaces at different temperatures. A full model would resolve each mechanism in three dimensions. Textbook treatments show how such models are built and simplified [3]. For an audit, an overall coefficient is often more useful. The coefficient UA multiplies the temperature difference across the wall. It gives the leak power in watts with one multiplication. That simplification hides geometry but preserves energy accounting. It also matches how a box can be calibrated experimentally. A known ice mass and a measured melt time reveal the leak. Engineering references present overall coefficients in exactly this spirit [4]. The value used here, 0.55 watts per kelvin, is declared. It represents a modest improvised box, not a certified cold box. Certified equipment can hold far longer under standard tests. Improvised cardboard should not borrow that reputation. The audit therefore keeps the box humble and the arithmetic exposed. If a reader owns a better box, the same equations still apply. Only UA changes, and the conclusions scale in a readable way. That portability is part of the method. A framework that only fits one box would teach very little.\n\nLatent heat is the currency of passive cooling. Melting one kilogram of ice absorbs about 334 kilojoules. The temperature stays near zero while that absorption proceeds. Standard property data for water support this familiar value [5]. Sensible heat, by contrast, changes temperature without changing phase. Warming or cooling a payload follows mass times specific heat times temperature change. Thermal physics texts treat both terms within one energy ledger [6]. The contrast in size is instructive. Cooling 1.8 kilograms of payload by 23 kelvin releases 149 kilojoules. That equals the latent heat of about 0.45 kilograms of ice. Nearly half a kilogram of ice can vanish into pull-down. No heat has yet leaked through the wall in that accounting. The ice has simply paid for the payload's starting temperature. This is why loading temperature belongs in the headline. It is not a detail for the appendix. Phase-change research pursues materials melting inside the vaccine band [7]. Such materials reduce freeze risk near the payload. Ice remains cheaper and more available in many settings. Its plateau below the band demands separation and conditioning. Either way, latent capacity is finite and must be budgeted. Every warm object placed inside spends from the same account.\n\nHold time is latent reserve divided by leak power, in the simplest model. That quotient is useful only when the starting state is specified. A box loaded cold begins spending reserve on wall leakage alone. A box loaded warm spends reserve on leakage and pull-down together. The pull-down spending is front-loaded in time. It happens while the payload cools toward the interior temperature. During that interval the payload may sit above the allowed band. Energy accounting alone does not capture that excursion. A lumped-capacitance model adds the missing clock. The payload temperature approaches the box temperature exponentially. Its time constant is heat capacity divided by contact conductance. Better contact shortens the excursion without changing total energy. More ice lengthens hold time without shortening the excursion much. This separation between energy and rate is central. Many practical arguments confuse the two quantities. A bigger ice reserve is an energy remedy. Pre-chilling is both an energy remedy and a rate remedy. Improved packing around vials is mainly a rate remedy. Thicker insulation is a leak remedy. Each remedy deserves its own line in the budget. Reviews of phase-change cold storage emphasise material and layout together [8]. Layout governs contact, while material governs stored latent heat. The present audit keeps those roles distinct throughout.\n\nInsulation quality sets the background drain on the reserve. Vacuum insulation panels show how far engineered insulation can go [9]. Cardboard and newspaper sit at the opposite end of that spectrum. Their virtue is availability, not performance. Newspaper works largely by trapping still air in layers. Compaction, moisture and gaps all degrade that trapped-air effect. Building-insulation reviews likewise stress installation quality and ageing [10]. A nominal material property rarely survives careless assembly. The audit therefore treats UA as an effective, declared value. It does not pretend to derive UA from first principles. Sensitivity analysis then shows how much UA matters. Halving the leak roughly doubles the leakage-limited hold time. It does not reduce the pull-down debt by one joule. In fact, a better-insulated box loses more hours to warm loading. The same debt divided by a smaller leak equals more hours. That counterintuitive result deserves emphasis. Improving insulation raises the value of pre-chilling. The better the box, the more embarrassing a warm payload becomes. Conversely, a leaky box fails quickly for other reasons. Warm loading still hurts, but leakage dominates the story. Good audit practice reports both absolute and relative losses. Hours lost and fraction of reserve lost tell different truths.\n\nTemperature bands in cold chains are operational, not merely physical. Vaccine guidance links heat exposure to potency loss over time [1]. Freezing can damage some products just as heat can. The safe region is therefore a corridor, not a single point. Ice at zero degrees sits below that corridor. Direct contact with unconditioned packs can freeze nearby vials. Barriers, cartons and conditioned packs manage that risk. Those same barriers slow pull-down of a warm payload. Safety against freezing and speed of cooling pull in opposite directions. This tension is another reason to pre-chill before loading. A cold payload needs no aggressive contact with ice. It can sit protected behind cartons from the start. A warm payload tempts handlers to press it against packs. That temptation trades one excursion risk for another. The audit does not resolve product-specific handling rules. Those rules belong to manufacturers and health authorities. It only quantifies the thermal cost of starting warm. Physics can price the decision without issuing medical instructions. That boundary matters for honest scope. The article offers an energy framework, not a vaccination protocol. Readers must follow official cold-chain guidance for real products [1]. Within that boundary, the arithmetic still speaks clearly. Starting temperature is stored energy, and stored energy must go somewhere."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite model with checkable balances. No measurements were taken and no product was tested. Inputs are stated once and then reused without silent changes. Ambient temperature is 32 degrees Celsius in the base case. Interior temperature is represented as 5 degrees Celsius. The temperature difference across the wall is therefore 27 kelvin. The overall leak coefficient UA is 0.55 watts per kelvin. Leak power is 0.55 times 27, giving 14.85 watts. Ice mass is 2.4 kilograms in the base case. Latent heat of fusion is taken as 334 kilojoules per kilogram [5]. Total latent reserve is 2.4 times 334, giving about 802 kilojoules. Dividing reserve by leak power gives the leakage-only hold time. That quotient is about 15.0 hours. This is the pre-chilled benchmark for the journey. It assumes the payload enters already at 5 degrees. It also assumes the box interior starts at 5 degrees. Wall and liner pull-down are excluded by declaration. That exclusion favours the warm-loading case slightly. A real warm box would add its own small debt. The audit isolates the payload term on purpose. Isolation makes the headline number attributable to one cause.\n\nPayload properties are chosen as effective, not anatomical, values. Total payload mass is 1.8 kilograms. That mass bundles liquid, glass, caps and cartons together. Effective specific heat is 3600 joules per kilogram kelvin. Pure water would be higher, near 4186 joules per kilogram kelvin [11]. Glass and cardboard pull the effective value downward. The chosen value sits plausibly between those extremes. Payload heat capacity is 1.8 times 3600, giving 6480 joules per kelvin. Warm loading starts at 28 degrees Celsius. The target interior temperature is 5 degrees. The pull-down interval is therefore 23 kelvin. Pull-down energy is 6480 times 23, giving 149 kilojoules. Dividing by latent heat gives the ice equivalent. That equivalent is 0.45 kilograms of melted ice. Dividing by leak power gives the time equivalent. That equivalent is 2.79 hours of leakage. Subtracting from the benchmark gives 12.2 hours of hold. Every step uses one multiplication or one division. A reader with a pocket calculator can audit the whole chain. Textbook heat-transfer practice endorses such lumped balances for screening [3]. Screening models earn trust by exposing, not hiding, their inputs.\n\nThe transient pull-down uses a lumped-capacitance exponential. Contact conductance between payload and cold interior is 2.5 watts per kelvin. That value represents cartons and air gaps around the vials. It is declared, not measured, like every other input. The time constant is heat capacity divided by conductance. Numerically, 6480 divided by 2.5 gives 2592 seconds. That is 43.2 minutes per e-folding of temperature difference. Payload temperature follows 5 plus 23 times the exponential decay. After one hour the payload reaches about 10.7 degrees. It crosses the 8 degree boundary after about 88 minutes. Those minutes are spent above the storage band. The calculation follows standard lumped-system reasoning [4]. It assumes the surrounding interior stays near 5 degrees. Melting ice makes that assumption reasonable in the model. Real boxes show stratification, with warmer air near the lid. Stratification would lengthen the excursion for top-layer vials. The lumped result is therefore optimistic, not alarmist. Sensitivity to conductance is discussed qualitatively. Doubling conductance halves the excursion time. It does not change the 149 kilojoule energy debt. Rate and energy remain separate ledgers, as theory requires [6].\n\nSensitivity cases vary one input at a time from the base case. Payload mass is halved to 0.9 kilograms in one case. Loading temperature takes values of 12, 20, 28 and 35 degrees. Ambient temperature takes values of 25, 32 and 38 degrees. Leak coefficient takes values of 0.40, 0.55 and 0.75 watts per kelvin. Ice mass takes values of 1.8, 2.4 and 3.0 kilograms. Each case recomputes pull-down energy, ice equivalent and hold time. One-at-a-time variation is a deliberate, limited design. It cannot reveal interactions between variables. It can rank levers by their individual strength. That ranking is what a handler or teacher usually needs. Modern cold-box studies vary layout and material jointly [2]. Their richer designs suit engineering optimisation. This audit suits explanation and claim-checking instead. The two purposes complement rather than compete with each other. Results are reported to three significant figures at most. Extra digits would pretend to knowledge the inputs do not carry. Rounding is applied after calculation, never before. Tables preserve the inputs beside each result. A result without its inputs cannot be audited. That rule governs both tables in this article.\n\nSeveral exclusions define the scope honestly. Lid openings during the journey are excluded. Solar heating of the vehicle is folded into ambient temperature only. Humidity, condensation and newspaper dampening are excluded. Freeze risk from direct ice contact is discussed but not modelled. Product-specific stability budgets are outside the scope. Vaccine vial monitors and logger placement are outside the scope. The model also treats ice packs as pure water ice. Gel packs can differ in latent heat and melting range. Phase-change packs melting near 5 degrees would change the plateau [7]. They would not change the pull-down energy of the payload. That invariance is precisely the point. Whoever pays the debt, the debt itself is fixed by mass and temperature. Exclusions are stated so readers can judge transferability. A model that hides its exclusions invites misuse. A model that declares them invites improvement. Each excluded effect can be added as another budget line. Lid openings add warm-air exchange energy. Solar gain adds a surface heat flux term. Damp newspaper raises UA over time. None of these additions rescue warm loading. They only add further claims on the same reserve. The base case is thus a generous test of warm loading. It still fails to look cheap."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base case result is stark enough to state plainly. Pre-chilled loading holds for about 15.0 hours. Warm loading holds for about 12.2 hours. The difference is 2.79 hours of journey time. That is longer than many final road segments. It is also longer than a typical loading delay. The ice equivalent is 0.45 kilograms from a 2.4 kilogram reserve. Warm loading therefore consumes 18.6 percent of the reserve. Nearly one fifth of the ice never fights the weather. It only cools cargo that could have arrived cold. Framed as mass, the remedy is equally plain. Adding 0.45 kilograms of ice restores the energy balance. Framed as time, pre-chilling restores 2.79 hours. Framed as risk, pre-chilling also removes the early excursion. The payload spends about 88 minutes above 8 degrees when warm. That excursion happens even though ice remains plentiful. A logger beside the ice might never reveal it. A logger among the vials would show a slow descent. Placement of sensors thus changes the story a team tells itself. Cold-chain practice already treats monitor placement as important [1]. The model gives that practice a quantitative reason. The warmest object in the box is the cargo itself.\n\nLoading temperature scales the debt linearly, as sensible heat must. At 12 degrees, pull-down energy falls to about 45 kilojoules. The time penalty shrinks to 0.85 hours. At 20 degrees, energy rises to about 97 kilojoules. The penalty becomes 1.82 hours. At 35 degrees, energy reaches about 194 kilojoules. The penalty grows to 3.64 hours. Each extra kelvin of loading temperature costs 6480 joules. Each kelvin also costs about 7.3 minutes of hold time. That per-kelvin price is a memorable audit unit. Handlers can estimate it without any software. A payload left in a hot vehicle pays kelvin by kelvin. A payload taken straight from refrigeration pays almost nothing. The linearity also exposes a common intuition error. People often treat room temperature as thermally neutral. For a cold box, room temperature is a loaded spring. Twenty-three kelvin of difference is stored energy, not comfort. Thermal physics makes that storage explicit through heat capacity [6]. Once named, the debt can be managed deliberately. Shade, timing and refrigeration become energy decisions. Even partial pre-chilling buys back minutes per kelvin. Perfection is not required for improvement to matter.\n\nPayload mass matters just as directly. Halving the payload to 0.9 kilograms halves the debt. The penalty falls from 2.79 to 1.39 hours. Doubling the payload would double the penalty in this model. Large shipments therefore need stricter loading discipline. Small carriers forgive warm loading more easily. That forgiveness can teach bad habits at small scale. The same habit then fails when a campaign scales up. Mass also interacts with contact conductance in practice. A larger payload may pack tighter against the packs. Tighter packing can raise conductance and shorten the excursion. It cannot reduce the total energy owed. Energy scales with mass regardless of arrangement. Arrangement governs rate, mass governs debt. Phase-change layout studies show the same division of labour [8]. Layout improves uniformity and duration at fixed material mass. It does not repeal the latent-heat budget. Teachers can demonstrate both effects with water bottles. One bottle enters warm, another enters chilled. Equal ice masses then melt at visibly different rates. The demonstration needs only a scale and a thermometer. Its lesson survives because the numbers are checkable. Students see sensible heat become melted ice.\n\nAmbient temperature changes the meaning of the same debt. At 25 degrees ambient, leak power falls to 11.0 watts. Pre-chilled hold time stretches to about 20.2 hours. Warm loading then costs 3.76 hours of that longer hold. At 38 degrees ambient, leak power rises to 18.15 watts. Pre-chilled hold time shrinks to about 12.3 hours. Warm loading costs 2.28 hours in that hotter case. The energy debt never changed across these cases. Only the exchange rate between energy and hours changed. Hot weather makes every hour more expensive in energy. It therefore makes the fixed debt worth fewer hours. That arithmetic must not be misread as comfort. Total hold time is still shortest in the heat. The journey is most fragile exactly where penalties look smaller. Reporting only hours lost would mislead a planner. Reporting energy and fraction of reserve prevents that error. The fraction stays at 18.6 percent in all three climates. Reserve fraction is the climate-independent warning signal. Hours translate that signal into local operational terms. Both numbers belong in any honest claim. Cold-box ratings at fixed ambient temperatures exist for this reason [2]. A rating without an ambient temperature is incomplete. A rating without a loading temperature is incomplete too.\n\nInsulation quality produces the audit's most counterintuitive result. Improving UA from 0.55 to 0.40 watts per kelvin helps greatly. Pre-chilled hold time rises from 15.0 to 20.6 hours. Yet warm loading then costs 3.84 hours instead of 2.79. The debt is unchanged, but each hour is now cheaper. More hours are therefore surrendered to the same debt. Worsening UA to 0.75 watts per kelvin reverses the picture. Pre-chilled hold time falls to about 11.0 hours. Warm loading costs only 2.04 hours there. Nobody should conclude that worse insulation is preferable. Total hold time remains far better with good insulation. The lesson concerns where the next improvement should go. After insulating well, pre-chilling becomes the dominant lever. Before insulating, leakage dominates and masks loading discipline. Engineered panels push UA far below cardboard values [9]. In such boxes, loading temperature would dominate the budget. Building-insulation literature shows similar diminishing returns elsewhere [10]. Each improvement exposes the next largest loss term. An audit that ranks terms prevents premature celebration. It also prevents spending on the wrong remedy. Newspaper is cheap, refrigeration time may be cheaper. The budget tells which purchase actually buys hours.\n\nIce mass is the most familiar remedy, and its limits are clear. Raising ice from 2.4 to 3.0 kilograms extends hold time. Pre-chilled hold rises from 15.0 to about 18.7 hours. Warm-loaded hold rises from 12.2 to about 16.0 hours. The gap between them stays at 2.79 hours. Extra ice lifts both curves without closing the gap. It compensates energy while leaving the excursion untouched. Warm vials still need about 88 minutes to reach 8 degrees. Reducing ice to 1.8 kilograms shows the opposite risk. Pre-chilled hold falls to about 11.2 hours. Warm-loaded hold falls to about 8.5 hours. A long road then exceeds the reserve entirely. Compensation by ice also carries weight and volume costs. Extra packs displace payload space in a small box. They add carrying mass on foot or motorcycle segments. They may increase freeze risk near the packs. Conditioning and barriers manage that risk at some cost in contact [1]. Pre-chilling carries none of those penalties inside the box. Its cost is paid earlier, at the refrigerator. That earlier payment is exactly why it works. Energy removed before loading never enters the budget. The box then spends its whole reserve on the road.\n\nThe framework generalises beyond vaccines and cardboard. Any passive container with a phase-change reserve faces pull-down debt. Food boxes, sample carriers and picnic coolers obey the same ledger. Warm drinks placed on ice melt it before the party starts. Laboratory samples shipped warm spend their coolant on themselves. The per-kelvin price changes with mass and specific heat. The structure of the account never changes. That structure is the article's new framework contribution. It has three lines: reserve, leakage and pull-down debt. A fourth line, excursion time, tracks rate separately. Claims can be checked line by line against declared inputs. Missing lines reveal themselves as missing assumptions. A hold-time claim without loading temperature lacks the debt line. A claim without ambient temperature lacks the leakage line. A claim without payload mass lacks both debt and excursion. Reviewers and students can apply the checklist immediately. Heat-transfer references supply the underlying equations [3][4]. Property data supply the constants [5][11]. Cold-chain guidance supplies the operational band [1]. Phase-change reviews supply modern material options [7][8]. The synthesis, not any single equation, is the advance. Simple arithmetic, organised honestly, changes decisions. That is a respectable outcome for a theoretical audit.\n\nLimitations must be stated as plainly as results. The model is invented and composite, with no field validation. Real boxes stratify, leak air and suffer lid openings. Real payloads have uneven temperatures and contact paths. Gel packs and phase-change packs differ from pure ice. Ambient temperature varies across a real journey. Solar loading can dominate wall leakage at midday. Each limitation can move the numbers materially. None of them reverses the sign of the pull-down debt. Warm loading cannot help a cold box in any refinement. Refinements only argue about how much it hurts. That robustness is the strength of an energy audit. Conservation of energy survives every modelling improvement. Future work could calibrate UA for a specific box. A melt-time test with known ice mass would do it. Logger traces among vials could estimate contact conductance. Classroom versions could use water bottles and kitchen scales. Such work would turn declared inputs into measured ones. It would also test the excursion prediction directly. Until then, the numbers illustrate magnitude, not certification. No handler should size a real shipment from this article alone. Official guidance and product instructions govern real shipments [1]. The audit's role is to make one hidden term visible. Visibility alone can prevent an expensive misdiagnosis."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Warm loading is a measurable debt, not a minor imperfection. In the declared base case it consumes 149 kilojoules. That energy melts about 0.45 kilograms of ice. It removes 2.79 hours from a 15.0 hour hold. It also keeps the payload above 8 degrees for about 88 minutes. Pre-chilling removes both penalties before the lid closes. Extra ice can repay the energy but not the excursion. Better insulation raises total hold while raising the hour-cost of debt. Hotter ambient air shortens every version of the journey. The conclusion follows directly from the energy ledger [3][5]. Reserve, leakage and pull-down debt must be reported together. Excursion time must accompany them as a rate measure. That four-line account is the contribution of this audit. It gives teachers, handlers and reviewers a common checklist. It also gives students a complete thermodynamics story in one box. Sensible heat, latent heat and leakage meet without abstraction. Every number can be recomputed from declared inputs. The framework extends to any passive phase-change container. Its limits are declared and its scope is theoretical. Real shipments must follow official cold-chain guidance [1]. Within those bounds, the advice is simple. Chill the cargo before asking the ice to defend it. Open heat-transfer texts let any reader verify each balance independently [12]."
+    }
+  ],
+  "slug": "vaccine-cold-box-warm-vial-loading-ice-melt-hold-time-audit-physics",
+  "tables": [
+    {
+      "caption": "Base case energy account for the declared cardboard and newspaper vaccine cold box.",
+      "rows": [
+        [
+          "Case",
+          "Loading (C)",
+          "Pull-down (kJ)",
+          "Ice melted (kg)",
+          "Hold time (h)"
+        ],
+        [
+          "Pre-chilled payload",
+          "5",
+          "0",
+          "0.00",
+          "15.0"
+        ],
+        [
+          "Warm payload",
+          "28",
+          "149",
+          "0.45",
+          "12.2"
+        ],
+        [
+          "Warm payload, extra ice",
+          "28",
+          "149",
+          "0.45 of 2.85",
+          "15.0"
+        ],
+        [
+          "Half payload, warm",
+          "28",
+          "75",
+          "0.22",
+          "13.6"
+        ]
+      ],
+      "source": "Computed from payload 1.8 kg, effective specific heat 3600 J/kgK, ice 2.4 kg, latent heat 334 kJ/kg, UA 0.55 W/K, ambient 32 C and interior 5 C."
+    },
+    {
+      "caption": "Sensitivity of hold time to loading temperature, ambient temperature, insulation and ice mass.",
+      "rows": [
+        [
+          "Sensitivity case",
+          "Values tested",
+          "Pre-chilled hold (h)",
+          "Warm hold (h)",
+          "Penalty (h)"
+        ],
+        [
+          "Loading temperature (C)",
+          "12 / 20 / 28 / 35",
+          "15.0",
+          "14.1 / 13.2 / 12.2 / 11.4",
+          "0.85 / 1.82 / 2.79 / 3.64"
+        ],
+        [
+          "Ambient temperature (C)",
+          "25 / 32 / 38",
+          "20.2 / 15.0 / 12.3",
+          "16.5 / 12.2 / 10.0",
+          "3.76 / 2.79 / 2.28"
+        ],
+        [
+          "Leak coefficient UA (W/K)",
+          "0.40 / 0.55 / 0.75",
+          "20.6 / 15.0 / 11.0",
+          "16.8 / 12.2 / 9.0",
+          "3.84 / 2.79 / 2.04"
+        ],
+        [
+          "Ice mass (kg)",
+          "1.8 / 2.4 / 3.0",
+          "11.2 / 15.0 / 18.7",
+          "8.5 / 12.2 / 16.0",
+          "2.79"
+        ]
+      ],
+      "source": "Computed one change at a time from the declared base case; warm loading at 28 C unless stated."
+    }
+  ],
+  "title": "Warm Vials, Melting Ice: Pull-Down Debt and Hold-Time Loss in a Cardboard Vaccine Cold Box Audit"
+}
